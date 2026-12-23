@@ -1,0 +1,101 @@
+{
+  "id": "ineq.v17.romania2007p23",
+  "title": "Romania TST 2007 P23",
+  "statement": "实数aₖ,bₖ满足Σaₖ²=Σbₖ²=1及Σaₖbₖ=0。证明(Σaₖ)²+(Σbₖ)²≤n。",
+  "equality": "当且仅当c属于span(a,b)；n≥2才有合法正交单位对，取a=c/√n及任一垂直单位b达到。",
+  "boundary": "Bessel不等式的有限维特例，可用初等平方展开。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "10.2"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      479
+    ],
+    "source_label": "Romania TST 2007 P23"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v17.romania2007p23.s1",
+      "method": "识别两个正交方向",
+      "sections": [
+        "10.2"
+      ],
+      "proof": "记向量a,b正交单位，c=(1,…,1)。令A=c·a,B=c·b，则w=c−Aa−Bb与a,b均正交。由勾股恒等式n=‖c‖²=A²+B²+‖w‖²≥A²+B²。",
+      "mechanism": "正交投影与余量平方",
+      "strategy_group": "正交投影与余量平方",
+      "prerequisites": [
+        "向量内积",
+        "正交",
+        "勾股"
+      ],
+      "teaching_comparison": "数学研究记录；根据实际任务选择先修与解释路径，不预设评分。",
+      "source_pdf_pages": [
+        479
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v17.romania2007p23.op1",
+        "ineq.v17.romania2007p23.op2"
+      ],
+      "method_links": [
+        {
+          "section": "10.2",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "实n维正交单位对",
+        "invariant": "全1向量能量",
+        "progress": "残差非负",
+        "closure": "投影定义合法",
+        "termination": "一次分解"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v17.romania2007p23.op1",
+      "solution_id": "ineq.v17.romania2007p23.s1",
+      "name": "识别两个正交方向",
+      "role": "breakthrough",
+      "mathematical_content": "A=c·a,B=c·b",
+      "prerequisites": [
+        "向量内积",
+        "正交"
+      ],
+      "four_dimensions": {
+        "knowledge": "向量内积；正交",
+        "operation": "A=c·a,B=c·b",
+        "discovery": "两个目标和是同一个全1向量在两方向的投影",
+        "understanding": "不能分别用柯西后得到2n"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.romania2007p23.op2",
+      "solution_id": "ineq.v17.romania2007p23.s1",
+      "name": "构造残差",
+      "role": "support",
+      "mathematical_content": "w=c−Aa−Bb；‖w‖²=n−A²−B²",
+      "prerequisites": [
+        "正交",
+        "勾股"
+      ],
+      "four_dimensions": {
+        "knowledge": "正交；勾股",
+        "operation": "w=c−Aa−Bb；‖w‖²=n−A²−B²",
+        "discovery": null,
+        "understanding": "可直接展开验证，不需高阶线代"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "两个目标和是同一个全1向量在两方向的投影",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.7 detailed"
+}

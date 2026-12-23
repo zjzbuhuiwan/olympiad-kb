@@ -47,5 +47,198 @@
     "proof": "研究弱不等式x²+C y²≤1的最佳C。令t=y/x∈(0,1)，原条件给x²=(1−t)/(1+t³)，于是(1−x²)/y²=(1+t²)/(t(1−t))。其导数分子t²+2t−1，故最小在t=√2−1处，为2+2√2。此t对应合法x>0,y=tx；故弱不等式最佳C=2+2√2，原题C=4严格。若要求严格不等式，允许C<2+2√2，其上确界不属于可行集合。",
     "comparison": "区分原真题、模型提出的推广、锐常数及严格性。推广不是新增历史题，也未声称原创命题。",
     "review": "AI mathematical research; not independently reviewed"
+  },
+  {
+    "id": "ineq.v16.supp.korea2016",
+    "case_id": "ineq.v12.korea2016",
+    "section": "9.5",
+    "type": "cross_method_reference",
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        431
+      ]
+    },
+    "mechanism": "单调权重与前缀加权平均",
+    "proof": "旧档已有Abel分解与正权平均证明，本轮确认其9.5来源关系，不复制题目。",
+    "comparison": "与Romania TST 2013 P16对照：前者权重来自单调差分，后者主动构造正弦权。",
+    "review": "source section verified"
+  },
+  {
+    "id": "ineq.v16.supp.zhautykov2019",
+    "case_id": "ineq.v1.zhautykov2019",
+    "section": "9.2",
+    "type": "cross_method_reference",
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        420,
+        421
+      ]
+    },
+    "mechanism": "同号差的上界与有向循环",
+    "proof": "原题以正数差的模严格小于较大数为局部桥梁，通过出度1有向图提取长度至少1010的环并用AM–GM。旧题已存在，仅关联本节。",
+    "comparison": "同号差技巧也能生成图论结构，不只是分式逐项估计。",
+    "review": "source section verified"
+  },
+  {
+    "id": "ineq.v16.supp.cmo1986",
+    "case_id": "ineq.v16.cmo1986p3",
+    "section": "9.10",
+    "type": "research_extension_not_original_problem",
+    "source": {
+      "document": "本轮独立推广（原题PDF第461页）",
+      "pdf_pages": [
+        461
+      ]
+    },
+    "mechanism": "方向平均与锐常数",
+    "proof": "令F(θ)=Σmax(0,Re(e^{−iθ}zᵢ))，积分平均为Σ|zᵢ|/π=1/π。存在θ使F≥1/π；取该方向正投影子集，模≥F。常数1/π为对所有有限n的最佳统一常数：取zⱼ=e^{2πij/n}/n，任一子集和若非零，沿其方向投影≤F(θ)。函数max(0,cos t)为1-Lipschitz，等距样本平均与全周期积分平均的误差≤2π/n，一致趋于0。故最优子集模≤1/π+2π/n。",
+    "comparison": "原题1/6，原资料初等法给1/4，本轮方向平均给最佳统一常数1/π；对固定n未求精确最优。",
+    "review": "AI independent mathematical extension; no independent review"
+  },
+  {
+    "id": "ineq.v17.supp.imosl1997q19",
+    "case_id": "ineq.v12.imosl1997q19",
+    "section": "10.2",
+    "type": "cross_method_reference",
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        480
+      ]
+    },
+    "mechanism": "阶梯向量分解与范数三角不等式",
+    "proof": "旧档已有尾和平方及阶梯向量两种推导，确认10.2节引用同题，不重复计题。",
+    "comparison": "从第五章min核的平方和表征到第十章向量几何表征。",
+    "review": "source section verified"
+  },
+  {
+    "id": "ineq.v18.supp.01",
+    "case_id": "ineq.v15.sp2010",
+    "section": "11.2",
+    "type": "cross_method_reference",
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        515
+      ]
+    },
+    "mechanism": "换元后负项数分类",
+    "proof": "原题已存在；当前仅核对本节目录引用与旧题身份，完整证明沿用旧档，不宣称已独立验证该节新解法。",
+    "comparison": "跨章节目录关联；不重复计历史题。",
+    "review": "catalog reference verified; mechanism-specific re-audit pending"
+  },
+  {
+    "id": "ineq.v18.supp.02",
+    "case_id": "ineq.v15.cmo1988p4",
+    "section": "12.1",
+    "type": "cross_method_reference",
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        579
+      ]
+    },
+    "mechanism": "三项Heron证书与合并柯西",
+    "proof": "原题已存在；当前仅核对本节目录引用与旧题身份，完整证明沿用旧档，不宣称已独立验证该节新解法。",
+    "comparison": "跨章节目录关联；不重复计历史题。",
+    "review": "catalog reference verified; mechanism-specific re-audit pending"
+  },
+  {
+    "id": "ineq.v18.supp.03",
+    "case_id": "ineq.v14.ctst2017p2",
+    "section": "12.6",
+    "type": "cross_method_reference",
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        609
+      ]
+    },
+    "mechanism": "取整误差与Abel部分和",
+    "proof": "原题已存在；当前仅核对本节目录引用与旧题身份，完整证明沿用旧档，不宣称已独立验证该节新解法。",
+    "comparison": "跨章节目录关联；不重复计历史题。",
+    "review": "catalog reference verified; mechanism-specific re-audit pending"
+  },
+  {
+    "id": "ineq.v18.supp.04",
+    "case_id": "ineq.v16.korea2024",
+    "section": "11.8",
+    "type": "cross_method_reference",
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        545
+      ]
+    },
+    "mechanism": "交替结构与循环绝对值",
+    "proof": "原题已存在；当前仅核对本节目录引用与旧题身份，完整证明沿用旧档，不宣称已独立验证该节新解法。",
+    "comparison": "跨章节目录关联；不重复计历史题。",
+    "review": "catalog reference verified; mechanism-specific re-audit pending"
+  },
+  {
+    "id": "ineq.v18.supp.05",
+    "case_id": "ineq.v16.korea2024",
+    "section": "11.11",
+    "type": "cross_method_reference",
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        564
+      ]
+    },
+    "mechanism": "阈值分层目录关联",
+    "proof": "原题已存在；当前仅核对本节目录引用与旧题身份，完整证明沿用旧档，不宣称已独立验证该节新解法。",
+    "comparison": "跨章节目录关联；不重复计历史题。",
+    "review": "catalog reference verified; mechanism-specific re-audit pending"
+  },
+  {
+    "id": "ineq.v18.supp.06",
+    "case_id": "ineq.v14.romania2016",
+    "section": "12.7",
+    "type": "cross_method_reference",
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        610
+      ]
+    },
+    "mechanism": "离散凸性与差分比较",
+    "proof": "原题已存在；当前仅核对本节目录引用与旧题身份，完整证明沿用旧档，不宣称已独立验证该节新解法。",
+    "comparison": "跨章节目录关联；不重复计历史题。",
+    "review": "catalog reference verified; mechanism-specific re-audit pending"
+  },
+  {
+    "id": "ineq.v18.supp.07",
+    "case_id": "ineq.v12.cmo2011p1",
+    "section": "11.8",
+    "type": "cross_method_reference",
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        545
+      ]
+    },
+    "mechanism": "循环差平方与奇偶极值",
+    "proof": "原题已存在；当前仅核对本节目录引用与旧题身份，完整证明沿用旧档，不宣称已独立验证该节新解法。",
+    "comparison": "跨章节目录关联；不重复计历史题。",
+    "review": "catalog reference verified; mechanism-specific re-audit pending"
+  },
+  {
+    "id": "ineq.v18.supp.08",
+    "case_id": "ineq.v12.romania2000",
+    "section": "11.8",
+    "type": "cross_method_reference",
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        545
+      ]
+    },
+    "mechanism": "循环极值与奇偶约束",
+    "proof": "原题已存在；当前仅核对本节目录引用与旧题身份，完整证明沿用旧档，不宣称已独立验证该节新解法。",
+    "comparison": "跨章节目录关联；不重复计历史题。",
+    "review": "catalog reference verified; mechanism-specific re-audit pending"
   }
 ]

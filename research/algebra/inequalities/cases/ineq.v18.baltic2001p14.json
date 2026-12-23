@@ -1,0 +1,100 @@
+{
+  "id": "ineq.v18.baltic2001p14",
+  "title": "Baltic Way 2001 P14",
+  "statement": "2n张卡片各写[1,2]中实数。证明可分为两堆，和s1,s2满足n/(n+1)≤s1/s2≤1。",
+  "equality": "保证可取等量n张一组；所给下界非本档锐常数主张。",
+  "boundary": "必须保持每堆项数；离散过程未必恰好命中0。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "11.4"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      525
+    ],
+    "source_label": "Baltic Way 2001 P14"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.baltic2001p14.s1",
+      "method": "相邻交换与首次跨越",
+      "sections": [
+        "11.4"
+      ],
+      "proof": "排序x1≤…≤x2n。第一堆初为前n项，通过交换相邻且分属两堆的项，将其成员位置不断右移（例如二元标记相邻10→01），直到成为末n项；每步保持n项且标记位置和严格增加，必终止。两堆差D由≤0到≥0，每步改变量2(xj+1−xj)∈[0,2]。首次跨越零的两状态中至少一个|D|≤1。令较小和s1≥n，较大和s2≤s1+1，即得。",
+      "mechanism": "相邻交换与首次跨越",
+      "strategy_group": "相邻交换与首次跨越",
+      "prerequisites": [
+        "排序",
+        "组合交换",
+        "离散介值"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        525
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.baltic2001p14.op1",
+        "ineq.v18.baltic2001p14.op2"
+      ],
+      "method_links": [
+        {
+          "section": "11.4",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "2n张卡片各写[1,2]中实数",
+        "invariant": "固定n个成员的相邻交换",
+        "progress": "相邻D差≤2，故最近端≤1",
+        "closure": "保证可取等量n张一组；所给下界非本档锐常数主张。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.baltic2001p14.op1",
+      "solution_id": "ineq.v18.baltic2001p14.s1",
+      "name": "构造离散路径",
+      "role": "breakthrough",
+      "mathematical_content": "固定n个成员的相邻交换",
+      "prerequisites": [
+        "排序",
+        "组合交换"
+      ],
+      "four_dimensions": {
+        "knowledge": "排序；组合交换",
+        "operation": "固定n个成员的相邻交换",
+        "discovery": "两极端分组夹住零",
+        "understanding": "状态空间有限且保持组大小"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.baltic2001p14.op2",
+      "solution_id": "ineq.v18.baltic2001p14.s1",
+      "name": "跨越误差",
+      "role": "breakthrough",
+      "mathematical_content": "相邻D差≤2，故最近端≤1",
+      "prerequisites": [
+        "离散介值"
+      ],
+      "four_dimensions": {
+        "knowledge": "离散介值",
+        "operation": "相邻D差≤2，故最近端≤1",
+        "discovery": "不要求精确相等",
+        "understanding": "从加法误差转化为比值界"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "两极端分组夹住零",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

@@ -1,0 +1,135 @@
+{
+  "id": "ineq.v17.imosl1995a4",
+  "title": "IMOSL 1995 A4",
+  "statement": "给定正数a,b,c，求正数x,y,z满足x+y+z=a+b+c，4xyz−(a²x+b²y+c²z)=abc的全部解。",
+  "equality": "唯一(x,y,z)=((b+c)/2,(c+a)/2,(a+b)/2)。",
+  "boundary": "嵌入不等式也可用于确定方程解集，而非仅建立界。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "10.6"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      496
+    ],
+    "source_label": "IMOSL 1995 A4"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v17.imosl1995a4.s1",
+      "method": "用乘积归一提取三角约束",
+      "sections": [
+        "10.6"
+      ],
+      "proof": "令u=a/√yz,v=b/√zx,w=c/√xy，除第二式以xyz得u²+v²+w²+uvw=4。由正数域与二次根式论证（如Iran 2005 P5，将u,v,w除2），存在锐角A,B,C且u=2cos A等。记X=√x,Y=√y,Z=√z，首式化为Q=X²+Y²+Z²−2YZcos A−2ZXcos B−2XYcos C=0。Q=(Xsin B−Ysin A)²+(Xcos B+Ycos A−Z)²。故Z=Xcos B+Ycos A=(a+b)/(2Z)，从而z=(a+b)/2，循环得x,y。反向代入：4xyz=(a+b)(b+c)(c+a)/2；a²x+b²y+c²z=Σ_sym a²b/2，利用(a+b)(b+c)(c+a)=Σ_sym a²b+2abc，第二式成立，第一式显然。",
+      "mechanism": "嵌入二次型的零空间",
+      "strategy_group": "嵌入二次型的零空间",
+      "prerequisites": [
+        "正数换元",
+        "余弦关系",
+        "平方和",
+        "三角恒等式",
+        "循环",
+        "代入"
+      ],
+      "teaching_comparison": "数学研究记录；根据实际任务选择先修与解释路径，不预设评分。",
+      "source_pdf_pages": [
+        496
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v17.imosl1995a4.op1",
+        "ineq.v17.imosl1995a4.op2",
+        "ineq.v17.imosl1995a4.op3"
+      ],
+      "method_links": [
+        {
+          "section": "10.6",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "a,b,c,x,y,z正",
+        "invariant": "两原等式",
+        "progress": "Q=0强制零空间",
+        "closure": "反向解合法",
+        "termination": "一次换元"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v17.imosl1995a4.op1",
+      "solution_id": "ineq.v17.imosl1995a4.s1",
+      "name": "用乘积归一提取三角约束",
+      "role": "breakthrough",
+      "mathematical_content": "u=a/√yz等",
+      "prerequisites": [
+        "正数换元",
+        "余弦关系"
+      ],
+      "four_dimensions": {
+        "knowledge": "正数换元；余弦关系",
+        "operation": "u=a/√yz等",
+        "discovery": "第二方程除xyz恰出现u²+v²+w²+uvw=4",
+        "understanding": "正值确保锐角存在"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.imosl1995a4.op2",
+      "solution_id": "ineq.v17.imosl1995a4.s1",
+      "name": "首条件变成非负二次型等于0",
+      "role": "breakthrough",
+      "mathematical_content": "Q=0",
+      "prerequisites": [
+        "平方和",
+        "三角恒等式"
+      ],
+      "four_dimensions": {
+        "knowledge": "平方和；三角恒等式",
+        "operation": "Q=0",
+        "discovery": "首条件不是待估而是迫使两个平方同时消失",
+        "understanding": "等号给出线性关系"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.imosl1995a4.op3",
+      "solution_id": "ineq.v17.imosl1995a4.s1",
+      "name": "从零空间恢复原变量",
+      "role": "support",
+      "mathematical_content": "2Z²=a+b",
+      "prerequisites": [
+        "循环",
+        "代入"
+      ],
+      "four_dimensions": {
+        "knowledge": "循环；代入",
+        "operation": "2Z²=a+b",
+        "discovery": null,
+        "understanding": "正数允许除Z，反向代验"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "第二方程除xyz恰出现u²+v²+w²+uvw=4",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 20878,
+      "source_id": "aops:20260823205341805307_8376",
+      "source": "International Contests | 1995 IMO Shortlist | IMO Shortlist",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+      "question_sha256": "79a8d5543e28f239496298b82f494257198c5856a72f33174daf377300a60ead",
+      "question_snapshot": "求所有满足以下条件的正实数 $ x,y,z,$ ：\n\n1.) $ x \\plus{} y \\plus{} z \\equal{} a \\plus{} b \\plus{} c$\n\n2.) $ 4xyz \\equal{} a^2x \\plus{} b^2y \\plus{} c^2z \\plus{} abc$\n\n此问题于80年代由VASILE CÎRTOAJE 提交给《数学公报》，后由Titu Andreescu 提交给1995年国际数学奥林匹克。"
+    }
+  ],
+  "annotation_status": "v1.7 detailed"
+}

@@ -1,0 +1,112 @@
+{
+  "id": "ineq.v16.baltic1995p8",
+  "title": "Baltic Way 1995 P8",
+  "statement": "实数a,b,c满足|a|≥|b+c|、|b|≥|c+a|、|c|≥|a+b|。证明a+b+c=0。",
+  "equality": "原条件等价于a+b+c=0。",
+  "boundary": "无需复数知识。",
+  "application_level": "basic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "9.1"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      413
+    ],
+    "source_label": "Baltic Way 1995 P8"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v16.baltic1995p8.s1",
+      "method": "非负条件下平方",
+      "sections": [
+        "9.1"
+      ],
+      "proof": "两侧非负，可逐式平方。相加得a²+b²+c²≥(b+c)²+(c+a)²+(a+b)²；右减左恰为(a+b+c)²，故为0。反向若和0，三原式均取等。",
+      "mechanism": "平方后汇总非负余项",
+      "strategy_group": "平方后汇总非负余项",
+      "prerequisites": [
+        "绝对值",
+        "平方单调性",
+        "平方展开"
+      ],
+      "teaching_comparison": "按实际任务选择先修与解释方式，不预设学生能力或评分。",
+      "source_pdf_pages": [
+        413
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v16.baltic1995p8.op1",
+        "ineq.v16.baltic1995p8.op2"
+      ],
+      "method_links": [
+        {
+          "section": "9.1",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "实三元组",
+        "invariant": "非负两侧平方等价",
+        "progress": "总和平方被迫为零",
+        "closure": "反向和0满足原式",
+        "termination": "一次求和"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v16.baltic1995p8.op1",
+      "solution_id": "ineq.v16.baltic1995p8.s1",
+      "name": "非负条件下平方",
+      "role": "support",
+      "mathematical_content": "将三绝对值关系平方",
+      "prerequisites": [
+        "绝对值",
+        "平方单调性"
+      ],
+      "four_dimensions": {
+        "knowledge": "绝对值；平方单调性",
+        "operation": "将三绝对值关系平方",
+        "discovery": null,
+        "understanding": "只对非负两侧等价"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.baltic1995p8.op2",
+      "solution_id": "ineq.v16.baltic1995p8.s1",
+      "name": "整体收集平方",
+      "role": "breakthrough",
+      "mathematical_content": "Σ(b+c)²−Σa²=(a+b+c)²",
+      "prerequisites": [
+        "平方展开"
+      ],
+      "four_dimensions": {
+        "knowledge": "平方展开",
+        "operation": "Σ(b+c)²−Σa²=(a+b+c)²",
+        "discovery": "逐个符号难辨，三式合并后会形成总和平方",
+        "understanding": "非负平方与≤0合用"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "逐个符号难辨，三式合并后会形成总和平方",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 17848,
+      "source_id": "aops:20260823205341778234_5346",
+      "source": "Baltic Way | International Contests | 1995 Baltic Way",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+      "question_sha256": "d9c07918599839a90768c8e9931715ab4e884c9697484416f909a082aff65752",
+      "question_snapshot": "实数 $a,b$ 和 $c$ 满足不等式 $|a|\\ge |b+c|,|b|\\ge |c+a|$ 和 $|c|\\ge |a+b|$。证明 $a+b+c=0$。"
+    }
+  ],
+  "annotation_status": "v1.6 detailed"
+}

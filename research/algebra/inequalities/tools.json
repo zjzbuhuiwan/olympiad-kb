@@ -1,0 +1,202 @@
+[
+  {
+    "id": "ineq.v17.tool.radius_discriminant",
+    "title": "切线长三次判别式：Blundon与Gerretsen双界",
+    "kind": "derived_mathematical_lemma",
+    "sections": [
+      "10.7",
+      "10.10"
+    ],
+    "statement": "非退化三角形，半周长s，外接圆半径R，内切圆半径r，成立Blundon双界及Gerretsen双界。",
+    "proof": "设切线长X=s−a,Y=s−b,Z=s−c>0，则X+Y+Z=s，XYZ=sr²（Heron），XY+YZ+ZX=r²+4Rr（由abc=(X+Y)(Y+Z)(Z+X)=4Rrs）。令V=s²，判别式D=(X−Y)²(Y−Z)²(Z−X)²≥0；展开三次多项式判别式得D/(4r²)=4R(R−2r)³−[V−(2R²+10Rr−r²)]²。因左非负，推出R≥2r及Blundon双界|s²−(2R²+10Rr−r²)|≤2√[R(R−2r)³]。令t=√(1−2r/R)∈[0,1)，则Blundon下界比16Rr−5r²高R²t²(1−t)²，Gerretsen上界4R²+4Rr+3r²比Blundon上界高同一量。故Gerretsen双界成立。 若R=2r，则D≥0迫使s²=27r²；此时XY+YZ+ZX=9r²，故s²=3(XY+YZ+ZX)，三切线长相等，即等边。反之等边直接取等。",
+    "equality": "Blundon边界D=0等价至少两切线长相等（等腰，含等边）；Gerretsen双界等号仅等边，因为0≤t<1，差R²t²(1−t)²仅t=0为零。",
+    "prerequisites": [
+      "Heron公式",
+      "三次多项式判别式",
+      "外接圆面积公式",
+      "基本对称式"
+    ],
+    "case_ids": [
+      "ineq.v17.balkan1996p1",
+      "ineq.v17.mrj53",
+      "ineq.v17.mro547"
+    ],
+    "review": "AI independent derivation; symbolic identity verified, no independent expert review"
+  },
+  {
+    "id": "ineq.v17.tool.hf",
+    "title": "Hadwiger–Finsler的切线长平方证书",
+    "kind": "derived_mathematical_lemma",
+    "sections": [
+      "10.8"
+    ],
+    "statement": "非退化三角形，2Σab−Σa²≥4√3K。",
+    "proof": "设切线长X=s−a,Y=s−b,Z=s−c>0。Heron给K²=sXYZ。由( XY+YZ+ZX )²≥3sXYZ（对XY,YZ,ZX用平方差），及2(ab+bc+ca)−(a²+b²+c²)=4(XY+YZ+ZX)，得Hadwiger–Finsler：2Σab−Σa²≥4√3K，等价Σa²≥4√3K+Σ(a−b)²。正数等号仅X=Y=Z。",
+    "equality": "仅等边。",
+    "prerequisites": [
+      "Heron公式",
+      "切线长",
+      "平方差"
+    ],
+    "case_ids": [
+      "ineq.v17.mrs372",
+      "ineq.v17.mro392"
+    ],
+    "review": "AI re-derived; not independently reviewed"
+  },
+  {
+    "id": "ineq.v17.tool.oppenheim",
+    "title": "Oppenheim带权面积不等式的二维坐标证书",
+    "kind": "derived_mathematical_lemma",
+    "sections": [
+      "10.9"
+    ],
+    "statement": "非退化三角形边长a,b,c、面积K，任意正权p,q,r，pa²+qb²+rc²≥4K√(pq+qr+rp)。",
+    "proof": "取沿三边定向的二维向量U,V,W，U+V+W=0，模分别a,b,c，任意两者行列式的绝对值为2K。对正权p,q,r，构造实对称矩阵M=p UUᵀ+q VVᵀ+r WWᵀ。tr M=pa²+qb²+rc²，直接展开2×2行列式得det M=pq det(U,V)²+qr det(V,W)²+rp det(W,U)²=4K²(pq+qr+rp)。因(tr M)²−4det M=(M₁₁−M₂₂)²+4M₁₂²≥0，且tr M>0，得Oppenheim不等式pa²+qb²+rc²≥4K√(pq+qr+rp)。等号恰为M为标量矩阵。全程可用坐标平方展开，无需谱定理。",
+    "equality": "矩阵M为标量矩阵，等价M₁₁=M₂₂且M₁₂=0；不要求所有三角形边相等。",
+    "prerequisites": [
+      "二维向量",
+      "面积行列式",
+      "平方展开"
+    ],
+    "case_ids": [
+      "ineq.v17.csemo2014p5",
+      "ineq.v17.mrs394"
+    ],
+    "review": "AI independent derivation; not independently reviewed"
+  },
+  {
+    "id": "ineq.v18.tool.graph_simplex",
+    "title": "非负图边权和的团支撑压缩",
+    "kind": "derived_mathematical_lemma",
+    "sections": [
+      "11.9"
+    ],
+    "case_ids": [
+      "ineq.v18.vietnam1980p6",
+      "ineq.v18.korea2013p3"
+    ],
+    "statement": "有限非空简单无向图G，最大团大小ω。非负顶点权和1，则边权乘积和最大为(1−1/ω)/2。",
+    "proof": "若正权支撑中有不邻接的u,v，固定其他权与s=xu+xv。因uv无边，目标中相关部分为xu A+xv B（A,B分别为其他邻点权和）。把s全部移给A,B中较大的一方，目标不降且正权点数减1。有限次后支撑成为团，大小t≤ω。此时目标=(1−Σx²)/2≤(1−1/t)/2≤(1−1/ω)/2。最大团上等权取到。",
+    "equality": "最大团等权为见证；所有原始等号支撑未分类。",
+    "prerequisites": [
+      "图的团",
+      "线性函数",
+      "柯西"
+    ],
+    "boundary": "无自环；非负权；一般图不必可用ω层染色，但支撑压缩仍可行。",
+    "review": "AI derived from cases; no independent expert review"
+  },
+  {
+    "id": "ineq.v18.tool.rounding_mass",
+    "title": "固定总量最大余数舍入与精确误差",
+    "kind": "derived_mathematical_lemma",
+    "sections": [
+      "11.5",
+      "12.6"
+    ],
+    "case_ids": [
+      "ineq.v18.imosl2023a1",
+      "ineq.v18.iran2020p2"
+    ],
+    "statement": "m个非负实数ci和为整数N，写ci=fi+ri，R=Σri∈{0,…,m−1}。存在非负整数ki和N，使Σ|ki−ci|≤2R(1−R/m)。在所有整数分配中，最优误差等于2(R−T)，T为最大R个余数之和。",
+    "proof": "若R=0直接取ki=ci。否则取最大R个余数进位，其余降位，得到误差2(R−T)且T≥R²/m。任意整数分配写di=ki−fi，Σdi=R。若某di<0，则必有dj>0；给i加1、j减1，i误差减1而j至多增1，故不增，有限消除负di。若某di≥2，则因Σdi=R<m，必有dj=0；从i转1给j，i误差减1，j误差变化≤1。每步减少Σmax(di−1,0)，最终di∈{0,1}。此时误差为2(R−Σ_{di=1}ri)，取最大余数最小。",
+    "equality": "固定R的实数上界在全部ri=R/m时达到（可选非负整数部分，需N≥R）；若限制N太小，R≤N。",
+    "prerequisites": [
+      "整数和",
+      "绝对值",
+      "排序",
+      "调整"
+    ],
+    "boundary": "先保证非负分配；若m=1则R=0；不能把m/2统一界视为每个奇数m的锐值。",
+    "review": "AI derived from cases; no independent expert review"
+  },
+  {
+    "id": "ineq.v18.tool.discrete_crossing",
+    "title": "离散跨越与半跳跃误差",
+    "kind": "derived_mathematical_lemma",
+    "sections": [
+      "11.4"
+    ],
+    "case_ids": [
+      "ineq.v18.baltic2001p14",
+      "ineq.v18.csemo2014p4"
+    ],
+    "statement": "有限实数列D0,…,Dm，D0≤T≤Dm且|D_j−D_{j−1}|≤L，则某j满足|D_j−T|≤L/2。",
+    "proof": "若端点等于T直接成立。否则取首次D_j≥T的下标j，则D_{j−1}<T≤D_j。两个非负距离之和为D_j−D_{j−1}≤L，故较小者≤L/2。D列无须单调。",
+    "equality": "取仅两状态T−L/2,T+L/2可达，常数不可一般减小。",
+    "prerequisites": [
+      "有限序列",
+      "首次跨越"
+    ],
+    "boundary": "状态路径必须合法；若不能选端点，需要另证内部下标。",
+    "review": "AI derived from cases; no independent expert review"
+  },
+  {
+    "id": "ineq.v18.tool.finite_elimination",
+    "title": "有限取样的消元证书",
+    "kind": "derived_mathematical_lemma",
+    "sections": [
+      "12.9"
+    ],
+    "case_ids": [
+      "ineq.v18.putnam1959a4",
+      "ineq.v18.rmm2010p2",
+      "ineq.v18.balkan2016p1"
+    ],
+    "statement": "对有限样本点，若误差E_j=H_j−Σ_i F_i(t_{ij})，且实系数w_j使对每个i及每个取值t有Σ_{j:t_ij=t}w_j=0，且Σ|w_j|>0，则max_j|E_j|≥|Σw_j H_j|/Σ|w_j|。",
+    "proof": "将误差乘w_j求和并交换有限和。每个未知函数值的系数为0，故Σw_jE_j=Σw_jH_j。用三角不等式及max界即得。矩形混合差分及RMM的n+2点消元均满足该条件。",
+    "equality": "等号需非零权对应误差绝对值相等且加权同向；锐性另由函数构造核验。",
+    "prerequisites": [
+      "有限和",
+      "三角不等式"
+    ],
+    "boundary": "该工具只证下界，不保证存在满足所有连续域误差的最优函数。",
+    "review": "AI derived from cases; no independent expert review"
+  },
+  {
+    "id": "ineq.v18.tool.floor_divisibility",
+    "title": "互补取整的整除余量",
+    "kind": "derived_mathematical_lemma",
+    "sections": [
+      "12.6"
+    ],
+    "case_ids": [
+      "ineq.v18.imosl2021a2",
+      "ineq.v18.cgmo2014p2"
+    ],
+    "statement": "对m≥2，Σ_{1≤i,j<m}floor(ij/m)=(m−1)²(m−2)/4+(1/2)Σ_{i=1}^{m−1}(gcd(i,m)−1)。",
+    "proof": "互补配对i↔m−i给floor(ij/m)+floor((m−i)j/m)=j−1+1_{m|ij}。求和后除2。固定i，令d=gcd(i,m)，m|ij等价于m/d|j，在1,…,m−1恰有d−1个倍数。代回即恒等式。",
+    "equality": "额外余量为0当且仅当m为质数。",
+    "prerequisites": [
+      "取整",
+      "最大公因数",
+      "计数"
+    ],
+    "boundary": "分母m正整数；双重求和不含0或m。",
+    "review": "AI derived from cases; no independent expert review"
+  },
+  {
+    "id": "ineq.v18.tool.monotone_chord",
+    "title": "变号系数下的锚点弦比较",
+    "kind": "derived_mathematical_lemma",
+    "sections": [
+      "12.3",
+      "12.7"
+    ],
+    "case_ids": [
+      "ineq.v18.iran2010p9",
+      "ineq.v18.gaolian2025p2"
+    ],
+    "statement": "N≥1，非负凹列a0,…,aN。对0≤c<N，若Σ_{i=0}^N(i−c)(N−i)²=0，则Σ(i−c)ai²≥0。",
+    "proof": "取t=⌊c⌋≤N−1、b_i=(N−i)a_t/(N−t)。凹性给a_j/(N−j)≥a_i/(N−i) (i<j<N)，因末端aN≥0。于是i≤t时ai≤bi，i>t时ai≥bi（含i=N）。按i−c符号比较各项，Σ(i−c)ai²≥Σ(i−c)bi²=0。",
+    "equality": "线性a_i=d(N−i)取等。",
+    "prerequisites": [
+      "离散凹性",
+      "端点弦",
+      "带符号求和"
+    ],
+    "boundary": "非负性用于平方保序；一般带符号数列不能直接平方。",
+    "review": "AI derived from cases; no independent expert review"
+  }
+]

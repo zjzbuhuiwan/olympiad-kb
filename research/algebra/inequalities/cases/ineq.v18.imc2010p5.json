@@ -1,0 +1,127 @@
+{
+  "id": "ineq.v18.imc2010p5",
+  "title": "IMC 2010 P5",
+  "statement": "a,b,c∈[−1,1]且1+2abc≥a²+b²+c²，证明每个正整数n有1+2(abc)^n≥a^{2n}+b^{2n}+c^{2n}。",
+  "equality": "n=1原约束；全1取等；不分类所有幂次等号。",
+  "boundary": "逐项乘方不是通常矩阵乘方；正整数条件不能省略。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "12.8"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      618,
+      619
+    ],
+    "source_label": "IMC 2010 P5"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.imc2010p5.s1",
+      "method": "Gram表征与张量幂",
+      "sections": [
+        "12.8"
+      ],
+      "proof": "矩阵C=[[1,a,b],[a,1,c],[b,c,1]]的一、二阶主子式非负，三阶主子式为题设余量，故C半正定。由Gram分解存在三个实单位向量u,v,w，内积分别a,b,c。构造n次张量向量，坐标按n个下标的乘积定义；内积展开得〈u^{⊗n},v^{⊗n}〉=〈u,v〉^n。故三个张量向量的Gram矩阵仍半正定，非负行列式即目标余量。此为Schur乘积定理的幂次情形。",
+      "mechanism": "Gram表征与张量幂",
+      "strategy_group": "Gram表征与张量幂",
+      "prerequisites": [
+        "主子式",
+        "半正定",
+        "Gram分解",
+        "张量积",
+        "乘法分配",
+        "Gram矩阵",
+        "行列式"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        618,
+        619
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.imc2010p5.op1",
+        "ineq.v18.imc2010p5.op2",
+        "ineq.v18.imc2010p5.op3"
+      ],
+      "method_links": [
+        {
+          "section": "12.8",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "a,b,c∈[−1,1]且1+2abc≥a²+b²+c²，证明每个正整数n有1+2(abc)^n≥a^{2n}+b^{2n}+c^{2n}",
+        "invariant": "det C=1+2abc−a²−b²−c²",
+        "progress": "det C^{∘n}≥0",
+        "closure": "n=1原约束；全1取等；不分类所有幂次等号。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.imc2010p5.op1",
+      "solution_id": "ineq.v18.imc2010p5.s1",
+      "name": "编码为Gram矩阵",
+      "role": "breakthrough",
+      "mathematical_content": "det C=1+2abc−a²−b²−c²",
+      "prerequisites": [
+        "主子式",
+        "半正定",
+        "Gram分解"
+      ],
+      "four_dimensions": {
+        "knowledge": "主子式；半正定；Gram分解",
+        "operation": "det C=1+2abc−a²−b²−c²",
+        "discovery": "题面正是相关矩阵行列式",
+        "understanding": "全部主子式及边界必须核验"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.imc2010p5.op2",
+      "solution_id": "ineq.v18.imc2010p5.s1",
+      "name": "张量幂保结构",
+      "role": "breakthrough",
+      "mathematical_content": "内积乘方对应张量幂内积",
+      "prerequisites": [
+        "张量积",
+        "乘法分配"
+      ],
+      "four_dimensions": {
+        "knowledge": "张量积；乘法分配",
+        "operation": "内积乘方对应张量幂内积",
+        "discovery": "目标是每个条目幂次变化",
+        "understanding": "张量维数增大但只需3个向量"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.imc2010p5.op3",
+      "solution_id": "ineq.v18.imc2010p5.s1",
+      "name": "读取行列式",
+      "role": "support",
+      "mathematical_content": "det C^{∘n}≥0",
+      "prerequisites": [
+        "Gram矩阵",
+        "行列式"
+      ],
+      "four_dimensions": {
+        "knowledge": "Gram矩阵；行列式",
+        "operation": "det C^{∘n}≥0",
+        "discovery": null,
+        "understanding": "不是普通矩阵幂"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "题面正是相关矩阵行列式",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

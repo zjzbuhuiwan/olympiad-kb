@@ -1,0 +1,133 @@
+{
+  "id": "ineq.v17.baltic2000p16",
+  "title": "Baltic Way 2000 P16",
+  "statement": "正数a,b,c。证明√(a²−ab+b²)+√(b²−bc+c²)≥√(a²+ac+c²)。",
+  "equality": "当且仅当1/b=1/a+1/c。",
+  "boundary": "不可仅分别构造三个三角形而不验证共同端点。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "10.1"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      477
+    ],
+    "source_label": "Baltic Way 2000 P16"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v17.baltic2000p16.s1",
+      "method": "从交叉项读夹角",
+      "sections": [
+        "10.1"
+      ],
+      "proof": "取ω=e^{iπ/3}，点A=a,B=bω,C=cω²。由余弦关系，AB²=a²−ab+b²，BC²=b²−bc+c²，AC²=a²+ac+c²。三角不等式AB+BC≥AC。等号当且仅当B在线段AC上；虚部给线段参数b/c，实部化为b=ac/(a+c)。",
+      "mechanism": "旋转构造首尾距离",
+      "strategy_group": "旋转构造首尾距离",
+      "prerequisites": [
+        "余弦定理",
+        "复数旋转",
+        "距离",
+        "线段等号",
+        "线性坐标"
+      ],
+      "teaching_comparison": "数学研究记录；根据实际任务选择先修与解释路径，不预设评分。",
+      "source_pdf_pages": [
+        477
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v17.baltic2000p16.op1",
+        "ineq.v17.baltic2000p16.op2",
+        "ineq.v17.baltic2000p16.op3"
+      ],
+      "method_links": [
+        {
+          "section": "10.1",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "a,b,c>0",
+        "invariant": "距离平方",
+        "progress": "折线长≥直线距离",
+        "closure": "构型实际存在",
+        "termination": "一次旋转"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v17.baltic2000p16.op1",
+      "solution_id": "ineq.v17.baltic2000p16.s1",
+      "name": "从交叉项读夹角",
+      "role": "breakthrough",
+      "mathematical_content": "A=a,B=bω,C=cω²",
+      "prerequisites": [
+        "余弦定理",
+        "复数旋转"
+      ],
+      "four_dimensions": {
+        "knowledge": "余弦定理；复数旋转",
+        "operation": "A=a,B=bω,C=cω²",
+        "discovery": "−ab与+ac对应60°及120°，连续选同角旋转构成路径",
+        "understanding": "角度关系需同时匹配三个根式"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.baltic2000p16.op2",
+      "solution_id": "ineq.v17.baltic2000p16.s1",
+      "name": "路径三角不等式",
+      "role": "support",
+      "mathematical_content": "AB+BC≥AC",
+      "prerequisites": [
+        "距离",
+        "线段等号"
+      ],
+      "four_dimensions": {
+        "knowledge": "距离；线段等号",
+        "operation": "AB+BC≥AC",
+        "discovery": null,
+        "understanding": "等号要求B在线段内"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.baltic2000p16.op3",
+      "solution_id": "ineq.v17.baltic2000p16.s1",
+      "name": "反解比例",
+      "role": "support",
+      "mathematical_content": "b=ac/(a+c)",
+      "prerequisites": [
+        "线性坐标"
+      ],
+      "four_dimensions": {
+        "knowledge": "线性坐标",
+        "operation": "b=ac/(a+c)",
+        "discovery": null,
+        "understanding": "正数保证线段参数在(0,1)"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "−ab与+ac对应60°及120°，连续选同角旋转构成路径",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 17942,
+      "source_id": "aops:20260823205341779049_5440",
+      "source": "2000 Baltic Way | International Contests | Baltic Way",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+      "question_sha256": "f29569d3201d5a5c906e00a92f1280f8a846d30296c1441ce74095e0b45a4555",
+      "question_snapshot": "证明：对于所有正实数 $a,b,c$，我们有\n\\[\\sqrt{a^2-ab+b^2}+\\sqrt{b^2-bc+c^2}\\ge\\sqrt{a^2+ac+c^2} \\]"
+    }
+  ],
+  "annotation_status": "v1.7 detailed"
+}

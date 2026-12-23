@@ -1,0 +1,104 @@
+{
+  "id": "ineq.v18.russian2006p3",
+  "title": "Russian Federal 2006 Grade 9 P3",
+  "statement": "六个实数满足Σxi=0、Σxi²=6，证明∏xi≤1/2。",
+  "equality": "两负四正或整体变号；两项绝对值√2，四项绝对值1/√2。",
+  "boundary": "不能对带负号的变量直接使用AM-GM。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "11.2"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      515,
+      516
+    ],
+    "source_label": "Russian Federal 2006 Grade 9 P3"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.russian2006p3.s1",
+      "method": "符号分组与两组均值",
+      "sections": [
+        "11.2"
+      ],
+      "proof": "若乘积≤0显然，否则负数个数为2或4（六项同号与零和矛盾）。整体变号后设2负4正。两组绝对值的和同为s。AM-GM给乘积≤(s/2)²(s/4)^4=s⁶/1024，柯西给6≥s²/2+s²/4，故s²≤8，乘积≤1/2。两组各自等值时取等，代入得所列构型。",
+      "mechanism": "符号分组与两组均值",
+      "strategy_group": "符号分组与两组均值",
+      "prerequisites": [
+        "乘积符号",
+        "零和",
+        "AM-GM",
+        "柯西"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        515,
+        516
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.russian2006p3.op1",
+        "ineq.v18.russian2006p3.op2"
+      ],
+      "method_links": [
+        {
+          "section": "11.2",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "六个实数满足Σxi=0、Σxi²=6，证明∏xi≤1/2",
+        "invariant": "2负4正，组和同为s",
+        "progress": "乘积≤s⁶/1024；s²≤8",
+        "closure": "两负四正或整体变号；两项绝对值√2，四项绝对值1/√2。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.russian2006p3.op1",
+      "solution_id": "ineq.v18.russian2006p3.s1",
+      "name": "按符号缩小情形",
+      "role": "breakthrough",
+      "mathematical_content": "2负4正，组和同为s",
+      "prerequisites": [
+        "乘积符号",
+        "零和"
+      ],
+      "four_dimensions": {
+        "knowledge": "乘积符号；零和",
+        "operation": "2负4正，组和同为s",
+        "discovery": "乘积非负迫使负项数为偶数",
+        "understanding": "整体变号保留所有约束"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.russian2006p3.op2",
+      "solution_id": "ineq.v18.russian2006p3.s1",
+      "name": "共享参数控制两组",
+      "role": "breakthrough",
+      "mathematical_content": "乘积≤s⁶/1024；s²≤8",
+      "prerequisites": [
+        "AM-GM",
+        "柯西"
+      ],
+      "four_dimensions": {
+        "knowledge": "AM-GM；柯西",
+        "operation": "乘积≤s⁶/1024；s²≤8",
+        "discovery": "两组和联系乘积与平方和",
+        "understanding": "两组内部等值且同和才取等"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "乘积非负迫使负项数为偶数",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

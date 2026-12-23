@@ -1,0 +1,108 @@
+{
+  "id": "ineq.v16.cmo2007p1",
+  "title": "CMO 2007 P1",
+  "statement": "复数a,b,c满足|a+b|=m,|a−b|=n,m²+n²>0。证明max(|a+bc|,|b+ca|)≥mn/√(m²+n²)。",
+  "equality": "不穷尽全部等号；锐性例a=1,b=i,c=0，m=n=√2，两边1。",
+  "boundary": "m或n为0时结论退化，不能除以mn。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "9.5",
+    "9.8"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      433
+    ],
+    "source_label": "CMO 2007 P1"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v16.cmo2007p1.s1",
+      "method": "设计权重使公共项出现",
+      "sections": [
+        "9.5",
+        "9.8"
+      ],
+      "proof": "设M为左侧。(|a|+|b|)M≥|a||a+bc|+|b||b+ac|=|a²+abc|+|b²+abc|≥|a²−b²|=mn。平行四边形恒等式给m²+n²=2(|a|²+|b|²)≥(|a|+|b|)²，分母正，得证。",
+      "mechanism": "权重消去公共复数项",
+      "strategy_group": "权重消去公共复数项",
+      "prerequisites": [
+        "复数模乘法",
+        "三角不等式",
+        "平方差",
+        "平行四边形恒等式"
+      ],
+      "teaching_comparison": "按实际任务选择先修与解释方式，不预设学生能力或评分。",
+      "source_pdf_pages": [
+        433
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v16.cmo2007p1.op1",
+        "ineq.v16.cmo2007p1.op2"
+      ],
+      "method_links": [
+        {
+          "section": "9.5",
+          "relationship": "research association"
+        },
+        {
+          "section": "9.8",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "复数且不同时a=b=0",
+        "invariant": "已知m,n",
+        "progress": "加权下界消c",
+        "closure": "总权正",
+        "termination": "一次配权"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v16.cmo2007p1.op1",
+      "solution_id": "ineq.v16.cmo2007p1.s1",
+      "name": "设计权重使公共项出现",
+      "role": "breakthrough",
+      "mathematical_content": "a²+abc与b²+abc",
+      "prerequisites": [
+        "复数模乘法",
+        "三角不等式"
+      ],
+      "four_dimensions": {
+        "knowledge": "复数模乘法；三角不等式",
+        "operation": "a²+abc与b²+abc",
+        "discovery": "乘|a|、|b|后两个内式都含abc，可相减消去",
+        "understanding": "权重非负，总权正"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.cmo2007p1.op2",
+      "solution_id": "ineq.v16.cmo2007p1.s1",
+      "name": "匹配已知和差模",
+      "role": "support",
+      "mathematical_content": "|a²−b²|=mn，|a|+|b|≤√(m²+n²)",
+      "prerequisites": [
+        "平方差",
+        "平行四边形恒等式"
+      ],
+      "four_dimensions": {
+        "knowledge": "平方差；平行四边形恒等式",
+        "operation": "|a²−b²|=mn，|a|+|b|≤√(m²+n²)",
+        "discovery": null,
+        "understanding": "共轭平方保持实非负"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "乘|a|、|b|后两个内式都含abc，可相减消去",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.6 detailed"
+}

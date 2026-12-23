@@ -1,0 +1,125 @@
+{
+  "id": "ineq.v18.iran2010p9",
+  "title": "Iran TST 2010 P9",
+  "statement": "非负凹数列a0,…,a1389（2ai≥a_{i−1}+a_{i+1}），求最大c使Σ i ai²≥cΣai²。",
+  "equality": "c=963966/2779；线性a_i=d(1389−i)取等，零列亦取等。",
+  "boundary": "比较线必须在系数变号处锚定；凹性不等同于递减。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "12.7"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      611,
+      612
+    ],
+    "source_label": "Iran TST 2010 P9"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.iran2010p9.s1",
+      "method": "符号加权与端点弦",
+      "sections": [
+        "12.7"
+      ],
+      "proof": "记N=1389，c0=N(N−1)/(4N+2)。取a_i=N−i，利用Σj²及Σj³得加权比c0，故c≤c0。设t=floor(c0)=346，b_i=(N−i)a_t/(N−t)。由凹性及a_N≥0，对i<j<N有a_j≥(N−j)a_i/(N−i)，即a_i/(N−i)非减。因此i≤t时a_i≤b_i，j>t时a_j≥b_j（j=N也成立）。因i−c0在t处分界且a_i,b_i≥0，逐项有(i−c0)a_i²≥(i−c0)b_i²。后者总和0，得证。",
+      "mechanism": "符号加权与端点弦",
+      "strategy_group": "符号加权与端点弦",
+      "prerequisites": [
+        "幂和",
+        "试探构型",
+        "凹性",
+        "割线",
+        "非负平方",
+        "求和"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        611,
+        612
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.iran2010p9.op1",
+        "ineq.v18.iran2010p9.op2",
+        "ineq.v18.iran2010p9.op3"
+      ],
+      "method_links": [
+        {
+          "section": "12.7",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "非负凹数列a0,…,a1389（2ai≥a_{i−1}+a_{i+1}），求最大c使Σ i ai²≥cΣai²",
+        "invariant": "线性下降列的加权比",
+        "progress": "Σ(i−c0)a_i²≥Σ(i−c0)b_i²=0",
+        "closure": "c=963966/2779；线性a_i=d(1389−i)取等，零列亦取等。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.iran2010p9.op1",
+      "solution_id": "ineq.v18.iran2010p9.s1",
+      "name": "先求候选锐常数",
+      "role": "breakthrough",
+      "mathematical_content": "线性下降列的加权比",
+      "prerequisites": [
+        "幂和",
+        "试探构型"
+      ],
+      "four_dimensions": {
+        "knowledge": "幂和；试探构型",
+        "operation": "线性下降列的加权比",
+        "discovery": "凹列边界可能为弦",
+        "understanding": "零列无需除以平方和"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.iran2010p9.op2",
+      "solution_id": "ineq.v18.iran2010p9.s1",
+      "name": "构造比较线",
+      "role": "breakthrough",
+      "mathematical_content": "b_i=(N−i)a_t/(N−t)",
+      "prerequisites": [
+        "凹性",
+        "割线"
+      ],
+      "four_dimensions": {
+        "knowledge": "凹性；割线",
+        "operation": "b_i=(N−i)a_t/(N−t)",
+        "discovery": "在系数变号处对齐",
+        "understanding": "比较方向随系数符号翻转"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.iran2010p9.op3",
+      "solution_id": "ineq.v18.iran2010p9.s1",
+      "name": "带符号汇总",
+      "role": "support",
+      "mathematical_content": "Σ(i−c0)a_i²≥Σ(i−c0)b_i²=0",
+      "prerequisites": [
+        "非负平方",
+        "求和"
+      ],
+      "four_dimensions": {
+        "knowledge": "非负平方；求和",
+        "operation": "Σ(i−c0)a_i²≥Σ(i−c0)b_i²=0",
+        "discovery": null,
+        "understanding": "不需要整体逐项大于参考列"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "凹列边界可能为弦",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

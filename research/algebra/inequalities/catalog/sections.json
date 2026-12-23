@@ -113,7 +113,10 @@
    }
   ],
   "reference_count": 12,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "1.2",
@@ -196,7 +199,10 @@
    }
   ],
   "reference_count": 8,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "1.3",
@@ -327,7 +333,10 @@
    }
   ],
   "reference_count": 16,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "1.4",
@@ -452,7 +461,10 @@
    }
   ],
   "reference_count": 15,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "1.5",
@@ -514,7 +526,10 @@
    }
   ],
   "reference_count": 5,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "1.6",
@@ -587,7 +602,10 @@
    }
   ],
   "reference_count": 6,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "1.7",
@@ -643,7 +661,10 @@
    }
   ],
   "reference_count": 4,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "1.8",
@@ -693,7 +714,10 @@
    }
   ],
   "reference_count": 3,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "2.1",
@@ -795,7 +819,10 @@
    }
   ],
   "reference_count": 10,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "2.2",
@@ -887,7 +914,10 @@
    }
   ],
   "reference_count": 10,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "2.3",
@@ -979,7 +1009,10 @@
    }
   ],
   "reference_count": 9,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "2.4",
@@ -1032,7 +1065,10 @@
    }
   ],
   "reference_count": 3,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "2.5",
@@ -1103,7 +1139,10 @@
    }
   ],
   "reference_count": 6,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "2.6",
@@ -1187,7 +1226,10 @@
    }
   ],
   "reference_count": 8,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "2.7",
@@ -1255,7 +1297,10 @@
    }
   ],
   "reference_count": 6,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "2.8",
@@ -1341,7 +1386,10 @@
    }
   ],
   "reference_count": 9,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "3.1",
@@ -1412,7 +1460,10 @@
    }
   ],
   "reference_count": 6,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "3.2",
@@ -1510,7 +1561,10 @@
    }
   ],
   "reference_count": 10,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "3.3",
@@ -1617,7 +1671,10 @@
   "flagged_problem_refs": [
    "Romania TST 2010 P10 (待议)",
    "中等数学高629 (待议)"
-  ]
+  ],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "3.4",
@@ -1703,7 +1760,10 @@
    }
   ],
   "reference_count": 8,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "3.5",
@@ -1839,7 +1899,10 @@
   "reference_count": 17,
   "flagged_problem_refs": [
    "IMO 1984 P5 (待议)"
-  ]
+  ],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "3.6",
@@ -1889,7 +1952,10 @@
    }
   ],
   "reference_count": 3,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "3.7",
@@ -1963,7 +2029,10 @@
    }
   ],
   "reference_count": 7,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "3.8",
@@ -2037,7 +2106,10 @@
    }
   ],
   "reference_count": 7,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "3.9",
@@ -2114,7 +2186,10 @@
    }
   ],
   "reference_count": 7,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "3.10",
@@ -2176,7 +2251,10 @@
    }
   ],
   "reference_count": 5,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "3.11",
@@ -2246,7 +2324,10 @@
    }
   ],
   "reference_count": 6,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "3.12",
@@ -2350,7 +2431,10 @@
    }
   ],
   "reference_count": 12,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "4.1",
@@ -2433,7 +2517,10 @@
    }
   ],
   "reference_count": 7,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "4.2",
@@ -2519,7 +2606,10 @@
    }
   ],
   "reference_count": 8,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "4.3",
@@ -2642,7 +2732,10 @@
    }
   ],
   "reference_count": 15,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "4.4",
@@ -2734,7 +2827,10 @@
   ],
   "reference_count": 8,
   "flagged_problem_refs": [],
-  "summary_v06": "根据变量范围与预期取等点构造带重根的局部多项式，使差值分解为符号确定的因子，再"
+  "summary_v06": "根据变量范围与预期取等点构造带重根的局部多项式，使差值分解为符号确定的因子，再",
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "4.5",
@@ -2821,7 +2917,10 @@
    }
   ],
   "reference_count": 8,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "4.6",
@@ -2902,7 +3001,10 @@
   ],
   "reference_count": 8,
   "flagged_problem_refs": [],
-  "summary_v06": "选取位于同一标杆一侧的两个数，使其偏差乘积非负，据此建立局部不等式，再借助题"
+  "summary_v06": "选取位于同一标杆一侧的两个数，使其偏差乘积非负，据此建立局部不等式，再借助题",
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "4.7",
@@ -2981,7 +3083,10 @@
    }
   ],
   "reference_count": 8,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "4.8",
@@ -3037,7 +3142,10 @@
    }
   ],
   "reference_count": 4,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "4.9",
@@ -3111,7 +3219,10 @@
    }
   ],
   "reference_count": 7,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "4.10",
@@ -3172,7 +3283,10 @@
    }
   ],
   "reference_count": 5,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "4.11",
@@ -3252,7 +3366,10 @@
    }
   ],
   "reference_count": 8,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "5.1",
@@ -3374,7 +3491,10 @@
    }
   ],
   "reference_count": 15,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "5.2",
@@ -3494,7 +3614,10 @@
   "reference_count": 14,
   "flagged_problem_refs": [
    "Putnam 1953 A1 (待议)"
-  ]
+  ],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "5.3",
@@ -3549,7 +3672,10 @@
    }
   ],
   "reference_count": 4,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "5.4",
@@ -3612,7 +3738,10 @@
   "reference_count": 5,
   "flagged_problem_refs": [
    "USAMO 2004 P6 (待议)"
-  ]
+  ],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "5.5",
@@ -3682,7 +3811,10 @@
   "flagged_problem_refs": [
    "Canada National 2017 P1 (待议)",
    "中等数学高3 (待议)"
-  ]
+  ],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "5.6",
@@ -3749,7 +3881,10 @@
    }
   ],
   "reference_count": 6,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "5.7",
@@ -3823,7 +3958,10 @@
    }
   ],
   "reference_count": 7,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "5.8",
@@ -3896,7 +4034,10 @@
    }
   ],
   "reference_count": 7,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "5.9",
@@ -3992,7 +4133,10 @@
   "reference_count": 10,
   "flagged_problem_refs": [
    "中等数学高630 (待议)"
-  ]
+  ],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "5.10",
@@ -4066,7 +4210,10 @@
    }
   ],
   "reference_count": 7,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "6.1",
@@ -4155,7 +4302,10 @@
   "reference_count": 9,
   "flagged_problem_refs": [
    "CWMI 2026 P1 (待议)"
-  ]
+  ],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "6.2",
@@ -4219,7 +4369,10 @@
    }
   ],
   "reference_count": 5,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "6.3",
@@ -4290,7 +4443,10 @@
   "flagged_problem_refs": [
    "CTST 2013 P4 (待议)",
    "CTST 2014 P4 (待议)"
-  ]
+  ],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "6.4",
@@ -4362,7 +4518,10 @@
   ],
   "reference_count": 6,
   "flagged_problem_refs": [],
-  "summary_v06": "再把归纳所得结论还原到原数组。"
+  "summary_v06": "再把归纳所得结论还原到原数组。",
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "6.5",
@@ -4425,7 +4584,10 @@
    }
   ],
   "reference_count": 5,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "7.1",
@@ -4493,7 +4655,10 @@
    }
   ],
   "reference_count": 6,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "7.2",
@@ -4554,7 +4719,10 @@
    }
   ],
   "reference_count": 5,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "7.3",
@@ -4625,7 +4793,10 @@
   "reference_count": 6,
   "flagged_problem_refs": [
    "CTST 1994 P12 (待议)"
-  ]
+  ],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "7.4",
@@ -4705,7 +4876,10 @@
    }
   ],
   "reference_count": 8,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "7.5",
@@ -4784,7 +4958,10 @@
    }
   ],
   "reference_count": 8,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "7.6",
@@ -4890,7 +5067,10 @@
    }
   ],
   "reference_count": 12,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "7.7",
@@ -4999,7 +5179,10 @@
    }
   ],
   "reference_count": 13,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "7.8",
@@ -5093,7 +5276,10 @@
    }
   ],
   "reference_count": 10,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "8.1",
@@ -5170,7 +5356,9 @@
   "flagged_problem_refs": [],
   "supplement_ids": [
    "ineq.v15.supp.imo2008p2"
-  ]
+  ],
+  "tool_ids": [],
+  "supplementary_case_ids": []
  },
  {
   "id": "8.2",
@@ -5225,7 +5413,10 @@
    }
   ],
   "reference_count": 4,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "8.3",
@@ -5300,7 +5491,10 @@
   "reference_count": 7,
   "flagged_problem_refs": [
    "Nordic 1987 P4 (待议)"
-  ]
+  ],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "8.4",
@@ -5358,7 +5552,10 @@
   "flagged_problem_refs": [
    "CSEMO 2023 Grade 11 P1 (待议)",
    "Russian Federal 1996 Grade 9 P7 (待议)"
-  ]
+  ],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "8.5",
@@ -5440,7 +5637,9 @@
   "flagged_problem_refs": [],
   "supplement_ids": [
    "ineq.v15.supp.cgmo2005"
-  ]
+  ],
+  "tool_ids": [],
+  "supplementary_case_ids": []
  },
  {
   "id": "8.6",
@@ -5515,7 +5714,10 @@
   "reference_count": 7,
   "flagged_problem_refs": [
    "Korea Final Round 2019 P5 (待议)"
-  ]
+  ],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "8.7",
@@ -5605,7 +5807,9 @@
   "flagged_problem_refs": [],
   "supplement_ids": [
    "ineq.v15.supp.ctst2005p6"
-  ]
+  ],
+  "tool_ids": [],
+  "supplementary_case_ids": []
  },
  {
   "id": "8.8",
@@ -5684,7 +5888,10 @@
    }
   ],
   "reference_count": 8,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "8.9",
@@ -5763,7 +5970,10 @@
    }
   ],
   "reference_count": 8,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "8.10",
@@ -5837,7 +6047,10 @@
    }
   ],
   "reference_count": 7,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "9.1",
@@ -5860,8 +6073,11 @@
    "earlier_edition_pdf_page": 89,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v16.baltic1995p8",
+   "ineq.v16.japan2008p9"
+  ],
   "references": [
    {
     "label": "Russian Federal 2004 Grade 9 P6",
@@ -5919,7 +6135,10 @@
    }
   ],
   "reference_count": 9,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "9.2",
@@ -5942,8 +6161,12 @@
    "earlier_edition_pdf_page": 90,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v16.cwmi2016p1",
+   "ineq.v16.romania2010",
+   "ineq.v16.imosl2014a3"
+  ],
   "references": [
    {
     "label": "IMOSL 2014 A3",
@@ -5991,7 +6214,12 @@
    }
   ],
   "reference_count": 7,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "supplement_ids": [
+   "ineq.v16.supp.zhautykov2019"
+  ],
+  "tool_ids": [],
+  "supplementary_case_ids": []
  },
  {
   "id": "9.3",
@@ -6014,8 +6242,11 @@
    "earlier_edition_pdf_page": 90,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v16.romania2015",
+   "ineq.v16.romania2013"
+  ],
   "references": [
    {
     "label": "CGMO 2008 P4",
@@ -6050,7 +6281,10 @@
   ],
   "reference_count": 5,
   "flagged_problem_refs": [],
-  "summary_v06": "将待估复数或向量表示为另一组量的线性组合，选择相互补足的系数应用三角不等式，再"
+  "summary_v06": "将待估复数或向量表示为另一组量的线性组合，选择相互补足的系数应用三角不等式，再",
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "9.4",
@@ -6073,8 +6307,11 @@
    "earlier_edition_pdf_page": 92,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v16.putnam1950",
+   "ineq.v16.putnam1961"
+  ],
   "references": [
    {
     "label": "CMO 1995 P3",
@@ -6132,7 +6369,10 @@
    }
   ],
   "reference_count": 9,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "9.5",
@@ -6155,8 +6395,12 @@
    "earlier_edition_pdf_page": 93,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v16.polish2016",
+   "ineq.v16.romania2013tst",
+   "ineq.v16.cmo2007p1"
+  ],
   "references": [
    {
     "label": "CMO 2007 P1",
@@ -6196,7 +6440,12 @@
    }
   ],
   "reference_count": 6,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "supplement_ids": [
+   "ineq.v16.supp.korea2016"
+  ],
+  "tool_ids": [],
+  "supplementary_case_ids": []
  },
  {
   "id": "9.6",
@@ -6219,8 +6468,11 @@
    "earlier_edition_pdf_page": 94,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v16.moscow1988",
+   "ineq.v16.korea2024"
+  ],
   "references": [
    {
     "label": "Moscow MO 1988 Grade 10 P1",
@@ -6263,7 +6515,10 @@
   "flagged_problem_refs": [
    "Iran TST 2006 P4 (待议)",
    "Romania TST 2006 P8 (待议)"
-  ]
+  ],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "9.7",
@@ -6286,8 +6541,11 @@
    "earlier_edition_pdf_page": 94,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v16.polish1999",
+   "ineq.v16.csemo2010"
+  ],
   "references": [
    {
     "label": "CTST 2009 P3",
@@ -6339,7 +6597,10 @@
    }
   ],
   "reference_count": 8,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "9.8",
@@ -6362,8 +6623,13 @@
    "earlier_edition_pdf_page": 95,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v16.cmo2007p1",
+   "ineq.v16.cgmo2018p5",
+   "ineq.v16.putnam1948",
+   "ineq.v16.ctst2019p13"
+  ],
   "references": [
    {
     "label": "CMO 2007 P1",
@@ -6439,7 +6705,10 @@
    }
   ],
   "reference_count": 12,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "9.9",
@@ -6462,8 +6731,12 @@
    "earlier_edition_pdf_page": 96,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v16.romania2012complex",
+   "ineq.v16.romania2022complex",
+   "ineq.v16.ctst2014p17"
+  ],
   "references": [
    {
     "label": "CMO 2014 P1",
@@ -6533,7 +6806,10 @@
    }
   ],
   "reference_count": 11,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "9.10",
@@ -6556,8 +6832,11 @@
    "earlier_edition_pdf_page": 98,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v16.imo1973p1",
+   "ineq.v16.cmo1986p3"
+  ],
   "references": [
    {
     "label": "IMO 1973 P1",
@@ -6609,7 +6888,12 @@
    }
   ],
   "reference_count": 8,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "supplement_ids": [
+   "ineq.v16.supp.cmo1986"
+  ],
+  "tool_ids": [],
+  "supplementary_case_ids": []
  },
  {
   "id": "9.11",
@@ -6632,8 +6916,12 @@
    "earlier_edition_pdf_page": 99,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v16.ctst2019p13",
+   "ineq.v16.ctst2014p17",
+   "ineq.v16.ctst2020p1"
+  ],
   "references": [
    {
     "label": "CTST 2014 P17",
@@ -6679,7 +6967,10 @@
    }
   ],
   "reference_count": 7,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "9.12",
@@ -6702,8 +6993,13 @@
    "earlier_edition_pdf_page": 100,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v16.putnam1948",
+   "ineq.v16.ctst2003p16",
+   "ineq.v16.putnam2013b2",
+   "ineq.v16.cmo2010p3"
+  ],
   "references": [
    {
     "label": "CMO 2010 P3",
@@ -6749,7 +7045,10 @@
    }
   ],
   "reference_count": 7,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "10.1",
@@ -6772,8 +7071,12 @@
    "earlier_edition_pdf_page": 102,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v17.putnam1984",
+   "ineq.v17.baltic2000p16",
+   "ineq.v17.romania1989"
+  ],
   "references": [
    {
     "label": "Putnam 1984 B2",
@@ -6801,7 +7104,10 @@
    }
   ],
   "reference_count": 4,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "supplement_ids": [],
+  "tool_ids": [],
+  "supplementary_case_ids": []
  },
  {
   "id": "10.2",
@@ -6824,8 +7130,12 @@
    "earlier_edition_pdf_page": 102,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v17.russian1995p5",
+   "ineq.v17.romania2007p23",
+   "ineq.v17.polish1981"
+  ],
   "references": [
    {
     "label": "IMOSL 1997 Q19",
@@ -6871,7 +7181,12 @@
    }
   ],
   "reference_count": 7,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "supplement_ids": [
+   "ineq.v17.supp.imosl1997q19"
+  ],
+  "tool_ids": [],
+  "supplementary_case_ids": []
  },
  {
   "id": "10.3",
@@ -6894,8 +7209,11 @@
    "earlier_edition_pdf_page": 103,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v17.me2019p1",
+   "ineq.v17.korea1998p4"
+  ],
   "references": [
    {
     "label": "IMOSL 1974 Q8 (待议)",
@@ -6929,7 +7247,10 @@
    }
   ],
   "reference_count": 5,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "supplement_ids": [],
+  "tool_ids": [],
+  "supplementary_case_ids": []
  },
  {
   "id": "10.4",
@@ -6952,8 +7273,12 @@
    "earlier_edition_pdf_page": 104,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v17.iran2005p5",
+   "ineq.v17.iran2006a5",
+   "ineq.v17.turkey2006p3"
+  ],
   "references": [
    {
     "label": "CWMI 2008 P6",
@@ -6993,7 +7318,10 @@
    }
   ],
   "reference_count": 6,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "supplement_ids": [],
+  "tool_ids": [],
+  "supplementary_case_ids": []
  },
  {
   "id": "10.5",
@@ -7016,8 +7344,13 @@
    "earlier_edition_pdf_page": 106,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v17.turkey2006p3",
+   "ineq.v17.cgmo2005p2",
+   "ineq.v17.csemo2014p5",
+   "ineq.v17.gaolian2005p2"
+  ],
   "references": [
    {
     "label": "高联2005 P2",
@@ -7081,7 +7414,10 @@
    "Iran TST 2008 P5 (待议)",
    "Iran TST 2015 P12 (待议)",
    "Korea Final Round 2009 P1 (待议)"
-  ]
+  ],
+  "supplement_ids": [],
+  "tool_ids": [],
+  "supplementary_case_ids": []
  },
  {
   "id": "10.6",
@@ -7104,8 +7440,12 @@
    "earlier_edition_pdf_page": 107,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v17.korea1998p4",
+   "ineq.v17.turkey2013p6",
+   "ineq.v17.imosl1995a4"
+  ],
   "references": [
    {
     "label": "IMOSL 1995 A4",
@@ -7133,7 +7473,10 @@
    }
   ],
   "reference_count": 4,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "supplement_ids": [],
+  "tool_ids": [],
+  "supplementary_case_ids": []
  },
  {
   "id": "10.7",
@@ -7156,8 +7499,11 @@
    "earlier_edition_pdf_page": 109,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v17.balkan1996p1",
+   "ineq.v17.mrj53"
+  ],
   "references": [
    {
     "label": "Balkan MO 1996 P1",
@@ -7233,7 +7579,12 @@
    "Mathematical Reflections S662 (待补题面)",
    "Mathematical Reflections O495 (待补题面)",
    "中等数学高448 (待补题面)"
-  ]
+  ],
+  "supplement_ids": [],
+  "tool_ids": [
+   "ineq.v17.tool.radius_discriminant"
+  ],
+  "supplementary_case_ids": []
  },
  {
   "id": "10.8",
@@ -7256,8 +7607,11 @@
    "earlier_edition_pdf_page": 111,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v17.mrs372",
+   "ineq.v17.mro392"
+  ],
   "references": [
    {
     "label": "Mathematical Reflections S372",
@@ -7306,7 +7660,12 @@
   "flagged_problem_refs": [
    "Mathematical Reflections O190 (待议)",
    "Mathematical Reflections O495 (待补题面)"
-  ]
+  ],
+  "supplement_ids": [],
+  "tool_ids": [
+   "ineq.v17.tool.hf"
+  ],
+  "supplementary_case_ids": []
  },
  {
   "id": "10.9",
@@ -7329,8 +7688,11 @@
    "earlier_edition_pdf_page": 112,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v17.csemo2014p5",
+   "ineq.v17.mrs394"
+  ],
   "references": [
    {
     "label": "CSEMO 2014 Grade 10 P5",
@@ -7364,7 +7726,12 @@
    }
   ],
   "reference_count": 5,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "supplement_ids": [],
+  "tool_ids": [
+   "ineq.v17.tool.oppenheim"
+  ],
+  "supplementary_case_ids": []
  },
  {
   "id": "10.10",
@@ -7387,8 +7754,10 @@
    "earlier_edition_pdf_page": 113,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v17.mro547"
+  ],
   "references": [
    {
     "label": "Mathematical Reflections S564 (待补题面)",
@@ -7413,7 +7782,12 @@
   "flagged_problem_refs": [
    "Mathematical Reflections S564 (待补题面)",
    "Mathematical Reflections S704 (待补题面)"
-  ]
+  ],
+  "supplement_ids": [],
+  "tool_ids": [
+   "ineq.v17.tool.radius_discriminant"
+  ],
+  "supplementary_case_ids": []
  },
  {
   "id": "11.1",
@@ -7436,8 +7810,12 @@
    "earlier_edition_pdf_page": 115,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v18.japan2021p1",
+   "ineq.v18.german1983p3",
+   "ineq.v18.putnam1996b3"
+  ],
   "references": [
    {
     "label": "IMOSL 2021 A3",
@@ -7501,7 +7879,10 @@
    }
   ],
   "reference_count": 10,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "11.2",
@@ -7524,8 +7905,10 @@
    "earlier_edition_pdf_page": 116,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v18.russian2006p3"
+  ],
   "references": [
    {
     "label": "CMO 2018 P1",
@@ -7547,7 +7930,14 @@
    }
   ],
   "reference_count": 3,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [
+   "ineq.v15.sp2010"
+  ],
+  "supplement_ids": [
+   "ineq.v18.supp.01"
+  ]
  },
  {
   "id": "11.3",
@@ -7570,8 +7960,11 @@
    "earlier_edition_pdf_page": 117,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v18.polish2017p3",
+   "ineq.v18.iran2011p4"
+  ],
   "references": [
    {
     "label": "IMOSL 2019 A2",
@@ -7635,7 +8028,10 @@
    }
   ],
   "reference_count": 10,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "11.4",
@@ -7658,8 +8054,11 @@
    "earlier_edition_pdf_page": 118,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v18.baltic2001p14",
+   "ineq.v18.csemo2014p4"
+  ],
   "references": [
    {
     "label": "CTST 2006 P20",
@@ -7711,7 +8110,12 @@
    }
   ],
   "reference_count": 8,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [
+   "ineq.v18.tool.discrete_crossing"
+  ],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "11.5",
@@ -7734,8 +8138,11 @@
    "earlier_edition_pdf_page": 119,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v18.imosl2023a1",
+   "ineq.v18.romania2021p10"
+  ],
   "references": [
    {
     "label": "IMOSL 2023 A1",
@@ -7775,7 +8182,12 @@
    }
   ],
   "reference_count": 6,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [
+   "ineq.v18.tool.rounding_mass"
+  ],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "11.6",
@@ -7798,8 +8210,11 @@
    "earlier_edition_pdf_page": 120,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v18.polish1981p6",
+   "ineq.v18.imosl2015a1"
+  ],
   "references": [
    {
     "label": "IMOSL 2015 A1",
@@ -7845,7 +8260,10 @@
    }
   ],
   "reference_count": 7,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "11.7",
@@ -7868,8 +8286,12 @@
    "earlier_edition_pdf_page": 122,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v18.csemo2014p4",
+   "ineq.v18.romania2012p15",
+   "ineq.v18.polish2017p6"
+  ],
   "references": [
    {
     "label": "IMOSL 2022 A4",
@@ -7903,7 +8325,10 @@
    }
   ],
   "reference_count": 5,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "11.8",
@@ -7926,8 +8351,12 @@
    "earlier_edition_pdf_page": 123,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v18.putnam1996b3",
+   "ineq.v18.egmo2016p1",
+   "ineq.v18.russian2009p8"
+  ],
   "references": [
    {
     "label": "IMO 1972 P4",
@@ -8015,7 +8444,18 @@
    }
   ],
   "reference_count": 14,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [
+   "ineq.v12.cmo2011p1",
+   "ineq.v12.romania2000",
+   "ineq.v16.korea2024"
+  ],
+  "supplement_ids": [
+   "ineq.v18.supp.04",
+   "ineq.v18.supp.07",
+   "ineq.v18.supp.08"
+  ]
  },
  {
   "id": "11.9",
@@ -8038,8 +8478,11 @@
    "earlier_edition_pdf_page": 124,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v18.vietnam1980p6",
+   "ineq.v18.korea2013p3"
+  ],
   "references": [
    {
     "label": "高联2020 P2",
@@ -8097,7 +8540,12 @@
    }
   ],
   "reference_count": 9,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [
+   "ineq.v18.tool.graph_simplex"
+  ],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "11.10",
@@ -8120,8 +8568,11 @@
    "earlier_edition_pdf_page": 125,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v18.imosl2019a4",
+   "ineq.v18.cmo2023p4"
+  ],
   "references": [
    {
     "label": "IMOSL 2019 A4",
@@ -8137,7 +8588,10 @@
    }
   ],
   "reference_count": 2,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "11.11",
@@ -8160,8 +8614,11 @@
    "earlier_edition_pdf_page": 127,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v18.russian1968p10",
+   "ineq.v18.polish2017p6"
+  ],
   "references": [
    {
     "label": "IMOSL 2003 A6",
@@ -8221,6 +8678,13 @@
   "reference_count": 9,
   "flagged_problem_refs": [
    "CTST 2024 P18 (待议)"
+  ],
+  "tool_ids": [],
+  "supplementary_case_ids": [
+   "ineq.v16.korea2024"
+  ],
+  "supplement_ids": [
+   "ineq.v18.supp.05"
   ]
  },
  {
@@ -8244,8 +8708,11 @@
    "earlier_edition_pdf_page": 128,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v18.german1990p3",
+   "ineq.v18.ctst2023p11"
+  ],
   "references": [
    {
     "label": "IMOSL 2017 A5",
@@ -8285,7 +8752,10 @@
    }
   ],
   "reference_count": 6,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "12.1",
@@ -8308,8 +8778,11 @@
    "earlier_edition_pdf_page": 130,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v18.putnam1977b5",
+   "ineq.v18.usamo2009p4"
+  ],
   "references": [
    {
     "label": "IMO 2004 P4",
@@ -8343,7 +8816,14 @@
    }
   ],
   "reference_count": 5,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [
+   "ineq.v15.cmo1988p4"
+  ],
+  "supplement_ids": [
+   "ineq.v18.supp.02"
+  ]
  },
  {
   "id": "12.2",
@@ -8366,8 +8846,11 @@
    "earlier_edition_pdf_page": 131,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v18.imosl1984q5",
+   "ineq.v18.canada2000p5"
+  ],
   "references": [
    {
     "label": "IMOSL 1984 Q5",
@@ -8413,7 +8896,10 @@
    }
   ],
   "reference_count": 7,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "12.3",
@@ -8436,8 +8922,11 @@
    "earlier_edition_pdf_page": 132,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v18.gaolian2025p2",
+   "ineq.v18.iran2002p6"
+  ],
   "references": [
    {
     "label": "高联2025 P2",
@@ -8480,7 +8969,12 @@
   "flagged_problem_refs": [
    "Iran 3rd Round 2007 A3 (待议)",
    "Balkan MO 2008 P2 (待议)"
-  ]
+  ],
+  "tool_ids": [
+   "ineq.v18.tool.monotone_chord"
+  ],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "12.4",
@@ -8503,8 +8997,11 @@
    "earlier_edition_pdf_page": 133,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v18.moscow1990p1",
+   "ineq.v18.tot2019a4"
+  ],
   "references": [
    {
     "label": "CTST 2016 P13",
@@ -8544,7 +9041,10 @@
    }
   ],
   "reference_count": 6,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "12.5",
@@ -8567,8 +9067,11 @@
    "earlier_edition_pdf_page": 134,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v18.imosl2021a5",
+   "ineq.v18.imosl2001a3"
+  ],
   "references": [
    {
     "label": "IMOSL 2001 A3",
@@ -8626,7 +9129,10 @@
    }
   ],
   "reference_count": 9,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "12.6",
@@ -8649,8 +9155,12 @@
    "earlier_edition_pdf_page": 136,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v18.cgmo2014p2",
+   "ineq.v18.imosl2021a2",
+   "ineq.v18.iran2020p2"
+  ],
   "references": [
    {
     "label": "IMOSL 2021 A2",
@@ -8710,6 +9220,16 @@
   "reference_count": 9,
   "flagged_problem_refs": [
    "IMO 2023 P2 (题号待核)"
+  ],
+  "tool_ids": [
+   "ineq.v18.tool.floor_divisibility",
+   "ineq.v18.tool.rounding_mass"
+  ],
+  "supplementary_case_ids": [
+   "ineq.v14.ctst2017p2"
+  ],
+  "supplement_ids": [
+   "ineq.v18.supp.03"
   ]
  },
  {
@@ -8733,8 +9253,12 @@
    "earlier_edition_pdf_page": 137,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v18.middle2008p1",
+   "ineq.v18.imosl1988q24",
+   "ineq.v18.iran2010p9"
+  ],
   "references": [
    {
     "label": "IMOSL 1988 Q24",
@@ -8822,6 +9346,15 @@
    "CTST 2015 P16 (待议)",
    "APMO 1999 P2 (待议)",
    "Polish Final Round 1967 P1 (题号待核)"
+  ],
+  "tool_ids": [
+   "ineq.v18.tool.monotone_chord"
+  ],
+  "supplementary_case_ids": [
+   "ineq.v14.romania2016"
+  ],
+  "supplement_ids": [
+   "ineq.v18.supp.06"
   ]
  },
  {
@@ -8845,8 +9378,11 @@
    "earlier_edition_pdf_page": 138,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v18.imc2010p5",
+   "ineq.v18.russian1999p3"
+  ],
   "references": [
    {
     "label": "CTST 2019 P23",
@@ -8876,7 +9412,10 @@
   "reference_count": 4,
   "flagged_problem_refs": [
    "Mathematical Reflections U6 (待议)"
-  ]
+  ],
+  "tool_ids": [],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  },
  {
   "id": "12.9",
@@ -8899,8 +9438,12 @@
    "earlier_edition_pdf_page": 140,
    "earlier_edition_match": "same_section_id_and_title"
   },
-  "status": "source_catalog_only",
-  "research_case_ids": [],
+  "status": "representative_case_researched",
+  "research_case_ids": [
+   "ineq.v18.putnam1959a4",
+   "ineq.v18.rmm2010p2",
+   "ineq.v18.balkan2016p1"
+  ],
   "references": [
    {
     "label": "CMO 1994 P4",
@@ -8964,6 +9507,11 @@
    }
   ],
   "reference_count": 10,
-  "flagged_problem_refs": []
+  "flagged_problem_refs": [],
+  "tool_ids": [
+   "ineq.v18.tool.finite_elimination"
+  ],
+  "supplementary_case_ids": [],
+  "supplement_ids": []
  }
 ]

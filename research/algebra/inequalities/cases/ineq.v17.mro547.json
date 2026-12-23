@@ -1,0 +1,125 @@
+{
+  "id": "ineq.v17.mro547",
+  "title": "Mathematical Reflections O547",
+  "statement": "三角形边长a,b,c，外接圆半径R、内切圆半径r。证明Σ(a/(b+c))²+17r/(18R)≥11/9。",
+  "equality": "仅等边三角形。",
+  "boundary": "Blundon与Gerretsen有不同精度；不能用较弱界替代而不复核常数。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "10.10"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      505,
+      506
+    ],
+    "source_label": "Mathematical Reflections O547"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v17.mro547.s1",
+      "method": "提取半周长及半径参数",
+      "sections": [
+        "10.10"
+      ],
+      "proof": "令s半周长，u=r/R∈(0,1/2]，t=√(1−2u)∈[0,1)，w=Rr/(s²+r²+2Rr)。利用ab+bc+ca=s²+r²+4Rr及abc=4Rrs通分，得Σ a/(b+c)=2−2(2u+3)w，Σ ab/[(a+c)(b+c)]=1−4w。因此目标差Φ_u(w)=(14+17u)/18−16(u+1)w+4(2u+3)²w²。由Blundon下界s²/R²≥2+10u−u²−2(1−2u)^(3/2)=(1−t)(t+3)³/4（独立工具档案由判别式证明），可得0<w≤W=(1+t)/[4(t+2)²]≤1/16。Φ′_u(v)=−16(u+1)+8(2u+3)²v≤−8<0对v∈[0,1/16]成立。故Φ_u(w)≥Φ_u(W)=t²(1−t)(4t+11)/[18(t+2)²]≥0。等边取等；非等边时0<t<1严格。",
+      "mechanism": "半径可行区间与边界单调",
+      "strategy_group": "半径可行区间与边界单调",
+      "prerequisites": [
+        "基本对称式",
+        "齐次性",
+        "Blundon",
+        "单调性",
+        "二次函数",
+        "因式分解"
+      ],
+      "teaching_comparison": "数学研究记录；根据实际任务选择先修与解释路径，不预设评分。",
+      "source_pdf_pages": [
+        505,
+        506
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v17.mro547.op1",
+        "ineq.v17.mro547.op2",
+        "ineq.v17.mro547.op3"
+      ],
+      "method_links": [
+        {
+          "section": "10.10",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "非退化三角形",
+        "invariant": "u固定，s²受可行域约束",
+        "progress": "以w上界给目标下界",
+        "closure": "等边原域可达",
+        "termination": "一次单调边界估计"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v17.mro547.op1",
+      "solution_id": "ineq.v17.mro547.s1",
+      "name": "提取半周长及半径参数",
+      "role": "breakthrough",
+      "mathematical_content": "u=r/R,w=Rr/(s²+r²+2Rr)",
+      "prerequisites": [
+        "基本对称式",
+        "齐次性"
+      ],
+      "four_dimensions": {
+        "knowledge": "基本对称式；齐次性",
+        "operation": "u=r/R,w=Rr/(s²+r²+2Rr)",
+        "discovery": "循环分式的分母乘积可用s,R,r表示，选w统一两和",
+        "understanding": "原域s,r,R不是独立自由参数"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.mro547.op2",
+      "solution_id": "ineq.v17.mro547.s1",
+      "name": "利用判别式限制可行域",
+      "role": "breakthrough",
+      "mathematical_content": "w≤W≤1/16",
+      "prerequisites": [
+        "Blundon",
+        "单调性"
+      ],
+      "four_dimensions": {
+        "knowledge": "Blundon；单调性",
+        "operation": "w≤W≤1/16",
+        "discovery": "在固定u时只需w上界，来自s²下界",
+        "understanding": "三角形判别式是必要约束，不随意假设两边相等"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.mro547.op3",
+      "solution_id": "ineq.v17.mro547.s1",
+      "name": "边界代入与严格性",
+      "role": "support",
+      "mathematical_content": "Φ递减，Φ(W)=非负分式",
+      "prerequisites": [
+        "二次函数",
+        "因式分解"
+      ],
+      "four_dimensions": {
+        "knowledge": "二次函数；因式分解",
+        "operation": "Φ递减，Φ(W)=非负分式",
+        "discovery": null,
+        "understanding": "t<1排除退化等号"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "循环分式的分母乘积可用s,R,r表示，选w统一两和",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.7 detailed"
+}

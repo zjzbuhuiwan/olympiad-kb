@@ -1,0 +1,104 @@
+{
+  "id": "ineq.v18.german1990p3",
+  "title": "Germany BWM 1990 Round 2 P3",
+  "statement": "五个非负实数和1，证明存在圆周排列使相邻乘积五项之和≤1/5。",
+  "equality": "五项全1/5时所有排列取等，常数最优。",
+  "boundary": "相邻概率是2/(n−1)，n=2双重计边需另外定义。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "11.12"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      571,
+      572
+    ],
+    "source_label": "Germany BWM 1990 Round 2 P3"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.german1990p3.s1",
+      "method": "随机排列边概率",
+      "sections": [
+        "11.12"
+      ],
+      "proof": "随机将五个带标记的数等概率排入五个圆周位置。任一无序对相邻概率为2/4=1/2。线性期望得E S=(1/2)Σ_{i<j}ai aj=(1−Σai²)/4≤1/5（柯西）。至少一个排列不超过平均值。全等构型每个排列都为1/5。",
+      "mechanism": "随机排列边概率",
+      "strategy_group": "随机排列边概率",
+      "prerequisites": [
+        "均匀排列",
+        "概率",
+        "线性期望",
+        "柯西"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        571,
+        572
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.german1990p3.op1",
+        "ineq.v18.german1990p3.op2"
+      ],
+      "method_links": [
+        {
+          "section": "11.12",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "五个非负实数和1，证明存在圆周排列使相邻乘积五项之和≤1/5",
+        "invariant": "P(一对相邻)=1/2",
+        "progress": "ES=(1−Σai²)/4≤1/5",
+        "closure": "五项全1/5时所有排列取等，常数最优。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.german1990p3.op1",
+      "solution_id": "ineq.v18.german1990p3.s1",
+      "name": "随机化排列",
+      "role": "breakthrough",
+      "mathematical_content": "P(一对相邻)=1/2",
+      "prerequisites": [
+        "均匀排列",
+        "概率"
+      ],
+      "four_dimensions": {
+        "knowledge": "均匀排列；概率",
+        "operation": "P(一对相邻)=1/2",
+        "discovery": "目标为边权和，逐边计算出现概率",
+        "understanding": "不要求各边独立"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.german1990p3.op2",
+      "solution_id": "ineq.v18.german1990p3.s1",
+      "name": "期望存在性",
+      "role": "support",
+      "mathematical_content": "ES=(1−Σai²)/4≤1/5",
+      "prerequisites": [
+        "线性期望",
+        "柯西"
+      ],
+      "four_dimensions": {
+        "knowledge": "线性期望；柯西",
+        "operation": "ES=(1−Σai²)/4≤1/5",
+        "discovery": null,
+        "understanding": "平均值保证存在而非每种排列"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "目标为边权和，逐边计算出现概率",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

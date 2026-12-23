@@ -1,0 +1,100 @@
+{
+  "id": "ineq.v18.german1983p3",
+  "title": "German National 1983 P3",
+  "statement": "非负x1,x2,x3,x4满足Σxi=4，x2+2x3+3x4=4；分别在实数及整数域最小化Σxi²。",
+  "equality": "实数24/5，仅(8/5,6/5,4/5,2/5)；整数6，仅(1,2,1,0),(2,1,0,1)。",
+  "boundary": "整数奇偶性加强实数界，不能直接四舍五入。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "11.1"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      508
+    ],
+    "source_label": "German National 1983 P3"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.german1983p3.s1",
+      "method": "正交残差与奇偶限制",
+      "sections": [
+        "11.1"
+      ],
+      "proof": "设ui=(10−2i)/5 (i=1..4)。u满足两约束，且Σui(xi−ui)=0（ui是1与i−1的线性组合）。故Σxi²=24/5+Σ(xi−ui)²。整数域Σxi²≡Σxi=4(mod 2)，故≥6。若等于6，则Σxi(xi−1)=2，恰一个2、两个1、一个0；设2和0的权重分别t,v∈{0,1,2,3}，第二条件为6+t−v=4，即v=t+2，只得所列两组，直接验证。",
+      "mechanism": "正交残差与奇偶限制",
+      "strategy_group": "正交残差与奇偶限制",
+      "prerequisites": [
+        "线性约束",
+        "配方",
+        "同余"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        508
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.german1983p3.op1",
+        "ineq.v18.german1983p3.op2"
+      ],
+      "method_links": [
+        {
+          "section": "11.1",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "非负x1,x2,x3,x4满足Σxi=4，x2+2x3+3x4=4；分别在实数及整数域最小化Σxi²",
+        "invariant": "ui=8/5−2(i−1)/5",
+        "progress": "Σxi²为偶数，≥24/5⇒≥6",
+        "closure": "实数24/5，仅(8/5,6/5,4/5,2/5)；整数6，仅(1,2,1,0),(2,1,0,1)。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.german1983p3.op1",
+      "solution_id": "ineq.v18.german1983p3.s1",
+      "name": "构造正交基准",
+      "role": "breakthrough",
+      "mathematical_content": "ui=8/5−2(i−1)/5",
+      "prerequisites": [
+        "线性约束",
+        "配方"
+      ],
+      "four_dimensions": {
+        "knowledge": "线性约束；配方",
+        "operation": "ui=8/5−2(i−1)/5",
+        "discovery": "平方和最小点可选为约束法向量的线性组合",
+        "understanding": "交叉项消失是精确证书"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.german1983p3.op2",
+      "solution_id": "ineq.v18.german1983p3.s1",
+      "name": "整数提升",
+      "role": "breakthrough",
+      "mathematical_content": "Σxi²为偶数，≥24/5⇒≥6",
+      "prerequisites": [
+        "同余"
+      ],
+      "four_dimensions": {
+        "knowledge": "同余",
+        "operation": "Σxi²为偶数，≥24/5⇒≥6",
+        "discovery": "整数平方与本身同奇偶",
+        "understanding": "还需枚举达到6的分拆"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "平方和最小点可选为约束法向量的线性组合",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

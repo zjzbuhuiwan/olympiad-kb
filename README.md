@@ -1,17 +1,19 @@
-# Olympiad-KB v2.0
+# Olympiad-KB v2.1
 
 > 中学奥林匹克数学知识库 · 单一当前版本 · 由 Git 管理历史
 
 Olympiad-KB 是面向数学研究者与 AI Agent 的共同基础：它把**原始资料**、**数学知识**、**专题研究**、**教学研究**与**调用程序**分开维护，所有检索只读。
 
-当前主线版本：**2.0.0**（2026-12-24）。
+当前主线版本：**2.1.0**（2026-12-24）。
+
+> v2.1 并入不等式研究 v1.6–v1.8（第 9–12 章）：研究案例 152 → **246**，方法小节覆盖 72 → **115 / 115**；并新增题目身份联查（`kb.py lookup`）、统一检索增强、覆盖率统计（`kb.py coverage`）与自动 Release 产物。
 
 ## 这个仓库回答什么问题
 
 - 这道竞赛题的题面、出处、原评分（数之谜七分制 / AoPS）是什么？
 - 某个数学知识（如 AM–GM、柯西不等式）有哪些已标注的教学操作、先修与证据？
 - 《数竞史学》代数不等式方法目录的 115 节分别讲了什么、对应哪些原始题目？
-- 不等式专题的 152 道研究案例里，有没有可复用的机制、适用边界、换元证书或增补证明？
+- 不等式专题的 246 道研究案例里，有没有可复用的机制、适用边界、换元证书或增补证明？
 
 ## 目录结构
 
@@ -42,9 +44,12 @@ git clone https://github.com/zjzbuhuiwan/olympiad-kb.git
 cd olympiad-kb
 
 python3 tools/build_database.py    # 从两份原始 DB 生成 build/problems.sqlite（22,798 行，gitignore）
-python3 kb.py validate             # 数据完整性 + 指纹检查
+python3 kb.py validate             # 开发校验（结构/引用）
+python3 kb.py validate --release   # 发布校验（再加 counts + 全文件指纹）
 python3 kb.py stats                # 数据规模
 python3 kb.py search "柯西"         # 跨板块统一检索
+python3 kb.py lookup "加试:1025"     # 跨模块题目身份联查（教学/研究/题库）
+python3 kb.py coverage             # 方法覆盖率统计
 ```
 
 常用查询：
@@ -75,11 +80,12 @@ python3 kb.py research stats
 | 通用数学知识节点 | 35 | `knowledge/nodes.json` |
 | 教学题目 / 解法 / 操作 | 39 / 48 / 82 | `pedagogy/*.json` |
 | 代数不等式方法目录 | 12 章 115 节 | `research/algebra/inequalities/catalog/sections.json` |
-| 不等式研究案例 | 152（其中 v1.5 新增 22） | `research/algebra/inequalities/cases/<id>.json` |
-| 研究推导 / 操作 / 详细标注 | 170 / 465 / 387 | 同上（每题的 `solutions`、`operations`） |
-| 跨题研究专题 | 52 | `.../profiles.json` |
-| 增补记录 / 证明依赖试点 | 3 / 3 | `.../supplements.json`、`.../reviews/proof-research-pilot.json` |
-| 已覆盖方法小节 | 72 / 115 | `.../catalog/sections.json` 的 `research_case_ids` |
+| 不等式研究案例 | **246**（v1.6 +28 / v1.7 +22 / v1.8 +44） | `research/algebra/inequalities/cases/<id>.json` |
+| 研究推导 / 操作 / 详细标注 | 271 / 702 / 624 | 同上（每题的 `solutions`、`operations`） |
+| 跨题研究专题 | 87 | `.../profiles.json` |
+| 增补记录 / 数学工具 / 证明依赖试点 | 15 / 9 / 3 | `.../supplements.json`、`.../tools.json`、`.../reviews/proof-research-pilot.json` |
+| 已覆盖方法小节 | 115 / 115 | `.../catalog/sections.json` 的 `research_case_ids` |
+| 题目身份簇（identity） | 283（2 个教学↔研究已关联） | `identity/problems.json` |
 | 文献 | 7 份 PDF | `sources/literature/` |
 | 原始数据库 | 2 份（只读） | `sources/databases/` |
 
@@ -90,11 +96,13 @@ python3 kb.py research stats
 1. **单一当前知识库。** `main` 上永远只有一套有效文件；不再创建 `olympiad-kb-v1.6/` 之类的版本目录，也不再上传整包 ZIP。
 2. **原始资料只保留一份。** AoPS 与数之谜数据库、7 份来源文献各存一份，指纹记录在 `sources/manifest.json`。原始资料只读。
 3. **派生数据自动重建。** 合并 SQLite 与评分索引不再入库；用 `tools/` 生成。
-4. **一题一文件。** 152 道研究题各占 `cases/<稳定 ID>.json`，多人/多 Agent 可以并行修改而不冲突；统一索引由程序自动构建（`cases/index.json` 只记录顺序与 ID）。
+4. **一题一文件。** 246 道研究题各占 `cases/<稳定 ID>.json`，多人/多 Agent 可以并行修改而不冲突；统一索引由程序自动构建（`cases/index.json` 只记录顺序与 ID）。
 5. **目录合并维护。** 115 节方法目录把 v0.6 的来源字段与 v1.5 的研究字段合并成一份 `sections.json`，不再各自维护两套。
 6. **证据分层。** 数学证明、教学假设、学生实证与审核状态分开存放，不互相替代。
-7. **版本由 Git 管理。** 重要节点用 tag / GitHub Release 标记；历史需要时用 `git checkout <tag>` 查看。v2.0.0 的发布说明见 [CHANGELOG.md](CHANGELOG.md) 与 [docs/migration-v2.md](docs/migration-v2.md)。
-8. **Skill 按需读取。** `skills/olympiad-kb/SKILL.md` 只是轻量入口，不内嵌数据。
+7. **版本由 Git 管理。** 重要节点用 tag / GitHub Release 标记；历史需要时用 `git checkout <tag>` 查看。v2.1.0 的变更见 [CHANGELOG.md](CHANGELOG.md) 与 [docs/migration-v2.md](docs/migration-v2.md)。
+8. **跨模块身份索引。** `identity/problems.json` 把教学题 ID、研究案例 ID 与题库 source_id 聚成同题簇，用户可用任意一种 ID 或规范化标题 `kb.py lookup` 一次联查。
+9. **自动发行。** 打 tag 后 GitHub Actions 生成并上传 `Olympiad-KB-v<version>-offline.zip`、`.sqlite` 快照与 `SHA256SUMS.txt` 到 Release。
+10. **Skill 按需读取。** `skills/olympiad-kb/SKILL.md` 只是轻量入口，不内嵌数据。
 
 ## 数据流
 
@@ -125,6 +133,7 @@ manifest.json  →  kb.py validate  (CI 中执行)
 
 ## 版本历史
 
+- **v2.1.0** (2026-12-24) — 并入 v1.6–v1.8 研究增量；新增身份索引+lookup、统一检索增强、覆盖统计、dev/release 校验、自动发行产物。详见 [CHANGELOG.md](CHANGELOG.md)。
 - **v2.0.0** (2026-12-24) — 仓库重构：单仓库分模块、数据去重、一题一文件、统一 CLI/Skill、Git 版本管理。四阶段记录见 [docs/migration-v2.md](docs/migration-v2.md)。
 - v1.5 / v0.6 / v1.2 / v1.0 — 重构前以独立压缩包交付的版本，保留在 Git 历史与 `archive/pre-v2.0` 标签中（见 docs/security-note.md 关于旧包的说明）。
 

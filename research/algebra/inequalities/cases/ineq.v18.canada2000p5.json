@@ -1,0 +1,104 @@
+{
+  "id": "ineq.v18.canada2000p5",
+  "title": "Canada National 2000 P5",
+  "statement": "a1≥…≥a100≥0，a1+a2≤100且Σ_{i≥3}ai≤100。求Σai²最大值及所有等号。",
+  "equality": "10000；(100,0,…,0)或(50,50,50,50,0,…,0)。",
+  "boundary": "尾部可以为零；不应强迫所有变量等值。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "12.2"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      583,
+      584
+    ],
+    "source_label": "Canada National 2000 P5"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.canada2000p5.s1",
+      "method": "主元阈值与端点二次函数",
+      "sections": [
+        "12.2"
+      ],
+      "proof": "设t=a2∈[0,50]。尾部Σai²≤tΣai≤100t，且a1≤100−t。因此Σai²≤(100−t)²+t²+100t=10000+2t(t−50)≤10000。取等必t=0或50。前者尾部全零且a1=100；后者a1=50，尾部和100且各项0或50，恰两项50，顺序确定。",
+      "mechanism": "主元阈值与端点二次函数",
+      "strategy_group": "主元阈值与端点二次函数",
+      "prerequisites": [
+        "排序",
+        "非负性",
+        "二次函数",
+        "等号"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        583,
+        584
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.canada2000p5.op1",
+        "ineq.v18.canada2000p5.op2"
+      ],
+      "method_links": [
+        {
+          "section": "12.2",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "a1≥…≥a100≥0，a1+a2≤100且Σ_{i≥3}ai≤100",
+        "invariant": "ai²≤t ai (i≥3)",
+        "progress": "2t(t−50)≤0；t=0或50",
+        "closure": "10000；(100,0,…,0)或(50,50,50,50,0,…,0)。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.canada2000p5.op1",
+      "solution_id": "ineq.v18.canada2000p5.s1",
+      "name": "冻结第二大元",
+      "role": "breakthrough",
+      "mathematical_content": "ai²≤t ai (i≥3)",
+      "prerequisites": [
+        "排序",
+        "非负性"
+      ],
+      "four_dimensions": {
+        "knowledge": "排序；非负性",
+        "operation": "ai²≤t ai (i≥3)",
+        "discovery": "第二项同时控制最大项及尾项",
+        "understanding": "尾项上界保持方向"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.canada2000p5.op2",
+      "solution_id": "ineq.v18.canada2000p5.s1",
+      "name": "端点恢复",
+      "role": "breakthrough",
+      "mathematical_content": "2t(t−50)≤0；t=0或50",
+      "prerequisites": [
+        "二次函数",
+        "等号"
+      ],
+      "four_dimensions": {
+        "knowledge": "二次函数；等号",
+        "operation": "2t(t−50)≤0；t=0或50",
+        "discovery": "上界凸二次式在两端取等",
+        "understanding": "逐条反查尾部条件"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "第二项同时控制最大项及尾项",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

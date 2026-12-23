@@ -1,0 +1,100 @@
+{
+  "id": "ineq.v16.putnam1950",
+  "title": "Putnam 1950 B1",
+  "statement": "直线上n个不必不同的点Pᵢ，求使ΣPPᵢ最小的全部点P。",
+  "equality": "偶数全部中位区间，奇数唯一中位点；最小值为首尾差之和。",
+  "boundary": "不需要微积分；可作为绝对值优化基础参照。",
+  "application_level": "basic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "9.4"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      425
+    ],
+    "source_label": "Putnam 1950 B1"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v16.putnam1950.s1",
+      "method": "首尾配对",
+      "sections": [
+        "9.4"
+      ],
+      "proof": "排序坐标x₁≤…≤xₙ，首尾配对。每对|x−xᵢ|+|x−xₙ₊₁₋ᵢ|≥xₙ₊₁₋ᵢ−xᵢ，恰在两端之间取等。偶数n=2m时所有区间交为[x_m,x_{m+1}]；奇数n=2m+1时额外中位项须为0，且此时其余配对同时取等。",
+      "mechanism": "距离配对与中位区间",
+      "strategy_group": "距离配对与中位区间",
+      "prerequisites": [
+        "数轴距离",
+        "三角不等式",
+        "区间交"
+      ],
+      "teaching_comparison": "按实际任务选择先修与解释方式，不预设学生能力或评分。",
+      "source_pdf_pages": [
+        425
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v16.putnam1950.op1",
+        "ineq.v16.putnam1950.op2"
+      ],
+      "method_links": [
+        {
+          "section": "9.4",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "实直线，n≥1",
+        "invariant": "点坐标排序",
+        "progress": "配对距离下界",
+        "closure": "全部等号区间有交",
+        "termination": "有限配对"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v16.putnam1950.op1",
+      "solution_id": "ineq.v16.putnam1950.s1",
+      "name": "首尾配对",
+      "role": "breakthrough",
+      "mathematical_content": "|x−u|+|x−v|≥v−u",
+      "prerequisites": [
+        "数轴距离",
+        "三角不等式"
+      ],
+      "four_dimensions": {
+        "knowledge": "数轴距离；三角不等式",
+        "operation": "|x−u|+|x−v|≥v−u",
+        "discovery": "将动点距离和转换为固定两点距离下界",
+        "understanding": "等号区间嵌套"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.putnam1950.op2",
+      "solution_id": "ineq.v16.putnam1950.s1",
+      "name": "求交与奇偶",
+      "role": "support",
+      "mathematical_content": "偶数中位区间，奇数额外距离0",
+      "prerequisites": [
+        "区间交"
+      ],
+      "four_dimensions": {
+        "knowledge": "区间交",
+        "operation": "偶数中位区间，奇数额外距离0",
+        "discovery": null,
+        "understanding": "重复点允许"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "将动点距离和转换为固定两点距离下界",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.6 detailed"
+}

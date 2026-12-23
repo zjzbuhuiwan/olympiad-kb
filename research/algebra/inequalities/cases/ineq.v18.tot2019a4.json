@@ -1,0 +1,123 @@
+{
+  "id": "ineq.v18.tot2019a4",
+  "title": "TOT 2019 Autumn Senior A4",
+  "statement": "双向无限严格递增正数列(ai)_{i∈Z}。bk为使任何连续k项之和/最大项≤bk的最小整数。证明bk=k对所有k成立，或bk最终恒定。",
+  "equality": "二择一；未要求给出稳定值。",
+  "boundary": "单个k出现亏额才推出统一上界；双向无限用于向左延长。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "12.4"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      591,
+      592
+    ],
+    "source_label": "TOT 2019 Autumn Senior A4"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.tot2019a4.s1",
+      "method": "单块亏额到几何坍缩",
+      "sections": [
+        "12.4"
+      ],
+      "proof": "b1=1，1≤bn≤n。每段向左添一项而最大项不变，故bn≤b_{n+1}。若存在k≥2使bk≤k−1，则k ai<Σ_{j=0}^{k−1}a_{i+j}≤(k−1)a_{i+k−1}<(k−1)a_{i+k}，故ai<t a_{i+k}，t=(k−1)/k<1。从任意段右端am向左按k项分块，第h块每项≤t^h am（h≥1严格），故段和/am≤kΣ_{h=0}^H t^h<k/(1−t)=k²。于是bn≤k²，单调整数列最终恒定。若不存在该k，则bn=n。",
+      "mechanism": "单块亏额到几何坍缩",
+      "strategy_group": "单块亏额到几何坍缩",
+      "prerequisites": [
+        "单调性",
+        "定义",
+        "几何级数",
+        "分块",
+        "整数序列"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        591,
+        592
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.tot2019a4.op1",
+        "ineq.v18.tot2019a4.op2",
+        "ineq.v18.tot2019a4.op3"
+      ],
+      "method_links": [
+        {
+          "section": "12.4",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "双向无限严格递增正数列(ai)_{i∈Z}",
+        "invariant": "bk≤k−1⇒ai<t a_{i+k}",
+        "progress": "1≤bn≤k²且非减",
+        "closure": "二择一；未要求给出稳定值。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.tot2019a4.op1",
+      "solution_id": "ineq.v18.tot2019a4.s1",
+      "name": "缺口转比例",
+      "role": "breakthrough",
+      "mathematical_content": "bk≤k−1⇒ai<t a_{i+k}",
+      "prerequisites": [
+        "单调性",
+        "定义"
+      ],
+      "four_dimensions": {
+        "knowledge": "单调性；定义",
+        "operation": "bk≤k−1⇒ai<t a_{i+k}",
+        "discovery": "整数亏额给统一收缩比例",
+        "understanding": "对所有位置成立才能迭代"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.tot2019a4.op2",
+      "solution_id": "ineq.v18.tot2019a4.s1",
+      "name": "按右端分块",
+      "role": "breakthrough",
+      "mathematical_content": "第h块≤k t^h am",
+      "prerequisites": [
+        "几何级数",
+        "分块"
+      ],
+      "four_dimensions": {
+        "knowledge": "几何级数；分块",
+        "operation": "第h块≤k t^h am",
+        "discovery": "局部约束转为全局统一上界",
+        "understanding": "有限尾块不足k项仍适用"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.tot2019a4.op3",
+      "solution_id": "ineq.v18.tot2019a4.s1",
+      "name": "整数稳定",
+      "role": "support",
+      "mathematical_content": "1≤bn≤k²且非减",
+      "prerequisites": [
+        "整数序列"
+      ],
+      "four_dimensions": {
+        "knowledge": "整数序列",
+        "operation": "1≤bn≤k²且非减",
+        "discovery": null,
+        "understanding": "有界实序列不必最终恒定"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "整数亏额给统一收缩比例",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

@@ -1,12 +1,13 @@
-"""One-query cross-domain discovery over the v2.0 knowledge base.
+"""One-query cross-domain discovery over the v2.1 knowledge base.
 
-Scope: problem bank (needs build/problems.sqlite), knowledge nodes,
-inequality method sections, and algebra-inequality research cases.
-All matches are literal/substring heuristics for discovery, never mathematical
-proof or a claim of exhaustiveness.
+Groups: problem identity, knowledge nodes, pedagogy (problems / solutions /
+operations), inequality method sections, research cases, research tools,
+supplements, and the problem bank (question + source).  All matches are
+literal substring heuristics for recall, never proof or exhaustiveness.
 """
 from __future__ import annotations
 
+import json
 import os
 
 from . import paths, store
@@ -15,6 +16,29 @@ from . import paths, store
 def _clip(text, n=240):
     text = (text or "").strip().replace("\n", " ")
     return text if len(text) <= n else text[:n] + "…"
+
+
+def _hay(obj):
+    return json.dumps(obj, ensure_ascii=False).casefold()
+
+
+def _bank_collect(kwargs, limit):
+    """Collect up to ``limit`` bank rows, paginating past the per-call cap of 30."""
+    from . import problem_bank
+    rows, total, offset = [], None, 0
+    while len(rows) < limit:
+        page = min(30, limit - len(rows))
+        res = problem_bank.search_problems(**kwargs, limit=page, offset=offset)
+        if total is None:
+            total = res.get("records", 0)
+        batch = res.get("results", [])
+        if not batch:
+            break
+        rows.extend(batch)
+        offset += len(batch)
+        if offset >= total:
+            break
+    return rows, (total or 0)
 
 
 def search(query: str, limit: int = 10) -> dict:
@@ -26,6 +50,16 @@ def search(query: str, limit: int = 10) -> dict:
     out = {"query": query, "limit": limit,
            "notice": "字面检索的召回结果；不是数学分类、正确性认证或穷尽性声明。"}
 
+    # --- identity index: knows every alias / module id ---------------------
+    from . import identity
+    ids, id_total = identity.find(query, limit=limit)
+    out["identity"] = {"total": id_total,
+                       "items": [{"id": x["id"], "label": x.get("label"), "status": x.get("status"),
+                                  "teaching_problem_ids": x.get("teaching_problem_ids", []),
+                                  "research_case_ids": x.get("research_case_ids", []),
+                                  "bank_records": [r["source_id"] for r in x.get("bank_records", [])]}
+                                 for x in ids]}
+
     # --- knowledge nodes ---------------------------------------------------
     know = []
     for n in store.load_knowledge_nodes():
@@ -36,14 +70,30 @@ def search(query: str, limit: int = 10) -> dict:
                          "summary": _clip(n.get("definition"), 160)})
     out["knowledge"] = {"total": len(know), "items": know[:limit]}
 
-    # --- method sections (merged v0.6/v1.5 catalogue) ---------------------
+    # --- pedagogy layer ----------------------------------------------------
+    tp = [x for x in store.load_teaching_problems() if q in _hay(x)]
+    ts = [x for x in store.load_solutions() if q in _hay(x)]
+    to = [x for x in store.load_operations() if q in _hay(x)]
+    out["teaching"] = {
+        "problems": {"total": len(tp), "items": [{"id": x["id"], "source": x.get("source"),
+                                                     "contest": x.get("contest")} for x in tp[:limit]]},
+        "solutions": {"total": len(ts), "items": [{"id": x["id"], "problem_id": x.get("problem_id")} for x in ts[:limit]]},
+        "operations": {"total": len(to), "items": [{"id": x["id"], "solution_id": x.get("solution_id"),
+                                                       "name": x.get("name")} for x in to[:limit]]},
+    }
+
+    # --- method sections (merged v0.6/v1.5/v1.6 catalogue) -----------------
     sec = []
     for x in store.load_sections():
-        hay = " ".join([x.get("title", ""), x.get("summary", ""), x.get("chapter_title", "")]).casefold()
-        if q in hay:
+        hay = " ".join([x.get("id", ""), x.get("title", ""), x.get("summary", ""),
+                        x.get("chapter_title", "")]).casefold()
+        if q in hay or x.get("id") == query.strip():
             sec.append({"id": x["id"], "chapter": x.get("chapter_title"), "title": x.get("title"),
-                        "researched": bool(x.get("research_case_ids")),
-                        "research_case_ids": x.get("research_case_ids", [])[:limit]})
+                        "status": x.get("status"),
+                        "research_case_ids": x.get("research_case_ids", []),
+                        "supplementary_case_ids": x.get("supplementary_case_ids", []),
+                        "supplement_ids": x.get("supplement_ids", []),
+                        "tool_ids": x.get("tool_ids", [])})
     out["sections"] = {"total": len(sec), "items": sec[:limit]}
 
     # --- inequality research cases ----------------------------------------
@@ -57,19 +107,52 @@ def search(query: str, limit: int = 10) -> dict:
                       "statement": _clip(c.get("statement"), 200)})
     out["research_cases"] = {"total": len(hits), "items": items}
 
+    # --- mathematical tools (lemmas) --------------------------------------
+    tools = [t for t in store.read_json(paths.INEQUALITIES / "tools.json") if q in _hay(t)]
+    out["research_tools"] = {"total": len(tools),
+                              "items": [{"id": t["id"], "title": t.get("title"), "kind": t.get("kind"),
+                                         "sections": t.get("sections", [])} for t in tools[:limit]]}
+
+    # --- supplements -------------------------------------------------------
+    supps = [s for s in store.load_supplements() if q in _hay(s)]
+    out["supplements"] = {"total": len(supps),
+                           "items": [{"id": s["id"], "case_id": s.get("case_id"), "section": s.get("section"),
+                                      "type": s.get("type"), "mechanism": _clip(s.get("mechanism"), 160),
+                                      "proof": _clip(s.get("proof"), 200)} for s in supps[:limit]]}
+
     # --- problem bank (derived SQLite; optional for this command) --------
     db_path = paths.Path(os.environ.get("OLYMPIAD_DB", paths.DEFAULT_DB))
     if db_path.exists():
-        from . import problem_bank
         try:
-            res = problem_bank.search_problems(question=query, limit=limit)
-            out["problem_bank"] = {"total": res.get("records", 0),
-                                   "items": [{"source_id": r.get("source_id"), "bank": r.get("bank"),
-                                              "source": r.get("source"), "year": r.get("year"),
-                                              "preview": r.get("preview")} for r in res.get("results", [])]}
+            qrows, qtotal = _bank_collect({"question": query}, limit)
+            srows, stotal = _bank_collect({"source": query}, limit)
+            merged, order = {}, []
+            for r in qrows:
+                sid = r.get("source_id")
+                if sid not in merged:
+                    merged[sid] = dict(r, matched_by=["question"])
+                    order.append(sid)
+            for r in srows:
+                sid = r.get("source_id")
+                if sid in merged:
+                    if "source" not in merged[sid]["matched_by"]:
+                        merged[sid]["matched_by"].append("source")
+                elif sid not in merged:
+                    merged[sid] = dict(r, matched_by=["source"])
+                    order.append(sid)
+            out["problem_bank"] = {"totals": {"question": qtotal, "source": stotal},
+                                   "items": [{"source_id": merged[s].get("source_id"),
+                                              "bank": merged[s].get("bank"),
+                                              "source": merged[s].get("source"),
+                                              "year": merged[s].get("year"),
+                                              "raw_score": merged[s].get("raw_score"),
+                                              "difficulty": merged[s].get("difficulty"),
+                                              "matched_by": merged[s]["matched_by"],
+                                              "preview": merged[s].get("preview")}
+                                             for s in order[:limit]]}
         except Exception as exc:  # pragma: no cover - defensive
             out["problem_bank"] = {"error": str(exc)}
     else:
-        out["problem_bank"] = {"total": None,
+        out["problem_bank"] = {"totals": None,
                                "note": "build/problems.sqlite 不存在；先运行 python3 tools/build_database.py"}
     return out

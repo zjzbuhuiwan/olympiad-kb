@@ -1,0 +1,114 @@
+{
+  "id": "ineq.v16.imo1973p1",
+  "title": "IMO 1973 P1",
+  "statement": "奇数个平面单位向量，端点位于过原点直线同侧。证明其向量和模≥1。",
+  "equality": "下界1为锐界；n=1恒等；若允许闭半平面，交替方向的±单位向量取等；若同侧为开半平面，n>1可逼近。",
+  "boundary": "需区别开半平面与闭半平面的等号。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "9.10"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      460
+    ],
+    "source_label": "IMO 1973 P1"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v16.imo1973p1.s1",
+      "method": "选极端方向",
+      "sections": [
+        "9.10"
+      ],
+      "proof": "对奇数n归纳。按方向排序，取两端单位向量u,w，其和沿内角平分线（若恰反向则和0）。其余向量均位于夹角≤π的扇区内，对平分线投影非负。记其余和v，归纳|v|≥1；(u+w)·v≥0，所以|u+w+v|²≥|v|²≥1。",
+      "mechanism": "极端方向配对与投影归纳",
+      "strategy_group": "极端方向配对与投影归纳",
+      "prerequisites": [
+        "向量",
+        "角度排序",
+        "平方展开",
+        "归纳"
+      ],
+      "teaching_comparison": "按实际任务选择先修与解释方式，不预设学生能力或评分。",
+      "source_pdf_pages": [
+        460
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v16.imo1973p1.op1",
+        "ineq.v16.imo1973p1.op2"
+      ],
+      "method_links": [
+        {
+          "section": "9.10",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "奇数单位向量，半平面内",
+        "invariant": "同侧及单位模",
+        "progress": "删除两端不增范数",
+        "closure": "剩余仍奇数同侧",
+        "termination": "n减2至1"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v16.imo1973p1.op1",
+      "solution_id": "ineq.v16.imo1973p1.s1",
+      "name": "选极端方向",
+      "role": "breakthrough",
+      "mathematical_content": "点积非负",
+      "prerequisites": [
+        "向量",
+        "角度排序"
+      ],
+      "four_dimensions": {
+        "knowledge": "向量；角度排序",
+        "operation": "点积非负",
+        "discovery": "两端向量和沿平分线，余向量都落在同侧投影域",
+        "understanding": "反向端点和0另处理"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.imo1973p1.op2",
+      "solution_id": "ineq.v16.imo1973p1.s1",
+      "name": "两项删除不降低范数",
+      "role": "support",
+      "mathematical_content": "|v+u+w|²≥|v|²",
+      "prerequisites": [
+        "平方展开",
+        "归纳"
+      ],
+      "four_dimensions": {
+        "knowledge": "平方展开；归纳",
+        "operation": "|v+u+w|²≥|v|²",
+        "discovery": null,
+        "understanding": "删两项保持奇数"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "两端向量和沿平分线，余向量都落在同侧投影域",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 19468,
+      "source_id": "aops:20260823205341792592_6966",
+      "source": "1973 IMO | International Contests | IMO",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+      "question_sha256": "317caaf0ab4a2924304e595c83d52948bdd027b1163007b1fd5dd1f835bbedc9",
+      "question_snapshot": "证明：长度为1的奇数个向量，具有共同起点$O$，且全部位于由经过$O,$的直线所确定的同一半平面内，其和至少为1。"
+    }
+  ],
+  "annotation_status": "v1.6 detailed"
+}

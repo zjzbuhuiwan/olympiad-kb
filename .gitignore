@@ -1,5 +1,6 @@
 # derived artefacts (rebuild with tools/build_database.py / build_ratings.py)
 build/
+dist/
 
 # Python
 __pycache__/

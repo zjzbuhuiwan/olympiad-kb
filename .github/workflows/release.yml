@@ -1,0 +1,44 @@
+name: release-assets
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Build derived data
+        run: |
+          python tools/build_database.py
+          python tools/build_ratings.py
+
+      - name: Validate release
+        run: python kb.py validate --release
+
+      - name: Build release artefacts
+        run: python tools/build_release.py --out dist
+
+      - name: Upload artefacts to the GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --title "Olympiad-KB $TAG" --generate-notes
+          fi
+          gh release upload "$TAG" dist/Olympiad-KB-v*-offline.zip dist/Olympiad-KB-v*.sqlite dist/SHA256SUMS.txt --clobber
+          gh release view "$TAG" --json assets --jq '.assets[].name'

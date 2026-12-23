@@ -1,0 +1,100 @@
+{
+  "id": "ineq.v18.japan2021p1",
+  "title": "Japan Qualifying 2021 P1",
+  "statement": "互质正整数m,n满足m+n=90，求mn最大值。",
+  "equality": "2021；(43,47)及交换。",
+  "boundary": "连续最优点及最近整数均未必满足互质。",
+  "application_level": "basic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "11.1"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      507,
+      508
+    ],
+    "source_label": "Japan Qualifying 2021 P1"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.japan2021p1.s1",
+      "method": "连续极值与离散可达性",
+      "sections": [
+        "11.1"
+      ],
+      "proof": "不妨m≤n，写m=45−d,n=45+d，d为0至44的整数。mn=2025−d²。d=0、1分别对应公因数45、2，不可行。d=2时43和47互质，故最优为2021。",
+      "mechanism": "连续极值与离散可达性",
+      "strategy_group": "连续极值与离散可达性",
+      "prerequisites": [
+        "平方差",
+        "最大公因数"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        507,
+        508
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.japan2021p1.op1",
+        "ineq.v18.japan2021p1.op2"
+      ],
+      "method_links": [
+        {
+          "section": "11.1",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "互质正整数m,n满足m+n=90，求mn最大值",
+        "invariant": "mn=2025−d²",
+        "progress": "d=0,1不可行；d=2可行",
+        "closure": "2021；(43,47)及交换。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.japan2021p1.op1",
+      "solution_id": "ineq.v18.japan2021p1.s1",
+      "name": "中心参数",
+      "role": "breakthrough",
+      "mathematical_content": "mn=2025−d²",
+      "prerequisites": [
+        "平方差"
+      ],
+      "four_dimensions": {
+        "knowledge": "平方差",
+        "operation": "mn=2025−d²",
+        "discovery": "固定和提示以均值为中心",
+        "understanding": "离散限制保留在d的可行域"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.japan2021p1.op2",
+      "solution_id": "ineq.v18.japan2021p1.s1",
+      "name": "排除与见证",
+      "role": "support",
+      "mathematical_content": "d=0,1不可行；d=2可行",
+      "prerequisites": [
+        "最大公因数"
+      ],
+      "four_dimensions": {
+        "knowledge": "最大公因数",
+        "operation": "d=0,1不可行；d=2可行",
+        "discovery": null,
+        "understanding": "连续上界不能代替离散取等"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "固定和提示以均值为中心",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

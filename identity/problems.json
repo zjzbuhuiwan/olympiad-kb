@@ -1,0 +1,6960 @@
+{
+ "schema": "olympiad-kb/problem-identity@2.1",
+ "version": "2.1.0",
+ "generated": "2026-12-24",
+ "counts": {
+  "identities": 283,
+  "with_teaching": 39,
+  "with_research": 246,
+  "with_bank_record": 96,
+  "cross_module_linked": 2,
+  "module_linked_to_bank": 94,
+  "single_module": 187
+ },
+ "notice": "身份索引仅汇拢既有显式关联（教学 source_id / 研究 database_links）与规范化标题匹配；不替代各模块 ID，也不重新核验题面。",
+ "identities": [
+  {
+   "id": "AHSME1951P32",
+   "label": "1951 AHSME P32",
+   "aliases": [
+    "AHSME1951P32",
+    "1951 AHSME P32",
+    "external:AHSME1951P32"
+   ],
+   "teaching_problem_ids": [
+    "AHSME1951P32"
+   ],
+   "research_case_ids": [],
+   "bank_records": [],
+   "external_source_ids": [
+    "external:AHSME1951P32"
+   ],
+   "status": "single_module",
+   "evidence": [
+    {
+     "kind": "teaching_external_source_id",
+     "teaching_id": "AHSME1951P32",
+     "source_id": "external:AHSME1951P32"
+    }
+   ]
+  },
+  {
+   "id": "AHSME1951P43",
+   "label": "1951 AHSME P43",
+   "aliases": [
+    "AHSME1951P43",
+    "1951 AHSME P43",
+    "external:AHSME1951P43"
+   ],
+   "teaching_problem_ids": [
+    "AHSME1951P43"
+   ],
+   "research_case_ids": [],
+   "bank_records": [],
+   "external_source_ids": [
+    "external:AHSME1951P43"
+   ],
+   "status": "single_module",
+   "evidence": [
+    {
+     "kind": "teaching_external_source_id",
+     "teaching_id": "AHSME1951P43",
+     "source_id": "external:AHSME1951P43"
+    }
+   ]
+  },
+  {
+   "id": "AHSME1954P10",
+   "label": "1954 AHSME P10",
+   "aliases": [
+    "AHSME1954P10",
+    "1954 AHSME P10",
+    "external:AHSME1954P10"
+   ],
+   "teaching_problem_ids": [
+    "AHSME1954P10"
+   ],
+   "research_case_ids": [],
+   "bank_records": [],
+   "external_source_ids": [
+    "external:AHSME1954P10"
+   ],
+   "status": "single_module",
+   "evidence": [
+    {
+     "kind": "teaching_external_source_id",
+     "teaching_id": "AHSME1954P10",
+     "source_id": "external:AHSME1954P10"
+    }
+   ]
+  },
+  {
+   "id": "AHSME1961P39",
+   "label": "AHSME 1961 P39",
+   "aliases": [
+    "AHSME1961P39",
+    "AHSME 1961 P39",
+    "external:AHSME1961P39"
+   ],
+   "teaching_problem_ids": [
+    "AHSME1961P39"
+   ],
+   "research_case_ids": [],
+   "bank_records": [],
+   "external_source_ids": [
+    "external:AHSME1961P39"
+   ],
+   "status": "single_module",
+   "evidence": [
+    {
+     "kind": "teaching_external_source_id",
+     "teaching_id": "AHSME1961P39",
+     "source_id": "external:AHSME1961P39"
+    }
+   ]
+  },
+  {
+   "id": "AHSME1961P40",
+   "label": "AHSME 1961 P40",
+   "aliases": [
+    "AHSME1961P40",
+    "AHSME 1961 P40",
+    "external:AHSME1961P40"
+   ],
+   "teaching_problem_ids": [
+    "AHSME1961P40"
+   ],
+   "research_case_ids": [],
+   "bank_records": [],
+   "external_source_ids": [
+    "external:AHSME1961P40"
+   ],
+   "status": "single_module",
+   "evidence": [
+    {
+     "kind": "teaching_external_source_id",
+     "teaching_id": "AHSME1961P40",
+     "source_id": "external:AHSME1961P40"
+    }
+   ]
+  },
+  {
+   "id": "AHSME1977P29",
+   "label": "AHSME 1977 P29",
+   "aliases": [
+    "AHSME1977P29",
+    "AHSME 1977 P29",
+    "external:AHSME1977P29"
+   ],
+   "teaching_problem_ids": [
+    "AHSME1977P29"
+   ],
+   "research_case_ids": [],
+   "bank_records": [],
+   "external_source_ids": [
+    "external:AHSME1977P29"
+   ],
+   "status": "single_module",
+   "evidence": [
+    {
+     "kind": "teaching_external_source_id",
+     "teaching_id": "AHSME1977P29",
+     "source_id": "external:AHSME1977P29"
+    }
+   ]
+  },
+  {
+   "id": "AHSME1991P28",
+   "label": "1991 AHSME P28",
+   "aliases": [
+    "AHSME1991P28",
+    "1991 AHSME P28",
+    "external:AHSME1991P28"
+   ],
+   "teaching_problem_ids": [
+    "AHSME1991P28"
+   ],
+   "research_case_ids": [],
+   "bank_records": [],
+   "external_source_ids": [
+    "external:AHSME1991P28"
+   ],
+   "status": "single_module",
+   "evidence": [
+    {
+     "kind": "teaching_external_source_id",
+     "teaching_id": "AHSME1991P28",
+     "source_id": "external:AHSME1991P28"
+    }
+   ]
+  },
+  {
+   "id": "AIME1996P5",
+   "label": "1996 AIME P5",
+   "aliases": [
+    "AIME1996P5",
+    "1996 AIME P5",
+    "external:AIME1996P5"
+   ],
+   "teaching_problem_ids": [
+    "AIME1996P5"
+   ],
+   "research_case_ids": [],
+   "bank_records": [],
+   "external_source_ids": [
+    "external:AIME1996P5"
+   ],
+   "status": "single_module",
+   "evidence": [
+    {
+     "kind": "teaching_external_source_id",
+     "teaching_id": "AIME1996P5",
+     "source_id": "external:AIME1996P5"
+    }
+   ]
+  },
+  {
+   "id": "AIME2001IP3",
+   "label": "2001 AIME I P3",
+   "aliases": [
+    "AIME2001IP3",
+    "2001 AIME I P3",
+    "external:AIME2001IP3"
+   ],
+   "teaching_problem_ids": [
+    "AIME2001IP3"
+   ],
+   "research_case_ids": [],
+   "bank_records": [],
+   "external_source_ids": [
+    "external:AIME2001IP3"
+   ],
+   "status": "single_module",
+   "evidence": [
+    {
+     "kind": "teaching_external_source_id",
+     "teaching_id": "AIME2001IP3",
+     "source_id": "external:AIME2001IP3"
+    }
+   ]
+  },
+  {
+   "id": "AIME2015IIP6",
+   "label": "2015 AIME II P6",
+   "aliases": [
+    "AIME2015IIP6",
+    "2015 AIME II P6",
+    "external:AIME2015IIP6"
+   ],
+   "teaching_problem_ids": [
+    "AIME2015IIP6"
+   ],
+   "research_case_ids": [],
+   "bank_records": [],
+   "external_source_ids": [
+    "external:AIME2015IIP6"
+   ],
+   "status": "single_module",
+   "evidence": [
+    {
+     "kind": "teaching_external_source_id",
+     "teaching_id": "AIME2015IIP6",
+     "source_id": "external:AIME2015IIP6"
+    }
+   ]
+  },
+  {
+   "id": "AIME2016IIP6",
+   "label": "AIME 2016II P6",
+   "aliases": [
+    "AIME2016IIP6",
+    "AIME 2016II P6",
+    "external:AIME2016IIP6"
+   ],
+   "teaching_problem_ids": [
+    "AIME2016IIP6"
+   ],
+   "research_case_ids": [],
+   "bank_records": [],
+   "external_source_ids": [
+    "external:AIME2016IIP6"
+   ],
+   "status": "single_module",
+   "evidence": [
+    {
+     "kind": "teaching_external_source_id",
+     "teaching_id": "AIME2016IIP6",
+     "source_id": "external:AIME2016IIP6"
+    }
+   ]
+  },
+  {
+   "id": "AIME2016IP11",
+   "label": "AIME 2016I P11",
+   "aliases": [
+    "AIME2016IP11",
+    "AIME 2016I P11",
+    "external:AIME2016IP11"
+   ],
+   "teaching_problem_ids": [
+    "AIME2016IP11"
+   ],
+   "research_case_ids": [],
+   "bank_records": [],
+   "external_source_ids": [
+    "external:AIME2016IP11"
+   ],
+   "status": "single_module",
+   "evidence": [
+    {
+     "kind": "teaching_external_source_id",
+     "teaching_id": "AIME2016IP11",
+     "source_id": "external:AIME2016IP11"
+    }
+   ]
+  },
+  {
+   "id": "AMC10A2003P5",
+   "label": "2003 AMC 10A P5",
+   "aliases": [
+    "AMC10A2003P5",
+    "2003 AMC 10A P5",
+    "external:AMC10A2003P5"
+   ],
+   "teaching_problem_ids": [
+    "AMC10A2003P5"
+   ],
+   "research_case_ids": [],
+   "bank_records": [],
+   "external_source_ids": [
+    "external:AMC10A2003P5"
+   ],
+   "status": "single_module",
+   "evidence": [
+    {
+     "kind": "teaching_external_source_id",
+     "teaching_id": "AMC10A2003P5",
+     "source_id": "external:AMC10A2003P5"
+    }
+   ]
+  },
+  {
+   "id": "AMC10A2019P11",
+   "label": "AMC 10 2019A P11",
+   "aliases": [
+    "AMC10A2019P11",
+    "AMC 10 2019A P11",
+    "external:AMC10A2019P11"
+   ],
+   "teaching_problem_ids": [
+    "AMC10A2019P11"
+   ],
+   "research_case_ids": [],
+   "bank_records": [],
+   "external_source_ids": [
+    "external:AMC10A2019P11"
+   ],
+   "status": "single_module",
+   "evidence": [
+    {
+     "kind": "teaching_external_source_id",
+     "teaching_id": "AMC10A2019P11",
+     "source_id": "external:AMC10A2019P11"
+    }
+   ]
+  },
+  {
+   "id": "AMC10A2020P24",
+   "label": "AMC 10 2020A P24",
+   "aliases": [
+    "AMC10A2020P24",
+    "AMC 10 2020A P24",
+    "external:AMC10A2020P24"
+   ],
+   "teaching_problem_ids": [
+    "AMC10A2020P24"
+   ],
+   "research_case_ids": [],
+   "bank_records": [],
+   "external_source_ids": [
+    "external:AMC10A2020P24"
+   ],
+   "status": "single_module",
+   "evidence": [
+    {
+     "kind": "teaching_external_source_id",
+     "teaching_id": "AMC10A2020P24",
+     "source_id": "external:AMC10A2020P24"
+    }
+   ]
+  },
+  {
+   "id": "AMC10A2021P14",
+   "label": "2021 AMC 10A Spring P14",
+   "aliases": [
+    "AMC10A2021P14",
+    "2021 AMC 10A Spring P14",
+    "external:AMC10A2021P14"
+   ],
+   "teaching_problem_ids": [
+    "AMC10A2021P14"
+   ],
+   "research_case_ids": [],
+   "bank_records": [],
+   "external_source_ids": [
+    "external:AMC10A2021P14"
+   ],
+   "status": "single_module",
+   "evidence": [
+    {
+     "kind": "teaching_external_source_id",
+     "teaching_id": "AMC10A2021P14",
+     "source_id": "external:AMC10A2021P14"
+    }
+   ]
+  },
+  {
+   "id": "AMC10A2022P16",
+   "label": "2022 AMC 10A P16",
+   "aliases": [
+    "AMC10A2022P16",
+    "2022 AMC 10A P16",
+    "external:AMC10A2022P16"
+   ],
+   "teaching_problem_ids": [
+    "AMC10A2022P16"
+   ],
+   "research_case_ids": [],
+   "bank_records": [],
+   "external_source_ids": [
+    "external:AMC10A2022P16"
+   ],
+   "status": "single_module",
+   "evidence": [
+    {
+     "kind": "teaching_external_source_id",
+     "teaching_id": "AMC10A2022P16",
+     "source_id": "external:AMC10A2022P16"
+    }
+   ]
+  },
+  {
+   "id": "AMC10B2007P25",
+   "label": "AMC 10 2007B P25",
+   "aliases": [
+    "AMC10B2007P25",
+    "AMC 10 2007B P25",
+    "external:AMC10B2007P25"
+   ],
+   "teaching_problem_ids": [
+    "AMC10B2007P25"
+   ],
+   "research_case_ids": [],
+   "bank_records": [],
+   "external_source_ids": [
+    "external:AMC10B2007P25"
+   ],
+   "status": "single_module",
+   "evidence": [
+    {
+     "kind": "teaching_external_source_id",
+     "teaching_id": "AMC10B2007P25",
+     "source_id": "external:AMC10B2007P25"
+    }
+   ]
+  },
+  {
+   "id": "AMC10B2010P8",
+   "label": "AMC 10 2010B P8",
+   "aliases": [
+    "AMC10B2010P8",
+    "AMC 10 2010B P8",
+    "external:AMC10B2010P8"
+   ],
+   "teaching_problem_ids": [
+    "AMC10B2010P8"
+   ],
+   "research_case_ids": [],
+   "bank_records": [],
+   "external_source_ids": [
+    "external:AMC10B2010P8"
+   ],
+   "status": "single_module",
+   "evidence": [
+    {
+     "kind": "teaching_external_source_id",
+     "teaching_id": "AMC10B2010P8",
+     "source_id": "external:AMC10B2010P8"
+    }
+   ]
+  },
+  {
+   "id": "AMC10B2017P23",
+   "label": "AMC 10 2017B P23",
+   "aliases": [
+    "AMC10B2017P23",
+    "AMC 10 2017B P23",
+    "external:AMC10B2017P23"
+   ],
+   "teaching_problem_ids": [
+    "AMC10B2017P23"
+   ],
+   "research_case_ids": [],
+   "bank_records": [],
+   "external_source_ids": [
+    "external:AMC10B2017P23"
+   ],
+   "status": "single_module",
+   "evidence": [
+    {
+     "kind": "teaching_external_source_id",
+     "teaching_id": "AMC10B2017P23",
+     "source_id": "external:AMC10B2017P23"
+    }
+   ]
+  },
+  {
+   "id": "AMC82018P11",
+   "label": "2018 AMC 8 P11",
+   "aliases": [
+    "AMC82018P11",
+    "2018 AMC 8 P11",
+    "external:AMC82018P11"
+   ],
+   "teaching_problem_ids": [
+    "AMC82018P11"
+   ],
+   "research_case_ids": [],
+   "bank_records": [],
+   "external_source_ids": [
+    "external:AMC82018P11"
+   ],
+   "status": "single_module",
+   "evidence": [
+    {
+     "kind": "teaching_external_source_id",
+     "teaching_id": "AMC82018P11",
+     "source_id": "external:AMC82018P11"
+    }
+   ]
+  },
+  {
+   "id": "AMC82019P19",
+   "label": "AMC 8 2019 P19",
+   "aliases": [
+    "AMC82019P19",
+    "AMC 8 2019 P19",
+    "external:AMC82019P19"
+   ],
+   "teaching_problem_ids": [
+    "AMC82019P19"
+   ],
+   "research_case_ids": [],
+   "bank_records": [],
+   "external_source_ids": [
+    "external:AMC82019P19"
+   ],
+   "status": "single_module",
+   "evidence": [
+    {
+     "kind": "teaching_external_source_id",
+     "teaching_id": "AMC82019P19",
+     "source_id": "external:AMC82019P19"
+    }
+   ]
+  },
+  {
+   "id": "AMC82019P21",
+   "label": "AMC 8 2019 P21",
+   "aliases": [
+    "AMC82019P21",
+    "AMC 8 2019 P21",
+    "external:AMC82019P21"
+   ],
+   "teaching_problem_ids": [
+    "AMC82019P21"
+   ],
+   "research_case_ids": [],
+   "bank_records": [],
+   "external_source_ids": [
+    "external:AMC82019P21"
+   ],
+   "status": "single_module",
+   "evidence": [
+    {
+     "kind": "teaching_external_source_id",
+     "teaching_id": "AMC82019P21",
+     "source_id": "external:AMC82019P21"
+    }
+   ]
+  },
+  {
+   "id": "AMC82019P24",
+   "label": "AMC 8 2019 P24",
+   "aliases": [
+    "AMC82019P24",
+    "AMC 8 2019 P24",
+    "external:AMC82019P24"
+   ],
+   "teaching_problem_ids": [
+    "AMC82019P24"
+   ],
+   "research_case_ids": [],
+   "bank_records": [],
+   "external_source_ids": [
+    "external:AMC82019P24"
+   ],
+   "status": "single_module",
+   "evidence": [
+    {
+     "kind": "teaching_external_source_id",
+     "teaching_id": "AMC82019P24",
+     "source_id": "external:AMC82019P24"
+    }
+   ]
+  },
+  {
+   "id": "AMC82019P25",
+   "label": "AMC 8 2019 P25",
+   "aliases": [
+    "AMC82019P25",
+    "AMC 8 2019 P25",
+    "external:AMC82019P25"
+   ],
+   "teaching_problem_ids": [
+    "AMC82019P25"
+   ],
+   "research_case_ids": [],
+   "bank_records": [],
+   "external_source_ids": [
+    "external:AMC82019P25"
+   ],
+   "status": "single_module",
+   "evidence": [
+    {
+     "kind": "teaching_external_source_id",
+     "teaching_id": "AMC82019P25",
+     "source_id": "external:AMC82019P25"
+    }
+   ]
+  },
+  {
+   "id": "APMO2014P1",
+   "label": "亚太地区数学奥林匹克2014第1题",
+   "aliases": [
+    "APMO2014P1",
+    "亚太地区数学奥林匹克2014第1题",
+    "加试:2232"
+   ],
+   "teaching_problem_ids": [
+    "APMO2014P1"
+   ],
+   "research_case_ids": [],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:2232",
+     "source": "亚太地区数学奥林匹克2014第1题",
+     "contest": "亚太地区数学奥林匹克",
+     "year": 2014,
+     "number": 1,
+     "raw_score": 3.1,
+     "difficulty": 4
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "teaching_source_id_in_bank",
+     "teaching_id": "APMO2014P1",
+     "source_id": "加试:2232"
+    }
+   ]
+  },
+  {
+   "id": "APMO2015P1",
+   "label": "亚太地区数学奥林匹克2015第1题",
+   "aliases": [
+    "APMO2015P1",
+    "亚太地区数学奥林匹克2015第1题",
+    "加试:2235"
+   ],
+   "teaching_problem_ids": [
+    "APMO2015P1"
+   ],
+   "research_case_ids": [],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:2235",
+     "source": "亚太地区数学奥林匹克2015第1题",
+     "contest": "亚太地区数学奥林匹克",
+     "year": 2015,
+     "number": 1,
+     "raw_score": 1.6,
+     "difficulty": 2
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "teaching_source_id_in_bank",
+     "teaching_id": "APMO2015P1",
+     "source_id": "加试:2235"
+    }
+   ]
+  },
+  {
+   "id": "APMO2017P1",
+   "label": "亚太地区数学奥林匹克2017第1题",
+   "aliases": [
+    "APMO2017P1",
+    "亚太地区数学奥林匹克2017第1题",
+    "加试:2245"
+   ],
+   "teaching_problem_ids": [
+    "APMO2017P1"
+   ],
+   "research_case_ids": [],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:2245",
+     "source": "亚太地区数学奥林匹克2017第1题",
+     "contest": "亚太地区数学奥林匹克",
+     "year": 2017,
+     "number": 1,
+     "raw_score": 2.5,
+     "difficulty": 4
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "teaching_source_id_in_bank",
+     "teaching_id": "APMO2017P1",
+     "source_id": "加试:2245"
+    }
+   ]
+  },
+  {
+   "id": "CMO2011P1",
+   "label": "CMO 2011 P1",
+   "aliases": [
+    "CMO2011P1",
+    "CMO2011第1题",
+    "加试:890",
+    "ineq.v12.cmo2011p1",
+    "CMO 2011 P1"
+   ],
+   "teaching_problem_ids": [
+    "CMO2011P1"
+   ],
+   "research_case_ids": [
+    "ineq.v12.cmo2011p1"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:890",
+     "source": "CMO2011第1题",
+     "contest": "CMO",
+     "year": 2011,
+     "number": 1,
+     "raw_score": 2.2,
+     "difficulty": 3
+    }
+   ],
+   "external_source_ids": [],
+   "status": "cross_module_linked",
+   "evidence": [
+    {
+     "kind": "teaching_source_id_in_bank",
+     "teaching_id": "CMO2011P1",
+     "source_id": "加试:890"
+    },
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v12.cmo2011p1",
+     "bank": "shuzhimi",
+     "source_id": "加试:890",
+     "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+     "question_sha256": "bd4db86487e1920c6e08382f1b328690b13395965158be6afa5412e73d938eab"
+    },
+    {
+     "kind": "normalized_title_match",
+     "teaching_id": "CMO2011P1",
+     "research_case_id": "ineq.v12.cmo2011p1"
+    }
+   ]
+  },
+  {
+   "id": "CNHL2000P2",
+   "label": "高联二试2000第2题",
+   "aliases": [
+    "CNHL2000P2",
+    "高联二试2000第2题",
+    "加试:687"
+   ],
+   "teaching_problem_ids": [
+    "CNHL2000P2"
+   ],
+   "research_case_ids": [],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:687",
+     "source": "高联二试2000第2题",
+     "contest": "高联二试",
+     "year": 2000,
+     "number": 2,
+     "raw_score": 2.2,
+     "difficulty": 3
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "teaching_source_id_in_bank",
+     "teaching_id": "CNHL2000P2",
+     "source_id": "加试:687"
+    }
+   ]
+  },
+  {
+   "id": "CNHL2003P1",
+   "label": "高联二试2003第1题",
+   "aliases": [
+    "CNHL2003P1",
+    "高联二试2003第1题",
+    "加试:695"
+   ],
+   "teaching_problem_ids": [
+    "CNHL2003P1"
+   ],
+   "research_case_ids": [],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:695",
+     "source": "高联二试2003第1题",
+     "contest": "高联二试",
+     "year": 2003,
+     "number": 1,
+     "raw_score": 1.5,
+     "difficulty": 1
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "teaching_source_id_in_bank",
+     "teaching_id": "CNHL2003P1",
+     "source_id": "加试:695"
+    }
+   ]
+  },
+  {
+   "id": "IMO2006P1",
+   "label": "IMO2006第1题",
+   "aliases": [
+    "IMO2006P1",
+    "IMO2006第1题",
+    "加试:989"
+   ],
+   "teaching_problem_ids": [
+    "IMO2006P1"
+   ],
+   "research_case_ids": [],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:989",
+     "source": "IMO2006第1题",
+     "contest": "IMO",
+     "year": 2006,
+     "number": 1,
+     "raw_score": 1.4,
+     "difficulty": 1
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "teaching_source_id_in_bank",
+     "teaching_id": "IMO2006P1",
+     "source_id": "加试:989"
+    }
+   ]
+  },
+  {
+   "id": "IMO2009P1",
+   "label": "IMO2009第1题",
+   "aliases": [
+    "IMO2009P1",
+    "IMO2009第1题",
+    "加试:1006"
+   ],
+   "teaching_problem_ids": [
+    "IMO2009P1"
+   ],
+   "research_case_ids": [],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:1006",
+     "source": "IMO2009第1题",
+     "contest": "IMO",
+     "year": 2009,
+     "number": 1,
+     "raw_score": 2.1,
+     "difficulty": 3
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "teaching_source_id_in_bank",
+     "teaching_id": "IMO2009P1",
+     "source_id": "加试:1006"
+    }
+   ]
+  },
+  {
+   "id": "IMO2011P4",
+   "label": "IMO2011第4题",
+   "aliases": [
+    "IMO2011P4",
+    "IMO2011第4题",
+    "加试:1021"
+   ],
+   "teaching_problem_ids": [
+    "IMO2011P4"
+   ],
+   "research_case_ids": [],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:1021",
+     "source": "IMO2011第4题",
+     "contest": "IMO",
+     "year": 2011,
+     "number": 4,
+     "raw_score": 2.8,
+     "difficulty": 4
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "teaching_source_id_in_bank",
+     "teaching_id": "IMO2011P4",
+     "source_id": "加试:1021"
+    }
+   ]
+  },
+  {
+   "id": "IMO2012P2",
+   "label": "IMO 2012 P2",
+   "aliases": [
+    "IMO2012P2",
+    "IMO2012第2题",
+    "加试:1025",
+    "ineq.v1.imo2012p2",
+    "IMO 2012 P2"
+   ],
+   "teaching_problem_ids": [
+    "IMO2012P2"
+   ],
+   "research_case_ids": [
+    "ineq.v1.imo2012p2"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:1025",
+     "source": "IMO2012第2题",
+     "contest": "IMO",
+     "year": 2012,
+     "number": 2,
+     "raw_score": 1.9,
+     "difficulty": 2
+    }
+   ],
+   "external_source_ids": [],
+   "status": "cross_module_linked",
+   "evidence": [
+    {
+     "kind": "teaching_source_id_in_bank",
+     "teaching_id": "IMO2012P2",
+     "source_id": "加试:1025"
+    },
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v1.imo2012p2",
+     "bank": "shuzhimi",
+     "source_id": "加试:1025",
+     "statement_match": "AI checked mathematical statement; not official-source verification",
+     "question_sha256": "d4e77e4ee356ef51669aa0f9ad9dd1481f5596b8b6d1dca6c6746d11bb61ada0"
+    },
+    {
+     "kind": "normalized_title_match",
+     "teaching_id": "IMO2012P2",
+     "research_case_id": "ineq.v1.imo2012p2"
+    }
+   ]
+  },
+  {
+   "id": "IMO2014P1",
+   "label": "IMO2014第1题",
+   "aliases": [
+    "IMO2014P1",
+    "IMO2014第1题",
+    "加试:1036"
+   ],
+   "teaching_problem_ids": [
+    "IMO2014P1"
+   ],
+   "research_case_ids": [],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:1036",
+     "source": "IMO2014第1题",
+     "contest": "IMO",
+     "year": 2014,
+     "number": 1,
+     "raw_score": 2.0,
+     "difficulty": 3
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "teaching_source_id_in_bank",
+     "teaching_id": "IMO2014P1",
+     "source_id": "加试:1036"
+    }
+   ]
+  },
+  {
+   "id": "IMO2017P1",
+   "label": "IMO2017第1题",
+   "aliases": [
+    "IMO2017P1",
+    "IMO2017第1题",
+    "加试:1047"
+   ],
+   "teaching_problem_ids": [
+    "IMO2017P1"
+   ],
+   "research_case_ids": [],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:1047",
+     "source": "IMO2017第1题",
+     "contest": "IMO",
+     "year": 2017,
+     "number": 1,
+     "raw_score": 2.3,
+     "difficulty": 3
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "teaching_source_id_in_bank",
+     "teaching_id": "IMO2017P1",
+     "source_id": "加试:1047"
+    }
+   ]
+  },
+  {
+   "id": "IMO2019P1",
+   "label": "IMO2019第1题",
+   "aliases": [
+    "IMO2019P1",
+    "IMO2019第1题",
+    "加试:1059"
+   ],
+   "teaching_problem_ids": [
+    "IMO2019P1"
+   ],
+   "research_case_ids": [],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:1059",
+     "source": "IMO2019第1题",
+     "contest": "IMO",
+     "year": 2019,
+     "number": 1,
+     "raw_score": 2.5,
+     "difficulty": 4
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "teaching_source_id_in_bank",
+     "teaching_id": "IMO2019P1",
+     "source_id": "加试:1059"
+    }
+   ]
+  },
+  {
+   "id": "IMO2019P5",
+   "label": "IMO2019第5题",
+   "aliases": [
+    "IMO2019P5",
+    "IMO2019第5题",
+    "加试:1063"
+   ],
+   "teaching_problem_ids": [
+    "IMO2019P5"
+   ],
+   "research_case_ids": [],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:1063",
+     "source": "IMO2019第5题",
+     "contest": "IMO",
+     "year": 2019,
+     "number": 5,
+     "raw_score": 3.8,
+     "difficulty": 5
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "teaching_source_id_in_bank",
+     "teaching_id": "IMO2019P5",
+     "source_id": "加试:1063"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v1.apmo2005",
+   "label": "APMO 2005 P2",
+   "aliases": [
+    "ineq.v1.apmo2005",
+    "APMO 2005 P2"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v1.apmo2005"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v1.apmo2012",
+   "label": "APMO 2012 P5",
+   "aliases": [
+    "ineq.v1.apmo2012",
+    "APMO 2012 P5"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v1.apmo2012"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v1.baltic2003",
+   "label": "Baltic Way 2003 P3",
+   "aliases": [
+    "ineq.v1.baltic2003",
+    "Baltic Way 2003 P3",
+    "aops:20260823205341779527_5495",
+    "Baltic Way | International Contests | 2003 Baltic Way"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v1.baltic2003"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341779527_5495",
+     "source": "Baltic Way | International Contests | 2003 Baltic Way",
+     "contest": "Baltic Way",
+     "year": 2003,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v1.baltic2003",
+     "bank": "aops",
+     "source_id": "aops:20260823205341779527_5495",
+     "statement_match": "AI checked mathematical statement; not official-source verification",
+     "question_sha256": "4f38ab4fc16b0749a45b0aa1f567091c25ca9aa2f4957aee2b1243cd58104daa"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v1.cmo2003",
+   "label": "CMO 2003 P6",
+   "aliases": [
+    "ineq.v1.cmo2003",
+    "CMO 2003 P6",
+    "aops:20260823205341858271_12989",
+    "China National Olympiad | 2003 China National Olympiad | National and Regional Contests"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v1.cmo2003"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341858271_12989",
+     "source": "China National Olympiad | 2003 China National Olympiad | National and Regional Contests",
+     "contest": "CMO",
+     "year": 2003,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v1.cmo2003",
+     "bank": "aops",
+     "source_id": "aops:20260823205341858271_12989",
+     "statement_match": "AI checked; global interchange of x_i and y_i in the two sources",
+     "question_sha256": "2166a783dec117ac267055b4d8c756f983017b3baaeb9b715dcef5804e17b66d"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v1.cps2012",
+   "label": "Czech-Polish-Slovak Match 2012 P6",
+   "aliases": [
+    "ineq.v1.cps2012",
+    "Czech-Polish-Slovak Match 2012 P6"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v1.cps2012"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v1.csemo2017",
+   "label": "CSEMO 2017 Grade 11 P3",
+   "aliases": [
+    "ineq.v1.csemo2017",
+    "CSEMO 2017 Grade 11 P3"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v1.csemo2017"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v1.cwmi2010",
+   "label": "CWMI 2010 P4",
+   "aliases": [
+    "ineq.v1.cwmi2010",
+    "CWMI 2010 P4"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v1.cwmi2010"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v1.imo1995p2",
+   "label": "IMO 1995 P2",
+   "aliases": [
+    "ineq.v1.imo1995p2",
+    "IMO 1995 P2",
+    "aops:20260823205341793904_7114",
+    "IMO | International Contests | 1995 IMO"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v1.imo1995p2"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341793904_7114",
+     "source": "IMO | International Contests | 1995 IMO",
+     "contest": "IMO",
+     "year": 1995,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v1.imo1995p2",
+     "bank": "aops",
+     "source_id": "aops:20260823205341793904_7114",
+     "statement_match": "AI checked mathematical statement; not official-source verification",
+     "question_sha256": "a2bfa42768d39b585d18e0de83a18fca38f345b35535309f68523509c3611d13"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v1.imo2005p3",
+   "label": "IMO 2005 P3",
+   "aliases": [
+    "ineq.v1.imo2005p3",
+    "IMO 2005 P3",
+    "aops:20260823205341794443_7175",
+    "International Contests | IMO | 2005 IMO",
+    "加试:985",
+    "IMO2005第3题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v1.imo2005p3"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341794443_7175",
+     "source": "International Contests | IMO | 2005 IMO",
+     "contest": "IMO",
+     "year": 2005,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    },
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:985",
+     "source": "IMO2005第3题",
+     "contest": "IMO",
+     "year": 2005,
+     "number": 3,
+     "raw_score": 3.6,
+     "difficulty": 5
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v1.imo2005p3",
+     "bank": "shuzhimi",
+     "source_id": "加试:985",
+     "statement_match": "AI checked mathematical statement; not official-source verification",
+     "question_sha256": "1bf87fc97f73ec72c3efaeb2011674f896e58225a0cdc46b42e3d5b60a0285af"
+    },
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v1.imo2005p3",
+     "bank": "aops",
+     "source_id": "aops:20260823205341794443_7175",
+     "statement_match": "AI checked mathematical statement; not official-source verification",
+     "question_sha256": "e4a8041001670facb25bfd7b1c1f96c40f04285294be35509a4e7c32979b2155"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v1.imosl1998a3",
+   "label": "IMOSL 1998 A3",
+   "aliases": [
+    "ineq.v1.imosl1998a3",
+    "IMOSL 1998 A3",
+    "aops:20260823205341805760_8427",
+    "International Contests | IMO Shortlist | 1998 IMO Shortlist"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v1.imosl1998a3"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341805760_8427",
+     "source": "International Contests | IMO Shortlist | 1998 IMO Shortlist",
+     "contest": "IMOSL",
+     "year": 1998,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v1.imosl1998a3",
+     "bank": "aops",
+     "source_id": "aops:20260823205341805760_8427",
+     "statement_match": "AI checked mathematical statement; not official-source verification",
+     "question_sha256": "ab1b977937f49dcf9472bd8aef655d907a9c1f5d52e3fcb6bbcc93b8a8a1a06a"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v1.imosl2018",
+   "label": "IMOSL 2018 A7",
+   "aliases": [
+    "ineq.v1.imosl2018",
+    "IMOSL 2018 A7"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v1.imosl2018"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v1.japan2010",
+   "label": "Japan Final Round 2010 P4",
+   "aliases": [
+    "ineq.v1.japan2010",
+    "Japan Final Round 2010 P4"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v1.japan2010"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v1.korea2005",
+   "label": "Korea Final Round 2005 P2",
+   "aliases": [
+    "ineq.v1.korea2005",
+    "Korea Final Round 2005 P2"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v1.korea2005"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v1.korea2009",
+   "label": "Korea National 2009 P2",
+   "aliases": [
+    "ineq.v1.korea2009",
+    "Korea National 2009 P2",
+    "aops:20260823205341741619_1108",
+    "2009 Korea National Olympiad | 2009 Contests | AoPS Yearly Contest Collections"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v1.korea2009"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341741619_1108",
+     "source": "2009 Korea National Olympiad | 2009 Contests | AoPS Yearly Contest Collections",
+     "contest": "Korea National Olympiad",
+     "year": 2009,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v1.korea2009",
+     "bank": "aops",
+     "source_id": "aops:20260823205341741619_1108",
+     "statement_match": "AI checked mathematical statement; not official-source verification",
+     "question_sha256": "57a299a580f47f08b8ba5976c2832cd3a62fc11af55e7d5c099349ace7345b40"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v1.korea2012",
+   "label": "Korea Final Round 2012 P1",
+   "aliases": [
+    "ineq.v1.korea2012",
+    "Korea Final Round 2012 P1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v1.korea2012"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v1.moscow1990",
+   "label": "Moscow MO 1990 Grade 11 P1",
+   "aliases": [
+    "ineq.v1.moscow1990",
+    "Moscow MO 1990 Grade 11 P1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v1.moscow1990"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v1.nordic2005",
+   "label": "Nordic 2005 P2",
+   "aliases": [
+    "ineq.v1.nordic2005",
+    "Nordic 2005 P2",
+    "aops:20260823205341818723_9939",
+    "2005 Nordic | International Contests | Nordic"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v1.nordic2005"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341818723_9939",
+     "source": "2005 Nordic | International Contests | Nordic",
+     "contest": "Nordic",
+     "year": 2005,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v1.nordic2005",
+     "bank": "aops",
+     "source_id": "aops:20260823205341818723_9939",
+     "statement_match": "AI checked mathematical statement; not official-source verification",
+     "question_sha256": "221cacb5b95ee1ec103bd5c40704ab2ff59ce7052588838b82c8f71bb175da83"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v1.pol1995",
+   "label": "Polish 3rd Round 1995 P4",
+   "aliases": [
+    "ineq.v1.pol1995",
+    "Polish 3rd Round 1995 P4"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v1.pol1995"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v1.pol1998",
+   "label": "Polish 1st Round 1998 P2",
+   "aliases": [
+    "ineq.v1.pol1998",
+    "Polish 1st Round 1998 P2"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v1.pol1998"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v1.pol2001",
+   "label": "Polish 3rd Round 2001 P1",
+   "aliases": [
+    "ineq.v1.pol2001",
+    "Polish 3rd Round 2001 P1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v1.pol2001"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v1.pol2024",
+   "label": "Polish 2nd Round 2024 P5",
+   "aliases": [
+    "ineq.v1.pol2024",
+    "Polish 2nd Round 2024 P5"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v1.pol2024"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v1.romania2018",
+   "label": "Romania National 2018 Grade 8 P3",
+   "aliases": [
+    "ineq.v1.romania2018",
+    "Romania National 2018 Grade 8 P3",
+    "aops:20260823205341765418_3894",
+    "2018 Romania National Olympiad | 2018 Contests | AoPS Yearly Contest Collections"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v1.romania2018"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341765418_3894",
+     "source": "2018 Romania National Olympiad | 2018 Contests | AoPS Yearly Contest Collections",
+     "contest": "Romania National Olympiad",
+     "year": 2018,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v1.romania2018",
+     "bank": "aops",
+     "source_id": "aops:20260823205341765418_3894",
+     "statement_match": "AI checked mathematical statement; not official-source verification",
+     "question_sha256": "bc1769a6ab6e1410edbadcda5e034aaa40087f08a189f440099698e1e27589e2"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v1.russia1995",
+   "label": "Russian Federal 1995 Grade 9 P1",
+   "aliases": [
+    "ineq.v1.russia1995",
+    "Russian Federal 1995 Grade 9 P1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v1.russia1995"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v1.russia2013",
+   "label": "All-Russian 2013 Grade 11 P6",
+   "aliases": [
+    "ineq.v1.russia2013",
+    "All-Russian 2013 Grade 11 P6"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v1.russia2013"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v1.turkey2023",
+   "label": "Turkey TST 2023 P6",
+   "aliases": [
+    "ineq.v1.turkey2023",
+    "Turkey TST 2023 P6",
+    "aops:20260823205341735716_433",
+    "2023 Contests | 2023 Turkey Team Selection Test"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v1.turkey2023"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341735716_433",
+     "source": "2023 Contests | 2023 Turkey Team Selection Test",
+     "contest": "Turkey Team Selection Test",
+     "year": 2023,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v1.turkey2023",
+     "bank": "aops",
+     "source_id": "aops:20260823205341735716_433",
+     "statement_match": "AI checked mathematical statement; not official-source verification",
+     "question_sha256": "13a60f5d088b3f2badf36980bbbb931d1c5920b10addecc769aacae965302834"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v1.usamo1997",
+   "label": "USAMO 1997 P5",
+   "aliases": [
+    "ineq.v1.usamo1997",
+    "USAMO 1997 P5"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v1.usamo1997"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v1.zhautykov2019",
+   "label": "Zhautykov 2019 P2",
+   "aliases": [
+    "ineq.v1.zhautykov2019",
+    "Zhautykov 2019 P2"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v1.zhautykov2019"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v11.balkan1984",
+   "label": "Balkan MO 1984 P1",
+   "aliases": [
+    "ineq.v11.balkan1984",
+    "Balkan MO 1984 P1",
+    "aops:20260823205341774888_4962",
+    "1984 Balkan MO | International Contests | Balkan MO"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.balkan1984"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341774888_4962",
+     "source": "1984 Balkan MO | International Contests | Balkan MO",
+     "contest": "Balkan MO",
+     "year": 1984,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v11.balkan1984",
+     "bank": "aops",
+     "source_id": "aops:20260823205341774888_4962",
+     "statement_match": "正数和为1及 n/(2n−1) 下界一致",
+     "question_sha256": "5c7684c7368f76742b73c2682d4a5f3b2ed05c37fa17f9d70f340e55089a086d"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v11.baltic2006",
+   "label": "Baltic Way 2006 P2",
+   "aliases": [
+    "ineq.v11.baltic2006",
+    "Baltic Way 2006 P2",
+    "aops:20260823205341779942_5543",
+    "2006 Baltic Way | International Contests | Baltic Way"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.baltic2006"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341779942_5543",
+     "source": "2006 Baltic Way | International Contests | Baltic Way",
+     "contest": "Baltic Way",
+     "year": 2006,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v11.baltic2006",
+     "bank": "aops",
+     "source_id": "aops:20260823205341779942_5543",
+     "statement_match": "区间、59项、零和、2006界完全一致",
+     "question_sha256": "39a7c3f5e965532af98dc687d150caa179560e8ec48a676bacc0783580d7d255"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v11.csemo2006",
+   "label": "CSEMO 2006 P6",
+   "aliases": [
+    "ineq.v11.csemo2006",
+    "CSEMO 2006 P6"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.csemo2006"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v11.ctst2015",
+   "label": "CTST 2015 P16",
+   "aliases": [
+    "ineq.v11.ctst2015",
+    "CTST 2015 P16"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.ctst2015"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v11.cwmi2004",
+   "label": "CWMI 2004 P3",
+   "aliases": [
+    "ineq.v11.cwmi2004",
+    "CWMI 2004 P3"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.cwmi2004"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v11.cwmi2016",
+   "label": "CWMI 2016 P6",
+   "aliases": [
+    "ineq.v11.cwmi2016",
+    "CWMI 2016 P6"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.cwmi2016"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v11.imo1974p5",
+   "label": "IMO 1974 P5",
+   "aliases": [
+    "ineq.v11.imo1974p5",
+    "IMO 1974 P5",
+    "aops:20260823205341792635_6971",
+    "1974 IMO | International Contests | IMO"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.imo1974p5"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341792635_6971",
+     "source": "1974 IMO | International Contests | IMO",
+     "contest": "IMO",
+     "year": 1974,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v11.imo1974p5",
+     "bank": "aops",
+     "source_id": "aops:20260823205341792635_6971",
+     "statement_match": "人工式数学题面核对：四分式及值域任务一致",
+     "question_sha256": "85ecd28597dd960f0d15c96e692d3f9f470a97c2dedae55ff1da83b96cca1e86"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v11.imo1975p1",
+   "label": "IMO 1975 P1",
+   "aliases": [
+    "ineq.v11.imo1975p1",
+    "IMO 1975 P1",
+    "aops:20260823205341792706_6979",
+    "1975 IMO | International Contests | IMO"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.imo1975p1"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341792706_6979",
+     "source": "1975 IMO | International Contests | IMO",
+     "contest": "IMO",
+     "year": 1975,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v11.imo1975p1",
+     "bank": "aops",
+     "source_id": "aops:20260823205341792706_6979",
+     "statement_match": "两个有序实数列与任意排列的平方距离完全一致",
+     "question_sha256": "f7286ddf7fc7bc1126b5ddeab9d57cdcfed34f7aab362277b9fbf64f704d3fee"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v11.imo1978p5",
+   "label": "IMO 1978 P5",
+   "aliases": [
+    "ineq.v11.imo1978p5",
+    "IMO 1978 P5",
+    "aops:20260823205341792843_6994",
+    "1978 IMO | International Contests | IMO"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.imo1978p5"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341792843_6994",
+     "source": "1978 IMO | International Contests | IMO",
+     "contest": "IMO",
+     "year": 1978,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v11.imo1978p5",
+     "bank": "aops",
+     "source_id": "aops:20260823205341792843_6994",
+     "statement_match": "单射 f(k) 与互异正整数序列等价",
+     "question_sha256": "2d47c8cc8eb96e87c11442eacfa2b9721910fb6a1dd6c90c4645ad225fb6ec15"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v11.imo2000p2",
+   "label": "IMO 2000 P2",
+   "aliases": [
+    "ineq.v11.imo2000p2",
+    "IMO 2000 P2",
+    "aops:20260823205341794172_7144",
+    "International Contests | IMO | 2000 IMO"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.imo2000p2"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341794172_7144",
+     "source": "International Contests | IMO | 2000 IMO",
+     "contest": "IMO",
+     "year": 2000,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v11.imo2000p2",
+     "bank": "aops",
+     "source_id": "aops:20260823205341794172_7144",
+     "statement_match": "乘积约束与三因子完全一致",
+     "question_sha256": "b2e6556c9c98218a011fc692f0bef1040d75116dd0fc6565656374a173a1470c"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v11.imosl1979",
+   "label": "IMOSL 1979 Q15",
+   "aliases": [
+    "ineq.v11.imosl1979",
+    "IMOSL 1979 Q15"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.imosl1979"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v11.imosl2010",
+   "label": "IMOSL 2010 A2",
+   "aliases": [
+    "ineq.v11.imosl2010",
+    "IMOSL 2010 A2",
+    "加试:1302",
+    "IMOSL代数2010第2题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.imosl2010"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:1302",
+     "source": "IMOSL代数2010第2题",
+     "contest": "IMOSL",
+     "year": 2010,
+     "number": 2,
+     "raw_score": 3.2,
+     "difficulty": 5
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v11.imosl2010",
+     "bank": "shuzhimi",
+     "source_id": "加试:1302",
+     "statement_match": "一二次约束及双侧目标一致",
+     "question_sha256": "3127d7d59acae19497d160f9f7dbfd91896414af899f1dfa7851257ba4d9947c"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v11.imosl2017",
+   "label": "IMOSL 2017 A1",
+   "aliases": [
+    "ineq.v11.imosl2017",
+    "IMOSL 2017 A1",
+    "加试:1347",
+    "IMOSL代数2017第1题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.imosl2017"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:1347",
+     "source": "IMOSL代数2017第1题",
+     "contest": "IMOSL",
+     "year": 2017,
+     "number": 1,
+     "raw_score": 2.1,
+     "difficulty": 3
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v11.imosl2017",
+     "bank": "shuzhimi",
+     "source_id": "加试:1347",
+     "statement_match": "M>1等价于a_i不全为1；其余数学条件一致",
+     "question_sha256": "0c786e7dfb81fafb53b450f8d629145143ba6da38f21b5d9a4b7499a6082f25a"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v11.iran2021",
+   "label": "Iran 3rd Round 2021 A1",
+   "aliases": [
+    "ineq.v11.iran2021",
+    "Iran 3rd Round 2021 A1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.iran2021"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v11.japan1997",
+   "label": "Japan Final Round 1997 P2",
+   "aliases": [
+    "ineq.v11.japan1997",
+    "Japan Final Round 1997 P2"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.japan1997"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v11.korea2008",
+   "label": "Korea National 2008 P2",
+   "aliases": [
+    "ineq.v11.korea2008",
+    "Korea National 2008 P2",
+    "aops:20260823205341874038_14782",
+    "Korea National Olympiad | 2008 Korean National Olympiad | National and Regional Contests"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.korea2008"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341874038_14782",
+     "source": "Korea National Olympiad | 2008 Korean National Olympiad | National and Regional Contests",
+     "contest": "Korean National Olympiad",
+     "year": 2008,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v11.korea2008",
+     "bank": "aops",
+     "source_id": "aops:20260823205341874038_14782",
+     "statement_match": "xi>i及最值表达式一致",
+     "question_sha256": "f1fef9c5a726c7a7cb6990660819c523651fdf8dab26fceab07f5dd2a70b6486"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v11.korea2011",
+   "label": "Korea Final Round 2011 P4",
+   "aliases": [
+    "ineq.v11.korea2011",
+    "Korea Final Round 2011 P4"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.korea2011"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v11.mrO398",
+   "label": "Mathematical Reflections O398",
+   "aliases": [
+    "ineq.v11.mrO398",
+    "Mathematical Reflections O398"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.mrO398"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v11.nordic1990",
+   "label": "Nordic 1990 P2",
+   "aliases": [
+    "ineq.v11.nordic1990",
+    "Nordic 1990 P2"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.nordic1990"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v11.pol2020",
+   "label": "Polish 1st Round 2020 P6",
+   "aliases": [
+    "ineq.v11.pol2020",
+    "Polish 1st Round 2020 P6"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.pol2020"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v11.romania2018tst",
+   "label": "Romania TST 2018 P1",
+   "aliases": [
+    "ineq.v11.romania2018tst",
+    "Romania TST 2018 P1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.romania2018tst"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v11.romania2022",
+   "label": "Romania District 2022 Grade 9 P2",
+   "aliases": [
+    "ineq.v11.romania2022",
+    "Romania District 2022 Grade 9 P2"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.romania2022"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v11.russian1978",
+   "label": "All-Russian 1978 Grade 9 P7",
+   "aliases": [
+    "ineq.v11.russian1978",
+    "All-Russian 1978 Grade 9 P7"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.russian1978"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v11.russian2003",
+   "label": "All-Russian 2003 Grade 9 P6",
+   "aliases": [
+    "ineq.v11.russian2003",
+    "All-Russian 2003 Grade 9 P6"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.russian2003"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v11.russian2012",
+   "label": "Russian Federal 2012 Grade 9 P1",
+   "aliases": [
+    "ineq.v11.russian2012",
+    "Russian Federal 2012 Grade 9 P1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.russian2012"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v11.russian2020",
+   "label": "Russian Federal 2020 Grade 9 P10",
+   "aliases": [
+    "ineq.v11.russian2020",
+    "Russian Federal 2020 Grade 9 P10"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.russian2020"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v11.silk2014",
+   "label": "Silk Road MO 2014 P3",
+   "aliases": [
+    "ineq.v11.silk2014",
+    "Silk Road MO 2014 P3"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.silk2014"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v11.usamo1974",
+   "label": "USAMO 1974 P2",
+   "aliases": [
+    "ineq.v11.usamo1974",
+    "USAMO 1974 P2"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.usamo1974"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v11.usamo2017",
+   "label": "USAMO 2017 P6",
+   "aliases": [
+    "ineq.v11.usamo2017",
+    "USAMO 2017 P6"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.usamo2017"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v11.usatst2004",
+   "label": "USA TST 2004 P1",
+   "aliases": [
+    "ineq.v11.usatst2004",
+    "USA TST 2004 P1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.usatst2004"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v11.vietnam1977",
+   "label": "Vietnam National 1977 P5",
+   "aliases": [
+    "ineq.v11.vietnam1977",
+    "Vietnam National 1977 P5"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v11.vietnam1977"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v12.apmo2003",
+   "label": "APMO 2003 P4",
+   "aliases": [
+    "ineq.v12.apmo2003",
+    "APMO 2003 P4",
+    "aops:20260823205341773291_4779",
+    "2003 APMO | International Contests | APMO"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v12.apmo2003"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341773291_4779",
+     "source": "2003 APMO | International Contests | APMO",
+     "contest": "APMO",
+     "year": 2003,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v12.apmo2003",
+     "bank": "aops",
+     "source_id": "aops:20260823205341773291_4779",
+     "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+     "question_sha256": "72030bd8cbae1d286be04afbb4ead11828c8c32a371a82051dc75733303737b6"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v12.baltic1990",
+   "label": "Baltic Way 1990 P4",
+   "aliases": [
+    "ineq.v12.baltic1990",
+    "Baltic Way 1990 P4",
+    "aops:20260823205341777464_5257",
+    "International Contests | Baltic Way | 1990 Baltic Way"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v12.baltic1990"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341777464_5257",
+     "source": "International Contests | Baltic Way | 1990 Baltic Way",
+     "contest": "Baltic Way",
+     "year": 1990,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v12.baltic1990",
+     "bank": "aops",
+     "source_id": "aops:20260823205341777464_5257",
+     "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+     "question_sha256": "016b92b50b4c077d252ea131ef8c01065f17c2765109eb96268bfe6486b4d4b8"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v12.bulgaria2009",
+   "label": "Bulgaria National 2009 P6",
+   "aliases": [
+    "ineq.v12.bulgaria2009",
+    "Bulgaria National 2009 P6"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v12.bulgaria2009"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v12.cwmi2018",
+   "label": "CWMI 2018 P6",
+   "aliases": [
+    "ineq.v12.cwmi2018",
+    "CWMI 2018 P6"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v12.cwmi2018"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v12.cwmi2023",
+   "label": "CWMI 2023 P5",
+   "aliases": [
+    "ineq.v12.cwmi2023",
+    "CWMI 2023 P5"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v12.cwmi2023"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v12.gaolian2001",
+   "label": "高联2001 P2",
+   "aliases": [
+    "ineq.v12.gaolian2001",
+    "高联2001 P2",
+    "加试:690",
+    "高联二试2001第2题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v12.gaolian2001"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:690",
+     "source": "高联二试2001第2题",
+     "contest": "高联二试",
+     "year": 2001,
+     "number": 2,
+     "raw_score": 4.0,
+     "difficulty": 5
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v12.gaolian2001",
+     "bank": "shuzhimi",
+     "source_id": "加试:690",
+     "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+     "question_sha256": "f65933083e1aa2c467f81df808b649622a317f59650755e8a09162b0428d945a"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v12.gaolian2019",
+   "label": "高联2019 P2",
+   "aliases": [
+    "ineq.v12.gaolian2019",
+    "高联2019 P2",
+    "加试:785",
+    "高联二试2019A第2题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v12.gaolian2019"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:785",
+     "source": "高联二试2019A第2题",
+     "contest": "高联二试",
+     "year": 2019,
+     "number": 2,
+     "raw_score": 3.3,
+     "difficulty": 5
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v12.gaolian2019",
+     "bank": "shuzhimi",
+     "source_id": "加试:785",
+     "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+     "question_sha256": "a6618119e073821596ece70e38aa1360773acd9ff748f1db5b347859de37af14"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v12.imo1983p6",
+   "label": "IMO 1983 P6",
+   "aliases": [
+    "ineq.v12.imo1983p6",
+    "IMO 1983 P6",
+    "aops:20260823205341793276_7043",
+    "IMO | International Contests | 1983 IMO"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v12.imo1983p6"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341793276_7043",
+     "source": "IMO | International Contests | 1983 IMO",
+     "contest": "IMO",
+     "year": 1983,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v12.imo1983p6",
+     "bank": "aops",
+     "source_id": "aops:20260823205341793276_7043",
+     "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+     "question_sha256": "eea03e2b7974ae1baa00e43e5526ec226211944c64904633f4f3888d614c04f3"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v12.imo2003p5",
+   "label": "IMO 2003 P5",
+   "aliases": [
+    "ineq.v12.imo2003p5",
+    "IMO 2003 P5"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v12.imo2003p5"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v12.imo2008p2",
+   "label": "IMO 2008 P2",
+   "aliases": [
+    "ineq.v12.imo2008p2",
+    "IMO 2008 P2",
+    "aops:20260823205341794594_7192",
+    "2008 IMO | International Contests | IMO",
+    "加试:1001",
+    "IMO2008第2题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v12.imo2008p2"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341794594_7192",
+     "source": "2008 IMO | International Contests | IMO",
+     "contest": "IMO",
+     "year": 2008,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    },
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:1001",
+     "source": "IMO2008第2题",
+     "contest": "IMO",
+     "year": 2008,
+     "number": 2,
+     "raw_score": 2.7,
+     "difficulty": 4
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v12.imo2008p2",
+     "bank": "shuzhimi",
+     "source_id": "加试:1001",
+     "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+     "question_sha256": "853ad7e4b68ab4404b18dd7a06b7fd43800f3c15134980b5726079f774cff39b"
+    },
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v12.imo2008p2",
+     "bank": "aops",
+     "source_id": "aops:20260823205341794594_7192",
+     "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+     "question_sha256": "d2513412ce5ca987b34295af07ea2ac8cd57ed312e8a18e3d327621574159638"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v12.imosl1974q4",
+   "label": "IMOSL 1974 Q4",
+   "aliases": [
+    "ineq.v12.imosl1974q4",
+    "IMOSL 1974 Q4"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v12.imosl1974q4"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v12.imosl1997q19",
+   "label": "IMOSL 1997 Q19",
+   "aliases": [
+    "ineq.v12.imosl1997q19",
+    "IMOSL 1997 Q19"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v12.imosl1997q19"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v12.imosl2006a4",
+   "label": "IMOSL 2006 A4",
+   "aliases": [
+    "ineq.v12.imosl2006a4",
+    "IMOSL 2006 A4",
+    "aops:20260823205341807311_8600",
+    "International Contests | IMO Shortlist | 2006 IMO Shortlist",
+    "加试:1278",
+    "IMOSL代数2006第4题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v12.imosl2006a4"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341807311_8600",
+     "source": "International Contests | IMO Shortlist | 2006 IMO Shortlist",
+     "contest": "IMOSL",
+     "year": 2006,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    },
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:1278",
+     "source": "IMOSL代数2006第4题",
+     "contest": "IMOSL",
+     "year": 2006,
+     "number": 4,
+     "raw_score": 3.2,
+     "difficulty": 5
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v12.imosl2006a4",
+     "bank": "shuzhimi",
+     "source_id": "加试:1278",
+     "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+     "question_sha256": "0bc5f31cb8a6752c3468f03888ed2e8a054c9db361d04dd45e45a5345879e461"
+    },
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v12.imosl2006a4",
+     "bank": "aops",
+     "source_id": "aops:20260823205341807311_8600",
+     "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+     "question_sha256": "73685e054763f98205cd2b4012e12840a80ff5bab1671720a31dd5b1dbc990d9"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v12.imosl2010a3",
+   "label": "IMOSL 2010 A3",
+   "aliases": [
+    "ineq.v12.imosl2010a3",
+    "IMOSL 2010 A3",
+    "加试:1303",
+    "IMOSL代数2010第3题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v12.imosl2010a3"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:1303",
+     "source": "IMOSL代数2010第3题",
+     "contest": "IMOSL",
+     "year": 2010,
+     "number": 3,
+     "raw_score": 3.1,
+     "difficulty": 4
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v12.imosl2010a3",
+     "bank": "shuzhimi",
+     "source_id": "加试:1303",
+     "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+     "question_sha256": "9a63d1e1bc4eae285746a2eee470114d4b1a46c24f3b89e649d0f5bee7c8e321"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v12.iran2016",
+   "label": "Iran 2nd Round 2016 P1",
+   "aliases": [
+    "ineq.v12.iran2016",
+    "Iran 2nd Round 2016 P1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v12.iran2016"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v12.korea2006",
+   "label": "Korea Final Round 2006 P4",
+   "aliases": [
+    "ineq.v12.korea2006",
+    "Korea Final Round 2006 P4"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v12.korea2006"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v12.korea2016",
+   "label": "Korea National 2016 P6",
+   "aliases": [
+    "ineq.v12.korea2016",
+    "Korea National 2016 P6",
+    "aops:20260823205341874134_14793",
+    "2016 Korea National Olympiad | Korea National Olympiad | National and Regional Contests"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v12.korea2016"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341874134_14793",
+     "source": "2016 Korea National Olympiad | Korea National Olympiad | National and Regional Contests",
+     "contest": "Korea National Olympiad",
+     "year": 2016,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v12.korea2016",
+     "bank": "aops",
+     "source_id": "aops:20260823205341874134_14793",
+     "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+     "question_sha256": "e9a137fa242fe70ff7dd31be94c55e84c65fc049ae3590e6dbb43aa28eaee741"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v12.romania2000",
+   "label": "Romania National 2000 Grade 9 P3",
+   "aliases": [
+    "ineq.v12.romania2000",
+    "Romania National 2000 Grade 9 P3"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v12.romania2000"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v12.romania2008",
+   "label": "Romania District 2008 Grade 9 P1",
+   "aliases": [
+    "ineq.v12.romania2008",
+    "Romania District 2008 Grade 9 P1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v12.romania2008"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v12.russian1978",
+   "label": "All-Russian 1978 Grade 10 P7",
+   "aliases": [
+    "ineq.v12.russian1978",
+    "All-Russian 1978 Grade 10 P7"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v12.russian1978"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v12.russian1993",
+   "label": "Russian Federal 1993 Grade 9 P1",
+   "aliases": [
+    "ineq.v12.russian1993",
+    "Russian Federal 1993 Grade 9 P1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v12.russian1993"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v12.russian2000",
+   "label": "All-Russian 2000 Grade 10 P2",
+   "aliases": [
+    "ineq.v12.russian2000",
+    "All-Russian 2000 Grade 10 P2"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v12.russian2000"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v12.russian2015",
+   "label": "Russian Federal 2015 Grade 9 P7",
+   "aliases": [
+    "ineq.v12.russian2015",
+    "Russian Federal 2015 Grade 9 P7"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v12.russian2015"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v12.simon2018",
+   "label": "Simon Marais MC 2018 B1",
+   "aliases": [
+    "ineq.v12.simon2018",
+    "Simon Marais MC 2018 B1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v12.simon2018"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v12.sp2016",
+   "label": "Saint Petersburg MO 2016 Grade 8 P7",
+   "aliases": [
+    "ineq.v12.sp2016",
+    "Saint Petersburg MO 2016 Grade 8 P7"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v12.sp2016"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v12.turkey2017",
+   "label": "Turkey 2nd Round 2017 P5",
+   "aliases": [
+    "ineq.v12.turkey2017",
+    "Turkey 2nd Round 2017 P5"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v12.turkey2017"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v12.usamo2014",
+   "label": "USAMO 2014 P1",
+   "aliases": [
+    "ineq.v12.usamo2014",
+    "USAMO 2014 P1",
+    "加试:2625",
+    "美国数学奥林匹克2014第1题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v12.usamo2014"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:2625",
+     "source": "美国数学奥林匹克2014第1题",
+     "contest": "美国数学奥林匹克",
+     "year": 2014,
+     "number": 1,
+     "raw_score": 2.4,
+     "difficulty": 3
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v12.usamo2014",
+     "bank": "shuzhimi",
+     "source_id": "加试:2625",
+     "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+     "question_sha256": "45325e1b5eb9a5445dd12b235781ded095b407d53b19f3795afea91de06454be"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v12.vietnam2008",
+   "label": "Vietnam National 2008 P6",
+   "aliases": [
+    "ineq.v12.vietnam2008",
+    "Vietnam National 2008 P6",
+    "aops:20260823205341913806_19306",
+    "2008 Vietnam National Olympiad | Vietnam National Olympiad | National and Regional Contests"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v12.vietnam2008"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341913806_19306",
+     "source": "2008 Vietnam National Olympiad | Vietnam National Olympiad | National and Regional Contests",
+     "contest": "Vietnam National Olympiad",
+     "year": 2008,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v12.vietnam2008",
+     "bank": "aops",
+     "source_id": "aops:20260823205341913806_19306",
+     "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+     "question_sha256": "a545e135fa1ef8713a05465e4f17eeaf9412750af331ce789ec0c57827b9312f"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v12.zhongdeng529",
+   "label": "中等数学高529",
+   "aliases": [
+    "ineq.v12.zhongdeng529",
+    "中等数学高529"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v12.zhongdeng529"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v13.baltic1997",
+   "label": "Baltic Way 1997 P4",
+   "aliases": [
+    "ineq.v13.baltic1997",
+    "Baltic Way 1997 P4",
+    "aops:20260823205341778571_5384",
+    "International Contests | Baltic Way | 1997 Baltic Way"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v13.baltic1997"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341778571_5384",
+     "source": "International Contests | Baltic Way | 1997 Baltic Way",
+     "contest": "Baltic Way",
+     "year": 1997,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v13.baltic1997",
+     "bank": "aops",
+     "source_id": "aops:20260823205341778571_5384",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+     "question_sha256": "337d2eb20a0ae487eb08f910ba17d7558f670f45f43b3e3b7027f3b19082420a"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v13.british2007",
+   "label": "British 1st Round 2007 P5",
+   "aliases": [
+    "ineq.v13.british2007",
+    "British 1st Round 2007 P5"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v13.british2007"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v13.cgmo2015",
+   "label": "CGMO 2015 P7",
+   "aliases": [
+    "ineq.v13.cgmo2015",
+    "CGMO 2015 P7",
+    "加试:340",
+    "女子2015第7题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v13.cgmo2015"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:340",
+     "source": "女子2015第7题",
+     "contest": "女子",
+     "year": 2015,
+     "number": 7,
+     "raw_score": 2.7,
+     "difficulty": 4
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v13.cgmo2015",
+     "bank": "shuzhimi",
+     "source_id": "加试:340",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+     "question_sha256": "521baffdd9b7ef0269d95319f2dc24345dee824bda9e5bed1203c1e26ccc069c"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v13.cgmo2025",
+   "label": "CGMO 2025 P6",
+   "aliases": [
+    "ineq.v13.cgmo2025",
+    "CGMO 2025 P6",
+    "加试:418",
+    "女子2025第6题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v13.cgmo2025"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:418",
+     "source": "女子2025第6题",
+     "contest": "女子",
+     "year": 2025,
+     "number": 6,
+     "raw_score": 3.7,
+     "difficulty": 5
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v13.cgmo2025",
+     "bank": "shuzhimi",
+     "source_id": "加试:418",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+     "question_sha256": "662888e5ef76dab742d14e8026d25c133485c1b538297def3fadcacacc0b59c8"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v13.cmo2012p4",
+   "label": "CMO 2012 P4",
+   "aliases": [
+    "ineq.v13.cmo2012p4",
+    "CMO 2012 P4",
+    "加试:899",
+    "CMO2012第4题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v13.cmo2012p4"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:899",
+     "source": "CMO2012第4题",
+     "contest": "CMO",
+     "year": 2012,
+     "number": 4,
+     "raw_score": 3.0,
+     "difficulty": 4
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v13.cmo2012p4",
+     "bank": "shuzhimi",
+     "source_id": "加试:899",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+     "question_sha256": "e2ed95fdcf86a156701d43d4770dd0862695c559ad739585884e4f54a42c15f8"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v13.cps2001",
+   "label": "Czech-Polish-Slovak Match 2001 P1",
+   "aliases": [
+    "ineq.v13.cps2001",
+    "Czech-Polish-Slovak Match 2001 P1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v13.cps2001"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v13.ctst2010p1",
+   "label": "CTST 2010 P1",
+   "aliases": [
+    "ineq.v13.ctst2010p1",
+    "CTST 2010 P1",
+    "加试:3108",
+    "中国TST2010第1题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v13.ctst2010p1"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:3108",
+     "source": "中国TST2010第1题",
+     "contest": "中国TST",
+     "year": 2010,
+     "number": 1,
+     "raw_score": 3.6,
+     "difficulty": 5
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v13.ctst2010p1",
+     "bank": "shuzhimi",
+     "source_id": "加试:3108",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification; PDF adds equality question",
+     "question_sha256": "847430770d3615a6a5465220b78565146350e4e5fa7e50b1615b80b95e90f075"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v13.cwmi2018p2",
+   "label": "CWMI 2018 P2",
+   "aliases": [
+    "ineq.v13.cwmi2018p2",
+    "CWMI 2018 P2"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v13.cwmi2018p2"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v13.gaolian2018",
+   "label": "高联2018 P1",
+   "aliases": [
+    "ineq.v13.gaolian2018",
+    "高联2018 P1",
+    "加试:776",
+    "高联二试2018A第1题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v13.gaolian2018"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:776",
+     "source": "高联二试2018A第1题",
+     "contest": "高联二试",
+     "year": 2018,
+     "number": 1,
+     "raw_score": 2.8,
+     "difficulty": 4
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v13.gaolian2018",
+     "bank": "shuzhimi",
+     "source_id": "加试:776",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+     "question_sha256": "d43435d9e3cd7d2149fc122246f41f9e3aa66cfdbfcbc7dfd1a66eba1917ad65"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v13.gaolian2021",
+   "label": "高联2021 A2 P3",
+   "aliases": [
+    "ineq.v13.gaolian2021",
+    "高联2021 A2 P3"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v13.gaolian2021"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v13.german2015",
+   "label": "German National 2015 P6",
+   "aliases": [
+    "ineq.v13.german2015",
+    "German National 2015 P6",
+    "aops:20260823205341756996_2917",
+    "2015 German National Olympiad | 2015 Contests | AoPS Yearly Contest Collections"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v13.german2015"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341756996_2917",
+     "source": "2015 German National Olympiad | 2015 Contests | AoPS Yearly Contest Collections",
+     "contest": "German National Olympiad",
+     "year": 2015,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v13.german2015",
+     "bank": "aops",
+     "source_id": "aops:20260823205341756996_2917",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+     "question_sha256": "2eb1851e13d011a804b42dd1af76ab156869aad3bd2706b726c78fc6fd86b150"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v13.imo1999p2",
+   "label": "IMO 1999 P2",
+   "aliases": [
+    "ineq.v13.imo1999p2",
+    "IMO 1999 P2",
+    "aops:20260823205341794137_7140",
+    "1999 IMO | International Contests | IMO"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v13.imo1999p2"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341794137_7140",
+     "source": "1999 IMO | International Contests | IMO",
+     "contest": "IMO",
+     "year": 1999,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v13.imo1999p2",
+     "bank": "aops",
+     "source_id": "aops:20260823205341794137_7140",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+     "question_sha256": "f03870398817b057fd97da07ccab499cbb354d3256a836a589dba3926968d89d"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v13.imo2021p2",
+   "label": "IMO 2021 P2",
+   "aliases": [
+    "ineq.v13.imo2021p2",
+    "IMO 2021 P2",
+    "aops:20260823205341794699_7204",
+    "International Contests | 2021 IMO | IMO",
+    "加试:1072",
+    "IMO2021第2题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v13.imo2021p2"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341794699_7204",
+     "source": "International Contests | 2021 IMO | IMO",
+     "contest": "IMO",
+     "year": 2021,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    },
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:1072",
+     "source": "IMO2021第2题",
+     "contest": "IMO",
+     "year": 2021,
+     "number": 2,
+     "raw_score": 5.1,
+     "difficulty": 5
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v13.imo2021p2",
+     "bank": "shuzhimi",
+     "source_id": "加试:1072",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+     "question_sha256": "510674dff83b42cd1680c6c3874503beeb03a345e07474055654143da6d87b64"
+    },
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v13.imo2021p2",
+     "bank": "aops",
+     "source_id": "aops:20260823205341794699_7204",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification; AoPS omits explicit positive-integer n wording, implicit finite list",
+     "question_sha256": "a1adc0b8f2558b6c22712edd785cf487428829294648b44fa310fefa748d7b73"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v13.imosl1993a9",
+   "label": "IMOSL 1993 A9",
+   "aliases": [
+    "ineq.v13.imosl1993a9",
+    "IMOSL 1993 A9",
+    "aops:20260823205341804938_8338",
+    "International Contests | 1993 IMO Shortlist | IMO Shortlist"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v13.imosl1993a9"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341804938_8338",
+     "source": "International Contests | 1993 IMO Shortlist | IMO Shortlist",
+     "contest": "IMOSL",
+     "year": 1993,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v13.imosl1993a9",
+     "bank": "aops",
+     "source_id": "aops:20260823205341804938_8338",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+     "question_sha256": "8a0bfeac8285e48cbaa6609d3eefb5381eced7ac8b9451a4956a3b4052b98734"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v13.imosl2016a1",
+   "label": "IMOSL 2016 A1",
+   "aliases": [
+    "ineq.v13.imosl2016a1",
+    "IMOSL 2016 A1",
+    "aops:20260823205341807768_8652",
+    "2016 IMO Shortlist | International Contests | IMO Shortlist",
+    "加试:1340",
+    "IMOSL代数2016第1题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v13.imosl2016a1"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341807768_8652",
+     "source": "2016 IMO Shortlist | International Contests | IMO Shortlist",
+     "contest": "IMOSL",
+     "year": 2016,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    },
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:1340",
+     "source": "IMOSL代数2016第1题",
+     "contest": "IMOSL",
+     "year": 2016,
+     "number": 1,
+     "raw_score": 3.4,
+     "difficulty": 5
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v13.imosl2016a1",
+     "bank": "shuzhimi",
+     "source_id": "加试:1340",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+     "question_sha256": "43bf76e086434901d997a003fb355687c3ddbbe70f0008f347da3d5ec091ea92"
+    },
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v13.imosl2016a1",
+     "bank": "aops",
+     "source_id": "aops:20260823205341807768_8652",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+     "question_sha256": "34d0794704cde3fdbc7b5aac6e37295819b6a03f46f88d50604782762a601807"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v13.iran1998",
+   "label": "Iran 2nd Round 1998 P1",
+   "aliases": [
+    "ineq.v13.iran1998",
+    "Iran 2nd Round 1998 P1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v13.iran1998"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v13.iran2020",
+   "label": "Iran 3rd Round 2020 A2",
+   "aliases": [
+    "ineq.v13.iran2020",
+    "Iran 3rd Round 2020 A2"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v13.iran2020"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v13.polish2021",
+   "label": "Polish 3rd Round 2021 P2",
+   "aliases": [
+    "ineq.v13.polish2021",
+    "Polish 3rd Round 2021 P2"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v13.polish2021"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v13.putnam2018",
+   "label": "Putnam 2018 A3",
+   "aliases": [
+    "ineq.v13.putnam2018",
+    "Putnam 2018 A3"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v13.putnam2018"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v13.romania1999",
+   "label": "Romania TST 1999 P4",
+   "aliases": [
+    "ineq.v13.romania1999",
+    "Romania TST 1999 P4"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v13.romania1999"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v13.russian2007",
+   "label": "Russian Federal 2007 Grade 11 P8",
+   "aliases": [
+    "ineq.v13.russian2007",
+    "Russian Federal 2007 Grade 11 P8"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v13.russian2007"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v13.russian2018",
+   "label": "All-Russian 2018 Grade 11 P2",
+   "aliases": [
+    "ineq.v13.russian2018",
+    "All-Russian 2018 Grade 11 P2"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v13.russian2018"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v13.usamo1989",
+   "label": "USAMO 1989 P5",
+   "aliases": [
+    "ineq.v13.usamo1989",
+    "USAMO 1989 P5"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v13.usamo1989"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v14.apmo1996p5",
+   "label": "APMO 1996 P5",
+   "aliases": [
+    "ineq.v14.apmo1996p5",
+    "APMO 1996 P5",
+    "aops:20260823205341772995_4745",
+    "International Contests | 1996 APMO | APMO"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v14.apmo1996p5"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341772995_4745",
+     "source": "International Contests | 1996 APMO | APMO",
+     "contest": "APMO",
+     "year": 1996,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v14.apmo1996p5",
+     "bank": "aops",
+     "source_id": "aops:20260823205341772995_4745",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+     "question_sha256": "c20a860c5c56d4cf7b0349cc69115712f15d2618fd35028b22be807ccde881ed"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v14.apmo2002p1",
+   "label": "APMO 2002 P1",
+   "aliases": [
+    "ineq.v14.apmo2002p1",
+    "APMO 2002 P1",
+    "aops:20260823205341773223_4771",
+    "International Contests | 2002 APMO | APMO"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v14.apmo2002p1"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341773223_4771",
+     "source": "International Contests | 2002 APMO | APMO",
+     "contest": "APMO",
+     "year": 2002,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v14.apmo2002p1",
+     "bank": "aops",
+     "source_id": "aops:20260823205341773223_4771",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+     "question_sha256": "50fc075ac4a0b23c8c42b9e50a66b7bc0962e4e8e7bab4375723a3c881e9e2f4"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v14.canada2017p1",
+   "label": "Canada National 2017 P1",
+   "aliases": [
+    "ineq.v14.canada2017p1",
+    "Canada National 2017 P1",
+    "aops:20260823205341761859_3478",
+    "2017 Contests | 2017 Canada National Olympiad | AoPS Yearly Contest Collections"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v14.canada2017p1"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341761859_3478",
+     "source": "2017 Contests | 2017 Canada National Olympiad | AoPS Yearly Contest Collections",
+     "contest": "Canada National Olympiad",
+     "year": 2017,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v14.canada2017p1",
+     "bank": "aops",
+     "source_id": "aops:20260823205341761859_3478",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+     "question_sha256": "4eba5820eeea361fe6b5fd2fb5de4a50278a73684eda274f9cc4492c41bc9a8e"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v14.cmo1992p2",
+   "label": "CMO 1992 P2",
+   "aliases": [
+    "ineq.v14.cmo1992p2",
+    "CMO 1992 P2"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v14.cmo1992p2"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v14.cmo2017p6",
+   "label": "CMO 2017 P6",
+   "aliases": [
+    "ineq.v14.cmo2017p6",
+    "CMO 2017 P6",
+    "加试:930",
+    "CMO2017第6题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v14.cmo2017p6"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:930",
+     "source": "CMO2017第6题",
+     "contest": "CMO",
+     "year": 2017,
+     "number": 6,
+     "raw_score": 4.2,
+     "difficulty": 5
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v14.cmo2017p6",
+     "bank": "shuzhimi",
+     "source_id": "加试:930",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+     "question_sha256": "d912c2be7218d842b2426d8bcfcc6a51d4c223f0b2731d11b01621c7468dfd26"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v14.csemo2019p6",
+   "label": "CSEMO 2019 Grade 10 P6",
+   "aliases": [
+    "ineq.v14.csemo2019p6",
+    "CSEMO 2019 Grade 10 P6"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v14.csemo2019p6"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v14.ctst2005p6",
+   "label": "CTST 2005 P6",
+   "aliases": [
+    "ineq.v14.ctst2005p6",
+    "CTST 2005 P6",
+    "加试:3008",
+    "中国TST2005第6题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v14.ctst2005p6"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:3008",
+     "source": "中国TST2005第6题",
+     "contest": "中国TST",
+     "year": 2005,
+     "number": 6,
+     "raw_score": 3.5,
+     "difficulty": 5
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v14.ctst2005p6",
+     "bank": "shuzhimi",
+     "source_id": "加试:3008",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+     "question_sha256": "0b5275b589a08009bb3c5f6de1bf43af8d131b4666287dc47dd0d28cb1a0fdbd"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v14.ctst2010p11",
+   "label": "CTST 2010 P11",
+   "aliases": [
+    "ineq.v14.ctst2010p11",
+    "CTST 2010 P11",
+    "加试:3099",
+    "中国TST2010第11题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v14.ctst2010p11"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:3099",
+     "source": "中国TST2010第11题",
+     "contest": "中国TST",
+     "year": 2010,
+     "number": 11,
+     "raw_score": 4.1,
+     "difficulty": 5
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v14.ctst2010p11",
+     "bank": "shuzhimi",
+     "source_id": "加试:3099",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+     "question_sha256": "e4d9d143ce1a46d54769b62698a7452e469a06f58ef3acfc78a802fa061115d2"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v14.ctst2017p2",
+   "label": "CTST 2017 P2",
+   "aliases": [
+    "ineq.v14.ctst2017p2",
+    "CTST 2017 P2",
+    "加试:3235",
+    "中国TST2017第2题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v14.ctst2017p2"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:3235",
+     "source": "中国TST2017第2题",
+     "contest": "中国TST",
+     "year": 2017,
+     "number": 2,
+     "raw_score": 5.6,
+     "difficulty": 5
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v14.ctst2017p2",
+     "bank": "shuzhimi",
+     "source_id": "加试:3235",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+     "question_sha256": "ac3d6ba8e7c32e998336d52ff6a926cd436dcfa1606a33f62a64ca5a53574242"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v14.ctst2018p11",
+   "label": "CTST 2018 P11",
+   "aliases": [
+    "ineq.v14.ctst2018p11",
+    "CTST 2018 P11",
+    "加试:3244",
+    "中国TST2018第11题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v14.ctst2018p11"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:3244",
+     "source": "中国TST2018第11题",
+     "contest": "中国TST",
+     "year": 2018,
+     "number": 11,
+     "raw_score": 5.2,
+     "difficulty": 5
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v14.ctst2018p11",
+     "bank": "shuzhimi",
+     "source_id": "加试:3244",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+     "question_sha256": "e87f2313bd82357afca1b1de139002f393b3b476b9c4da77ff40387ca28303d5"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v14.cwmi2017p8",
+   "label": "CWMI 2017 P8",
+   "aliases": [
+    "ineq.v14.cwmi2017p8",
+    "CWMI 2017 P8"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v14.cwmi2017p8"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v14.cwmi2018p1",
+   "label": "CWMI 2018 P1",
+   "aliases": [
+    "ineq.v14.cwmi2018p1",
+    "CWMI 2018 P1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v14.cwmi2018p1"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v14.japan2008p12",
+   "label": "Japan Qualifying 2008 P12",
+   "aliases": [
+    "ineq.v14.japan2008p12",
+    "Japan Qualifying 2008 P12"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v14.japan2008p12"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v14.miklos1953",
+   "label": "Miklos Schweitzer 1953 P1",
+   "aliases": [
+    "ineq.v14.miklos1953",
+    "Miklos Schweitzer 1953 P1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v14.miklos1953"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v14.nordic1988p2",
+   "label": "Nordic 1988 P2",
+   "aliases": [
+    "ineq.v14.nordic1988p2",
+    "Nordic 1988 P2",
+    "aops:20260823205341818375_9896",
+    "International Contests | Nordic | 1988 Nordic"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v14.nordic1988p2"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341818375_9896",
+     "source": "International Contests | Nordic | 1988 Nordic",
+     "contest": "Nordic",
+     "year": 1988,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v14.nordic1988p2",
+     "bank": "aops",
+     "source_id": "aops:20260823205341818375_9896",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+     "question_sha256": "494196556de15370e5ab90428a0d1a2ae176d46feb55a808c78a4fcacd47382a"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v14.romania2012",
+   "label": "Romania National 2012 Grade 10 P3",
+   "aliases": [
+    "ineq.v14.romania2012",
+    "Romania National 2012 Grade 10 P3"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v14.romania2012"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v14.romania2016",
+   "label": "Romania National 2016 Grade 10 P2",
+   "aliases": [
+    "ineq.v14.romania2016",
+    "Romania National 2016 Grade 10 P2"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v14.romania2016"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v14.usamo1993p1",
+   "label": "USAMO 1993 P1",
+   "aliases": [
+    "ineq.v14.usamo1993p1",
+    "USAMO 1993 P1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v14.usamo1993p1"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v15.british2004p3",
+   "label": "British 2nd Round 2004 P3",
+   "aliases": [
+    "ineq.v15.british2004p3",
+    "British 2nd Round 2004 P3"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v15.british2004p3"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v15.cgmo2005p5",
+   "label": "CGMO 2005 P5",
+   "aliases": [
+    "ineq.v15.cgmo2005p5",
+    "CGMO 2005 P5",
+    "加试:259",
+    "女子2005第5题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v15.cgmo2005p5"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:259",
+     "source": "女子2005第5题",
+     "contest": "女子",
+     "year": 2005,
+     "number": 5,
+     "raw_score": 1.9,
+     "difficulty": 2
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v15.cgmo2005p5",
+     "bank": "shuzhimi",
+     "source_id": "加试:259",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+     "question_sha256": "71ae9ec27487f23552186638397d032ebcfa441838945e600b0ea6559a922ca8"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v15.cgmo2008p2",
+   "label": "CGMO 2008 P2",
+   "aliases": [
+    "ineq.v15.cgmo2008p2",
+    "CGMO 2008 P2",
+    "加试:280",
+    "女子2008第2题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v15.cgmo2008p2"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:280",
+     "source": "女子2008第2题",
+     "contest": "女子",
+     "year": 2008,
+     "number": 2,
+     "raw_score": 2.2,
+     "difficulty": 3
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v15.cgmo2008p2",
+     "bank": "shuzhimi",
+     "source_id": "加试:280",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+     "question_sha256": "6779a69ae65709a2f75fcaea644bc32165128700b15bb6512d2c7c4d431c18b4"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v15.cmo1988p4",
+   "label": "CMO 1988 P4",
+   "aliases": [
+    "ineq.v15.cmo1988p4",
+    "CMO 1988 P4",
+    "aops:20260823205341857599_12911",
+    "China National Olympiad | 1988 China National Olympiad | National and Regional Contests"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v15.cmo1988p4"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341857599_12911",
+     "source": "China National Olympiad | 1988 China National Olympiad | National and Regional Contests",
+     "contest": "CMO",
+     "year": 1988,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v15.cmo1988p4",
+     "bank": "aops",
+     "source_id": "aops:20260823205341857599_12911",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+     "question_sha256": "8a9a7df5f836e3eff4a5f6cd3caee7da675be546fb440c0b7485db39b8d5f0cf"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v15.imosl1998a1",
+   "label": "IMOSL 1998 A1",
+   "aliases": [
+    "ineq.v15.imosl1998a1",
+    "IMOSL 1998 A1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v15.imosl1998a1"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v15.imosl2010a8",
+   "label": "IMOSL 2010 A8",
+   "aliases": [
+    "ineq.v15.imosl2010a8",
+    "IMOSL 2010 A8",
+    "加试:1308",
+    "IMOSL代数2010第8题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v15.imosl2010a8"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:1308",
+     "source": "IMOSL代数2010第8题",
+     "contest": "IMOSL",
+     "year": 2010,
+     "number": 8,
+     "raw_score": 4.6,
+     "difficulty": 5
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v15.imosl2010a8",
+     "bank": "shuzhimi",
+     "source_id": "加试:1308",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+     "question_sha256": "18c23e8997b0f6967c4f57000dd2bc45ba3590116ef056697f80af7da8c94e7c"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v15.imosl2020a3",
+   "label": "IMOSL 2020 A3",
+   "aliases": [
+    "ineq.v15.imosl2020a3",
+    "IMOSL 2020 A3",
+    "加试:1370",
+    "IMOSL代数2020第3题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v15.imosl2020a3"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:1370",
+     "source": "IMOSL代数2020第3题",
+     "contest": "IMOSL",
+     "year": 2020,
+     "number": 3,
+     "raw_score": 2.8,
+     "difficulty": 4
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v15.imosl2020a3",
+     "bank": "shuzhimi",
+     "source_id": "加试:1370",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+     "question_sha256": "114f20f20123a37b13effe650cbcdc3345cce3a604b4a41416335d5132f62911"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v15.iran2014p3",
+   "label": "Iran 2nd Round 2014 P3",
+   "aliases": [
+    "ineq.v15.iran2014p3",
+    "Iran 2nd Round 2014 P3"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v15.iran2014p3"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v15.irantst2018",
+   "label": "Iran TST 2018 P2",
+   "aliases": [
+    "ineq.v15.irantst2018",
+    "Iran TST 2018 P2"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v15.irantst2018"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v15.korea2014p7",
+   "label": "Korea National 2014 P7",
+   "aliases": [
+    "ineq.v15.korea2014p7",
+    "Korea National 2014 P7",
+    "aops:20260823205341754785_2658",
+    "2014 Contests | 2014 Korea National Olympiad | AoPS Yearly Contest Collections"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v15.korea2014p7"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341754785_2658",
+     "source": "2014 Contests | 2014 Korea National Olympiad | AoPS Yearly Contest Collections",
+     "contest": "Korea National Olympiad",
+     "year": 2014,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v15.korea2014p7",
+     "bank": "aops",
+     "source_id": "aops:20260823205341754785_2658",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+     "question_sha256": "d51fead4749a2fa6356025a08f8eeaa4cf2e5539d2472a819b7c574d33a6cee4"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v15.me2017",
+   "label": "Middle European 2017 Team P2",
+   "aliases": [
+    "ineq.v15.me2017",
+    "Middle European 2017 Team P2"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v15.me2017"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v15.moscow1998",
+   "label": "Moscow MO 1998 Grade 11 P1",
+   "aliases": [
+    "ineq.v15.moscow1998",
+    "Moscow MO 1998 Grade 11 P1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v15.moscow1998"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v15.mrj253",
+   "label": "Mathematical Reflections J253",
+   "aliases": [
+    "ineq.v15.mrj253",
+    "Mathematical Reflections J253"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v15.mrj253"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v15.open2392013",
+   "label": "239 Open MO 2013 Grade 9 P8",
+   "aliases": [
+    "ineq.v15.open2392013",
+    "239 Open MO 2013 Grade 9 P8"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v15.open2392013"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v15.polish1952",
+   "label": "Polish 1st Round 1952 P3",
+   "aliases": [
+    "ineq.v15.polish1952",
+    "Polish 1st Round 1952 P3"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v15.polish1952"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v15.russian2004",
+   "label": "All-Russian 2004 Grade 10 P4",
+   "aliases": [
+    "ineq.v15.russian2004",
+    "All-Russian 2004 Grade 10 P4"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v15.russian2004"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v15.russian2023",
+   "label": "Russian Federal 2023 Grade 11 P9",
+   "aliases": [
+    "ineq.v15.russian2023",
+    "Russian Federal 2023 Grade 11 P9"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v15.russian2023"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v15.sp2010",
+   "label": "Saint Petersburg MO 2010 Grade 11 P6",
+   "aliases": [
+    "ineq.v15.sp2010",
+    "Saint Petersburg MO 2010 Grade 11 P6"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v15.sp2010"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v15.turkey2006p4",
+   "label": "Turkey 2nd Round 2006 P4",
+   "aliases": [
+    "ineq.v15.turkey2006p4",
+    "Turkey 2nd Round 2006 P4"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v15.turkey2006p4"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v15.turkey2022p4",
+   "label": "Turkey 2nd Round 2022 P4",
+   "aliases": [
+    "ineq.v15.turkey2022p4",
+    "Turkey 2nd Round 2022 P4"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v15.turkey2022p4"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v15.usamo2018p1",
+   "label": "USAMO 2018 P1",
+   "aliases": [
+    "ineq.v15.usamo2018p1",
+    "USAMO 2018 P1",
+    "加试:2649",
+    "美国数学奥林匹克2018第1题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v15.usamo2018p1"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:2649",
+     "source": "美国数学奥林匹克2018第1题",
+     "contest": "美国数学奥林匹克",
+     "year": 2018,
+     "number": 1,
+     "raw_score": 2.2,
+     "difficulty": 3
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v15.usamo2018p1",
+     "bank": "shuzhimi",
+     "source_id": "加试:2649",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+     "question_sha256": "750689b47aace36139b20f0fb128e9c8e6a06064395887ac79d7eea6b7e45743"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v15.vietnam2004p5",
+   "label": "Vietnam National 2004 P5",
+   "aliases": [
+    "ineq.v15.vietnam2004p5",
+    "Vietnam National 2004 P5",
+    "aops:20260823205341913593_19281",
+    "2004 Vietnam National Olympiad | Vietnam National Olympiad | National and Regional Contests"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v15.vietnam2004p5"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341913593_19281",
+     "source": "2004 Vietnam National Olympiad | Vietnam National Olympiad | National and Regional Contests",
+     "contest": "Vietnam National Olympiad",
+     "year": 2004,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v15.vietnam2004p5",
+     "bank": "aops",
+     "source_id": "aops:20260823205341913593_19281",
+     "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+     "question_sha256": "f292ddfe6c1d44664c905329c2849415d7ab8b4b2d06fe2ec9e292f8af863a98"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v16.baltic1995p8",
+   "label": "Baltic Way 1995 P8",
+   "aliases": [
+    "ineq.v16.baltic1995p8",
+    "Baltic Way 1995 P8",
+    "aops:20260823205341778234_5346",
+    "Baltic Way | International Contests | 1995 Baltic Way"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v16.baltic1995p8"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341778234_5346",
+     "source": "Baltic Way | International Contests | 1995 Baltic Way",
+     "contest": "Baltic Way",
+     "year": 1995,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v16.baltic1995p8",
+     "bank": "aops",
+     "source_id": "aops:20260823205341778234_5346",
+     "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+     "question_sha256": "d9c07918599839a90768c8e9931715ab4e884c9697484416f909a082aff65752"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v16.cgmo2018p5",
+   "label": "CGMO 2018 P5",
+   "aliases": [
+    "ineq.v16.cgmo2018p5",
+    "CGMO 2018 P5",
+    "加试:362",
+    "女子2018第5题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v16.cgmo2018p5"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:362",
+     "source": "女子2018第5题",
+     "contest": "女子",
+     "year": 2018,
+     "number": 5,
+     "raw_score": 1.5,
+     "difficulty": 1
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v16.cgmo2018p5",
+     "bank": "shuzhimi",
+     "source_id": "加试:362",
+     "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+     "question_sha256": "bf43b3505b41ecff1552a3c878b42f4682a14787cc4225b3e6ba8744b49106e7"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v16.cmo1986p3",
+   "label": "CMO 1986 P3",
+   "aliases": [
+    "ineq.v16.cmo1986p3",
+    "CMO 1986 P3"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v16.cmo1986p3"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v16.cmo2007p1",
+   "label": "CMO 2007 P1",
+   "aliases": [
+    "ineq.v16.cmo2007p1",
+    "CMO 2007 P1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v16.cmo2007p1"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v16.cmo2010p3",
+   "label": "CMO 2010 P3",
+   "aliases": [
+    "ineq.v16.cmo2010p3",
+    "CMO 2010 P3",
+    "加试:886",
+    "CMO2010第3题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v16.cmo2010p3"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:886",
+     "source": "CMO2010第3题",
+     "contest": "CMO",
+     "year": 2010,
+     "number": 3,
+     "raw_score": 5.6,
+     "difficulty": 5
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v16.cmo2010p3",
+     "bank": "shuzhimi",
+     "source_id": "加试:886",
+     "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+     "question_sha256": "5b31de00f3e3090f70f8f8d8aeedf357a8ea338497469035de38e6e1dccdb2f9"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v16.csemo2010",
+   "label": "CSEMO 2010 P7",
+   "aliases": [
+    "ineq.v16.csemo2010",
+    "CSEMO 2010 P7"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v16.csemo2010"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v16.ctst2003p16",
+   "label": "CTST 2003 P16",
+   "aliases": [
+    "ineq.v16.ctst2003p16",
+    "CTST 2003 P16"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v16.ctst2003p16"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v16.ctst2014p17",
+   "label": "CTST 2014 P17",
+   "aliases": [
+    "ineq.v16.ctst2014p17",
+    "CTST 2014 P17",
+    "加试:3181",
+    "中国TST2014第17题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v16.ctst2014p17"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:3181",
+     "source": "中国TST2014第17题",
+     "contest": "中国TST",
+     "year": 2014,
+     "number": 17,
+     "raw_score": 5.0,
+     "difficulty": 5
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v16.ctst2014p17",
+     "bank": "shuzhimi",
+     "source_id": "加试:3181",
+     "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+     "question_sha256": "16c3291ef702ad0c57de888b9549f395b099b0cbc3faf3c0d1fba874ad3b7f31"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v16.ctst2019p13",
+   "label": "CTST 2019 P13",
+   "aliases": [
+    "ineq.v16.ctst2019p13",
+    "CTST 2019 P13",
+    "加试:3265",
+    "中国TST2019第13题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v16.ctst2019p13"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:3265",
+     "source": "中国TST2019第13题",
+     "contest": "中国TST",
+     "year": 2019,
+     "number": 13,
+     "raw_score": 3.1,
+     "difficulty": 4
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v16.ctst2019p13",
+     "bank": "shuzhimi",
+     "source_id": "加试:3265",
+     "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+     "question_sha256": "24c309a00933f5276658281e8aa96051138fc0b91bb620e59540ed9a334df539"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v16.ctst2020p1",
+   "label": "CTST 2020 P1",
+   "aliases": [
+    "ineq.v16.ctst2020p1",
+    "CTST 2020 P1",
+    "加试:3285",
+    "中国TST2020第1题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v16.ctst2020p1"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:3285",
+     "source": "中国TST2020第1题",
+     "contest": "中国TST",
+     "year": 2020,
+     "number": 1,
+     "raw_score": 4.0,
+     "difficulty": 5
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v16.ctst2020p1",
+     "bank": "shuzhimi",
+     "source_id": "加试:3285",
+     "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+     "question_sha256": "6577969b25fe1d595690634642b2322b2a5b9ff88c81433ca37bb8610f99fc3e"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v16.cwmi2016p1",
+   "label": "CWMI 2016 P1",
+   "aliases": [
+    "ineq.v16.cwmi2016p1",
+    "CWMI 2016 P1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v16.cwmi2016p1"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v16.imo1973p1",
+   "label": "IMO 1973 P1",
+   "aliases": [
+    "ineq.v16.imo1973p1",
+    "IMO 1973 P1",
+    "aops:20260823205341792592_6966",
+    "1973 IMO | International Contests | IMO"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v16.imo1973p1"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341792592_6966",
+     "source": "1973 IMO | International Contests | IMO",
+     "contest": "IMO",
+     "year": 1973,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v16.imo1973p1",
+     "bank": "aops",
+     "source_id": "aops:20260823205341792592_6966",
+     "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+     "question_sha256": "317caaf0ab4a2924304e595c83d52948bdd027b1163007b1fd5dd1f835bbedc9"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v16.imosl2014a3",
+   "label": "IMOSL 2014 A3",
+   "aliases": [
+    "ineq.v16.imosl2014a3",
+    "IMOSL 2014 A3",
+    "加试:1331",
+    "IMOSL代数2014第3题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v16.imosl2014a3"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:1331",
+     "source": "IMOSL代数2014第3题",
+     "contest": "IMOSL",
+     "year": 2014,
+     "number": 3,
+     "raw_score": 4.3,
+     "difficulty": 5
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v16.imosl2014a3",
+     "bank": "shuzhimi",
+     "source_id": "加试:1331",
+     "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+     "question_sha256": "05e9ad0fa8ffd47371a2fcb7aea1cf08813e8435b671c13d65a5826c2dfff669"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v16.japan2008p9",
+   "label": "Japan Qualifying 2008 P9",
+   "aliases": [
+    "ineq.v16.japan2008p9",
+    "Japan Qualifying 2008 P9"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v16.japan2008p9"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v16.korea2024",
+   "label": "Korea Final Round 2024 P5",
+   "aliases": [
+    "ineq.v16.korea2024",
+    "Korea Final Round 2024 P5"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v16.korea2024"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v16.moscow1988",
+   "label": "Moscow MO 1988 Grade 10 P1",
+   "aliases": [
+    "ineq.v16.moscow1988",
+    "Moscow MO 1988 Grade 10 P1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v16.moscow1988"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v16.polish1999",
+   "label": "Polish 3rd Round 1999 P5",
+   "aliases": [
+    "ineq.v16.polish1999",
+    "Polish 3rd Round 1999 P5"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v16.polish1999"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v16.polish2016",
+   "label": "Polish 1st Round 2016 P4",
+   "aliases": [
+    "ineq.v16.polish2016",
+    "Polish 1st Round 2016 P4"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v16.polish2016"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v16.putnam1948",
+   "label": "Putnam 1948 A1",
+   "aliases": [
+    "ineq.v16.putnam1948",
+    "Putnam 1948 A1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v16.putnam1948"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v16.putnam1950",
+   "label": "Putnam 1950 B1",
+   "aliases": [
+    "ineq.v16.putnam1950",
+    "Putnam 1950 B1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v16.putnam1950"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v16.putnam1961",
+   "label": "Putnam 1961 B4",
+   "aliases": [
+    "ineq.v16.putnam1961",
+    "Putnam 1961 B4"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v16.putnam1961"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v16.putnam2013b2",
+   "label": "Putnam 2013 B2",
+   "aliases": [
+    "ineq.v16.putnam2013b2",
+    "Putnam 2013 B2"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v16.putnam2013b2"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v16.romania2010",
+   "label": "Romania National 2010 Grade 11 P4",
+   "aliases": [
+    "ineq.v16.romania2010",
+    "Romania National 2010 Grade 11 P4",
+    "aops:20260823205341744968_1518",
+    "2010 Romania National Olympiad | 2010 Contests | AoPS Yearly Contest Collections"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v16.romania2010"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341744968_1518",
+     "source": "2010 Romania National Olympiad | 2010 Contests | AoPS Yearly Contest Collections",
+     "contest": "Romania National Olympiad",
+     "year": 2010,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v16.romania2010",
+     "bank": "aops",
+     "source_id": "aops:20260823205341744968_1518",
+     "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+     "question_sha256": "acbd4ab68c3ac841e1776f8e568461bc42904faa498ef28b1006c6b299fc3cfb"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v16.romania2012complex",
+   "label": "Romania National 2012 Grade 10 P2",
+   "aliases": [
+    "ineq.v16.romania2012complex",
+    "Romania National 2012 Grade 10 P2"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v16.romania2012complex"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v16.romania2013",
+   "label": "Romania National 2013 Grade 10 P2",
+   "aliases": [
+    "ineq.v16.romania2013",
+    "Romania National 2013 Grade 10 P2"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v16.romania2013"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v16.romania2013tst",
+   "label": "Romania TST 2013 P16",
+   "aliases": [
+    "ineq.v16.romania2013tst",
+    "Romania TST 2013 P16"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v16.romania2013tst"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v16.romania2015",
+   "label": "Romania District 2015 Grade 10 P3",
+   "aliases": [
+    "ineq.v16.romania2015",
+    "Romania District 2015 Grade 10 P3"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v16.romania2015"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v16.romania2022complex",
+   "label": "Romania District 2022 Grade 10 P2",
+   "aliases": [
+    "ineq.v16.romania2022complex",
+    "Romania District 2022 Grade 10 P2"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v16.romania2022complex"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v17.balkan1996p1",
+   "label": "Balkan MO 1996 P1",
+   "aliases": [
+    "ineq.v17.balkan1996p1",
+    "Balkan MO 1996 P1",
+    "aops:20260823205341775283_5006",
+    "1996 Balkan MO | International Contests | Balkan MO"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v17.balkan1996p1"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341775283_5006",
+     "source": "1996 Balkan MO | International Contests | Balkan MO",
+     "contest": "Balkan MO",
+     "year": 1996,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v17.balkan1996p1",
+     "bank": "aops",
+     "source_id": "aops:20260823205341775283_5006",
+     "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+     "question_sha256": "a018ae99e64fc0413865ce6a9c66ddd28f00fe03719db742c94c2e859926af11"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v17.baltic2000p16",
+   "label": "Baltic Way 2000 P16",
+   "aliases": [
+    "ineq.v17.baltic2000p16",
+    "Baltic Way 2000 P16",
+    "aops:20260823205341779049_5440",
+    "2000 Baltic Way | International Contests | Baltic Way"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v17.baltic2000p16"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341779049_5440",
+     "source": "2000 Baltic Way | International Contests | Baltic Way",
+     "contest": "Baltic Way",
+     "year": 2000,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v17.baltic2000p16",
+     "bank": "aops",
+     "source_id": "aops:20260823205341779049_5440",
+     "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+     "question_sha256": "f29569d3201d5a5c906e00a92f1280f8a846d30296c1441ce74095e0b45a4555"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v17.cgmo2005p2",
+   "label": "CGMO 2005 P2",
+   "aliases": [
+    "ineq.v17.cgmo2005p2",
+    "CGMO 2005 P2",
+    "加试:256",
+    "女子2005第2题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v17.cgmo2005p2"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:256",
+     "source": "女子2005第2题",
+     "contest": "女子",
+     "year": 2005,
+     "number": 2,
+     "raw_score": 2.4,
+     "difficulty": 3
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v17.cgmo2005p2",
+     "bank": "shuzhimi",
+     "source_id": "加试:256",
+     "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+     "question_sha256": "43fb0a1d41012180cb9e81bd578263b37dad0d751139c07ee87539cad67939c8"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v17.csemo2014p5",
+   "label": "CSEMO 2014 Grade 10 P5",
+   "aliases": [
+    "ineq.v17.csemo2014p5",
+    "CSEMO 2014 Grade 10 P5"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v17.csemo2014p5"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v17.gaolian2005p2",
+   "label": "高联2005 P2",
+   "aliases": [
+    "ineq.v17.gaolian2005p2",
+    "高联2005 P2",
+    "加试:702",
+    "高联二试2005第2题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v17.gaolian2005p2"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:702",
+     "source": "高联二试2005第2题",
+     "contest": "高联二试",
+     "year": 2005,
+     "number": 2,
+     "raw_score": 4.0,
+     "difficulty": 5
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v17.gaolian2005p2",
+     "bank": "shuzhimi",
+     "source_id": "加试:702",
+     "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+     "question_sha256": "00ae9936901268017347a51bf4aad305039e1a47f90cf3fdbcc1d961a1906ad6"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v17.imosl1995a4",
+   "label": "IMOSL 1995 A4",
+   "aliases": [
+    "ineq.v17.imosl1995a4",
+    "IMOSL 1995 A4",
+    "aops:20260823205341805307_8376",
+    "International Contests | 1995 IMO Shortlist | IMO Shortlist"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v17.imosl1995a4"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341805307_8376",
+     "source": "International Contests | 1995 IMO Shortlist | IMO Shortlist",
+     "contest": "IMOSL",
+     "year": 1995,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v17.imosl1995a4",
+     "bank": "aops",
+     "source_id": "aops:20260823205341805307_8376",
+     "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+     "question_sha256": "79a8d5543e28f239496298b82f494257198c5856a72f33174daf377300a60ead"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v17.iran2005p5",
+   "label": "Iran 3rd Round 2005 P5",
+   "aliases": [
+    "ineq.v17.iran2005p5",
+    "Iran 3rd Round 2005 P5"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v17.iran2005p5"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v17.iran2006a5",
+   "label": "Iran 3rd Round 2006 A5",
+   "aliases": [
+    "ineq.v17.iran2006a5",
+    "Iran 3rd Round 2006 A5"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v17.iran2006a5"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v17.korea1998p4",
+   "label": "Korea Final Round 1998 P4",
+   "aliases": [
+    "ineq.v17.korea1998p4",
+    "Korea Final Round 1998 P4"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v17.korea1998p4"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v17.me2019p1",
+   "label": "Middle European 2019 Team P1",
+   "aliases": [
+    "ineq.v17.me2019p1",
+    "Middle European 2019 Team P1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v17.me2019p1"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v17.mrj53",
+   "label": "Mathematical Reflections J53",
+   "aliases": [
+    "ineq.v17.mrj53",
+    "Mathematical Reflections J53"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v17.mrj53"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v17.mro392",
+   "label": "Mathematical Reflections O392",
+   "aliases": [
+    "ineq.v17.mro392",
+    "Mathematical Reflections O392"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v17.mro392"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v17.mro547",
+   "label": "Mathematical Reflections O547",
+   "aliases": [
+    "ineq.v17.mro547",
+    "Mathematical Reflections O547"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v17.mro547"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v17.mrs372",
+   "label": "Mathematical Reflections S372",
+   "aliases": [
+    "ineq.v17.mrs372",
+    "Mathematical Reflections S372"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v17.mrs372"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v17.mrs394",
+   "label": "Mathematical Reflections S394",
+   "aliases": [
+    "ineq.v17.mrs394",
+    "Mathematical Reflections S394"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v17.mrs394"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v17.polish1981",
+   "label": "Polish 2nd Round 1981 P1",
+   "aliases": [
+    "ineq.v17.polish1981",
+    "Polish 2nd Round 1981 P1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v17.polish1981"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v17.putnam1984",
+   "label": "Putnam 1984 B2",
+   "aliases": [
+    "ineq.v17.putnam1984",
+    "Putnam 1984 B2"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v17.putnam1984"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v17.romania1989",
+   "label": "Romania National 1989 Grade 10 P2",
+   "aliases": [
+    "ineq.v17.romania1989",
+    "Romania National 1989 Grade 10 P2"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v17.romania1989"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v17.romania2007p23",
+   "label": "Romania TST 2007 P23",
+   "aliases": [
+    "ineq.v17.romania2007p23",
+    "Romania TST 2007 P23"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v17.romania2007p23"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v17.russian1995p5",
+   "label": "Russian Federal 1995 Grade 11 P5",
+   "aliases": [
+    "ineq.v17.russian1995p5",
+    "Russian Federal 1995 Grade 11 P5"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v17.russian1995p5"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v17.turkey2006p3",
+   "label": "Turkey TST 2006 P3",
+   "aliases": [
+    "ineq.v17.turkey2006p3",
+    "Turkey TST 2006 P3",
+    "aops:20260823205341910460_18920",
+    "Turkey Team Selection Test | 2006 Turkey Team Selection Test | National and Regional Contests"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v17.turkey2006p3"
+   ],
+   "bank_records": [
+    {
+     "bank": "aops",
+     "source_id": "aops:20260823205341910460_18920",
+     "source": "Turkey Team Selection Test | 2006 Turkey Team Selection Test | National and Regional Contests",
+     "contest": "Turkey Team Selection Test",
+     "year": 2006,
+     "number": null,
+     "raw_score": null,
+     "difficulty": null
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v17.turkey2006p3",
+     "bank": "aops",
+     "source_id": "aops:20260823205341910460_18920",
+     "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+     "question_sha256": "c181565bf4dcde4c24ebb0625b66df6e22056dbb579d33ae09c8f8f5941a840f"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v17.turkey2013p6",
+   "label": "Turkey TST 2013 P6",
+   "aliases": [
+    "ineq.v17.turkey2013p6",
+    "Turkey TST 2013 P6"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v17.turkey2013p6"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.balkan2016p1",
+   "label": "Balkan MO 2016 P1",
+   "aliases": [
+    "ineq.v18.balkan2016p1",
+    "Balkan MO 2016 P1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.balkan2016p1"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.baltic2001p14",
+   "label": "Baltic Way 2001 P14",
+   "aliases": [
+    "ineq.v18.baltic2001p14",
+    "Baltic Way 2001 P14"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.baltic2001p14"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.canada2000p5",
+   "label": "Canada National 2000 P5",
+   "aliases": [
+    "ineq.v18.canada2000p5",
+    "Canada National 2000 P5"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.canada2000p5"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.cgmo2014p2",
+   "label": "CGMO 2014 P2",
+   "aliases": [
+    "ineq.v18.cgmo2014p2",
+    "CGMO 2014 P2",
+    "加试:327",
+    "女子2014第2题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.cgmo2014p2"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:327",
+     "source": "女子2014第2题",
+     "contest": "女子",
+     "year": 2014,
+     "number": 2,
+     "raw_score": 1.8,
+     "difficulty": 2
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v18.cgmo2014p2",
+     "bank": "shuzhimi",
+     "source_id": "加试:327",
+     "statement_match": "AI checked mathematical statement; not official-source verification",
+     "question_sha256": "b7d6d465993cfff1d4791e798fdf80ef954ae9d91803c1d766b203ca4f2bd987"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v18.cmo2023p4",
+   "label": "CMO 2023 P4",
+   "aliases": [
+    "ineq.v18.cmo2023p4",
+    "CMO 2023 P4",
+    "加试:962",
+    "CMO2023第4题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.cmo2023p4"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:962",
+     "source": "CMO2023第4题",
+     "contest": "CMO",
+     "year": 2023,
+     "number": 4,
+     "raw_score": 2.9,
+     "difficulty": 4
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v18.cmo2023p4",
+     "bank": "shuzhimi",
+     "source_id": "加试:962",
+     "statement_match": "AI checked mathematical statement; not official-source verification",
+     "question_sha256": "d099698949cf0011c987ade447c2f17e920d67c844d7f25148d6bb66022976d9"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v18.csemo2014p4",
+   "label": "CSEMO 2014 Grade 11 P4",
+   "aliases": [
+    "ineq.v18.csemo2014p4",
+    "CSEMO 2014 Grade 11 P4"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.csemo2014p4"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.ctst2023p11",
+   "label": "CTST 2023 P11",
+   "aliases": [
+    "ineq.v18.ctst2023p11",
+    "CTST 2023 P11",
+    "加试:3343",
+    "中国TST2023第11题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.ctst2023p11"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:3343",
+     "source": "中国TST2023第11题",
+     "contest": "中国TST",
+     "year": 2023,
+     "number": 11,
+     "raw_score": 5.2,
+     "difficulty": 5
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v18.ctst2023p11",
+     "bank": "shuzhimi",
+     "source_id": "加试:3343",
+     "statement_match": "AI checked mathematical statement; not official-source verification",
+     "question_sha256": "b0460c797bb637390af48f50abb6c4a97470486e39b67d46ef40aa2de07ffdbf"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v18.egmo2016p1",
+   "label": "EGMO 2016 P1",
+   "aliases": [
+    "ineq.v18.egmo2016p1",
+    "EGMO 2016 P1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.egmo2016p1"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.gaolian2025p2",
+   "label": "高联2025 P2",
+   "aliases": [
+    "ineq.v18.gaolian2025p2",
+    "高联2025 P2"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.gaolian2025p2"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.german1983p3",
+   "label": "German National 1983 P3",
+   "aliases": [
+    "ineq.v18.german1983p3",
+    "German National 1983 P3"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.german1983p3"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.german1990p3",
+   "label": "Germany BWM 1990 Round 2 P3",
+   "aliases": [
+    "ineq.v18.german1990p3",
+    "Germany BWM 1990 Round 2 P3"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.german1990p3"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.imc2010p5",
+   "label": "IMC 2010 P5",
+   "aliases": [
+    "ineq.v18.imc2010p5",
+    "IMC 2010 P5"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.imc2010p5"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.imosl1984q5",
+   "label": "IMOSL 1984 Q5",
+   "aliases": [
+    "ineq.v18.imosl1984q5",
+    "IMOSL 1984 Q5"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.imosl1984q5"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.imosl1988q24",
+   "label": "IMOSL 1988 Q24",
+   "aliases": [
+    "ineq.v18.imosl1988q24",
+    "IMOSL 1988 Q24"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.imosl1988q24"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.imosl2001a3",
+   "label": "IMOSL 2001 A3",
+   "aliases": [
+    "ineq.v18.imosl2001a3",
+    "IMOSL 2001 A3"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.imosl2001a3"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.imosl2015a1",
+   "label": "IMOSL 2015 A1",
+   "aliases": [
+    "ineq.v18.imosl2015a1",
+    "IMOSL 2015 A1",
+    "加试:1334",
+    "IMOSL代数2015第1题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.imosl2015a1"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:1334",
+     "source": "IMOSL代数2015第1题",
+     "contest": "IMOSL",
+     "year": 2015,
+     "number": 1,
+     "raw_score": 2.8,
+     "difficulty": 4
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v18.imosl2015a1",
+     "bank": "shuzhimi",
+     "source_id": "加试:1334",
+     "statement_match": "AI checked mathematical statement; not official-source verification",
+     "question_sha256": "66710b3ca2c62bbbb5da8dc1c93731433606a1ba9e4f6d8718b4a0ce21568180"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v18.imosl2019a4",
+   "label": "IMOSL 2019 A4",
+   "aliases": [
+    "ineq.v18.imosl2019a4",
+    "IMOSL 2019 A4",
+    "加试:1364",
+    "IMOSL代数2019第4题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.imosl2019a4"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:1364",
+     "source": "IMOSL代数2019第4题",
+     "contest": "IMOSL",
+     "year": 2019,
+     "number": 4,
+     "raw_score": 3.9,
+     "difficulty": 5
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v18.imosl2019a4",
+     "bank": "shuzhimi",
+     "source_id": "加试:1364",
+     "statement_match": "AI checked mathematical statement; not official-source verification",
+     "question_sha256": "d40317a404fea30eb7fc3990e9bd00853f06b733ed52028868c82cd9566fadca"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v18.imosl2021a2",
+   "label": "IMOSL 2021 A2",
+   "aliases": [
+    "ineq.v18.imosl2021a2",
+    "IMOSL 2021 A2",
+    "加试:1377",
+    "IMOSL代数2021第2题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.imosl2021a2"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:1377",
+     "source": "IMOSL代数2021第2题",
+     "contest": "IMOSL",
+     "year": 2021,
+     "number": 2,
+     "raw_score": 2.4,
+     "difficulty": 3
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v18.imosl2021a2",
+     "bank": "shuzhimi",
+     "source_id": "加试:1377",
+     "statement_match": "AI checked mathematical statement; not official-source verification",
+     "question_sha256": "155c3eb4e810d4cbe661f25648c462cb0c346dea751da3240d5c29f5b97e2801"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v18.imosl2021a5",
+   "label": "IMOSL 2021 A5",
+   "aliases": [
+    "ineq.v18.imosl2021a5",
+    "IMOSL 2021 A5",
+    "加试:1380",
+    "IMOSL代数2021第5题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.imosl2021a5"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:1380",
+     "source": "IMOSL代数2021第5题",
+     "contest": "IMOSL",
+     "year": 2021,
+     "number": 5,
+     "raw_score": 3.5,
+     "difficulty": 5
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v18.imosl2021a5",
+     "bank": "shuzhimi",
+     "source_id": "加试:1380",
+     "statement_match": "AI checked mathematical statement; not official-source verification",
+     "question_sha256": "829c4873891d9ee3b7be9594284c9b766f8c7f7cc37d03956aae438f4fa7a9be"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v18.imosl2023a1",
+   "label": "IMOSL 2023 A1",
+   "aliases": [
+    "ineq.v18.imosl2023a1",
+    "IMOSL 2023 A1",
+    "加试:1391",
+    "IMOSL代数2023第1题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.imosl2023a1"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:1391",
+     "source": "IMOSL代数2023第1题",
+     "contest": "IMOSL",
+     "year": 2023,
+     "number": 1,
+     "raw_score": 2.6,
+     "difficulty": 4
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v18.imosl2023a1",
+     "bank": "shuzhimi",
+     "source_id": "加试:1391",
+     "statement_match": "AI checked mathematical statement; not official-source verification",
+     "question_sha256": "41f84acdcc2edbb14f1e7dc3135ab46668a1d32418384e4b222d5ef5fc02b5ab"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v18.iran2002p6",
+   "label": "Iran TST 2002 P6",
+   "aliases": [
+    "ineq.v18.iran2002p6",
+    "Iran TST 2002 P6"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.iran2002p6"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.iran2010p9",
+   "label": "Iran TST 2010 P9",
+   "aliases": [
+    "ineq.v18.iran2010p9",
+    "Iran TST 2010 P9"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.iran2010p9"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.iran2011p4",
+   "label": "Iran 2nd Round 2011 P4",
+   "aliases": [
+    "ineq.v18.iran2011p4",
+    "Iran 2nd Round 2011 P4"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.iran2011p4"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.iran2020p2",
+   "label": "Iran 2nd Round 2020 P2",
+   "aliases": [
+    "ineq.v18.iran2020p2",
+    "Iran 2nd Round 2020 P2"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.iran2020p2"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.japan2021p1",
+   "label": "Japan Qualifying 2021 P1",
+   "aliases": [
+    "ineq.v18.japan2021p1",
+    "Japan Qualifying 2021 P1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.japan2021p1"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.korea2013p3",
+   "label": "Korea Final Round 2013 P3",
+   "aliases": [
+    "ineq.v18.korea2013p3",
+    "Korea Final Round 2013 P3"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.korea2013p3"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.middle2008p1",
+   "label": "Middle European 2008 Individual P1",
+   "aliases": [
+    "ineq.v18.middle2008p1",
+    "Middle European 2008 Individual P1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.middle2008p1"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.moscow1990p1",
+   "label": "Moscow MO 1990 Grade 8 P1",
+   "aliases": [
+    "ineq.v18.moscow1990p1",
+    "Moscow MO 1990 Grade 8 P1"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.moscow1990p1"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.polish1981p6",
+   "label": "Polish 1st Round 1981 P6",
+   "aliases": [
+    "ineq.v18.polish1981p6",
+    "Polish 1st Round 1981 P6"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.polish1981p6"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.polish2017p3",
+   "label": "Polish 2nd Round 2017 P3",
+   "aliases": [
+    "ineq.v18.polish2017p3",
+    "Polish 2nd Round 2017 P3"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.polish2017p3"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.polish2017p6",
+   "label": "Polish 3rd Round 2017 P6",
+   "aliases": [
+    "ineq.v18.polish2017p6",
+    "Polish 3rd Round 2017 P6"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.polish2017p6"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.putnam1959a4",
+   "label": "Putnam 1959 A4",
+   "aliases": [
+    "ineq.v18.putnam1959a4",
+    "Putnam 1959 A4"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.putnam1959a4"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.putnam1977b5",
+   "label": "Putnam 1977 B5",
+   "aliases": [
+    "ineq.v18.putnam1977b5",
+    "Putnam 1977 B5"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.putnam1977b5"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.putnam1996b3",
+   "label": "Putnam 1996 B3",
+   "aliases": [
+    "ineq.v18.putnam1996b3",
+    "Putnam 1996 B3"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.putnam1996b3"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.rmm2010p2",
+   "label": "RMM 2010 P2",
+   "aliases": [
+    "ineq.v18.rmm2010p2",
+    "RMM 2010 P2",
+    "加试:2171",
+    "罗马尼亚大师杯2010第2题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.rmm2010p2"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:2171",
+     "source": "罗马尼亚大师杯2010第2题",
+     "contest": "罗马尼亚大师杯",
+     "year": 2010,
+     "number": 2,
+     "raw_score": 4.1,
+     "difficulty": 5
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v18.rmm2010p2",
+     "bank": "shuzhimi",
+     "source_id": "加试:2171",
+     "statement_match": "AI checked mathematical statement; not official-source verification",
+     "question_sha256": "c2e8001ba85ecea2bb164fca9b82ac86998cf3665f441c4532d0d1aeaa5c3598"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v18.romania2012p15",
+   "label": "Romania TST 2012 P15",
+   "aliases": [
+    "ineq.v18.romania2012p15",
+    "Romania TST 2012 P15"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.romania2012p15"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.romania2021p10",
+   "label": "Romania TST 2021 P10",
+   "aliases": [
+    "ineq.v18.romania2021p10",
+    "Romania TST 2021 P10"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.romania2021p10"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.russian1968p10",
+   "label": "All-Russian 1968 Grade 10 P10",
+   "aliases": [
+    "ineq.v18.russian1968p10",
+    "All-Russian 1968 Grade 10 P10"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.russian1968p10"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.russian1999p3",
+   "label": "Russian Federal 1999 Grade 9 P3",
+   "aliases": [
+    "ineq.v18.russian1999p3",
+    "Russian Federal 1999 Grade 9 P3"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.russian1999p3"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.russian2006p3",
+   "label": "Russian Federal 2006 Grade 9 P3",
+   "aliases": [
+    "ineq.v18.russian2006p3",
+    "Russian Federal 2006 Grade 9 P3"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.russian2006p3"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.russian2009p8",
+   "label": "Russian Federal 2009 Grade 11 P8",
+   "aliases": [
+    "ineq.v18.russian2009p8",
+    "Russian Federal 2009 Grade 11 P8"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.russian2009p8"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.tot2019a4",
+   "label": "TOT 2019 Autumn Senior A4",
+   "aliases": [
+    "ineq.v18.tot2019a4",
+    "TOT 2019 Autumn Senior A4"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.tot2019a4"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  },
+  {
+   "id": "ineq.v18.usamo2009p4",
+   "label": "USAMO 2009 P4",
+   "aliases": [
+    "ineq.v18.usamo2009p4",
+    "USAMO 2009 P4",
+    "加试:2598",
+    "美国数学奥林匹克2009第4题"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.usamo2009p4"
+   ],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:2598",
+     "source": "美国数学奥林匹克2009第4题",
+     "contest": "美国数学奥林匹克",
+     "year": 2009,
+     "number": 4,
+     "raw_score": 2.7,
+     "difficulty": 4
+    }
+   ],
+   "external_source_ids": [],
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v18.usamo2009p4",
+     "bank": "shuzhimi",
+     "source_id": "加试:2598",
+     "statement_match": "AI checked mathematical statement; not official-source verification",
+     "question_sha256": "d734c81c84c4c9c9a52327e76622be7114e857e47f2eb275241739ec4acd1feb"
+    }
+   ]
+  },
+  {
+   "id": "ineq.v18.vietnam1980p6",
+   "label": "Vietnam National 1980 P6",
+   "aliases": [
+    "ineq.v18.vietnam1980p6",
+    "Vietnam National 1980 P6"
+   ],
+   "teaching_problem_ids": [],
+   "research_case_ids": [
+    "ineq.v18.vietnam1980p6"
+   ],
+   "bank_records": [],
+   "external_source_ids": [],
+   "status": "single_module",
+   "evidence": []
+  }
+ ]
+}

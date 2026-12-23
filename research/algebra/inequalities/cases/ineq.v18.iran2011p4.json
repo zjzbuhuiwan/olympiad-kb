@@ -1,0 +1,102 @@
+{
+  "id": "ineq.v18.iran2011p4",
+  "title": "Iran 2nd Round 2011 P4",
+  "statement": "求最小正整数n，使存在n个(−1,1)内实数，和为0、平方和为20。",
+  "equality": "n=22；11个√(10/11)及11个其相反数。",
+  "boundary": "开区间使平方估计严格，不能用±1作见证。",
+  "application_level": "fluent",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "11.3"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      518,
+      519
+    ],
+    "source_label": "Iran 2nd Round 2011 P4"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.iran2011p4.s1",
+      "method": "正负分组与容量限制",
+      "sections": [
+        "11.3"
+      ],
+      "proof": "删零项，正负两组各k,l项，其绝对值和同为t>0。每项绝对值小于1，故平方和<2t<2min(k,l)≤2⌊n/2⌋。若n≤21，右边≤20，矛盾。n=22取所列构型，平方和22·10/11=20。",
+      "mechanism": "正负分组与容量限制",
+      "strategy_group": "正负分组与容量限制",
+      "prerequisites": [
+        "绝对值",
+        "零和",
+        "整数取整"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        518,
+        519
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.iran2011p4.op1",
+        "ineq.v18.iran2011p4.op2"
+      ],
+      "method_links": [
+        {
+          "section": "11.3",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "求最小正整数n，使存在n个(−1,1)内实数，和为0、平方和为20",
+        "invariant": "正负绝对值和=t",
+        "progress": "20<2t<2⌊n/2⌋",
+        "closure": "n=22；11个√(10/11)及11个其相反数。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.iran2011p4.op1",
+      "solution_id": "ineq.v18.iran2011p4.s1",
+      "name": "零和分组",
+      "role": "breakthrough",
+      "mathematical_content": "正负绝对值和=t",
+      "prerequisites": [
+        "绝对值",
+        "零和"
+      ],
+      "four_dimensions": {
+        "knowledge": "绝对值；零和",
+        "operation": "正负绝对值和=t",
+        "discovery": "平方和受两个组容量共同限制",
+        "understanding": "小组限制总体"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.iran2011p4.op2",
+      "solution_id": "ineq.v18.iran2011p4.s1",
+      "name": "离散容量",
+      "role": "breakthrough",
+      "mathematical_content": "20<2t<2⌊n/2⌋",
+      "prerequisites": [
+        "整数取整"
+      ],
+      "four_dimensions": {
+        "knowledge": "整数取整",
+        "operation": "20<2t<2⌊n/2⌋",
+        "discovery": "21项仍只有10个较少组位置",
+        "understanding": "严格界须配合可达构造"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "平方和受两个组容量共同限制",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

@@ -1,3 +1,5 @@
+> 说明（2026-12-24）：本文是 **v2.0.0 重构当时**的四阶段记录。之后的 v2.1.0 已并入研究 v1.6–v1.8 并增强检索，见 README / CHANGELOG / docs/architecture.md §8 / docs/coverage.md。
+
 # Olympiad-KB v2.0 重构记录（四阶段）
 
 日期：2026-12-24

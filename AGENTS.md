@@ -18,12 +18,13 @@
 ## 二、目录约定
 
 ```
+identity/       跨模块题目身份索引 identity/problems.json（283 簇）
 sources/        只读原始资料：databases/ literature/ catalog/ manifest.json
 knowledge/      通用数学知识节点：nodes.json
 pedagogy/       教学层：problems.json solutions.json operations.json evidence.json
 research/algebra/inequalities/
   catalog/sections.json       115 节合并目录
-  cases/<id>.json             一题一文件（152 份）
+  cases/<id>.json             一题一文件（246 份）
   cases/index.json            仅记录顺序与 ID
   profiles.json               跨题研究
   supplements.json            增补
@@ -38,7 +39,8 @@ docs/           架构与历史文档（archive/ 为旧版文档存档）
 
 ## 三、提交点什么
 
-- **新增/修改研究案例** → 只改 `research/algebra/inequalities/cases/<id>.json`（必要时更新 `cases/index.json`、`catalog/sections.json` 的 `research_case_ids`）。
+- **新增/修改研究案例** → 只改 `research/algebra/inequalities/cases/<id>.json`（必要时更新 `cases/index.json`、`catalog/sections.json` 的 `research_case_ids`），然后重跑 `tools/build_identity.py`、`tools/build_coverage.py`、`tools/update_manifest.py`。
+- **新增数学工具/增补** → `research/algebra/inequalities/tools.json` / `supplements.json`，并把 id 加到相应小节的 `tool_ids` / `supplement_ids` / `supplementary_case_ids`。
 - **新增方法目录/审核** → 改 `catalog/sections.json`、`reviews/*`。
 - **新增通用知识节点** → 改 `knowledge/nodes.json`。
 - **新增教学层记录** → 改 `pedagogy/{problems,solutions,operations}.json`。
@@ -48,8 +50,10 @@ docs/           架构与历史文档（archive/ 为旧版文档存档）
 
 ```bash
 python3 tools/build_database.py            # 若改了 sources/ 或派生逻辑
+python3 tools/build_identity.py            # 若改了 teaching source_id 或 research database_links
+python3 tools/build_coverage.py             # 若改了 sections/cases/tools/supplements
 python3 tools/update_manifest.py           # 更新 counts + 所有文件 sha256
-python3 kb.py validate                     # 必须 ok:true
+python3 kb.py validate --release           # 发布校验（dev 用不带 --release 的 validate）
 python3 -m unittest discover -s tests -v   # 必须全部通过
 python3 kb.py search "关键词" --limit 3    # 可选烟测
 ```

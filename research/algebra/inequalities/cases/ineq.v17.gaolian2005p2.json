@@ -1,0 +1,137 @@
+{
+  "id": "ineq.v17.gaolian2005p2",
+  "title": "高联2005 P2",
+  "statement": "正数a,b,c,x,y,z满足cy+bz=a,az+cx=b,bx+ay=c。求Σx²/(1+x)最小值。",
+  "equality": "最小1/2；等号仅u=v=w，故a=b=c，x=y=z=1/2。",
+  "boundary": "若三边正但x,y,z非正，不可直接调用锐角余切的正权估计。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "10.5"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      492,
+      493
+    ],
+    "source_label": "高联2005 P2"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v17.gaolian2005p2.s1",
+      "method": "解线性系统识别余弦",
+      "sections": [
+        "10.5"
+      ],
+      "proof": "线性消元得x=(b²+c²−a²)/(2bc)，y,z循环。正性使a²<b²+c²及循环，故a,b,c满足严格三角形不等式并构成锐角三角形，x=cos A等。设u=cot A,v=cot B,w=cot C>0，uv+vw+wu=1，则u²+1=(u+v)(u+w)。每项x²/(1+x)=u²−u³/√(1+u²)≥u²−(u³/2)(1/(u+v)+1/(u+w))。循环相加后用(u³+v³)/(u+v)=u²−uv+v²，得目标≥(uv+vw+wu)/2=1/2。",
+      "mechanism": "线性约束几何化及余切分式",
+      "strategy_group": "线性约束几何化及余切分式",
+      "prerequisites": [
+        "线性消元",
+        "余弦定理",
+        "余切",
+        "q=1",
+        "AM-GM",
+        "立方和"
+      ],
+      "teaching_comparison": "数学研究记录；根据实际任务选择先修与解释路径，不预设评分。",
+      "source_pdf_pages": [
+        492,
+        493
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v17.gaolian2005p2.op1",
+        "ineq.v17.gaolian2005p2.op2",
+        "ineq.v17.gaolian2005p2.op3"
+      ],
+      "method_links": [
+        {
+          "section": "10.5",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "六变量正",
+        "invariant": "线性系统等价关系",
+        "progress": "三角域中分式下界",
+        "closure": "三角存在和逆代入",
+        "termination": "一次换元"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v17.gaolian2005p2.op1",
+      "solution_id": "ineq.v17.gaolian2005p2.s1",
+      "name": "解线性系统识别余弦",
+      "role": "breakthrough",
+      "mathematical_content": "x=(b²+c²−a²)/(2bc)",
+      "prerequisites": [
+        "线性消元",
+        "余弦定理"
+      ],
+      "four_dimensions": {
+        "knowledge": "线性消元；余弦定理",
+        "operation": "x=(b²+c²−a²)/(2bc)",
+        "discovery": "系数与射影关系一致，解出三余弦式",
+        "understanding": "先证三角形存在及锐角"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.gaolian2005p2.op2",
+      "solution_id": "ineq.v17.gaolian2005p2.s1",
+      "name": "余切化根式",
+      "role": "breakthrough",
+      "mathematical_content": "1+u²=(u+v)(u+w)",
+      "prerequisites": [
+        "余切",
+        "q=1"
+      ],
+      "four_dimensions": {
+        "knowledge": "余切；q=1",
+        "operation": "1+u²=(u+v)(u+w)",
+        "discovery": "cos²/(1+cos)中的根式可用q=1分解",
+        "understanding": "均为正"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.gaolian2005p2.op3",
+      "solution_id": "ineq.v17.gaolian2005p2.s1",
+      "name": "局部倒数均值与配对消项",
+      "role": "support",
+      "mathematical_content": "1/√(XY)≤(1/X+1/Y)/2，负号反向",
+      "prerequisites": [
+        "AM-GM",
+        "立方和"
+      ],
+      "four_dimensions": {
+        "knowledge": "AM-GM；立方和",
+        "operation": "1/√(XY)≤(1/X+1/Y)/2，负号反向",
+        "discovery": null,
+        "understanding": "等号要求各余切相等"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "系数与射影关系一致，解出三余弦式",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 12173,
+      "source_id": "加试:702",
+      "source": "高联二试2005第2题",
+      "raw_score": 4.0,
+      "calibrated_score": 4.0,
+      "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+      "question_sha256": "00ae9936901268017347a51bf4aad305039e1a47f90cf3fdbcc1d961a1906ad6",
+      "question_snapshot": "设正数 $a,b,c,x,y,z$ 满足 $cy + bz = a$, $az + cx = b$, $bx + ay = c$. 求函数 $$f(x,y,z) = \\frac{x^2}{1+x} + \\frac{y^2}{1+y} + \\frac{z^2}{1+z}$$ 的最小值."
+    }
+  ],
+  "annotation_status": "v1.7 detailed"
+}

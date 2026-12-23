@@ -39,6 +39,8 @@ Groups:
              compare / transformation / supplements / proof-research / history / crosswalk /
              bank-read / bank-search / verify-db
   search     跨板块统一检索：python3 kb.py search "柯西" [--limit N]
+  lookup     跨模块题目身份联查：python3 kb.py lookup 加试:1025 [--full]
+  coverage   知识覆盖率统计：python3 kb.py coverage [--section ID]
   validate   数据与指纹完整性检查（需先在仓库根目录运行 python3 tools/build_database.py）
   stats      数据规模
 
@@ -78,6 +80,27 @@ def main(argv=None):
         _run_module(GROUPS[group], rest)
         return 0
 
+    if group == "lookup":
+        import argparse
+        p = argparse.ArgumentParser(prog="kb.py lookup", description="跨模块题目身份联查（教学 / 研究 / 原始题库）")
+        p.add_argument("query")
+        p.add_argument("--full", action="store_true", help="展开完整题面、证明与操作")
+        p.add_argument("--limit", type=int, default=20)
+        a = p.parse_args(rest)
+        from . import identity
+        print(json.dumps(identity.lookup(a.query, full=a.full, limit=a.limit), ensure_ascii=False, indent=2))
+        return 0
+
+    if group == "coverage":
+        import argparse
+        p = argparse.ArgumentParser(prog="kb.py coverage", description="方法小节覆盖率 / 研究缺口")
+        p.add_argument("--section")
+        p.add_argument("--chapter", type=int)
+        a = p.parse_args(rest)
+        from . import coverage
+        print(json.dumps(coverage.report(section=a.section, chapter=a.chapter), ensure_ascii=False, indent=2))
+        return 0
+
     if group == "search":
         import argparse
         p = argparse.ArgumentParser(prog="kb.py search", description="跨板块统一检索（字面匹配，只用于发现候选）")
@@ -89,8 +112,12 @@ def main(argv=None):
         return 0
 
     if group == "validate":
+        import argparse
+        ap = argparse.ArgumentParser(prog="kb.py validate", description="数据完整性校验（默认 dev 结构校验；--release 加 counts + 指纹）")
+        ap.add_argument("--release", action="store_true")
+        av = ap.parse_args(rest)
         from . import validate
-        result = validate.run()
+        result = validate.run("release" if av.release else "dev")
         print(json.dumps(result, ensure_ascii=False, indent=2))
         return 0 if result["ok"] else 1
 

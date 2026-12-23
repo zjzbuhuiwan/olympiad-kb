@@ -1,0 +1,100 @@
+{
+  "id": "ineq.v18.romania2021p10",
+  "title": "Romania TST 2021 P10",
+  "statement": "0<α<1，证明存在同一个0-1数列ε_i，使每个n≥2的s_n=Σ_{i=1}^n ε_i/[(n+i−1)(n+i)]满足0≤α−2ns_n≤2/(n+1)。",
+  "equality": "所构造误差<2/(n+1)；不主张原界最优。",
+  "boundary": "序列需同时满足所有n，不可逐n另选。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "11.5"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      530
+    ],
+    "source_label": "Romania TST 2021 P10"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.romania2021p10.s1",
+      "method": "前缀舍入与Abel权重",
+      "sections": [
+        "11.5"
+      ],
+      "proof": "取ε_i=⌊iα⌋−⌊(i−1)α⌋∈{0,1}，δ_i=iα−⌊iα⌋∈[0,1)，δ0=0。设w_i=2n/[(n+i−1)(n+i)]，递减且裂项得Σw_i=1。α−2ns_n=Σw_i(δ_i−δ_{i−1})=Σ_{i<n}δ_i(w_i−w_{i+1})+δ_nw_n，非负且≤w1=2/(n+1)。",
+      "mechanism": "前缀舍入与Abel权重",
+      "strategy_group": "前缀舍入与Abel权重",
+      "prerequisites": [
+        "取整",
+        "差分",
+        "Abel变换"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        530
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.romania2021p10.op1",
+        "ineq.v18.romania2021p10.op2"
+      ],
+      "method_links": [
+        {
+          "section": "11.5",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "0<α<1，证明存在同一个0-1数列ε_i，使每个n≥2的s_n=Σ_{i=1}^n ε_i/[(n+i−1)(n+i)]满足0≤α−2ns_n≤2/(n+1)",
+        "invariant": "ε_i=⌊iα⌋−⌊(i−1)α⌋",
+        "progress": "加权差分=Σδ_i(w_i−w_{i+1})+δ_nw_n",
+        "closure": "所构造误差<2/(n+1)；不主张原界最优。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.romania2021p10.op1",
+      "solution_id": "ineq.v18.romania2021p10.s1",
+      "name": "累计舍入",
+      "role": "breakthrough",
+      "mathematical_content": "ε_i=⌊iα⌋−⌊(i−1)α⌋",
+      "prerequisites": [
+        "取整",
+        "差分"
+      ],
+      "four_dimensions": {
+        "knowledge": "取整；差分",
+        "operation": "ε_i=⌊iα⌋−⌊(i−1)α⌋",
+        "discovery": "控制所有前缀误差而非单项",
+        "understanding": "同一无限序列合法"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.romania2021p10.op2",
+      "solution_id": "ineq.v18.romania2021p10.s1",
+      "name": "误差传递",
+      "role": "breakthrough",
+      "mathematical_content": "加权差分=Σδ_i(w_i−w_{i+1})+δ_nw_n",
+      "prerequisites": [
+        "Abel变换"
+      ],
+      "four_dimensions": {
+        "knowledge": "Abel变换",
+        "operation": "加权差分=Σδ_i(w_i−w_{i+1})+δ_nw_n",
+        "discovery": "递减权使累计误差非负",
+        "understanding": "权不单调时不能直接使用此界"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "控制所有前缀误差而非单项",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

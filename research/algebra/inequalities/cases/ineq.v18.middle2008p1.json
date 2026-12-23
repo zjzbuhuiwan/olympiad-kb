@@ -1,0 +1,102 @@
+{
+  "id": "ineq.v18.middle2008p1",
+  "title": "Middle European 2008 Individual P1",
+  "statement": "严格递增正整数列ai，若i<j<k<l且i+l=j+k则ai+al>aj+ak。求a2008最小值。",
+  "equality": "1008017；a1=1，d_i=ceil(i/2)。",
+  "boundary": "只能推出跨两格差分递增，不可直接断言相邻差严格递增。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "12.7"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      610
+    ],
+    "source_label": "Middle European 2008 Individual P1"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.middle2008p1.s1",
+      "method": "双步差分单调与反向构造",
+      "sections": [
+        "12.7"
+      ],
+      "proof": "令d_i=a_{i+1}−a_i。取四连续下标得d_{r+2}>d_r，且di正整数，故d_{2r−1},d_{2r}≥r。于是a2008≥1+2Σ_{r=1}^{1003}r+1004=1008017。取a1=1、di=ceil(i/2)。对任意合法四下标，t=j−i=l−k，k−i≥2，故每个d_{k+r}>d_{i+r} (0≤r<t)，相加得al−ak>aj−ai。构造满足全部约束。",
+      "mechanism": "双步差分单调与反向构造",
+      "strategy_group": "双步差分单调与反向构造",
+      "prerequisites": [
+        "差分",
+        "整数性",
+        "求和",
+        "构造"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        610
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.middle2008p1.op1",
+        "ineq.v18.middle2008p1.op2"
+      ],
+      "method_links": [
+        {
+          "section": "12.7",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "严格递增正整数列ai，若i<j<k<l且i+l=j+k则ai+al>aj+ak",
+        "invariant": "d_{r+2}>d_r",
+        "progress": "同长度区间差分逐项比较",
+        "closure": "1008017；a1=1，d_i=ceil(i/2)。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.middle2008p1.op1",
+      "solution_id": "ineq.v18.middle2008p1.s1",
+      "name": "局部必要条件",
+      "role": "breakthrough",
+      "mathematical_content": "d_{r+2}>d_r",
+      "prerequisites": [
+        "差分",
+        "整数性"
+      ],
+      "four_dimensions": {
+        "knowledge": "差分；整数性",
+        "operation": "d_{r+2}>d_r",
+        "discovery": "选择四连续下标提取最短约束",
+        "understanding": "不是相邻一步递增"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.middle2008p1.op2",
+      "solution_id": "ineq.v18.middle2008p1.s1",
+      "name": "全局充分性",
+      "role": "breakthrough",
+      "mathematical_content": "同长度区间差分逐项比较",
+      "prerequisites": [
+        "求和",
+        "构造"
+      ],
+      "four_dimensions": {
+        "knowledge": "求和；构造",
+        "operation": "同长度区间差分逐项比较",
+        "discovery": "从最低差分恢复任意四下标关系",
+        "understanding": "必要条件与充分条件均验证"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "选择四连续下标提取最短约束",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

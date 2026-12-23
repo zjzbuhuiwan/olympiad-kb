@@ -1,0 +1,191 @@
+{
+  "id": "ineq.v16.ctst2003p16",
+  "title": "CTST 2003 P16",
+  "statement": "实数λ₁,…,λₙ满足g(θ)=Σ_{j=1}^n λⱼcos(jθ)≥−1对所有实θ成立。证明Σλⱼ≤n。",
+  "equality": "锐性取Q=(1+z+…+zⁿ)/√(n+1)，H=|Q|²，其实余弦系数λⱼ=2(n+1−j)/(n+1)，和为n。",
+  "boundary": "不能只验证有限采样就声称H≥0；本题上界另有离散采样证明。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "9.12"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      470
+    ],
+    "source_label": "CTST 2003 P16"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v16.ctst2003p16.s1",
+      "method": "由全域非负调用谱因子",
+      "sections": [
+        "9.12"
+      ],
+      "proof": "令H=1+g≥0。Fejér–Riesz定理：任意次数≤n的非负实值三角多项式可写作|Q(e^{iθ})|²，deg Q≤n。写Q=Σ_{j=0}^n cⱼzʲ，比较常数傅里叶系数得Σ|cⱼ|²=1。θ=0由柯西得1+Σλ=|Σc|²≤(n+1)Σ|c|²=n+1。",
+      "mechanism": "Fejér–Riesz存在性与系数能量",
+      "strategy_group": "Fejér–Riesz存在性与系数能量",
+      "prerequisites": [
+        "Fejér–Riesz定理",
+        "单位圆正交",
+        "傅里叶系数",
+        "柯西"
+      ],
+      "teaching_comparison": "按实际任务选择先修与解释方式，不预设学生能力或评分。",
+      "source_pdf_pages": [
+        470
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v16.ctst2003p16.op1",
+        "ineq.v16.ctst2003p16.op2",
+        "ineq.v16.ctst2003p16.op3"
+      ],
+      "method_links": [
+        {
+          "section": "9.12",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "全实θ上H≥0",
+        "invariant": "常数傅里叶系数1",
+        "progress": "模平方与柯西",
+        "closure": "Q存在依赖定理",
+        "termination": "一次谱分解"
+      }
+    },
+    {
+      "id": "ineq.v16.ctst2003p16.s2",
+      "method": "单位根采样（初等）",
+      "sections": [
+        "9.12"
+      ],
+      "proof": "取θ_k=2πk/(n+1),k=0,…,n。因1≤j≤n，Σ_k cos(jθ_k)=0，故Σ_k H(θ_k)=n+1。H非负，H(0)≤n+1，即Σλ≤n。锐性仍由归一化几何和模平方给出。",
+      "mechanism": "有限单位根采样",
+      "strategy_group": "有限单位根采样",
+      "prerequisites": [
+        "等比数列",
+        "单位根",
+        "非负和"
+      ],
+      "teaching_comparison": "本轮独立重推的低先修替代路径；谱法仍提供一般非负多项式结构。",
+      "source_pdf_pages": [
+        470
+      ],
+      "origin": "independent re-derivation in v1.6",
+      "operation_ids": [
+        "ineq.v16.ctst2003p16.op4",
+        "ineq.v16.ctst2003p16.op5"
+      ],
+      "method_links": [
+        {
+          "section": "9.12",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "H全域非负，次数≤n",
+        "invariant": "采样总和n+1",
+        "progress": "截取非负项",
+        "closure": "单位根正交",
+        "termination": "一次有限求和"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v16.ctst2003p16.op1",
+      "solution_id": "ineq.v16.ctst2003p16.s1",
+      "name": "由全域非负调用谱因子",
+      "role": "breakthrough",
+      "mathematical_content": "H=|Q|²,deg Q≤n",
+      "prerequisites": [
+        "Fejér–Riesz定理"
+      ],
+      "four_dimensions": {
+        "knowledge": "Fejér–Riesz定理",
+        "operation": "H=|Q|²,deg Q≤n",
+        "discovery": "非负三角多项式能转为一个普通多项式模平方",
+        "understanding": "此处调用高阶定理而非在档案内证明"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.ctst2003p16.op2",
+      "solution_id": "ineq.v16.ctst2003p16.s1",
+      "name": "比较常数系数",
+      "role": "support",
+      "mathematical_content": "Σ|c|²=1",
+      "prerequisites": [
+        "单位圆正交",
+        "傅里叶系数"
+      ],
+      "four_dimensions": {
+        "knowledge": "单位圆正交；傅里叶系数",
+        "operation": "Σ|c|²=1",
+        "discovery": null,
+        "understanding": "常数项不是c₀²"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.ctst2003p16.op3",
+      "solution_id": "ineq.v16.ctst2003p16.s1",
+      "name": "柯西与锐性",
+      "role": "support",
+      "mathematical_content": "H(0)≤n+1；等系数Q取等",
+      "prerequisites": [
+        "柯西"
+      ],
+      "four_dimensions": {
+        "knowledge": "柯西",
+        "operation": "H(0)≤n+1；等系数Q取等",
+        "discovery": null,
+        "understanding": "实余弦系数验证"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.ctst2003p16.op4",
+      "solution_id": "ineq.v16.ctst2003p16.s2",
+      "name": "构造消去全部非零频率的采样点",
+      "role": "breakthrough",
+      "mathematical_content": "ΣH=n+1",
+      "prerequisites": [
+        "等比数列",
+        "单位根"
+      ],
+      "four_dimensions": {
+        "knowledge": "等比数列；单位根",
+        "operation": "ΣH=n+1",
+        "discovery": "次数≤n，选n+1个等距点使每个非零频率正交",
+        "understanding": "采样足以证明目标上界，不足以证明任意点非负"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.ctst2003p16.op5",
+      "solution_id": "ineq.v16.ctst2003p16.s2",
+      "name": "非负和截取",
+      "role": "routine",
+      "mathematical_content": "H(0)≤ΣH",
+      "prerequisites": [
+        "非负和"
+      ],
+      "four_dimensions": {
+        "knowledge": "非负和",
+        "operation": "H(0)≤ΣH",
+        "discovery": null,
+        "understanding": "不需要谱因子存在性"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "非负三角多项式能转为一个普通多项式模平方",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.6 detailed"
+}

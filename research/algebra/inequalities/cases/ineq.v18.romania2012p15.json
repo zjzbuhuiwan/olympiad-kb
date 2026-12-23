@@ -1,0 +1,102 @@
+{
+  "id": "ineq.v18.romania2012p15",
+  "title": "Romania TST 2012 P15",
+  "statement": "有限支撑非负函数f,g:Z→[0,∞)，h(n)=max_k f(n−k)g(k)，正p,q满足1/p+1/q=1。证明Σh≥(Σf^p)^{1/p}(Σg^q)^{1/q}。",
+  "equality": "单点支撑可取等；不分类全部等号。",
+  "boundary": "有限支撑保证极大值存在及求和有限；不是普通卷积。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "11.7"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      541
+    ],
+    "source_label": "Romania TST 2012 P15"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.romania2012p15.s1",
+      "method": "极大项平移与共轭权重",
+      "sections": [
+        "11.7"
+      ],
+      "proof": "若f或g恒零显然。设M=max f,N=max g,H=Σh。固定f的最大点并平移求和得H≥MΣg；固定g最大点同理H≥NΣf。分别取1/q和1/p次幂相乘，得H≥[M^{p−1}Σf]^{1/p}[N^{q−1}Σg]^{1/q}≥(Σf^p)^{1/p}(Σg^q)^{1/q}，最后由f≤M,g≤N及p,q>1。",
+      "mechanism": "极大项平移与共轭权重",
+      "strategy_group": "极大项平移与共轭权重",
+      "prerequisites": [
+        "最大值",
+        "平移求和",
+        "幂运算",
+        "共轭指数"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        541
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.romania2012p15.op1",
+        "ineq.v18.romania2012p15.op2"
+      ],
+      "method_links": [
+        {
+          "section": "11.7",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "有限支撑非负函数f,g:Z→[0,∞)，h(n)=max_k f(n−k)g(k)，正p,q满足1/p+1/q=1",
+        "invariant": "H≥MΣg及H≥NΣf",
+        "progress": "1/p+1/q=1使指数匹配",
+        "closure": "单点支撑可取等；不分类全部等号。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.romania2012p15.op1",
+      "solution_id": "ineq.v18.romania2012p15.s1",
+      "name": "固定极大点",
+      "role": "breakthrough",
+      "mathematical_content": "H≥MΣg及H≥NΣf",
+      "prerequisites": [
+        "最大值",
+        "平移求和"
+      ],
+      "four_dimensions": {
+        "knowledge": "最大值；平移求和",
+        "operation": "H≥MΣg及H≥NΣf",
+        "discovery": "max卷积支配每条固定平移",
+        "understanding": "两次估计可分别选择极大点"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.romania2012p15.op2",
+      "solution_id": "ineq.v18.romania2012p15.s1",
+      "name": "共轭配权",
+      "role": "breakthrough",
+      "mathematical_content": "1/p+1/q=1使指数匹配",
+      "prerequisites": [
+        "幂运算",
+        "共轭指数"
+      ],
+      "four_dimensions": {
+        "knowledge": "幂运算；共轭指数",
+        "operation": "1/p+1/q=1使指数匹配",
+        "discovery": "目标范数决定取幂比例",
+        "understanding": "零函数先处理"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "max卷积支配每条固定平移",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

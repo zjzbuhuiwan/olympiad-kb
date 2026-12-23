@@ -1,0 +1,121 @@
+{
+  "id": "ineq.v17.mrs372",
+  "title": "Mathematical Reflections S372",
+  "statement": "三角形边长a,b,c，中线长m_a,m_b,m_c，面积K。证明(2/3)(m_am_b+m_bm_c+m_cm_a)≥(a²+b²+c²)/4+√3K。",
+  "equality": "等边取等；若中线三角形等边，则三中线等长，Apollonius差给原三边相等。",
+  "boundary": "把已知不等式迁移到派生几何对象时，先核验存在性与尺度。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "10.8"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      502
+    ],
+    "source_label": "Mathematical Reflections S372"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v17.mrs372.s1",
+      "method": "验证中线三角形存在",
+      "sections": [
+        "10.8"
+      ],
+      "proof": "以重心为原点，三个顶点向量U,V,W和0，三中线向量可取(3/2)U,(3/2)V,(3/2)W，它们首尾相接成非退化三角形，面积K′=(9/8)|det(U,V)|=3K/4（原面积K=(3/2)|det(U,V)|）。Apollonius公式给Σm²=3Σa²/4。对中线三角形应用Hadwiger–Finsler（独立工具档案由Heron及平方差证明），得2Σm_am_b≥Σm²+4√3K′，代入并除3即结论。",
+      "mechanism": "中线三角形构造与面积传递",
+      "strategy_group": "中线三角形构造与面积传递",
+      "prerequisites": [
+        "重心向量",
+        "向量零和",
+        "Apollonius",
+        "行列式",
+        "Hadwiger–Finsler"
+      ],
+      "teaching_comparison": "数学研究记录；根据实际任务选择先修与解释路径，不预设评分。",
+      "source_pdf_pages": [
+        502
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v17.mrs372.op1",
+        "ineq.v17.mrs372.op2",
+        "ineq.v17.mrs372.op3"
+      ],
+      "method_links": [
+        {
+          "section": "10.8",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "非退化三角形",
+        "invariant": "重心向量闭合",
+        "progress": "新三角形面积界",
+        "closure": "非退化中线三角形",
+        "termination": "一次构造"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v17.mrs372.op1",
+      "solution_id": "ineq.v17.mrs372.s1",
+      "name": "验证中线三角形存在",
+      "role": "breakthrough",
+      "mathematical_content": "(3/2)U+(3/2)V+(3/2)W=0",
+      "prerequisites": [
+        "重心向量",
+        "向量零和"
+      ],
+      "four_dimensions": {
+        "knowledge": "重心向量；向量零和",
+        "operation": "(3/2)U+(3/2)V+(3/2)W=0",
+        "discovery": "中线长度可作为新三角形边，但必须证明闭合与非退化",
+        "understanding": "不能只假定三个中线成三角形"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.mrs372.op2",
+      "solution_id": "ineq.v17.mrs372.s1",
+      "name": "传递平方和与面积",
+      "role": "support",
+      "mathematical_content": "K′=3K/4；Σm²=3Σa²/4",
+      "prerequisites": [
+        "Apollonius",
+        "行列式"
+      ],
+      "four_dimensions": {
+        "knowledge": "Apollonius；行列式",
+        "operation": "K′=3K/4；Σm²=3Σa²/4",
+        "discovery": null,
+        "understanding": "面积比例需正确"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.mrs372.op3",
+      "solution_id": "ineq.v17.mrs372.s1",
+      "name": "在新构型应用工具",
+      "role": "support",
+      "mathematical_content": "2Σm_am_b≥Σm²+4√3K′",
+      "prerequisites": [
+        "Hadwiger–Finsler"
+      ],
+      "four_dimensions": {
+        "knowledge": "Hadwiger–Finsler",
+        "operation": "2Σm_am_b≥Σm²+4√3K′",
+        "discovery": null,
+        "understanding": "等号还原"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "中线长度可作为新三角形边，但必须证明闭合与非退化",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.7 detailed"
+}

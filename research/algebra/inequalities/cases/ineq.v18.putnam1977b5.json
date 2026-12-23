@@ -1,0 +1,100 @@
+{
+  "id": "ineq.v18.putnam1977b5",
+  "title": "Putnam 1977 B5",
+  "statement": "n≥2，实数a1,…,an,b满足b<(Σai)²/(n−1)−Σai²。证明任意i≠j有b<2ai aj。",
+  "equality": "严格；合并后柯西取等当ai+aj与其余各项相等。",
+  "boundary": "变量允许负数；合并不是令两个变量相等。",
+  "application_level": "fluent",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "12.1"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      578
+    ],
+    "source_label": "Putnam 1977 B5"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.putnam1977b5.s1",
+      "method": "指定二元合并与局部界",
+      "sections": [
+        "12.1"
+      ],
+      "proof": "固定i≠j，将ai,aj合并为ai+aj，其余不变，得n−1个实数。柯西给(Σai)²≤(n−1)[Σai²+2ai aj]，除以n−1并结合严格条件即可。n=2时合并后只有一项，仍合法。",
+      "mechanism": "指定二元合并与局部界",
+      "strategy_group": "指定二元合并与局部界",
+      "prerequisites": [
+        "柯西",
+        "平方展开",
+        "不等式传递"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        578
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.putnam1977b5.op1",
+        "ineq.v18.putnam1977b5.op2"
+      ],
+      "method_links": [
+        {
+          "section": "12.1",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "n≥2，实数a1,…,an,b满足b<(Σai)²/(n−1)−Σai²",
+        "invariant": "(ai+aj)²=ai²+aj²+2ai aj",
+        "progress": "b<全局余量≤2ai aj",
+        "closure": "严格；合并后柯西取等当ai+aj与其余各项相等。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.putnam1977b5.op1",
+      "solution_id": "ineq.v18.putnam1977b5.s1",
+      "name": "指定局部合并",
+      "role": "breakthrough",
+      "mathematical_content": "(ai+aj)²=ai²+aj²+2ai aj",
+      "prerequisites": [
+        "柯西",
+        "平方展开"
+      ],
+      "four_dimensions": {
+        "knowledge": "柯西；平方展开",
+        "operation": "(ai+aj)²=ai²+aj²+2ai aj",
+        "discovery": "欲提取指定交叉项，就把对应两数合成一项",
+        "understanding": "减少的是项数，保留总和"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.putnam1977b5.op2",
+      "solution_id": "ineq.v18.putnam1977b5.s1",
+      "name": "传递严格界",
+      "role": "support",
+      "mathematical_content": "b<全局余量≤2ai aj",
+      "prerequisites": [
+        "不等式传递"
+      ],
+      "four_dimensions": {
+        "knowledge": "不等式传递",
+        "operation": "b<全局余量≤2ai aj",
+        "discovery": null,
+        "understanding": "无需非负性"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "欲提取指定交叉项，就把对应两数合成一项",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

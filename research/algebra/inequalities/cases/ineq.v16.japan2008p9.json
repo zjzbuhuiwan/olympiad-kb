@@ -1,0 +1,123 @@
+{
+  "id": "ineq.v16.japan2008p9",
+  "title": "Japan Qualifying 2008 P9",
+  "statement": "2008个实数x₁,…,x₂₀₀₈满足|x₁|=999，|xₙ|=|xₙ₋₁+1|。求总和最小值。",
+  "equality": "最小−500004；所有取等序列的末项必须为0或−2，且满足原递推；上述序列是见证。",
+  "boundary": "不能仅凭末项代数下界声称可达。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "9.1"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      414,
+      415
+    ],
+    "source_label": "Japan Qualifying 2008 P9"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v16.japan2008p9.s1",
+      "method": "识别平方差",
+      "sections": [
+        "9.1"
+      ],
+      "proof": "平方得xᵢ₊₁²−xᵢ²=2xᵢ+1。求和并计入末项：2Σx=(x₂₀₀₈+1)²−1000009。递推使每项为整数，且奇偶逐步翻转，末项为偶数，故平方≥1。取前1000项xᵢ=i−1000，余1008项重复(−1,0)，末项0，满足递推。",
+      "mechanism": "平方差望远镜与奇偶",
+      "strategy_group": "平方差望远镜与奇偶",
+      "prerequisites": [
+        "绝对值平方",
+        "望远镜",
+        "整数",
+        "奇偶",
+        "递推"
+      ],
+      "teaching_comparison": "按实际任务选择先修与解释方式，不预设学生能力或评分。",
+      "source_pdf_pages": [
+        414,
+        415
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v16.japan2008p9.op1",
+        "ineq.v16.japan2008p9.op2",
+        "ineq.v16.japan2008p9.op3"
+      ],
+      "method_links": [
+        {
+          "section": "9.1",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "整数性由原实数递推推出",
+        "invariant": "平方差和；奇偶",
+        "progress": "末项平方最小化",
+        "closure": "取等见证符合每一步",
+        "termination": "有限递推"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v16.japan2008p9.op1",
+      "solution_id": "ineq.v16.japan2008p9.s1",
+      "name": "识别平方差",
+      "role": "breakthrough",
+      "mathematical_content": "Δx²=2xᵢ+1",
+      "prerequisites": [
+        "绝对值平方",
+        "望远镜"
+      ],
+      "four_dimensions": {
+        "knowledge": "绝对值平方；望远镜",
+        "operation": "Δx²=2xᵢ+1",
+        "discovery": "递推中的+1使平方差一次化",
+        "understanding": "补计最后一项"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.japan2008p9.op2",
+      "solution_id": "ineq.v16.japan2008p9.s1",
+      "name": "末项整性限制",
+      "role": "breakthrough",
+      "mathematical_content": "(x₂₀₀₈+1)²≥1",
+      "prerequisites": [
+        "整数",
+        "奇偶"
+      ],
+      "four_dimensions": {
+        "knowledge": "整数；奇偶",
+        "operation": "(x₂₀₀₈+1)²≥1",
+        "discovery": "理论平方最小0未必可达，末项偶数排除−1",
+        "understanding": "初值奇数，2007次翻转"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.japan2008p9.op3",
+      "solution_id": "ineq.v16.japan2008p9.s1",
+      "name": "构造合法路径",
+      "role": "support",
+      "mathematical_content": "−999递增到0再循环−1,0",
+      "prerequisites": [
+        "递推"
+      ],
+      "four_dimensions": {
+        "knowledge": "递推",
+        "operation": "−999递增到0再循环−1,0",
+        "discovery": null,
+        "understanding": "验证每步绝对值"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "递推中的+1使平方差一次化",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.6 detailed"
+}

@@ -1,0 +1,102 @@
+{
+  "id": "ineq.v18.gaolian2025p2",
+  "title": "高联2025 P2",
+  "statement": "整数m≥2,n≥k≥2；x1≥…≥xn≥0，Σxi^m≥1、Σxi≤k。证明Σ_{i≤k}xi≥1。",
+  "equality": "可取x1=1，其余0；不声称已分类全部取等。",
+  "boundary": "反设前段和<1才保证所有xi<1，幂次降阶不能无条件使用。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "12.3"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      588
+    ],
+    "source_label": "高联2025 P2"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.gaolian2025p2.s1",
+      "method": "排序断点与亏额补偿",
+      "sections": [
+        "12.3"
+      ],
+      "proof": "反设S=Σ_{i≤k}xi<1，t=xk，则0≤xi≤x1<1。尾部Σ_{i>k}xi²≤tΣ_{i>k}xi≤t(k−S)=tΣ_{i≤k}(1−xi)≤Σ_{i≤k}xi(1−xi)，故Σxi²≤S<1。由m≥2且xi<1得Σxi^m≤Σxi²<1，矛盾。",
+      "mechanism": "排序断点与亏额补偿",
+      "strategy_group": "排序断点与亏额补偿",
+      "prerequisites": [
+        "排序",
+        "乘法保序",
+        "平方",
+        "总量约束"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        588
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.gaolian2025p2.op1",
+        "ineq.v18.gaolian2025p2.op2"
+      ],
+      "method_links": [
+        {
+          "section": "12.3",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "整数m≥2,n≥k≥2；x1≥…≥xn≥0，Σxi^m≥1、Σxi≤k",
+        "invariant": "尾部xi≤t，前部xi≥t",
+        "progress": "尾平方≤Σ_{i≤k}xi(1−xi)",
+        "closure": "可取x1=1，其余0；不声称已分类全部取等。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.gaolian2025p2.op1",
+      "solution_id": "ineq.v18.gaolian2025p2.s1",
+      "name": "断点锚定",
+      "role": "breakthrough",
+      "mathematical_content": "尾部xi≤t，前部xi≥t",
+      "prerequisites": [
+        "排序",
+        "乘法保序"
+      ],
+      "four_dimensions": {
+        "knowledge": "排序；乘法保序",
+        "operation": "尾部xi≤t，前部xi≥t",
+        "discovery": "用第k项把相反的两侧估计接起来",
+        "understanding": "反设确保1−xi正"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.gaolian2025p2.op2",
+      "solution_id": "ineq.v18.gaolian2025p2.s1",
+      "name": "补偿前段亏额",
+      "role": "breakthrough",
+      "mathematical_content": "尾平方≤Σ_{i≤k}xi(1−xi)",
+      "prerequisites": [
+        "平方",
+        "总量约束"
+      ],
+      "four_dimensions": {
+        "knowledge": "平方；总量约束",
+        "operation": "尾平方≤Σ_{i≤k}xi(1−xi)",
+        "discovery": "尾总和≤k−S恰是前段亏额",
+        "understanding": "幂次比较需[0,1]"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "用第k项把相反的两侧估计接起来",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

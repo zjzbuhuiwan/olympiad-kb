@@ -1,0 +1,102 @@
+{
+  "id": "ineq.v17.russian1995p5",
+  "title": "Russian Federal 1995 Grade 11 P5",
+  "statement": "实角α,β,γ满足Σsinα≥2。证明Σcosα≤√5。",
+  "equality": "等号须三个单位向量相同且S=2,C=√5；即各角模2π同余，sin=2/3,cos=√5/3。",
+  "boundary": "不是逐项估计cos；重点是整体二维约束。",
+  "application_level": "basic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "10.2"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      478,
+      479
+    ],
+    "source_label": "Russian Federal 1995 Grade 11 P5"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v17.russian1995p5.s1",
+      "method": "把正余弦配对成向量",
+      "sections": [
+        "10.2"
+      ],
+      "proof": "令u=(sinα,cosα),v,w类似，均为单位向量。记S=Σsinα,C=Σcosα，则S²+C²=‖u+v+w‖²≤9。由S≥2得C²≤5，故C≤√5。",
+      "mechanism": "单位向量和的圆盘约束",
+      "strategy_group": "单位向量和的圆盘约束",
+      "prerequisites": [
+        "单位圆",
+        "三角不等式",
+        "平方根"
+      ],
+      "teaching_comparison": "数学研究记录；根据实际任务选择先修与解释路径，不预设评分。",
+      "source_pdf_pages": [
+        478,
+        479
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v17.russian1995p5.op1",
+        "ineq.v17.russian1995p5.op2"
+      ],
+      "method_links": [
+        {
+          "section": "10.2",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "任意实角",
+        "invariant": "每向量单位模",
+        "progress": "和向量落入半径3圆盘",
+        "closure": "等号方向可达",
+        "termination": "一次求和"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v17.russian1995p5.op1",
+      "solution_id": "ineq.v17.russian1995p5.s1",
+      "name": "把正余弦配对成向量",
+      "role": "breakthrough",
+      "mathematical_content": "S²+C²≤9",
+      "prerequisites": [
+        "单位圆",
+        "三角不等式"
+      ],
+      "four_dimensions": {
+        "knowledge": "单位圆；三角不等式",
+        "operation": "S²+C²≤9",
+        "discovery": "已知正弦和而目标余弦和，可同时控制两坐标",
+        "understanding": "不需各角为锐角"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.russian1995p5.op2",
+      "solution_id": "ineq.v17.russian1995p5.s1",
+      "name": "用一坐标限制另一坐标",
+      "role": "support",
+      "mathematical_content": "C≤√(9−S²)≤√5",
+      "prerequisites": [
+        "平方根"
+      ],
+      "four_dimensions": {
+        "knowledge": "平方根",
+        "operation": "C≤√(9−S²)≤√5",
+        "discovery": null,
+        "understanding": "C可能负，但上界仍成立"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "已知正弦和而目标余弦和，可同时控制两坐标",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.7 detailed"
+}

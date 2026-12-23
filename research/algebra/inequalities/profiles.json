@@ -701,5 +701,471 @@
     "research_insight": "对称式可以被编码为多项式系数；实根存在与正根条件是可调用不等式的前置证据。",
     "boundary": "单有系数关系不能推出实根性；必要和充分条件不可混淆。",
     "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v16.profile.53",
+    "name": "绝对值平方与离散约束",
+    "tool": "平方差 / 望远镜 / 奇偶",
+    "case_ids": [
+      "ineq.v16.baltic1995p8",
+      "ineq.v16.japan2008p9",
+      "ineq.v16.korea2024"
+    ],
+    "research_insight": "绝对值平方后可形成总和平方或差分能量；整性、奇偶性进一步限制可达端点。",
+    "boundary": "平方前两侧须非负；代数最小值不能替代合法递推见证。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v16.profile.54",
+    "name": "异号抵消与过程不变量",
+    "tool": "同号差 / 贪心 / 收敛",
+    "case_ids": [
+      "ineq.v16.cwmi2016p1",
+      "ineq.v16.romania2010",
+      "ineq.v16.imosl2014a3",
+      "ineq.v1.zhautykov2019"
+    ],
+    "research_insight": "利用异号或同号差的模界，构造排列、保持区间、控制递推及提取有向环。",
+    "boundary": "非负模界与符号条件不能省；有限贪心与无限收敛需不同证明。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v16.profile.55",
+    "name": "距离凸性与端点测试",
+    "tool": "三角不等式 / 中位数 / 凸组合",
+    "case_ids": [
+      "ineq.v16.romania2015",
+      "ineq.v16.romania2013",
+      "ineq.v16.putnam1950",
+      "ineq.v16.putnam1961",
+      "ineq.v16.romania2012complex"
+    ],
+    "research_insight": "互补权重、首尾配对与旋转平均把距离和转成凸性估计；全称距离比较可用特殊端点恢复结构。",
+    "boundary": "等号依赖同向而非单纯共线；凸函数最大值推边界需凸包证明。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v16.profile.56",
+    "name": "权重设计与正特征向量",
+    "tool": "加权平均 / 正弦 / Abel",
+    "case_ids": [
+      "ineq.v16.polish2016",
+      "ineq.v16.romania2013tst",
+      "ineq.v16.cmo2007p1",
+      "ineq.v12.korea2016"
+    ],
+    "research_insight": "从待消项反求非负权；对路径相邻比可构造正弦权，把常数写成正权平均。",
+    "boundary": "所有权重非负，总权非零；路径零边界与循环边界不可混用。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v16.profile.57",
+    "name": "阈值计数与平方核",
+    "tool": "示性函数 / 积分 / 尾和",
+    "case_ids": [
+      "ineq.v16.polish1999",
+      "ineq.v16.csemo2010",
+      "ineq.v12.simon2018",
+      "ineq.v12.baltic1990"
+    ],
+    "research_insight": "距离和、min核与分母核可以通过示性函数或函数内积编码，交换求和后得到非负平方。",
+    "boundary": "有限整数阈值求和与连续积分区分；重复权值可能使核退化。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v16.profile.58",
+    "name": "复数模平方与可行相位",
+    "tool": "共轭 / AM-GM / 三角表征",
+    "case_ids": [
+      "ineq.v16.cgmo2018p5",
+      "ineq.v16.putnam1948",
+      "ineq.v16.romania2022complex",
+      "ineq.v16.cmo2010p3"
+    ],
+    "research_insight": "模平方常化为实参数多项式，再利用相位域及余项确定锐界；显式证书能验证全域构造。",
+    "boundary": "去绝对值必须先确定符号；圆周上的结论与圆盘上的结论分开。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v16.profile.59",
+    "name": "方向投影与范数选择",
+    "tool": "投影 / 三角不等式 / 方向积分",
+    "case_ids": [
+      "ineq.v16.imo1973p1",
+      "ineq.v16.cmo1986p3",
+      "ineq.v16.romania2012complex"
+    ],
+    "research_insight": "通过极端方向、坐标符号或连续方向平均把平面模问题转为实轴比较。",
+    "boundary": "开闭半平面不同；有限方向给足够界不一定给锐界。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v16.profile.60",
+    "name": "离散频率与能量守恒",
+    "tool": "DFT / Parseval / 循环差分",
+    "case_ids": [
+      "ineq.v16.ctst2019p13",
+      "ineq.v16.ctst2014p17",
+      "ineq.v16.ctst2020p1",
+      "ineq.v13.cgmo2025"
+    ],
+    "research_insight": "循环算子对频率逐项乘法，能量恒等式可用于最值、稀疏支撑与结构分组。",
+    "boundary": "本原根和归一化约定须明确；频率最大值的奇偶差与原域见证不可省。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v16.profile.61",
+    "name": "非负三角多项式与有限采样",
+    "tool": "Fejér–Riesz / 单位根 / 显式模平方",
+    "case_ids": [
+      "ineq.v16.putnam1948",
+      "ineq.v16.ctst2003p16",
+      "ineq.v16.putnam2013b2",
+      "ineq.v16.cmo2010p3"
+    ],
+    "research_insight": "区分全域非负的谱因子存在性、显式模平方构造、有限正交采样三种证明义务；具体目标常可用初等采样。",
+    "boundary": "有限采样不能证明全域非负；谱分解定理不是所有该类题目的必要先修。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v17.profile.62",
+    "name": "距离构造与共同端点",
+    "tool": "三角不等式 / 逆三角 / 旋转",
+    "case_ids": [
+      "ineq.v17.putnam1984",
+      "ineq.v17.baltic2000p16",
+      "ineq.v17.romania1989"
+    ],
+    "research_insight": "根式可表示为距离或向量范数；根据交叉项选夹角，使多个距离共享路径端点。",
+    "boundary": "径向下界及折线取等必须原域同向或在线段内，不能只比较平方。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v17.profile.63",
+    "name": "向量能量与投影残差",
+    "tool": "Bessel / Lagrange / 范数",
+    "case_ids": [
+      "ineq.v17.russian1995p5",
+      "ineq.v17.romania2007p23",
+      "ineq.v17.polish1981",
+      "ineq.v12.imosl1997q19"
+    ],
+    "research_insight": "通过整体向量约束、正交残差与闭合性，将分散平方和转化为几何能量。",
+    "boundary": "正交性和零和是实质条件；阶梯分解依赖单调非负。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v17.profile.64",
+    "name": "三角换元的双向合法性",
+    "tool": "余切 / 正切 / 余弦",
+    "case_ids": [
+      "ineq.v17.me2019p1",
+      "ineq.v17.korea1998p4",
+      "ineq.v17.iran2005p5",
+      "ineq.v17.cgmo2005p2",
+      "ineq.v17.gaolian2005p2"
+    ],
+    "research_insight": "从代数约束识别角和并反向构造三角形，区分正弦零点、余弦零点、反三角函数分支。",
+    "boundary": "角域、符号、退化与实际三角形存在须检查；不能把熟悉恒等式直接当逆命题。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v17.profile.65",
+    "name": "固定几何约束下的双向估计",
+    "tool": "齐次 / 凹凸性 / AM-GM",
+    "case_ids": [
+      "ineq.v17.iran2006a5",
+      "ineq.v17.turkey2006p3",
+      "ineq.v17.me2019p1"
+    ],
+    "research_insight": "利用固定边长平方和或固定角和，选择分子分母的共同等号或不同凹凸表征。",
+    "boundary": "两个独立估计必须能同时取等才可断言锐界。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v17.profile.66",
+    "name": "嵌入二次型与零空间",
+    "tool": "SOS / Gram矩阵 / 三角恒等式",
+    "case_ids": [
+      "ineq.v17.korea1998p4",
+      "ineq.v17.turkey2013p6",
+      "ineq.v17.imosl1995a4"
+    ],
+    "research_insight": "构造含自由辅助变量的非负二次型；目标嵌入后既可给不等式，也可从零空间恢复方程解。",
+    "boundary": "行列式零不推出半正定；须显式平方或主子式证书。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v17.profile.67",
+    "name": "三角形半径可行域",
+    "tool": "Blundon / Gerretsen / Euler / 判别式",
+    "case_ids": [
+      "ineq.v17.balkan1996p1",
+      "ineq.v17.mrj53",
+      "ineq.v17.mro547",
+      "ineq.v15.vietnam2004p5"
+    ],
+    "research_insight": "切线长的三次实根条件统一导出半径与半周长约束；将边长目标压缩为可控参数。",
+    "boundary": "非退化域r>0，t<1；必要域可用于估计，但最优构型须核验。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v17.profile.68",
+    "name": "面积与派生三角形",
+    "tool": "Heron / Hadwiger-Finsler / 中线",
+    "case_ids": [
+      "ineq.v17.mrs372",
+      "ineq.v17.mro392",
+      "ineq.v15.cmo1988p4"
+    ],
+    "research_insight": "先验证派生三角形存在与面积比例，再将面积界转为切线长平方证书。",
+    "boundary": "面积关系依赖真实非退化三角形；几何恒等式的代数域可更广。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v17.profile.69",
+    "name": "带权面积的二维证书",
+    "tool": "Oppenheim / 行列式 / Cauchy",
+    "case_ids": [
+      "ineq.v17.mrs394",
+      "ineq.v17.csemo2014p5",
+      "ineq.v17.romania2007p23"
+    ],
+    "research_insight": "用正权向量外积的2×2矩阵建立带权面积界；从目标倒推权重，并保留初等替代。",
+    "boundary": "权必须正；等号为加权矩阵各向同性而非一概等边。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v18.profile.70",
+    "name": "连续界与离散可达",
+    "tool": "连续最值 / 整数 / 奇偶",
+    "case_ids": [
+      "ineq.v18.japan2021p1",
+      "ineq.v18.german1983p3",
+      "ineq.v18.putnam1996b3",
+      "ineq.v18.iran2011p4"
+    ],
+    "research_insight": "连续界之后检查整数、互异、互质或构造接口，再证最优值可达。",
+    "boundary": "不可直接四舍五入连续最值；闭域取等与开域逼近分开。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v18.profile.71",
+    "name": "正负分组与共享组和",
+    "tool": "符号 / 零和 / 容量",
+    "case_ids": [
+      "ineq.v18.russian2006p3",
+      "ineq.v18.polish2017p3",
+      "ineq.v18.iran2011p4"
+    ],
+    "research_insight": "利用零和或平移将两组的质量相联，再配合组大小估计平方和、乘积。",
+    "boundary": "分组先处理零及符号；组容量不可重复计入。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v18.profile.72",
+    "name": "离散介值与平衡切口",
+    "tool": "离散介值 / 交换 / 部分和",
+    "case_ids": [
+      "ineq.v18.baltic2001p14",
+      "ineq.v18.csemo2014p4"
+    ],
+    "research_insight": "先构造合法状态路径，再控制一步跳跃；相邻跨越点提供近似目标。",
+    "boundary": "需要起终点夹住目标、路径闭合及跳跃界，不需要状态单调。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v18.profile.73",
+    "name": "协调舍入与累积误差",
+    "tool": "最大余数 / Abel / 取整",
+    "case_ids": [
+      "ineq.v18.imosl2023a1",
+      "ineq.v18.romania2021p10",
+      "ineq.v18.iran2020p2"
+    ],
+    "research_insight": "分别研究固定总量进位、无限前缀误差及单调调整；共性是整数约束与误差控制。",
+    "boundary": "固定总量不自动意味着每个前缀均受控；调整需终止并恢复原域。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v18.profile.74",
+    "name": "标杆盈亏与不重叠补偿",
+    "tool": "配对 / 望远镜 / 标杆",
+    "case_ids": [
+      "ineq.v18.polish1981p6",
+      "ineq.v18.imosl2015a1",
+      "ineq.v18.gaolian2025p2"
+    ],
+    "research_insight": "先证明局部盈亏可补偿，再组织互不重叠的块或前缀。",
+    "boundary": "处理尾项和遗漏项；不得重复使用同一份盈余。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v18.profile.75",
+    "name": "极大枢纽与平移控制",
+    "tool": "极大元 / max卷积",
+    "case_ids": [
+      "ineq.v18.romania2012p15",
+      "ineq.v18.polish2017p6",
+      "ineq.v18.csemo2014p4"
+    ],
+    "research_insight": "固定极大项，把二元乘积约束转为整组的单项估计。",
+    "boundary": "极大值必须存在；多次估计同一总量不意味着独立。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v18.profile.76",
+    "name": "奇圈破缺与删点接口",
+    "tool": "奇偶 / 循环 / 匹配",
+    "case_ids": [
+      "ineq.v18.egmo2016p1",
+      "ineq.v18.russian2009p8",
+      "ineq.v18.putnam1996b3"
+    ],
+    "research_insight": "奇圈破坏严格交替，定位单调片段；删除或插入顶点时核查接口。",
+    "boundary": "零差需单独纳入；偶数圈可完全交替。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v18.profile.77",
+    "name": "图支撑与边权补全",
+    "tool": "图论 / 独立层 / 团 / 二部性",
+    "case_ids": [
+      "ineq.v18.vietnam1980p6",
+      "ineq.v18.korea2013p3",
+      "ineq.v18.cmo2023p4"
+    ],
+    "research_insight": "由图结构选择分组，把稀疏边和控制为完整组间乘积，并寻找等号支撑。",
+    "boundary": "权非负；补边等号要求正权支撑的边真实存在。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v18.profile.78",
+    "name": "受限配对与符号补集",
+    "tool": "补集 / 阈值 / 计数",
+    "case_ids": [
+      "ineq.v18.imosl2019a4",
+      "ineq.v18.cmo2023p4"
+    ],
+    "research_insight": "将难控制的受限配对换为可补删的组内平方或计数质量。",
+    "boundary": "有序对、无序对及自环的计数不同；补删项必须核符号。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v18.profile.79",
+    "name": "阈值层集与数量积分",
+    "tool": "示性函数 / 和集 / 鸽巢",
+    "case_ids": [
+      "ineq.v18.russian1968p10",
+      "ineq.v18.polish2017p6",
+      "ineq.v18.iran2002p6"
+    ],
+    "research_insight": "将数值分层为计数对象，借和集或位置容量控制每一层，再恢复总量。",
+    "boundary": "层集非空、阈值的严格性及积分区间都需核验。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v18.profile.80",
+    "name": "随机平均与符号矩",
+    "tool": "数学期望 / 随机排列 / Hölder",
+    "case_ids": [
+      "ineq.v18.german1990p3",
+      "ineq.v18.ctst2023p11"
+    ],
+    "research_insight": "选择与目标结构匹配的随机对象，计算边概率或矩，再确定性地选择剩余符号。",
+    "boundary": "线性期望不要求独立；高阶矩消项需要真正的独立符号。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v18.profile.81",
+    "name": "非对称合并及主元冻结",
+    "tool": "柯西 / 主元 / 局部结构",
+    "case_ids": [
+      "ineq.v18.putnam1977b5",
+      "ineq.v18.usamo2009p4",
+      "ineq.v18.imosl1984q5",
+      "ineq.v18.canada2000p5"
+    ],
+    "research_insight": "保留少数目标变量身份，对其他变量整体估计；主动改造柯西配对。",
+    "boundary": "系数符号及主元的最小或最大身份不可丢失。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v18.profile.82",
+    "name": "排序断点与几何坍缩",
+    "tool": "排序 / 分段 / 单调块",
+    "case_ids": [
+      "ineq.v18.gaolian2025p2",
+      "ineq.v18.iran2002p6",
+      "ineq.v18.moscow1990p1",
+      "ineq.v18.tot2019a4"
+    ],
+    "research_insight": "由次序阈值连接头尾两段，或由统一比例把稠密和坍缩为几何级数。",
+    "boundary": "局部增长界需对所有位置成立，整数稳定需离散性。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v18.profile.83",
+    "name": "部分和核与原函数证书",
+    "tool": "望远镜 / 积分 / 单调函数",
+    "case_ids": [
+      "ineq.v18.imosl2021a5",
+      "ineq.v18.imosl2001a3",
+      "ineq.v18.romania2021p10"
+    ],
+    "research_insight": "将局部项与相邻端点的原函数差比较，形成可累加的全局界。",
+    "boundary": "严格性来自每段的宽度或末端余量；积分也可有初等代数替代。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v18.profile.84",
+    "name": "取整互补与结构检测",
+    "tool": "取整 / 整除 / 示性函数",
+    "case_ids": [
+      "ineq.v18.cgmo2014p2",
+      "ineq.v18.imosl2021a2",
+      "ineq.v18.iran2020p2"
+    ],
+    "research_insight": "将取整余量转为整数判别，或选择进位方向确保目标不降。",
+    "boundary": "整数点和非整数点的互补公式不同。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v18.profile.85",
+    "name": "离散凸凹与锚点比较",
+    "tool": "差分 / 弦 / 加权平方",
+    "case_ids": [
+      "ineq.v18.middle2008p1",
+      "ineq.v18.imosl1988q24",
+      "ineq.v18.iran2010p9"
+    ],
+    "research_insight": "从差分或端点弦导出单调比值，在系数变号处选择参考列。",
+    "boundary": "凸性不等于严格单调；必要局部条件需反证全局充分性。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v18.profile.86",
+    "name": "幂运算的保持结构",
+    "tool": "因式符号 / Gram / 张量",
+    "case_ids": [
+      "ineq.v18.imc2010p5",
+      "ineq.v18.russian1999p3"
+    ],
+    "research_insight": "将不等式编码为运算保持的结构，区别符号不变和半正定性。",
+    "boundary": "正整数逐项幂不是普通矩阵幂；不能外推任意实幂。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v18.profile.87",
+    "name": "消元组合与最优函数逼近",
+    "tool": "有限差分 / 多仿射 / 函数方程",
+    "case_ids": [
+      "ineq.v18.putnam1959a4",
+      "ineq.v18.rmm2010p2",
+      "ineq.v18.balkan2016p1"
+    ],
+    "research_insight": "从多次取值中构造函数项系数为零的组合，利用误差上界或无界系数迫使结论。",
+    "boundary": "任意函数不允许使用未经给定的正则性；锐性要验证整个定义域。",
+    "evidence_status": "case-supported; not learner-validated"
   }
 ]

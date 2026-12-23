@@ -1,0 +1,135 @@
+{
+  "id": "ineq.v18.ctst2023p11",
+  "title": "CTST 2023 P11",
+  "statement": "给定n及a_ijk∈{−1,1}，证明存在符号xi,yj,zk使|Σa_ijk xi yj zk|>n²/3。",
+  "equality": "原题严格界；不宣称1/3最佳。",
+  "boundary": "二阶矩本身不能下界一阶绝对矩；需要四阶矩控制。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "11.12"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      573
+    ],
+    "source_label": "CTST 2023 P11"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.ctst2023p11.s1",
+      "method": "随机符号矩估计与逐层选符号",
+      "sections": [
+        "11.12"
+      ],
+      "proof": "独立均匀选xi,yj∈{±1}，记X_k=Σ_{i,j}a_ijk xi yj。展开由正交性EX_k²=n²。四次展开仅行、列下标各自均偶数次出现的项有贡献；每种下标序列有n+6C(n,2)=3n²−2n种，故EX_k⁴≤(3n²−2n)²<9n⁴。Hölder给EX²≤(E|X|)^{2/3}(EX⁴)^{1/3}，于是E|X_k|>n/3。线性期望得存在同一组xi,yj使Σ|X_k|>n²/3，取zk=sign X_k（零任取1）使目标等于该和。",
+      "mechanism": "随机符号矩估计与逐层选符号",
+      "strategy_group": "随机符号矩估计与逐层选符号",
+      "prerequisites": [
+        "随机符号",
+        "期望",
+        "奇偶计数",
+        "独立性",
+        "Hölder",
+        "符号"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        573
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.ctst2023p11.op1",
+        "ineq.v18.ctst2023p11.op2",
+        "ineq.v18.ctst2023p11.op3"
+      ],
+      "method_links": [
+        {
+          "section": "11.12",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "给定n及a_ijk∈{−1,1}，证明存在符号xi,yj,zk使|Σa_ijk xi yj zk|>n²/3",
+        "invariant": "X_k为双线性随机符号和",
+        "progress": "E|X|≥(EX²)^{3/2}/(EX⁴)^{1/2}",
+        "closure": "原题严格界；不宣称1/3最佳。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.ctst2023p11.op1",
+      "solution_id": "ineq.v18.ctst2023p11.s1",
+      "name": "部分随机化",
+      "role": "breakthrough",
+      "mathematical_content": "X_k为双线性随机符号和",
+      "prerequisites": [
+        "随机符号",
+        "期望"
+      ],
+      "four_dimensions": {
+        "knowledge": "随机符号；期望",
+        "operation": "X_k为双线性随机符号和",
+        "discovery": "先随机两层，最后一层可以确定",
+        "understanding": "同一随机试验下求各k期望"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.ctst2023p11.op2",
+      "solution_id": "ineq.v18.ctst2023p11.s1",
+      "name": "二四阶矩",
+      "role": "breakthrough",
+      "mathematical_content": "EX²=n²；EX⁴≤(3n²−2n)²",
+      "prerequisites": [
+        "奇偶计数",
+        "独立性"
+      ],
+      "four_dimensions": {
+        "knowledge": "奇偶计数；独立性",
+        "operation": "EX²=n²；EX⁴≤(3n²−2n)²",
+        "discovery": "只有偶重下标存活",
+        "understanding": "四阶项有负号，使用上界不是等式"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.ctst2023p11.op3",
+      "solution_id": "ineq.v18.ctst2023p11.s1",
+      "name": "矩插值与符号恢复",
+      "role": "breakthrough",
+      "mathematical_content": "E|X|≥(EX²)^{3/2}/(EX⁴)^{1/2}",
+      "prerequisites": [
+        "Hölder",
+        "符号"
+      ],
+      "four_dimensions": {
+        "knowledge": "Hölder；符号",
+        "operation": "E|X|≥(EX²)^{3/2}/(EX⁴)^{1/2}",
+        "discovery": "绝对矩保证同一组选择",
+        "understanding": "最后选zk吸收符号"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "先随机两层，最后一层可以确定",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 11335,
+      "source_id": "加试:3343",
+      "source": "中国TST2023第11题",
+      "raw_score": 5.2,
+      "calibrated_score": 5.2,
+      "statement_match": "AI checked mathematical statement; not official-source verification",
+      "question_sha256": "b0460c797bb637390af48f50abb6c4a97470486e39b67d46ef40aa2de07ffdbf",
+      "question_snapshot": "设 $n$ 是正整数，$a_{ijk} \\in \\{-1, 1\\} (1 \\le i, j, k \\le n)$. 求证：存在 $x_1, \\cdots, x_n, y_1, \\cdots, y_n, z_1, \\cdots, z_n \\in \\{-1, 1\\}$，使得\n$$\\left| \\sum_{i=1}^n \\sum_{j=1}^n \\sum_{k=1}^n a_{ijk} x_i y_j z_k \\right| > \\frac{n^2}{3}.$$"
+    }
+  ],
+  "annotation_status": "v1.8 detailed"
+}

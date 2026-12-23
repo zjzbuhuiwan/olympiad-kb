@@ -1,5 +1,36 @@
 # Changelog
 
+## [2.1.0] — 2026-12-24
+
+并入 v1.6（第 9 章）、v1.7（第 10 章）、v1.8（第 11–12 章）研究增量，并按 v2.0 审查意见完成检索与校验增强。
+
+### Added
+
+- 研究增量：v1.6 +28 案 / +9 专题；v1.7 +22 案 / 24 推导 / 61 操作 / 8 专题 / 3 工具 / 1 增补；v1.8 +44 案 / 46 推导 / 100 操作 / 18 专题 / 6 工具 / 8 增补。
+  合并后：**246 案 / 271 推导 / 702 操作（624 详细标注） / 167 变换证书 / 87 专题 / 9 工具 / 15 增补**；方法目录 **115/115 节有研究案例**。
+- `research/algebra/inequalities/tools.json`（9 个数学引理）；sections 新增 `tool_ids[]`、`supplementary_case_ids[]`。
+- **`identity/problems.json`** 全局题目身份索引（283 簇）：教学 39、研究 246、有题库记录 96；跨模块已关联 2 簇（IMO2012P2、CMO2011P1）。`tools/build_identity.py` 生成。
+- **`kb.py lookup <id|source_id|标题>`**：`lookup 加试:1025`、`lookup IMO2012P2`、`lookup "IMO 2012 P2" --full` 联查 teaching / research / bank。
+- **`kb.py coverage [--section|--chapter]`** + `coverage.json` + `docs/coverage.md`：逐节出处数、已核题面链接、主档/推导/操作/工具/增补、独立数学审核（0）、学生实证（0）。
+- `tools/build_release.py` 与 `.github/workflows/release.yml`：tag 触发生成并上传 `Olympiad-KB-v<version>-offline.zip`、`Olympiad-KB-v<version>.sqlite`、`SHA256SUMS.txt` 到 Release。
+- 新测试：identity / coverage / lookup / 审查案例回归 / limit>30 分页。
+
+### Changed
+
+- `research section <id>` 一次返回主档 `cases`、`supplements`、`tools`、`supplementary_cases`；新增 `research tools` / `research tool <id>`。
+- `research stats` 更新：含 `tools`、`cases_by_series`（v1–v18）、`checked_links_total` 等；supplements 为全量合并 15 条。
+- crosswalk 文件名改为 `crosswalk/source-labels.json`（735 条；v1.6–v1.8 更新/追加）。
+- `validate` 拆分：默认 **dev**（结构/引用）；`validate --release` 加 manifest counts + 全文件 SHA-256 + source 指纹。移除硬编码 `EXPECTED_COUNTS`，数量由 `manifest.json.counts` 统一管理。
+- 版本 `2.1.0`；manifest 重新生成（含 identity、coverage、tools 等新增文件指纹）。
+
+### Fixed（v2.0 审查反馈）
+
+- 统一检索 `--limit 40` 被底层题库 30 条上限截断：现在自动分页，`search 正数 --limit 40` 返回 40 条。
+- 统一检索新增 `identity`、`teaching`、`research_tools`、`supplements` 分组；题库同时检索 `question` 与中文 `source`（`美国数学奥林匹克2018第1题` → `加试:2649`）。
+- `加试:1025` 通过 identity 找到 IMO2012P2 + ineq.v1.imo2012p2；`最佳系数` 找到 CGMO 2005 增补；`8.7` 同时返回 2 主档 + 1 增补。
+- 短数字串（如 8.7）不再触发身份模糊匹配（规范化后 <4 字符不参与子串候选）。
+
+
 <!-- 采用 Keep a Changelog 风格；版本号沿用 Olympiad-KB 自己的序列。 -->
 
 ## [2.0.0] — 2026-12-24

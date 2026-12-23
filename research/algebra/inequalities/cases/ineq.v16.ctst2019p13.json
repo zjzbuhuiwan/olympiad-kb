@@ -1,0 +1,141 @@
+{
+  "id": "ineq.v16.ctst2019p13",
+  "title": "CTST 2019 P13",
+  "statement": "复数x,y,z满足|x|²+|y|²+|z|²=1。证明|x³+y³+z³−3xyz|≤1。",
+  "equality": "等号当且仅当|U|=|V|=|W|=1；例如(x,y,z)=(1,0,0)。",
+  "boundary": "无需一般DFT理论，可直接展开验证三点恒等式。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "9.11",
+    "9.8"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      464,
+      465
+    ],
+    "source_label": "CTST 2019 P13"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v16.ctst2019p13.s1",
+      "method": "单位根因式分解",
+      "sections": [
+        "9.11",
+        "9.8"
+      ],
+      "proof": "取ω=e^{2πi/3}，因式分解为U V W，其中U=x+y+z,V=x+ωy+ω²z,W=x+ω²y+ωz。由单位根正交，|U|²+|V|²+|W|²=3；AM–GM给|UVW|≤1。",
+      "mechanism": "三点DFT与因式乘积",
+      "strategy_group": "三点DFT与因式乘积",
+      "prerequisites": [
+        "三次恒等式",
+        "单位根",
+        "复数共轭",
+        "单位根和",
+        "AM-GM"
+      ],
+      "teaching_comparison": "按实际任务选择先修与解释方式，不预设学生能力或评分。",
+      "source_pdf_pages": [
+        464,
+        465
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v16.ctst2019p13.op1",
+        "ineq.v16.ctst2019p13.op2",
+        "ineq.v16.ctst2019p13.op3"
+      ],
+      "method_links": [
+        {
+          "section": "9.11",
+          "relationship": "research association"
+        },
+        {
+          "section": "9.8",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "复数单位平方和",
+        "invariant": "Parseval能量（未归一DFT系数3）",
+        "progress": "均值控制因子积",
+        "closure": "取等原域可达",
+        "termination": "一次三点变换"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v16.ctst2019p13.op1",
+      "solution_id": "ineq.v16.ctst2019p13.s1",
+      "name": "单位根因式分解",
+      "role": "breakthrough",
+      "mathematical_content": "UVW",
+      "prerequisites": [
+        "三次恒等式",
+        "单位根"
+      ],
+      "four_dimensions": {
+        "knowledge": "三次恒等式；单位根",
+        "operation": "UVW",
+        "discovery": "三次差式的三个线性因子正好是三点DFT",
+        "understanding": "实数因式不够"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.ctst2019p13.op2",
+      "solution_id": "ineq.v16.ctst2019p13.s1",
+      "name": "正交消交叉项",
+      "role": "breakthrough",
+      "mathematical_content": "Σ|U|²=3Σ|x|²",
+      "prerequisites": [
+        "复数共轭",
+        "单位根和"
+      ],
+      "four_dimensions": {
+        "knowledge": "复数共轭；单位根和",
+        "operation": "Σ|U|²=3Σ|x|²",
+        "discovery": "三个模平方合并后交叉项消去",
+        "understanding": "不能省略共轭"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.ctst2019p13.op3",
+      "solution_id": "ineq.v16.ctst2019p13.s1",
+      "name": "均值及等号",
+      "role": "support",
+      "mathematical_content": "乘积≤1",
+      "prerequisites": [
+        "AM-GM"
+      ],
+      "four_dimensions": {
+        "knowledge": "AM-GM",
+        "operation": "乘积≤1",
+        "discovery": null,
+        "understanding": "三变换模相等"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "三次差式的三个线性因子正好是三点DFT",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 11248,
+      "source_id": "加试:3265",
+      "source": "中国TST2019第13题",
+      "raw_score": 3.1,
+      "calibrated_score": 3.1,
+      "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+      "question_sha256": "24c309a00933f5276658281e8aa96051138fc0b91bb620e59540ed9a334df539",
+      "question_snapshot": "设复数 $x, y, z$ 满足 $|x|^2 + |y|^2 + |z|^2 = 1$，求证：\n$$|x^3 + y^3 + z^3 - 3xyz| \\le 1.$$"
+    }
+  ],
+  "annotation_status": "v1.6 detailed"
+}

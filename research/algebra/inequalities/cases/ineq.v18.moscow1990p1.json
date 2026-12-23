@@ -1,0 +1,102 @@
+{
+  "id": "ineq.v18.moscow1990p1",
+  "title": "Moscow MO 1990 Grade 8 P1",
+  "statement": "0<a1<…<a9，证明(Σ_{i=1}^9 ai)/(a3+a6+a9)<3。",
+  "equality": "严格；令各项趋于同一正数可逼近3。",
+  "boundary": "严格递增及正分母；不能把块端点替换视为等式。",
+  "application_level": "basic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "12.4"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      591
+    ],
+    "source_label": "Moscow MO 1990 Grade 8 P1"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.moscow1990p1.s1",
+      "method": "等长分块端点坍缩",
+      "sections": [
+        "12.4"
+      ],
+      "proof": "分成连续三项的三个块。每块和严格小于3倍该块末项，因此Σai<3(a3+a6+a9)，除以正分母。取ai=1+iε，ε→0+，比值趋于3。",
+      "mechanism": "等长分块端点坍缩",
+      "strategy_group": "等长分块端点坍缩",
+      "prerequisites": [
+        "单调性",
+        "分组",
+        "严格不等式",
+        "极限"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        591
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.moscow1990p1.op1",
+        "ineq.v18.moscow1990p1.op2"
+      ],
+      "method_links": [
+        {
+          "section": "12.4",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "0<a1<…<a9，证明(Σ_{i=1}^9 ai)/(a3+a6+a9)<3",
+        "invariant": "以a3,a6,a9为各块上界",
+        "progress": "Σai<3Σ端点；等值极限",
+        "closure": "严格；令各项趋于同一正数可逼近3。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.moscow1990p1.op1",
+      "solution_id": "ineq.v18.moscow1990p1.s1",
+      "name": "识别端点",
+      "role": "breakthrough",
+      "mathematical_content": "以a3,a6,a9为各块上界",
+      "prerequisites": [
+        "单调性",
+        "分组"
+      ],
+      "four_dimensions": {
+        "knowledge": "单调性；分组",
+        "operation": "以a3,a6,a9为各块上界",
+        "discovery": "分母索引提示块端点",
+        "understanding": "块长统一为3"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.moscow1990p1.op2",
+      "solution_id": "ineq.v18.moscow1990p1.s1",
+      "name": "汇总及锐性",
+      "role": "support",
+      "mathematical_content": "Σai<3Σ端点；等值极限",
+      "prerequisites": [
+        "严格不等式",
+        "极限"
+      ],
+      "four_dimensions": {
+        "knowledge": "严格不等式；极限",
+        "operation": "Σai<3Σ端点；等值极限",
+        "discovery": null,
+        "understanding": "严格域只能逼近"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "分母索引提示块端点",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

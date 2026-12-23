@@ -1,0 +1,104 @@
+{
+  "id": "ineq.v18.putnam1959a4",
+  "title": "Putnam 1959 A4",
+  "statement": "任意函数f,g:[0,1]→R，证明存在x,y使|xy−f(x)−g(y)|≥1/4。",
+  "equality": "1/4锐；f(x)=x/2−1/8、g(y)=y/2−1/8时误差=(x−1/2)(y−1/2)。",
+  "boundary": "无需连续性、可测性；不能对任意函数擅自微分。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "12.9"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      621,
+      622
+    ],
+    "source_label": "Putnam 1959 A4"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.putnam1959a4.s1",
+      "method": "矩形混合差分消元",
+      "sections": [
+        "12.9"
+      ],
+      "proof": "令E(x,y)=xy−f(x)−g(y)。四角混合差分E(0,0)−E(0,1)−E(1,0)+E(1,1)=1，因为单变量函数项全部相消。三角不等式得四角绝对值和≥1，故至少一个≥1/4。取f(x)=x/2−1/8,g(y)=y/2−1/8，E=(x−1/2)(y−1/2)，绝对值≤1/4，证明最佳性。",
+      "mechanism": "矩形混合差分消元",
+      "strategy_group": "矩形混合差分消元",
+      "prerequisites": [
+        "有限差分",
+        "函数代入",
+        "三角不等式",
+        "配方"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        621,
+        622
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.putnam1959a4.op1",
+        "ineq.v18.putnam1959a4.op2"
+      ],
+      "method_links": [
+        {
+          "section": "12.9",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "任意函数f,g:[0,1]→R，证明存在x,y使|xy−f(x)−g(y)|≥1/4",
+        "invariant": "四角符号(+,-,-,+)",
+        "progress": "1≤4 max|E|，中心化乘积达到",
+        "closure": "1/4锐；f(x)=x/2−1/8、g(y)=y/2−1/8时误差=(x−1/2)(y−1/2)。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.putnam1959a4.op1",
+      "solution_id": "ineq.v18.putnam1959a4.s1",
+      "name": "构造消元组合",
+      "role": "breakthrough",
+      "mathematical_content": "四角符号(+,-,-,+)",
+      "prerequisites": [
+        "有限差分",
+        "函数代入"
+      ],
+      "four_dimensions": {
+        "knowledge": "有限差分；函数代入",
+        "operation": "四角符号(+,-,-,+)",
+        "discovery": "单变量项只依赖一坐标，混合差分能消去",
+        "understanding": "不需要函数正则性"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.putnam1959a4.op2",
+      "solution_id": "ineq.v18.putnam1959a4.s1",
+      "name": "对偶界和见证",
+      "role": "breakthrough",
+      "mathematical_content": "1≤4 max|E|，中心化乘积达到",
+      "prerequisites": [
+        "三角不等式",
+        "配方"
+      ],
+      "four_dimensions": {
+        "knowledge": "三角不等式；配方",
+        "operation": "1≤4 max|E|，中心化乘积达到",
+        "discovery": "线性组合系数绝对值和控制界",
+        "understanding": "锐性是另一个构造义务"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "单变量项只依赖一坐标，混合差分能消去",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

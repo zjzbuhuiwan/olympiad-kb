@@ -1,0 +1,102 @@
+{
+  "id": "ineq.v16.putnam1961",
+  "title": "Putnam 1961 B4",
+  "statement": "x₁,…,xₙ∈[0,1]，求Σ_{i<j}|xᵢ−xⱼ|最大值。",
+  "equality": "最大⌊n²/4⌋。偶数时各半0、1；奇数时各⌊n/2⌋个0、1和一个任意[0,1]值，允许重排。",
+  "boundary": "奇数时不能误称只有0和1两种取等值。",
+  "application_level": "fluent",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "9.4"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      425,
+      426
+    ],
+    "source_label": "Putnam 1961 B4"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v16.putnam1961.s1",
+      "method": "收集成对差系数",
+      "sections": [
+        "9.4"
+      ],
+      "proof": "排序后和=Σ(2j−n−1)xⱼ。负系数项≤0，正系数项≤系数本身；取前⌊n/2⌋个0、后⌈n/2⌉个1达到。正负系数必须分别取端点，零系数可任意。",
+      "mechanism": "排序线性化与端点",
+      "strategy_group": "排序线性化与端点",
+      "prerequisites": [
+        "排序",
+        "双重计数",
+        "线性函数"
+      ],
+      "teaching_comparison": "按实际任务选择先修与解释方式，不预设学生能力或评分。",
+      "source_pdf_pages": [
+        425,
+        426
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v16.putnam1961.op1",
+        "ineq.v16.putnam1961.op2"
+      ],
+      "method_links": [
+        {
+          "section": "9.4",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "[0,1]^n",
+        "invariant": "多重集",
+        "progress": "逐项线性最大",
+        "closure": "端点选择仍有序",
+        "termination": "一次排序"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v16.putnam1961.op1",
+      "solution_id": "ineq.v16.putnam1961.s1",
+      "name": "收集成对差系数",
+      "role": "breakthrough",
+      "mathematical_content": "系数2j−n−1",
+      "prerequisites": [
+        "排序",
+        "双重计数"
+      ],
+      "four_dimensions": {
+        "knowledge": "排序；双重计数",
+        "operation": "系数2j−n−1",
+        "discovery": "绝对值在有序区域线性，按每项作为大小端的次数收集",
+        "understanding": "有序性先由对称性许可"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.putnam1961.op2",
+      "solution_id": "ineq.v16.putnam1961.s1",
+      "name": "端点取值与等号",
+      "role": "support",
+      "mathematical_content": "负权置0，正权置1",
+      "prerequisites": [
+        "线性函数"
+      ],
+      "four_dimensions": {
+        "knowledge": "线性函数",
+        "operation": "负权置0，正权置1",
+        "discovery": null,
+        "understanding": "零系数不限制"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "绝对值在有序区域线性，按每项作为大小端的次数收集",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.6 detailed"
+}

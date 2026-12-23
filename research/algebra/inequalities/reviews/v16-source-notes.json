@@ -1,0 +1,29 @@
+[
+  {
+    "case_id": "ineq.v16.cmo2007p1",
+    "status": "domain_variant_not_exact_link",
+    "bank": "shuzhimi",
+    "id": 12354,
+    "note": "数之谜要求mn≠0，PDF要求m²+n²>0。后者是前者的平凡退化扩展，证明覆盖二者，但不作为精确题面关联。"
+  },
+  {
+    "case_id": "ineq.v16.putnam1948",
+    "status": "same_remainder_equivalent_derivations",
+    "note": "实参数配方与显式谱因子是同一余量的表示；保留两推导但同一strategy_group。"
+  },
+  {
+    "case_id": "ineq.v16.ctst2003p16",
+    "status": "alternative_derivation",
+    "note": "独立补充n+1等距点采样证明，不需Fejér–Riesz定理；源谱法保留。"
+  },
+  {
+    "case_id": "ineq.v16.putnam2013b2",
+    "status": "alternative_derivation",
+    "note": "三平移直接求和可证明上界，显式模平方证明构造全域非负；原谱法仍保留，同机制组。"
+  },
+  {
+    "case_id": "ineq.v16.cmo2010p3",
+    "status": "disk_witness_checked",
+    "note": "用符号展开验证闭圆盘余量恒等式；不能将仅在圆周的谱因子恒等式直接当圆盘证书。"
+  }
+]

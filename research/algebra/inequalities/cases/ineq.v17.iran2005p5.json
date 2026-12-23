@@ -1,0 +1,123 @@
+{
+  "id": "ineq.v17.iran2005p5",
+  "title": "Iran 3rd Round 2005 P5",
+  "statement": "正数a,b,c满足Σ1/(1+a²)=2。证明ab+bc+ca≤3/2。",
+  "equality": "仅a=b=c=1/√2。",
+  "boundary": "恒等式成立的逆命题不是自动成立；角域决定根的选择。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "10.4"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      485,
+      486
+    ],
+    "source_label": "Iran 3rd Round 2005 P5"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v17.iran2005p5.s1",
+      "method": "通分提取三余弦约束",
+      "sections": [
+        "10.4"
+      ],
+      "proof": "通分等价a²b²+b²c²+c²a²+2a²b²c²=1。设u=bc,v=ca,w=ab，均∈(0,1)，满足u²+v²+w²+2uvw=1。令A=arccos u,B=arccos v。二次方程的正根w=−uv+√((1−u²)(1−v²))=−cos(A+B)>0，故π/2<A+B<π，C=π−A−B为锐角且cos C=w。Jensen给u+v+w≤3/2。",
+      "mechanism": "余弦三角域的逆向存在性",
+      "strategy_group": "余弦三角域的逆向存在性",
+      "prerequisites": [
+        "对称式",
+        "通分",
+        "反余弦",
+        "和角",
+        "Jensen"
+      ],
+      "teaching_comparison": "数学研究记录；根据实际任务选择先修与解释路径，不预设评分。",
+      "source_pdf_pages": [
+        485,
+        486
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v17.iran2005p5.op1",
+        "ineq.v17.iran2005p5.op2",
+        "ineq.v17.iran2005p5.op3"
+      ],
+      "method_links": [
+        {
+          "section": "10.4",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "正数组",
+        "invariant": "等价乘积条件",
+        "progress": "三角表征后凹性",
+        "closure": "逆向角存在已证",
+        "termination": "一次换元"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v17.iran2005p5.op1",
+      "solution_id": "ineq.v17.iran2005p5.s1",
+      "name": "通分提取三余弦约束",
+      "role": "breakthrough",
+      "mathematical_content": "u²+v²+w²+2uvw=1",
+      "prerequisites": [
+        "对称式",
+        "通分"
+      ],
+      "four_dimensions": {
+        "knowledge": "对称式；通分",
+        "operation": "u²+v²+w²+2uvw=1",
+        "discovery": "目标是三乘积之和，直接把乘积作为变量",
+        "understanding": "正性使每项<1"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.iran2005p5.op2",
+      "solution_id": "ineq.v17.iran2005p5.s1",
+      "name": "用二次方程构造第三角",
+      "role": "breakthrough",
+      "mathematical_content": "正根=−cos(A+B)",
+      "prerequisites": [
+        "反余弦",
+        "和角"
+      ],
+      "four_dimensions": {
+        "knowledge": "反余弦；和角",
+        "operation": "正根=−cos(A+B)",
+        "discovery": "熟悉恒等式的反向需要证明角存在",
+        "understanding": "负根排除，C锐角"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.iran2005p5.op3",
+      "solution_id": "ineq.v17.iran2005p5.s1",
+      "name": "凹性及逆解",
+      "role": "support",
+      "mathematical_content": "u=v=w=1/2⇒原全1/√2",
+      "prerequisites": [
+        "Jensen"
+      ],
+      "four_dimensions": {
+        "knowledge": "Jensen",
+        "operation": "u=v=w=1/2⇒原全1/√2",
+        "discovery": null,
+        "understanding": "原域可达"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "目标是三乘积之和，直接把乘积作为变量",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.7 detailed"
+}

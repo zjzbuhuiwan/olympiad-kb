@@ -1,0 +1,102 @@
+{
+  "id": "ineq.v18.polish1981p6",
+  "title": "Polish 1st Round 1981 P6",
+  "statement": "对实数x及非负整数n，证明Σ_{k=0}^n|cos(2^k x)|≥n/2。",
+  "equality": "证明给出界；不声称已分类全部等号。",
+  "boundary": "末项低于标杆时不可向不存在的后继配对。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "11.6"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      535
+    ],
+    "source_label": "Polish 1st Round 1981 P6"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.polish1981p6.s1",
+      "method": "标杆补偿与不相交配对",
+      "sections": [
+        "11.6"
+      ],
+      "proof": "令u_k=|cos(2^k x)|。若u_k<1/2，则u_{k+1}=1−2u_k²>1/2且u_k+u_{k+1}=1+u_k(1−2u_k)≥1。将每个非末位低项与其后继配对；这些对互不相交，未配对的非末低项不存在，其余非末或高项≥1/2。若末项低且未配，丢下它，前n项总和≥n/2；否则所有n+1项≥平均1/2（逐组），得结论。",
+      "mechanism": "标杆补偿与不相交配对",
+      "strategy_group": "标杆补偿与不相交配对",
+      "prerequisites": [
+        "倍角",
+        "因式分解",
+        "配对",
+        "边界处理"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        535
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.polish1981p6.op1",
+        "ineq.v18.polish1981p6.op2"
+      ],
+      "method_links": [
+        {
+          "section": "11.6",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "对实数x及非负整数n，证明Σ_{k=0}^n|cos(2^k x)|≥n/2",
+        "invariant": "u<1/2⇒u+u_next≥1且u_next>1/2",
+        "progress": "低项-后继成互不重叠的对",
+        "closure": "证明给出界；不声称已分类全部等号。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.polish1981p6.op1",
+      "solution_id": "ineq.v18.polish1981p6.s1",
+      "name": "局部盈亏",
+      "role": "breakthrough",
+      "mathematical_content": "u<1/2⇒u+u_next≥1且u_next>1/2",
+      "prerequisites": [
+        "倍角",
+        "因式分解"
+      ],
+      "four_dimensions": {
+        "knowledge": "倍角；因式分解",
+        "operation": "u<1/2⇒u+u_next≥1且u_next>1/2",
+        "discovery": "低项可由紧邻高项补偿",
+        "understanding": "局部界以1/2为标杆"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.polish1981p6.op2",
+      "solution_id": "ineq.v18.polish1981p6.s1",
+      "name": "全局覆盖",
+      "role": "breakthrough",
+      "mathematical_content": "低项-后继成互不重叠的对",
+      "prerequisites": [
+        "配对",
+        "边界处理"
+      ],
+      "four_dimensions": {
+        "knowledge": "配对；边界处理",
+        "operation": "低项-后继成互不重叠的对",
+        "discovery": "高后继不能再作低项",
+        "understanding": "尾项需独立计数"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "低项可由紧邻高项补偿",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

@@ -1,0 +1,137 @@
+{
+  "id": "ineq.v18.rmm2010p2",
+  "title": "RMM 2010 P2",
+  "statement": "对正整数n，求最大C_n，使对任意fi:[0,1]→R，总存在xi∈[0,1]使|Σfi(xi)−∏xi|≥C_n。",
+  "equality": "C_n=(n−1)/(2n)；取fi(x)=x/n−(n−1)/(2n²)给上界。",
+  "boundary": "不能只验证顶点就断言任意未知函数内部可控；上界构造自身为多仿射函数。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "12.9"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      624,
+      625
+    ],
+    "source_label": "RMM 2010 P2"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.rmm2010p2.s1",
+      "method": "多点消元与多仿射极值",
+      "sections": [
+        "12.9"
+      ],
+      "proof": "令A=Σfi(1)−1，B_i=fi(0)+Σ_{j≠i}fj(1)，C=Σfi(0)。直接消元得ΣB_i−(n−1)A−C=n−1。若n≥2，三角不等式给max(|A|,|B_i|,|C|)≥(n−1)/(2n)；n=1结论0显然。为证明锐性，取fi(x)=x/n−(n−1)/(2n²)。令G=Σxi/n−∏xi。因每个xi≥∏xi，G≥0；G对每个坐标单独仿射，反复在该坐标取较大端点，最大值可在顶点达到。顶点若有r<n个1，则G=r/n≤(n−1)/n；全1时G=0。故|G−(n−1)/(2n)|≤(n−1)/(2n)。",
+      "mechanism": "多点消元与多仿射极值",
+      "strategy_group": "多点消元与多仿射极值",
+      "prerequisites": [
+        "函数代入",
+        "计数",
+        "线性组合",
+        "三角不等式",
+        "端点法",
+        "乘积"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        624,
+        625
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.rmm2010p2.op1",
+        "ineq.v18.rmm2010p2.op2",
+        "ineq.v18.rmm2010p2.op3"
+      ],
+      "method_links": [
+        {
+          "section": "12.9",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "对正整数n，求最大C_n，使对任意fi:[0,1]→R，总存在xi∈[0,1]使|Σfi(xi)−∏xi|≥C_n",
+        "invariant": "全1、全0、恰一位0",
+        "progress": "G为多仿射且0≤G≤(n−1)/n",
+        "closure": "C_n=(n−1)/(2n)；取fi(x)=x/n−(n−1)/(2n²)给上界。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.rmm2010p2.op1",
+      "solution_id": "ineq.v18.rmm2010p2.s1",
+      "name": "选择稀疏采样点",
+      "role": "breakthrough",
+      "mathematical_content": "全1、全0、恰一位0",
+      "prerequisites": [
+        "函数代入",
+        "计数"
+      ],
+      "four_dimensions": {
+        "knowledge": "函数代入；计数",
+        "operation": "全1、全0、恰一位0",
+        "discovery": "使每个fi(0),fi(1)系数抵消",
+        "understanding": "只需n+2个采样点"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.rmm2010p2.op2",
+      "solution_id": "ineq.v18.rmm2010p2.s1",
+      "name": "消元下界",
+      "role": "breakthrough",
+      "mathematical_content": "ΣBi−(n−1)A−C=n−1",
+      "prerequisites": [
+        "线性组合",
+        "三角不等式"
+      ],
+      "four_dimensions": {
+        "knowledge": "线性组合；三角不等式",
+        "operation": "ΣBi−(n−1)A−C=n−1",
+        "discovery": "系数总绝对值2n给常数",
+        "understanding": "n=1独立处理"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.rmm2010p2.op3",
+      "solution_id": "ineq.v18.rmm2010p2.s1",
+      "name": "构造最优逼近",
+      "role": "breakthrough",
+      "mathematical_content": "G为多仿射且0≤G≤(n−1)/n",
+      "prerequisites": [
+        "端点法",
+        "乘积"
+      ],
+      "four_dimensions": {
+        "knowledge": "端点法；乘积",
+        "operation": "G为多仿射且0≤G≤(n−1)/n",
+        "discovery": "中心平移把误差区间对称化",
+        "understanding": "只对所构造函数使用顶点极值"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "使每个fi(0),fi(1)系数抵消",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 10049,
+      "source_id": "加试:2171",
+      "source": "罗马尼亚大师杯2010第2题",
+      "raw_score": 4.1,
+      "calibrated_score": 4.1,
+      "statement_match": "AI checked mathematical statement; not official-source verification",
+      "question_sha256": "c2e8001ba85ecea2bb164fca9b82ac86998cf3665f441c4532d0d1aeaa5c3598",
+      "question_snapshot": "给定正整数 $n$. 求最大的实数 $c$, 使得对任意 $n$ 个函数 $f_1, f_2, \\cdots, f_n : [0, 1] \\to \\mathbb{R}$, 都存在实数 $x_1, x_2, \\cdots, x_n \\in [0, 1]$, 满足\\n\\n$$|f_1(x_1) + f_2(x_2) + \\cdots + f_n(x_n) - x_1 x_2 \\cdots x_n| \\ge c.$$"
+    }
+  ],
+  "annotation_status": "v1.8 detailed"
+}

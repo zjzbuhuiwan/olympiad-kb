@@ -1,0 +1,121 @@
+{
+  "id": "ineq.v16.polish1999",
+  "title": "Polish 3rd Round 1999 P5",
+  "statement": "整数a₁,…,aₙ,b₁,…,bₙ。证明Σ_{i<j}(|aᵢ−aⱼ|+|bᵢ−bⱼ|)≤Σ_{i,j}|aᵢ−bⱼ|。",
+  "equality": "等号当且仅当两个多重集相同（所有阈值计数相同）。",
+  "boundary": "与5.10部分和平方及IMO2021 P2的距离研究关联；平方根距离不能直接套同一阈值公式。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "9.7"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      439
+    ],
+    "source_label": "Polish 3rd Round 1999 P5"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v16.polish1999.s1",
+      "method": "距离拆成跨阈值次数",
+      "sections": [
+        "9.7"
+      ],
+      "proof": "取覆盖所有数的整数区间[L,U]。对每个整数t=L,…,U−1，|u−v|=Σ_t|1_{u>t}−1_{v>t}|。记A_t、B_t为两组超过t的项数。组内距离和分别为Σ A_t(n−A_t),Σ B_t(n−B_t)，跨组为Σ[A_t(n−B_t)+B_t(n−A_t)]。差恰为Σ(A_t−B_t)²≥0。若为实数，改用区间积分同样成立。",
+      "mechanism": "示性函数阈值计数",
+      "strategy_group": "示性函数阈值计数",
+      "prerequisites": [
+        "示性函数",
+        "双重计数",
+        "组合计数",
+        "配方",
+        "累计计数"
+      ],
+      "teaching_comparison": "按实际任务选择先修与解释方式，不预设学生能力或评分。",
+      "source_pdf_pages": [
+        439
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v16.polish1999.op1",
+        "ineq.v16.polish1999.op2",
+        "ineq.v16.polish1999.op3"
+      ],
+      "method_links": [
+        {
+          "section": "9.7",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "整数两数组等长",
+        "invariant": "阈值表示精确",
+        "progress": "逐阈值平方非负",
+        "closure": "整数切点有限",
+        "termination": "有限求和"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v16.polish1999.op1",
+      "solution_id": "ineq.v16.polish1999.s1",
+      "name": "距离拆成跨阈值次数",
+      "role": "breakthrough",
+      "mathematical_content": "|u−v|=Σ|1−1|",
+      "prerequisites": [
+        "示性函数",
+        "双重计数"
+      ],
+      "four_dimensions": {
+        "knowledge": "示性函数；双重计数",
+        "operation": "|u−v|=Σ|1−1|",
+        "discovery": "整数距离正好计数夹在两数之间的整数切点",
+        "understanding": "实数版需积分"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.polish1999.op2",
+      "solution_id": "ineq.v16.polish1999.s1",
+      "name": "交换求和获得平方",
+      "role": "breakthrough",
+      "mathematical_content": "差=(A−B)²",
+      "prerequisites": [
+        "组合计数",
+        "配方"
+      ],
+      "four_dimensions": {
+        "knowledge": "组合计数；配方",
+        "operation": "差=(A−B)²",
+        "discovery": "每个阈值的跨组和组内贡献只依赖两组计数",
+        "understanding": "有序跨组与无序组内不可混淆"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.polish1999.op3",
+      "solution_id": "ineq.v16.polish1999.s1",
+      "name": "等号识别多重集",
+      "role": "support",
+      "mathematical_content": "全部阈值计数相等",
+      "prerequisites": [
+        "累计计数"
+      ],
+      "four_dimensions": {
+        "knowledge": "累计计数",
+        "operation": "全部阈值计数相等",
+        "discovery": null,
+        "understanding": "差分恢复重数"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "整数距离正好计数夹在两数之间的整数切点",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.6 detailed"
+}

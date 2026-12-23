@@ -1,0 +1,36 @@
+[
+  {
+    "status": "source_label_pending",
+    "section": "12.6",
+    "pdf_page": 609,
+    "note": "原稿明确标注IMO 2023 P2题号待核，未将该标签作为取整题或精确题面关联。"
+  },
+  {
+    "status": "mechanism_pending",
+    "section": "11.11",
+    "pdf_page": 571,
+    "note": "CTST 2024 P18原稿提示未核分层统计证明，保持待议，不以章节覆盖代替该题核查。"
+  },
+  {
+    "status": "scope_pending",
+    "section": "12.8",
+    "pdf_page": 621,
+    "note": "MR U6原稿提示为整系数正定二次型分类，不是幂保持证明，未收为新案例。"
+  },
+  {
+    "status": "source_layout_sample_checked",
+    "pdf_pages": [
+      531,
+      563,
+      573,
+      604,
+      618,
+      624
+    ],
+    "note": "实际渲染抽查六页，核对取整、配对计数、符号矩、张量幂及消元系数；其余采用文本提取和数学重证，未逐页独立视觉审校。"
+  },
+  {
+    "status": "database_scope",
+    "note": "10条数之谜候选逐一比对题面并保留原评分。本轮未对AoPS进行全量候选检索，不附加虚构评分。"
+  }
+]

@@ -1,0 +1,102 @@
+{
+  "id": "ineq.v18.russian1968p10",
+  "title": "All-Russian 1968 Grade 10 P10",
+  "statement": "ai、bi各为1,1/2,…,1/n的排列，且ai+bi递减（非增）。证明am+bm≤4/m (1≤m≤n)。",
+  "equality": "证明原题上界；未研究最佳常数及全部等号。",
+  "boundary": "大项阈值使用严格大于；重复值来自两个独立排列。此档不声明4/m为锐常数。",
+  "application_level": "fluent",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "11.11"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      564
+    ],
+    "source_label": "All-Russian 1968 Grade 10 P10"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.russian1968p10.s1",
+      "method": "阈值容量与鸽巢",
+      "sections": [
+        "11.11"
+      ],
+      "proof": "每个排列中大于2/m的项数为⌈m/2⌉−1，故前m个配对中至少有一对的两项均≤2/m（含大项的对数≤2⌈m/2⌉−2<m）。第m个配对的和不大于该对，故≤4/m。",
+      "mechanism": "阈值容量与鸽巢",
+      "strategy_group": "阈值容量与鸽巢",
+      "prerequisites": [
+        "取整",
+        "倒数",
+        "鸽巢",
+        "排序"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        564
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.russian1968p10.op1",
+        "ineq.v18.russian1968p10.op2"
+      ],
+      "method_links": [
+        {
+          "section": "11.11",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "ai、bi各为1,1/2,…,1/n的排列，且ai+bi递减（非增）",
+        "invariant": "1/j>2/m⇔j<m/2",
+        "progress": "m对中至少一对两项都小",
+        "closure": "原界；实际严格小于4/m或可更强，不在本档断言锐界。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.russian1968p10.op1",
+      "solution_id": "ineq.v18.russian1968p10.s1",
+      "name": "计数大项",
+      "role": "breakthrough",
+      "mathematical_content": "1/j>2/m⇔j<m/2",
+      "prerequisites": [
+        "取整",
+        "倒数"
+      ],
+      "four_dimensions": {
+        "knowledge": "取整；倒数",
+        "operation": "1/j>2/m⇔j<m/2",
+        "discovery": "若和超4/m则至少一项超2/m",
+        "understanding": "严格阈值决定容量"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.russian1968p10.op2",
+      "solution_id": "ineq.v18.russian1968p10.s1",
+      "name": "鸽巢落点",
+      "role": "support",
+      "mathematical_content": "m对中至少一对两项都小",
+      "prerequisites": [
+        "鸽巢",
+        "排序"
+      ],
+      "four_dimensions": {
+        "knowledge": "鸽巢；排序",
+        "operation": "m对中至少一对两项都小",
+        "discovery": null,
+        "understanding": "第m项由前段任意见证控制"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "若和超4/m则至少一项超2/m",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

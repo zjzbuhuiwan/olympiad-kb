@@ -1,0 +1,119 @@
+{
+  "id": "ineq.v16.polish2016",
+  "title": "Polish 1st Round 2016 P4",
+  "statement": "0<t<1，实数a,b。证明|a+(1+t)b|+|a+(1−t)b|≥2t/(2+t)(|a|+|b|)。",
+  "equality": "常数尖锐，取b≠0,a=−(1+t)b，或全零；此时L=2t|b|，|a|+|b|=(2+t)|b|。",
+  "boundary": "不用高阶优化即可说明局部权重设计。",
+  "application_level": "fluent",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "9.5"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      431
+    ],
+    "source_label": "Polish 1st Round 2016 P4"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v16.polish2016.s1",
+      "method": "提取和与差",
+      "sections": [
+        "9.5"
+      ],
+      "proof": "记左端L。三角不等式分别给L≥2|a+b|≥2|a|−2|b|及L≥2t|b|。将两下界以权t/(2+t),2/(2+t)组合，权和1且系数恰配成目标。",
+      "mechanism": "非负权合成两下界",
+      "strategy_group": "非负权合成两下界",
+      "prerequisites": [
+        "三角不等式",
+        "凸组合",
+        "线性方程",
+        "代入"
+      ],
+      "teaching_comparison": "按实际任务选择先修与解释方式，不预设学生能力或评分。",
+      "source_pdf_pages": [
+        431
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v16.polish2016.op1",
+        "ineq.v16.polish2016.op2",
+        "ineq.v16.polish2016.op3"
+      ],
+      "method_links": [
+        {
+          "section": "9.5",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "实a,b，0<t<1",
+        "invariant": "两条下界",
+        "progress": "非负权组合",
+        "closure": "权和1",
+        "termination": "一次加权"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v16.polish2016.op1",
+      "solution_id": "ineq.v16.polish2016.s1",
+      "name": "提取和与差",
+      "role": "support",
+      "mathematical_content": "L≥2|a+b|且≥2t|b|",
+      "prerequisites": [
+        "三角不等式"
+      ],
+      "four_dimensions": {
+        "knowledge": "三角不等式",
+        "operation": "L≥2|a+b|且≥2t|b|",
+        "discovery": null,
+        "understanding": "第一界可为负仍可组合"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.polish2016.op2",
+      "solution_id": "ineq.v16.polish2016.s1",
+      "name": "倒推消项权重",
+      "role": "breakthrough",
+      "mathematical_content": "权t/(2+t),2/(2+t)",
+      "prerequisites": [
+        "凸组合",
+        "线性方程"
+      ],
+      "four_dimensions": {
+        "knowledge": "凸组合；线性方程",
+        "operation": "权t/(2+t),2/(2+t)",
+        "discovery": "两界各控制不同项，令合成后a,b系数相等",
+        "understanding": "非负且和1"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.polish2016.op3",
+      "solution_id": "ineq.v16.polish2016.s1",
+      "name": "锐性见证",
+      "role": "support",
+      "mathematical_content": "a=−(1+t)b",
+      "prerequisites": [
+        "代入"
+      ],
+      "four_dimensions": {
+        "knowledge": "代入",
+        "operation": "a=−(1+t)b",
+        "discovery": null,
+        "understanding": "原域满足"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "两界各控制不同项，令合成后a,b系数相等",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.6 detailed"
+}

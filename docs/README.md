@@ -2,7 +2,8 @@
 
 | 文件 | 内容 |
 |---|---|
-| [architecture.md](architecture.md) | v2.0 架构、目录与数据合同、CLI 参考、扩展方式 |
+| [architecture.md](architecture.md) | v2.1 架构、目录与数据合同、CLI 参考、扩展方式（末尾 §8 为 v2.1 增量） |
+| [coverage.md](coverage.md) | 115 节方法覆盖率（自动生成；独立数学审核 0、学生实证 0） |
 | [migration-v2.md](migration-v2.md) | 四阶段重构记录与验收结果 |
 | [research-principles.md](archive/v15/research-principles.md) | 长期研究约束（v1.4 整理） |
 | [research-paradigm.md](archive/v15/research-paradigm.md) | 跨板块研究范式草案 |

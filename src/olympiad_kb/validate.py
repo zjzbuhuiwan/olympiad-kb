@@ -1,29 +1,21 @@
-"""Read-only integrity checks for the Olympiad-KB 2.0 repository tree."""
+"""Read-only integrity checks for the Olympiad-KB 2.1 repository tree.
+
+Two levels:
+
+* ``dev`` (default): ID uniqueness, field/reference integrity, structural checks.
+  Fast, no whole-repository hashing.  Counts are NOT hardcoded here — the
+  single source of truth for release counts is manifest.json.
+* ``release``: everything in dev plus exact manifest counts, all-file SHA-256
+  fingerprints, source fingerprints and required-release-file checks.
+
+The checker never edits anything.
+"""
 from __future__ import annotations
 
 import hashlib
 import json
-from collections import Counter
 
 from . import paths, store, version
-
-# Counts that define the v2.0.0 baseline.  New data releases update this and
-# manifest.json together; the checker itself never edits anything.
-EXPECTED_COUNTS = {
-    "knowledge_nodes": 35,
-    "pedagogy_problems": 39,
-    "pedagogy_solutions": 48,
-    "pedagogy_operations": 82,
-    "method_sections": 115,
-    "method_chapters": 12,
-    "research_cases": 152,
-    "research_solutions": 170,
-    "research_operations": 465,
-    "research_profiles": 52,
-    "research_supplements": 3,
-    "history_pages": 55,
-    "history_index_entries": 927,
-}
 
 
 def _sha256(path):
@@ -44,6 +36,7 @@ def collect_counts():
     cases = store.load_cases()
     prof = store.load_profiles()
     supp = store.load_supplements()
+    tools = store.read_json(paths.INEQUALITIES / "tools.json")
     hp = store.read_json(paths.INEQUALITIES / "history" / "pages.json")
     hi = store.read_json(paths.INEQUALITIES / "history" / "index-candidates.json")
     return {
@@ -57,13 +50,17 @@ def collect_counts():
         "research_solutions": sum(len(c["solutions"]) for c in cases),
         "research_operations": sum(len(c["operations"]) for c in cases),
         "research_profiles": len(prof),
+        "research_tools": len(tools),
         "research_supplements": len(supp),
         "history_pages": len(hp),
         "history_index_entries": len(hi),
     }
 
 
-def run():
+def run(mode: str = "dev"):
+    if mode not in ("dev", "release"):
+        raise ValueError("mode must be 'dev' or 'release'")
+    release = mode == "release"
     errors = []
     warnings = []
 
@@ -71,17 +68,13 @@ def run():
         if not cond:
             errors.append(message)
 
-    # ---- counts ---------------------------------------------------------
     counts = collect_counts()
-    check(counts == EXPECTED_COUNTS,
-          "counts differ from the v2.0.0 baseline: " +
-          json.dumps({k: [counts.get(k), v] for k, v in EXPECTED_COUNTS.items() if counts.get(k) != v},
-                     ensure_ascii=False))
     manifest = store.load_manifest()
-    check(manifest.get("version") == version.__version__,
-          "manifest.version != package version")
-    check(manifest.get("counts") == counts,
-          "manifest.counts is stale; run python3 tools/update_manifest.py")
+    if release:
+        check(manifest.get("version") == version.__version__, "manifest.version != package version")
+        check(manifest.get("counts") == counts, "manifest.counts is stale; run python3 tools/update_manifest.py")
+    elif manifest.get("counts") != counts:
+        warnings.append("manifest.counts is stale (dev check only warns); run python3 tools/update_manifest.py")
 
     # ---- id uniqueness --------------------------------------------------
     k = store.load_knowledge_nodes()
@@ -91,8 +84,10 @@ def run():
     sec = store.load_sections()
     cases = store.load_cases()
     prof = store.load_profiles()
+    tools = store.read_json(paths.INEQUALITIES / "tools.json")
     for name, rows in (("knowledge", k), ("pedagogy_operations", op),
-                       ("pedagogy_problems", p), ("pedagogy_solutions", s)):
+                       ("pedagogy_problems", p), ("pedagogy_solutions", s),
+                       ("research_profiles", prof), ("research_tools", tools)):
         ids = [r["id"] for r in rows]
         check(len(ids) == len(set(ids)), "duplicate ids in " + name)
     check(len({x["id"] for x in sec}) == len(sec), "duplicate section ids")
@@ -103,6 +98,10 @@ def run():
     for c in cases:
         check(len({x["id"] for x in c["solutions"]}) == len(c["solutions"]), "duplicate solution id in " + c["id"])
         check(len({x["id"] for x in c["operations"]}) == len(c["operations"]), "duplicate operation id in " + c["id"])
+        for sol in c["solutions"]:
+            ops = {o["id"]: o for o in c["operations"]}
+            check(all(op_id in ops and ops[op_id]["solution_id"] == sol["id"] for op_id in sol.get("operation_ids", [])),
+                  "research solution -> operation relation broken in " + c["id"])
     all_sol = [x["id"] for c in cases for x in c["solutions"]]
     all_op = [x["id"] for c in cases for x in c["operations"]]
     check(len(all_sol) == len(set(all_sol)), "duplicate research solution ids")
@@ -122,14 +121,22 @@ def run():
     # ---- referential integrity: inequality research --------------------
     cid = {c["id"] for c in cases}
     secids = {x["id"] for x in sec}
+    tids = {x["id"] for x in tools}
     check(all(x in cid for x in store.load_case_ids()), "case index lists missing file")
     check(all(c in cid for x in sec for c in x.get("research_case_ids", [])), "section -> unknown case id")
+    check(all(c in cid for x in sec for c in x.get("supplementary_case_ids", [])), "section -> unknown supplementary case id")
     check(all(x in secids for c in cases for x in c["sections"]), "case -> unknown section id")
     check(all(c in cid for x in prof for c in x.get("case_ids", [])), "profile -> unknown case id")
     supp = store.load_supplements()
     suppids = {x["id"] for x in supp}
     check(all(x["case_id"] in cid for x in supp), "supplement -> unknown case id")
+    check(all(x.get("section") in secids for x in supp), "supplement -> unknown section id")
     check(all(x in suppids for x in sec for x in x.get("supplement_ids", [])), "section -> unknown supplement id")
+    check(all(x in tids for x in sec for x in x.get("tool_ids", [])), "section -> unknown tool id")
+    for t in tools:
+        check(all(x in secids for x in t.get("sections", [])), "tool -> unknown section id: " + t["id"])
+        check(all(x in cid for x in t.get("case_ids", [])), "tool -> unknown case id: " + t["id"])
+        check(bool(t.get("statement")) and bool(t.get("proof")), "tool missing statement/proof: " + t["id"])
     check(all(x in cid for x in sec for r in x.get("references", []) for x in r.get("candidate_case_ids", [])),
           "section reference candidate -> unknown case id")
     for c in cases:
@@ -138,50 +145,80 @@ def run():
               "research operation -> unknown solution in " + c["id"])
     for name, rel in (("history pages", "history/pages.json"),
                       ("history index", "history/index-candidates.json"),
-                      ("source-label crosswalk", "crosswalk/source-labels-v15.json"),
+                      ("source-label crosswalk", "crosswalk/source-labels.json"),
                       ("reference crosswalk", "crosswalk/reference-crosswalk-v06.json")):
         check(isinstance(store.load_json_relative(rel), list), name + " is not a list")
 
-    # ---- source fingerprints --------------------------------------------
-    sm = store.load_sources_manifest()
-    for group in ("databases", "literature"):
-        for item in sm.get(group, []):
-            f = paths.SOURCES / item["path"]
-            check(f.exists(), "missing source file " + item["path"])
+    xwalk = store.load_json_relative("crosswalk/source-labels.json")
+    check(all(c in cid for x in xwalk for c in x.get("case_ids", [])), "crosswalk -> unknown case id")
+
+    # ---- identity index ---------------------------------------------------
+    if paths.IDENTITY_INDEX.exists():
+        ident = store.read_json(paths.IDENTITY_INDEX)
+        idents = ident.get("identities", [])
+        check(len({x["id"] for x in idents}) == len(idents), "duplicate identity ids")
+        for x in idents:
+            check(all(t in pid for t in x.get("teaching_problem_ids", [])), "identity -> unknown teaching id: " + x["id"])
+            check(all(r in cid for r in x.get("research_case_ids", [])), "identity -> unknown research id: " + x["id"])
+        check(ident.get("counts", {}).get("identities") == len(idents), "identity counts stale")
+    else:
+        check(False, "identity/problems.json missing; run python3 tools/build_identity.py")
+
+    # ---- coverage ---------------------------------------------------------
+    covp = paths.INEQUALITIES / "coverage.json"
+    if covp.exists():
+        cov = store.read_json(covp)
+        rows = cov.get("sections", [])
+        check(len(rows) == len(sec), "coverage.json section count mismatch")
+        check(cov.get("totals", {}).get("research_cases") == len(cases), "coverage.json stale; run tools/build_coverage.py")
+        check(cov.get("totals", {}).get("sections_with_research_case") == sum(bool(x.get("research_case_ids")) for x in sec),
+              "coverage.json researched count mismatch")
+    else:
+        check(False, "coverage.json missing; run python3 tools/build_coverage.py")
+    check(any(r.get("research_case_ids") for r in sec), "no researched sections")
+
+    if release:
+        # ---- source fingerprints ----------------------------------------
+        sm = store.load_sources_manifest()
+        for group in ("databases", "literature"):
+            for item in sm.get(group, []):
+                f = paths.SOURCES / item["path"]
+                check(f.exists(), "missing source file " + item["path"])
+                if f.exists():
+                    check(f.stat().st_size == item["bytes"] and _sha256(f) == item["sha256"],
+                          "source fingerprint mismatch: " + item["path"])
+
+        # ---- repository-level manifest fingerprints ---------------------
+        files = manifest.get("files") or {}
+        check(bool(files), "manifest.files is empty")
+        for rel, digest in files.items():
+            f = paths.REPO_ROOT / rel
+            check(f.exists(), "fingerprinted file missing: " + rel)
             if f.exists():
-                check(f.stat().st_size == item["bytes"] and _sha256(f) == item["sha256"],
-                      "source fingerprint mismatch: " + item["path"])
+                check(_sha256(f) == digest, "fingerprint mismatch: " + rel)
 
-    # ---- repository-level manifest fingerprints -------------------------
-    files = manifest.get("files") or {}
-    check(bool(files), "manifest.files is empty")
-    for rel, digest in files.items():
-        f = paths.REPO_ROOT / rel
-        check(f.exists(), "fingerprinted file missing: " + rel)
-        if f.exists():
-            check(_sha256(f) == digest, "fingerprint mismatch: " + rel)
-
-    # ---- main tree cleanliness ------------------------------------------
+    # ---- main tree cleanliness (both modes, cheap) ----------------------
     legacy_like = []
     for entry in paths.REPO_ROOT.iterdir():
         if entry.name.lower().startswith("olympiad-kb-v") and entry.suffix in (".zip", ".7z"):
             legacy_like.append(entry.name)
     check(not legacy_like, "old delivery archives remain in the root: " + ", ".join(legacy_like))
-    check(not (paths.REPO_ROOT / "olympiad-kb-v1.0-research").exists(), "old v1.0 directory remains")
     check(not any(p.name == "legacy" for p in paths.REPO_ROOT.rglob("legacy") if p.is_dir()),
           "a legacy/ directory remains in the main tree")
     w = paths.REPO_ROOT / ".github" / "workflows"
     check(w.is_dir() and any(w.glob("*.yml")), "no GitHub Actions workflow")
-    for required in ("README.md", "AGENTS.md", "CHANGELOG.md", "manifest.json", "schemas", "tests", "tools", "docs"):
-        check((paths.REPO_ROOT / required).exists(), "missing required path: " + required)
+    if release:
+        for required in ("README.md", "AGENTS.md", "CHANGELOG.md", "manifest.json", "schemas",
+                         "tests", "tools", "docs", "identity"):
+            check((paths.REPO_ROOT / required).exists(), "missing required path: " + required)
 
-    return {"ok": not errors, "version": version.__version__, "counts": counts,
+    return {"ok": not errors, "mode": mode, "version": version.__version__, "counts": counts,
             "errors": errors, "warnings": warnings}
 
 
 if __name__ == "__main__":
     import sys
     sys.stdout.reconfigure(encoding="utf-8")
-    result = run()
+    result = run("release" if "--release" in sys.argv[1:] else "dev")
     print(json.dumps(result, ensure_ascii=False, indent=2))
     raise SystemExit(0 if result["ok"] else 1)

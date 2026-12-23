@@ -1,0 +1,100 @@
+{
+  "id": "ineq.v18.vietnam1980p6",
+  "title": "Vietnam National 1980 P6",
+  "statement": "n>1，非负xi总和s>0，求Σ_{i=1}^{n−1}xi x_{i+1}最大值。",
+  "equality": "s²/4；当奇偶位置组和各为s/2且所有非邻接异奇偶乘积为零时且仅当。",
+  "boundary": "补入边要求非负权；奇圈不可直接二染色。",
+  "application_level": "fluent",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "11.9"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      555
+    ],
+    "source_label": "Vietnam National 1980 P6"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.vietnam1980p6.s1",
+      "method": "二部图补边",
+      "sections": [
+        "11.9"
+      ],
+      "proof": "设奇位和A、偶位和B。原每条边均跨两组，所有补入的跨组乘积非负，故原和≤AB≤(A+B)²/4=s²/4。取x1=x2=s/2其余0达到。两步取等条件分别为所有补边乘积为0及A=B。",
+      "mechanism": "二部图补边",
+      "strategy_group": "二部图补边",
+      "prerequisites": [
+        "图的二部性",
+        "非负乘积",
+        "AM-GM"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        555
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.vietnam1980p6.op1",
+        "ineq.v18.vietnam1980p6.op2"
+      ],
+      "method_links": [
+        {
+          "section": "11.9",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "n>1，非负xi总和s>0，求Σ_{i=1}^{n−1}xi x_{i+1}最大值",
+        "invariant": "所有相邻边连接奇偶组",
+        "progress": "AB≤s²/4；补边为0",
+        "closure": "s²/4；当奇偶位置组和各为s/2且所有非邻接异奇偶乘积为零时且仅当。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.vietnam1980p6.op1",
+      "solution_id": "ineq.v18.vietnam1980p6.s1",
+      "name": "二染色",
+      "role": "breakthrough",
+      "mathematical_content": "所有相邻边连接奇偶组",
+      "prerequisites": [
+        "图的二部性",
+        "非负乘积"
+      ],
+      "four_dimensions": {
+        "knowledge": "图的二部性；非负乘积",
+        "operation": "所有相邻边连接奇偶组",
+        "discovery": "把稀疏边和补成完整乘积",
+        "understanding": "仅可补非负边"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.vietnam1980p6.op2",
+      "solution_id": "ineq.v18.vietnam1980p6.s1",
+      "name": "精确等号",
+      "role": "support",
+      "mathematical_content": "AB≤s²/4；补边为0",
+      "prerequisites": [
+        "AM-GM"
+      ],
+      "four_dimensions": {
+        "knowledge": "AM-GM",
+        "operation": "AB≤s²/4；补边为0",
+        "discovery": null,
+        "understanding": "取等支撑未必唯一"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "把稀疏边和补成完整乘积",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

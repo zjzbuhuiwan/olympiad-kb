@@ -19,7 +19,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from olympiad_kb import paths, version, validate  # noqa: E402
 from olympiad_kb.store import read_json  # noqa: E402
 
-SKIP_DIRS = {".git", "build", "__pycache__", ".pytest_cache", "node_modules"}
+SKIP_DIRS = {".git", "build", "dist", "__pycache__", ".pytest_cache", "node_modules"}
 SKIP_NAMES = {"manifest.json"}
 
 

@@ -1,0 +1,102 @@
+{
+  "id": "ineq.v17.romania1989",
+  "title": "Romania National 1989 Grade 10 P2",
+  "statement": "非零同号实数a,b,c，证明√((a−b)²+b²)+√((c−b)²+b²)≥√(a²+c²)，并求等号。",
+  "equality": "1/|b|=1/|a|+1/|c|。",
+  "boundary": "与Baltic Way 2000 P16有相同调和型等号，但几何表征不同。",
+  "application_level": "fluent",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "10.1"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      477
+    ],
+    "source_label": "Romania National 1989 Grade 10 P2"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v17.romania1989.s1",
+      "method": "设计分量排列",
+      "sections": [
+        "10.1"
+      ],
+      "proof": "整体取绝对值可假定正数。令u=(a−b,b),v=(b,c−b)，则u+v=(a,c)。三角不等式即目标。两个向量非零，取等须同向，故行列式ac−ab−bc=0，即b=ac/(a+c)。反之该b<min(a,c)，两向量坐标均正且共线，因此同向。",
+      "mechanism": "向量分量互补与同向",
+      "strategy_group": "向量分量互补与同向",
+      "prerequisites": [
+        "欧氏范数",
+        "向量加法",
+        "共线",
+        "同向"
+      ],
+      "teaching_comparison": "数学研究记录；根据实际任务选择先修与解释路径，不预设评分。",
+      "source_pdf_pages": [
+        477
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v17.romania1989.op1",
+        "ineq.v17.romania1989.op2"
+      ],
+      "method_links": [
+        {
+          "section": "10.1",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "同号非零实数",
+        "invariant": "统一变号不改模",
+        "progress": "三角不等式",
+        "closure": "等号正向可恢复",
+        "termination": "一次构造"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v17.romania1989.op1",
+      "solution_id": "ineq.v17.romania1989.s1",
+      "name": "设计分量排列",
+      "role": "breakthrough",
+      "mathematical_content": "u+v=(a,c)",
+      "prerequisites": [
+        "欧氏范数",
+        "向量加法"
+      ],
+      "four_dimensions": {
+        "knowledge": "欧氏范数；向量加法",
+        "operation": "u+v=(a,c)",
+        "discovery": "根式中的两个b应分别补足另一个向量的差分量",
+        "understanding": "第二向量的两个坐标次序关键"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.romania1989.op2",
+      "solution_id": "ineq.v17.romania1989.s1",
+      "name": "行列式与正方向",
+      "role": "support",
+      "mathematical_content": "det=ac−ab−bc=0",
+      "prerequisites": [
+        "共线",
+        "同向"
+      ],
+      "four_dimensions": {
+        "knowledge": "共线；同向",
+        "operation": "det=ac−ab−bc=0",
+        "discovery": null,
+        "understanding": "共线不是同向的充分条件"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "根式中的两个b应分别补足另一个向量的差分量",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.7 detailed"
+}

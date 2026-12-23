@@ -1,0 +1,121 @@
+{
+  "id": "ineq.v16.romania2013tst",
+  "title": "Romania TST 2013 P16",
+  "statement": "正数x₁,…,xₙ。证明数列x₁,1/x₁+x₂,…,1/xₙ₋₁+xₙ,1/xₙ的最小值≤2cos(π/(n+2))≤最大值。",
+  "equality": "两边尖锐且同时取等见证xᵢ=sᵢ/sᵢ₋₁；若任一边等号成立，正权平均迫使所有rᵢ=c，递推唯一确定比值。",
+  "boundary": "可解释为路径矩阵正特征向量，但不要求线代先修。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "9.5"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      432
+    ],
+    "source_label": "Romania TST 2013 P16"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v16.romania2013tst.s1",
+      "method": "把比值变成路径邻接",
+      "sections": [
+        "9.5"
+      ],
+      "proof": "设α=π/(n+2),c=2cosα，y₀=1,yᵢ=x₁…xᵢ，边界y₋₁=yₙ₊₁=0。原各项为rᵢ=(yᵢ₋₁+yᵢ₊₁)/yᵢ(0≤i≤n)。取正权sᵢ=sin((i+1)α)，补s₋₁=sₙ₊₁=0，则sᵢ₋₁+sᵢ₊₁=csᵢ。交换求和得Σsᵢyᵢrᵢ=cΣsᵢyᵢ，故c为正权平均。取xᵢ=sᵢ/sᵢ₋₁，所有rᵢ=c。",
+      "mechanism": "正弦权与路径邻接算子",
+      "strategy_group": "正弦权与路径邻接算子",
+      "prerequisites": [
+        "前缀积",
+        "边界",
+        "正弦加法",
+        "加权平均",
+        "递推"
+      ],
+      "teaching_comparison": "按实际任务选择先修与解释方式，不预设学生能力或评分。",
+      "source_pdf_pages": [
+        432
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v16.romania2013tst.op1",
+        "ineq.v16.romania2013tst.op2",
+        "ineq.v16.romania2013tst.op3"
+      ],
+      "method_links": [
+        {
+          "section": "9.5",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "正数组",
+        "invariant": "路径端点0",
+        "progress": "加权平均精确等于c",
+        "closure": "正弦权均正",
+        "termination": "一次求和"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v16.romania2013tst.op1",
+      "solution_id": "ineq.v16.romania2013tst.s1",
+      "name": "把比值变成路径邻接",
+      "role": "breakthrough",
+      "mathematical_content": "rᵢ=(yᵢ₋₁+yᵢ₊₁)/yᵢ",
+      "prerequisites": [
+        "前缀积",
+        "边界"
+      ],
+      "four_dimensions": {
+        "knowledge": "前缀积；边界",
+        "operation": "rᵢ=(yᵢ₋₁+yᵢ₊₁)/yᵢ",
+        "discovery": "倒数和下一项可共同写成同一中心分母",
+        "understanding": "路径边界补0"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.romania2013tst.op2",
+      "solution_id": "ineq.v16.romania2013tst.s1",
+      "name": "构造正权正弦向量",
+      "role": "breakthrough",
+      "mathematical_content": "sᵢ₋₁+sᵢ₊₁=csᵢ",
+      "prerequisites": [
+        "正弦加法",
+        "加权平均"
+      ],
+      "four_dimensions": {
+        "knowledge": "正弦加法；加权平均",
+        "operation": "sᵢ₋₁+sᵢ₊₁=csᵢ",
+        "discovery": "寻找能让交换求和后仍保持倍数的权",
+        "understanding": "正性确保夹在极值间"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.romania2013tst.op3",
+      "solution_id": "ineq.v16.romania2013tst.s1",
+      "name": "反向构造",
+      "role": "support",
+      "mathematical_content": "yᵢ∝sᵢ",
+      "prerequisites": [
+        "递推"
+      ],
+      "four_dimensions": {
+        "knowledge": "递推",
+        "operation": "yᵢ∝sᵢ",
+        "discovery": null,
+        "understanding": "所有比值可达"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "倒数和下一项可共同写成同一中心分母",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.6 detailed"
+}

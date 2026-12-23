@@ -1,0 +1,133 @@
+{
+  "id": "ineq.v16.romania2010",
+  "title": "Romania National 2010 Grade 11 P4",
+  "statement": "正数a，x₁=a，xₙ₊₁=|xₙ−1/n|。证明收敛并求极限。",
+  "equality": "极限0；不声称数列单调。",
+  "boundary": "局部有界不足以推出收敛，必须证明进入任意小区间。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "9.2"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      419
+    ],
+    "source_label": "Romania National 2010 Grade 11 P4"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v16.romania2010.s1",
+      "method": "反证存在任意晚的小项",
+      "sections": [
+        "9.2"
+      ],
+      "proof": "各项非负。若从某N起总有xₙ≥1/n，则xₘ₊₁=x_N−Σ_{n=N}^m1/n，调和级数发散导致负值，矛盾。故任意大N可选x_N<1/N。又|u−v|≤max(u,v)对非负u,v成立，故xₙ₊₁≤max(xₙ,1/n)。选1/N<ε且x_N<1/N，归纳所有n≥N均≤1/N<ε，故趋0。",
+      "mechanism": "进入小区间与正向不变性",
+      "strategy_group": "进入小区间与正向不变性",
+      "prerequisites": [
+        "调和级数发散",
+        "递推",
+        "同号差",
+        "归纳",
+        "极限"
+      ],
+      "teaching_comparison": "按实际任务选择先修与解释方式，不预设学生能力或评分。",
+      "source_pdf_pages": [
+        419
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v16.romania2010.op1",
+        "ineq.v16.romania2010.op2",
+        "ineq.v16.romania2010.op3"
+      ],
+      "method_links": [
+        {
+          "section": "9.2",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "x₁>0",
+        "invariant": "非负性",
+        "progress": "任意晚进入并保持小区间",
+        "closure": "xₙ₊₁≤max(xₙ,1/n)",
+        "termination": "ε收敛"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v16.romania2010.op1",
+      "solution_id": "ineq.v16.romania2010.s1",
+      "name": "反证存在任意晚的小项",
+      "role": "breakthrough",
+      "mathematical_content": "尾和最终负",
+      "prerequisites": [
+        "调和级数发散",
+        "递推"
+      ],
+      "four_dimensions": {
+        "knowledge": "调和级数发散；递推",
+        "operation": "尾和最终负",
+        "discovery": "若永不跨过阈值，绝对值可持续打开为减法",
+        "understanding": "只推出任意大下标存在，不是所有下标"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.romania2010.op2",
+      "solution_id": "ineq.v16.romania2010.s1",
+      "name": "建立尾部不变区间",
+      "role": "breakthrough",
+      "mathematical_content": "xₙ≤1/N保持",
+      "prerequisites": [
+        "同号差",
+        "归纳"
+      ],
+      "four_dimensions": {
+        "knowledge": "同号差；归纳",
+        "operation": "xₙ≤1/N保持",
+        "discovery": "进入小区间后递推步长也小，不能离开",
+        "understanding": "两项均非负"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.romania2010.op3",
+      "solution_id": "ineq.v16.romania2010.s1",
+      "name": "ε论证",
+      "role": "support",
+      "mathematical_content": "任意ε选择上述N",
+      "prerequisites": [
+        "极限"
+      ],
+      "four_dimensions": {
+        "knowledge": "极限",
+        "operation": "任意ε选择上述N",
+        "discovery": null,
+        "understanding": "不要求单调"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "若永不跨过阈值，绝对值可持续打开为减法",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 14020,
+      "source_id": "aops:20260823205341744968_1518",
+      "source": "2010 Romania National Olympiad | 2010 Contests | AoPS Yearly Contest Collections",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+      "question_sha256": "acbd4ab68c3ac841e1776f8e568461bc42904faa498ef28b1006c6b299fc3cfb",
+      "question_snapshot": "设 $a\\in \\mathbb{R}_+$ ，并定义实数数列 $(x_n)_n$ 满足 $x_1=a$ 和 $x_{n+1}=\\left|x_n-\\frac{1}{n}\\right|,\\ n\\ge 1$ 。证明该数列收敛并求其极限。"
+    }
+  ],
+  "annotation_status": "v1.6 detailed"
+}

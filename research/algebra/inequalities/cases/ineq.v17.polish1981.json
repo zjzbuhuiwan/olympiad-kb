@@ -1,0 +1,100 @@
+{
+  "id": "ineq.v17.polish1981",
+  "title": "Polish 2nd Round 1981 P1",
+  "statement": "实数x₁,…,x₁₉₈₁与y₁,…,y₁₉₈₁各自和0。证明√(Σ(xⱼ²+yⱼ²))≤(1/√2)Σ√(xⱼ²+yⱼ²)。",
+  "equality": "全零取等；否则每个正lⱼ必须等于L/2，即恰两个非零向量且互为相反数。",
+  "boundary": "证明实际上适用于任意范数下的向量长度；不需要平面性。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "10.2"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      479
+    ],
+    "source_label": "Polish 2nd Round 1981 P1"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v17.polish1981.s1",
+      "method": "用零和隔离单项",
+      "sections": [
+        "10.2"
+      ],
+      "proof": "令uⱼ=(xⱼ,yⱼ),lⱼ=‖uⱼ‖,L=Σl。向量和0，故lⱼ=‖−Σ_{i≠j}uᵢ‖≤L−lⱼ，得到lⱼ≤L/2。于是Σlⱼ²≤(L/2)Σl=L²/2，开平方。",
+      "mechanism": "闭合向量组的最大边控制",
+      "strategy_group": "闭合向量组的最大边控制",
+      "prerequisites": [
+        "三角不等式",
+        "向量零和",
+        "非负和"
+      ],
+      "teaching_comparison": "数学研究记录；根据实际任务选择先修与解释路径，不预设评分。",
+      "source_pdf_pages": [
+        479
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v17.polish1981.op1",
+        "ineq.v17.polish1981.op2"
+      ],
+      "method_links": [
+        {
+          "section": "10.2",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "平面向量总和0",
+        "invariant": "闭合性",
+        "progress": "二次能量上界",
+        "closure": "恰两相反向量可达",
+        "termination": "一次估计"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v17.polish1981.op1",
+      "solution_id": "ineq.v17.polish1981.s1",
+      "name": "用零和隔离单项",
+      "role": "breakthrough",
+      "mathematical_content": "lⱼ≤L/2",
+      "prerequisites": [
+        "三角不等式",
+        "向量零和"
+      ],
+      "four_dimensions": {
+        "knowledge": "三角不等式；向量零和",
+        "operation": "lⱼ≤L/2",
+        "discovery": "单个向量必须由其余向量抵消，长度受其余总长度限制",
+        "understanding": "不要求这些向量构成简单多边形"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.polish1981.op2",
+      "solution_id": "ineq.v17.polish1981.s1",
+      "name": "最大项乘总和",
+      "role": "support",
+      "mathematical_content": "Σl²≤max(l)·L≤L²/2",
+      "prerequisites": [
+        "非负和"
+      ],
+      "four_dimensions": {
+        "knowledge": "非负和",
+        "operation": "Σl²≤max(l)·L≤L²/2",
+        "discovery": null,
+        "understanding": "共同零点决定等号"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "单个向量必须由其余向量抵消，长度受其余总长度限制",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.7 detailed"
+}

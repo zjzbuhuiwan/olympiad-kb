@@ -1,0 +1,186 @@
+{
+  "id": "ineq.v17.korea1998p4",
+  "title": "Korea Final Round 1998 P4",
+  "statement": "正数a,b,c满足a+b+c=abc，证明Σ1/√(1+a²)≤3/2，并求等号。",
+  "equality": "仅a=b=c=√3。",
+  "boundary": "须按原题定义域核验换元及取等条件。",
+  "application_level": "fluent",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "10.3",
+    "10.6"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      482,
+      483,
+      494,
+      495
+    ],
+    "source_label": "Korea Final Round 1998 P4"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v17.korea1998p4.s1",
+      "method": "正切约束转角和",
+      "sections": [
+        "10.3",
+        "10.6"
+      ],
+      "proof": "取A=arctan a等，均锐角。sin(A+B+C)=cos A cos B cos C(a+b+c−abc)=0，角和∈(0,3π/2)，故为π。目标=Σcos A≤3cos(π/3)=3/2，由余弦在锐角域凹性。",
+      "mechanism": "正切角和与凹性",
+      "strategy_group": "正切角和与凹性",
+      "prerequisites": [
+        "正弦加法",
+        "反正切",
+        "Jensen"
+      ],
+      "teaching_comparison": "数学研究记录；根据实际任务选择先修与解释路径，不预设评分。",
+      "source_pdf_pages": [
+        482,
+        483,
+        494,
+        495
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v17.korea1998p4.op1",
+        "ineq.v17.korea1998p4.op2"
+      ],
+      "method_links": [
+        {
+          "section": "10.3",
+          "relationship": "research association"
+        },
+        {
+          "section": "10.6",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "正数",
+        "invariant": "角和π",
+        "progress": "凹性界",
+        "closure": "锐角域",
+        "termination": "一次换元"
+      }
+    },
+    {
+      "id": "ineq.v17.korea1998p4.s2",
+      "method": "嵌入二次型",
+      "sections": [
+        "10.6"
+      ],
+      "proof": "用同一合法三角换元。对实数X,Y,Z，Q=X²+Y²+Z²−2YZcos A−2ZXcos B−2XYcos C=(X−Ycos C−Zcos B)²+(Ysin C−Zsin B)²≥0。取X=Y=Z=1得到3−2Σcos A≥0；等号sin B=sin C且cos B+cos C=1，锐角给B=C=π/3。",
+      "mechanism": "嵌入平方证书",
+      "strategy_group": "嵌入平方证书",
+      "prerequisites": [
+        "余弦加法",
+        "平方展开",
+        "代入",
+        "等号"
+      ],
+      "teaching_comparison": "凹性法较短；嵌入法得到更一般可复用的二次型。",
+      "source_pdf_pages": [
+        495
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v17.korea1998p4.op3",
+        "ineq.v17.korea1998p4.op4"
+      ],
+      "method_links": [
+        {
+          "section": "10.6",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "锐角三角形",
+        "invariant": "角和π",
+        "progress": "Q非负",
+        "closure": "辅助变量全1",
+        "termination": "一次嵌入"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v17.korea1998p4.op1",
+      "solution_id": "ineq.v17.korea1998p4.s1",
+      "name": "正切约束转角和",
+      "role": "breakthrough",
+      "mathematical_content": "A+B+C=π",
+      "prerequisites": [
+        "正弦加法",
+        "反正切"
+      ],
+      "four_dimensions": {
+        "knowledge": "正弦加法；反正切",
+        "operation": "A+B+C=π",
+        "discovery": "a+b+c−abc是正弦和角的分子",
+        "understanding": "不能直接用tan分母可能为0的式子"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.korea1998p4.op2",
+      "solution_id": "ineq.v17.korea1998p4.s1",
+      "name": "凹性取等",
+      "role": "support",
+      "mathematical_content": "Σcos≤3/2",
+      "prerequisites": [
+        "Jensen"
+      ],
+      "four_dimensions": {
+        "knowledge": "Jensen",
+        "operation": "Σcos≤3/2",
+        "discovery": null,
+        "understanding": "严格凹，三角相等"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.korea1998p4.op3",
+      "solution_id": "ineq.v17.korea1998p4.s2",
+      "name": "构造适用于任意辅助量的Q",
+      "role": "breakthrough",
+      "mathematical_content": "Q=两平方和",
+      "prerequisites": [
+        "余弦加法",
+        "平方展开"
+      ],
+      "four_dimensions": {
+        "knowledge": "余弦加法；平方展开",
+        "operation": "Q=两平方和",
+        "discovery": "原目标的三余弦可作为二次型的交叉项",
+        "understanding": "利用B+C=π−A"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.korea1998p4.op4",
+      "solution_id": "ineq.v17.korea1998p4.s2",
+      "name": "选全1嵌入",
+      "role": "support",
+      "mathematical_content": "Q(1,1,1)=3−2Σcos",
+      "prerequisites": [
+        "代入",
+        "等号"
+      ],
+      "four_dimensions": {
+        "knowledge": "代入；等号",
+        "operation": "Q(1,1,1)=3−2Σcos",
+        "discovery": null,
+        "understanding": "共同平方零点"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "a+b+c−abc是正弦和角的分子",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.7 detailed"
+}

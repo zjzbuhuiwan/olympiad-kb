@@ -1,0 +1,123 @@
+{
+  "id": "ineq.v16.korea2024",
+  "title": "Korea Final Round 2024 P5",
+  "statement": "n≥4，aᵢ为1,…,n排列，循环。求Σ|aᵢ−aᵢ₊₁+aᵢ₊₂−aᵢ₊₃|最大值。",
+  "equality": "偶数最大n²，奇数最大n²−5；上述排列为见证，不穷尽全部最大点。",
+  "boundary": "奇数不能直接取2T为最大值。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "9.6"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      436,
+      437
+    ],
+    "source_label": "Korea Final Round 2024 P5"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v16.korea2024.s1",
+      "method": "min恒等式计数上界",
+      "sections": [
+        "9.6"
+      ],
+      "proof": "令dᵢ=aᵢ−aᵢ₊₁,T=Σ|dᵢ|。每个排列值在n条边的min中至多出现两次，故排序后的第j小min≥⌈j/2⌉。T=n(n+1)−2Σmin≤⌊n²/2⌋。偶数n=2m，S=Σ|dᵢ+dᵢ₊₂|≤2T≤n²；取(1,m+1,2,m+2,…,m,2m)，dᵢ与dᵢ₊₂同号。奇数n=2m+1，步长2遍历整环且Σd=0，必有异号对；符号翻转数为偶数，至少2。每个异号非零整数对损失≥2，故S≤2T−4≤n²−5。取(m,m+1,m+2,1,m+3,2,m+4,…,m−1,2m+1)，前两差−1，其余正负交替且首尾正，恰两处异号且较小模1，T=2m(m+1)。",
+      "mechanism": "绝对值总变差与奇环损失",
+      "strategy_group": "绝对值总变差与奇环损失",
+      "prerequisites": [
+        "绝对值恒等式",
+        "图的度",
+        "循环步长",
+        "整数",
+        "排列构造"
+      ],
+      "teaching_comparison": "按实际任务选择先修与解释方式，不预设学生能力或评分。",
+      "source_pdf_pages": [
+        436,
+        437
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v16.korea2024.op1",
+        "ineq.v16.korea2024.op2",
+        "ineq.v16.korea2024.op3"
+      ],
+      "method_links": [
+        {
+          "section": "9.6",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "1..n排列",
+        "invariant": "循环差和0",
+        "progress": "总变差界扣除奇偶损失",
+        "closure": "显式排列合法",
+        "termination": "有限计数"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v16.korea2024.op1",
+      "solution_id": "ineq.v16.korea2024.s1",
+      "name": "min恒等式计数上界",
+      "role": "breakthrough",
+      "mathematical_content": "T≤⌊n²/2⌋",
+      "prerequisites": [
+        "绝对值恒等式",
+        "图的度"
+      ],
+      "four_dimensions": {
+        "knowledge": "绝对值恒等式；图的度",
+        "operation": "T≤⌊n²/2⌋",
+        "discovery": "边差之和由较小端点的重复次数控制",
+        "understanding": "每点仅与两边相接"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.korea2024.op2",
+      "solution_id": "ineq.v16.korea2024.s1",
+      "name": "奇偶导致额外损失",
+      "role": "breakthrough",
+      "mathematical_content": "至少两次异号，每次损失2",
+      "prerequisites": [
+        "循环步长",
+        "整数"
+      ],
+      "four_dimensions": {
+        "knowledge": "循环步长；整数",
+        "operation": "至少两次异号，每次损失2",
+        "discovery": "步长2在奇环连通，不能让所有差同号",
+        "understanding": "非零整数确保单位损失"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.korea2024.op3",
+      "solution_id": "ineq.v16.korea2024.s1",
+      "name": "设计取等排列",
+      "role": "support",
+      "mathematical_content": "偶数交替，奇数三项连续递增再交替",
+      "prerequisites": [
+        "排列构造"
+      ],
+      "four_dimensions": {
+        "knowledge": "排列构造",
+        "operation": "偶数交替，奇数三项连续递增再交替",
+        "discovery": null,
+        "understanding": "逐项验证两处损失"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "边差之和由较小端点的重复次数控制",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.6 detailed"
+}

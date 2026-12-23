@@ -1,0 +1,100 @@
+{
+  "id": "ineq.v18.imosl2001a3",
+  "title": "IMOSL 2001 A3",
+  "statement": "任意实数x1,…,xn (n≥1)，证明Σ_{k=1}^n xk/(1+Σ_{i≤k}xi²)<√n。",
+  "equality": "严格；实际绝对值也严格小于√n，不主张常数锐。",
+  "boundary": "xk可为负；先估绝对值。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "12.5"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      599
+    ],
+    "source_label": "IMOSL 2001 A3"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.imosl2001a3.s1",
+      "method": "递减核的离散裂项与柯西",
+      "sections": [
+        "12.5"
+      ],
+      "proof": "记s0=0,sk=Σ_{i≤k}xi²。由于1+sk≥1+s_{k−1}>0，xi²/(1+si)²≤xi²/[(1+s_{i−1})(1+si)]=1/(1+s_{i−1})−1/(1+si)。相加得Σ xi²/(1+si)²≤1−1/(1+sn)<1。柯西给|Σ xi/(1+si)|²≤nΣ xi²/(1+si)²<n。",
+      "mechanism": "递减核的离散裂项与柯西",
+      "strategy_group": "递减核的离散裂项与柯西",
+      "prerequisites": [
+        "部分和",
+        "分式裂项",
+        "柯西"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        599
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.imosl2001a3.op1",
+        "ineq.v18.imosl2001a3.op2"
+      ],
+      "method_links": [
+        {
+          "section": "12.5",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "任意实数x1,…,xn (n≥1)，证明Σ_{k=1}^n xk/(1+Σ_{i≤k}xi²)<√n",
+        "invariant": "Δs/(1+s)²≤1/(1+s_prev)−1/(1+s)",
+        "progress": "|Σxi/(1+si)|²≤n·能量<n",
+        "closure": "严格；实际绝对值也严格小于√n，不主张常数锐。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.imosl2001a3.op1",
+      "solution_id": "ineq.v18.imosl2001a3.s1",
+      "name": "识别递减核",
+      "role": "breakthrough",
+      "mathematical_content": "Δs/(1+s)²≤1/(1+s_prev)−1/(1+s)",
+      "prerequisites": [
+        "部分和",
+        "分式裂项"
+      ],
+      "four_dimensions": {
+        "knowledge": "部分和；分式裂项",
+        "operation": "Δs/(1+s)²≤1/(1+s_prev)−1/(1+s)",
+        "discovery": "平方分母与增量xi²构成望远镜",
+        "understanding": "允许零增量"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.imosl2001a3.op2",
+      "solution_id": "ineq.v18.imosl2001a3.s1",
+      "name": "二次能量控制",
+      "role": "support",
+      "mathematical_content": "|Σxi/(1+si)|²≤n·能量<n",
+      "prerequisites": [
+        "柯西"
+      ],
+      "four_dimensions": {
+        "knowledge": "柯西",
+        "operation": "|Σxi/(1+si)|²≤n·能量<n",
+        "discovery": null,
+        "understanding": "不需正的xi"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "平方分母与增量xi²构成望远镜",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

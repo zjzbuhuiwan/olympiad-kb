@@ -1,0 +1,133 @@
+{
+  "id": "ineq.v16.imosl2014a3",
+  "title": "IMOSL 2014 A3",
+  "statement": "实数数组的排列价格为所有前缀和绝对值的最大值。Dave选最优排列；George每步选使新前缀和绝对值最小的剩余项。求统一最小倍数c。",
+  "equality": "最优c=2；见证允许贪心并列选择，事实上首选±1均导致价2。全零数组D=G=0。",
+  "boundary": "若D=0不能除以D，直接比较G≤2D。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "9.2"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      420
+    ],
+    "source_label": "IMOSL 2014 A3"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v16.imosl2014a3.s1",
+      "method": "从最优解提取普适下界",
+      "sections": [
+        "9.2"
+      ],
+      "proof": "记最大单项模M、总和模S、最优价D、贪心价G。D≥S；最大项是相邻前缀之差，故M≤2D。证G≤L=max(M,S)：当前和t若存在异号剩余项u，则|t+u|≤max(|t|,|u|)≤L，贪心不劣；若没有异号项，后续和沿同方向单调走到最终和，均在两端之间。t=0直接。于是G≤2D。取1,−1,2,−2，最优排列1,−2,2,−1价1；贪心可先选1，后选−1再选±2，价2。",
+      "mechanism": "贪心过程的区间不变量",
+      "strategy_group": "贪心过程的区间不变量",
+      "prerequisites": [
+        "三角不等式",
+        "前缀和",
+        "同号差",
+        "贪心",
+        "极值"
+      ],
+      "teaching_comparison": "按实际任务选择先修与解释方式，不预设学生能力或评分。",
+      "source_pdf_pages": [
+        420
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v16.imosl2014a3.op1",
+        "ineq.v16.imosl2014a3.op2",
+        "ineq.v16.imosl2014a3.op3"
+      ],
+      "method_links": [
+        {
+          "section": "9.2",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "有限实数组",
+        "invariant": "原总和；剩余项集合",
+        "progress": "前缀始终落在[−L,L]",
+        "closure": "贪心每次删除一项",
+        "termination": "有限步"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v16.imosl2014a3.op1",
+      "solution_id": "ineq.v16.imosl2014a3.s1",
+      "name": "从最优解提取普适下界",
+      "role": "breakthrough",
+      "mathematical_content": "D≥S,M≤2D",
+      "prerequisites": [
+        "三角不等式",
+        "前缀和"
+      ],
+      "four_dimensions": {
+        "knowledge": "三角不等式；前缀和",
+        "operation": "D≥S,M≤2D",
+        "discovery": "未知最优排列难直接研究，先用任何排列都含有的M,S约束",
+        "understanding": "首项之前补0"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.imosl2014a3.op2",
+      "solution_id": "ineq.v16.imosl2014a3.s1",
+      "name": "异号项保证贪心不越界",
+      "role": "breakthrough",
+      "mathematical_content": "G≤max(M,S)",
+      "prerequisites": [
+        "同号差",
+        "贪心"
+      ],
+      "four_dimensions": {
+        "knowledge": "同号差；贪心",
+        "operation": "G≤max(M,S)",
+        "discovery": "只需找到一个合法选择使和不越界，最小化选择自然满足",
+        "understanding": "无异号时用末端单调"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.imosl2014a3.op3",
+      "solution_id": "ineq.v16.imosl2014a3.s1",
+      "name": "比较及最坏构造",
+      "role": "support",
+      "mathematical_content": "1,−1,2,−2，D=1,G=2",
+      "prerequisites": [
+        "极值"
+      ],
+      "four_dimensions": {
+        "knowledge": "极值",
+        "operation": "1,−1,2,−2，D=1,G=2",
+        "discovery": null,
+        "understanding": "检查并列选择"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "未知最优排列难直接研究，先用任何排列都含有的M,S约束",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 9488,
+      "source_id": "加试:1331",
+      "source": "IMOSL代数2014第3题",
+      "raw_score": 4.3,
+      "calibrated_score": 4.3,
+      "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+      "question_sha256": "05e9ad0fa8ffd47371a2fcb7aea1cf08813e8435b671c13d65a5826c2dfff669",
+      "question_snapshot": "对于实数数列 $x_1, x_2, \\cdots, x_n$，定义其\"价值\"为 $\\max_{1 \\le i \\le n} \\left\\{ |x_1 + x_2 + \\cdots + x_i| \\right\\}$。\n\n给定 $n$ 个实数，甲和乙想把这 $n$ 个实数排成低价值的数列。一方面，勤奋的甲检验了所有可能的方式来寻找其最小的价值 $D$。另一方面，贪婪的乙先选择 $x_1$，使得 $|x_1|$ 尽可能地小；再在剩下的数中选择 $x_2$，使得 $|x_1 + x_2|$ 尽可能地小；$\\cdots$；在第 $i$ 步，在剩下的数中选择 $x_i$，使得 $|x_1 + x_2 + \\cdots + x_i|$ 尽可能地小。在每一步，若有不止一种选择，则乙任意选择一种。设乙最后得到的数列的价值为 $G$。\n\n求最小的实数 $c$，使得对于每个正整数 $n$、每个由 $n$ 个实数构成的数组和每个乙可以得到的数列，均有 $G \\le cD$。"
+    }
+  ],
+  "annotation_status": "v1.6 detailed"
+}

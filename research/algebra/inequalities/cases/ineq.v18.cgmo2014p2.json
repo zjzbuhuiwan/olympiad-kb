@@ -1,0 +1,114 @@
+{
+  "id": "ineq.v18.cgmo2014p2",
+  "title": "CGMO 2014 P2",
+  "statement": "n≥2，实数xi的整数部分⌊xi⌋为1,…,n的排列。求S=Σ_{i<n}⌊x_{i+1}−xi⌋最大最小值。",
+  "equality": "最大n−1，最小2−2n；xi=i及xi=n+1−i+1/(i+1)分别见证。",
+  "boundary": "取整误差严格小于1；不能随意同时取所有误差为1。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "12.6"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      603
+    ],
+    "source_label": "CGMO 2014 P2"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.cgmo2014p2.s1",
+      "method": "取整误差与整数望远镜",
+      "sections": [
+        "12.6"
+      ],
+      "proof": "由1≤xi<n+1，−n<xn−x1<n。又t−1<⌊t⌋≤t，故−(2n−1)<xn−x1−(n−1)<S≤xn−x1<n，S整数推出2−2n≤S≤n−1。xi=i给上界；xi=n+1−i+1/(i+1)给每步差−1−1/[(i+1)(i+2)]，取整−2，达到下界。",
+      "mechanism": "取整误差与整数望远镜",
+      "strategy_group": "取整误差与整数望远镜",
+      "prerequisites": [
+        "取整",
+        "裂项",
+        "排列",
+        "小数部分"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        603
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.cgmo2014p2.op1",
+        "ineq.v18.cgmo2014p2.op2"
+      ],
+      "method_links": [
+        {
+          "section": "12.6",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "n≥2，实数xi的整数部分⌊xi⌋为1,…,n的排列",
+        "invariant": "t−1<floor(t)≤t",
+        "progress": "整数部递减且小数部严格递减",
+        "closure": "最大n−1，最小2−2n；xi=i及xi=n+1−i+1/(i+1)分别见证。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.cgmo2014p2.op1",
+      "solution_id": "ineq.v18.cgmo2014p2.s1",
+      "name": "拆误差",
+      "role": "breakthrough",
+      "mathematical_content": "t−1<floor(t)≤t",
+      "prerequisites": [
+        "取整",
+        "裂项"
+      ],
+      "four_dimensions": {
+        "knowledge": "取整；裂项",
+        "operation": "t−1<floor(t)≤t",
+        "discovery": "相邻差的实数部分可消去",
+        "understanding": "开端点决定整数加强"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.cgmo2014p2.op2",
+      "solution_id": "ineq.v18.cgmo2014p2.s1",
+      "name": "反向构造",
+      "role": "breakthrough",
+      "mathematical_content": "整数部递减且小数部严格递减",
+      "prerequisites": [
+        "排列",
+        "小数部分"
+      ],
+      "four_dimensions": {
+        "knowledge": "排列；小数部分",
+        "operation": "整数部递减且小数部严格递减",
+        "discovery": "让每步差略小于−1",
+        "understanding": "所有floor同步取−2"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "相邻差的实数部分可消去",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 11253,
+      "source_id": "加试:327",
+      "source": "女子2014第2题",
+      "raw_score": 1.8,
+      "calibrated_score": 1.8,
+      "statement_match": "AI checked mathematical statement; not official-source verification",
+      "question_sha256": "b7d6d465993cfff1d4791e798fdf80ef954ae9d91803c1d766b203ca4f2bd987",
+      "question_snapshot": "给定整数 $n \\ge 2$。设 $x_1, x_2, \\cdots, x_n$ 是正实数且满足 $[x_1], [x_2], \\cdots, [x_n]$ 是 $1, 2, \\cdots, n$ 的一个排列。求 $\\sum_{i=1}^{n-1} [x_{i+1} - x_i]$ 的最大值和最小值。"
+    }
+  ],
+  "annotation_status": "v1.8 detailed"
+}

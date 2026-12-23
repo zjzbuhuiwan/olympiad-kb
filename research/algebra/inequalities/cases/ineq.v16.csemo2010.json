@@ -1,0 +1,100 @@
+{
+  "id": "ineq.v16.csemo2010",
+  "title": "CSEMO 2010 P7",
+  "statement": "实数a₁≤…≤aₙ，0≤r₁≤…≤rₙ。证明Σ_{i,j}aᵢaⱼ min(rᵢ,rⱼ)≥0。",
+  "equality": "当且仅当每个满足rₖ>rₖ₋₁的k对应尾和为0；若严格递增且r₁>0，则全a=0。",
+  "boundary": "连接v1.2 Simon Marais 2018 B1和积分核；不必假设严格正定。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "9.7"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      438
+    ],
+    "source_label": "CSEMO 2010 P7"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v16.csemo2010.s1",
+      "method": "将min拆为非负增量",
+      "sections": [
+        "9.7"
+      ],
+      "proof": "令r₀=0，min(rᵢ,rⱼ)=Σ_{k≤min(i,j)}(rₖ−rₖ₋₁)。交换有限和得原式=Σ_{k=1}^n(rₖ−rₖ₋₁)(Σ_{i=k}^n aᵢ)²≥0。亦可解释为∫₀∞(Σ aᵢ1_{[0,rᵢ]}(t))²dt。",
+      "mechanism": "加权min核与尾和平方",
+      "strategy_group": "加权min核与尾和平方",
+      "prerequisites": [
+        "望远镜",
+        "示性函数",
+        "有限求和"
+      ],
+      "teaching_comparison": "按实际任务选择先修与解释方式，不预设学生能力或评分。",
+      "source_pdf_pages": [
+        438
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v16.csemo2010.op1",
+        "ineq.v16.csemo2010.op2"
+      ],
+      "method_links": [
+        {
+          "section": "9.7",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "r非负非降，a可任意实数",
+        "invariant": "核恒等式",
+        "progress": "平方和非负",
+        "closure": "权重≥0",
+        "termination": "有限求和"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v16.csemo2010.op1",
+      "solution_id": "ineq.v16.csemo2010.s1",
+      "name": "将min拆为非负增量",
+      "role": "breakthrough",
+      "mathematical_content": "min(rᵢ,rⱼ)=Σ_{k≤min(i,j)}Δrₖ",
+      "prerequisites": [
+        "望远镜",
+        "示性函数"
+      ],
+      "four_dimensions": {
+        "knowledge": "望远镜；示性函数",
+        "operation": "min(rᵢ,rⱼ)=Σ_{k≤min(i,j)}Δrₖ",
+        "discovery": "共同覆盖长度由每段r差表示",
+        "understanding": "重复r产生零权"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.csemo2010.op2",
+      "solution_id": "ineq.v16.csemo2010.s1",
+      "name": "平方合并与退化核",
+      "role": "support",
+      "mathematical_content": "ΣΔrₖ(Σ尾项)²",
+      "prerequisites": [
+        "有限求和"
+      ],
+      "four_dimensions": {
+        "knowledge": "有限求和",
+        "operation": "ΣΔrₖ(Σ尾项)²",
+        "discovery": null,
+        "understanding": "a的排序实际不需要"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "共同覆盖长度由每段r差表示",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.6 detailed"
+}

@@ -1,0 +1,137 @@
+{
+  "id": "ineq.v16.ctst2020p1",
+  "title": "CTST 2020 P1",
+  "statement": "ω为n次本原单位根，复数a₁,…,aₙ中恰p>0项非零，令bₖ=Σaᵢω^{ki}。证b中至少n/p项非零。",
+  "equality": "q≥⌈n/p⌉。若p整除n，取a的非零位置为模n中步长n/p的p项，均为1，则b仅在p整除k处非零，q=n/p，证明乘积常数锐；不声称所有n,p均达整数上界。",
+  "boundary": "不能从pq≥n推出所有p都存在取等例。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "9.11"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      466,
+      467
+    ],
+    "source_label": "CTST 2020 P1"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v16.ctst2020p1.s1",
+      "method": "能量恒等式",
+      "sections": [
+        "9.11"
+      ],
+      "proof": "令I为a非零下标，E=Σ|aᵢ|²>0，q为b非零项数。单位根正交给Σ|bₖ|²=nE。每项由三角与柯西得|bₖ|²≤(Σ_{i∈I}|aᵢ|)²≤pE。因仅q项非零，nE≤pqE，故pq≥n。",
+      "mechanism": "频域能量与稀疏支撑",
+      "strategy_group": "频域能量与稀疏支撑",
+      "prerequisites": [
+        "单位根正交",
+        "Parseval",
+        "三角不等式",
+        "柯西",
+        "整除",
+        "等比数列"
+      ],
+      "teaching_comparison": "按实际任务选择先修与解释方式，不预设学生能力或评分。",
+      "source_pdf_pages": [
+        466,
+        467
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v16.ctst2020p1.op1",
+        "ineq.v16.ctst2020p1.op2",
+        "ineq.v16.ctst2020p1.op3"
+      ],
+      "method_links": [
+        {
+          "section": "9.11",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "本原n次根；p>0",
+        "invariant": "DFT能量",
+        "progress": "单项上界限制支撑数",
+        "closure": "整除情形取等构造",
+        "termination": "一次正交求和"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v16.ctst2020p1.op1",
+      "solution_id": "ineq.v16.ctst2020p1.s1",
+      "name": "能量恒等式",
+      "role": "breakthrough",
+      "mathematical_content": "Σ|b|²=nE",
+      "prerequisites": [
+        "单位根正交",
+        "Parseval"
+      ],
+      "four_dimensions": {
+        "knowledge": "单位根正交；Parseval",
+        "operation": "Σ|b|²=nE",
+        "discovery": "将非零数目问题转化为总能量和单项能量容量",
+        "understanding": "ω必须本原"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.ctst2020p1.op2",
+      "solution_id": "ineq.v16.ctst2020p1.s1",
+      "name": "利用原支撑限制单项",
+      "role": "support",
+      "mathematical_content": "|bₖ|²≤pE",
+      "prerequisites": [
+        "三角不等式",
+        "柯西"
+      ],
+      "four_dimensions": {
+        "knowledge": "三角不等式；柯西",
+        "operation": "|bₖ|²≤pE",
+        "discovery": null,
+        "understanding": "只在非零位置求和"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.ctst2020p1.op3",
+      "solution_id": "ineq.v16.ctst2020p1.s1",
+      "name": "计数及子群见证",
+      "role": "support",
+      "mathematical_content": "n≤pq；p|n取等",
+      "prerequisites": [
+        "整除",
+        "等比数列"
+      ],
+      "four_dimensions": {
+        "knowledge": "整除；等比数列",
+        "operation": "n≤pq；p|n取等",
+        "discovery": null,
+        "understanding": "E>0才能消去"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "将非零数目问题转化为总能量和单项能量容量",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 11270,
+      "source_id": "加试:3285",
+      "source": "中国TST2020第1题",
+      "raw_score": 4.0,
+      "calibrated_score": 4.0,
+      "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+      "question_sha256": "6577969b25fe1d595690634642b2322b2a5b9ff88c81433ca37bb8610f99fc3e",
+      "question_snapshot": "设 $\\omega$ 是 $n$ 次本原单位根，复数 $a_1, a_2, \\cdots, a_n$ 中有 $p$ 个非零. 记 $$b_k = \\sum_{i=1}^n a_i \\omega^{ki}, \\quad k = 1, 2, \\cdots, n.$$ 求证：若 $p > 0$，则复数 $b_1, b_2, \\cdots, b_n$ 中至少有 $\\frac{n}{p}$ 个非零."
+    }
+  ],
+  "annotation_status": "v1.6 detailed"
+}

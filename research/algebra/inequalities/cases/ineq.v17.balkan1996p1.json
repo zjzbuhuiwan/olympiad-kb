@@ -1,0 +1,133 @@
+{
+  "id": "ineq.v17.balkan1996p1",
+  "title": "Balkan MO 1996 P1",
+  "statement": "三角形外心O、重心G，外接圆半径R、内切圆半径r。证明OG≤√[R(R−2r)]。",
+  "equality": "等边三角形取等，且非等边时R>2r使末一步严格，故仅等边。",
+  "boundary": "Gerretsen不是任意三正数成立的式子；需真实三角形。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "10.7"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      497
+    ],
+    "source_label": "Balkan MO 1996 P1"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v17.balkan1996p1.s1",
+      "method": "外心原点下展开重心",
+      "sections": [
+        "10.7"
+      ],
+      "proof": "以外心为原点，顶点向量U,V,W均长R。展开得9OG²=‖U+V+W‖²=9R²−(a²+b²+c²)。由切线长关系，a²+b²+c²=2s²−8Rr−2r²。Gerretsen下界s²≥16Rr−5r²给Σa²≥24Rr−12r²≥18Rr（R≥2r）。代回得OG²≤R(R−2r)。本轮在独立工具档案中以三次判别式证明这两条半径约束。",
+      "mechanism": "中心距离平方与半径约束",
+      "strategy_group": "中心距离平方与半径约束",
+      "prerequisites": [
+        "重心向量",
+        "距离平方",
+        "切线长",
+        "Gerretsen",
+        "Euler不等式"
+      ],
+      "teaching_comparison": "数学研究记录；根据实际任务选择先修与解释路径，不预设评分。",
+      "source_pdf_pages": [
+        497
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v17.balkan1996p1.op1",
+        "ineq.v17.balkan1996p1.op2",
+        "ineq.v17.balkan1996p1.op3"
+      ],
+      "method_links": [
+        {
+          "section": "10.7",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "非退化三角形",
+        "invariant": "外心等模",
+        "progress": "Gerretsen下界",
+        "closure": "R≥2r确保根号",
+        "termination": "一次平方化"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v17.balkan1996p1.op1",
+      "solution_id": "ineq.v17.balkan1996p1.s1",
+      "name": "外心原点下展开重心",
+      "role": "breakthrough",
+      "mathematical_content": "9OG²=9R²−Σa²",
+      "prerequisites": [
+        "重心向量",
+        "距离平方"
+      ],
+      "four_dimensions": {
+        "knowledge": "重心向量；距离平方",
+        "operation": "9OG²=9R²−Σa²",
+        "discovery": "OG的平方可由三个等模顶点及边平方和恢复",
+        "understanding": "不要混用重心与内心"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.balkan1996p1.op2",
+      "solution_id": "ineq.v17.balkan1996p1.s1",
+      "name": "统一s,R,r并调用下界",
+      "role": "breakthrough",
+      "mathematical_content": "Σa²≥24Rr−12r²",
+      "prerequisites": [
+        "切线长",
+        "Gerretsen"
+      ],
+      "four_dimensions": {
+        "knowledge": "切线长；Gerretsen",
+        "operation": "Σa²≥24Rr−12r²",
+        "discovery": "目标需Σa²≥18Rr，可用s²的下界",
+        "understanding": "定理假设非退化"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.balkan1996p1.op3",
+      "solution_id": "ineq.v17.balkan1996p1.s1",
+      "name": "Euler与开方",
+      "role": "support",
+      "mathematical_content": "R≥2r；根号非负",
+      "prerequisites": [
+        "Euler不等式"
+      ],
+      "four_dimensions": {
+        "knowledge": "Euler不等式",
+        "operation": "R≥2r；根号非负",
+        "discovery": null,
+        "understanding": "等边唯一"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "OG的平方可由三个等模顶点及边平方和恢复",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 17508,
+      "source_id": "aops:20260823205341775283_5006",
+      "source": "1996 Balkan MO | International Contests | Balkan MO",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+      "question_sha256": "a018ae99e64fc0413865ce6a9c66ddd28f00fe03719db742c94c2e859926af11",
+      "question_snapshot": "设 $O$ 为三角形 $ABC$ 的外心，$G$ 为重心。若 $R$ 和 $r$ 分别为该三角形的外心和内心，证明 \\[ OG \\leq \\sqrt{ R ( R - 2r ) } . \\] \n希腊"
+    }
+  ],
+  "annotation_status": "v1.7 detailed"
+}

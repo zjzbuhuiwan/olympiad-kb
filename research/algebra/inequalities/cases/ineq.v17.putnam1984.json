@@ -1,0 +1,119 @@
+{
+  "id": "ineq.v17.putnam1984",
+  "title": "Putnam 1984 B2",
+  "statement": "0<x<√2,y>0，求(x−y)²+(√(2−x²)−9/y)²的最小值。",
+  "equality": "最小8，唯一(x,y)=(1,3)：均值等号迫使y=3，逆三角等号迫使u与v同向。",
+  "boundary": "逆三角给出的径向距离未必可达；必须核验同向点。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "10.1"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      476
+    ],
+    "source_label": "Putnam 1984 B2"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v17.putnam1984.s1",
+      "method": "将两平方和识别为距离",
+      "sections": [
+        "10.1"
+      ],
+      "proof": "令u=(x,√(2−x²)),v=(y,9/y)。目标=‖u−v‖²，‖u‖=√2，‖v‖²=y²+81/y²≥18。逆三角不等式给‖u−v‖≥‖v‖−‖u‖≥2√2，故目标≥8。取x=1,y=3，u=(1,1),v=(3,3)，两步同时取等。",
+      "mechanism": "距离表征与径向下界",
+      "strategy_group": "距离表征与径向下界",
+      "prerequisites": [
+        "欧氏范数",
+        "逆三角不等式",
+        "AM-GM",
+        "同向等号"
+      ],
+      "teaching_comparison": "数学研究记录；根据实际任务选择先修与解释路径，不预设评分。",
+      "source_pdf_pages": [
+        476
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v17.putnam1984.op1",
+        "ineq.v17.putnam1984.op2",
+        "ineq.v17.putnam1984.op3"
+      ],
+      "method_links": [
+        {
+          "section": "10.1",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "0<x<√2,y>0",
+        "invariant": "欧氏距离",
+        "progress": "逆三角下界",
+        "closure": "原域取等",
+        "termination": "一次构造"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v17.putnam1984.op1",
+      "solution_id": "ineq.v17.putnam1984.s1",
+      "name": "将两平方和识别为距离",
+      "role": "breakthrough",
+      "mathematical_content": "目标=‖u−v‖²",
+      "prerequisites": [
+        "欧氏范数",
+        "逆三角不等式"
+      ],
+      "four_dimensions": {
+        "knowledge": "欧氏范数；逆三角不等式",
+        "operation": "目标=‖u−v‖²",
+        "discovery": "根号坐标与x组成定半径圆；另一点在双曲线上",
+        "understanding": "两个点原定义域均核验"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.putnam1984.op2",
+      "solution_id": "ineq.v17.putnam1984.s1",
+      "name": "分离径向约束",
+      "role": "support",
+      "mathematical_content": "‖v‖≥3√2",
+      "prerequisites": [
+        "AM-GM"
+      ],
+      "four_dimensions": {
+        "knowledge": "AM-GM",
+        "operation": "‖v‖≥3√2",
+        "discovery": null,
+        "understanding": "径向差为正才可平方"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.putnam1984.op3",
+      "solution_id": "ineq.v17.putnam1984.s1",
+      "name": "共同取等",
+      "role": "support",
+      "mathematical_content": "(1,1),(3,3)",
+      "prerequisites": [
+        "同向等号"
+      ],
+      "four_dimensions": {
+        "knowledge": "同向等号",
+        "operation": "(1,1),(3,3)",
+        "discovery": null,
+        "understanding": "不是只估两点各自范数"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "根号坐标与x组成定半径圆；另一点在双曲线上",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.7 detailed"
+}

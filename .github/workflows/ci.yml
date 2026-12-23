@@ -26,11 +26,18 @@ jobs:
       - name: Build derived ratings index
         run: python tools/build_ratings.py
 
+      - name: Rebuild identity index and coverage
+        run: |
+          python tools/build_identity.py
+          python tools/build_coverage.py
+
       - name: Repository data and fingerprint checks
-        run: python kb.py validate
+        run: python kb.py validate --release
 
       - name: Unit tests
         run: python -m unittest discover -s tests -v
 
-      - name: Unified search smoke test
-        run: python kb.py search "柯西" --limit 3 > /dev/null
+      - name: Unified search and identity lookup smoke tests
+        run: |
+          python kb.py search "柯西" --limit 3 > /dev/null
+          python kb.py lookup "加试:1025" > /dev/null

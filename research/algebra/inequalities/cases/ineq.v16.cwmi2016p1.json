@@ -1,0 +1,100 @@
+{
+  "id": "ineq.v16.cwmi2016p1",
+  "title": "CWMI 2016 P1",
+  "statement": "实数a,b,c,d满足abcd>0。证明存在排列x,y,z,w使2(xz+yw)²>(x²+y²)(z²+w²)。",
+  "equality": "严格；所选排列是存在性见证。",
+  "boundary": "仅需存在一个排列，不必对所有排列成立。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "9.2"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      418
+    ],
+    "source_label": "CWMI 2016 P1"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v16.cwmi2016p1.s1",
+      "method": "识别二维平方恒等式",
+      "sections": [
+        "9.2"
+      ],
+      "proof": "选绝对值最大的两数为x,z。Lagrange恒等式将目标化为|xz+yw|>|xw−yz|。因积正，xz与yw同号，xw与yz同号。于是|xz+yw|=|xz|+|yw|>|xz|≥max(|xw|,|yz|)≥|xw−yz|。",
+      "mechanism": "点积行列式与同号差",
+      "strategy_group": "点积行列式与同号差",
+      "prerequisites": [
+        "Lagrange恒等式",
+        "同号差",
+        "排序"
+      ],
+      "teaching_comparison": "按实际任务选择先修与解释方式，不预设学生能力或评分。",
+      "source_pdf_pages": [
+        418
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v16.cwmi2016p1.op1",
+        "ineq.v16.cwmi2016p1.op2"
+      ],
+      "method_links": [
+        {
+          "section": "9.2",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "实数且abcd>0",
+        "invariant": "重排不改变积",
+        "progress": "主积严格支配差",
+        "closure": "所选排列存在",
+        "termination": "一次排序"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v16.cwmi2016p1.op1",
+      "solution_id": "ineq.v16.cwmi2016p1.s1",
+      "name": "识别二维平方恒等式",
+      "role": "breakthrough",
+      "mathematical_content": "(x²+y²)(z²+w²)=(xz+yw)²+(xw−yz)²",
+      "prerequisites": [
+        "Lagrange恒等式"
+      ],
+      "four_dimensions": {
+        "knowledge": "Lagrange恒等式",
+        "operation": "(x²+y²)(z²+w²)=(xz+yw)²+(xw−yz)²",
+        "discovery": "比较两个平方而非展开四次式",
+        "understanding": "等价为模比较"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.cwmi2016p1.op2",
+      "solution_id": "ineq.v16.cwmi2016p1.s1",
+      "name": "排序选择主项",
+      "role": "breakthrough",
+      "mathematical_content": "|xz|支配交叉积",
+      "prerequisites": [
+        "同号差",
+        "排序"
+      ],
+      "four_dimensions": {
+        "knowledge": "同号差；排序",
+        "operation": "|xz|支配交叉积",
+        "discovery": "把最大的两个模放进同一乘积，让另一项成为正补量",
+        "understanding": "abcd>0确保同号且非零"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "比较两个平方而非展开四次式",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.6 detailed"
+}

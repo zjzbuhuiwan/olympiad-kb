@@ -1,0 +1,180 @@
+{
+  "id": "ineq.v16.putnam1948",
+  "title": "Putnam 1948 A1",
+  "statement": "|z|=1，求|z³−z+2|最大值。",
+  "equality": "最大√13；z=e^{±2πi/3}。",
+  "boundary": "实参数配方与谱因子是同一余量的两种表示。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "9.8",
+    "9.12"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      443,
+      470
+    ],
+    "source_label": "Putnam 1948 A1"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v16.putnam1948.s1",
+      "method": "展开单位圆模平方",
+      "sections": [
+        "9.8",
+        "9.12"
+      ],
+      "proof": "令z=e^{iθ},c=cosθ。展开模平方为6−2cos2θ+4cos3θ−4cosθ=13−(2c+1)²(5−4c)。因c∈[−1,1]，5−4c≥1，故≤13，c=−1/2取等。",
+      "mechanism": "三角多项式实参数配方",
+      "strategy_group": "三角多项式实参数配方",
+      "prerequisites": [
+        "复数共轭",
+        "倍角",
+        "多项式因式分解"
+      ],
+      "teaching_comparison": "按实际任务选择先修与解释方式，不预设学生能力或评分。",
+      "source_pdf_pages": [
+        443,
+        470
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v16.putnam1948.op1",
+        "ineq.v16.putnam1948.op2"
+      ],
+      "method_links": [
+        {
+          "section": "9.8",
+          "relationship": "research association"
+        },
+        {
+          "section": "9.12",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "|z|=1",
+        "invariant": "单位圆关系",
+        "progress": "非负余量",
+        "closure": "c=−1/2可达",
+        "termination": "一次因式分解"
+      }
+    },
+    {
+      "id": "ineq.v16.putnam1948.s2",
+      "method": "显式谱因子",
+      "sections": [
+        "9.12"
+      ],
+      "proof": "单位圆上，13−|z³−z+2|²=|(1+z+z²)(2−z)|²，因为|1+z+z²|²=(1+2cosθ)²、|2−z|²=5−4cosθ。模平方非负，且原三次单位根(非1)使因子为零。",
+      "mechanism": "显式模平方证书",
+      "strategy_group": "三角多项式实参数配方",
+      "prerequisites": [
+        "单位圆",
+        "共轭",
+        "单位根"
+      ],
+      "teaching_comparison": "与实参数法共享同一余量，归为同一机制组，不虚增独立策略。",
+      "source_pdf_pages": [
+        470
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v16.putnam1948.op3",
+        "ineq.v16.putnam1948.op4"
+      ],
+      "method_links": [
+        {
+          "section": "9.12",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "单位圆",
+        "invariant": "共轭关系",
+        "progress": "显式模平方非负",
+        "closure": "零点可达",
+        "termination": "一次因式验证"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v16.putnam1948.op1",
+      "solution_id": "ineq.v16.putnam1948.s1",
+      "name": "展开单位圆模平方",
+      "role": "support",
+      "mathematical_content": "模平方变余弦和",
+      "prerequisites": [
+        "复数共轭",
+        "倍角"
+      ],
+      "four_dimensions": {
+        "knowledge": "复数共轭；倍角",
+        "operation": "模平方变余弦和",
+        "discovery": null,
+        "understanding": "使用共轭z=1/z"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.putnam1948.op2",
+      "solution_id": "ineq.v16.putnam1948.s1",
+      "name": "寻找非负余量",
+      "role": "breakthrough",
+      "mathematical_content": "13−模²=(2c+1)²(5−4c)",
+      "prerequisites": [
+        "多项式因式分解"
+      ],
+      "four_dimensions": {
+        "knowledge": "多项式因式分解",
+        "operation": "13−模²=(2c+1)²(5−4c)",
+        "discovery": "目标最值余量需在等号点有重因子",
+        "understanding": "余因子正"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.putnam1948.op3",
+      "solution_id": "ineq.v16.putnam1948.s2",
+      "name": "把余量写成普通多项式模平方",
+      "role": "breakthrough",
+      "mathematical_content": "Q=(1+z+z²)(2−z)",
+      "prerequisites": [
+        "单位圆",
+        "共轭"
+      ],
+      "four_dimensions": {
+        "knowledge": "单位圆；共轭",
+        "operation": "Q=(1+z+z²)(2−z)",
+        "discovery": "实参数平方因子来自1+z+z²，余线性因子来自距离平方",
+        "understanding": "无需先调用一般谱分解定理"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.putnam1948.op4",
+      "solution_id": "ineq.v16.putnam1948.s2",
+      "name": "检查单位圆零点",
+      "role": "support",
+      "mathematical_content": "Q零点在单位圆为两非平凡三次单位根",
+      "prerequisites": [
+        "单位根"
+      ],
+      "four_dimensions": {
+        "knowledge": "单位根",
+        "operation": "Q零点在单位圆为两非平凡三次单位根",
+        "discovery": null,
+        "understanding": "z=2不在域"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "目标最值余量需在等号点有重因子",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.6 detailed"
+}

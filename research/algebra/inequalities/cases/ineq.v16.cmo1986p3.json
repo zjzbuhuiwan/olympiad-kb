@@ -1,0 +1,102 @@
+{
+  "id": "ineq.v16.cmo1986p3",
+  "title": "CMO 1986 P3",
+  "statement": "复数z₁,…,zₙ满足Σ|zᵢ|=1。证明存在非空子集，其和的模≥1/6。",
+  "equality": "原题给出存在性，证明更强1/4；未在主档证明最佳常数。",
+  "boundary": "1/4不是已证最佳；方向平均可进一步改善。",
+  "application_level": "fluent",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "9.10"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      461
+    ],
+    "source_label": "CMO 1986 P3"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v16.cmo1986p3.s1",
+      "method": "用两个坐标的绝对值控制模",
+      "sections": [
+        "9.10"
+      ],
+      "proof": "写zᵢ=xᵢ+iyᵢ，则Σ(|xᵢ|+|yᵢ|)≥1。将坐标按实正、实负、虚正、虚负四类绝对量求和，至少一类≥1/4。取对应坐标同号的所有复数，其和在该方向的投影模≥1/4，因此复数和模≥1/4>1/6。",
+      "mechanism": "有限方向投影与抽屉",
+      "strategy_group": "有限方向投影与抽屉",
+      "prerequisites": [
+        "复数模",
+        "三角不等式",
+        "抽屉原理",
+        "投影"
+      ],
+      "teaching_comparison": "按实际任务选择先修与解释方式，不预设学生能力或评分。",
+      "source_pdf_pages": [
+        461
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v16.cmo1986p3.op1",
+        "ineq.v16.cmo1986p3.op2"
+      ],
+      "method_links": [
+        {
+          "section": "9.10",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "有限复数组Σ|z|=1",
+        "invariant": "固定坐标投影",
+        "progress": "构造下界1/4",
+        "closure": "选出的子集非空",
+        "termination": "有限分类"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v16.cmo1986p3.op1",
+      "solution_id": "ineq.v16.cmo1986p3.s1",
+      "name": "用两个坐标的绝对值控制模",
+      "role": "support",
+      "mathematical_content": "|z|≤|x|+|y|",
+      "prerequisites": [
+        "复数模",
+        "三角不等式"
+      ],
+      "four_dimensions": {
+        "knowledge": "复数模；三角不等式",
+        "operation": "|z|≤|x|+|y|",
+        "discovery": null,
+        "understanding": "不要求z非零"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.cmo1986p3.op2",
+      "solution_id": "ineq.v16.cmo1986p3.s1",
+      "name": "选择投影同号的子集",
+      "role": "breakthrough",
+      "mathematical_content": "某类≥1/4",
+      "prerequisites": [
+        "抽屉原理",
+        "投影"
+      ],
+      "four_dimensions": {
+        "knowledge": "抽屉原理；投影",
+        "operation": "某类≥1/4",
+        "discovery": "四个方向总质量≥1，取最大方向并避免抵消",
+        "understanding": "选出非空子集"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "四个方向总质量≥1，取最大方向并避免抵消",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.6 detailed"
+}

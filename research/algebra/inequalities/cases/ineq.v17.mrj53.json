@@ -1,0 +1,121 @@
+{
+  "id": "ineq.v17.mrj53",
+  "title": "Mathematical Reflections J53",
+  "statement": "三角形内心I，三边中点M,N,P。证明IM²+IN²+IP²≥r(R+r)。",
+  "equality": "加强界r(2R−r)成立；原题等号仅等边。",
+  "boundary": "与Balkan 1996共享s²下界，但几何表达式来源不同。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "10.7"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      498
+    ],
+    "source_label": "Mathematical Reflections J53"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v17.mrj53.s1",
+      "method": "分解到边中点的距离",
+      "sections": [
+        "10.7"
+      ],
+      "proof": "内切圆在边a上的切点至该边中点距离为|b−c|/2，垂直距离r，故ΣIM²=3r²+Σ_cyc(a−b)²/4。由切线长关系Σ差²=2s²−24Rr−6r²，得ΣIM²=s²/2−6Rr+3r²/2。用Gerretsen下界得≥r(2R−r)≥r(R+r)（Euler）。",
+      "mechanism": "切点垂距与边差统一",
+      "strategy_group": "切点垂距与边差统一",
+      "prerequisites": [
+        "内切圆切线长",
+        "勾股",
+        "对称式",
+        "Gerretsen",
+        "Euler"
+      ],
+      "teaching_comparison": "数学研究记录；根据实际任务选择先修与解释路径，不预设评分。",
+      "source_pdf_pages": [
+        498
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v17.mrj53.op1",
+        "ineq.v17.mrj53.op2",
+        "ineq.v17.mrj53.op3"
+      ],
+      "method_links": [
+        {
+          "section": "10.7",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "非退化三角形",
+        "invariant": "内切圆垂距r",
+        "progress": "s²下界",
+        "closure": "切点位置合法",
+        "termination": "一次距离展开"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v17.mrj53.op1",
+      "solution_id": "ineq.v17.mrj53.s1",
+      "name": "分解到边中点的距离",
+      "role": "breakthrough",
+      "mathematical_content": "IM²=r²+(b−c)²/4",
+      "prerequisites": [
+        "内切圆切线长",
+        "勾股"
+      ],
+      "four_dimensions": {
+        "knowledge": "内切圆切线长；勾股",
+        "operation": "IM²=r²+(b−c)²/4",
+        "discovery": "内心到边的垂足是切点，沿边距离是相邻切线长之差的一半",
+        "understanding": "三边均同理"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.mrj53.op2",
+      "solution_id": "ineq.v17.mrj53.s1",
+      "name": "边差平方统一为半周长",
+      "role": "support",
+      "mathematical_content": "Σ差²=2s²−24Rr−6r²",
+      "prerequisites": [
+        "对称式",
+        "Gerretsen"
+      ],
+      "four_dimensions": {
+        "knowledge": "对称式；Gerretsen",
+        "operation": "Σ差²=2s²−24Rr−6r²",
+        "discovery": null,
+        "understanding": "保留加强结果"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.mrj53.op3",
+      "solution_id": "ineq.v17.mrj53.s1",
+      "name": "分离两层界",
+      "role": "routine",
+      "mathematical_content": "2R−r≥R+r",
+      "prerequisites": [
+        "Euler"
+      ],
+      "four_dimensions": {
+        "knowledge": "Euler",
+        "operation": "2R−r≥R+r",
+        "discovery": null,
+        "understanding": "等号末步要求R=2r"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "内心到边的垂足是切点，沿边距离是相邻切线长之差的一半",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.7 detailed"
+}

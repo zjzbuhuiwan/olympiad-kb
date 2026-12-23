@@ -1,0 +1,137 @@
+{
+  "id": "ineq.v16.cmo2010p3",
+  "title": "CMO 2010 P3",
+  "statement": "复数a,b,c满足对|z|≤1有|az²+bz+c|≤1。求|bc|最大值。",
+  "equality": "最大3√3/16；给出合法闭圆盘多项式见证，未穷尽全部系数。",
+  "boundary": "来源使用谱因子启发构造；本证明以显式余量验证，无需一般谱分解存在定理。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "9.12"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      473,
+      474
+    ],
+    "source_label": "CMO 2010 P3"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v16.cmo2010p3.s1",
+      "method": "归一化两个系数相位",
+      "sections": [
+        "9.12"
+      ],
+      "proof": "若bc=0显然。乘整体单位复数并旋转自变量，可使b,c>0而不变目标。取0<t<π/2，e^{−2it}f(e^{it})−e^{2it}f(e^{−it})=−2i sin t(b+2c cos t)，左模≤2。AM–GM得1≥sin t(b+2c cos t)≥2sin t√(2bc cos t)，故bc≤1/(8sin²t cos t)。取cos t=1/√3得≤3√3/16。构造a=−√2/8,b=√6/4,c=3√2/8。对z=x+iy,s=|z|²≤1，直接展开1−|f(z)|²=[(2√3x+s−3)²+2(1−s)(s+7)]/32≥0，故达到。",
+      "mechanism": "旋转消高次项与显式非负余量",
+      "strategy_group": "旋转消高次项与显式非负余量",
+      "prerequisites": [
+        "单位复数",
+        "旋转",
+        "复数三角不等式",
+        "三角函数",
+        "AM-GM",
+        "配方"
+      ],
+      "teaching_comparison": "按实际任务选择先修与解释方式，不预设学生能力或评分。",
+      "source_pdf_pages": [
+        473,
+        474
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v16.cmo2010p3.op1",
+        "ineq.v16.cmo2010p3.op2",
+        "ineq.v16.cmo2010p3.op3"
+      ],
+      "method_links": [
+        {
+          "section": "9.12",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "单位闭圆盘上的二次多项式界",
+        "invariant": "系数模积与旋转域",
+        "progress": "样本差与均值给上界",
+        "closure": "构造在整个圆盘验证",
+        "termination": "一次采样与构造"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v16.cmo2010p3.op1",
+      "solution_id": "ineq.v16.cmo2010p3.s1",
+      "name": "归一化两个系数相位",
+      "role": "support",
+      "mathematical_content": "使b,c正实",
+      "prerequisites": [
+        "单位复数",
+        "旋转"
+      ],
+      "four_dimensions": {
+        "knowledge": "单位复数；旋转",
+        "operation": "使b,c正实",
+        "discovery": null,
+        "understanding": "整体旋转及自变量旋转独立"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.cmo2010p3.op2",
+      "solution_id": "ineq.v16.cmo2010p3.s1",
+      "name": "选对称采样消二次项",
+      "role": "breakthrough",
+      "mathematical_content": "sin t(b+2c cos t)≤1",
+      "prerequisites": [
+        "复数三角不等式",
+        "三角函数"
+      ],
+      "four_dimensions": {
+        "knowledge": "复数三角不等式；三角函数",
+        "operation": "sin t(b+2c cos t)≤1",
+        "discovery": "旋转两个样本使a项相消，直接得到b,c组合",
+        "understanding": "t∈(0,π/2)保证正"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.cmo2010p3.op3",
+      "solution_id": "ineq.v16.cmo2010p3.s1",
+      "name": "优化采样角并构造余量",
+      "role": "breakthrough",
+      "mathematical_content": "cos t=1/√3；显式平方余量",
+      "prerequisites": [
+        "AM-GM",
+        "配方"
+      ],
+      "four_dimensions": {
+        "knowledge": "AM-GM；配方",
+        "operation": "cos t=1/√3；显式平方余量",
+        "discovery": "采样角使bc界最强；取等还需构造整个圆盘合法函数",
+        "understanding": "单位圆可行不等于自动证明圆盘；这里直接验证全域"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "旋转两个样本使a项相消，直接得到b,c组合",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 12376,
+      "source_id": "加试:886",
+      "source": "CMO2010第3题",
+      "raw_score": 5.6,
+      "calibrated_score": 5.6,
+      "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+      "question_sha256": "5b31de00f3e3090f70f8f8d8aeedf357a8ea338497469035de38e6e1dccdb2f9",
+      "question_snapshot": "设复数 $a,b,c$ 满足，对任意模不超过 $1$ 的复数 $z$，都有 $|az^2 + bz + c| \\le 1$. 求 $|bc|$ 的最大值."
+    }
+  ],
+  "annotation_status": "v1.6 detailed"
+}

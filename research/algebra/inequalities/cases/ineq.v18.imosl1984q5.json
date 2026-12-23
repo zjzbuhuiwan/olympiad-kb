@@ -1,0 +1,100 @@
+{
+  "id": "ineq.v18.imosl1984q5",
+  "title": "IMOSL 1984 Q5",
+  "statement": "非负x,y,z和1，证明0≤xy+yz+zx−2xyz≤7/27。",
+  "equality": "下界仅(1,0,0)及排列；上界仅(1/3,1/3,1/3)。",
+  "boundary": "必须选择z为最小项以确保1−2z≥0。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "12.2"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      582
+    ],
+    "source_label": "IMOSL 1984 Q5"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.imosl1984q5.s1",
+      "method": "主元冻结与组内乘积",
+      "sections": [
+        "12.2"
+      ],
+      "proof": "设z=min(x,y,z)∈[0,1/3]。表达式F=xy(1−2z)+z(1−z)≥0，取等须z=0且xy=0。由xy≤(1−z)²/4，F≤1/4+z²(1−2z)/4。三非负数z,z,1−2z和1，AM-GM给z²(1−2z)≤1/27，因此F≤1/4+1/108=7/27。取等须z=1/3及x=y。",
+      "mechanism": "主元冻结与组内乘积",
+      "strategy_group": "主元冻结与组内乘积",
+      "prerequisites": [
+        "排序",
+        "因式分解",
+        "AM-GM"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        582
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.imosl1984q5.op1",
+        "ineq.v18.imosl1984q5.op2"
+      ],
+      "method_links": [
+        {
+          "section": "12.2",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "非负x,y,z和1，证明0≤xy+yz+zx−2xyz≤7/27",
+        "invariant": "z≤1/3使1−2z>0",
+        "progress": "xy≤(1−z)²/4；z²(1−2z)≤1/27",
+        "closure": "下界仅(1,0,0)及排列；上界仅(1/3,1/3,1/3)。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.imosl1984q5.op1",
+      "solution_id": "ineq.v18.imosl1984q5.s1",
+      "name": "选择符号安全主元",
+      "role": "breakthrough",
+      "mathematical_content": "z≤1/3使1−2z>0",
+      "prerequisites": [
+        "排序",
+        "因式分解"
+      ],
+      "four_dimensions": {
+        "knowledge": "排序；因式分解",
+        "operation": "z≤1/3使1−2z>0",
+        "discovery": "对xy是线性的，但系数符号决定替换方向",
+        "understanding": "主元的身份必须保留"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.imosl1984q5.op2",
+      "solution_id": "ineq.v18.imosl1984q5.s1",
+      "name": "两层均值",
+      "role": "breakthrough",
+      "mathematical_content": "xy≤(1−z)²/4；z²(1−2z)≤1/27",
+      "prerequisites": [
+        "AM-GM"
+      ],
+      "four_dimensions": {
+        "knowledge": "AM-GM",
+        "operation": "xy≤(1−z)²/4；z²(1−2z)≤1/27",
+        "discovery": "保留z后发现三项和1",
+        "understanding": "共同等号可达"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "对xy是线性的，但系数符号决定替换方向",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

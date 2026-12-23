@@ -1,0 +1,104 @@
+{
+  "id": "ineq.v18.russian2009p8",
+  "title": "Russian Federal 2009 Grade 11 P8",
+  "statement": "圆周11个正整数，相邻差绝对值≥20、相邻和≥100。求总和最小值。",
+  "equality": "580；80,60,40,60,40,60,40,60,40,60,40为见证。",
+  "boundary": "奇圈必须出现单调三项；删除后是链，不是原圆。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "11.8"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      545,
+      546
+    ],
+    "source_label": "Russian Federal 2009 Grade 11 P8"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.russian2009p8.s1",
+      "method": "奇圈破缺与删点配对",
+      "sections": [
+        "11.8"
+      ],
+      "proof": "因相邻差非零且11为奇数，必有连续三项单调，反向读可记a<b<c。由间隔条件a≤c−40,b≤c−20，故100≤a+b≤2c−60，c≥80。删c后剩余10项沿原链配成5对原相邻项，每对和≥100，总和≥580。逐边验证所列见证差至少20、和至少100，总和580。",
+      "mechanism": "奇圈破缺与删点配对",
+      "strategy_group": "奇圈破缺与删点配对",
+      "prerequisites": [
+        "奇偶",
+        "相邻条件",
+        "匹配",
+        "计数"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        545,
+        546
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.russian2009p8.op1",
+        "ineq.v18.russian2009p8.op2"
+      ],
+      "method_links": [
+        {
+          "section": "11.8",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "圆周11个正整数，相邻差绝对值≥20、相邻和≥100",
+        "invariant": "单调三项迫使c≥80",
+        "progress": "剩余偶数链分成5对",
+        "closure": "580；80,60,40,60,40,60,40,60,40,60,40为见证。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.russian2009p8.op1",
+      "solution_id": "ineq.v18.russian2009p8.s1",
+      "name": "奇圈大项",
+      "role": "breakthrough",
+      "mathematical_content": "单调三项迫使c≥80",
+      "prerequisites": [
+        "奇偶",
+        "相邻条件"
+      ],
+      "four_dimensions": {
+        "knowledge": "奇偶；相邻条件",
+        "operation": "单调三项迫使c≥80",
+        "discovery": "严格交替不可能闭合",
+        "understanding": "利用间隔与和同时制约端点"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.russian2009p8.op2",
+      "solution_id": "ineq.v18.russian2009p8.s1",
+      "name": "删点匹配",
+      "role": "support",
+      "mathematical_content": "剩余偶数链分成5对",
+      "prerequisites": [
+        "匹配",
+        "计数"
+      ],
+      "four_dimensions": {
+        "knowledge": "匹配；计数",
+        "operation": "剩余偶数链分成5对",
+        "discovery": null,
+        "understanding": "配对边仍是原邻边"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "严格交替不可能闭合",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

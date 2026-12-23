@@ -1,0 +1,121 @@
+{
+  "id": "ineq.v18.balkan2016p1",
+  "title": "Balkan MO 2016 P1",
+  "statement": "求所有单射f:R→R，使任意实数x、正整数n均有|Σ_{i=1}^n i[f(x+i+1)−f(f(x+i))]|<2016。",
+  "equality": "唯一f(t)=t+1。",
+  "boundary": "f²指复合；固定t后取x=t−n才可让同一误差随n缩小。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "12.9"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      623
+    ],
+    "source_label": "Balkan MO 2016 P1"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.balkan2016p1.s1",
+      "method": "相邻长度差分与平移放大",
+      "sections": [
+        "12.9"
+      ],
+      "proof": "记F_n(x)为和。对n≥2，|F_n(x)−F_{n−1}(x)|=n|f(x+n+1)−f(f(x+n))|<4032。固定t，取x=t−n，得|f(t+1)−f(f(t))|<4032/n对所有n≥2成立，令n任意大即f(t+1)=f(f(t))。单射性推出f(t)=t+1。反向验证每项为0且函数单射。",
+      "mechanism": "相邻长度差分与平移放大",
+      "strategy_group": "相邻长度差分与平移放大",
+      "prerequisites": [
+        "三角不等式",
+        "差分",
+        "平移",
+        "极限",
+        "单射"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        623
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.balkan2016p1.op1",
+        "ineq.v18.balkan2016p1.op2",
+        "ineq.v18.balkan2016p1.op3"
+      ],
+      "method_links": [
+        {
+          "section": "12.9",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "求所有单射f:R→R，使任意实数x、正整数n均有|Σ_{i=1}^n i[f(x+i+1)−f(f(x+i))]|<2016",
+        "invariant": "F_n−F_{n−1}=n·局部误差",
+        "progress": "由单射f(t+1)=f(f(t))⇒f(t)=t+1",
+        "closure": "唯一f(t)=t+1。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.balkan2016p1.op1",
+      "solution_id": "ineq.v18.balkan2016p1.s1",
+      "name": "差分消去累积",
+      "role": "breakthrough",
+      "mathematical_content": "F_n−F_{n−1}=n·局部误差",
+      "prerequisites": [
+        "三角不等式",
+        "差分"
+      ],
+      "four_dimensions": {
+        "knowledge": "三角不等式；差分",
+        "operation": "F_n−F_{n−1}=n·局部误差",
+        "discovery": "全局有界和可隔离末项",
+        "understanding": "同一x比较两长度"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.balkan2016p1.op2",
+      "solution_id": "ineq.v18.balkan2016p1.s1",
+      "name": "冻结自变量",
+      "role": "breakthrough",
+      "mathematical_content": "x=t−n，使误差与n无关",
+      "prerequisites": [
+        "平移",
+        "极限"
+      ],
+      "four_dimensions": {
+        "knowledge": "平移；极限",
+        "operation": "x=t−n，使误差与n无关",
+        "discovery": "系数无界但局部量固定",
+        "understanding": "不需连续性"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.balkan2016p1.op3",
+      "solution_id": "ineq.v18.balkan2016p1.s1",
+      "name": "恢复函数",
+      "role": "support",
+      "mathematical_content": "由单射f(t+1)=f(f(t))⇒f(t)=t+1",
+      "prerequisites": [
+        "单射"
+      ],
+      "four_dimensions": {
+        "knowledge": "单射",
+        "operation": "由单射f(t+1)=f(f(t))⇒f(t)=t+1",
+        "discovery": null,
+        "understanding": "必要性后反向验证"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "全局有界和可隔离末项",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

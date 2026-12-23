@@ -1,0 +1,100 @@
+{
+  "id": "ineq.v17.mrs394",
+  "title": "Mathematical Reflections S394",
+  "statement": "外接圆半径R的三角形，证明Σ a²/(bc)≤(R/a+R/b+R/c)²。",
+  "equality": "等边取等；本档未穷尽所有权重导致的等号构型。",
+  "boundary": "不能把无权面积不等式直接用于任意加权边长。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "10.9"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      504
+    ],
+    "source_label": "Mathematical Reflections S394"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v17.mrs394.s1",
+      "method": "由右端倒推权重",
+      "sections": [
+        "10.9"
+      ],
+      "proof": "记面积K。Oppenheim带权不等式pa²+qb²+rc²≥4K√(pq+qr+rp)（独立工具档案提供坐标平方证明）。取权p=R/a³,q=R/b³,r=R/c³（此r是权重而非内切半径），左边R/a+R/b+R/c。两侧平方并代K=abc/(4R)，右端化为Σ a²/(bc)。",
+      "mechanism": "逆向配权与带权面积界",
+      "strategy_group": "逆向配权与带权面积界",
+      "prerequisites": [
+        "Oppenheim",
+        "正权",
+        "外接圆面积公式"
+      ],
+      "teaching_comparison": "数学研究记录；根据实际任务选择先修与解释路径，不预设评分。",
+      "source_pdf_pages": [
+        504
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v17.mrs394.op1",
+        "ineq.v17.mrs394.op2"
+      ],
+      "method_links": [
+        {
+          "section": "10.9",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "非退化三角形",
+        "invariant": "面积abc/(4R)",
+        "progress": "带权面积界",
+        "closure": "权重正",
+        "termination": "一次配权"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v17.mrs394.op1",
+      "solution_id": "ineq.v17.mrs394.s1",
+      "name": "由右端倒推权重",
+      "role": "breakthrough",
+      "mathematical_content": "p=R/a³",
+      "prerequisites": [
+        "Oppenheim",
+        "正权"
+      ],
+      "four_dimensions": {
+        "knowledge": "Oppenheim；正权",
+        "operation": "p=R/a³",
+        "discovery": "想使带权边长平方和等于ΣR/a，故权必须取R/a³",
+        "understanding": "权重正；避免与内切半径r混淆"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.mrs394.op2",
+      "solution_id": "ineq.v17.mrs394.s1",
+      "name": "面积因子消去",
+      "role": "support",
+      "mathematical_content": "16K²R²Σ1/(a³b³)=Σa²/(bc)",
+      "prerequisites": [
+        "外接圆面积公式"
+      ],
+      "four_dimensions": {
+        "knowledge": "外接圆面积公式",
+        "operation": "16K²R²Σ1/(a³b³)=Σa²/(bc)",
+        "discovery": null,
+        "understanding": "平方前两侧非负"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "想使带权边长平方和等于ΣR/a，故权必须取R/a³",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.7 detailed"
+}

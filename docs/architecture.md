@@ -1,4 +1,4 @@
-# Olympiad-KB v2.0 架构
+# Olympiad-KB v2.1 架构
 
 ## 1. 一句话
 
@@ -65,19 +65,21 @@
 
 | 路径 | 内容 |
 |---|---|
-| `catalog/sections.json` | **115 节合并目录**（12 章）。`id`、`chapter_id`、`chapter_title`、`title`、`summary`、`summary_status`、`summary_pdf_pages`、`summary_kind`、`taxonomy_status`、`source{term,document,version,pdf_page,printed_page,earlier_edition_*}`、`status`、`research_case_ids[]`、`supplement_ids[]`、`references[]`、`reference_count`、`flagged_problem_refs[]`；4 节另有 `summary_v06`（保留 v0.6 旧文本） |
-| `cases/<id>.json` | **一题一文件**（152 份）：`id`、`title`、`sections[]`、`source`、`statement`、`equality`、`discovery`、`boundary`、`application_level`、`application_level_scope`、`annotation_status`、`mathematical_review`、`teaching_review`、`teaching_evidence_status`、`solutions[]`、`operations[]`、`database_links[]` |
-| `cases/index.json` | `{"count":152,"ids":[...]}`，仅记录顺序；不含数据内容 |
-| `profiles.json` | 52 个跨题研究专题：`id`、`name`、`tool`、`case_ids[]`、`research_insight`、`boundary`、`evidence_status` |
-| `supplements.json` | 3 条增补：`id`、`case_id`、`section`、`type`、`source`、`mechanism`、`proof`、`comparison`、`review` |
-| `crosswalk/source-labels-v15.json` | v1.5 的 735 条出处标签索引（source_label_candidates / checked_links / status） |
+| `catalog/sections.json` | **115 节合并目录**（12 章）。`id`、`chapter_id`、`chapter_title`、`title`、`summary`、`summary_status`、`summary_pdf_pages`、`summary_kind`、`taxonomy_status`、`source{term,document,version,pdf_page,printed_page,earlier_edition_*}`、`status`、`research_case_ids[]`、`supplementary_case_ids[]`、`supplement_ids[]`、`tool_ids[]`、`references[]`、`reference_count`、`flagged_problem_refs[]`；4 节另有 `summary_v06`（保留 v0.6 旧文本） |
+| `cases/<id>.json` | **一题一文件**（246 份）：`id`、`title`、`sections[]`、`source`、`statement`、`equality`、`discovery`、`boundary`、`application_level`、`application_level_scope`、`annotation_status`、`mathematical_review`、`teaching_review`、`teaching_evidence_status`、`solutions[]`、`operations[]`、`database_links[]` |
+| `cases/index.json` | `{"count":246,"ids":[...]}`，仅记录顺序；不含数据内容 |
+| `profiles.json` | 87 个跨题研究专题：`id`、`name`、`tool`、`case_ids[]`、`research_insight`、`boundary`、`evidence_status` |
+| `supplements.json` | 15 条增补：`id`、`case_id`、`section`、`type`、`source`、`mechanism`、`proof`、`comparison`、`review` |
+| `crosswalk/source-labels.json` | 735 条出处标签索引（v1.5 起；v1.6 更新，v1.7/v1.8 追加；checked_links 89） |
 | `crosswalk/reference-crosswalk-v06.json` | v0.6 的 711 条出处-小节映射（match_status: unique/ambiguous/no_exact） |
 | `crosswalk/aops-statement-matches-v06.json` | v0.6 的 1 条逐字核对过的 AoPS 匹配 |
 | `history/pages.json`、`history/index-candidates.json` | 55 页 / 927 条**未核验**历史索引候选 |
 | `reviews/statement-conflicts.json` | 题面冲突 1 条（显式标记，不参与已核链接） |
 | `reviews/proof-research-pilot.json` | 3 个证明依赖试点（研究用，不是评分规则） |
-| `reviews/v12…v15-source-notes.json` | v1.2–v1.5 来源订正/边界澄清记录 |
-| `report.md` | v1.5 完整研究报告（266 KB） |
+| `reviews/v12…v18-source-notes.json` | v1.2–v1.8 来源订正/边界澄清记录 |
+| `report.md` | v1.6 完整研究报告（截至第 9 章） |
+| `tools.json` | 9 个数学工具/引理（`inequality.v17/v18.tool.*`；不计历史题） |
+| `coverage.json` | 逐节覆盖统计（115 节；见 `docs/coverage.md`） |
 
 **合并目录的规则**（相对 v0.6 + v1.5 两份）：
 
@@ -105,9 +107,11 @@
 | `ratings.py` | v0.6 `ratings.py` | 评分查询（build/ratings.jsonl → 回退源 DB） |
 | `teaching.py` | v0.6 `teaching.py` | 教学层 search/profile/get/compare/ladder/audit_db/validate |
 | `inequality.py` | v0.6 `inequality.py` | 115 节目录的旧接口 + 出处映射 |
+| `identity.py` | 新（v2.1） | 题目身份联查 lookup |
+| `coverage.py` | 新（v2.1） | 覆盖率报告 |
 | `research.py` | v1.5 `inequality_research.py` | 研究档案全部子命令（discover/case/…/verify-db） |
-| `unified.py` | 新 | 跨板块一元检索 |
-| `validate.py` | 新 | 完整性校验（`kb.py validate`） |
+| `unified.py` | 新（v2.1 重写） | 跨板块一元检索：identity/知识/教学/方法小节/研究案例/工具/增补/题库 |
+| `validate.py` | 新（v2.1 拆分） | `validate`（dev 结构）与 `validate --release`（counts+指纹） |
 | `cli.py` | 新 | 统一命令行入口 |
 
 ## 4. 统一 CLI
@@ -124,9 +128,11 @@ python3 kb.py research --help
 | `ratings` | 数之谜评分精确查询（原 ratings.py） | `ratings 高联2024AP1` |
 | `teaching` | 教学层查询（v0.6 teaching.py） | `teaching search --method 均值不等式` |
 | `inequality` | 115 节目录 + 出处映射（v0.6 inequality.py） | `inequality section 1.1` |
+| `lookup` | 跨模块题目身份联查（新） | `lookup 加试:1025`、`lookup "IMO 2012 P2" --full` |
+| `coverage` | 逐节覆盖率/缺口统计（新） | `coverage --section 8.7` |
 | `research` | 不等式研究全套（v1.5 inequality_research.py） | `research case ineq.v15.korea2014p7` |
 | `search` | 跨板块统一检索（新） | `search "柯西" --limit 5` |
-| `validate` | 完整性 + 指纹 | `validate` |
+| `validate` | dev 结构 / release counts+指纹 | `validate`、`validate --release` |
 | `stats` | 规模统计 | `stats` |
 
 旧环境变量 `OLYMPIAD_DB` 仍被尊重（指向自建 sqlite）；`OLYMPIAD_KB_BUILD` 可覆盖 `build/` 位置。
@@ -153,3 +159,24 @@ python3 kb.py research --help
 - 新知识/教学记录：追加到 `knowledge/nodes.json` 或 `pedagogy/*.json`，保证引用成立。
 - 新数据域：在 `research/<domain>/<topic>/` 下按相同结构新建，并在 `research/README.md` 与 `docs/architecture.md` 登记。
 - 每次修改后：`python3 tools/update_manifest.py` → `python3 kb.py validate` → 测试。
+
+
+## 8. v2.1.0 增量（研究 v1.6–v1.8 + 检索增强）
+
+- 研究数据：并入 v1.6（第 9 章，+28 案）、v1.7（第 10 章，+22 案）、v1.8（第 11–12 章，+44 案）。
+  总计 246 案 / 271 推导 / 702 操作 / 624 详细标注 / 167 变换证书 / 87 专题 / 9 工具 / 15 增补；
+  方法小节 **115/115 有研究案例**。
+- `catalog/sections.json` 新增可选字段 `tool_ids[]`、`supplementary_case_ids[]`，`supplement_ids[]` 覆盖 15 条增补；
+  `solution` 可带 `operation_ids`、`mechanism`、`strategy_group`、`transformation_certificate` 等 v1.7/v1.8 字段（原样保留）。
+- `identity/problems.json`（`tools/build_identity.py` 生成）：以教学 `source_id` 与研究 `database_links` 为显式关联，另以规范化标题匹配为候选证据。
+  283 个身份簇：39 教学、246 研究、96 有题库记录；跨模块已关联 2 簇（`IMO2012P2`、`CMO2011P1`）。不替代各模块 ID。
+  `python3 kb.py lookup <id|source_id|标题>` 联查；`--full` 展开。
+- `unified.search`：新增 `identity`、`teaching`（题/解/操作）、`research_tools`、`supplements` 分组；
+  题库同时按 `question` 与 `source` 检索并合并；修复 `--limit 40` 被底层 30 条上限截断（自动分页）。
+- `coverage.json`（`tools/build_coverage.py`）：逐节统计见上；`coverage --section/--chapter`。
+- 校验：`validate` 默认 dev（ID 唯一/引用/结构）；`validate --release` 加 manifest counts、全文件 SHA-256、source 指纹。
+  不再有硬编码的 EXPECTED_COUNTS；数量由 `manifest.json` 的 counts 统一管理。
+- `tools/build_release.py` + `.github/workflows/release.yml`：tag 触发后自动生成
+  `Olympiad-KB-v<version>-offline.zip`（含根 SKILL.md，离线可用）、`Olympiad-KB-v<version>.sqlite`（结构化快照）与 `SHA256SUMS.txt` 并上传 Release。
+- 验收：v1.6 的 180 案/201 推导/541 操作、v1.7 的 22/24/61/8专题/3工具、v1.8 的 44/46/100/18专题/6工具，合并后
+  246/271/702/87/9/15 全部一致；115/115 节已覆盖；`kb.py validate --release` 与 40+ 测试通过。

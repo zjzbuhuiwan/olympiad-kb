@@ -1,0 +1,123 @@
+{
+  "id": "ineq.v17.turkey2013p6",
+  "title": "Turkey TST 2013 P6",
+  "statement": "实数−2<x,y,z<2且x²+y²+z²+xyz=4。求使z(xz+yz+y)/(xy+y²+z²+1)≤K恒成立的最小K。",
+  "equality": "最佳K=1；上述构型为见证，未穷尽等号。",
+  "boundary": "不能仅因二次型行列式为0就判定半正定；本证明给显式平方证书。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "10.6"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      494
+    ],
+    "source_label": "Turkey TST 2013 P6"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v17.turkey2013p6.s1",
+      "method": "从约束发现平方匹配",
+      "sections": [
+        "10.6"
+      ],
+      "proof": "由条件(2x+yz)²=(4−y²)(4−z²)。对任意实a,b,c，4Q=4(a²+b²+c²−xbc−yca−zab)=(2a−zb−yc)²+[√(4−z²)b−(2x+yz)c/√(4−z²)]²≥0，展开可核验。取a=z,b=x+y,c=1，Q=xy+y²+z²+1−z(xz+yz+y)。分母=(y+x/2)²+z²+1−x²/4>0，故K=1充分。令t=(√5−1)/2，取(x,y,z)=(1+t,−t,−t)，利用t²=1−t验证条件及比值1。",
+      "mechanism": "行列式退化约束与平方嵌入",
+      "strategy_group": "行列式退化约束与平方嵌入",
+      "prerequisites": [
+        "恒等变形",
+        "配方",
+        "二次型",
+        "SOS",
+        "代入",
+        "最优常数"
+      ],
+      "teaching_comparison": "数学研究记录；根据实际任务选择先修与解释路径，不预设评分。",
+      "source_pdf_pages": [
+        494
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v17.turkey2013p6.op1",
+        "ineq.v17.turkey2013p6.op2",
+        "ineq.v17.turkey2013p6.op3"
+      ],
+      "method_links": [
+        {
+          "section": "10.6",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "−2<x,y,z<2；三次约束",
+        "invariant": "等价平方关系",
+        "progress": "Q非负",
+        "closure": "根号分母正",
+        "termination": "一次嵌入"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v17.turkey2013p6.op1",
+      "solution_id": "ineq.v17.turkey2013p6.s1",
+      "name": "从约束发现平方匹配",
+      "role": "breakthrough",
+      "mathematical_content": "(2x+yz)²=(4−y²)(4−z²)",
+      "prerequisites": [
+        "恒等变形",
+        "配方"
+      ],
+      "four_dimensions": {
+        "knowledge": "恒等变形；配方",
+        "operation": "(2x+yz)²=(4−y²)(4−z²)",
+        "discovery": "原三次条件使(2x+yz)平方分解为两个正因子积",
+        "understanding": "|z|<2确保除法合法"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.turkey2013p6.op2",
+      "solution_id": "ineq.v17.turkey2013p6.s1",
+      "name": "构造含自由参数的Q",
+      "role": "breakthrough",
+      "mathematical_content": "4Q=两平方和",
+      "prerequisites": [
+        "二次型",
+        "SOS"
+      ],
+      "four_dimensions": {
+        "knowledge": "二次型；SOS",
+        "operation": "4Q=两平方和",
+        "discovery": "使交叉项含原x,y,z，剩余平方借条件消去",
+        "understanding": "适用于全部实辅助量"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.turkey2013p6.op3",
+      "solution_id": "ineq.v17.turkey2013p6.s1",
+      "name": "按目标嵌入及验分母",
+      "role": "support",
+      "mathematical_content": "a=z,b=x+y,c=1；分母正",
+      "prerequisites": [
+        "代入",
+        "最优常数"
+      ],
+      "four_dimensions": {
+        "knowledge": "代入；最优常数",
+        "operation": "a=z,b=x+y,c=1；分母正",
+        "discovery": null,
+        "understanding": "取等需原域见证"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "原三次条件使(2x+yz)平方分解为两个正因子积",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.7 detailed"
+}

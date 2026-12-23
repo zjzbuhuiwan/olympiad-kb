@@ -1,0 +1,102 @@
+{
+  "id": "ineq.v18.russian1999p3",
+  "title": "Russian Federal 1999 Grade 9 P3",
+  "statement": "正数x,y,z且xyz=1。若1/x+1/y+1/z≥x+y+z，证明任意正整数k均有Σ1/x^k≥Σx^k。",
+  "equality": "当至少一个变量为1时等号；若原式严格则任意k>0严格。",
+  "boundary": "实际可推广到所有正实数k，因正底数乘方保持相对于1的符号。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "12.8"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      619
+    ],
+    "source_label": "Russian Federal 1999 Grade 9 P3"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.russian1999p3.s1",
+      "method": "因子符号保持",
+      "sections": [
+        "12.8"
+      ],
+      "proof": "由xyz=1，Σ1/x−Σx=xy+yz+zx−x−y−z=−(x−1)(y−1)(z−1)。对k>0，x^k−1与x−1同号，且x^ky^kz^k=1。因此原余量与幂次后余量同号，命题成立，且等号条件保持。",
+      "mechanism": "因子符号保持",
+      "strategy_group": "因子符号保持",
+      "prerequisites": [
+        "乘积约束",
+        "因式分解",
+        "正底数",
+        "幂函数单调"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        619
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.russian1999p3.op1",
+        "ineq.v18.russian1999p3.op2"
+      ],
+      "method_links": [
+        {
+          "section": "12.8",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "正数x,y,z且xyz=1",
+        "invariant": "Σ1/x−Σx=−∏(x−1)",
+        "progress": "sign(x^k−1)=sign(x−1)",
+        "closure": "当至少一个变量为1时等号；若原式严格则任意k>0严格。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.russian1999p3.op1",
+      "solution_id": "ineq.v18.russian1999p3.s1",
+      "name": "符号因式化",
+      "role": "breakthrough",
+      "mathematical_content": "Σ1/x−Σx=−∏(x−1)",
+      "prerequisites": [
+        "乘积约束",
+        "因式分解"
+      ],
+      "four_dimensions": {
+        "knowledge": "乘积约束；因式分解",
+        "operation": "Σ1/x−Σx=−∏(x−1)",
+        "discovery": "寻找与幂运算兼容的符号表达",
+        "understanding": "三元及xyz=1是恒等式关键"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.russian1999p3.op2",
+      "solution_id": "ineq.v18.russian1999p3.s1",
+      "name": "传递结构",
+      "role": "support",
+      "mathematical_content": "sign(x^k−1)=sign(x−1)",
+      "prerequisites": [
+        "正底数",
+        "幂函数单调"
+      ],
+      "four_dimensions": {
+        "knowledge": "正底数；幂函数单调",
+        "operation": "sign(x^k−1)=sign(x−1)",
+        "discovery": null,
+        "understanding": "不是直接对原和式乘方"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "寻找与幂运算兼容的符号表达",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

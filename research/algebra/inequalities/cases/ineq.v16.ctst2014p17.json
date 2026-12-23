@@ -1,0 +1,140 @@
+{
+  "id": "ineq.v16.ctst2014p17",
+  "title": "CTST 2014 P17",
+  "statement": "n>1，任意非零复数z₁,…,zₙ，循环。求最大λ(n)使Σ|zₖ|²≥λ(n)minₖ|zₖ₊₁−zₖ|²。",
+  "equality": "λ(n)=n/4（偶n），n/[4cos²(π/(2n))]（奇n）；给出可达构型，未穷尽全部等号。",
+  "boundary": "不能把连续最大4直接用于奇数n的锐常数。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "9.11",
+    "9.9"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      466
+    ],
+    "source_label": "CTST 2014 P17"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v16.ctst2014p17.s1",
+      "method": "利用循环差分的移位特征",
+      "sections": [
+        "9.11",
+        "9.9"
+      ],
+      "proof": "令ω=e^{2πi/n}、Z_r=Σ zₖω^{−rk}。单位根正交给Σ|z|²=(1/n)Σ|Z|²，Σ|Δz|²=(1/n)Σ4sin²(πr/n)|Z_r|²。令M=max_r 4sin²(πr/n)，则n min|Δz|²≤Σ|Δz|²≤MΣ|z|²。偶n取r=n/2，M=4；奇n取r=(n−1)/2，M=4cos²(π/(2n))。取zₖ=ω^{rk}，每项非零且每条差同模，单一频率达到两步等号。",
+      "mechanism": "循环差分频率谱与锐性",
+      "strategy_group": "循环差分频率谱与锐性",
+      "prerequisites": [
+        "DFT",
+        "单位根",
+        "平均",
+        "Parseval",
+        "极值"
+      ],
+      "teaching_comparison": "按实际任务选择先修与解释方式，不预设学生能力或评分。",
+      "source_pdf_pages": [
+        466
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v16.ctst2014p17.op1",
+        "ineq.v16.ctst2014p17.op2",
+        "ineq.v16.ctst2014p17.op3"
+      ],
+      "method_links": [
+        {
+          "section": "9.11",
+          "relationship": "research association"
+        },
+        {
+          "section": "9.9",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "n>1，非零复数",
+        "invariant": "循环能量",
+        "progress": "频率上界给最佳常数",
+        "closure": "最大频率构型可达",
+        "termination": "有限变换"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v16.ctst2014p17.op1",
+      "solution_id": "ineq.v16.ctst2014p17.s1",
+      "name": "利用循环差分的移位特征",
+      "role": "breakthrough",
+      "mathematical_content": "|ω^r−1|²=4sin²(πr/n)",
+      "prerequisites": [
+        "DFT",
+        "单位根"
+      ],
+      "four_dimensions": {
+        "knowledge": "DFT；单位根",
+        "operation": "|ω^r−1|²=4sin²(πr/n)",
+        "discovery": "循环移位在频率域为乘ω^r，差分成为乘ω^r−1",
+        "understanding": "归一化因子1/n"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.ctst2014p17.op2",
+      "solution_id": "ineq.v16.ctst2014p17.s1",
+      "name": "从总能量控制最小边",
+      "role": "support",
+      "mathematical_content": "n min≤Σ差²≤MΣ模²",
+      "prerequisites": [
+        "平均",
+        "Parseval"
+      ],
+      "four_dimensions": {
+        "knowledge": "平均；Parseval",
+        "operation": "n min≤Σ差²≤MΣ模²",
+        "discovery": null,
+        "understanding": "最大频率系数依赖奇偶"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.ctst2014p17.op3",
+      "solution_id": "ineq.v16.ctst2014p17.s1",
+      "name": "构造单频取等",
+      "role": "breakthrough",
+      "mathematical_content": "zₖ=ω^{rk}",
+      "prerequisites": [
+        "单位根",
+        "极值"
+      ],
+      "four_dimensions": {
+        "knowledge": "单位根；极值",
+        "operation": "zₖ=ω^{rk}",
+        "discovery": "单一最大特征频率消除其他能量，同时各边长相同",
+        "understanding": "非零、循环合法"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "循环移位在频率域为乘ω^r，差分成为乘ω^r−1",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 11157,
+      "source_id": "加试:3181",
+      "source": "中国TST2014第17题",
+      "raw_score": 5.0,
+      "calibrated_score": 5.0,
+      "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+      "question_sha256": "16c3291ef702ad0c57de888b9549f395b099b0cbc3faf3c0d1fba874ad3b7f31",
+      "question_snapshot": "给定整数 $n \\ge 2$. 求最大的实数 $\\lambda$, 使得对任意 $n$ 个非零复数 $z_1, z_2, \\cdots, z_n$, 都有\n$$ \\sum_{k=1}^n |z_k|^2 \\ge \\lambda \\min_{1 \\le k \\le n} |z_{k+1} - z_k|^2, $$\n其中 $z_{n+1} = z_1$."
+    }
+  ],
+  "annotation_status": "v1.6 detailed"
+}

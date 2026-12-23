@@ -42,4 +42,6 @@ CASE_INDEX = CASES_DIR / "index.json"
 PROFILES = INEQUALITIES / "profiles.json"
 SUPPLEMENTS = INEQUALITIES / "supplements.json"
 
+IDENTITY_INDEX = REPO_ROOT / "identity" / "problems.json"
+
 MANIFEST = REPO_ROOT / "manifest.json"

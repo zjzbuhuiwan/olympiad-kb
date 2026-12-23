@@ -1,0 +1,186 @@
+{
+  "id": "ineq.v17.csemo2014p5",
+  "title": "CSEMO 2014 Grade 10 P5",
+  "statement": "锐角三角形ABC与XYZ，证明cot A(cot Y+cot Z)、cot B(cot Z+cot X)、cot C(cot X+cot Y)的最大值≥2/3。",
+  "equality": "等边两三角形取等。未穷尽其他等号。",
+  "boundary": "须按原题定义域核验换元及取等条件。",
+  "application_level": "fluent",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "10.5",
+    "10.9"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      490,
+      491,
+      505
+    ],
+    "source_label": "CSEMO 2014 Grade 10 P5"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v17.csemo2014p5.s1",
+      "method": "把角约束转二次和",
+      "sections": [
+        "10.5",
+        "10.9"
+      ],
+      "proof": "记a,b,c,x,y,z为相应余切，均正，且ab+bc+ca=xy+yz+zx=1。由柯西对(a,b,c,√2),(x,y,z,√2)，(a+b+c)(x+y+z)≥ax+by+cz+2。展开即三目标和≥2，故最大≥2/3。",
+      "mechanism": "余切对称约束与加维柯西",
+      "strategy_group": "余切对称约束与加维柯西",
+      "prerequisites": [
+        "余切恒等式",
+        "锐角条件",
+        "柯西",
+        "平均"
+      ],
+      "teaching_comparison": "数学研究记录；根据实际任务选择先修与解释路径，不预设评分。",
+      "source_pdf_pages": [
+        490,
+        491,
+        505
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v17.csemo2014p5.op1",
+        "ineq.v17.csemo2014p5.op2"
+      ],
+      "method_links": [
+        {
+          "section": "10.5",
+          "relationship": "research association"
+        },
+        {
+          "section": "10.9",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "两个锐角三角形",
+        "invariant": "两组q=1",
+        "progress": "交叉和下界",
+        "closure": "等边可达",
+        "termination": "一次加维"
+      }
+    },
+    {
+      "id": "ineq.v17.csemo2014p5.s2",
+      "method": "Oppenheim权重选择",
+      "sections": [
+        "10.9"
+      ],
+      "proof": "对边长u,v,w、面积K的三角形，任意正权p,q,r有p u²+q v²+r w²≥4K√(pq+qr+rp)。取(u,v,w)=(sin X,sin Y,sin Z)，它们确为三角形边的等比缩放，K=sin X sin Y sin Z/2（外接圆半径1/2）。取(p,q,r)=(cot A,cot B,cot C)，权正且pq+qr+rp=1。除正积得Σ cot A·sin X/(sin Y sin Z)≥2；利用cot Y+cot Z=sin X/(sin Y sin Z)完成。",
+      "mechanism": "带权面积不等式",
+      "strategy_group": "带权面积不等式",
+      "prerequisites": [
+        "正弦定理",
+        "Oppenheim",
+        "面积",
+        "和角"
+      ],
+      "teaching_comparison": "初等柯西不需要面积定理；带权法便于迁移至其他边长目标。",
+      "source_pdf_pages": [
+        505
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v17.csemo2014p5.op3",
+        "ineq.v17.csemo2014p5.op4"
+      ],
+      "method_links": [
+        {
+          "section": "10.9",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "两锐角三角形",
+        "invariant": "边比例及正权",
+        "progress": "带权面积界",
+        "closure": "存在缩放三角形",
+        "termination": "一次嵌入"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v17.csemo2014p5.op1",
+      "solution_id": "ineq.v17.csemo2014p5.s1",
+      "name": "把角约束转二次和",
+      "role": "breakthrough",
+      "mathematical_content": "(Σa)²=Σa²+2",
+      "prerequisites": [
+        "余切恒等式",
+        "锐角条件"
+      ],
+      "four_dimensions": {
+        "knowledge": "余切恒等式；锐角条件",
+        "operation": "(Σa)²=Σa²+2",
+        "discovery": "两组余切都满足q=1，可用共同常数2补足平方和",
+        "understanding": "正性保证开方"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.csemo2014p5.op2",
+      "solution_id": "ineq.v17.csemo2014p5.s1",
+      "name": "补坐标并扣除对角项",
+      "role": "support",
+      "mathematical_content": "交叉和≥2",
+      "prerequisites": [
+        "柯西",
+        "平均"
+      ],
+      "four_dimensions": {
+        "knowledge": "柯西；平均",
+        "operation": "交叉和≥2",
+        "discovery": null,
+        "understanding": "最大≥均值"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.csemo2014p5.op3",
+      "solution_id": "ineq.v17.csemo2014p5.s2",
+      "name": "从目标分式反推边与权",
+      "role": "breakthrough",
+      "mathematical_content": "边sin X等，权cot A等",
+      "prerequisites": [
+        "正弦定理",
+        "Oppenheim"
+      ],
+      "four_dimensions": {
+        "knowledge": "正弦定理；Oppenheim",
+        "operation": "边sin X等，权cot A等",
+        "discovery": "分母正弦乘积适配面积，权重是另一个三角形余切",
+        "understanding": "锐角保证权正"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.csemo2014p5.op4",
+      "solution_id": "ineq.v17.csemo2014p5.s2",
+      "name": "面积与余切恒等式消去",
+      "role": "support",
+      "mathematical_content": "4K=2 sin X sin Y sin Z",
+      "prerequisites": [
+        "面积",
+        "和角"
+      ],
+      "four_dimensions": {
+        "knowledge": "面积；和角",
+        "operation": "4K=2 sin X sin Y sin Z",
+        "discovery": null,
+        "understanding": "分母正"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "两组余切都满足q=1，可用共同常数2补足平方和",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.7 detailed"
+}

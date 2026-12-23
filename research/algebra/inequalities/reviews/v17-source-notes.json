@@ -1,0 +1,25 @@
+[
+  {
+    "case_id": "ineq.v17.me2019p1",
+    "status": "source_formula_typo_corrected",
+    "pdf_page": 482,
+    "note": "原始PDF清楚写cos(A+B+C)=0后推出A+B+C=π，这一推理不成立。正确恒等式是sin(A+B+C)=sin A sin B sin C(ab+bc+ca−1)=0，结合角域得π；原结论及两端最值不变。已实际渲染复核PDF。"
+  },
+  {
+    "case_id": "ineq.v17.turkey2013p6",
+    "status": "domain_variant_not_exact_link",
+    "bank": "aops",
+    "id": 14991,
+    "note": "原稿开区间−2<x,y,z<2，AoPS为闭区间−2≤x,y,z≤2。本档平方证书含√(4−z²)作分母，闭区间端点须另行核验；本轮仅证明原稿开区间，不作精确关联。"
+  },
+  {
+    "case_id": "ineq.v17.imosl1995a4",
+    "status": "source_provenance_note",
+    "note": "AoPS附注称题目80年代已有提出记录，未核对原刊；保留IMOSL 1995 A4来源，不声称这是最早出处。"
+  },
+  {
+    "case_id": "ineq.v17.mro547",
+    "status": "tool_derivation",
+    "note": "以切线长的三次多项式判别式独立导出Blundon双界及Gerretsen双界；工具证明独立存储，不另计历史题。"
+  }
+]

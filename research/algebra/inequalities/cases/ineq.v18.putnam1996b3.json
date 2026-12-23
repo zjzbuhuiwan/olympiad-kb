@@ -1,0 +1,106 @@
+{
+  "id": "ineq.v18.putnam1996b3",
+  "title": "Putnam 1996 B3",
+  "statement": "圆周排列1至n (n≥2)，求循环相邻乘积之和最大值。",
+  "equality": "M_n=(2n³+3n²−11n+18)/6；逐次把j插入j−2,j−1之间达到。",
+  "boundary": "n=2时循环和含两条有向相邻项，单独处理。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "11.1",
+    "11.8"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      508
+    ],
+    "source_label": "Putnam 1996 B3"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.putnam1996b3.s1",
+      "method": "删最大元与可迭代插入",
+      "sections": [
+        "11.1",
+        "11.8"
+      ],
+      "proof": "M2=4。n≥3时，删去n并连接其不同邻居x,y，增量nx+ny−xy=n²−(n−x)(n−y)≤n²−2。故Mn≤Mn−1+n²−2。由1,2开始，每次把j插入相邻j−2,j−1之间，增量恰为j²−2，且j−1,j仍相邻，归纳可行。求和得所列公式。全部最优排列必须逐次删最大元时其邻居为j−1,j−2。",
+      "mechanism": "删最大元与可迭代插入",
+      "strategy_group": "删最大元与可迭代插入",
+      "prerequisites": [
+        "因式分解",
+        "循环排列",
+        "归纳"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        508
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.putnam1996b3.op1",
+        "ineq.v18.putnam1996b3.op2"
+      ],
+      "method_links": [
+        {
+          "section": "11.1",
+          "relationship": "research association"
+        },
+        {
+          "section": "11.8",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "圆周排列1至n (n≥2)，求循环相邻乘积之和最大值",
+        "invariant": "增量=n²−(n−x)(n−y)",
+        "progress": "插入j于j−2,j−1之间",
+        "closure": "M_n=(2n³+3n²−11n+18)/6；逐次把j插入j−2,j−1之间达到。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.putnam1996b3.op1",
+      "solution_id": "ineq.v18.putnam1996b3.s1",
+      "name": "删除局部化",
+      "role": "breakthrough",
+      "mathematical_content": "增量=n²−(n−x)(n−y)",
+      "prerequisites": [
+        "因式分解",
+        "循环排列"
+      ],
+      "four_dimensions": {
+        "knowledge": "因式分解；循环排列",
+        "operation": "增量=n²−(n−x)(n−y)",
+        "discovery": "删最大元仅改变局部边",
+        "understanding": "互异整数保证乘积至少2"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.putnam1996b3.op2",
+      "solution_id": "ineq.v18.putnam1996b3.s1",
+      "name": "反向构造",
+      "role": "breakthrough",
+      "mathematical_content": "插入j于j−2,j−1之间",
+      "prerequisites": [
+        "归纳"
+      ],
+      "four_dimensions": {
+        "knowledge": "归纳",
+        "operation": "插入j于j−2,j−1之间",
+        "discovery": "寻找每一步可同时取等的接口",
+        "understanding": "新接口保留，归纳闭合"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "删最大元仅改变局部边",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

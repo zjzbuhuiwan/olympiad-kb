@@ -1,0 +1,102 @@
+{
+  "id": "ineq.v18.egmo2016p1",
+  "title": "EGMO 2016 P1",
+  "statement": "正奇数n及非负x1,…,xn，循环下标。证明min_i(xi²+x_{i+1}²)≤max_i 2xi x_{i+1}。",
+  "equality": "全相等取等；未分类全部等号。",
+  "boundary": "偶数交替0,1给反例；非负性用于乘积比较。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "11.8"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      546
+    ],
+    "source_label": "EGMO 2016 P1"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.egmo2016p1.s1",
+      "method": "奇圈交替破缺",
+      "sections": [
+        "11.8"
+      ],
+      "proof": "n=1显然。n≥3时循环相邻差不可能全部非零且严格正负交替，因此存在三个连续单调数a,b,c（若有零差，取含该差的三项亦单调）。若a≤b≤c，则a²+b²≤2b²≤2bc；若a≥b≥c，则b²+c²≤2b²≤2ab。相邻最小平方和≤相应平方和≤相应二倍乘积≤最大二倍乘积。",
+      "mechanism": "奇圈交替破缺",
+      "strategy_group": "奇圈交替破缺",
+      "prerequisites": [
+        "奇偶性",
+        "循环",
+        "平方单调",
+        "非负性"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        546
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.egmo2016p1.op1",
+        "ineq.v18.egmo2016p1.op2"
+      ],
+      "method_links": [
+        {
+          "section": "11.8",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "正奇数n及非负x1,…,xn，循环下标",
+        "invariant": "奇数个差无法严格正负交替",
+        "progress": "a≤b≤c⇒a²+b²≤2bc",
+        "closure": "全相等取等；未分类全部等号。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.egmo2016p1.op1",
+      "solution_id": "ineq.v18.egmo2016p1.s1",
+      "name": "识别奇圈障碍",
+      "role": "breakthrough",
+      "mathematical_content": "奇数个差无法严格正负交替",
+      "prerequisites": [
+        "奇偶性",
+        "循环"
+      ],
+      "four_dimensions": {
+        "knowledge": "奇偶性；循环",
+        "operation": "奇数个差无法严格正负交替",
+        "discovery": "寻找局部单调三元组而非全局排序",
+        "understanding": "零差必须纳入"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.egmo2016p1.op2",
+      "solution_id": "ineq.v18.egmo2016p1.s1",
+      "name": "局部证书",
+      "role": "support",
+      "mathematical_content": "a≤b≤c⇒a²+b²≤2bc",
+      "prerequisites": [
+        "平方单调",
+        "非负性"
+      ],
+      "four_dimensions": {
+        "knowledge": "平方单调；非负性",
+        "operation": "a≤b≤c⇒a²+b²≤2bc",
+        "discovery": null,
+        "understanding": "局部两条边足以控制全局极值"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "寻找局部单调三元组而非全局排序",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

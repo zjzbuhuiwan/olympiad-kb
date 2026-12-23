@@ -1,0 +1,100 @@
+{
+  "id": "ineq.v18.iran2002p6",
+  "title": "Iran TST 2002 P6",
+  "statement": "正数xi总和S、平方和n。λ∈[0,1]，证明大于λS/n的项至少有⌊S²(1−λ)²/n⌋个。",
+  "equality": "更强的实数界|A|≥S²(1−λ)²/n；λ=1时空界。",
+  "boundary": "严格阈值与非严格阈值不能混淆；实际整数下界可取上整。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "12.3"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      589
+    ],
+    "source_label": "Iran TST 2002 P6"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.iran2002p6.s1",
+      "method": "阈值断点与二阶矩",
+      "sections": [
+        "12.3"
+      ],
+      "proof": "设A={i:xi>λS/n}，r=|A|。由柯西及补集阈值，S≤√(rΣ_A xi²)+(n−r)λS/n≤√(rn)+λS。因此r≥S²(1−λ)²/n（两侧非负后平方）。因r为整数，甚至r≥⌈S²(1−λ)²/n⌉，当然推出原题。",
+      "mechanism": "阈值断点与二阶矩",
+      "strategy_group": "阈值断点与二阶矩",
+      "prerequisites": [
+        "阈值",
+        "计数",
+        "柯西"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        589
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.iran2002p6.op1",
+        "ineq.v18.iran2002p6.op2"
+      ],
+      "method_links": [
+        {
+          "section": "12.3",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "正数xi总和S、平方和n",
+        "invariant": "S=Σ_A xi+Σ_notA xi",
+        "progress": "(1−λ)S≤√(rn)",
+        "closure": "更强的实数界|A|≥S²(1−λ)²/n；λ=1时空界。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.iran2002p6.op1",
+      "solution_id": "ineq.v18.iran2002p6.s1",
+      "name": "分段计数",
+      "role": "breakthrough",
+      "mathematical_content": "S=Σ_A xi+Σ_notA xi",
+      "prerequisites": [
+        "阈值",
+        "计数"
+      ],
+      "four_dimensions": {
+        "knowledge": "阈值；计数",
+        "operation": "S=Σ_A xi+Σ_notA xi",
+        "discovery": "希望控制数量，先拆出大项集合",
+        "understanding": "补集上界已由阈值固定"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.iran2002p6.op2",
+      "solution_id": "ineq.v18.iran2002p6.s1",
+      "name": "二阶矩下界",
+      "role": "support",
+      "mathematical_content": "(1−λ)S≤√(rn)",
+      "prerequisites": [
+        "柯西"
+      ],
+      "four_dimensions": {
+        "knowledge": "柯西",
+        "operation": "(1−λ)S≤√(rn)",
+        "discovery": null,
+        "understanding": "整数性可上整而非仅下整"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "希望控制数量，先拆出大项集合",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

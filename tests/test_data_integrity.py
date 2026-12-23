@@ -1,4 +1,4 @@
-"""Data-contract and integrity tests for Olympiad-KB v2.0.0 (standard library only)."""
+"""Data-contract and integrity tests for Olympiad-KB v2.1.0 (standard library only)."""
 import sys
 import unittest
 from pathlib import Path
@@ -11,14 +11,11 @@ from olympiad_kb import paths, store, validate, version  # noqa: E402
 
 class DataIntegrityTests(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(version.__version__, "2.0.0")
-        self.assertEqual(store.load_manifest()["version"], "2.0.0")
-
-    def test_baseline_counts(self):
-        self.assertEqual(validate.collect_counts(), validate.EXPECTED_COUNTS)
+        self.assertEqual(version.__version__, "2.1.0")
+        self.assertEqual(store.load_manifest()["version"], "2.1.0")
 
     def test_validate_ok(self):
-        result = validate.run()
+        result = validate.run("release")
         self.assertTrue(result["ok"], "\n".join(result["errors"][:20]))
 
     def test_manifest_counts_and_fingerprints(self):
@@ -45,12 +42,14 @@ class DataIntegrityTests(unittest.TestCase):
         self.assertEqual(len(labels), 741)
         self.assertEqual(sum(len(s["flagged_problem_refs"]) for s in sec), 42)
         self.assertTrue(any("summary_v06" in s for s in sec))
-        self.assertEqual(sum(bool(s["research_case_ids"]) for s in sec), 72)
-        self.assertEqual(sum(bool(s.get("supplement_ids")) for s in sec), 3)
+        self.assertEqual(sum(bool(s["research_case_ids"]) for s in sec), 115)
+        self.assertEqual(sum(bool(s.get("supplement_ids")) for s in sec), 13)
+        self.assertTrue(all(s["status"] == "representative_case_researched" for s in sec))
+        self.assertEqual(sum(bool(s.get("tool_ids")) for s in sec), 11)
 
     def test_one_case_per_file(self):
         ids = store.load_case_ids()
-        self.assertEqual(len(ids), 152)
+        self.assertEqual(len(ids), 246)
         on_disk = sorted(p.stem for p in paths.CASES_DIR.glob("*.json") if p.name != "index.json")
         self.assertEqual(sorted(ids), on_disk)
         cases = store.load_cases()
@@ -59,17 +58,38 @@ class DataIntegrityTests(unittest.TestCase):
 
     def test_research_counts(self):
         cases = store.load_cases()
-        self.assertEqual(sum(len(c["solutions"]) for c in cases), 170)
-        self.assertEqual(sum(len(c["operations"]) for c in cases), 465)
-        self.assertEqual(sum(1 for c in cases for o in c["operations"] if "mathematical_content" in o), 387)
-        self.assertEqual(len(store.load_profiles()), 52)
-        self.assertEqual(len(store.load_supplements()), 3)
+        self.assertEqual(sum(len(c["solutions"]) for c in cases), 271)
+        self.assertEqual(sum(len(c["operations"]) for c in cases), 702)
+        self.assertEqual(sum(1 for c in cases for o in c["operations"] if "mathematical_content" in o), 624)
+        self.assertEqual(len(store.load_profiles()), 87)
+        self.assertEqual(len(store.load_supplements()), 15)
+        self.assertEqual(len(store.read_json(paths.INEQUALITIES / "tools.json")), 9)
 
     def test_pedagogy_layer_present(self):
         self.assertEqual(len(store.load_knowledge_nodes()), 35)
         self.assertEqual(len(store.load_teaching_problems()), 39)
         self.assertEqual(len(store.load_solutions()), 48)
         self.assertEqual(len(store.load_operations()), 82)
+
+    def test_identity_index(self):
+        from olympiad_kb import identity
+        data = store.read_json(paths.IDENTITY_INDEX)
+        self.assertEqual(data["counts"]["identities"], len(data["identities"]))
+        self.assertEqual(data["counts"]["identities"], 283)
+        self.assertEqual(data["counts"]["cross_module_linked"], 2)
+        hits, n = identity.find("加试:1025")
+        self.assertEqual(n, 1)
+        self.assertEqual(hits[0]["id"], "IMO2012P2")
+        self.assertIn("ineq.v1.imo2012p2", hits[0]["research_case_ids"])
+        self.assertIn("IMO2012P2", hits[0]["teaching_problem_ids"])
+
+    def test_coverage(self):
+        from olympiad_kb import coverage
+        data = coverage.load()
+        self.assertEqual(data["totals"]["sections"], 115)
+        self.assertEqual(data["totals"]["sections_with_research_case"], 115)
+        self.assertEqual(data["totals"]["independent_math_review_records"], 0)
+        self.assertEqual(data["totals"]["student_evidence_records"], 0)
 
     def test_main_tree_is_clean(self):
         names = [p.name for p in ROOT.iterdir()]

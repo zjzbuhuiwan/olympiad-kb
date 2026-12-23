@@ -1,0 +1,213 @@
+{
+  "id": "ineq.v18.polish2017p6",
+  "title": "Polish 3rd Round 2017 P6",
+  "statement": "非负a0,…,an,b0,…,bn,c0,…,c2n满足ai bj≤c_{i+j}²。证明(Σa)(Σb)≤(Σc)²。",
+  "equality": "两组各仅一个非零项及对应c可取等；未分类全部等号。",
+  "boundary": "分层法需分别归一化两组极大值且层集非空。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "11.7",
+    "11.11"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      541,
+      565,
+      566
+    ],
+    "source_label": "Polish 3rd Round 2017 P6"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.polish2017p6.s1",
+      "method": "最大项平移",
+      "sections": [
+        "11.7",
+        "11.11"
+      ],
+      "proof": "若任一组全零显然。设A=max ai>0,B=max bj>0，于p,q处取到。Σc≥Σ_i c_{i+q}≥√B Σ√ai；同理Σc≥√A Σ√bj。相乘得(Σc)²≥(Σ√(Aai))(Σ√(Bbj))≥(Σa)(Σb)，因为ai≤A,bj≤B。",
+      "mechanism": "最大项平移",
+      "strategy_group": "最大项平移",
+      "prerequisites": [
+        "平移",
+        "平方根",
+        "非负性",
+        "乘法"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        541,
+        565,
+        566
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.polish2017p6.op1",
+        "ineq.v18.polish2017p6.op2"
+      ],
+      "method_links": [
+        {
+          "section": "11.7",
+          "relationship": "research association"
+        },
+        {
+          "section": "11.11",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "非负a0,…,an,b0,…,bn,c0,…,c2n满足ai bj≤c_{i+j}²",
+        "invariant": "Σc≥√BΣ√ai及≥√AΣ√bj",
+        "progress": "√(Aai)≥ai",
+        "closure": "两组各仅一个非零项及对应c可取等；未分类全部等号。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    },
+    {
+      "id": "ineq.v18.polish2017p6.s2",
+      "method": "阈值和集与积分分层",
+      "sections": [
+        "11.7",
+        "11.11"
+      ],
+      "proof": "若任一数组全0显然。分别除以A=max a、B=max b，并将c除以√(AB)，可设max a=max b=1。对0<t<1，令X={i:ai>t},Y={j:bj>t},Z={k:ck>t}。X,Y非空且X+Y⊆Z。若X、Y分别排序为x1<…<xu,y1<…<yv，严格递增链x1+y1<…<xu+y1<xu+y2<…<xu+yv说明|Z|≥u+v−1≥(u+v)/2。对t∈(0,1)积分，得Σc≥∫|Z|≥(Σa+Σb)/2≥√(ΣaΣb)。恢复尺度即结论。有限分层求和也等价于此积分。",
+      "mechanism": "阈值和集与积分分层",
+      "strategy_group": "阈值和集与积分分层",
+      "prerequisites": [
+        "齐次换元",
+        "阈值",
+        "整数和集",
+        "排序",
+        "示性函数",
+        "AM-GM"
+      ],
+      "teaching_comparison": "与主解法数学机制不同；不预设教学优劣。",
+      "source_pdf_pages": [
+        565,
+        566
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.polish2017p6.op3",
+        "ineq.v18.polish2017p6.op4",
+        "ineq.v18.polish2017p6.op5"
+      ],
+      "method_links": [
+        {
+          "section": "11.7",
+          "relationship": "research association"
+        },
+        {
+          "section": "11.11",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "非负有限数组，零数组先处理",
+        "invariant": "按A,B,√AB缩放保留约束",
+        "progress": "层集和集容量控制每层",
+        "closure": "积分后恢复齐次尺度",
+        "termination": "有限阈值分层或积分"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.polish2017p6.op1",
+      "solution_id": "ineq.v18.polish2017p6.s1",
+      "name": "固定两组极大项",
+      "role": "breakthrough",
+      "mathematical_content": "Σc≥√BΣ√ai及≥√AΣ√bj",
+      "prerequisites": [
+        "平移",
+        "平方根"
+      ],
+      "four_dimensions": {
+        "knowledge": "平移；平方根",
+        "operation": "Σc≥√BΣ√ai及≥√AΣ√bj",
+        "discovery": "用固定最大项把二元条件降到一元",
+        "understanding": "两个和可能共享项但各自≤总和"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.polish2017p6.op2",
+      "solution_id": "ineq.v18.polish2017p6.s1",
+      "name": "恢复目标",
+      "role": "support",
+      "mathematical_content": "√(Aai)≥ai",
+      "prerequisites": [
+        "非负性",
+        "乘法"
+      ],
+      "four_dimensions": {
+        "knowledge": "非负性；乘法",
+        "operation": "√(Aai)≥ai",
+        "discovery": null,
+        "understanding": "不需独立性假设"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.polish2017p6.op3",
+      "solution_id": "ineq.v18.polish2017p6.s2",
+      "name": "归一化保证非空",
+      "role": "breakthrough",
+      "mathematical_content": "max a=max b=1",
+      "prerequisites": [
+        "齐次换元",
+        "阈值"
+      ],
+      "four_dimensions": {
+        "knowledge": "齐次换元；阈值",
+        "operation": "max a=max b=1",
+        "discovery": "需要两个阈值集合同时非空",
+        "understanding": "c按几何平均尺度缩放"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.polish2017p6.op4",
+      "solution_id": "ineq.v18.polish2017p6.s2",
+      "name": "和集容量",
+      "role": "breakthrough",
+      "mathematical_content": "X+Y⊆Z且|X+Y|≥|X|+|Y|−1",
+      "prerequisites": [
+        "整数和集",
+        "排序"
+      ],
+      "four_dimensions": {
+        "knowledge": "整数和集；排序",
+        "operation": "X+Y⊆Z且|X+Y|≥|X|+|Y|−1",
+        "discovery": "乘积条件对应层集的和集包含",
+        "understanding": "递增链保证不同元素"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.polish2017p6.op5",
+      "solution_id": "ineq.v18.polish2017p6.s2",
+      "name": "积分恢复总和",
+      "role": "breakthrough",
+      "mathematical_content": "Σa=∫|X_t|dt；Σc≥∫|Z_t|dt",
+      "prerequisites": [
+        "示性函数",
+        "AM-GM"
+      ],
+      "four_dimensions": {
+        "knowledge": "示性函数；AM-GM",
+        "operation": "Σa=∫|X_t|dt；Σc≥∫|Z_t|dt",
+        "discovery": "分层数量积分为质量",
+        "understanding": "c可能>1，故只用下界"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "用固定最大项把二元条件降到一元",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

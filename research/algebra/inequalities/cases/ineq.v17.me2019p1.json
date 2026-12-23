@@ -1,0 +1,123 @@
+{
+  "id": "ineq.v17.me2019p1",
+  "title": "Middle European 2019 Team P1",
+  "statement": "非负数a,b,c满足ab+bc+ca=1。求(Σ1/(1+a²))(Σa²/(1+a²))最大与最小值。",
+  "equality": "最大2，当且仅当一个变量0、另两者积1；最小27/16，仅全1/√3。",
+  "boundary": "原PDF的cos(A+B+C)=0是实质公式笔误，不是OCR误读。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "10.3"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      482
+    ],
+    "source_label": "Middle European 2019 Team P1"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v17.me2019p1.s1",
+      "method": "从余切两两积识别角和",
+      "sections": [
+        "10.3"
+      ],
+      "proof": "取A=arccot a,B,C同理，均∈(0,π/2]。由正弦加法公式sin(A+B+C)=sin A sin B sin C(ab+bc+ca−1)=0。角和∈(0,3π/2]，故为π（原稿写cos=0系误，已校对版面）。记p=cos A cos B cos C≥0；三角恒等式Σcos²A=1−2p，Σsin²A=2+2p。由余弦凹性及AM-GM，p≤(Σcos A/3)³≤1/8。目标=(2+2p)(1−2p)=2−2p−4p²，严格递减。p=0由(0,1,1)实现；p=1/8由全1/√3实现。",
+      "mechanism": "余切换元与角和核验",
+      "strategy_group": "余切换元与角和核验",
+      "prerequisites": [
+        "三角加法",
+        "余切",
+        "三角恒等式",
+        "Jensen",
+        "AM-GM",
+        "二次函数"
+      ],
+      "teaching_comparison": "数学研究记录；根据实际任务选择先修与解释路径，不预设评分。",
+      "source_pdf_pages": [
+        482
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v17.me2019p1.op1",
+        "ineq.v17.me2019p1.op2",
+        "ineq.v17.me2019p1.op3"
+      ],
+      "method_links": [
+        {
+          "section": "10.3",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "a,b,c≥0，q=1",
+        "invariant": "角和π",
+        "progress": "目标单参数化",
+        "closure": "边界直角合法",
+        "termination": "一次换元"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v17.me2019p1.op1",
+      "solution_id": "ineq.v17.me2019p1.s1",
+      "name": "从余切两两积识别角和",
+      "role": "breakthrough",
+      "mathematical_content": "sin(A+B+C)=0",
+      "prerequisites": [
+        "三角加法",
+        "余切"
+      ],
+      "four_dimensions": {
+        "knowledge": "三角加法；余切",
+        "operation": "sin(A+B+C)=0",
+        "discovery": "条件ab+bc+ca=1对应正弦和角展开，而非余弦",
+        "understanding": "用角域排除其他零点"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.me2019p1.op2",
+      "solution_id": "ineq.v17.me2019p1.s1",
+      "name": "压缩为余弦积",
+      "role": "support",
+      "mathematical_content": "p∈[0,1/8]",
+      "prerequisites": [
+        "三角恒等式",
+        "Jensen",
+        "AM-GM"
+      ],
+      "four_dimensions": {
+        "knowledge": "三角恒等式；Jensen；AM-GM",
+        "operation": "p∈[0,1/8]",
+        "discovery": null,
+        "understanding": "允许直角"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.me2019p1.op3",
+      "solution_id": "ineq.v17.me2019p1.s1",
+      "name": "单调性与端点原域",
+      "role": "support",
+      "mathematical_content": "2−2p−4p²递减",
+      "prerequisites": [
+        "二次函数"
+      ],
+      "four_dimensions": {
+        "knowledge": "二次函数",
+        "operation": "2−2p−4p²递减",
+        "discovery": null,
+        "understanding": "最大等号p=0不要求另两数都1"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "条件ab+bc+ca=1对应正弦和角展开，而非余弦",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.7 detailed"
+}

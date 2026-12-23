@@ -1,0 +1,212 @@
+{
+  "id": "ineq.v18.csemo2014p4",
+  "title": "CSEMO 2014 Grade 11 P4",
+  "statement": "非负x1,…,xn满足xixj≤4^{−|i−j|}（含i=j）。证明Σxi<5/3。",
+  "equality": "严格；跨长度锐常数为5/3，见对称截断构造。",
+  "boundary": "有限求和严格小于无限几何级数；不能把上确界称为最大值。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "11.4",
+    "11.7"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      525,
+      526,
+      542
+    ],
+    "source_label": "CSEMO 2014 Grade 11 P4"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v18.csemo2014p4.s1",
+      "method": "平衡切口与跨段乘积",
+      "sections": [
+        "11.4",
+        "11.7"
+      ],
+      "proof": "由i=j得xi≤1。取前缀S_l及后缀T_l，差由−S到S，每步增2x_l≤2；可选切口|S_l−T_l|≤1。跨段乘积S_lT_l≤Σ_{i≤l<j}4^{−(j−i)}< (Σ_{r≥0}4^{−r})(Σ_{s≥1}4^{−s})=4/9，空段亦成立。故S²=(S_l−T_l)²+4S_lT_l<25/9。锐性：在长度2m+1中取中心索引0及xi=4^{−|i|}（−m≤i≤m），由|i|+|j|≥|i−j|满足约束，总和趋于1+2/3。",
+      "mechanism": "平衡切口与跨段乘积",
+      "strategy_group": "平衡切口与跨段乘积",
+      "prerequisites": [
+        "部分和",
+        "离散介值",
+        "几何级数",
+        "双重求和"
+      ],
+      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "source_pdf_pages": [
+        525,
+        526,
+        542
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.csemo2014p4.op1",
+        "ineq.v18.csemo2014p4.op2"
+      ],
+      "method_links": [
+        {
+          "section": "11.4",
+          "relationship": "research association"
+        },
+        {
+          "section": "11.7",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "非负x1,…,xn满足xixj≤4^{−|i−j|}（含i=j）",
+        "invariant": "|S_l−T_l|≤1",
+        "progress": "S_lT_l<4/9",
+        "closure": "严格；跨长度锐常数为5/3，见对称截断构造。",
+        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+      }
+    },
+    {
+      "id": "ineq.v18.csemo2014p4.s2",
+      "method": "最大元分类与端点递删",
+      "sections": [
+        "11.4",
+        "11.7"
+      ],
+      "proof": "设M=max xi≤1。若M≤2/3，则对长度k+1的任何连续段归纳证明其和≤2/3+Σ_{j=1}^k2^{−j}：k=0显然，长度k+2的两端乘积≤4^{−(k+1)}，至少一端≤2^{−(k+1)}，删该端并用归纳假设即可，故全和<5/3。若M>2/3，取xt=M，其他xi≤4^{−|i−t|}/M，故Σxi<M+2/(3M)≤5/3，因为差M+2/(3M)−5/3=(M−1)(3M−2)/(3M)≤0。",
+      "mechanism": "最大元分类与端点递删",
+      "strategy_group": "最大元分类与端点递删",
+      "prerequisites": [
+        "最大值",
+        "分段",
+        "归纳",
+        "乘积",
+        "几何级数",
+        "因式分解"
+      ],
+      "teaching_comparison": "与主解法数学机制不同；不预设教学优劣。",
+      "source_pdf_pages": [
+        542
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v18.csemo2014p4.op3",
+        "ineq.v18.csemo2014p4.op4",
+        "ineq.v18.csemo2014p4.op5"
+      ],
+      "method_links": [
+        {
+          "section": "11.4",
+          "relationship": "research association"
+        },
+        {
+          "section": "11.7",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "非负数组，含对角约束",
+        "invariant": "删端后仍为连续子段且满足约束",
+        "progress": "长度减1或直接最大元控制",
+        "closure": "M的两类覆盖[0,1]；有限级数严格",
+        "termination": "归纳长度递减"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v18.csemo2014p4.op1",
+      "solution_id": "ineq.v18.csemo2014p4.s1",
+      "name": "平衡切口",
+      "role": "breakthrough",
+      "mathematical_content": "|S_l−T_l|≤1",
+      "prerequisites": [
+        "部分和",
+        "离散介值"
+      ],
+      "four_dimensions": {
+        "knowledge": "部分和；离散介值",
+        "operation": "|S_l−T_l|≤1",
+        "discovery": "总和可用差与乘积表示",
+        "understanding": "切口必须在原序列上"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.csemo2014p4.op2",
+      "solution_id": "ineq.v18.csemo2014p4.s1",
+      "name": "跨段界",
+      "role": "breakthrough",
+      "mathematical_content": "S_lT_l<4/9",
+      "prerequisites": [
+        "几何级数",
+        "双重求和"
+      ],
+      "four_dimensions": {
+        "knowledge": "几何级数；双重求和",
+        "operation": "S_lT_l<4/9",
+        "discovery": "距离j−i分解为切口两侧距离",
+        "understanding": "有限严格界及无限逼近分离"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.csemo2014p4.op3",
+      "solution_id": "ineq.v18.csemo2014p4.s2",
+      "name": "最大元阈值分类",
+      "role": "breakthrough",
+      "mathematical_content": "M≤2/3或M>2/3",
+      "prerequisites": [
+        "最大值",
+        "分段"
+      ],
+      "four_dimensions": {
+        "knowledge": "最大值；分段",
+        "operation": "M≤2/3或M>2/3",
+        "discovery": "强单项界与最大点传播适合不同范围",
+        "understanding": "边界2/3被覆盖"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.csemo2014p4.op4",
+      "solution_id": "ineq.v18.csemo2014p4.s2",
+      "name": "删端归纳",
+      "role": "breakthrough",
+      "mathematical_content": "至少一个端点≤2^{−(k+1)}",
+      "prerequisites": [
+        "归纳",
+        "乘积"
+      ],
+      "four_dimensions": {
+        "knowledge": "归纳；乘积",
+        "operation": "至少一个端点≤2^{−(k+1)}",
+        "discovery": "最大距离在连续段两端",
+        "understanding": "删端保持连续性"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.csemo2014p4.op5",
+      "solution_id": "ineq.v18.csemo2014p4.s2",
+      "name": "中心几何级数",
+      "role": "breakthrough",
+      "mathematical_content": "Σxi<M+2/(3M)≤5/3",
+      "prerequisites": [
+        "几何级数",
+        "因式分解"
+      ],
+      "four_dimensions": {
+        "knowledge": "几何级数；因式分解",
+        "operation": "Σxi<M+2/(3M)≤5/3",
+        "discovery": "固定最大元控制全局",
+        "understanding": "有限和保证严格"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "总和可用差与乘积表示",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.8 detailed"
+}

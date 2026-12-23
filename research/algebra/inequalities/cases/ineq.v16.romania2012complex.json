@@ -1,0 +1,122 @@
+{
+  "id": "ineq.v16.romania2012complex",
+  "title": "Romania National 2012 Grade 10 P2",
+  "statement": "复数a,b,c单位模且和0。对|z|≤1证明3≤|z−a|+|z−b|+|z−c|≤4。",
+  "equality": "下界z=0达到；上界z=e^{iπ/3}及其旋转达到。本档不穷尽全体等号。",
+  "boundary": "可用初等几何解释旋转平均；并非所有函数的最大值都在边界。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "9.9"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      451
+    ],
+    "source_label": "Romania National 2012 Grade 10 P2"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v16.romania2012complex.s1",
+      "method": "识别等边构型",
+      "sections": [
+        "9.9"
+      ],
+      "proof": "三单位向量和0，任意两者内积−1/2；旋转后为1,ω,ω²。F为凸函数且三次旋转不变，所以F(z)≥F((z+ωz+ω²z)/3)=F(0)=3。圆盘中每点是两个圆周点的凸组合，最大值可在圆周研究。由旋转对称取z=e^{it},0≤t≤2π/3，弦长和=2sin(t/2)+2√3cos(t/2)≤4。",
+      "mechanism": "旋转平均与圆盘边界",
+      "strategy_group": "旋转平均与圆盘边界",
+      "prerequisites": [
+        "单位复数",
+        "内积",
+        "凸性",
+        "单位根",
+        "三角函数"
+      ],
+      "teaching_comparison": "按实际任务选择先修与解释方式，不预设学生能力或评分。",
+      "source_pdf_pages": [
+        451
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v16.romania2012complex.op1",
+        "ineq.v16.romania2012complex.op2",
+        "ineq.v16.romania2012complex.op3"
+      ],
+      "method_links": [
+        {
+          "section": "9.9",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "|z|≤1，a,b,c单位和0",
+        "invariant": "旋转对称",
+        "progress": "凸性下界与边界上界",
+        "closure": "圆盘为圆周凸组合",
+        "termination": "一次平均与边界分析"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v16.romania2012complex.op1",
+      "solution_id": "ineq.v16.romania2012complex.s1",
+      "name": "识别等边构型",
+      "role": "breakthrough",
+      "mathematical_content": "旋转为1,ω,ω²",
+      "prerequisites": [
+        "单位复数",
+        "内积"
+      ],
+      "four_dimensions": {
+        "knowledge": "单位复数；内积",
+        "operation": "旋转为1,ω,ω²",
+        "discovery": "和零且等长迫使夹角120°",
+        "understanding": "不是任意三点"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.romania2012complex.op2",
+      "solution_id": "ineq.v16.romania2012complex.s1",
+      "name": "旋转均化给下界",
+      "role": "breakthrough",
+      "mathematical_content": "F(z)≥F(0)",
+      "prerequisites": [
+        "凸性",
+        "单位根"
+      ],
+      "four_dimensions": {
+        "knowledge": "凸性；单位根",
+        "operation": "F(z)≥F(0)",
+        "discovery": "三次旋转平均为0",
+        "understanding": "凸性来自三角不等式"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.romania2012complex.op3",
+      "solution_id": "ineq.v16.romania2012complex.s1",
+      "name": "边界降维和弦长",
+      "role": "support",
+      "mathematical_content": "圆周扇区上2sin+2√3cos≤4",
+      "prerequisites": [
+        "凸性",
+        "三角函数"
+      ],
+      "four_dimensions": {
+        "knowledge": "凸性；三角函数",
+        "operation": "圆周扇区上2sin+2√3cos≤4",
+        "discovery": null,
+        "understanding": "非全域以圆周代替需证明"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "和零且等长迫使夹角120°",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.6 detailed"
+}

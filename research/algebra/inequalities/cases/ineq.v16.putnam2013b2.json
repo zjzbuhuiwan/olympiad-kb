@@ -1,0 +1,174 @@
+{
+  "id": "ineq.v16.putnam2013b2",
+  "title": "Putnam 2013 B2",
+  "statement": "非负函数f(x)=1+Σ_{j=1}^N aⱼcos(2πjx)，且3|j时aⱼ=0。求f(0)最大值并判断能否取得。",
+  "equality": "最大3，可达；任一可行函数取等当且仅当f(1/3)=f(2/3)=0。",
+  "boundary": "此证明不依赖Fejér–Riesz存在性，来源章节标签不能强迫证明调用该定理。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "9.12"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      471
+    ],
+    "source_label": "Putnam 2013 B2"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v16.putnam2013b2.s1",
+      "method": "按频率缺口选择平移",
+      "sections": [
+        "9.12"
+      ],
+      "proof": "利用三次单位根正交，f(x)+f(x+1/3)+f(x+2/3)=3（非零频率均非3倍数）。由非负性f(0)≤3。取f(x)=|1+e^{2πix}+e^{4πix}|²/3=1+(4/3)cos(2πx)+(2/3)cos(4πx)，满足条件且f(0)=3。",
+      "mechanism": "频率消去与平移采样",
+      "strategy_group": "频率消去与平移采样",
+      "prerequisites": [
+        "三次单位根",
+        "余弦",
+        "复数模平方"
+      ],
+      "teaching_comparison": "按实际任务选择先修与解释方式，不预设学生能力或评分。",
+      "source_pdf_pages": [
+        471
+      ],
+      "origin": "independent re-derivation in v1.6",
+      "operation_ids": [
+        "ineq.v16.putnam2013b2.op1",
+        "ineq.v16.putnam2013b2.op2"
+      ],
+      "method_links": [
+        {
+          "section": "9.12",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "f为有限三角多项式，全域非负",
+        "invariant": "常数1；禁3倍频",
+        "progress": "三平移总和3",
+        "closure": "显式构造合法",
+        "termination": "一次采样"
+      }
+    },
+    {
+      "id": "ineq.v16.putnam2013b2.s2",
+      "method": "谱因子按模3分组",
+      "sections": [
+        "9.12"
+      ],
+      "proof": "由Fejér–Riesz写f=|Q(z)|²。按指数模3拆Q=Q₀+Q₁+Q₂，取ω为三次单位根。Σ_{k=0}²|Q(ω^kz)|²=3Σ|Q_r(z)|²；又禁3倍频使左侧恒3。故Σ|Q_r(1)|²=1，柯西得|ΣQ_r(1)|²≤3。取Q=(1+z+z²)/√3实现。",
+      "mechanism": "谱因子与余数类正交",
+      "strategy_group": "频率消去与平移采样",
+      "prerequisites": [
+        "Fejér–Riesz",
+        "单位根",
+        "正交",
+        "柯西"
+      ],
+      "teaching_comparison": "来源谱法与直接平移求和共享正交约束；保留独立推导但不称完全无关机制。",
+      "source_pdf_pages": [
+        471
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v16.putnam2013b2.op3",
+        "ineq.v16.putnam2013b2.op4"
+      ],
+      "method_links": [
+        {
+          "section": "9.12",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "全域非负，禁3倍频",
+        "invariant": "平移和3",
+        "progress": "三类能量控制",
+        "closure": "定理保证Q存在",
+        "termination": "一次分组"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v16.putnam2013b2.op1",
+      "solution_id": "ineq.v16.putnam2013b2.s1",
+      "name": "按频率缺口选择平移",
+      "role": "breakthrough",
+      "mathematical_content": "Σ三平移f=3",
+      "prerequisites": [
+        "三次单位根",
+        "余弦"
+      ],
+      "four_dimensions": {
+        "knowledge": "三次单位根；余弦",
+        "operation": "Σ三平移f=3",
+        "discovery": "题设禁止3倍频，三个平移的和恰消去其余所有项",
+        "understanding": "非负性用于截取"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.putnam2013b2.op2",
+      "solution_id": "ineq.v16.putnam2013b2.s1",
+      "name": "构造非负最优函数",
+      "role": "support",
+      "mathematical_content": "|1+z+z²|²/3",
+      "prerequisites": [
+        "复数模平方"
+      ],
+      "four_dimensions": {
+        "knowledge": "复数模平方",
+        "operation": "|1+z+z²|²/3",
+        "discovery": null,
+        "understanding": "仅出现1,2次频率；全域非负"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.putnam2013b2.op3",
+      "solution_id": "ineq.v16.putnam2013b2.s2",
+      "name": "谱分解后分余数类",
+      "role": "breakthrough",
+      "mathematical_content": "Q=ΣQ_r",
+      "prerequisites": [
+        "Fejér–Riesz",
+        "单位根"
+      ],
+      "four_dimensions": {
+        "knowledge": "Fejér–Riesz；单位根",
+        "operation": "Q=ΣQ_r",
+        "discovery": "频率缺失在谱因子的三个余数类上表现为正交能量",
+        "understanding": "谱因子存在性需定理"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.putnam2013b2.op4",
+      "solution_id": "ineq.v16.putnam2013b2.s2",
+      "name": "正交及柯西",
+      "role": "support",
+      "mathematical_content": "Σ|Q_r|²=1⇒f(0)≤3",
+      "prerequisites": [
+        "正交",
+        "柯西"
+      ],
+      "four_dimensions": {
+        "knowledge": "正交；柯西",
+        "operation": "Σ|Q_r|²=1⇒f(0)≤3",
+        "discovery": null,
+        "understanding": "构造显式Q"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "题设禁止3倍频，三个平移的和恰消去其余所有项",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.6 detailed"
+}
