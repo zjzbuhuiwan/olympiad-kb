@@ -1,0 +1,1520 @@
+[
+  {
+    "id": "ineq.v1.pol2001",
+    "title": "Polish 3rd Round 2001 P1",
+    "sections": [
+      "1.1"
+    ],
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        6
+      ],
+      "source_label": "Polish 3rd Round 2001 P1",
+      "printed_pages": [
+        1
+      ]
+    },
+    "statement": "n≥2，x_i≥0。证明 Σ i x_i ≤ n(n−1)/2 + Σ x_i^i（i=1,…,n）。",
+    "equality": "x₂=…=x_n=1，x₁任意非负。",
+    "operations": [
+      {
+        "id": "ineq.v1.pol2001.op1",
+        "name": "AM–GM 补常数"
+      },
+      {
+        "id": "ineq.v1.pol2001.op2",
+        "name": "逐项求和"
+      }
+    ],
+    "discovery": "目标中的 i 与幂指数 i 对齐，常数由项数倒推。",
+    "boundary": "非负即可；不要对 i=1 强加等号限制。",
+    "application_level": "basic",
+    "mathematical_review": "AI re-derived; not independently reviewed",
+    "teaching_review": "hypothesis_only",
+    "solutions": [
+      {
+        "id": "ineq.v1.pol2001.s1",
+        "method": "AM–GM 补常数",
+        "proof": "对 i≥2，将 x_i^i 与 i−1 个 1 作 AM–GM：x_i^i+i−1≥i x_i。i=1 恒等，求和即得。",
+        "origin": "source-informed re-derivation"
+      }
+    ],
+    "database_links": [],
+    "teaching_evidence_status": "problem-based hypothesis; no student observations",
+    "application_level_scope": "application of the focal operation, not difficulty or measured learner ability"
+  },
+  {
+    "id": "ineq.v1.pol1995",
+    "title": "Polish 3rd Round 1995 P4",
+    "sections": [
+      "1.1"
+    ],
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        7
+      ],
+      "source_label": "Polish 3rd Round 1995 P4",
+      "printed_pages": [
+        2
+      ]
+    },
+    "statement": "x_i>0，Σ1/x_i=n。求 Σ x_i^i/i 的最小值。",
+    "equality": "全部 x_i=1，最小值为调和和 H_n。",
+    "operations": [
+      {
+        "id": "ineq.v1.pol1995.op1",
+        "name": "AM–GM 补逆数"
+      },
+      {
+        "id": "ineq.v1.pol1995.op2",
+        "name": "利用约束消项"
+      }
+    ],
+    "discovery": "已知的是逆数和，补项应选择 1/x_i，而非固定常数。",
+    "boundary": "分母要求严格正；逐项等号必须同时成立。",
+    "application_level": "fluent",
+    "mathematical_review": "AI re-derived; not independently reviewed",
+    "teaching_review": "hypothesis_only",
+    "solutions": [
+      {
+        "id": "ineq.v1.pol1995.s1",
+        "method": "AM–GM 补逆数",
+        "proof": "对 x_i^i 与 i 个 1/x_i 作 AM–GM，乘积为1，故 x_i^i+i/x_i≥i+1。除以 i 求和，利用 Σ1/x_i=n，得下界 Σ1/i。",
+        "origin": "source-informed re-derivation"
+      }
+    ],
+    "database_links": [],
+    "teaching_evidence_status": "problem-based hypothesis; no student observations",
+    "application_level_scope": "application of the focal operation, not difficulty or measured learner ability"
+  },
+  {
+    "id": "ineq.v1.imosl1998a3",
+    "title": "IMOSL 1998 A3",
+    "sections": [
+      "1.1"
+    ],
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        8
+      ],
+      "source_label": "IMOSL 1998 A3",
+      "printed_pages": [
+        3
+      ]
+    },
+    "statement": "x,y,z>0，xyz=1。证明 Σ_cyc x³/[(1+y)(1+z)]≥3/4。",
+    "equality": "x=y=z=1。",
+    "operations": [
+      {
+        "id": "ineq.v1.imosl1998a3.op1",
+        "name": "分母因子反向补项"
+      },
+      {
+        "id": "ineq.v1.imosl1998a3.op2",
+        "name": "循环消项"
+      },
+      {
+        "id": "ineq.v1.imosl1998a3.op3",
+        "name": "乘积约束转和"
+      }
+    ],
+    "discovery": "分子是三次幂，尝试将两个分母因子作为另两项；1/8 由对称点取等倒推。",
+    "boundary": "配权必须兼顾求和后的系数，不能任意选。",
+    "application_level": "strategic",
+    "mathematical_review": "AI re-derived; not independently reviewed",
+    "teaching_review": "hypothesis_only",
+    "solutions": [
+      {
+        "id": "ineq.v1.imosl1998a3.s1",
+        "method": "分母因子反向补项",
+        "proof": "对 x³/[(1+y)(1+z)]、(1+y)/8、(1+z)/8 作三项 AM–GM，乘积为 x³/64，故三项和≥3x/4。循环相加并移项得原和≥(x+y+z)/2−3/4≥3/4。",
+        "origin": "source-informed re-derivation"
+      }
+    ],
+    "database_links": [
+      {
+        "bank": "aops",
+        "id": 20929,
+        "source_id": "aops:20260823205341805760_8427",
+        "source": "International Contests | IMO Shortlist | 1998 IMO Shortlist",
+        "raw_score": null,
+        "calibrated_score": null,
+        "statement_match": "AI checked mathematical statement; not official-source verification",
+        "question_sha256": "ab1b977937f49dcf9472bd8aef655d907a9c1f5d52e3fcb6bbcc93b8a8a1a06a",
+        "question_snapshot": "设 $x,y$ 和 $z$ 为正实数，且满足 $xyz=1$。证明：\n\n\\[\r\n \\frac{x^{3}}{(1 + y)(1 + z)}+\\frac{y^{3}}{(1 + z)(1 + x)}+\\frac{z^{3}}{(1 + x)(1 + y)}\r\n \\geq \\frac{3}{4}. \r\n\\]"
+      }
+    ],
+    "teaching_evidence_status": "problem-based hypothesis; no student observations",
+    "application_level_scope": "application of the focal operation, not difficulty or measured learner ability"
+  },
+  {
+    "id": "ineq.v1.imo2012p2",
+    "title": "IMO 2012 P2",
+    "sections": [
+      "1.1"
+    ],
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        8,
+        9
+      ],
+      "source_label": "IMO 2012 P2",
+      "printed_pages": [
+        3,
+        4
+      ]
+    },
+    "statement": "n≥3，a₂,…,a_n>0 且 ∏a_k=1。证明 ∏(1+a_k)^k>n^n。",
+    "equality": "严格不等式，无取等。n=2 时则可取等。",
+    "operations": [
+      {
+        "id": "ineq.v1.imo2012p2.op1",
+        "name": "AM–GM 拆项配权"
+      },
+      {
+        "id": "ineq.v1.imo2012p2.op2",
+        "name": "望远镜乘积"
+      },
+      {
+        "id": "ineq.v1.imo2012p2.op3",
+        "name": "排除共同等号"
+      }
+    ],
+    "discovery": "幂指数决定项数；把局部常数设计成可连乘相消的形式。",
+    "boundary": "局部估计取等不代表全局可取等。",
+    "application_level": "strategic",
+    "mathematical_review": "AI re-derived; not independently reviewed",
+    "teaching_review": "hypothesis_only",
+    "solutions": [
+      {
+        "id": "ineq.v1.imo2012p2.s1",
+        "method": "AM–GM 拆项配权",
+        "proof": "将 1 拆成 k−1 个 1/(k−1)。AM–GM 得 (1+a_k)^k≥k^k a_k/(k−1)^(k−1)。从 k=2 到 n 连乘，系数望远镜相消，得 n^n。若取等则每个 a_k=1/(k−1)，乘积为1/(n−1)!<1，矛盾。",
+        "origin": "source-informed re-derivation"
+      },
+      {
+        "id": "ineq.v1.imo2012p2.s2",
+        "method": "凸函数切线（同一局部界的等价推导）",
+        "proof": "对 u=(k−1)a_k>0，用凸函数 t↦t^k 在 t=1 的切线：[(u+k−1)/k]^k≥u。恢复原式即得相同局部界；连乘及严格性检查同主解。此为等价局部机制的另一推导，不视作独立策略。",
+        "origin": "alternative derivation"
+      }
+    ],
+    "database_links": [
+      {
+        "bank": "shuzhimi",
+        "id": 9211,
+        "source_id": "加试:1025",
+        "source": "IMO2012第2题",
+        "raw_score": 1.9,
+        "calibrated_score": 1.9,
+        "statement_match": "AI checked mathematical statement; not official-source verification",
+        "question_sha256": "d4e77e4ee356ef51669aa0f9ad9dd1481f5596b8b6d1dca6c6746d11bb61ada0",
+        "question_snapshot": "设整数 $n \\ge 3$，正实数 $a_2, a_3, \\cdots, a_n$ 满足 $a_2 a_3 \\cdots a_n = 1$。求证：\n\\[\n(1 + a_2)^2 (1 + a_3)^3 \\cdots (1 + a_n)^n > n^n.\n\\]"
+      }
+    ],
+    "teaching_evidence_status": "problem-based hypothesis; no student observations",
+    "application_level_scope": "application of the focal operation, not difficulty or measured learner ability"
+  },
+  {
+    "id": "ineq.v1.pol2024",
+    "title": "Polish 2nd Round 2024 P5",
+    "sections": [
+      "1.1"
+    ],
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        8
+      ],
+      "source_label": "Polish 2nd Round 2024 P5",
+      "printed_pages": [
+        3
+      ]
+    },
+    "statement": "a,b,c,x,y,z>0，5a+4b+3c=5x+4y+3z。证明 a⁵/x⁴+b⁴/y³+c³/z²≥x+y+z。",
+    "equality": "a=x,b=y,c=z。",
+    "operations": [
+      {
+        "id": "ineq.v1.pol2024.op1",
+        "name": "幂次配权"
+      },
+      {
+        "id": "ineq.v1.pol2024.op2",
+        "name": "线性约束消项"
+      }
+    ],
+    "discovery": "题设系数5、4、3正好与三个幂次一致，局部界可按目标逆向设计。",
+    "boundary": "正分母；推广至整数 m≥2，实指数版本需要另用凸性。",
+    "application_level": "fluent",
+    "mathematical_review": "AI re-derived; not independently reviewed",
+    "teaching_review": "hypothesis_only",
+    "solutions": [
+      {
+        "id": "ineq.v1.pol2024.s1",
+        "method": "幂次配权",
+        "proof": "AM–GM 对 a⁵/x⁴ 与4个x得 a⁵/x⁴≥5a−4x；同理 b⁴/y³≥4b−3y，c³/z²≥3c−2z。相加，代入线性条件。",
+        "origin": "source-informed re-derivation"
+      }
+    ],
+    "database_links": [],
+    "teaching_evidence_status": "problem-based hypothesis; no student observations",
+    "application_level_scope": "application of the focal operation, not difficulty or measured learner ability"
+  },
+  {
+    "id": "ineq.v1.baltic2003",
+    "title": "Baltic Way 2003 P3",
+    "sections": [
+      "1.2"
+    ],
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        12
+      ],
+      "source_label": "Baltic Way 2003 P3",
+      "printed_pages": [
+        7
+      ]
+    },
+    "statement": "x,y,z>0，xyz=1。证明 (1+x)(1+y)(1+z)≥2(1+∛(y/x)+∛(z/y)+∛(x/z))。",
+    "equality": "x=y=z=1。",
+    "operations": [
+      {
+        "id": "ineq.v1.baltic2003.op1",
+        "name": "根式展开为几何平均"
+      },
+      {
+        "id": "ineq.v1.baltic2003.op2",
+        "name": "建立共同辅助量"
+      }
+    ],
+    "discovery": "展开左侧后利用 xyz=1 将二次项变成倒数，根式也配成同样的正数。",
+    "boundary": "若没有乘积条件则 T 不能代表原乘积。",
+    "application_level": "strategic",
+    "mathematical_review": "AI re-derived; not independently reviewed",
+    "teaching_review": "hypothesis_only",
+    "solutions": [
+      {
+        "id": "ineq.v1.baltic2003.s1",
+        "method": "根式展开为几何平均",
+        "proof": "令 T=x+y+z+1/x+1/y+1/z。左边=2+T。三次 AM–GM：∛(y/x)≤(y+1/x+1)/3，循环和≤T/3+1。又 T≥6，故右边≤4+2T/3≤2+T。",
+        "origin": "source-informed re-derivation"
+      }
+    ],
+    "database_links": [
+      {
+        "bank": "aops",
+        "id": 17997,
+        "source_id": "aops:20260823205341779527_5495",
+        "source": "Baltic Way | International Contests | 2003 Baltic Way",
+        "raw_score": null,
+        "calibrated_score": null,
+        "statement_match": "AI checked mathematical statement; not official-source verification",
+        "question_sha256": "4f38ab4fc16b0749a45b0aa1f567091c25ca9aa2f4957aee2b1243cd58104daa",
+        "question_snapshot": "设 $x$、$y$ 和 $z$ 为正实数，且满足 $xyz = 1$。证明 $$ \\left(1+x\\right)\\left(1+y\\right)\\left(1+z\\right)\\geq 2\\left(1+\\sqrt[3]{\\frac{x}{z}}+\\sqrt[3]{\\frac{y}{x}}+\\sqrt[3]{\\frac{z}{y}}\\right). $$。"
+      }
+    ],
+    "teaching_evidence_status": "problem-based hypothesis; no student observations",
+    "application_level_scope": "application of the focal operation, not difficulty or measured learner ability"
+  },
+  {
+    "id": "ineq.v1.romania2018",
+    "title": "Romania National 2018 Grade 8 P3",
+    "sections": [
+      "1.2",
+      "1.3"
+    ],
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        13,
+        17
+      ],
+      "source_label": "Romania National 2018 Grade 8 P3",
+      "printed_pages": [
+        8,
+        12
+      ]
+    },
+    "statement": "a,b,c≥0，ab+bc+ca=3。证明 Σ_cyc a/(a²+7)≤3/8。",
+    "equality": "a=b=c=1。若某个变量0，其余两正且乘积3，第一步不可能对所有正分子同时取等。",
+    "operations": [
+      {
+        "id": "ineq.v1.romania2018.op1",
+        "name": "条件因式分解"
+      },
+      {
+        "id": "ineq.v1.romania2018.op2",
+        "name": "二次 AM–GM"
+      },
+      {
+        "id": "ineq.v1.romania2018.op3",
+        "name": "相同分母配对"
+      }
+    ],
+    "discovery": "常数7=3+4；3来自条件，4用于构造平方根及最终成对求和。",
+    "boundary": "任意两数之和均正；零分子不能直接要求局部取等条件。",
+    "application_level": "strategic",
+    "mathematical_review": "AI re-derived; not independently reviewed",
+    "teaching_review": "hypothesis_only",
+    "solutions": [
+      {
+        "id": "ineq.v1.romania2018.s1",
+        "method": "条件因式分解",
+        "proof": "由条件 a²+7=(a+b)(a+c)+4≥4√[(a+b)(a+c)]。再由倒数 AM–GM 得 a/[4√((a+b)(a+c))]≤(a/(a+b)+a/(a+c))/8。循环配对，每对和1，共3对。",
+        "origin": "source-informed re-derivation"
+      }
+    ],
+    "database_links": [
+      {
+        "bank": "aops",
+        "id": 16396,
+        "source_id": "aops:20260823205341765418_3894",
+        "source": "2018 Romania National Olympiad | 2018 Contests | AoPS Yearly Contest Collections",
+        "raw_score": null,
+        "calibrated_score": null,
+        "statement_match": "AI checked mathematical statement; not official-source verification",
+        "question_sha256": "bc1769a6ab6e1410edbadcda5e034aaa40087f08a189f440099698e1e27589e2",
+        "question_snapshot": "设 $a, b, c \\ge 0$ 使得 $ab + bc + ca = 3$ 。证明： $$ \\frac{a}{a^2+7}+\\frac{b}{b^2+7}+\\frac{c}{c^2+7}\\le \\frac38 $$"
+      }
+    ],
+    "teaching_evidence_status": "problem-based hypothesis; no student observations",
+    "application_level_scope": "application of the focal operation, not difficulty or measured learner ability"
+  },
+  {
+    "id": "ineq.v1.apmo2005",
+    "title": "APMO 2005 P2",
+    "sections": [
+      "1.3"
+    ],
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        21
+      ],
+      "source_label": "APMO 2005 P2",
+      "printed_pages": [
+        16
+      ]
+    },
+    "statement": "a,b,c>0，abc=8。证明 Σ_cyc a²/√[(1+a³)(1+b³)]≥4/3。",
+    "equality": "a=b=c=2。",
+    "operations": [
+      {
+        "id": "ineq.v1.apmo2005.op1",
+        "name": "立方和因式分解"
+      },
+      {
+        "id": "ineq.v1.apmo2005.op2",
+        "name": "根式分母上界"
+      },
+      {
+        "id": "ineq.v1.apmo2005.op3",
+        "name": "对称量估计"
+      }
+    ],
+    "discovery": "立方和分解后两个因子的和只有二次项与常数；进一步用乘积固定对称量。",
+    "boundary": "分母上界给原分式下界；正分子、正分母不可省。",
+    "application_level": "strategic",
+    "mathematical_review": "AI re-derived; not independently reviewed",
+    "teaching_review": "hypothesis_only",
+    "solutions": [
+      {
+        "id": "ineq.v1.apmo2005.s1",
+        "method": "立方和因式分解",
+        "proof": "分解 1+a³=(1+a)(a²−a+1)，AM–GM 得 √(1+a³)≤(a²+2)/2。置 X=a²,Y=b²,Z=c²，则 XYZ=64。原和≥4Σ X/[(X+2)(Y+2)]。记 s=X+Y+Z,q=XY+YZ+ZX，通分得该分式和=(q+2s)/(72+2q+4s)≥1/3，因为 q≥48,s≥12。",
+        "origin": "source-informed re-derivation"
+      }
+    ],
+    "database_links": [],
+    "teaching_evidence_status": "problem-based hypothesis; no student observations",
+    "application_level_scope": "application of the focal operation, not difficulty or measured learner ability"
+  },
+  {
+    "id": "ineq.v1.russia1995",
+    "title": "Russian Federal 1995 Grade 9 P1",
+    "sections": [
+      "1.4"
+    ],
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        29
+      ],
+      "source_label": "Russian Federal 1995 Grade 9 P1",
+      "printed_pages": [
+        24
+      ]
+    },
+    "statement": "x,y>0。证明 x/(x⁴+y²)+y/(y⁴+x²)≤1/(xy)。",
+    "equality": "两步等号要求 x²=y 且 y²=x，所以 x=y=1。",
+    "operations": [
+      {
+        "id": "ineq.v1.russia1995.op1",
+        "name": "幂次中和"
+      },
+      {
+        "id": "ineq.v1.russia1995.op2",
+        "name": "分式上界"
+      }
+    ],
+    "discovery": "从目标 xy 倒推分母应至少有 x²y 或 y²x。",
+    "boundary": "不能把任一正实数的高次幂直接当成较大的量。",
+    "application_level": "basic",
+    "mathematical_review": "AI re-derived; not independently reviewed",
+    "teaching_review": "hypothesis_only",
+    "solutions": [
+      {
+        "id": "ineq.v1.russia1995.s1",
+        "method": "幂次中和",
+        "proof": "x⁴+y²≥2x²y，y⁴+x²≥2y²x；两个分式分别≤1/(2xy)，相加。",
+        "origin": "source-informed re-derivation"
+      }
+    ],
+    "database_links": [],
+    "teaching_evidence_status": "problem-based hypothesis; no student observations",
+    "application_level_scope": "application of the focal operation, not difficulty or measured learner ability"
+  },
+  {
+    "id": "ineq.v1.usamo1997",
+    "title": "USAMO 1997 P5",
+    "sections": [
+      "1.4"
+    ],
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        29
+      ],
+      "source_label": "USAMO 1997 P5",
+      "printed_pages": [
+        24
+      ]
+    },
+    "statement": "a,b,c>0。证明 Σ_cyc 1/(a³+b³+abc)≤1/(abc)。",
+    "equality": "a=b=c。",
+    "operations": [
+      {
+        "id": "ineq.v1.usamo1997.op1",
+        "name": "幂次中和"
+      },
+      {
+        "id": "ineq.v1.usamo1997.op2",
+        "name": "公共因子提取"
+      },
+      {
+        "id": "ineq.v1.usamo1997.op3",
+        "name": "循环求和"
+      }
+    ],
+    "discovery": "不要只估计 a³+b³≥2(ab)^(3/2)；目标需要保留线性和 a+b+c。",
+    "boundary": "需保留目标所需的 a+b；仅用 a³+b³≥2(ab)^(3/2) 并不能直接得到所需公共因子。",
+    "application_level": "strategic",
+    "mathematical_review": "AI re-derived; not independently reviewed",
+    "teaching_review": "hypothesis_only",
+    "solutions": [
+      {
+        "id": "ineq.v1.usamo1997.s1",
+        "method": "幂次中和",
+        "proof": "a³+b³−ab(a+b)=(a+b)(a−b)²≥0，故分母≥ab(a+b+c)。原和≤Σ c/[abc(a+b+c)]=1/(abc)。",
+        "origin": "source-informed re-derivation"
+      }
+    ],
+    "database_links": [],
+    "teaching_evidence_status": "problem-based hypothesis; no student observations",
+    "application_level_scope": "application of the focal operation, not difficulty or measured learner ability"
+  },
+  {
+    "id": "ineq.v1.russia2013",
+    "title": "All-Russian 2013 Grade 11 P6",
+    "sections": [
+      "1.5"
+    ],
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        38
+      ],
+      "source_label": "All-Russian 2013 Grade 11 P6",
+      "printed_pages": [
+        33
+      ]
+    },
+    "statement": "a,b,c,d>0，2(a+b+c+d)≥abcd。证明 a²+b²+c²+d²≥abcd。",
+    "equality": "a=b=c=d=2 时取等，且为唯一共同等号。",
+    "operations": [
+      {
+        "id": "ineq.v1.russia2013.op1",
+        "name": "同一量的多重下界"
+      },
+      {
+        "id": "ineq.v1.russia2013.op2",
+        "name": "指数配比消去乘积"
+      }
+    ],
+    "discovery": "目标 P 的指数1位于2和1/2之间；按1:2配比使指数与系数同时抵消。",
+    "boundary": "只用一个下界无法对所有 P 统一控制；不应任意相加。",
+    "application_level": "strategic",
+    "mathematical_review": "AI re-derived; not independently reviewed",
+    "teaching_review": "hypothesis_only",
+    "solutions": [
+      {
+        "id": "ineq.v1.russia2013.s1",
+        "method": "同一量的多重下界",
+        "proof": "记 P=abcd,T=a²+b²+c²+d²。由平方和与条件 T≥(Σa)²/4≥P²/16；AM–GM 又给 T≥4√P。将前一界乘后一界的平方：T³≥P³。",
+        "origin": "source-informed re-derivation"
+      }
+    ],
+    "database_links": [],
+    "teaching_evidence_status": "problem-based hypothesis; no student observations",
+    "application_level_scope": "application of the focal operation, not difficulty or measured learner ability"
+  },
+  {
+    "id": "ineq.v1.apmo2012",
+    "title": "APMO 2012 P5",
+    "sections": [
+      "1.6"
+    ],
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        43
+      ],
+      "source_label": "APMO 2012 P5",
+      "printed_pages": [
+        38
+      ]
+    },
+    "statement": "n≥2，a_i为实数且 Σa_i²=n。证明 Σ_{i<j}1/(n−a_i a_j)≤n/2。",
+    "equality": "所有 a_i=1 或所有 a_i=−1。",
+    "operations": [
+      {
+        "id": "ineq.v1.apmo2012.op1",
+        "name": "绝对值化及边界处理"
+      },
+      {
+        "id": "ineq.v1.apmo2012.op2",
+        "name": "分母微调"
+      },
+      {
+        "id": "ineq.v1.apmo2012.op3",
+        "name": "交叉柯西配对"
+      },
+      {
+        "id": "ineq.v1.apmo2012.op4",
+        "name": "按指标重排求和"
+      }
+    ],
+    "discovery": "n−a_i² 恰好等于其他平方和；希望得到可整体求和的分母。",
+    "boundary": "简版资料没有单独处理负乘积和 b_i=0；校对稿已补足。不能在负分子时直接按正分子规则换分母。",
+    "application_level": "constructive",
+    "mathematical_review": "AI re-derived; not independently reviewed",
+    "teaching_review": "hypothesis_only",
+    "solutions": [
+      {
+        "id": "ineq.v1.apmo2012.s1",
+        "method": "绝对值化及边界处理",
+        "proof": "n−a_i a_j≥n/2>0。换 a_i 为|a_i|使左端不减；若某 a_i²=n 则原和=(n−1)/2。否则令 b_i=n−a_i²>0，目标等价于 Σ2a_i a_j/(n−a_i a_j)≤n。对非负 a_i，有 2a_i a_j/(n−a_i a_j)≤4a_i a_j/(b_i+b_j)≤(a_i+a_j)²/(b_i+b_j)≤a_i²/b_j+a_j²/b_i（柯西）。求和右端=Σ_i (n−a_i²)/b_i=n。",
+        "origin": "source-informed re-derivation"
+      }
+    ],
+    "database_links": [],
+    "teaching_evidence_status": "problem-based hypothesis; no student observations",
+    "application_level_scope": "application of the focal operation, not difficulty or measured learner ability"
+  },
+  {
+    "id": "ineq.v1.korea2012",
+    "title": "Korea Final Round 2012 P1",
+    "sections": [
+      "1.6",
+      "2.1",
+      "2.3"
+    ],
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        42,
+        65
+      ],
+      "source_label": "Korea Final Round 2012 P1",
+      "printed_pages": [
+        37,
+        60
+      ]
+    },
+    "statement": "x,y,z>0。证明 Σ_cyc (2x²+xy)/(y+√(zx)+z)²≥1。",
+    "equality": "x=y=z。",
+    "operations": [
+      {
+        "id": "ineq.v1.korea2012.op1",
+        "name": "根式分母整体替换"
+      },
+      {
+        "id": "ineq.v1.korea2012.op2",
+        "name": "补项重组"
+      },
+      {
+        "id": "ineq.v1.korea2012.op3",
+        "name": "平方分子选择"
+      }
+    ],
+    "discovery": "识别 y+√(zx)+z 为点积，分母应被替换为可循环求和的形式。",
+    "boundary": "两种解法的柯西配对不同，但共享分母替换策略。",
+    "application_level": "strategic",
+    "mathematical_review": "AI re-derived; not independently reviewed",
+    "teaching_review": "hypothesis_only",
+    "solutions": [
+      {
+        "id": "ineq.v1.korea2012.s1",
+        "method": "根式分母整体替换",
+        "proof": "由柯西 (y+√(zx)+z)²≤(y+2z)(x+y+z)。记 S=x+y+z，原和≥(1/S)Σ x(2x+y)/(y+2z)。利用 x(2x+y)/(y+2z)+x=2Sx/(y+2z)，只需 Σ x/(y+2z)≥1。分式柯西给下界 S²/[3(xy+yz+zx)]≥1。",
+        "origin": "source-informed re-derivation"
+      },
+      {
+        "id": "ineq.v1.korea2012.s2",
+        "method": "两次柯西直接闭合",
+        "proof": "(y+√(zx)+z)²≤(xy+2x²)(y/x+z/x+z²/x²)。所以每项≥x²/(xy+xz+z²)。循环后再用分式柯西，分母和恰为 S²，直接得1。局部第一步等号要求 x=z，三组同时取等要求 x=y=z。",
+        "origin": "source-informed alternative; 校对稿第65页"
+      }
+    ],
+    "database_links": [],
+    "teaching_evidence_status": "problem-based hypothesis; no student observations",
+    "application_level_scope": "application of the focal operation, not difficulty or measured learner ability"
+  },
+  {
+    "id": "ineq.v1.zhautykov2019",
+    "title": "Zhautykov 2019 P2",
+    "sections": [
+      "1.7"
+    ],
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        47,
+        48
+      ],
+      "source_label": "Zhautykov 2019 P2",
+      "printed_pages": [
+        42,
+        43
+      ]
+    },
+    "statement": "2019个两两不同的正实数循环排列，求最大的 λ，使 Σ a_i/|a_{i+1}−a_{i+2}|>λ 恒成立。",
+    "equality": "λ=1010 是最大可行常数，但原和不取等。",
+    "operations": [
+      {
+        "id": "ineq.v1.zhautykov2019.op1",
+        "name": "构造有向图"
+      },
+      {
+        "id": "ineq.v1.zhautykov2019.op2",
+        "name": "抽取有向圈"
+      },
+      {
+        "id": "ineq.v1.zhautykov2019.op3",
+        "name": "AM–GM 乘积相消"
+      },
+      {
+        "id": "ineq.v1.zhautykov2019.op4",
+        "name": "极限逼近"
+      }
+    ],
+    "discovery": "分母差绝对值被较大邻项控制；选择邻项形成比值链，闭环保证乘积为1。",
+    "boundary": "严格性不能仅靠 AM–GM；最优常数需要构造逼近族，不能只证明下界。",
+    "application_level": "constructive",
+    "mathematical_review": "AI re-derived; not independently reviewed",
+    "teaching_review": "hypothesis_only",
+    "solutions": [
+      {
+        "id": "ineq.v1.zhautykov2019.s1",
+        "method": "构造有向图",
+        "proof": "从 i 连向 i+1、i+2 中较大数所在指标。出度1产生有向圈，圈长 k≥ceil(2019/2)=1010。沿圈每项严格大于 a_i/a_next，乘积为1，故原和>k≥1010。最优性：令 m=1009，a_{2i−1}=1+iε,a_{2i}=iε (1≤i≤m)，a_{2019}=1+√ε。ε充分小时两两不同；ε→0⁺ 时奇数项（含末项）趋1，偶数项趋0，故和趋1010。",
+        "origin": "source-informed re-derivation"
+      }
+    ],
+    "database_links": [],
+    "teaching_evidence_status": "problem-based hypothesis; no student observations",
+    "application_level_scope": "application of the focal operation, not difficulty or measured learner ability"
+  },
+  {
+    "id": "ineq.v1.cps2012",
+    "title": "Czech-Polish-Slovak Match 2012 P6",
+    "sections": [
+      "1.8"
+    ],
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        50
+      ],
+      "source_label": "Czech-Polish-Slovak Match 2012 P6",
+      "printed_pages": [
+        45
+      ]
+    },
+    "statement": "a,b,c,d>0，abcd=4，a²+b²+c²+d²=10。求 T=ab+bc+cd+da 的最大值。",
+    "equality": "最大值 √82；等号要求 a²+c²=b²+d²=5 且 (a−c)(b−d)=0。",
+    "operations": [
+      {
+        "id": "ineq.v1.cps2012.op1",
+        "name": "目标平方"
+      },
+      {
+        "id": "ineq.v1.cps2012.op2",
+        "name": "交叉项重组回收"
+      },
+      {
+        "id": "ineq.v1.cps2012.op3",
+        "name": "构造等号见证"
+      }
+    ],
+    "discovery": "平方后不必逐项估计，寻找能重新形成 T² 的交叉项。",
+    "boundary": "移项须使目标系数为正；证明最大值需要可行取等点。",
+    "application_level": "constructive",
+    "mathematical_review": "AI re-derived; not independently reviewed",
+    "teaching_review": "hypothesis_only",
+    "solutions": [
+      {
+        "id": "ineq.v1.cps2012.s1",
+        "method": "目标平方",
+        "proof": "T=(a+c)(b+d)。展开 T²=(a²+c²)(b²+d²)+2(ab+cd)(ad+bc)+16。两次 AM–GM 得 T²≤25+T²/2+16，故 T≤√82。取 a=c=√(5/2)，b,d 为方程 t²−√(41/5)t+8/5=0 的两正根。此时平方和为10，积为4，两个估计同时取等。",
+        "origin": "source-informed re-derivation"
+      }
+    ],
+    "database_links": [],
+    "teaching_evidence_status": "problem-based hypothesis; no student observations",
+    "application_level_scope": "application of the focal operation, not difficulty or measured learner ability"
+  },
+  {
+    "id": "ineq.v1.nordic2005",
+    "title": "Nordic 2005 P2",
+    "sections": [
+      "2.1"
+    ],
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        51
+      ],
+      "source_label": "Nordic 2005 P2",
+      "printed_pages": [
+        46
+      ]
+    },
+    "statement": "a,b,c>0。证明 Σ_cyc 2a²/(b+c)≥a+b+c。",
+    "equality": "a=b=c。",
+    "operations": [
+      {
+        "id": "ineq.v1.nordic2005.op1",
+        "name": "分式柯西直接合并"
+      }
+    ],
+    "discovery": "分子已有平方，分母和恰为目标。",
+    "boundary": "分母必须为正；不需要额外乘积条件。",
+    "application_level": "basic",
+    "mathematical_review": "AI re-derived; not independently reviewed",
+    "teaching_review": "hypothesis_only",
+    "solutions": [
+      {
+        "id": "ineq.v1.nordic2005.s1",
+        "method": "分式柯西直接合并",
+        "proof": "设 S=a+b+c。将分母写成(b+c)/2，分式柯西得原和≥S²/S=S。",
+        "origin": "source-informed re-derivation"
+      }
+    ],
+    "database_links": [
+      {
+        "bank": "aops",
+        "id": 22441,
+        "source_id": "aops:20260823205341818723_9939",
+        "source": "2005 Nordic | International Contests | Nordic",
+        "raw_score": null,
+        "calibrated_score": null,
+        "statement_match": "AI checked mathematical statement; not official-source verification",
+        "question_sha256": "221cacb5b95ee1ec103bd5c40704ab2ff59ce7052588838b82c8f71bb175da83",
+        "question_snapshot": "设 $a,b,c$ 为正实数。证明 \\[\\frac{2a^2}{b+c} + \\frac{2b^2}{c+a} + \\frac{2c^2}{a+b} \\geq a+b+c\\]（当然，这是个玩笑！）\n\n已编辑，将 c 上的指数改为 2"
+      }
+    ],
+    "teaching_evidence_status": "problem-based hypothesis; no student observations",
+    "application_level_scope": "application of the focal operation, not difficulty or measured learner ability"
+  },
+  {
+    "id": "ineq.v1.imo1995p2",
+    "title": "IMO 1995 P2",
+    "sections": [
+      "2.1"
+    ],
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        52
+      ],
+      "source_label": "IMO 1995 P2",
+      "printed_pages": [
+        47
+      ]
+    },
+    "statement": "a,b,c>0，abc=1。证明 Σ_cyc 1/[a³(b+c)]≥3/2。",
+    "equality": "a=b=c=1。",
+    "operations": [
+      {
+        "id": "ineq.v1.imo1995p2.op1",
+        "name": "主动选择平方分子"
+      },
+      {
+        "id": "ineq.v1.imo1995p2.op2",
+        "name": "利用乘积条件改写"
+      },
+      {
+        "id": "ineq.v1.imo1995p2.op3",
+        "name": "柯西后约分"
+      }
+    ],
+    "discovery": "从 1/a³ 分出 1/a²=(bc)²；分母中的二次对称量与分子和相同。",
+    "boundary": "若 abc≠1，这一改写不成立。",
+    "application_level": "strategic",
+    "mathematical_review": "AI re-derived; not independently reviewed",
+    "teaching_review": "hypothesis_only",
+    "solutions": [
+      {
+        "id": "ineq.v1.imo1995p2.s1",
+        "method": "主动选择平方分子",
+        "proof": "利用 1/a=bc，把每项改写为 (bc)²/[a(b+c)]。记 q=ab+bc+ca，柯西给下界 q²/(2q)=q/2≥3/2（AM–GM）。",
+        "origin": "source-informed re-derivation"
+      }
+    ],
+    "database_links": [
+      {
+        "bank": "aops",
+        "id": 19616,
+        "source_id": "aops:20260823205341793904_7114",
+        "source": "IMO | International Contests | 1995 IMO",
+        "raw_score": null,
+        "calibrated_score": null,
+        "statement_match": "AI checked mathematical statement; not official-source verification",
+        "question_sha256": "a2bfa42768d39b585d18e0de83a18fca38f345b35535309f68523509c3611d13",
+        "question_snapshot": "设 $ a$、$ b$、$ c$ 为正实数，且满足 $ abc \\equal{} 1$。证明：\n\\[ \\frac {1}{a^{3}\\left(b \\plus{} c\\right)} \\plus{} \\frac {1}{b^{3}\\left(c \\plus{} a\\right)} \\plus{} \\frac {1}{c^{3}\\left(a \\plus{} b\\right)}\\geq \\frac {3}{2}.\r\n\\]"
+      }
+    ],
+    "teaching_evidence_status": "problem-based hypothesis; no student observations",
+    "application_level_scope": "application of the focal operation, not difficulty or measured learner ability"
+  },
+  {
+    "id": "ineq.v1.korea2009",
+    "title": "Korea National 2009 P2",
+    "sections": [
+      "2.1"
+    ],
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        52
+      ],
+      "source_label": "Korea National 2009 P2",
+      "printed_pages": [
+        47
+      ]
+    },
+    "statement": "a,b,c>0。证明 Σ_cyc a³/[c(a²+bc)]≥3/2。",
+    "equality": "a=b=c。",
+    "operations": [
+      {
+        "id": "ineq.v1.korea2009.op1",
+        "name": "比值换元"
+      },
+      {
+        "id": "ineq.v1.korea2009.op2",
+        "name": "主动选择平方分子"
+      },
+      {
+        "id": "ineq.v1.korea2009.op3",
+        "name": "柯西后约分"
+      }
+    ],
+    "discovery": "分母除以 ac 后出现 a/c+b/a，正是循环比值和。",
+    "boundary": "变量换元保留 xyz=1；不能把比值当独立无约束变量。",
+    "application_level": "strategic",
+    "mathematical_review": "AI re-derived; not independently reviewed",
+    "teaching_review": "hypothesis_only",
+    "solutions": [
+      {
+        "id": "ineq.v1.korea2009.s1",
+        "method": "比值换元",
+        "proof": "置 x=a/c,y=b/a,z=c/b，则 xyz=1，原和为 Σ_cyc x²/(x+y)≥(x+y+z)/2≥3/2。",
+        "origin": "source-informed re-derivation"
+      }
+    ],
+    "database_links": [
+      {
+        "bank": "aops",
+        "id": 13610,
+        "source_id": "aops:20260823205341741619_1108",
+        "source": "2009 Korea National Olympiad | 2009 Contests | AoPS Yearly Contest Collections",
+        "raw_score": null,
+        "calibrated_score": null,
+        "statement_match": "AI checked mathematical statement; not official-source verification",
+        "question_sha256": "57a299a580f47f08b8ba5976c2832cd3a62fc11af55e7d5c099349ace7345b40",
+        "question_snapshot": "设 $ a,b,c$ 为正实数。证明\n\\[ \\frac{a^3}{c(a^2 + bc)} + \\frac{b^3}{a(b^2 + ca)} + \\frac{c^3}{b(c^2 +ab )} \\ge \\frac{3}{2} . \\]"
+      }
+    ],
+    "teaching_evidence_status": "problem-based hypothesis; no student observations",
+    "application_level_scope": "application of the focal operation, not difficulty or measured learner ability"
+  },
+  {
+    "id": "ineq.v1.pol1998",
+    "title": "Polish 1st Round 1998 P2",
+    "sections": [
+      "2.2"
+    ],
+    "source": {
+      "document": "数竞史学之代数不等式",
+      "pdf_pages": [
+        15
+      ],
+      "source_label": "Polish 1st Round 1998 P2",
+      "printed_pages": [
+        10
+      ]
+    },
+    "statement": "a,b,c,d为实数。证明 (a+b+c+d)²≤3(a²+b²+c²+d²)+6ab。",
+    "equality": "a+b=c=d。",
+    "operations": [
+      {
+        "id": "ineq.v1.pol1998.op1",
+        "name": "识别交叉项"
+      },
+      {
+        "id": "ineq.v1.pol1998.op2",
+        "name": "重排分组柯西"
+      }
+    ],
+    "discovery": "6ab 恰是 3(a+b)² 中的交叉项；不应机械地对4个变量作柯西。",
+    "boundary": "实数允许负；等号要求三个组相等，不要求四变量相等。",
+    "application_level": "fluent",
+    "mathematical_review": "AI re-derived; not independently reviewed",
+    "teaching_review": "hypothesis_only",
+    "solutions": [
+      {
+        "id": "ineq.v1.pol1998.s1",
+        "method": "识别交叉项",
+        "proof": "将右边写作3[(a+b)²+c²+d²]，对 a+b,c,d 作三项柯西。",
+        "origin": "source-informed re-derivation"
+      }
+    ],
+    "database_links": [],
+    "teaching_evidence_status": "problem-based hypothesis; no student observations",
+    "application_level_scope": "application of the focal operation, not difficulty or measured learner ability"
+  },
+  {
+    "id": "ineq.v1.japan2010",
+    "title": "Japan Final Round 2010 P4",
+    "sections": [
+      "2.3"
+    ],
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        63,
+        64
+      ],
+      "source_label": "Japan Final Round 2010 P4",
+      "printed_pages": [
+        58,
+        59
+      ]
+    },
+    "statement": "x,y,z>0。证明 Σ_cyc (1+xy+xz)/(1+y+z)²≥1。",
+    "equality": "x=y=z=1。",
+    "operations": [
+      {
+        "id": "ineq.v1.japan2010.op1",
+        "name": "柯西整体替换"
+      },
+      {
+        "id": "ineq.v1.japan2010.op2",
+        "name": "循环分式归一"
+      }
+    ],
+    "discovery": "目标1可写成 Σ x/(x+y+z)，倒推每个分式的目标界。",
+    "boundary": "x>0 才可使用 y/x,z/x；此处不能说任意全等正数都取等。",
+    "application_level": "fluent",
+    "mathematical_review": "AI re-derived; not independently reviewed",
+    "teaching_review": "hypothesis_only",
+    "solutions": [
+      {
+        "id": "ineq.v1.japan2010.s1",
+        "method": "柯西整体替换",
+        "proof": "由柯西 (1+y+z)²≤(1+xy+xz)(1+y/x+z/x)。因此每项≥x/(x+y+z)，相加得1。",
+        "origin": "source-informed re-derivation"
+      },
+      {
+        "id": "ineq.v1.japan2010.s2",
+        "method": "直接差值恒等式",
+        "proof": "令 t=y+z>0。将 (1+xt)/(1+t)²−x/(x+t) 通分，分子为 t(x−1)²≥0；循环相加。与柯西具有同一局部下界，代数解释更直接。",
+        "origin": "alternative derivation"
+      }
+    ],
+    "database_links": [],
+    "teaching_evidence_status": "problem-based hypothesis; no student observations",
+    "application_level_scope": "application of the focal operation, not difficulty or measured learner ability"
+  },
+  {
+    "id": "ineq.v1.imo2005p3",
+    "title": "IMO 2005 P3",
+    "sections": [
+      "2.3"
+    ],
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        64
+      ],
+      "source_label": "IMO 2005 P3",
+      "printed_pages": [
+        59
+      ]
+    },
+    "statement": "x,y,z>0，xyz≥1。证明 Σ_cyc (x⁵−x²)/(x⁵+y²+z²)≥0。",
+    "equality": "x=y=z=1。",
+    "operations": [
+      {
+        "id": "ineq.v1.imo2005p3.op1",
+        "name": "补项转换不等式方向"
+      },
+      {
+        "id": "ineq.v1.imo2005p3.op2",
+        "name": "选择配对构造整体下界"
+      },
+      {
+        "id": "ineq.v1.imo2005p3.op3",
+        "name": "循环估计"
+      }
+    ],
+    "discovery": "分子可能为负，先改写为1−S/分母，再构造与乘积条件匹配的柯西配对。",
+    "boundary": "不能对可能为负的 x⁵−x² 直接使用正分子规则；xyz≥1 是关键。",
+    "application_level": "constructive",
+    "mathematical_review": "AI re-derived; not independently reviewed",
+    "teaching_review": "hypothesis_only",
+    "solutions": [
+      {
+        "id": "ineq.v1.imo2005p3.s1",
+        "method": "补项转换不等式方向",
+        "proof": "令 S=x²+y²+z²。目标等价于 Σ S/(x⁵+y²+z²)≤3。由柯西 (x⁵+y²+z²)(yz+y²+z²)≥(x²√(xyz)+y²+z²)²≥S²。因此每项≤(yz+y²+z²)/S。循环求和≤3，因 xy+yz+zx≤S。",
+        "origin": "source-informed re-derivation"
+      }
+    ],
+    "database_links": [
+      {
+        "bank": "shuzhimi",
+        "id": 12486,
+        "source_id": "加试:985",
+        "source": "IMO2005第3题",
+        "raw_score": 3.6,
+        "calibrated_score": 3.6,
+        "statement_match": "AI checked mathematical statement; not official-source verification",
+        "question_sha256": "1bf87fc97f73ec72c3efaeb2011674f896e58225a0cdc46b42e3d5b60a0285af",
+        "question_snapshot": "设正实数 $x, y, z$ 满足 $xyz \\ge 1$. 求证：\n$$\n\\frac{x^5 - x^2}{x^5 + y^2 + z^2} + \\frac{y^5 - y^2}{y^5 + z^2 + x^2} + \\frac{z^5 - z^2}{z^5 + x^2 + y^2} \\ge 0.\n$$"
+      },
+      {
+        "bank": "aops",
+        "id": 19677,
+        "source_id": "aops:20260823205341794443_7175",
+        "source": "International Contests | IMO | 2005 IMO",
+        "raw_score": null,
+        "calibrated_score": null,
+        "statement_match": "AI checked mathematical statement; not official-source verification",
+        "question_sha256": "e4a8041001670facb25bfd7b1c1f96c40f04285294be35509a4e7c32979b2155",
+        "question_snapshot": "设 $x,y,z$ 为三个正实数，满足 $xyz\\geq 1$。证明：\n\\[ \\frac { x^5-x^2 }{x^5+y^2+z^2} + \\frac {y^5-y^2}{x^2+y^5+z^2} + \\frac {z^5-z^2}{x^2+y^2+z^5} \\geq 0 . \\]\nHojoo Lee，韩国"
+      }
+    ],
+    "teaching_evidence_status": "problem-based hypothesis; no student observations",
+    "application_level_scope": "application of the focal operation, not difficulty or measured learner ability"
+  },
+  {
+    "id": "ineq.v1.turkey2023",
+    "title": "Turkey TST 2023 P6",
+    "sections": [
+      "2.4"
+    ],
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        69
+      ],
+      "source_label": "Turkey TST 2023 P6",
+      "printed_pages": [
+        64
+      ]
+    },
+    "statement": "a,b,c,d>0，求 (a²+b²+2c²+3d²)(2a²+3b²+6c²+6d²)/[(a+b)²(c+d)²] 的最小值。",
+    "equality": "最小值6；上述为一个见证，正比例缩放仍取等。",
+    "operations": [
+      {
+        "id": "ineq.v1.turkey2023.op1",
+        "name": "寻找共享分组"
+      },
+      {
+        "id": "ineq.v1.turkey2023.op2",
+        "name": "配权柯西"
+      },
+      {
+        "id": "ineq.v1.turkey2023.op3",
+        "name": "和约束转乘积"
+      },
+      {
+        "id": "ineq.v1.turkey2023.op4",
+        "name": "等号联立"
+      }
+    ],
+    "discovery": "观察两个二次式的系数比：a,d一组，b,c一组；将各组剩余部分合为1。",
+    "boundary": "不能只单独估计两个因子；配权及共同等号决定最佳常数。",
+    "application_level": "constructive",
+    "mathematical_review": "AI re-derived; not independently reviewed",
+    "teaching_review": "hypothesis_only",
+    "solutions": [
+      {
+        "id": "ineq.v1.turkey2023.s1",
+        "method": "寻找共享分组",
+        "proof": "令 A=a²+3d²,B=b²+2c²,U=A+B,V=2A+3B。配权柯西得 (a+b)²/U≤a²/A+b²/B，6(c+d)²/V≤3d²/A+2c²/B。二式相加≤2，故两非负左项乘积≤1，原式≥6。取 d=1,c=√(3/2),a=(27/2)^(1/4),b=6^(1/4)，验证两柯西及 AM–GM 同时取等。",
+        "origin": "source-informed re-derivation"
+      }
+    ],
+    "database_links": [
+      {
+        "bank": "aops",
+        "id": 12935,
+        "source_id": "aops:20260823205341735716_433",
+        "source": "2023 Contests | 2023 Turkey Team Selection Test",
+        "raw_score": null,
+        "calibrated_score": null,
+        "statement_match": "AI checked mathematical statement; not official-source verification",
+        "question_sha256": "13a60f5d088b3f2badf36980bbbb931d1c5920b10addecc769aacae965302834",
+        "question_snapshot": "设 $a,b,c,d$ 为正实数。求 $$  \\frac{(a^2+b^2+2c^2+3d^2)(2a^2+3b^2+6c^2+6d^2)}{(a+b)^2(c+d)^2} $$ 的最小值。"
+      }
+    ],
+    "teaching_evidence_status": "problem-based hypothesis; no student observations",
+    "application_level_scope": "application of the focal operation, not difficulty or measured learner ability"
+  },
+  {
+    "id": "ineq.v1.cmo2003",
+    "title": "CMO 2003 P6",
+    "sections": [
+      "2.4"
+    ],
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        70
+      ],
+      "source_label": "CMO 2003 P6",
+      "printed_pages": [
+        65
+      ]
+    },
+    "statement": "a,b,c,d>0，ab+cd=1，x_i²+y_i²=1 (i=1,…,4)。证明 (ay₁+by₂+cy₃+dy₄)²+(ax₄+bx₃+cx₂+dx₁)²≤2[(a²+b²)/(ab)+(c²+d²)/(cd)]。",
+    "equality": "等号当且仅当两次配权柯西等号及四个补入平方均为0；例如 a=b=c=d=1/√2、所有点取同一单位向量可取等。",
+    "operations": [
+      {
+        "id": "ineq.v1.cmo2003.op1",
+        "name": "按条件配权分组"
+      },
+      {
+        "id": "ineq.v1.cmo2003.op2",
+        "name": "平方补项与交叉消除"
+      }
+    ],
+    "discovery": "ab+cd=1提示柯西权重；单位圆条件提示将 x_i²+y_i² 配回常数。",
+    "boundary": "AoPS 同题将 x,y 全局互换，数学等价；不要将某一项换元而遗漏其余项。",
+    "application_level": "constructive",
+    "mathematical_review": "AI re-derived; not independently reviewed",
+    "teaching_review": "hypothesis_only",
+    "solutions": [
+      {
+        "id": "ineq.v1.cmo2003.s1",
+        "method": "按条件配权分组",
+        "proof": "由配权柯西，将两个平方各拆成前两项和后两项，用权 ab,cd。得上界 G₁/(ab)+G₂/(cd)，其中 G₁=(ay₁+by₂)²+(ax₄+bx₃)²，G₂=(cy₃+dy₄)²+(cx₂+dx₁)²。令 E₁=(ax₁−bx₂)²+(by₃−ay₄)²，E₂=(dy₁−cy₂)²+(cx₃−dx₄)²，R=y₁y₂+x₃x₄−x₁x₂−y₃y₄。展开并用单位圆条件得 G₁+E₁=2(a²+b²)+2abR，G₂+E₂=2(c²+d²)−2cdR。除以各自的权再相加，交叉项相消；去掉非负的 E₁/(ab)+E₂/(cd) 即得结论。",
+        "origin": "source-informed re-derivation"
+      }
+    ],
+    "database_links": [
+      {
+        "bank": "aops",
+        "id": 25491,
+        "source_id": "aops:20260823205341858271_12989",
+        "source": "China National Olympiad | 2003 China National Olympiad | National and Regional Contests",
+        "raw_score": null,
+        "calibrated_score": null,
+        "statement_match": "AI checked; global interchange of x_i and y_i in the two sources",
+        "question_sha256": "2166a783dec117ac267055b4d8c756f983017b3baaeb9b715dcef5804e17b66d",
+        "question_snapshot": "设 $a,b,c,d$ 为正实数，且 $ab+cd=1$ 与 $x_i,y_i$ 为实数，满足对 $i=1,2,3,4$ 有 $x_i^2+y_i^2=1$ 。证明：\n\\[(ax_1+bx_2+cx_3+dx_4)^2+(ay_4+by_3+cy_2+dy_1)^2\\le 2\\left(\\frac{a^2+b^2}{ab}+\\frac{c^2+d^2}{cd}\\right).\\]\n\n李胜宏"
+      }
+    ],
+    "teaching_evidence_status": "problem-based hypothesis; no student observations",
+    "application_level_scope": "application of the focal operation, not difficulty or measured learner ability"
+  },
+  {
+    "id": "ineq.v1.moscow1990",
+    "title": "Moscow MO 1990 Grade 11 P1",
+    "sections": [
+      "2.5"
+    ],
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        71
+      ],
+      "source_label": "Moscow MO 1990 Grade 11 P1",
+      "printed_pages": [
+        66
+      ]
+    },
+    "statement": "x,y∈[−1,1]，求 x√(1−y²)+y√(1−x²) 的最大值。",
+    "equality": "最大值1；上述条件为全部最大值点。",
+    "operations": [
+      {
+        "id": "ineq.v1.moscow1990.op1",
+        "name": "点积柯西"
+      },
+      {
+        "id": "ineq.v1.moscow1990.op2",
+        "name": "互补和式"
+      },
+      {
+        "id": "ineq.v1.moscow1990.op3",
+        "name": "二次配方"
+      }
+    ],
+    "discovery": "两向量的平方模之和恒为2，故乘积只需要一个主元。",
+    "boundary": "平方界给绝对值上界；最大值仍需检查符号。",
+    "application_level": "fluent",
+    "mathematical_review": "AI re-derived; not independently reviewed",
+    "teaching_review": "hypothesis_only",
+    "solutions": [
+      {
+        "id": "ineq.v1.moscow1990.s1",
+        "method": "点积柯西",
+        "proof": "令 T=x²+y²。柯西给目标平方≤T(2−T)=1−(T−1)²≤1，故目标≤1。取 x,y≥0 且 x²+y²=1，目标等于1。",
+        "origin": "source-informed re-derivation"
+      },
+      {
+        "id": "ineq.v1.moscow1990.s2",
+        "method": "三角代换",
+        "proof": "令 x=sin A,y=sin B，A,B∈[−π/2,π/2]。根式为 cos A,cos B（非负），目标=sin(A+B)≤1。在 A+B=π/2 时取等。",
+        "origin": "alternative derivation"
+      }
+    ],
+    "database_links": [],
+    "teaching_evidence_status": "problem-based hypothesis; no student observations",
+    "application_level_scope": "application of the focal operation, not difficulty or measured learner ability"
+  },
+  {
+    "id": "ineq.v1.imosl2018",
+    "title": "IMOSL 2018 A7",
+    "sections": [
+      "2.5"
+    ],
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        74
+      ],
+      "source_label": "IMOSL 2018 A7",
+      "printed_pages": [
+        69
+      ]
+    },
+    "statement": "a,b,c,d≥0，a+b+c+d=100，求 S=∛[a/(b+7)]+∛[b/(c+7)]+∛[c/(d+7)]+∛[d/(a+7)] 的最大值。",
+    "equality": "最大值 8/∛7；(1,49,1,49) 及循环移位是取等见证。",
+    "operations": [
+      {
+        "id": "ineq.v1.imosl2018.op1",
+        "name": "Hölder 三因子分解"
+      },
+      {
+        "id": "ineq.v1.imosl2018.op2",
+        "name": "互补和式"
+      },
+      {
+        "id": "ineq.v1.imosl2018.op3",
+        "name": "二次配方"
+      },
+      {
+        "id": "ineq.v1.imosl2018.op4",
+        "name": "共同等号验证"
+      }
+    ],
+    "discovery": "将分式拆出 a/(a+7) 以与逆数和建立线性关系。",
+    "boundary": "本题核心工具是 Hölder，不能只标为普通柯西；这里未穷尽所有等号点。",
+    "application_level": "constructive",
+    "mathematical_review": "AI re-derived; not independently reviewed",
+    "teaching_review": "hypothesis_only",
+    "solutions": [
+      {
+        "id": "ineq.v1.imosl2018.s1",
+        "method": "Hölder 三因子分解",
+        "proof": "Hölder 对三因子 a+7,a/(a+7),1/(b+7)（循环）给 S³≤128(4−7T)T，其中 T=Σ1/(a+7)。二次配方得 (4−7T)T≤4/7，故 S≤8/∛7。取 (1,49,1,49)，三列因子成比例且 T=2/7。",
+        "origin": "source-informed re-derivation"
+      }
+    ],
+    "database_links": [],
+    "teaching_evidence_status": "problem-based hypothesis; no student observations",
+    "application_level_scope": "application of the focal operation, not difficulty or measured learner ability"
+  },
+  {
+    "id": "ineq.v1.csemo2017",
+    "title": "CSEMO 2017 Grade 11 P3",
+    "sections": [
+      "2.6"
+    ],
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        75
+      ],
+      "source_label": "CSEMO 2017 Grade 11 P3",
+      "printed_pages": [
+        70
+      ]
+    },
+    "statement": "a₁,…,a_{n+1}>0。证明 (Σ_{i=1}^n a_i)(Σ_{i=1}^n a_{i+1})≥(Σ a_i a_{i+1}/(a_i+a_{i+1}))(Σ(a_i+a_{i+1}))。",
+    "equality": "各 a_i/(a_i+a_{i+1}) 相同，即相邻项比固定（n=1 恒等）。",
+    "operations": [
+      {
+        "id": "ineq.v1.csemo2017.op1",
+        "name": "补项换向"
+      },
+      {
+        "id": "ineq.v1.csemo2017.op2",
+        "name": "分式柯西下界"
+      },
+      {
+        "id": "ineq.v1.csemo2017.op3",
+        "name": "调和型和式"
+      }
+    ],
+    "discovery": "柯西通常给平方分式下界；欲取上界，可将目标写为固定总量减去这种分式。",
+    "boundary": "“柯西求反”不是将柯西不等号直接反转。",
+    "application_level": "strategic",
+    "mathematical_review": "AI re-derived; not independently reviewed",
+    "teaching_review": "hypothesis_only",
+    "solutions": [
+      {
+        "id": "ineq.v1.csemo2017.s1",
+        "method": "补项换向",
+        "proof": "令 A=Σa_i,B=Σa_{i+1}。将每项改写 a_i−a_i²/(a_i+a_{i+1})。柯西给平方分式和≥A²/(A+B)，因此目标分式和≤A−A²/(A+B)=AB/(A+B)。",
+        "origin": "source-informed re-derivation"
+      }
+    ],
+    "database_links": [],
+    "teaching_evidence_status": "problem-based hypothesis; no student observations",
+    "application_level_scope": "application of the focal operation, not difficulty or measured learner ability"
+  },
+  {
+    "id": "ineq.v1.cwmi2010",
+    "title": "CWMI 2010 P4",
+    "sections": [
+      "2.7"
+    ],
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        80,
+        81
+      ],
+      "source_label": "CWMI 2010 P4",
+      "printed_pages": [
+        75,
+        76
+      ]
+    },
+    "statement": "a_i,b_i≥0，Σ(a_i+b_i)=1，Σi(a_i−b_i)=0，Σi²(a_i+b_i)=10。证明 max(a_k,b_k)≤10/(10+k²)。",
+    "equality": "若 k 整除10且 j=10/k≤n，可令 b_k=10/(10+k²)、a_j=k²/(10+k²)，其他为0，达到该界；其余 k 不宣称可达。",
+    "operations": [
+      {
+        "id": "ineq.v1.cwmi2010.op1",
+        "name": "冻结主元"
+      },
+      {
+        "id": "ineq.v1.cwmi2010.op2",
+        "name": "剩余质量与矩估计"
+      },
+      {
+        "id": "ineq.v1.cwmi2010.op3",
+        "name": "柯西消二次项"
+      }
+    ],
+    "discovery": "先固定待估系数，再用其他变量满足的质量、一阶矩和二阶矩约束。",
+    "boundary": "各矩非负，才可乘上界；常数是统一界，不必每个 k 都能达到。",
+    "application_level": "constructive",
+    "mathematical_review": "AI re-derived; not independently reviewed",
+    "teaching_review": "hypothesis_only",
+    "solutions": [
+      {
+        "id": "ineq.v1.cwmi2010.s1",
+        "method": "冻结主元",
+        "proof": "固定 t=b_k。由柯西 (Σa_i)(Σi²a_i)≥(Σia_i)²。三个矩分别满足 Σa_i≤1−t，Σi²a_i≤10−k²t，Σia_i=Σib_i≥kt。故 (1−t)(10−k²t)≥k²t²，化简即 t≤10/(10+k²)。交换 a,b 得另一界。",
+        "origin": "source-informed re-derivation"
+      }
+    ],
+    "database_links": [],
+    "teaching_evidence_status": "problem-based hypothesis; no student observations",
+    "application_level_scope": "application of the focal operation, not difficulty or measured learner ability"
+  },
+  {
+    "id": "ineq.v1.korea2005",
+    "title": "Korea Final Round 2005 P2",
+    "sections": [
+      "2.8"
+    ],
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        85
+      ],
+      "source_label": "Korea Final Round 2005 P2",
+      "printed_pages": [
+        80
+      ]
+    },
+    "statement": "a_i>0，证明对任意正整数 N，Σ_{k=1}^N [(a₁+…+a_k)/k]²≤4Σ_{k=1}^N a_k²。",
+    "equality": "正数列、有限 N 时严格；未在本档案中证明4为最优统一常数。",
+    "operations": [
+      {
+        "id": "ineq.v1.korea2005.op1",
+        "name": "前缀平均差分"
+      },
+      {
+        "id": "ineq.v1.korea2005.op2",
+        "name": "系数平衡"
+      },
+      {
+        "id": "ineq.v1.korea2005.op3",
+        "name": "望远镜消项"
+      },
+      {
+        "id": "ineq.v1.korea2005.op4",
+        "name": "整体柯西"
+      }
+    ],
+    "discovery": "从前缀平均的递推式反向表达 a_k，将局部二次余项配成相邻差。",
+    "boundary": "简版存在漏写平方/指标的排版问题，使用校对稿的正确差分形式。",
+    "application_level": "constructive",
+    "mathematical_review": "AI re-derived; not independently reviewed",
+    "teaching_review": "hypothesis_only",
+    "solutions": [
+      {
+        "id": "ineq.v1.korea2005.s1",
+        "method": "前缀平均差分",
+        "proof": "令 α₀=0,α_k=(a₁+…+a_k)/k，则 a_k=kα_k−(k−1)α_{k−1}。由 2uv≤u²+v²，α_k²−2α_ka_k≤(k−1)α_{k−1}²−kα_k²。求和望远镜相消得 Σα_k²≤2Σα_ka_k−Nα_N²≤2Σα_ka_k。再用柯西得 Σα_k²≤2√(Σα_k²·Σa_k²)，除以正平方根并平方。",
+        "origin": "source-informed re-derivation"
+      }
+    ],
+    "database_links": [],
+    "teaching_evidence_status": "problem-based hypothesis; no student observations",
+    "application_level_scope": "application of the focal operation, not difficulty or measured learner ability"
+  }
+]

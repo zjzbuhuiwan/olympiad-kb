@@ -1,0 +1,152 @@
+[
+  {
+    "id": "ineq.v1.profile.01",
+    "name": "补项与配权",
+    "tool": "AM–GM",
+    "case_ids": [
+      "ineq.v1.pol2001",
+      "ineq.v1.pol1995",
+      "ineq.v1.imosl1998a3",
+      "ineq.v1.imo2012p2",
+      "ineq.v1.pol2024"
+    ],
+    "research_insight": "先从目标幂次或等号倒推局部项数、权重；再检查附加项能否被整体约束吸收。",
+    "boundary": "局部等号可能不能同时成立；严格不等式与最优常数分开验证。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v1.profile.02",
+    "name": "根式与因式分解",
+    "tool": "AM–GM",
+    "case_ids": [
+      "ineq.v1.baltic2003",
+      "ineq.v1.romania2018",
+      "ineq.v1.apmo2005"
+    ],
+    "research_insight": "把根式识别为几何平均，借助条件选择能够消项或产生易估和式的因子。",
+    "boundary": "分式估计方向取决于分子符号与分母正性。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v1.profile.03",
+    "name": "幂次与指数配比",
+    "tool": "AM–GM / 恒等式",
+    "case_ids": [
+      "ineq.v1.russia1995",
+      "ineq.v1.usamo1997",
+      "ineq.v1.russia2013"
+    ],
+    "research_insight": "根据目标幂次、混合项或公共因子逆向设计放缩，必要时组合不同下界。",
+    "boundary": "高次幂并不对所有正数更大；权重与系数必须同步计算。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v1.profile.04",
+    "name": "分式微调与整体替换",
+    "tool": "AM–GM / Cauchy",
+    "case_ids": [
+      "ineq.v1.apmo2012",
+      "ineq.v1.korea2012",
+      "ineq.v1.japan2010",
+      "ineq.v1.imo2005p3"
+    ],
+    "research_insight": "目标分式先改写为能按指标消项、归一化、或直接合并的形式。",
+    "boundary": "遇到实数或零值先做符号与边界检查。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v1.profile.05",
+    "name": "循环结构与最优界",
+    "tool": "AM–GM / 图论",
+    "case_ids": [
+      "ineq.v1.zhautykov2019"
+    ],
+    "research_insight": "寻找比值闭环，使乘积相消；上、下确界由可行逼近族校准。",
+    "boundary": "此机制当前只有一道细标案例，不推断普遍适用。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v1.profile.06",
+    "name": "平方回收",
+    "tool": "恒等式 / AM–GM",
+    "case_ids": [
+      "ineq.v1.cps2012"
+    ],
+    "research_insight": "平方目标后重组交叉项，使部分表达式重新等于目标平方的固定倍数。",
+    "boundary": "移项需检查系数，最值需要等号见证。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v1.profile.07",
+    "name": "平方分子选择",
+    "tool": "Cauchy",
+    "case_ids": [
+      "ineq.v1.nordic2005",
+      "ineq.v1.imo1995p2",
+      "ineq.v1.korea2009",
+      "ineq.v1.korea2012"
+    ],
+    "research_insight": "先识别合并后的分子和、分母和，再决定如何将原分式写成平方分子。",
+    "boundary": "不是看到分式便使用柯西；须解释合并后的目标结构。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v1.profile.08",
+    "name": "重排与配权",
+    "tool": "Cauchy",
+    "case_ids": [
+      "ineq.v1.pol1998",
+      "ineq.v1.turkey2023",
+      "ineq.v1.cmo2003"
+    ],
+    "research_insight": "由交叉项、共享系数或约束选取分组与权重。",
+    "boundary": "取等是组间比例条件，不一定所有原变量相等。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v1.profile.09",
+    "name": "互补和式与二次配方",
+    "tool": "Cauchy / Hölder",
+    "case_ids": [
+      "ineq.v1.moscow1990",
+      "ineq.v1.imosl2018"
+    ],
+    "research_insight": "将两个或多个因子表达为同一辅助量的函数，再求二次式的界。",
+    "boundary": "Hölder 与普通柯西分开记录；必须检查全链条取等。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v1.profile.10",
+    "name": "补项换向",
+    "tool": "Cauchy",
+    "case_ids": [
+      "ineq.v1.csemo2017",
+      "ineq.v1.imo2005p3"
+    ],
+    "research_insight": "用总量减去平方分式和，将待求上界变成可用柯西的下界。",
+    "boundary": "不能直接反转柯西不等式。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v1.profile.11",
+    "name": "冻结主元与矩约束",
+    "tool": "Cauchy",
+    "case_ids": [
+      "ineq.v1.cwmi2010"
+    ],
+    "research_insight": "固定待估变量，把总质量和矩条件留给其余变量，再消元。",
+    "boundary": "统一界不代表每个主元都能达到。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v1.profile.12",
+    "name": "前缀和与系数平衡",
+    "tool": "Cauchy / 差分",
+    "case_ids": [
+      "ineq.v1.korea2005"
+    ],
+    "research_insight": "从前缀平均递推倒推局部差分，配成望远镜求和后使用整体柯西。",
+    "boundary": "有限长度严格性不等于统一常数的最佳性；该档案尚未证明最优常数。",
+    "evidence_status": "case-supported; not learner-validated"
+  }
+]

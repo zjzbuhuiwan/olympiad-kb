@@ -1,0 +1,969 @@
+[
+  {
+    "section": "1.1",
+    "title": "补项拆项与配权",
+    "printed_page": 1,
+    "pdf_page": 6,
+    "research_case_ids": [
+      "ineq.v1.pol2001",
+      "ineq.v1.pol1995",
+      "ineq.v1.imosl1998a3",
+      "ineq.v1.imo2012p2",
+      "ineq.v1.pol2024"
+    ],
+    "status": "representative_case_researched"
+  },
+  {
+    "section": "1.2",
+    "title": "均值处理根号",
+    "printed_page": 7,
+    "pdf_page": 12,
+    "research_case_ids": [
+      "ineq.v1.baltic2003",
+      "ineq.v1.romania2018"
+    ],
+    "status": "representative_case_researched"
+  },
+  {
+    "section": "1.3",
+    "title": "因式分解乘积结构的均值放缩",
+    "printed_page": 11,
+    "pdf_page": 16,
+    "research_case_ids": [
+      "ineq.v1.romania2018",
+      "ineq.v1.apmo2005"
+    ],
+    "status": "representative_case_researched"
+  },
+  {
+    "section": "1.4",
+    "title": "均值不等式的幂次中和",
+    "printed_page": 23,
+    "pdf_page": 28,
+    "research_case_ids": [
+      "ineq.v1.russia1995",
+      "ineq.v1.usamo1997"
+    ],
+    "status": "representative_case_researched"
+  },
+  {
+    "section": "1.5",
+    "title": "题目条件与均值的比例中和",
+    "printed_page": 33,
+    "pdf_page": 38,
+    "research_case_ids": [
+      "ineq.v1.russia2013"
+    ],
+    "status": "representative_case_researched"
+  },
+  {
+    "section": "1.6",
+    "title": "分式结构微调",
+    "printed_page": 36,
+    "pdf_page": 41,
+    "research_case_ids": [
+      "ineq.v1.apmo2012",
+      "ineq.v1.korea2012"
+    ],
+    "status": "representative_case_researched"
+  },
+  {
+    "section": "1.7",
+    "title": "有向圈与乘积相消",
+    "printed_page": 40,
+    "pdf_page": 45,
+    "research_case_ids": [
+      "ineq.v1.zhautykov2019"
+    ],
+    "status": "representative_case_researched"
+  },
+  {
+    "section": "1.8",
+    "title": "平方回收法",
+    "printed_page": 44,
+    "pdf_page": 49,
+    "research_case_ids": [
+      "ineq.v1.cps2012"
+    ],
+    "status": "representative_case_researched"
+  },
+  {
+    "section": "2.1",
+    "title": "主动选择平方分子",
+    "printed_page": 46,
+    "pdf_page": 51,
+    "research_case_ids": [
+      "ineq.v1.korea2012",
+      "ineq.v1.nordic2005",
+      "ineq.v1.imo1995p2",
+      "ineq.v1.korea2009"
+    ],
+    "status": "representative_case_researched"
+  },
+  {
+    "section": "2.2",
+    "title": "重排分组与配对",
+    "printed_page": 52,
+    "pdf_page": 57,
+    "research_case_ids": [
+      "ineq.v1.pol1998"
+    ],
+    "status": "representative_case_researched"
+  },
+  {
+    "section": "2.3",
+    "title": "分式整体替换",
+    "printed_page": 58,
+    "pdf_page": 63,
+    "research_case_ids": [
+      "ineq.v1.korea2012",
+      "ineq.v1.japan2010",
+      "ineq.v1.imo2005p3"
+    ],
+    "status": "representative_case_researched"
+  },
+  {
+    "section": "2.4",
+    "title": "配权柯西",
+    "printed_page": 64,
+    "pdf_page": 69,
+    "research_case_ids": [
+      "ineq.v1.turkey2023",
+      "ineq.v1.cmo2003"
+    ],
+    "status": "representative_case_researched"
+  },
+  {
+    "section": "2.5",
+    "title": "关联和式的二次放缩",
+    "printed_page": 66,
+    "pdf_page": 71,
+    "research_case_ids": [
+      "ineq.v1.moscow1990",
+      "ineq.v1.imosl2018"
+    ],
+    "status": "representative_case_researched"
+  },
+  {
+    "section": "2.6",
+    "title": "柯西求反",
+    "printed_page": 69,
+    "pdf_page": 74,
+    "research_case_ids": [
+      "ineq.v1.csemo2017"
+    ],
+    "status": "representative_case_researched"
+  },
+  {
+    "section": "2.7",
+    "title": "固定主元求界",
+    "printed_page": 75,
+    "pdf_page": 80,
+    "research_case_ids": [
+      "ineq.v1.cwmi2010"
+    ],
+    "status": "representative_case_researched"
+  },
+  {
+    "section": "2.8",
+    "title": "哈代型不等式与系数平衡",
+    "printed_page": 79,
+    "pdf_page": 84,
+    "research_case_ids": [
+      "ineq.v1.korea2005"
+    ],
+    "status": "representative_case_researched"
+  },
+  {
+    "section": "3.1",
+    "title": "糖水不等式",
+    "printed_page": 86,
+    "pdf_page": 91,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "3.2",
+    "title": "排序不等式",
+    "printed_page": 89,
+    "pdf_page": 94,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "3.3",
+    "title": "切比雪夫不等式与单调序列",
+    "printed_page": 94,
+    "pdf_page": 99,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "3.4",
+    "title": "切比雪夫联合技术",
+    "printed_page": 103,
+    "pdf_page": 108,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "3.5",
+    "title": "舒尔不等式",
+    "printed_page": 108,
+    "pdf_page": 113,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "3.6",
+    "title": "米尔黑德不等式",
+    "printed_page": 119,
+    "pdf_page": 124,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "3.7",
+    "title": "加权平均值不等式",
+    "printed_page": 121,
+    "pdf_page": 126,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "3.8",
+    "title": "康托罗维奇不等式",
+    "printed_page": 127,
+    "pdf_page": 132,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "3.9",
+    "title": "范数不等式",
+    "printed_page": 135,
+    "pdf_page": 140,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "3.10",
+    "title": "闵可夫斯基不等式",
+    "printed_page": 139,
+    "pdf_page": 144,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "3.11",
+    "title": "奥采尔不等式",
+    "printed_page": 143,
+    "pdf_page": 148,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "3.12",
+    "title": "伯努利型放缩",
+    "printed_page": 148,
+    "pdf_page": 153,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "4.1",
+    "title": "切线法",
+    "printed_page": 158,
+    "pdf_page": 163,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "4.2",
+    "title": "截线法",
+    "printed_page": 163,
+    "pdf_page": 168,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "4.3",
+    "title": "系数统一",
+    "printed_page": 167,
+    "pdf_page": 172,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "4.4",
+    "title": "局部多项式的构造",
+    "printed_page": 176,
+    "pdf_page": 181,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "4.5",
+    "title": "依符号调整权重",
+    "printed_page": 181,
+    "pdf_page": 186,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "4.6",
+    "title": "同号建立局部",
+    "printed_page": 187,
+    "pdf_page": 192,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "4.7",
+    "title": "余项配方的局部处理",
+    "printed_page": 192,
+    "pdf_page": 197,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "4.8",
+    "title": "周期分组与零项取等",
+    "printed_page": 199,
+    "pdf_page": 204,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "4.9",
+    "title": "距离限制的局部",
+    "printed_page": 202,
+    "pdf_page": 207,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "4.10",
+    "title": "离散降次放缩",
+    "printed_page": 208,
+    "pdf_page": 213,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "4.11",
+    "title": "辅助多项式构造",
+    "printed_page": 213,
+    "pdf_page": 218,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "5.1",
+    "title": "拉格朗日恒等式",
+    "printed_page": 221,
+    "pdf_page": 226,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "5.2",
+    "title": "阿贝尔变换",
+    "printed_page": 234,
+    "pdf_page": 239,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "5.3",
+    "title": "平均值作差与和式变换",
+    "printed_page": 246,
+    "pdf_page": 251,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "5.4",
+    "title": "实部虚部分离恒等式",
+    "printed_page": 248,
+    "pdf_page": 253,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "5.5",
+    "title": "拉格朗日插值公式的衍生物",
+    "printed_page": 251,
+    "pdf_page": 256,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "5.6",
+    "title": "将分母写成一段积分恒等式",
+    "printed_page": 253,
+    "pdf_page": 258,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "5.7",
+    "title": "配方法",
+    "printed_page": 257,
+    "pdf_page": 262,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "5.8",
+    "title": "SOS-Schur 差分法",
+    "printed_page": 262,
+    "pdf_page": 267,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "5.9",
+    "title": "舒尔差分恒等式",
+    "printed_page": 267,
+    "pdf_page": 272,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "5.10",
+    "title": "部分和平方分解",
+    "printed_page": 273,
+    "pdf_page": 278,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "6.1",
+    "title": "只去证明最简命题",
+    "printed_page": 283,
+    "pdf_page": 288,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "6.2",
+    "title": "切断归纳法",
+    "printed_page": 290,
+    "pdf_page": 295,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "6.3",
+    "title": "嫁接归纳法",
+    "printed_page": 295,
+    "pdf_page": 300,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "6.4",
+    "title": "归纳再赋值",
+    "printed_page": 298,
+    "pdf_page": 303,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "6.5",
+    "title": "调整归纳法",
+    "printed_page": 305,
+    "pdf_page": 310,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "7.1",
+    "title": "缺元求导法",
+    "printed_page": 312,
+    "pdf_page": 317,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "7.2",
+    "title": "极值点偏移",
+    "printed_page": 315,
+    "pdf_page": 320,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "7.3",
+    "title": "二次函数的调整法",
+    "printed_page": 320,
+    "pdf_page": 325,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "7.4",
+    "title": "整体平移与降维",
+    "printed_page": 325,
+    "pdf_page": 330,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "7.5",
+    "title": "合并变量",
+    "printed_page": 331,
+    "pdf_page": 336,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "7.6",
+    "title": "优超关系与卡拉玛特不等式",
+    "printed_page": 338,
+    "pdf_page": 343,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "7.7",
+    "title": "拉格朗日乘子法",
+    "printed_page": 346,
+    "pdf_page": 351,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "7.8",
+    "title": "SMV 冻结变量",
+    "printed_page": 359,
+    "pdf_page": 364,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "8.1",
+    "title": "整体换元简化",
+    "printed_page": 368,
+    "pdf_page": 373,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "8.2",
+    "title": "换元补全对称性",
+    "printed_page": 372,
+    "pdf_page": 377,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "8.3",
+    "title": "乘积条件下的分式均值配组",
+    "printed_page": 375,
+    "pdf_page": 380,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "8.4",
+    "title": "减少变元",
+    "printed_page": 378,
+    "pdf_page": 383,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "8.5",
+    "title": "利用条件补齐次数",
+    "printed_page": 379,
+    "pdf_page": 384,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "8.6",
+    "title": "海伦恒等式",
+    "printed_page": 383,
+    "pdf_page": 388,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "8.7",
+    "title": "循环分式恒等式",
+    "printed_page": 386,
+    "pdf_page": 391,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "8.8",
+    "title": "三元奇次幂差的因式分解",
+    "printed_page": 392,
+    "pdf_page": 397,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "8.9",
+    "title": "三次曲线恒等式",
+    "printed_page": 396,
+    "pdf_page": 401,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "8.10",
+    "title": "初等对称多项式整体换元",
+    "printed_page": 403,
+    "pdf_page": 408,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "9.1",
+    "title": "平方消去绝对值",
+    "printed_page": 408,
+    "pdf_page": 413,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "9.2",
+    "title": "同号差的绝对值估计",
+    "printed_page": 412,
+    "pdf_page": 417,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "9.3",
+    "title": "三角不等式与线性代换",
+    "printed_page": 416,
+    "pdf_page": 421,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "9.4",
+    "title": "绝对值的几何意义",
+    "printed_page": 420,
+    "pdf_page": 425,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "9.5",
+    "title": "加权分配",
+    "printed_page": 425,
+    "pdf_page": 430,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "9.6",
+    "title": "绝对最小最大值恒等式",
+    "printed_page": 429,
+    "pdf_page": 434,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "9.7",
+    "title": "示性函数",
+    "printed_page": 432,
+    "pdf_page": 437,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "9.8",
+    "title": "复数模平方的代数变形",
+    "printed_page": 437,
+    "pdf_page": 442,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "9.9",
+    "title": "从几何意义看复数不等式",
+    "printed_page": 444,
+    "pdf_page": 449,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "9.10",
+    "title": "复数不等式中的投影",
+    "printed_page": 454,
+    "pdf_page": 459,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "9.11",
+    "title": "离散傅里叶变换",
+    "printed_page": 459,
+    "pdf_page": 464,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "9.12",
+    "title": "Fejer-Riesz 谱因子分解",
+    "printed_page": 464,
+    "pdf_page": 469,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "10.1",
+    "title": "距离构造与三角不等式",
+    "printed_page": 471,
+    "pdf_page": 476,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "10.2",
+    "title": "向量构造与范数估计",
+    "printed_page": 473,
+    "pdf_page": 478,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "10.3",
+    "title": "三角代换一",
+    "printed_page": 476,
+    "pdf_page": 481,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "10.4",
+    "title": "三角代换二",
+    "printed_page": 479,
+    "pdf_page": 484,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "10.5",
+    "title": "三角解题系统",
+    "printed_page": 485,
+    "pdf_page": 490,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "10.6",
+    "title": "嵌入不等式",
+    "printed_page": 489,
+    "pdf_page": 494,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "10.7",
+    "title": "Gerretsen 不等式",
+    "printed_page": 492,
+    "pdf_page": 497,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "10.8",
+    "title": "Hadwiger-Finsler 不等式",
+    "printed_page": 496,
+    "pdf_page": 501,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "10.9",
+    "title": "A.Oppenheim 不等式",
+    "printed_page": 499,
+    "pdf_page": 504,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "10.10",
+    "title": "Blundon 不等式",
+    "printed_page": 500,
+    "pdf_page": 505,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "11.1",
+    "title": "离散型组合极值不等式",
+    "printed_page": 502,
+    "pdf_page": 507,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "11.2",
+    "title": "正负讨论估计",
+    "printed_page": 510,
+    "pdf_page": 515,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "11.3",
+    "title": "正负分组与总量估计",
+    "printed_page": 513,
+    "pdf_page": 518,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "11.4",
+    "title": "离散介值法",
+    "printed_page": 519,
+    "pdf_page": 524,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "11.5",
+    "title": "协调舍入",
+    "printed_page": 524,
+    "pdf_page": 529,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "11.6",
+    "title": "标杆下的分组补偿",
+    "printed_page": 529,
+    "pdf_page": 534,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "11.7",
+    "title": "以一对极大配对控制整体",
+    "printed_page": 535,
+    "pdf_page": 540,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "11.8",
+    "title": "交替结构与奇偶性",
+    "printed_page": 540,
+    "pdf_page": 545,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "11.9",
+    "title": "图连边交叉项放缩",
+    "printed_page": 549,
+    "pdf_page": 554,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "11.10",
+    "title": "受限配对的分组补删",
+    "printed_page": 557,
+    "pdf_page": 562,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "11.11",
+    "title": "统计不小于j 的项数",
+    "printed_page": 559,
+    "pdf_page": 564,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "11.12",
+    "title": "数学期望",
+    "printed_page": 566,
+    "pdf_page": 571,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "12.1",
+    "title": "非对称处理：可构成三角形",
+    "printed_page": 573,
+    "pdf_page": 578,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "12.2",
+    "title": "非对称处理：主元",
+    "printed_page": 577,
+    "pdf_page": 582,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "12.3",
+    "title": "非对称处理：分段",
+    "printed_page": 583,
+    "pdf_page": 588,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "12.4",
+    "title": "非对称处理：坍缩",
+    "printed_page": 586,
+    "pdf_page": 591,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "12.5",
+    "title": "单调函数的几何化考虑",
+    "printed_page": 592,
+    "pdf_page": 597,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "12.6",
+    "title": "含高斯取整的不等式",
+    "printed_page": 597,
+    "pdf_page": 602,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "12.7",
+    "title": "凹凸数列中的不等式",
+    "printed_page": 604,
+    "pdf_page": 609,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "12.8",
+    "title": "幂运算结构保持",
+    "printed_page": 613,
+    "pdf_page": 618,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  },
+  {
+    "section": "12.9",
+    "title": "涉及抽象函数的不等式",
+    "printed_page": 616,
+    "pdf_page": 621,
+    "research_case_ids": [],
+    "status": "source_catalog_only"
+  }
+]
