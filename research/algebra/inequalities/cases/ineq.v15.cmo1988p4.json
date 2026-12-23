@@ -1,0 +1,135 @@
+{
+  "id": "ineq.v15.cmo1988p4",
+  "title": "CMO 1988 P4",
+  "statement": "(a) 正数a,b,c满足(Σa²)²>2Σa⁴，证可构成三角形。(b) n>3，正数xᵢ满足(Σxᵢ²)²>(n−1)Σxᵢ⁴，证任意三个可构成三角形。",
+  "equality": "严格题设排除退化；n−1锐：取(1,1,2,√3,…,√3)，首三项退化，比例(Σx²)²/Σx⁴=n−1。",
+  "boundary": "Heron是代数恒等式；几何面积仅在三角形域成立。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "8.6"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      391
+    ],
+    "source_label": "CMO 1988 P4"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v15.cmo1988p4.s1",
+      "method": "把代数条件解释为三角关系",
+      "sections": [
+        "8.6"
+      ],
+      "proof": "(a) Heron代数恒等式H=(a+b+c)(a+b−c)(a+c−b)(b+c−a)=(Σa²)²−2Σa⁴。排序a≤b≤c，除a+b−c外各因子正，故H>0推出三角形。(b) 若某三个不成三角形，记其四次和T，则其平方和≤√(2T)。剩余项加入后，用柯西于(√T,x₄²,…,xₙ²)与(√2,1,…,1)，得总平方和的平方≤(n−1)Σxᵢ⁴，矛盾。",
+      "mechanism": "Heron符号与分组柯西",
+      "strategy_group": "Heron符号与分组柯西",
+      "prerequisites": [
+        "Heron恒等式",
+        "排序",
+        "反证",
+        "加权柯西",
+        "锐常数",
+        "代入"
+      ],
+      "teaching_comparison": "先核验数学事实，再依专业任务选择说明方式；不预设评分或学习表现。",
+      "source_pdf_pages": [
+        391
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v15.cmo1988p4.op1",
+        "ineq.v15.cmo1988p4.op2",
+        "ineq.v15.cmo1988p4.op3"
+      ],
+      "method_links": [
+        {
+          "section": "8.6",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "正边长候选",
+        "invariant": "Heron恒等式",
+        "progress": "非三角形推出反向全局界",
+        "closure": "反证中分组合法",
+        "termination": "一次分组柯西"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v15.cmo1988p4.op1",
+      "solution_id": "ineq.v15.cmo1988p4.s1",
+      "name": "把代数条件解释为三角关系",
+      "role": "breakthrough",
+      "mathematical_content": "H符号等于a+b−c符号",
+      "prerequisites": [
+        "Heron恒等式",
+        "排序"
+      ],
+      "four_dimensions": {
+        "knowledge": "Heron恒等式；排序",
+        "operation": "H符号等于a+b−c符号",
+        "discovery": "四次对称式与三边和差积相符",
+        "understanding": "不必先假定三角形存在，恒等式全域成立"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v15.cmo1988p4.op2",
+      "solution_id": "ineq.v15.cmo1988p4.s1",
+      "name": "反证并组织异常三元组",
+      "role": "breakthrough",
+      "mathematical_content": "系数平方和2+(n−3)=n−1",
+      "prerequisites": [
+        "反证",
+        "加权柯西"
+      ],
+      "four_dimensions": {
+        "knowledge": "反证；加权柯西",
+        "operation": "系数平方和2+(n−3)=n−1",
+        "discovery": "单个坏三元组提供平方和与四次和的因子2，再与其他项合并",
+        "understanding": "必须选同一个坏三元组"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v15.cmo1988p4.op3",
+      "solution_id": "ineq.v15.cmo1988p4.s1",
+      "name": "边界见证",
+      "role": "support",
+      "mathematical_content": "(1,1,2,√3,…)实现边界",
+      "prerequisites": [
+        "锐常数",
+        "代入"
+      ],
+      "four_dimensions": {
+        "knowledge": "锐常数；代入",
+        "operation": "(1,1,2,√3,…)实现边界",
+        "discovery": null,
+        "understanding": "不把严格条件改成≥"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "四次对称式与三边和差积相符",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 25413,
+      "source_id": "aops:20260823205341857599_12911",
+      "source": "China National Olympiad | 1988 China National Olympiad | National and Regional Contests",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+      "question_sha256": "8a9a7df5f836e3eff4a5f6cd3caee7da675be546fb440c0b7485db39b8d5f0cf",
+      "question_snapshot": "(1) 设 $a,b,c$ 为正实数，满足 $(a^2+b^2+c^2)^2>2(a^4+b^4+c^4)$。证明 $a,b,c$ 可以分别作为三角形三条边的长度。\n(2) 设 $a_1,a_2,\\dots ,a_n$ 为 $n$（$n>3$）个正实数，满足 $(a_1^2+a_2^2+\\dots +a_n^2)^2>(n-1)(a_1^4+ a_2^4+\\dots +a_n^4)$。证明 $a_1,a_2,\\dots ,a_n$ 中任意三个都可以分别作为三角形三条边的长度。"
+    }
+  ],
+  "annotation_status": "v1.5 detailed"
+}

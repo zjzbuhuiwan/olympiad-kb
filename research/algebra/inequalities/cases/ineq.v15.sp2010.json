@@ -1,0 +1,123 @@
+{
+  "id": "ineq.v15.sp2010",
+  "title": "Saint Petersburg MO 2010 Grade 11 P6",
+  "statement": "正数a,b,c满足ab+bc+ca=a+b+c。证明a+b+c+1≥4abc。",
+  "equality": "当且仅当x=y=z=1，即a=b=c=1。",
+  "boundary": "把换元后的实数直接当正数是错误。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "8.1"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      375,
+      376
+    ],
+    "source_label": "Saint Petersburg MO 2010 Grade 11 P6"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v15.sp2010.s1",
+      "method": "将非齐次条件平移",
+      "sections": [
+        "8.1"
+      ],
+      "proof": "置x=2a−1,y=2b−1,z=2c−1，均>−1，条件化为xy+yz+zx=3，目标等价xyz≤1。若xyz≤0立即成立；若三数全正，AM–GM给3≥3(xyz)^(2/3)。若恰两个负数x,y且z>0，则xy<1，z(x+y)<0，与xy+yz+zx=3矛盾。",
+      "mechanism": "仿射换元与符号域",
+      "strategy_group": "仿射换元与符号域",
+      "prerequisites": [
+        "对称式",
+        "仿射换元",
+        "符号",
+        "不等式",
+        "AM-GM"
+      ],
+      "teaching_comparison": "先核验数学事实，再依专业任务选择说明方式；不预设评分或学习表现。",
+      "source_pdf_pages": [
+        375,
+        376
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v15.sp2010.op1",
+        "ineq.v15.sp2010.op2",
+        "ineq.v15.sp2010.op3"
+      ],
+      "method_links": [
+        {
+          "section": "8.1",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "原变量正；新变量>−1",
+        "invariant": "条件等价为q=3",
+        "progress": "符号分类后控制乘积",
+        "closure": "逆变换a=(x+1)/2",
+        "termination": "有限分类"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v15.sp2010.op1",
+      "solution_id": "ineq.v15.sp2010.s1",
+      "name": "将非齐次条件平移",
+      "role": "breakthrough",
+      "mathematical_content": "x=2a−1，q=3，目标r≤1",
+      "prerequisites": [
+        "对称式",
+        "仿射换元"
+      ],
+      "four_dimensions": {
+        "knowledge": "对称式；仿射换元",
+        "operation": "x=2a−1，q=3，目标r≤1",
+        "discovery": "乘积展开含一次、二次项，与题设关系匹配",
+        "understanding": "新变量可能负"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v15.sp2010.op2",
+      "solution_id": "ineq.v15.sp2010.s1",
+      "name": "检查符号分支",
+      "role": "breakthrough",
+      "mathematical_content": "x,y∈(−1,0)⇒xy<1",
+      "prerequisites": [
+        "符号",
+        "不等式"
+      ],
+      "four_dimensions": {
+        "knowledge": "符号；不等式",
+        "operation": "x,y∈(−1,0)⇒xy<1",
+        "discovery": "几何平均只能用于正项，先排除两负一正",
+        "understanding": "零项直接处理"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v15.sp2010.op3",
+      "solution_id": "ineq.v15.sp2010.s1",
+      "name": "均值取等",
+      "role": "support",
+      "mathematical_content": "q≥3r^(2/3)",
+      "prerequisites": [
+        "AM-GM"
+      ],
+      "four_dimensions": {
+        "knowledge": "AM-GM",
+        "operation": "q≥3r^(2/3)",
+        "discovery": null,
+        "understanding": "全正等号唯一"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "乘积展开含一次、二次项，与题设关系匹配",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.5 detailed"
+}

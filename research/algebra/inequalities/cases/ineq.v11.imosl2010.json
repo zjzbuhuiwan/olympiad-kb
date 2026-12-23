@@ -1,0 +1,126 @@
+{
+  "id": "ineq.v11.imosl2010",
+  "title": "IMOSL 2010 A2",
+  "statement": "实数a,b,c,d满足Σa=6、Σa²=12。证明36≤4Σa³−Σa⁴≤48。",
+  "equality": "下界：(3,1,1,1)的排列；上界：(0,2,2,2)的排列。",
+  "boundary": "此题允许负数；平移后变量也可负。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "3.9"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      141,
+      142
+    ],
+    "source_label": "IMOSL 2010 A2"
+  },
+  "solutions": [
+    {
+      "method": "平移消三次与范数比较",
+      "sections": [
+        "3.9"
+      ],
+      "proof": "令x_i=a_i−1，则Σx_i=2、Σx_i²=4。展开4(x+1)³−(x+1)⁴=−x⁴+6x²+8x+3，故目标=52−Σx_i⁴。由Σx_i⁴≤(Σx_i²)²≤4Σx_i⁴，得4≤Σx_i⁴≤16。上界的四次和仅一个非零，和为2故该项2；下界的四次和要求|x_i|=1，和为2故三个1一个−1。",
+      "mechanism": "平移降复杂度与范数",
+      "prerequisites": [
+        "二项式展开",
+        "柯西"
+      ],
+      "teaching_comparison": "解释为何平移1，较直接套范数更重要。",
+      "source_pdf_pages": [
+        141,
+        142
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.imosl2010.s1",
+      "operation_ids": [
+        "ineq.v11.imosl2010.op1",
+        "ineq.v11.imosl2010.op2",
+        "ineq.v11.imosl2010.op3"
+      ],
+      "strategy_group": "平移降复杂度与范数",
+      "method_links": [
+        {
+          "section": "3.9",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "name": "消三次的平移",
+      "role": "breakthrough",
+      "mathematical_content": "a=x+1 消去x³项，使目标只依赖四次和",
+      "prerequisites": [
+        "二项展开",
+        "平移"
+      ],
+      "four_dimensions": {
+        "knowledge": "二项展开；平移",
+        "operation": "a=x+1 消去x³项，使目标只依赖四次和",
+        "discovery": "最高次项的平移可调下一次项系数；题设恰给一二次和。",
+        "understanding": "不能忽略平移后新增常数及低次项。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.imosl2010.op1",
+      "solution_id": "ineq.v11.imosl2010.s1"
+    },
+    {
+      "name": "双向四次和比较",
+      "role": "support",
+      "mathematical_content": "Σx⁴≤(Σx²)²≤4Σx⁴",
+      "prerequisites": [
+        "平方展开",
+        "柯西"
+      ],
+      "four_dimensions": {
+        "knowledge": "平方展开；柯西",
+        "operation": "Σx⁴≤(Σx²)²≤4Σx⁴",
+        "discovery": "固定二次和后比较四次和。",
+        "understanding": "两个方向的等号结构不同。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.imosl2010.op2",
+      "solution_id": "ineq.v11.imosl2010.s1"
+    },
+    {
+      "name": "等号可行性",
+      "role": "support",
+      "mathematical_content": "由Σx=2筛选两端构型",
+      "prerequisites": [
+        "符号分类",
+        "线性和"
+      ],
+      "four_dimensions": {
+        "knowledge": "符号分类；线性和",
+        "operation": "由Σx=2筛选两端构型",
+        "discovery": null,
+        "understanding": "范数等号还需满足剩余条件。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.imosl2010.op3",
+      "solution_id": "ineq.v11.imosl2010.s1"
+    }
+  ],
+  "discovery": "最高次项的平移可调下一次项系数；题设恰给一二次和。",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 9464,
+      "source_id": "加试:1302",
+      "source": "IMOSL代数2010第2题",
+      "raw_score": 3.2,
+      "calibrated_score": 3.2,
+      "statement_match": "一二次约束及双侧目标一致",
+      "question_sha256": "3127d7d59acae19497d160f9f7dbfd91896414af899f1dfa7851257ba4d9947c",
+      "question_snapshot": "设实数 $a,b,c,d$ 满足 $a + b + c + d = 6$, $a^2 + b^2 + c^2 + d^2 = 12$. 求证：$$36 \\le 4(a^3 + b^3 + c^3 + d^3) - (a^4 + b^4 + c^4 + d^4) \\le 48.$$"
+    }
+  ],
+  "annotation_status": "v1.1 detailed"
+}

@@ -1,0 +1,152 @@
+{
+  "id": "ineq.v13.imo2021p2",
+  "title": "IMO 2021 P2",
+  "statement": "实数x₁,…,xₙ，n≥1。证明Σ_{i,j}√|xᵢ−xⱼ|≤Σ_{i,j}√|xᵢ+xⱼ|。",
+  "equality": "本档证明不等式，不穷尽等号构型。",
+  "boundary": "不可跨过断点使用全局凹性。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "6.5",
+    "7.4"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      311
+    ],
+    "source_label": "IMO 2021 P2"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v13.imo2021p2.s1",
+      "method": "识别平移自由度",
+      "sections": [
+        "6.5",
+        "7.4"
+      ],
+      "proof": "强归纳，n=0,1显然。左侧整体平移不变；设f(λ)=Σ√|xᵢ+xⱼ−λ|。若没有零和数对，在0两侧相邻的数对和之间（两侧皆有时）f是凹函数，取一个端点使f不增；若所有和同号，向离0最近的和移动也使f不增。平移xᵢ→xᵢ−λ/2，制造零和对。若某xᵢ=0，删除它时两边涉及该下标的项完全相同；若xᵢ=−xⱼ，删除两者时涉及该对的各项总和相同（包括对内四个有序项）。归纳结束。",
+      "mechanism": "平移制造零和对",
+      "strategy_group": "平移制造零和对",
+      "prerequisites": [
+        "绝对值",
+        "平移不变性",
+        "平方根凹性",
+        "端点极值",
+        "有序对计数",
+        "强归纳"
+      ],
+      "teaching_comparison": "关注局部构造的动机、合法性及全局证明义务；非学生实测。",
+      "source_pdf_pages": [
+        311
+      ],
+      "origin": "source-informed independent re-derivation",
+      "operation_ids": [
+        "ineq.v13.imo2021p2.op1",
+        "ineq.v13.imo2021p2.op2",
+        "ineq.v13.imo2021p2.op3"
+      ],
+      "method_links": [
+        {
+          "section": "6.5",
+          "relationship": "research association"
+        },
+        {
+          "section": "7.4",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "任意实数组",
+        "invariant": "左边差和",
+        "progress": "右边不增",
+        "closure": "零项/相反数对删除后仍为任意实数组",
+        "termination": "强归纳n减1或2"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v13.imo2021p2.op1",
+      "solution_id": "ineq.v13.imo2021p2.s1",
+      "name": "识别平移自由度",
+      "role": "breakthrough",
+      "mathematical_content": "xᵢ→xᵢ−λ/2",
+      "prerequisites": [
+        "绝对值",
+        "平移不变性"
+      ],
+      "four_dimensions": {
+        "knowledge": "绝对值；平移不变性",
+        "operation": "xᵢ→xᵢ−λ/2",
+        "discovery": "左边仅含差，可调右边而不改变左边",
+        "understanding": "右侧参数是λ"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.imo2021p2.op2",
+      "solution_id": "ineq.v13.imo2021p2.s1",
+      "name": "按断点凹性制造退化",
+      "role": "breakthrough",
+      "mathematical_content": "选相邻断点使f≤f(0)",
+      "prerequisites": [
+        "平方根凹性",
+        "端点极值"
+      ],
+      "four_dimensions": {
+        "knowledge": "平方根凹性；端点极值",
+        "operation": "选相邻断点使f≤f(0)",
+        "discovery": "在没有符号变化的区间内每个根式凹",
+        "understanding": "单侧情况另证；不能声称全局凹"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.imo2021p2.op3",
+      "solution_id": "ineq.v13.imo2021p2.s1",
+      "name": "删除对称对象",
+      "role": "breakthrough",
+      "mathematical_content": "删1或2个变量",
+      "prerequisites": [
+        "有序对计数",
+        "强归纳"
+      ],
+      "four_dimensions": {
+        "knowledge": "有序对计数；强归纳",
+        "operation": "删1或2个变量",
+        "discovery": "零项或相反数对让两侧相关项配对",
+        "understanding": "对内项也要计入"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "左边仅含差，可调右边而不改变左边",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 9263,
+      "source_id": "加试:1072",
+      "source": "IMO2021第2题",
+      "raw_score": 5.1,
+      "calibrated_score": 5.1,
+      "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+      "question_sha256": "510674dff83b42cd1680c6c3874503beeb03a345e07474055654143da6d87b64",
+      "question_snapshot": "设 $n$ 是正整数，$x_1, x_2, \\cdots, x_n$ 是实数。求证：\n$$\n\\sum_{i=1}^{n}\\sum_{j=1}^{n}\\sqrt{|x_i - x_j|} \\le \\sum_{i=1}^{n}\\sum_{j=1}^{n}\\sqrt{|x_i + x_j|}.\n$$"
+    },
+    {
+      "bank": "aops",
+      "id": 19706,
+      "source_id": "aops:20260823205341794699_7204",
+      "source": "International Contests | 2021 IMO | IMO",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked core mathematical statement against PDF; not official-source verification; AoPS omits explicit positive-integer n wording, implicit finite list",
+      "question_sha256": "a1adc0b8f2558b6c22712edd785cf487428829294648b44fa310fefa748d7b73",
+      "question_snapshot": "证明不等式 \\[\\sum_{i=1}^n \\sum_{j=1}^n \\sqrt{|x_i-x_j|}\\leqslant \\sum_{i=1}^n \\sum_{j=1}^n \\sqrt{|x_i+x_j|}\\] 对所有实数 $x_1,\\ldots x_n.$ 成立。"
+    }
+  ],
+  "annotation_status": "v1.3 detailed"
+}

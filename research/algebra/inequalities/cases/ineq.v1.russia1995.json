@@ -1,0 +1,48 @@
+{
+  "id": "ineq.v1.russia1995",
+  "title": "Russian Federal 1995 Grade 9 P1",
+  "sections": [
+    "1.4"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      29
+    ],
+    "source_label": "Russian Federal 1995 Grade 9 P1",
+    "printed_pages": [
+      24
+    ]
+  },
+  "statement": "x,y>0。证明 x/(x⁴+y²)+y/(y⁴+x²)≤1/(xy)。",
+  "equality": "两步等号要求 x²=y 且 y²=x，所以 x=y=1。",
+  "operations": [
+    {
+      "id": "ineq.v1.russia1995.op1",
+      "name": "幂次中和"
+    },
+    {
+      "id": "ineq.v1.russia1995.op2",
+      "name": "分式上界"
+    }
+  ],
+  "discovery": "从目标 xy 倒推分母应至少有 x²y 或 y²x。",
+  "boundary": "不能把任一正实数的高次幂直接当成较大的量。",
+  "application_level": "basic",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "solutions": [
+    {
+      "id": "ineq.v1.russia1995.s1",
+      "method": "幂次中和",
+      "proof": "x⁴+y²≥2x²y，y⁴+x²≥2y²x；两个分式分别≤1/(2xy)，相加。",
+      "origin": "source-informed re-derivation",
+      "section_status": "case-level only; proof-level mapping pending",
+      "strategy_group": null
+    }
+  ],
+  "database_links": [],
+  "teaching_evidence_status": "problem-based hypothesis; no student observations",
+  "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
+  "annotation_status": "v1.0 original; detailed annotation pending"
+}

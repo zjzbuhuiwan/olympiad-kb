@@ -1,0 +1,111 @@
+{
+  "id": "ineq.v11.imosl1979",
+  "title": "IMOSL 1979 Q15",
+  "statement": "求所有实数a，使存在x₁,…,x₅≥0满足Σkx_k=a，Σk³x_k=a²，Σk⁵x_k=a³ (k=1,…,5)。",
+  "equality": "a∈{0,1,4,9,16,25}；a=j²时可取x_j=j，其余0。",
+  "boundary": "权重非负是从总和为零推出逐项为零的关键。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "4.11"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      219
+    ],
+    "source_label": "IMOSL 1979 Q15"
+  },
+  "solutions": [
+    {
+      "method": "构造矩差平方",
+      "sections": [
+        "4.11"
+      ],
+      "proof": "第一式给a≥0。利用三式构造Σ k(k²−a)²x_k=a³−2a·a²+a²·a=0。各项非负。若a>0，至少一项x_j>0，则a=j²。反之 a=0取全零；a=j²取x_j=j，其余0。",
+      "mechanism": "非负矩证书",
+      "prerequisites": [
+        "平方展开",
+        "非负和"
+      ],
+      "teaching_comparison": "可与CWMI2010固定主元矩约束比较。",
+      "source_pdf_pages": [
+        219
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.imosl1979.s1",
+      "operation_ids": [
+        "ineq.v11.imosl1979.op1",
+        "ineq.v11.imosl1979.op2",
+        "ineq.v11.imosl1979.op3"
+      ],
+      "strategy_group": "非负矩证书",
+      "method_links": [
+        {
+          "section": "4.11",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "name": "将矩条件识别为零方差",
+      "role": "breakthrough",
+      "mathematical_content": "把k³与k⁵写成k·k²、k·(k²)²，构造 k(k²−a)²",
+      "prerequisites": [
+        "平方展开",
+        "矩/加权和"
+      ],
+      "four_dimensions": {
+        "knowledge": "平方展开；矩/加权和",
+        "operation": "把k³与k⁵写成k·k²、k·(k²)²，构造 k(k²−a)²",
+        "discovery": "三式依次像总质量、一次矩和二次矩，且恰好满足平方和消去。",
+        "understanding": "并非一般矩问题都能推出集中支持，关键是这个平方和恰为0。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.imosl1979.op1",
+      "solution_id": "ineq.v11.imosl1979.s1"
+    },
+    {
+      "name": "零和推出支持集",
+      "role": "support",
+      "mathematical_content": "k(k²−a)²x_k=0；若x_j>0则a=j²",
+      "prerequisites": [
+        "非负和",
+        "必要条件"
+      ],
+      "four_dimensions": {
+        "knowledge": "非负和；必要条件",
+        "operation": "k(k²−a)²x_k=0；若x_j>0则a=j²",
+        "discovery": null,
+        "understanding": "非负权不能省。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.imosl1979.op2",
+      "solution_id": "ineq.v11.imosl1979.s1"
+    },
+    {
+      "name": "构造充分性",
+      "role": "routine",
+      "mathematical_content": "x_j=j满足三式",
+      "prerequisites": [
+        "代入验证"
+      ],
+      "four_dimensions": {
+        "knowledge": "代入验证",
+        "operation": "x_j=j满足三式",
+        "discovery": null,
+        "understanding": "必要值域与实际可行性分开。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.imosl1979.op3",
+      "solution_id": "ineq.v11.imosl1979.s1"
+    }
+  ],
+  "discovery": "三式依次像总质量、一次矩和二次矩，且恰好满足平方和消去。",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.1 detailed"
+}

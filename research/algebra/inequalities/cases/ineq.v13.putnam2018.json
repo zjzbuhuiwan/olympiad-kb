@@ -1,0 +1,140 @@
+{
+  "id": "ineq.v13.putnam2018",
+  "title": "Putnam 2018 A3",
+  "statement": "实数x₁,…,x₁₀满足Σcos xᵢ=0。求Σcos(3xᵢ)最大值。",
+  "equality": "最大480/49；三个1和七个−3/7的余弦值为见证。本档不声称所有最优构型。",
+  "boundary": "取等结构是一个代表最大点的结构。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "7.3"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      327
+    ],
+    "source_label": "Putnam 2018 A3"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v13.putnam2018.s1",
+      "method": "三倍角降维",
+      "sections": [
+        "7.3"
+      ],
+      "proof": "置zᵢ=cos xᵢ∈[−1,1]，目标4Σzᵢ³。紧集有最大点，选其中等于1的坐标最多者。取两个均非1的坐标，和s，保持和时立方和=s³/4+3s(t−s/2)²。s>0时严格凸且两坐标均非1，移端点严格增；s=0时可改为(1,−1)保持目标而增加1的个数；s<0时严格凹，最大只能在两值相等处。故非1坐标都相等。若d个1，d=0,…,5，其余=−d/(10−d)。比较4d−4d³/(10−d)²，d=3时最大480/49。",
+      "mechanism": "固定和的二次函数与极值点选取",
+      "strategy_group": "固定和的二次函数与极值点选取",
+      "prerequisites": [
+        "三倍角公式",
+        "紧集",
+        "二次函数",
+        "极值",
+        "极端原理",
+        "代入"
+      ],
+      "teaching_comparison": "关注局部构造的动机、合法性及全局证明义务；非学生实测。",
+      "source_pdf_pages": [
+        327
+      ],
+      "origin": "source-informed independent re-derivation",
+      "operation_ids": [
+        "ineq.v13.putnam2018.op1",
+        "ineq.v13.putnam2018.op2",
+        "ineq.v13.putnam2018.op3",
+        "ineq.v13.putnam2018.op4"
+      ],
+      "method_links": [
+        {
+          "section": "7.3",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "[-1,1]^10且和0",
+        "invariant": "两项和",
+        "progress": "凸时端点改善；凹时均化；平坦时二级指标改善",
+        "closure": "坐标仍在闭区间",
+        "termination": "紧集极值点反证，不是无限迭代"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v13.putnam2018.op1",
+      "solution_id": "ineq.v13.putnam2018.s1",
+      "name": "三倍角降维",
+      "role": "support",
+      "mathematical_content": "z=cos x，4Σz³",
+      "prerequisites": [
+        "三倍角公式",
+        "紧集"
+      ],
+      "four_dimensions": {
+        "knowledge": "三倍角公式；紧集",
+        "operation": "z=cos x，4Σz³",
+        "discovery": null,
+        "understanding": "反解arccos可行"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.putnam2018.op2",
+      "solution_id": "ineq.v13.putnam2018.s1",
+      "name": "固定两项和分类",
+      "role": "breakthrough",
+      "mathematical_content": "s³/4+3s(t−s/2)²",
+      "prerequisites": [
+        "二次函数",
+        "极值"
+      ],
+      "four_dimensions": {
+        "knowledge": "二次函数；极值",
+        "operation": "s³/4+3s(t−s/2)²",
+        "discovery": "三次式在固定和后降为二次，开口依赖s",
+        "understanding": "s=0不能用严格凸性"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.putnam2018.op3",
+      "solution_id": "ineq.v13.putnam2018.s1",
+      "name": "二级极值准则",
+      "role": "breakthrough",
+      "mathematical_content": "选最多1的最大点",
+      "prerequisites": [
+        "极端原理"
+      ],
+      "four_dimensions": {
+        "knowledge": "极端原理",
+        "operation": "选最多1的最大点",
+        "discovery": "平坦方向用等于1的个数排除退化",
+        "understanding": "只证明存在这种最大点"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.putnam2018.op4",
+      "solution_id": "ineq.v13.putnam2018.s1",
+      "name": "有限重数比较",
+      "role": "routine",
+      "mathematical_content": "枚举d=0..5",
+      "prerequisites": [
+        "代入"
+      ],
+      "four_dimensions": {
+        "knowledge": "代入",
+        "operation": "枚举d=0..5",
+        "discovery": null,
+        "understanding": "d=3达到480/49"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": null,
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.3 detailed"
+}

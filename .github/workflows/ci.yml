@@ -1,0 +1,36 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Build derived SQLite from sources
+        run: python tools/build_database.py
+
+      - name: Build derived ratings index
+        run: python tools/build_ratings.py
+
+      - name: Repository data and fingerprint checks
+        run: python kb.py validate
+
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Unified search smoke test
+        run: python kb.py search "柯西" --limit 3 > /dev/null

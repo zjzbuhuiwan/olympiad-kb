@@ -1,0 +1,102 @@
+{
+  "id": "ineq.v15.polish1952",
+  "title": "Polish 1st Round 1952 P3",
+  "statement": "分解a(b−c)³+b(c−a)³+c(a−b)³。",
+  "equality": "恒等式成立；零集为三个差为零之一或a+b+c=0。",
+  "boundary": "不是不等式本身；为三元符号问题提供可调用恒等式。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "8.9"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      401
+    ],
+    "source_label": "Polish 1st Round 1952 P3"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v15.polish1952.s1",
+      "method": "用交错性而非全展开",
+      "sections": [
+        "8.9"
+      ],
+      "proof": "原式是四次齐次交错多项式，交换任意二变量变号，故a=b、b=c、c=a各为零；三个不同线性因子相乘整除原式。商为一次对称多项式，必为常数乘(a+b+c)。代入(0,1,2)，左端6，(a−b)(b−c)(c−a)(a+b+c)=6，常数1。",
+      "mechanism": "交错多项式因子与次数",
+      "strategy_group": "交错多项式因子与次数",
+      "prerequisites": [
+        "多项式整除",
+        "交错性",
+        "齐次性",
+        "对称性"
+      ],
+      "teaching_comparison": "先核验数学事实，再依专业任务选择说明方式；不预设评分或学习表现。",
+      "source_pdf_pages": [
+        401
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v15.polish1952.op1",
+        "ineq.v15.polish1952.op2"
+      ],
+      "method_links": [
+        {
+          "section": "8.9",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "实三元组",
+        "invariant": "交错性与次数",
+        "progress": "确定唯一因式结构",
+        "closure": "恒等式全域",
+        "termination": "一次因式分解"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v15.polish1952.op1",
+      "solution_id": "ineq.v15.polish1952.s1",
+      "name": "用交错性而非全展开",
+      "role": "breakthrough",
+      "mathematical_content": "Vandermonde三因子整除",
+      "prerequisites": [
+        "多项式整除",
+        "交错性"
+      ],
+      "four_dimensions": {
+        "knowledge": "多项式整除；交错性",
+        "operation": "Vandermonde三因子整除",
+        "discovery": "变量交换变号导致相等超平面为零，直接发现差因子",
+        "understanding": "不同线性因子互素"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v15.polish1952.op2",
+      "solution_id": "ineq.v15.polish1952.s1",
+      "name": "确定剩余因子",
+      "role": "support",
+      "mathematical_content": "商一次对称，代入确定系数",
+      "prerequisites": [
+        "齐次性",
+        "对称性"
+      ],
+      "four_dimensions": {
+        "knowledge": "齐次性；对称性",
+        "operation": "商一次对称，代入确定系数",
+        "discovery": null,
+        "understanding": "注意因子排列符号"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "变量交换变号导致相等超平面为零，直接发现差因子",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.5 detailed"
+}

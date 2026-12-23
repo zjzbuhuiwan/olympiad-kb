@@ -1,0 +1,254 @@
+{
+  "id": "ineq.v14.cmo2017p6",
+  "title": "CMO 2017 P6",
+  "statement": "n>k≥1为整数，aᵢ∈(k−1,k)，xᵢ>0，任意k元下标集I满足Σ_{i∈I}xᵢ≤Σ_{i∈I}aᵢ。求∏xᵢ最大值。",
+  "equality": "最大∏aᵢ，唯一等号xᵢ=aᵢ：基例AM–GM与加权和取等；归纳中合并取等X=A迫使u/a=v/b=1。",
+  "boundary": "不能把任意子集条件简化为总和条件；k=1另证。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "6.4"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      306,
+      307,
+      308
+    ],
+    "source_label": "CMO 2017 P6"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v14.cmo2017p6.s1",
+      "method": "设计基例非负权",
+      "sections": [
+        "6.4"
+      ],
+      "proof": "k=1显然。固定k≥2，对n≥k+1归纳。基例n=k+1，令wᵢ=1/aᵢ，W=Σw，λᵢ=W/k−wᵢ>0（Σ_{j≠i}wⱼ>1>(k−1)wᵢ）。第i个遗漏i的子集条件乘λᵢ再相加，因Σ_{i≠j}λᵢ=wⱼ，得Σxⱼ/aⱼ≤k+1，AM–GM给乘积比≤1。n≥k+2时，xᵢ>aᵢ的下标至多k−1，故可选两对u≤a,v≤b且a≤b。合并成(A,X)=(√ab,uv/√ab)，则A∈(k−1,k)，且A−X=A(1−(u/a)(v/b))≥a−u。新k元约束若含合并项，就用旧含(a,u)而不含(b,v)的对应约束；不含则不变。归纳给X·∏其余x≤A·∏其余a，乘A即结论。",
+      "mechanism": "子集约束闭合与乘积比合并",
+      "strategy_group": "子集约束闭合与乘积比合并",
+      "prerequisites": [
+        "线性组合",
+        "AM-GM",
+        "抽屉原理",
+        "排序",
+        "几何平均",
+        "乘积比",
+        "归纳",
+        "正数比"
+      ],
+      "teaching_comparison": "数学研究记录；按实际任务选择证明与解释方式，不预设评分或学生能力。",
+      "source_pdf_pages": [
+        306,
+        307,
+        308
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v14.cmo2017p6.op1",
+        "ineq.v14.cmo2017p6.op2",
+        "ineq.v14.cmo2017p6.op3",
+        "ineq.v14.cmo2017p6.op4"
+      ],
+      "method_links": [
+        {
+          "section": "6.4",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "n>k，参考aᵢ∈(k−1,k)，全部k元约束",
+        "invariant": "乘积比；参考范围",
+        "progress": "合并后缺额不小于被替代的一对",
+        "closure": "每个新k元子集对应旧合法子集",
+        "termination": "n减1至k+1"
+      }
+    },
+    {
+      "id": "ineq.v14.cmo2017p6.s2",
+      "method": "子集约束的非负权分解",
+      "sections": [
+        "6.4"
+      ],
+      "proof": "令wᵢ=1/aᵢ，W=Σw。k=1直接成立；k≥2时(n−1)/k≥1且(k−1)wᵢ<1，所以W−wᵢ>(n−1)/k≥1>(k−1)wᵢ，得0<pᵢ=kwᵢ/W<1且Σpᵢ=k。证明任意p∈[0,1]^n且和为整数k的向量都是k元子集指示向量的凸组合：若有非整数坐标，必至少两项，保持两项和，沿(+t,−t)方向移至正负两端使至少一项到0或1；原点为这两个端点的凸组合。递归非整数坐标个数至零。由此p=Σ_I θ_I 1_I，θ_I≥0,Σθ=1。把每个题设子集不等式乘(W/k)θ_I并求和，得Σwᵢxᵢ≤Σwᵢaᵢ=n。AM–GM得∏(xᵢ/aᵢ)≤1；取等须所有比值为1。",
+      "mechanism": "子集指示向量凸分解",
+      "strategy_group": "子集指示向量凸分解",
+      "prerequisites": [
+        "AM-GM",
+        "线性组合",
+        "凸组合",
+        "有限递归",
+        "线性不等式"
+      ],
+      "teaching_comparison": "本轮独立研究的替代路径：将约束合并归纳换成非负权证书，使用凸组合但无需对原题的变量数归纳。两解均导向乘积比，数学中间对象不同。",
+      "source_pdf_pages": [
+        307
+      ],
+      "origin": "independent re-derivation in v1.4",
+      "operation_ids": [
+        "ineq.v14.cmo2017p6.op5",
+        "ineq.v14.cmo2017p6.op6",
+        "ineq.v14.cmo2017p6.op7"
+      ],
+      "method_links": [
+        {
+          "section": "6.4",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "p∈[0,1]^n且Σp=k为整数",
+        "invariant": "两项反向调整保持总和",
+        "progress": "原向量为端点的凸组合",
+        "closure": "两端点仍在截面内",
+        "termination": "非整数坐标数严格减少；递归终止"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v14.cmo2017p6.op1",
+      "solution_id": "ineq.v14.cmo2017p6.s1",
+      "name": "设计基例非负权",
+      "role": "breakthrough",
+      "mathematical_content": "λᵢ=W/k−1/aᵢ>0",
+      "prerequisites": [
+        "线性组合",
+        "AM-GM"
+      ],
+      "four_dimensions": {
+        "knowledge": "线性组合；AM-GM",
+        "operation": "λᵢ=W/k−1/aᵢ>0",
+        "discovery": "要使Σx/a受控，解遗漏集的权重方程",
+        "understanding": "范围(k−1,k)保证权正"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.cmo2017p6.op2",
+      "solution_id": "ineq.v14.cmo2017p6.s1",
+      "name": "发现可合并的两对",
+      "role": "support",
+      "mathematical_content": "超额项至多k−1，选u≤a,v≤b且a≤b",
+      "prerequisites": [
+        "抽屉原理",
+        "排序"
+      ],
+      "four_dimensions": {
+        "knowledge": "抽屉原理；排序",
+        "operation": "超额项至多k−1，选u≤a,v≤b且a≤b",
+        "discovery": null,
+        "understanding": "合并参考值也要保持范围"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.cmo2017p6.op3",
+      "solution_id": "ineq.v14.cmo2017p6.s1",
+      "name": "构造几何合并与约束证书",
+      "role": "breakthrough",
+      "mathematical_content": "A=√ab,X=uv/A；A−X≥a−u",
+      "prerequisites": [
+        "几何平均",
+        "乘积比"
+      ],
+      "four_dimensions": {
+        "knowledge": "几何平均；乘积比",
+        "operation": "A=√ab,X=uv/A；A−X≥a−u",
+        "discovery": "保持两对比值乘积，并保证参考−变量的缺额不变小",
+        "understanding": "逐类验证所有k元子集，而非只验证总和"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.cmo2017p6.op4",
+      "solution_id": "ineq.v14.cmo2017p6.s1",
+      "name": "归纳恢复及等号",
+      "role": "support",
+      "mathematical_content": "AX=uv,A²=ab",
+      "prerequisites": [
+        "归纳",
+        "正数比"
+      ],
+      "four_dimensions": {
+        "knowledge": "归纳；正数比",
+        "operation": "AX=uv,A²=ab",
+        "discovery": null,
+        "understanding": "X=A时两个比值均1"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.cmo2017p6.op5",
+      "solution_id": "ineq.v14.cmo2017p6.s2",
+      "name": "识别所需非负权",
+      "role": "breakthrough",
+      "mathematical_content": "pᵢ=k/(Waᵢ)∈[0,1]且Σp=k",
+      "prerequisites": [
+        "AM-GM",
+        "线性组合"
+      ],
+      "four_dimensions": {
+        "knowledge": "AM-GM；线性组合",
+        "operation": "pᵢ=k/(Waᵢ)∈[0,1]且Σp=k",
+        "discovery": "要估计乘积比，先尝试构造Σx/a的线性上界",
+        "understanding": "范围(k−1,k)和n>k保证单项不超过1"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.cmo2017p6.op6",
+      "solution_id": "ineq.v14.cmo2017p6.s2",
+      "name": "证明固定和立方体的凸分解",
+      "role": "breakthrough",
+      "mathematical_content": "沿两项反向移动到端点，原向量是两个端点的凸组合",
+      "prerequisites": [
+        "凸组合",
+        "有限递归"
+      ],
+      "four_dimensions": {
+        "knowledge": "凸组合；有限递归",
+        "operation": "沿两项反向移动到端点，原向量是两个端点的凸组合",
+        "discovery": "k元子集的指示向量恰是这个截面多面体的二值点",
+        "understanding": "不能只假定存在非负权，需证明；整数和排除仅一项分数"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.cmo2017p6.op7",
+      "solution_id": "ineq.v14.cmo2017p6.s2",
+      "name": "加权约束与取等",
+      "role": "support",
+      "mathematical_content": "Σxᵢ/aᵢ≤n⇒乘积比≤1",
+      "prerequisites": [
+        "线性不等式",
+        "AM-GM"
+      ],
+      "four_dimensions": {
+        "knowledge": "线性不等式；AM-GM",
+        "operation": "Σxᵢ/aᵢ≤n⇒乘积比≤1",
+        "discovery": null,
+        "understanding": "同一上界适用于所有原约束，取等唯一"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "要使Σx/a受控，解遗漏集的权重方程",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 12426,
+      "source_id": "加试:930",
+      "source": "CMO2017第6题",
+      "raw_score": 4.2,
+      "calibrated_score": 4.2,
+      "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+      "question_sha256": "d912c2be7218d842b2426d8bcfcc6a51d4c223f0b2731d11b01621c7468dfd26",
+      "question_snapshot": "设正整数 $n > k$。给定实数 $a_1, a_2, \\cdots, a_n \\in (k-1, k)$。设 $x_1, x_2, \\cdots, x_n$ 是正实数，满足对 $\\{1, 2, \\cdots, n\\}$ 的任意 $k$ 元子集 $I$，均有 $\\sum_{i \\in I} x_i \\le \\sum_{i \\in I} a_i$。求 $x_1 x_2 \\cdots x_n$ 的最大值。"
+    }
+  ],
+  "annotation_status": "v1.4 detailed"
+}

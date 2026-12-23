@@ -1,0 +1,137 @@
+{
+  "id": "ineq.v13.german2015",
+  "title": "German National 2015 P6",
+  "statement": "正数x,y,z。证明(x+y+z)/3+3/(1/x+1/y+1/z)≥5∛(xyz/16)，求等号。",
+  "equality": "正比例及排列(t,t,t/4)，t>0。",
+  "boundary": "不能仅凭对称性假定两变量相等。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "7.7"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      352,
+      353
+    ],
+    "source_label": "German National 2015 P6"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v13.german2015.s1",
+      "method": "归一化并证明极值存在",
+      "sections": [
+        "7.7"
+      ],
+      "proof": "齐次化xyz=1，p=x+y+z,q=xy+yz+zx，F=p/3+3/q。子水平集内p有界，变量在[1/p²,p]，故最小存在。用log x+log y+log z=0的乘子条件，相减得(x−y)(1/3−3z/q²)=0及循环式。若三个值互异则三者同等于q²/9，矛盾。令x=y=t,z=ut，t=u^(−1/3)。F=f(u)=2(u²+7u+1)/[3(2u+1)u^(1/3)]，对数导数=(u−1)²(4u−1)/[3u(2u+1)(u²+7u+1)]，故在u=1/4取全局最小5/∛16。",
+      "mechanism": "乘子相减限制不同取值数",
+      "strategy_group": "乘子相减限制不同取值数",
+      "prerequisites": [
+        "齐次性",
+        "紧集",
+        "拉格朗日乘子",
+        "偏导",
+        "导数",
+        "单调性"
+      ],
+      "teaching_comparison": "关注局部构造的动机、合法性及全局证明义务；非学生实测。",
+      "source_pdf_pages": [
+        352,
+        353
+      ],
+      "origin": "source-informed independent re-derivation",
+      "operation_ids": [
+        "ineq.v13.german2015.op1",
+        "ineq.v13.german2015.op2",
+        "ineq.v13.german2015.op3"
+      ],
+      "method_links": [
+        {
+          "section": "7.7",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "正数乘积归一1",
+        "invariant": "乘积",
+        "progress": "在极值点限制取值结构",
+        "closure": "子水平紧，约束梯度非零",
+        "termination": "极值点反证与一元验证"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v13.german2015.op1",
+      "solution_id": "ineq.v13.german2015.s1",
+      "name": "归一化并证明极值存在",
+      "role": "support",
+      "mathematical_content": "xyz=1，p子水平有界",
+      "prerequisites": [
+        "齐次性",
+        "紧集"
+      ],
+      "four_dimensions": {
+        "knowledge": "齐次性；紧集",
+        "operation": "xyz=1，p子水平有界",
+        "discovery": null,
+        "understanding": "开域不能直接使用闭集极值定理"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.german2015.op2",
+      "solution_id": "ineq.v13.german2015.s1",
+      "name": "乘子方程成对相减",
+      "role": "breakthrough",
+      "mathematical_content": "(x−y)(1/3−3z/q²)=0",
+      "prerequisites": [
+        "拉格朗日乘子",
+        "偏导"
+      ],
+      "four_dimensions": {
+        "knowledge": "拉格朗日乘子；偏导",
+        "operation": "(x−y)(1/3−3z/q²)=0",
+        "discovery": "共同乘子相消，留下变量差与系数",
+        "understanding": "只用于内点"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.german2015.op3",
+      "solution_id": "ineq.v13.german2015.s1",
+      "name": "二值结构的一元化",
+      "role": "support",
+      "mathematical_content": "f的对数导数符号由4u−1决定",
+      "prerequisites": [
+        "导数",
+        "单调性"
+      ],
+      "four_dimensions": {
+        "knowledge": "导数；单调性",
+        "operation": "f的对数导数符号由4u−1决定",
+        "discovery": null,
+        "understanding": "u=1孤立零不改变单调性"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": null,
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 15419,
+      "source_id": "aops:20260823205341756996_2917",
+      "source": "2015 German National Olympiad | 2015 Contests | AoPS Yearly Contest Collections",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+      "question_sha256": "2eb1851e13d011a804b42dd1af76ab156869aad3bd2706b726c78fc6fd86b150",
+      "question_snapshot": "证明对于所有 $x,y,z>0$ ，不等式\n\\[\\frac{x+y+z}{3}+\\frac{3}{\\frac{1}{x}+\\frac{1}{y}+\\frac{1}{z}} \\ge 5 \\sqrt[3]{\\frac{xyz}{16}}\\]\n成立。确定等号是否可能成立，如果可能，指出在哪些情况下成立。"
+    }
+  ],
+  "annotation_status": "v1.3 detailed"
+}

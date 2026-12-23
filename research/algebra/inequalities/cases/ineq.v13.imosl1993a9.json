@@ -1,0 +1,137 @@
+{
+  "id": "ineq.v13.imosl1993a9",
+  "title": "IMOSL 1993 A9",
+  "statement": "非负a,b,c,d和1。证明abc+bcd+cda+dab≤1/27+176abcd/27。",
+  "equality": "全1/4或(0,1/3,1/3,1/3)的排列；非全等后三项且a+c>0则首步严格，a=c=0时F=0。",
+  "boundary": "系数为零的退化情形需单独排除等号。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "7.8"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      367,
+      368
+    ],
+    "source_label": "IMOSL 1993 A9"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v13.imosl1993a9.s1",
+      "method": "固定最小元分离bd",
+      "sections": [
+        "7.8"
+      ],
+      "proof": "设a最小，F=e₃−176e₄/27。固定a及另外三数的中间值c，对b,d固定和。F=ac(b+d)+bd[a+c−176ac/27]。因a+c≤1/2且ac≤(a+c)²/4，系数≥5(a+c)/27≥0。把b,d平均不减F，且三者始终≥a；反复平均极值，方差如前每次至少减半，趋于t=(1−a)/3。此时1−27F=(1−3t)(4t−1)²(11t+1)≥0，t∈[1/4,1/3]。",
+      "mechanism": "冻结最小元与局部系数控制",
+      "strategy_group": "冻结最小元与局部系数控制",
+      "prerequisites": [
+        "基本对称式",
+        "配对",
+        "均值",
+        "排序",
+        "方差",
+        "因式分解"
+      ],
+      "teaching_comparison": "关注局部构造的动机、合法性及全局证明义务；非学生实测。",
+      "source_pdf_pages": [
+        367,
+        368
+      ],
+      "origin": "source-informed independent re-derivation",
+      "operation_ids": [
+        "ineq.v13.imosl1993a9.op1",
+        "ineq.v13.imosl1993a9.op2",
+        "ineq.v13.imosl1993a9.op3"
+      ],
+      "method_links": [
+        {
+          "section": "7.8",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "闭单纯形",
+        "invariant": "总和、最小变量a",
+        "progress": "F不减，后三项V下降",
+        "closure": "后三项仍≥a",
+        "termination": "几何收敛与连续性"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v13.imosl1993a9.op1",
+      "solution_id": "ineq.v13.imosl1993a9.s1",
+      "name": "固定最小元分离bd",
+      "role": "breakthrough",
+      "mathematical_content": "F=ac(b+d)+bd[a+c−176ac/27]",
+      "prerequisites": [
+        "基本对称式",
+        "配对"
+      ],
+      "four_dimensions": {
+        "knowledge": "基本对称式；配对",
+        "operation": "F=ac(b+d)+bd[a+c−176ac/27]",
+        "discovery": "在保持b+d时F对bd线性，符号由其余两项控制",
+        "understanding": "利用排序确保a+c≤1/2"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.imosl1993a9.op2",
+      "solution_id": "ineq.v13.imosl1993a9.s1",
+      "name": "保证重复调整合法",
+      "role": "support",
+      "mathematical_content": "b,d平均仍≥a，冻结a",
+      "prerequisites": [
+        "均值",
+        "排序"
+      ],
+      "four_dimensions": {
+        "knowledge": "均值；排序",
+        "operation": "b,d平均仍≥a，冻结a",
+        "discovery": null,
+        "understanding": "每步重新选后三项极值"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.imosl1993a9.op3",
+      "solution_id": "ineq.v13.imosl1993a9.s1",
+      "name": "方差收敛与末端因式",
+      "role": "breakthrough",
+      "mathematical_content": "V新≤V/2，1−27F=(1−3t)(4t−1)²(11t+1)",
+      "prerequisites": [
+        "方差",
+        "因式分解"
+      ],
+      "four_dimensions": {
+        "knowledge": "方差；因式分解",
+        "operation": "V新≤V/2，1−27F=(1−3t)(4t−1)²(11t+1)",
+        "discovery": "降至一参数并证明极限方向",
+        "understanding": "边界a=0必须保留"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "在保持b+d时F对bd线性，符号由其余两项控制",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 20840,
+      "source_id": "aops:20260823205341804938_8338",
+      "source": "International Contests | 1993 IMO Shortlist | IMO Shortlist",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+      "question_sha256": "8a0bfeac8285e48cbaa6609d3eefb5381eced7ac8b9451a4956a3b4052b98734",
+      "question_snapshot": "设 $a,b,c,d$ 为四个非负数，满足 \\[ a+b+c+d=1. \\]。证明不等式 \\[ a \\cdot b \\cdot c + b \\cdot c \\cdot d + c \\cdot d \\cdot a + d \\cdot a \\cdot b \\leq \\frac{1}{27} + \\frac{176}{27} \\cdot a \\cdot b \\cdot c \\cdot d. \\]。"
+    }
+  ],
+  "annotation_status": "v1.3 detailed"
+}

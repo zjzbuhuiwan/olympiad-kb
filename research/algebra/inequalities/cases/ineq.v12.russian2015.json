@@ -1,0 +1,93 @@
+{
+  "id": "ineq.v12.russian2015",
+  "title": "Russian Federal 2015 Grade 9 P7",
+  "statement": "实数a,b,c,d满足a²+b²+c²+d²=4。证明(2+a)(2+b)≥cd。",
+  "equality": "当且仅当a+b=−2,c=d，且原球面条件成立。",
+  "boundary": "不要求a,b,c,d为正；等号是一个集合而非单点。",
+  "application_level": "basic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "5.7"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      263
+    ],
+    "source_label": "Russian Federal 2015 Grade 9 P7"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v12.russian2015.s1",
+      "method": "利用平方和吸收常数",
+      "sections": [
+        "5.7"
+      ],
+      "proof": "直接作差并用条件：2[(2+a)(2+b)−cd]=(a+b+2)²+(c−d)²≥0。",
+      "mechanism": "约束消元配方",
+      "strategy_group": "约束消元配方",
+      "prerequisites": [
+        "平方展开",
+        "约束替换",
+        "非负和"
+      ],
+      "teaching_comparison": "按本解法的具体操作判断先修成本；不代表实际学生表现。",
+      "source_pdf_pages": [
+        263
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v12.russian2015.op1",
+        "ineq.v12.russian2015.op2"
+      ],
+      "method_links": [
+        {
+          "section": "5.7",
+          "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v12.russian2015.op1",
+      "solution_id": "ineq.v12.russian2015.s1",
+      "name": "利用平方和吸收常数",
+      "role": "breakthrough",
+      "mathematical_content": "2差=(a+b+2)²+(c−d)²",
+      "prerequisites": [
+        "平方展开",
+        "约束替换"
+      ],
+      "four_dimensions": {
+        "knowledge": "平方展开；约束替换",
+        "operation": "2差=(a+b+2)²+(c−d)²",
+        "discovery": "目标的4可由给定平方和补入",
+        "understanding": "不需要对各变量施加符号"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.russian2015.op2",
+      "solution_id": "ineq.v12.russian2015.s1",
+      "name": "共同零点",
+      "role": "routine",
+      "mathematical_content": "a+b+2=0,c−d=0",
+      "prerequisites": [
+        "非负和"
+      ],
+      "four_dimensions": {
+        "knowledge": "非负和",
+        "operation": "a+b+2=0,c−d=0",
+        "discovery": null,
+        "understanding": "保留原约束"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "目标的4可由给定平方和补入",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.2 detailed"
+}

@@ -1,0 +1,137 @@
+{
+  "id": "ineq.v13.cgmo2025",
+  "title": "CGMO 2025 P6",
+  "statement": "非负x₁,…,xₙ，n≥2。证明Σ_{i<j}xᵢxⱼ/2^{ν₂(j−i)}≤(Σxᵢ)²/3，其中ν₂为2进指数。",
+  "equality": "有限n下非零数组严格（归纳至非零单点有正余项）；全零取等。系数1/3尖锐：n=2^m且x全1，归一化比值r_m=1/4+r_{m−1}/4，r₀=0，趋1/3。",
+  "boundary": "ν₂仅用于正差；n=1为空和。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "6.2"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      297,
+      298
+    ],
+    "source_label": "CGMO 2025 P6"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v13.cgmo2025.s1",
+      "method": "按指数的自相似性分组",
+      "sections": [
+        "6.2"
+      ],
+      "proof": "按奇偶下标拆为u,v，和为A,B。异奇偶差为奇数，贡献AB；同奇偶差缩半后ν₂少1，故Fₙ=AB+(F(u)+F(v))/2。强归纳得Fₙ≤AB+(A²+B²)/6=(A+B)²/3−(A−B)²/6。",
+      "mechanism": "奇偶递归与二进核",
+      "strategy_group": "奇偶递归与二进核",
+      "prerequisites": [
+        "2进指数",
+        "奇偶",
+        "强归纳",
+        "配方",
+        "递推",
+        "极限"
+      ],
+      "teaching_comparison": "关注局部构造的动机、合法性及全局证明义务；非学生实测。",
+      "source_pdf_pages": [
+        297,
+        298
+      ],
+      "origin": "source-informed independent re-derivation",
+      "operation_ids": [
+        "ineq.v13.cgmo2025.op1",
+        "ineq.v13.cgmo2025.op2",
+        "ineq.v13.cgmo2025.op3"
+      ],
+      "method_links": [
+        {
+          "section": "6.2",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "非负数组",
+        "invariant": "总和A+B；子组内核同型",
+        "progress": "归纳界扣掉非负差平方",
+        "closure": "奇偶组均较短",
+        "termination": "递归到单点"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v13.cgmo2025.op1",
+      "solution_id": "ineq.v13.cgmo2025.s1",
+      "name": "按指数的自相似性分组",
+      "role": "breakthrough",
+      "mathematical_content": "F=AB+(F(u)+F(v))/2",
+      "prerequisites": [
+        "2进指数",
+        "奇偶"
+      ],
+      "four_dimensions": {
+        "knowledge": "2进指数；奇偶",
+        "operation": "F=AB+(F(u)+F(v))/2",
+        "discovery": "分母由下标差的2因子决定，缩半保留核",
+        "understanding": "不是按连续区间切断"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.cgmo2025.op2",
+      "solution_id": "ineq.v13.cgmo2025.s1",
+      "name": "保持总量的归纳估计",
+      "role": "support",
+      "mathematical_content": "AB+(A²+B²)/6=S²/3−(A−B)²/6",
+      "prerequisites": [
+        "强归纳",
+        "配方"
+      ],
+      "four_dimensions": {
+        "knowledge": "强归纳；配方",
+        "operation": "AB+(A²+B²)/6=S²/3−(A−B)²/6",
+        "discovery": null,
+        "understanding": "两组长度都缩短"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.cgmo2025.op3",
+      "solution_id": "ineq.v13.cgmo2025.s1",
+      "name": "递归余项及尖锐性",
+      "role": "support",
+      "mathematical_content": "全1时r_m=(1+r_{m−1})/4",
+      "prerequisites": [
+        "递推",
+        "极限"
+      ],
+      "four_dimensions": {
+        "knowledge": "递推；极限",
+        "operation": "全1时r_m=(1+r_{m−1})/4",
+        "discovery": "完全平衡的二进树让内部余项为零",
+        "understanding": "有限非零不取等"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "分母由下标差的2因子决定，缩半保留核",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 11877,
+      "source_id": "加试:418",
+      "source": "女子2025第6题",
+      "raw_score": 3.7,
+      "calibrated_score": 3.7,
+      "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+      "question_sha256": "662888e5ef76dab742d14e8026d25c133485c1b538297def3fadcacacc0b59c8",
+      "question_snapshot": "设整数 $n \\ge 2$，$x_1, x_2, \\cdots, x_n \\ge 0$。求证：\n\\[\n\\sum_{1 \\le i < j \\le n} \\frac{x_i x_j}{2^{\\nu_2(j-i)}} \\le \\frac{1}{3} \\left( \\sum_{i=1}^n x_i \\right)^2.\n\\]"
+    }
+  ],
+  "annotation_status": "v1.3 detailed"
+}

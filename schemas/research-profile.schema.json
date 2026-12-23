@@ -1,0 +1,31 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "research/algebra/inequalities/profiles.json — cross-case profile",
+ "description": "Olympiad-KB v2.0 dataset contract. additionalProperties is allowed for forward-compatible extension.",
+ "type": "object",
+ "required": [],
+ "properties": {
+  "boundary": {
+   "type": "string"
+  },
+  "case_ids": {
+   "type": "array"
+  },
+  "evidence_status": {
+   "type": "string"
+  },
+  "id": {
+   "type": "string"
+  },
+  "name": {
+   "type": "string"
+  },
+  "research_insight": {
+   "type": "string"
+  },
+  "tool": {
+   "type": "string"
+  }
+ },
+ "additionalProperties": true
+}

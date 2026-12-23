@@ -1,0 +1,19 @@
+[
+  {
+    "case_id": "ineq.v12.imo2003p5",
+    "bank": "aops",
+    "id": 19667,
+    "status": "domain_variant_not_exact_link",
+    "note": "PDF n>2; AoPS n positive. Proof extends to n=1,2, but keep original domains separately."
+  },
+  {
+    "case_id": "ineq.v12.gaolian2019",
+    "status": "source_typo_corrected_in_new_derivation",
+    "note": "PDF 的取等构造与新版等价；最后计数文字误写数组截止 a2018，题意要求2019项（末项99固定）。新版明确含全部2019项。"
+  },
+  {
+    "case_id": "ineq.v12.gaolian2001",
+    "status": "boundary_clarification",
+    "note": "Database states n≥2, recorded explicitly; n=1 discussed only as extension."
+  }
+]

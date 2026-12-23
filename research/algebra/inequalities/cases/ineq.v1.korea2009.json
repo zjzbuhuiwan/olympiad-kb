@@ -1,0 +1,64 @@
+{
+  "id": "ineq.v1.korea2009",
+  "title": "Korea National 2009 P2",
+  "sections": [
+    "2.1"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      52
+    ],
+    "source_label": "Korea National 2009 P2",
+    "printed_pages": [
+      47
+    ]
+  },
+  "statement": "a,b,c>0。证明 Σ_cyc a³/[c(a²+bc)]≥3/2。",
+  "equality": "a=b=c。",
+  "operations": [
+    {
+      "id": "ineq.v1.korea2009.op1",
+      "name": "比值换元"
+    },
+    {
+      "id": "ineq.v1.korea2009.op2",
+      "name": "主动选择平方分子"
+    },
+    {
+      "id": "ineq.v1.korea2009.op3",
+      "name": "柯西后约分"
+    }
+  ],
+  "discovery": "分母除以 ac 后出现 a/c+b/a，正是循环比值和。",
+  "boundary": "变量换元保留 xyz=1；不能把比值当独立无约束变量。",
+  "application_level": "strategic",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "solutions": [
+    {
+      "id": "ineq.v1.korea2009.s1",
+      "method": "比值换元",
+      "proof": "置 x=a/c,y=b/a,z=c/b，则 xyz=1，原和为 Σ_cyc x²/(x+y)≥(x+y+z)/2≥3/2。",
+      "origin": "source-informed re-derivation",
+      "section_status": "case-level only; proof-level mapping pending",
+      "strategy_group": null
+    }
+  ],
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 13610,
+      "source_id": "aops:20260823205341741619_1108",
+      "source": "2009 Korea National Olympiad | 2009 Contests | AoPS Yearly Contest Collections",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked mathematical statement; not official-source verification",
+      "question_sha256": "57a299a580f47f08b8ba5976c2832cd3a62fc11af55e7d5c099349ace7345b40",
+      "question_snapshot": "设 $ a,b,c$ 为正实数。证明\n\\[ \\frac{a^3}{c(a^2 + bc)} + \\frac{b^3}{a(b^2 + ca)} + \\frac{c^3}{b(c^2 +ab )} \\ge \\frac{3}{2} . \\]"
+    }
+  ],
+  "teaching_evidence_status": "problem-based hypothesis; no student observations",
+  "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
+  "annotation_status": "v1.0 original; detailed annotation pending"
+}

@@ -1,0 +1,110 @@
+{
+  "id": "ineq.v12.romania2008",
+  "title": "Romania District 2008 Grade 9 P1",
+  "statement": "实数列|aₙ₊₁−aₙ|≤1，bₙ=(a₁+…+aₙ)/n。证明|bₙ₊₁−bₙ|≤1/2。",
+  "equality": "常数尖锐；固定n时相邻n个差全为+1或全为−1可取等。",
+  "boundary": "绝对值与求和交换只给上界；相邻差限制不可换成单项界。",
+  "application_level": "basic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "5.3"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      251
+    ],
+    "source_label": "Romania District 2008 Grade 9 P1"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v12.romania2008.s1",
+      "method": "前缀均值作差",
+      "sections": [
+        "5.3"
+      ],
+      "proof": "差分公式 bₙ₊₁−bₙ=Σ_{k≤n}(aₙ₊₁−aₖ)/[n(n+1)]。每个差的绝对值≤n+1−k，求和得1/2。",
+      "mechanism": "前缀均值差分",
+      "strategy_group": "前缀均值差分",
+      "prerequisites": [
+        "分数通分",
+        "三角不等式",
+        "等差和"
+      ],
+      "teaching_comparison": "按本解法的具体操作判断先修成本；不代表实际学生表现。",
+      "source_pdf_pages": [
+        251
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v12.romania2008.op1",
+        "ineq.v12.romania2008.op2",
+        "ineq.v12.romania2008.op3"
+      ],
+      "method_links": [
+        {
+          "section": "5.3",
+          "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v12.romania2008.op1",
+      "solution_id": "ineq.v12.romania2008.s1",
+      "name": "前缀均值作差",
+      "role": "breakthrough",
+      "mathematical_content": "bₙ₊₁−bₙ=Σ(aₙ₊₁−aₖ)/n(n+1)",
+      "prerequisites": [
+        "分数通分"
+      ],
+      "four_dimensions": {
+        "knowledge": "分数通分",
+        "operation": "bₙ₊₁−bₙ=Σ(aₙ₊₁−aₖ)/n(n+1)",
+        "discovery": "均值变化取决于新项与旧均值差",
+        "understanding": "不是原相邻差直接除n"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.romania2008.op2",
+      "solution_id": "ineq.v12.romania2008.s1",
+      "name": "沿相邻差累积",
+      "role": "support",
+      "mathematical_content": "|aₙ₊₁−aₖ|≤n+1−k",
+      "prerequisites": [
+        "三角不等式"
+      ],
+      "four_dimensions": {
+        "knowledge": "三角不等式",
+        "operation": "|aₙ₊₁−aₖ|≤n+1−k",
+        "discovery": null,
+        "understanding": "相同符号给等号"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.romania2008.op3",
+      "solution_id": "ineq.v12.romania2008.s1",
+      "name": "等差和归一化",
+      "role": "routine",
+      "mathematical_content": "Σ(n+1−k)=n(n+1)/2",
+      "prerequisites": [
+        "等差和"
+      ],
+      "four_dimensions": {
+        "knowledge": "等差和",
+        "operation": "Σ(n+1−k)=n(n+1)/2",
+        "discovery": null,
+        "understanding": "常数不依赖n"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "均值变化取决于新项与旧均值差",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.2 detailed"
+}

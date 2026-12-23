@@ -1,0 +1,129 @@
+{
+  "id": "ineq.v14.romania2012",
+  "title": "Romania National 2012 Grade 10 P3",
+  "statement": "0<a<b，证明F=(x+y+z)/3+ab/(xyz)^(1/3)在x,y,z∈[a,b]的值域为[2√ab,a+b]。",
+  "equality": "最小仅全√ab；最大仅全a或全b；对角线覆盖整个闭区间。",
+  "boundary": "值域需另证介值；严格凸排除内部坐标最大。",
+  "application_level": "fluent",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "7.1",
+    "7.3"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      318,
+      319
+    ],
+    "source_label": "Romania National 2012 Grade 10 P3"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v14.romania2012.s1",
+      "method": "几何平均控制下界",
+      "sections": [
+        "7.1",
+        "7.3"
+      ],
+      "proof": "AM–GM给F≥g+ab/g≥2√ab，g=(xyz)^(1/3)。固定y,z时F关于x二阶导4ab/[9(yz)^(1/3)x^(7/3)]>0，故最大只能在端点，逐坐标推至八顶点。全a或全b得a+b；令t=(b/a)^(1/3)>1，a+a+b型的差a+b−F=a(t−1)²(2t+1)/3；a+b+b型为a(t−1)²(t+2)/3。故上界成立。沿对角线x=y=z=k∈[a,√ab]，F=k+ab/k连续取遍两端。",
+      "mechanism": "逐坐标凸性与值域连通",
+      "strategy_group": "逐坐标凸性与值域连通",
+      "prerequisites": [
+        "AM-GM",
+        "凸函数",
+        "二阶导",
+        "因式分解",
+        "连续函数"
+      ],
+      "teaching_comparison": "数学研究记录；按实际任务选择证明与解释方式，不预设评分或学生能力。",
+      "source_pdf_pages": [
+        318,
+        319
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v14.romania2012.op1",
+        "ineq.v14.romania2012.op2",
+        "ineq.v14.romania2012.op3"
+      ],
+      "method_links": [
+        {
+          "section": "7.1",
+          "relationship": "research association"
+        },
+        {
+          "section": "7.3",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "[a,b]³，0<a<b",
+        "invariant": "每次固定其余坐标",
+        "progress": "凸方向推端点不减",
+        "closure": "闭区间始终可行",
+        "termination": "最多三次端点化"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v14.romania2012.op1",
+      "solution_id": "ineq.v14.romania2012.s1",
+      "name": "几何平均控制下界",
+      "role": "support",
+      "mathematical_content": "g+ab/g≥2√ab",
+      "prerequisites": [
+        "AM-GM"
+      ],
+      "four_dimensions": {
+        "knowledge": "AM-GM",
+        "operation": "g+ab/g≥2√ab",
+        "discovery": null,
+        "understanding": "两次等号同时成立"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.romania2012.op2",
+      "solution_id": "ineq.v14.romania2012.s1",
+      "name": "逐坐标端点化",
+      "role": "breakthrough",
+      "mathematical_content": "∂²F/∂x²>0",
+      "prerequisites": [
+        "凸函数",
+        "二阶导"
+      ],
+      "four_dimensions": {
+        "knowledge": "凸函数；二阶导",
+        "operation": "∂²F/∂x²>0",
+        "discovery": "上界可固定其他坐标逐个推端点",
+        "understanding": "不是联合凸性"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.romania2012.op3",
+      "solution_id": "ineq.v14.romania2012.s1",
+      "name": "端点分类与介值",
+      "role": "support",
+      "mathematical_content": "八顶点按重数归4类；对角线取遍",
+      "prerequisites": [
+        "因式分解",
+        "连续函数"
+      ],
+      "four_dimensions": {
+        "knowledge": "因式分解；连续函数",
+        "operation": "八顶点按重数归4类；对角线取遍",
+        "discovery": null,
+        "understanding": "最大最小不自动说明所有中间值"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": null,
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.4 detailed"
+}

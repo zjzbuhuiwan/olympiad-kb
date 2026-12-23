@@ -1,0 +1,113 @@
+{
+  "id": "ineq.v15.imosl2020a3",
+  "title": "IMOSL 2020 A3",
+  "statement": "正数a,b,c,d满足(a+c)(b+d)=ac+bd。求a/b+b/c+c/d+d/a最小值。",
+  "equality": "最小8；a=c,b=d且a/b=2±√3（任意正缩放）。",
+  "boundary": "齐次性允许取b=1，但不能直接令所有变量相等。",
+  "application_level": "fluent",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "8.3"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      382
+    ],
+    "source_label": "IMOSL 2020 A3"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v15.imosl2020a3.s1",
+      "method": "跨隔项配对",
+      "sections": [
+        "8.3"
+      ],
+      "proof": "将相隔项配对，a/b+c/d≥2√(ac/bd)，b/c+d/a≥2√(bd/ac)。故总和≥2(ac+bd)/√abcd=2(a+c)(b+d)/√abcd≥8。",
+      "mechanism": "乘积互反配组",
+      "strategy_group": "乘积互反配组",
+      "prerequisites": [
+        "AM-GM",
+        "条件替换",
+        "二次方程"
+      ],
+      "teaching_comparison": "先核验数学事实，再依专业任务选择说明方式；不预设评分或学习表现。",
+      "source_pdf_pages": [
+        382
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v15.imosl2020a3.op1",
+        "ineq.v15.imosl2020a3.op2"
+      ],
+      "method_links": [
+        {
+          "section": "8.3",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "正数",
+        "invariant": "约束替换ac+bd",
+        "progress": "两层均值下界",
+        "closure": "等号原域验证",
+        "termination": "一次配组"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v15.imosl2020a3.op1",
+      "solution_id": "ineq.v15.imosl2020a3.s1",
+      "name": "跨隔项配对",
+      "role": "breakthrough",
+      "mathematical_content": "2(ac+bd)/√abcd",
+      "prerequisites": [
+        "AM-GM",
+        "条件替换"
+      ],
+      "four_dimensions": {
+        "knowledge": "AM-GM；条件替换",
+        "operation": "2(ac+bd)/√abcd",
+        "discovery": "目标需出现ac、bd，故相隔比值配成互反根式",
+        "understanding": "与相邻配组不同"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v15.imosl2020a3.op2",
+      "solution_id": "ineq.v15.imosl2020a3.s1",
+      "name": "利用条件并还原等号",
+      "role": "support",
+      "mathematical_content": "a=c,b=d，4ab=a²+b²",
+      "prerequisites": [
+        "二次方程",
+        "AM-GM"
+      ],
+      "four_dimensions": {
+        "knowledge": "二次方程；AM-GM",
+        "operation": "a=c,b=d，4ab=a²+b²",
+        "discovery": null,
+        "understanding": "约束下取等可行"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "目标需出现ac、bd，故相隔比值配成互反根式",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 9527,
+      "source_id": "加试:1370",
+      "source": "IMOSL代数2020第3题",
+      "raw_score": 2.8,
+      "calibrated_score": 2.8,
+      "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+      "question_sha256": "114f20f20123a37b13effe650cbcdc3345cce3a604b4a41416335d5132f62911",
+      "question_snapshot": "设正实数 $a, b, c, d$ 满足 $(a + c)(b + d) = ac + bd$. 求 $$\\frac{a}{b} + \\frac{b}{c} + \\frac{c}{d} + \\frac{d}{a}$$ 的最小值."
+    }
+  ],
+  "annotation_status": "v1.5 detailed"
+}

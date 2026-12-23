@@ -1,0 +1,100 @@
+{
+  "id": "ineq.v15.moscow1998",
+  "title": "Moscow MO 1998 Grade 11 P1",
+  "statement": "实数x,y,z满足x+y+z−2(xy+yz+zx)+4xyz=1/2。证至少一个变量等于1/2。",
+  "equality": "整个解集是三平面x=1/2、y=1/2、z=1/2的并。",
+  "boundary": "属于方程结构研究，而非数值最值题。",
+  "application_level": "basic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "8.1"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      373
+    ],
+    "source_label": "Moscow MO 1998 Grade 11 P1"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v15.moscow1998.s1",
+      "method": "按基本对称量识别乘积",
+      "sections": [
+        "8.1"
+      ],
+      "proof": "左端减1/2恰为(2x−1)(2y−1)(2z−1)/2。由零乘积得结论，反之任一变量为1/2即满足原条件。",
+      "mechanism": "平移乘积编码",
+      "strategy_group": "平移乘积编码",
+      "prerequisites": [
+        "乘法展开",
+        "基本对称式",
+        "零乘积性质"
+      ],
+      "teaching_comparison": "先核验数学事实，再依专业任务选择说明方式；不预设评分或学习表现。",
+      "source_pdf_pages": [
+        373
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v15.moscow1998.op1",
+        "ineq.v15.moscow1998.op2"
+      ],
+      "method_links": [
+        {
+          "section": "8.1",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "实数组",
+        "invariant": "恒等式",
+        "progress": "条件化为零乘积",
+        "closure": "换元双射",
+        "termination": "一次分解"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v15.moscow1998.op1",
+      "solution_id": "ineq.v15.moscow1998.s1",
+      "name": "按基本对称量识别乘积",
+      "role": "breakthrough",
+      "mathematical_content": "2(原左端−1/2)=∏(2x−1)",
+      "prerequisites": [
+        "乘法展开",
+        "基本对称式"
+      ],
+      "four_dimensions": {
+        "knowledge": "乘法展开；基本对称式",
+        "operation": "2(原左端−1/2)=∏(2x−1)",
+        "discovery": "三次、二次、一次及常数系数比例提示三个相同线性因子",
+        "understanding": "不是任意三元多项式都可如此分解"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v15.moscow1998.op2",
+      "solution_id": "ineq.v15.moscow1998.s1",
+      "name": "零乘积与反向验证",
+      "role": "routine",
+      "mathematical_content": "任一因子为零，反向也成立",
+      "prerequisites": [
+        "零乘积性质"
+      ],
+      "four_dimensions": {
+        "knowledge": "零乘积性质",
+        "operation": "任一因子为零，反向也成立",
+        "discovery": null,
+        "understanding": "整个解集并集"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "三次、二次、一次及常数系数比例提示三个相同线性因子",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.5 detailed"
+}

@@ -1,0 +1,2067 @@
+[
+  {
+    "id": "op.amgm.apply",
+    "solution_id": "IMO2012P2.amgm",
+    "knowledge_id": "A.amgm",
+    "name": "对给定 k 项应用 AM–GM",
+    "aliases": [
+      "均值",
+      "等号"
+    ],
+    "application_level": "basic",
+    "role": "routine",
+    "cue": "已写成 k 个正数的和。",
+    "action": "套用 k 元 AM–GM 并写明等号条件。",
+    "obstacle": "只熟悉二元形式或遗漏同时等号。",
+    "scaffold": "先令 k=3，比较 x+1/2+1/2。",
+    "dimensions": {
+      "knowledge": "知道多元 AM–GM",
+      "operation": "能代入已给的正数",
+      "discovery": "已给分组，识别较直接",
+      "understanding": "说明等号条件与正性"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.amgm.split",
+    "solution_id": "IMO2012P2.amgm",
+    "knowledge_id": "A.amgm",
+    "name": "按指数拆分常数并设计局部界",
+    "aliases": [
+      "拆项",
+      "配项",
+      "重复项",
+      "连乘",
+      "望远镜",
+      "均值构造",
+      "配权"
+    ],
+    "application_level": "constructive",
+    "role": "breakthrough",
+    "cue": "指数 k 与总乘积约束提示每项应留下一个 aₖ。",
+    "action": "把 1 拆成 k−1 个相同正数，使局部下界常数首尾消去。",
+    "obstacle": "知道 AM–GM 却不知为何分成 k 项；逐项随意估计无法得到目标。",
+    "scaffold": "先问若想让 ∏aₖ 消失，每项右侧应有何形式；再从 k=2,3 写出常数。",
+    "dimensions": {
+      "knowledge": "需要 AM–GM 与指数",
+      "operation": "分组给出后计算较直接",
+      "discovery": "从目标倒推分组是突破",
+      "understanding": "解释局部界如何服务全局"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.calculus.minimum",
+    "solution_id": "IMO2012P2.calculus",
+    "knowledge_id": "A.derivative",
+    "name": "构造单变量商并求全局极小",
+    "aliases": [
+      "单变量",
+      "导数",
+      "极值"
+    ],
+    "application_level": "strategic",
+    "role": "breakthrough",
+    "cue": "乘积为1，允许逐项除以 aₖ。",
+    "action": "构造 gₖ 并用导数符号确定全局极小。",
+    "obstacle": "对导数陌生；或只求驻点不检查单调。",
+    "scaffold": "先画符号表，再将局部极小值相乘。",
+    "dimensions": {
+      "knowledge": "需导数与对数",
+      "operation": "需商的正性及求导",
+      "discovery": "识别乘积约束的分离",
+      "understanding": "理解为什么全局界可逐项乘"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.fe.zero",
+    "solution_id": "IMO2019P1.additive",
+    "knowledge_id": "A.function",
+    "name": "比较零元代入",
+    "aliases": [
+      "特殊值",
+      "置零"
+    ],
+    "application_level": "fluent",
+    "role": "routine",
+    "cue": "a+b 与两项各自变量均可取0。",
+    "action": "交换 (a,0),(0,a)，得到倍点关系。",
+    "obstacle": "忘记 f(0) 不一定为0。",
+    "scaffold": "保留 c=f(0)，不要先假设。",
+    "dimensions": {
+      "knowledge": "需函数代入",
+      "operation": "需熟练代数消元",
+      "discovery": "零元尝试较自然",
+      "understanding": "识别复合项一致"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.fe.sum",
+    "solution_id": "IMO2019P1.additive",
+    "knowledge_id": "A.function",
+    "name": "固定和消去复合项",
+    "aliases": [
+      "固定和",
+      "消元",
+      "加法性",
+      "函数复合"
+    ],
+    "application_level": "strategic",
+    "role": "breakthrough",
+    "cue": "右侧仅依赖 a+b。",
+    "action": "把 (a,b) 与 (0,a+b) 比较，利用倍点关系导出加法性。",
+    "obstacle": "只不断尝试特殊值却不保持结构。",
+    "scaffold": "问哪两组参数让右端完全相同。",
+    "dimensions": {
+      "knowledge": "需函数量词",
+      "operation": "需已获倍点关系",
+      "discovery": "主动比较同一和",
+      "understanding": "懂得结构性消元而非碰运气"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.seq.delta",
+    "solution_id": "IMO2014P1.crossing",
+    "knowledge_id": "A.sequence",
+    "name": "计算相邻差分",
+    "aliases": [
+      "差分",
+      "单调"
+    ],
+    "application_level": "basic",
+    "role": "routine",
+    "cue": "已给 Dₙ 定义。",
+    "action": "计算 Dₙ₊₁−Dₙ 并用整数严格递增给出 ≤−n。",
+    "obstacle": "只证严格递减而未证越过零。",
+    "scaffold": "举 1/n 严格递减但不越零的反例，检查整数间隔。",
+    "dimensions": {
+      "knowledge": "需数列差分",
+      "operation": "化简相邻差值",
+      "discovery": "给定辅助量",
+      "understanding": "区别单调与必然跨阈值"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.seq.crossing",
+    "solution_id": "IMO2014P1.crossing",
+    "knowledge_id": "A.sequence",
+    "name": "构造相邻符号跨越量",
+    "aliases": [
+      "辅助量",
+      "跨零",
+      "阈值",
+      "前缀和"
+    ],
+    "application_level": "strategic",
+    "role": "breakthrough",
+    "cue": "两侧均含同一前缀和和相邻 aₙ、aₙ₊₁。",
+    "action": "定义 Dₙ，将两侧改写成 Dₙ>0≥Dₙ₊₁。",
+    "obstacle": "容易忽略下标改变后前缀和多出的一项。",
+    "scaffold": "先清分母，分别把不等式移项，寻找相邻关系。",
+    "dimensions": {
+      "knowledge": "需移项与数列",
+      "operation": "验证等价与单调",
+      "discovery": "发现共同辅助量",
+      "understanding": "理解存在与唯一如何同时得到"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.geo.angle",
+    "solution_id": "IMO2006P1.locus",
+    "knowledge_id": "G.angle",
+    "name": "将角和化为固定圆周角",
+    "aliases": [
+      "角追",
+      "定角"
+    ],
+    "application_level": "fluent",
+    "role": "routine",
+    "cue": "两组角相加等于 B+C。",
+    "action": "推出 ∠BPC=∠BIC。",
+    "obstacle": "把 B、C 的内角拆分错误。",
+    "scaffold": "标出 P、I 都是内点后按角度加和。",
+    "dimensions": {
+      "knowledge": "需角平分线",
+      "operation": "能追角",
+      "discovery": "条件直接启发",
+      "understanding": "理解定角不随 P 改变"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.geo.locus",
+    "solution_id": "IMO2006P1.locus",
+    "knowledge_id": "G.circle",
+    "name": "由定角识别圆轨迹",
+    "aliases": [
+      "共圆",
+      "定弦定角",
+      "轨迹"
+    ],
+    "application_level": "strategic",
+    "role": "breakthrough",
+    "cue": "定弦 BC 上 P 的张角固定。",
+    "action": "证明 B,C,P,I 共圆，转化成圆上点到 A 的距离极值。",
+    "obstacle": "能证明共圆但不知为什么对距离有用；忽略同侧。",
+    "scaffold": "先问 P 的允许位置落在哪里，再问圆上哪一点离 A 最近。",
+    "dimensions": {
+      "knowledge": "需圆周角逆定理",
+      "operation": "检查同侧",
+      "discovery": "从角条件想到轨迹",
+      "understanding": "理解把自由点限制到圆的作用"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.geo.center",
+    "solution_id": "IMO2006P1.locus",
+    "knowledge_id": "G.distance",
+    "name": "构造弧中点作为轨迹圆心",
+    "aliases": [
+      "弧中点",
+      "圆心",
+      "三角不等式",
+      "最近点"
+    ],
+    "application_level": "constructive",
+    "role": "breakthrough",
+    "cue": "目标 AP≥AI，若轨迹圆心在 AI 上即可用三角不等式。",
+    "action": "延长 AI 至外接圆，证明 D 到 B,C,I 等距。",
+    "obstacle": "看到 I 不代表 I 是圆心；必须证明 D 的等距性。",
+    "scaffold": "逆推等号点 I 要成为最近点，圆心需在何处？",
+    "dimensions": {
+      "knowledge": "需弧中点与等腰",
+      "operation": "证等距与点序",
+      "discovery": "逆向选择圆心",
+      "understanding": "解释最近点为何为 I"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.mod.square",
+    "solution_id": "IMO2017P1.descent",
+    "knowledge_id": "N.mod",
+    "name": "列平方模3并分类状态",
+    "aliases": [
+      "平方剩余",
+      "模3",
+      "余数类"
+    ],
+    "application_level": "basic",
+    "role": "routine",
+    "cue": "非平方时加3。",
+    "action": "模2永不平方；模0在开方后仍模0；模1可进模2。",
+    "obstacle": "误把模1也当作不变类。",
+    "scaffold": "列根的三个余数及平方余数。",
+    "dimensions": {
+      "knowledge": "需同余",
+      "operation": "能列余数表",
+      "discovery": "加3强烈提示模3",
+      "understanding": "区分转移与不变量"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.nt.cycle",
+    "solution_id": "IMO2017P1.descent",
+    "knowledge_id": "N.descent",
+    "name": "用周期最小元和下一平方上界下降",
+    "aliases": [
+      "最小元",
+      "周期",
+      "下降法",
+      "平方上界"
+    ],
+    "application_level": "constructive",
+    "role": "breakthrough",
+    "cue": "无限重复且转移确定，必有周期；小于当前值的平方根可导致矛盾。",
+    "action": "按余数选 (m−3)^2 或 (m−2)^2，控制整个加3阶段及开方。",
+    "obstacle": "仅说开方会变小，没有和起始 m 比较；漏掉 m=3,4,6。",
+    "scaffold": "从 m=4、6 手算，找一个同余且根小于 m 的平方。",
+    "dimensions": {
+      "knowledge": "需良序与同余",
+      "operation": "证明首次平方不晚于指定平方",
+      "discovery": "寻找跨多步下降界",
+      "understanding": "解释周期最小性与终止"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.balance.sign",
+    "solution_id": "IMO2011P4.insert",
+    "knowledge_id": "C.dominance",
+    "name": "最大权值决定前缀符号",
+    "aliases": [
+      "二进制",
+      "最大项支配",
+      "超递增"
+    ],
+    "application_level": "fluent",
+    "role": "support",
+    "cue": "2^j>∑_{i<j}2^i。",
+    "action": "证明非空剩余前缀带符号和非零且为偶数。",
+    "obstacle": "误把总重量大当作左右差大。",
+    "scaffold": "列 1,2,4 的带符号和，找最大权值的作用。",
+    "dimensions": {
+      "knowledge": "需等比数列求和",
+      "operation": "能控制其余项总和",
+      "discovery": "从权值序列识别支配",
+      "understanding": "理解合法性是前缀而非末态"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.balance.insert",
+    "solution_id": "IMO2011P4.insert",
+    "knowledge_id": "C.bijection",
+    "name": "删除最轻砝码并逆向插入",
+    "aliases": [
+      "插入法",
+      "双射",
+      "递推",
+      "删除法"
+    ],
+    "application_level": "constructive",
+    "role": "breakthrough",
+    "cue": "最轻砝码不改变其他非空前缀符号。",
+    "action": "删1、减半，逆向计数 1+2(n−1) 个插法。",
+    "obstacle": "只计插法而不证明原方案可逆；漏空前缀。",
+    "scaffold": "先做 n=2 到3，检查首位与非首位。",
+    "dimensions": {
+      "knowledge": "需双射与前缀",
+      "operation": "给定删插后能枚举",
+      "discovery": "选择最轻而不是最重是突破",
+      "understanding": "说明为何恰好计一次"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.balance.records",
+    "solution_id": "IMO2011P4.records",
+    "knowledge_id": "C.dominance",
+    "name": "以纪录最大值编码合法方向",
+    "aliases": [
+      "纪录最大值",
+      "加权排列",
+      "最大项支配"
+    ],
+    "application_level": "strategic",
+    "role": "breakthrough",
+    "cue": "每一前缀的最大砝码决定符号。",
+    "action": "固定排列，纪录位置必须左放，其他任意，按纪录数加权。",
+    "obstacle": "误认为只有最终最大值必须左放。",
+    "scaffold": "画出排列中前缀最大值出现位置。",
+    "dimensions": {
+      "knowledge": "需支配性与乘法计数",
+      "operation": "能算给定排列权重",
+      "discovery": "把合法前缀转为纪录",
+      "understanding": "理解同一结构的另一编码"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.coin.check",
+    "solution_id": "IMO2019P5.potential",
+    "knowledge_id": "C.potential",
+    "name": "验证给定势函数每步下降",
+    "aliases": [
+      "验证势函数",
+      "单调",
+      "终止性"
+    ],
+    "application_level": "fluent",
+    "role": "routine",
+    "cue": "翻第 k 枚使 s 变化 ±k、k 变化 ±1。",
+    "action": "代入 F=2s−k² 证明每步减1且非负。",
+    "obstacle": "只证明下降不证明有下界。",
+    "scaffold": "分别写出两种变化，估计 k 个最小位置之和。",
+    "dimensions": {
+      "knowledge": "需代数平方差",
+      "operation": "能代入两类转移",
+      "discovery": "给定 F 后较直接",
+      "understanding": "理解下界与终止的联系"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.coin.construct",
+    "solution_id": "IMO2019P5.potential",
+    "knowledge_id": "C.potential",
+    "name": "从增量反求二次势函数",
+    "aliases": [
+      "势函数构造",
+      "局部变化",
+      "二次修正",
+      "单调量"
+    ],
+    "application_level": "constructive",
+    "role": "breakthrough",
+    "cue": "翻转位置正是当前 k，位置和的增量 ±k。",
+    "action": "尝试 F=2s−h(k)，要求加/减一都使 F 减1，解 h(k+1)−h(k)=2k+1，取 h(k)=k²。",
+    "obstacle": "试了正面数但可能增大；混淆不变量和单调量。",
+    "scaffold": "先列状态转移表；要求每步减1，再反解差分。",
+    "dimensions": {
+      "knowledge": "需平方差和状态量",
+      "operation": "验证构造需要两种转移",
+      "discovery": "从局部方程构造全局量",
+      "understanding": "理解势函数等于剩余步数"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.coin.average",
+    "solution_id": "IMO2019P5.potential",
+    "knowledge_id": "C.average",
+    "name": "拆平方并双计数平均值",
+    "aliases": [
+      "期望",
+      "双计数",
+      "指示变量",
+      "平均步数"
+    ],
+    "application_level": "fluent",
+    "role": "support",
+    "cue": "步数已化成 2s−k²。",
+    "action": "展开 k²，单个位置正面占1/2，两位置同时正面占1/4。",
+    "obstacle": "错用 E[k²]=(E[k])²。",
+    "scaffold": "直接数 2^n 种状态中一个或两个指定位置为正面的个数。",
+    "dimensions": {
+      "knowledge": "需有限平均与平方展开",
+      "operation": "求单项及交叉项平均",
+      "discovery": "势函数给出后较直接",
+      "understanding": "理解为何线性平均不允许直接平方"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.hl00.lift",
+    "solution_id": "CNHL2000P2.lift",
+    "knowledge_id": "A.sequence",
+    "name": "构造平方提升递推",
+    "aliases": [
+      "辅助数列",
+      "平方参数",
+      "不变量"
+    ],
+    "application_level": "constructive",
+    "role": "breakthrough",
+    "cue": "完全平方目标及系数 7,6,8,7。",
+    "action": "试设 a=x²,b=2xy，以 x²−3y²=1 消掉常数。",
+    "obstacle": "容易只消元成二阶递推而看不到平方结构。",
+    "scaffold": "先用初值 1,4,49 的平方根寻找相容的 x,y；再验证候选。",
+    "dimensions": {
+      "knowledge": "知道递推与归纳",
+      "operation": "能展开二元平方",
+      "discovery": "独立找到参数化较难",
+      "understanding": "解释提升系统为何投影回原式"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.hl00.verify",
+    "solution_id": "CNHL2000P2.lift",
+    "knowledge_id": "A.algebra",
+    "name": "展开验证二次不变量",
+    "aliases": [
+      "展开",
+      "归纳",
+      "恒等式"
+    ],
+    "application_level": "fluent",
+    "role": "routine",
+    "cue": "辅助递推已经给出。",
+    "action": "验证 x′²−3y′²=x²−3y² 及两个投影递推。",
+    "obstacle": "遗漏初值或递推唯一性。",
+    "scaffold": "先验证不变量，再代入原式。",
+    "dimensions": {
+      "knowledge": "知道恒等变形",
+      "operation": "能逐项验证",
+      "discovery": "给定构造后直接",
+      "understanding": "说明初值与唯一性"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.hl03.cyclic",
+    "solution_id": "CNHL2003P1.cyclic",
+    "knowledge_id": "G.circle",
+    "name": "识别 P,A,Q,B 共圆",
+    "aliases": [
+      "辅助圆",
+      "四点共圆",
+      "角追"
+    ],
+    "application_level": "strategic",
+    "role": "breakthrough",
+    "cue": "题设角相等且两组点分别共线/共圆。",
+    "action": "倒推目标，先证明 P,A,Q,B 共圆。",
+    "obstacle": "被切线条件吸引而转向长度计算。",
+    "scaffold": "把 ∠PQA 改写成两个已知角，再问它等于哪个圆周角。",
+    "dimensions": {
+      "knowledge": "知道共圆判据",
+      "operation": "能组合角",
+      "discovery": "需找到新圆",
+      "understanding": "解释新圆连接两个角目标"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.hl03.angle",
+    "solution_id": "CNHL2003P1.cyclic",
+    "knowledge_id": "G.angle",
+    "name": "圆周角换元",
+    "aliases": [
+      "角追",
+      "圆周角"
+    ],
+    "application_level": "basic",
+    "role": "routine",
+    "cue": "已证辅助共圆。",
+    "action": "以同弦圆周角替换并整理目标。",
+    "obstacle": "忽视补角与点序。",
+    "scaffold": "标出同弦，必要时用有向角。",
+    "dimensions": {
+      "knowledge": "知道同弦定理",
+      "operation": "能替换角",
+      "discovery": "已给圆后直接",
+      "understanding": "说明为何同弦"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.cmo11.endpoint",
+    "solution_id": "CMO2011P1.endpoint",
+    "knowledge_id": "A.convex_endpoint",
+    "name": "逐坐标端点替换",
+    "aliases": [
+      "端点",
+      "凸性",
+      "极值"
+    ],
+    "application_level": "constructive",
+    "role": "breakthrough",
+    "cue": "每个变量仅出现在相邻两条平方差中。",
+    "action": "固定其余坐标，逐次移动到区间端点且不降低目标。",
+    "obstacle": "担心移动变量改变最大最小；应固定原区间，不要求保留原极值。",
+    "scaffold": "先画一个开口向上的二次函数，证明区间最大值可在端点取得。",
+    "dimensions": {
+      "knowledge": "知道二次函数",
+      "operation": "能比较端点",
+      "discovery": "想到逐坐标替换是关键",
+      "understanding": "解释为何替换后上界仍控制原值"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.cmo11.cut",
+    "solution_id": "CMO2011P1.endpoint",
+    "knowledge_id": "C.cycle_cut",
+    "name": "计算环上翻色次数",
+    "aliases": [
+      "奇偶",
+      "异色边",
+      "染色"
+    ],
+    "application_level": "fluent",
+    "role": "support",
+    "cue": "变量仅剩两个可能值。",
+    "action": "每次换色记1，回到起点必须换偶数次。",
+    "obstacle": "只估计 n 条边，漏掉奇数 n 的改进。",
+    "scaffold": "用 5 个位置画双色环并计换色。",
+    "dimensions": {
+      "knowledge": "知道奇偶",
+      "operation": "能计数",
+      "discovery": "二值化后容易发现",
+      "understanding": "说明 floor 的来源"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.apmo14.digits",
+    "solution_id": "APMO2014P1.digits",
+    "knowledge_id": "N.digits",
+    "name": "用 1 与 2 解耦和积",
+    "aliases": [
+      "数位构造",
+      "参数化"
+    ],
+    "application_level": "constructive",
+    "role": "breakthrough",
+    "cue": "数位 1 对乘积无影响而增加和。",
+    "action": "先设循环和为递增的2的幂，再用1补差。",
+    "obstacle": "试图直接搜索巨大整数而非设计数位多重集。",
+    "scaffold": "先单独实现积8、和任意不小于6的整数。",
+    "dimensions": {
+      "knowledge": "知道数位和积",
+      "operation": "能数1和2",
+      "discovery": "需设计可调参数",
+      "understanding": "理解局部独立调节如何完成全局循环"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.apmo14.check",
+    "solution_id": "APMO2014P1.digits",
+    "knowledge_id": "N.digits",
+    "name": "核查数位数量和循环",
+    "aliases": [
+      "计数",
+      "验证"
+    ],
+    "application_level": "basic",
+    "role": "routine",
+    "cue": "已给各数位数量。",
+    "action": "检查非负性和最后一项回到第一项。",
+    "obstacle": "漏 n=1 或循环边。",
+    "scaffold": "列 S₁,P₁ 与最后一项。",
+    "dimensions": {
+      "knowledge": "知道指数",
+      "operation": "能计算",
+      "discovery": "给定设计后直接",
+      "understanding": "能解释为何要 k 足够大"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.apmo15.cyclic",
+    "solution_id": "APMO2015P1.cyclic",
+    "knowledge_id": "G.circle",
+    "name": "从已有两圆推出第三圆",
+    "aliases": [
+      "辅助圆",
+      "四点共圆",
+      "角追"
+    ],
+    "application_level": "strategic",
+    "role": "breakthrough",
+    "cue": "D,Y,X 共线且 C,Y,A 共线；Z 已在两圆。",
+    "action": "追角证明 Z,D,C,Y 共圆。",
+    "obstacle": "只在原两圆内追角，无法连接 ZY。",
+    "scaffold": "从 ∠ZDY 出发，经 B 转到 C。",
+    "dimensions": {
+      "knowledge": "知道共圆判据",
+      "operation": "能追角",
+      "discovery": "需识别四点候选",
+      "understanding": "理解第三圆连接两条割线"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.apmo15.chord",
+    "solution_id": "APMO2015P1.cyclic",
+    "knowledge_id": "G.angle",
+    "name": "由圆周角推出等弦",
+    "aliases": [
+      "圆周角",
+      "等弦"
+    ],
+    "application_level": "basic",
+    "role": "routine",
+    "cue": "已有辅助圆且目标是同圆两弦。",
+    "action": "证明相应圆周角相等或互补。",
+    "obstacle": "误以为只有相等角才可推出等弦。",
+    "scaffold": "使用模180°角统一处理点序。",
+    "dimensions": {
+      "knowledge": "知道圆周角",
+      "operation": "能角替换",
+      "discovery": "给定新圆后直接",
+      "understanding": "解释等弦关系"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.apmo17.parity",
+    "solution_id": "APMO2017P1.parity",
+    "knowledge_id": "N.mod",
+    "name": "相邻窗口作差传播奇偶",
+    "aliases": [
+      "模2",
+      "周期",
+      "同余"
+    ],
+    "application_level": "strategic",
+    "role": "breakthrough",
+    "cue": "符号在模2下相同，窗口只差两端。",
+    "action": "平移后将每窗口约束变成总和为偶，利用 gcd 传播。",
+    "obstacle": "尝试枚举每个窗口的排列。",
+    "scaffold": "先问哪个模数使正负号无区别。",
+    "dimensions": {
+      "knowledge": "知道同余",
+      "operation": "能相减",
+      "discovery": "需想到模2消排列",
+      "understanding": "理解互素让步长遍历全环"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.apmo17.descent",
+    "solution_id": "APMO2017P1.parity",
+    "knowledge_id": "N.descent",
+    "name": "反复除2的无限下降",
+    "aliases": [
+      "整除",
+      "下降",
+      "缩放"
+    ],
+    "application_level": "strategic",
+    "role": "breakthrough",
+    "cue": "平移后的等式齐次且所有项为偶。",
+    "action": "除2后重复论证，排除非零整数。",
+    "obstacle": "只证明全偶便停止。",
+    "scaffold": "问除以2后是否仍是同一问题。",
+    "dimensions": {
+      "knowledge": "知道整除",
+      "operation": "能重复论证",
+      "discovery": "识别封闭性",
+      "understanding": "解释非零整数有限2进指数"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.amc03.vieta",
+    "solution_id": "AMC10A2003P5.vieta",
+    "knowledge_id": "A.vieta",
+    "name": "读出二次方程的根和与根积",
+    "aliases": [],
+    "application_level": "basic",
+    "role": "routine",
+    "cue": "二次方程系数直接给出。",
+    "action": "除以首项系数并取正确符号。",
+    "obstacle": "忽略首项系数或负号。",
+    "scaffold": "先写一般二次方程 ax²+bx+c=0。",
+    "dimensions": {
+      "knowledge": "二次韦达",
+      "operation": "读出两个量",
+      "discovery": "直接应用",
+      "understanding": "理解根的顺序无关"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.amc03.sym",
+    "solution_id": "AMC10A2003P5.vieta",
+    "knowledge_id": "A.symmetric",
+    "name": "展开平移根的乘积",
+    "aliases": [],
+    "application_level": "fluent",
+    "role": "support",
+    "cue": "目标关于两根对称。",
+    "action": "展开成根积减根和加1。",
+    "obstacle": "误以为必须逐根求值。",
+    "scaffold": "先展开目标再检查已知量。",
+    "dimensions": {
+      "knowledge": "展开与根和根积",
+      "operation": "代入对称量",
+      "discovery": "识别不需要各根",
+      "understanding": "理解信息压缩"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.amc03.factor",
+    "solution_id": "AMC10A2003P5.factor",
+    "knowledge_id": "A.root_factor",
+    "name": "识别根1并因式分解",
+    "aliases": [
+      "因式定理",
+      "易见根"
+    ],
+    "application_level": "basic",
+    "role": "routine",
+    "cue": "系数和为0。",
+    "action": "代入1，确认目标一个因子为0。",
+    "obstacle": "仍尝试求两个根。",
+    "scaffold": "先试 x=1。",
+    "dimensions": {
+      "knowledge": "根与零点",
+      "operation": "代入",
+      "discovery": "识别系数和",
+      "understanding": "理解零因子即可"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "classification_updated_in": "v0.5"
+  },
+  {
+    "id": "op.amc22.expand",
+    "solution_id": "AMC10A2022P16.expand",
+    "knowledge_id": "A.symmetric",
+    "name": "将平移根积按对称量分组",
+    "aliases": [],
+    "application_level": "fluent",
+    "role": "support",
+    "cue": "三边同加2。",
+    "action": "按照取0、1、2、3个根展开乘积。",
+    "obstacle": "容易漏项或重复计数。",
+    "scaffold": "把三因子的常数项用同色标出。",
+    "dimensions": {
+      "knowledge": "三元基本对称量",
+      "operation": "展开分组",
+      "discovery": "发现目标对称",
+      "understanding": "理解为何不必解方程"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.amc22.vieta",
+    "solution_id": "AMC10A2022P16.expand",
+    "knowledge_id": "A.vieta",
+    "name": "由三次系数读出三个对称量",
+    "aliases": [],
+    "application_level": "fluent",
+    "role": "routine",
+    "cue": "原三次多项式给出。",
+    "action": "注意首项10和交替符号。",
+    "obstacle": "把常数项直接当根积。",
+    "scaffold": "先写 10(x−r)(x−s)(x−t)。",
+    "dimensions": {
+      "knowledge": "三次韦达",
+      "operation": "正确归一化",
+      "discovery": "常规系数匹配",
+      "understanding": "根积符号"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.amc22.eval",
+    "solution_id": "AMC10A2022P16.eval",
+    "knowledge_id": "A.poly_eval",
+    "name": "从目标乘积逆向选择多项式代入点",
+    "aliases": [
+      "多项式代值",
+      "特殊点代值",
+      "因式分解式代值"
+    ],
+    "application_level": "strategic",
+    "role": "breakthrough",
+    "cue": "目标各因子都是根加相同常数。",
+    "action": "利用因式分解式在 −2 处取值。",
+    "obstacle": "知道韦达却只想到展开。",
+    "scaffold": "问 P(u) 的三个因子在什么 u 时与目标成比例。",
+    "dimensions": {
+      "knowledge": "根与因式分解",
+      "operation": "计算 P(−2)",
+      "discovery": "识别目标为一次代值",
+      "understanding": "解释整体代值避免求根"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "classification_updated_in": "v0.5"
+  },
+  {
+    "id": "op.amc21.exp",
+    "solution_id": "AMC10A2021P14.roots",
+    "knowledge_id": "N.factor",
+    "name": "以质因数指数编码正整数根",
+    "aliases": [],
+    "application_level": "strategic",
+    "role": "breakthrough",
+    "cue": "根积16 是2的幂，根和恰为10。",
+    "action": "把每根写成2^e，比较2^e和1+e。",
+    "obstacle": "列举不全，或忘记根可以重复。",
+    "scaffold": "先问每个根有哪些质因数；再计算 e=0,1,2 的差。",
+    "dimensions": {
+      "knowledge": "质因数分解",
+      "operation": "求和及等号",
+      "discovery": "识别整除与等号限制",
+      "understanding": "理解最小和约束"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.amc21.sym",
+    "solution_id": "AMC10A2021P14.roots",
+    "knowledge_id": "A.symmetric",
+    "name": "按根的类型统计三元乘积",
+    "aliases": [],
+    "application_level": "strategic",
+    "role": "support",
+    "cue": "B 是三元乘积和的负值，根有重复。",
+    "action": "按选取1的个数分类并乘组合数。",
+    "obstacle": "把重根当一个对象，少计多重性。",
+    "scaffold": "给六个根编号再分类。",
+    "dimensions": {
+      "knowledge": "基本对称多项式",
+      "operation": "组合数与符号",
+      "discovery": "按重复类型压缩计算",
+      "understanding": "解释为何重根仍有不同索引"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.aime15.square",
+    "solution_id": "AIME2015IIP6.squares",
+    "knowledge_id": "A.symmetric",
+    "name": "从系数中的 a² 识别平方和恒等式",
+    "aliases": [],
+    "application_level": "strategic",
+    "role": "breakthrough",
+    "cue": "二次对称量系数含根和的平方。",
+    "action": "形成 (r+s+t)²−2(rs+st+tr)。",
+    "obstacle": "熟悉恒等式却不知消去 a 的目的。",
+    "scaffold": "分别写出 a 与 a²−81 对应哪个量，再寻找抵消方式。",
+    "dimensions": {
+      "knowledge": "二次对称量与平方和",
+      "operation": "消元",
+      "discovery": "发现与 a 无关的约束",
+      "understanding": "解释为何缩小搜索空间"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.ah54.eval",
+    "solution_id": "AHSME1954P10.eval",
+    "knowledge_id": "A.poly_eval",
+    "name": "用全1代值求系数和",
+    "aliases": [
+      "系数和",
+      "多项式代值"
+    ],
+    "application_level": "fluent",
+    "role": "breakthrough",
+    "cue": "目标不要求各项系数，只求和。",
+    "action": "令两个变量均为1。",
+    "obstacle": "机械展开六次幂。",
+    "scaffold": "怎样让每个单项式都只留下系数？",
+    "dimensions": {
+      "knowledge": "二项展开",
+      "operation": "代值",
+      "discovery": "识别系数和对应函数值",
+      "understanding": "理解特殊值保留的信息"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "classification_updated_in": "v0.5"
+  },
+  {
+    "id": "op.aime01.binomial",
+    "solution_id": "AIME2001IP3.leading",
+    "knowledge_id": "A.binomial",
+    "name": "截取抵消后两个最高次项",
+    "aliases": [],
+    "application_level": "strategic",
+    "role": "breakthrough",
+    "cue": "两个奇次幂的首项符号相反。",
+    "action": "先判次数再求对应两项。",
+    "obstacle": "把2001当作次数，或展开所有项。",
+    "scaffold": "只求根和时，韦达需要哪些系数？",
+    "dimensions": {
+      "knowledge": "二项式通项",
+      "operation": "局部展开",
+      "discovery": "发现最高次抵消",
+      "understanding": "理解信息需求决定计算范围"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.aime01.vieta",
+    "solution_id": "AIME2001IP3.leading",
+    "knowledge_id": "A.vieta",
+    "name": "用真实次数对应的最高两项求根和",
+    "aliases": [],
+    "application_level": "fluent",
+    "role": "routine",
+    "cue": "次数确定为2000。",
+    "action": "取相邻最高项系数的负比。",
+    "obstacle": "误用原指数。",
+    "scaffold": "先明确真实次数。",
+    "dimensions": {
+      "knowledge": "一般韦达",
+      "operation": "系数比",
+      "discovery": "直接应用",
+      "understanding": "次数为何重要"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.aime01.symmetry",
+    "solution_id": "AIME2001IP3.symmetry",
+    "knowledge_id": "A.algebra",
+    "name": "利用根集的反射对称求总和",
+    "aliases": [],
+    "application_level": "strategic",
+    "role": "breakthrough",
+    "cue": "两个幂在 x→1/2−x 下互换。",
+    "action": "对全部根作反射并比较总和。",
+    "obstacle": "只看到表达式对称，未想到根集也对称。",
+    "scaffold": "若 x 是根，1/2−x 呢？",
+    "dimensions": {
+      "knowledge": "根与多项式对称",
+      "operation": "求和",
+      "discovery": "发现不动的根集",
+      "understanding": "理解配对求和不必逐根"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.ah51.amgm",
+    "solution_id": "AHSME1951P43.amgm",
+    "knowledge_id": "A.amgm",
+    "name": "判断固定乘积时和的最值方向",
+    "aliases": [],
+    "application_level": "basic",
+    "role": "routine",
+    "cue": "正数且乘积固定。",
+    "action": "套用 AM–GM 并核对取等和无上界。",
+    "obstacle": "记住相等但混淆最大与最小。",
+    "scaffold": "令积为1，比较1+1与2+1/2。",
+    "dimensions": {
+      "knowledge": "二元AM–GM",
+      "operation": "辨别方向",
+      "discovery": "显式条件下直接识别",
+      "understanding": "理解下界不是上界"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.ah51.cauchy",
+    "solution_id": "AHSME1951P32.cauchy",
+    "knowledge_id": "A.cauchy",
+    "name": "用向量 (1,1) 控制两直角边之和",
+    "aliases": [],
+    "application_level": "basic",
+    "role": "support",
+    "cue": "平方和已知，要估计和。",
+    "action": "应用二元柯西并开正平方根。",
+    "obstacle": "忘记等号比例或根号。",
+    "scaffold": "先写 (a+b)² 与 a²+b² 的关系。",
+    "dimensions": {
+      "knowledge": "二元柯西或平方差",
+      "operation": "平方及开方",
+      "discovery": "固定平方和的直接识别",
+      "understanding": "理解等腰时取等"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.ah51.thales",
+    "solution_id": "AHSME1951P32.cauchy",
+    "knowledge_id": "G.circle",
+    "name": "由直径所对圆周角得直角",
+    "aliases": [],
+    "application_level": "basic",
+    "role": "routine",
+    "cue": "AB 明确是直径。",
+    "action": "应用圆周角定理。",
+    "obstacle": "把半圆条件当装饰。",
+    "scaffold": "先标出圆心与直径。",
+    "dimensions": {
+      "knowledge": "圆周角定理",
+      "operation": "读图",
+      "discovery": "直接识别",
+      "understanding": "理解为何平方和固定"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.amc8.double",
+    "solution_id": "AMC82018P11.pairs",
+    "knowledge_id": "C.double_count",
+    "name": "从顶点度数和得到无向边数",
+    "aliases": [],
+    "application_level": "basic",
+    "role": "support",
+    "cue": "一对相邻座位对应一条边。",
+    "action": "总度数14除以2。",
+    "obstacle": "每条边两端各计一次而忘除2。",
+    "scaffold": "在每个位置写出邻座数，再给每条边涂色。",
+    "dimensions": {
+      "knowledge": "无序对与双重计数",
+      "operation": "加和除2",
+      "discovery": "给定计数对象后直接",
+      "understanding": "解释同一对象被计两次"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.ah91.invariant",
+    "solution_id": "AHSME1991P28.parity",
+    "knowledge_id": "C.invariant",
+    "name": "检查白球奇偶性在四规则下不变",
+    "aliases": [],
+    "application_level": "strategic",
+    "role": "breakthrough",
+    "cue": "替换规则有限，候选白球数不同。",
+    "action": "逐条列白球变化0或−2。",
+    "obstacle": "把偶数误当作可达充分条件，忽略白球不能减到0。",
+    "scaffold": "先列变化表，再问最后一次减2之前至少几白。",
+    "dimensions": {
+      "knowledge": "奇偶与模2",
+      "operation": "逐条验证",
+      "discovery": "寻找保持量",
+      "understanding": "必要条件与充分条件区别"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.ah91.reach",
+    "solution_id": "AHSME1991P28.parity",
+    "knowledge_id": "N.mod",
+    "name": "利用偶数白球下界设计可达过程",
+    "aliases": [],
+    "application_level": "strategic",
+    "role": "support",
+    "cue": "每次白球只能减2，黑球可先消去。",
+    "action": "先清黑再成对操作减白，检查末端合法。",
+    "obstacle": "只排除其他选项不证明两白可达。",
+    "scaffold": "从全白偶数状态尝试两步回到全白。",
+    "dimensions": {
+      "knowledge": "奇偶性和边界",
+      "operation": "验证合法转移",
+      "discovery": "构造重复段",
+      "understanding": "理解可达性证明"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.hl00.invariant",
+    "solution_id": "CNHL2000P2.lift",
+    "knowledge_id": "C.invariant",
+    "name": "验证二次量 x²−3y² 恒定",
+    "aliases": [],
+    "application_level": "fluent",
+    "role": "support",
+    "cue": "辅助递推已给出。",
+    "action": "展开新变量二次式，等于旧值。",
+    "obstacle": "把常量与单调势混淆。",
+    "scaffold": "先计算一轮的二次式差值。",
+    "dimensions": {
+      "knowledge": "恒等式与不变量",
+      "operation": "代入验证",
+      "discovery": "已给对象时直接",
+      "understanding": "理解它为何消去 y²"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.hl00.induct",
+    "solution_id": "CNHL2000P2.lift",
+    "knowledge_id": "A.induction",
+    "name": "用初值和共同递推证明两数列相等",
+    "aliases": [],
+    "application_level": "fluent",
+    "role": "routine",
+    "cue": "辅助量满足原递推。",
+    "action": "证明初值一致及一步相容，从而逐项相同。",
+    "obstacle": "只验证前几项就声称全称。",
+    "scaffold": "写出 n 时两分量相等如何推出 n+1。",
+    "dimensions": {
+      "knowledge": "数学归纳法",
+      "operation": "初值与归纳步",
+      "discovery": "给定递推后常规",
+      "understanding": "理解为何需同时追踪两分量"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.imo17.extreme",
+    "solution_id": "IMO2017P1.descent",
+    "knowledge_id": "C.extreme",
+    "name": "在假设的周期内取最小元",
+    "aliases": [],
+    "application_level": "strategic",
+    "role": "breakthrough",
+    "cue": "无限重复意味着周期，而下降与周期最小值冲突。",
+    "action": "选择周期最小项并构造更小后继。",
+    "obstacle": "对无限数列随意取最大值，或未限定集合。",
+    "scaffold": "先问重复后为何可以只研究有限周期。",
+    "dimensions": {
+      "knowledge": "有限集最小元",
+      "operation": "严格比较",
+      "discovery": "选择合适的极端对象",
+      "understanding": "解释反证矛盾来源"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.coin.double",
+    "solution_id": "IMO2019P5.potential",
+    "knowledge_id": "C.double_count",
+    "name": "按位置统计全部初始状态的正面贡献",
+    "aliases": [],
+    "application_level": "fluent",
+    "role": "support",
+    "cue": "所有2^n初始状态等可能。",
+    "action": "每位置在2^(n−1)个状态为正；每对在2^(n−2)个状态同正，由 k²=k+2C(k,2) 求和。",
+    "obstacle": "直接枚举所有状态；混淆单点与点对。",
+    "scaffold": "先列 n=2 的所有状态，再固定位置计数。",
+    "dimensions": {
+      "knowledge": "双重计数与组合",
+      "operation": "分类求和",
+      "discovery": "从按状态转为按位置",
+      "understanding": "理解为何局部次数可合并"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.aime96.sym",
+    "solution_id": "AIME1996P5.symmetric",
+    "knowledge_id": "A.symmetric",
+    "name": "把成对和的乘积写成基本对称量",
+    "aliases": [],
+    "application_level": "fluent",
+    "role": "support",
+    "cue": "新根积是对称三次式。",
+    "action": "展开或用 (a+b+c)(ab+bc+ca)−abc。",
+    "obstacle": "漏减 abc 或常数项符号错误。",
+    "scaffold": "先展开 e₁e₂ 比较 abc 出现次数。",
+    "dimensions": {
+      "knowledge": "三元基本对称量",
+      "operation": "恒等式改写",
+      "discovery": "选择已知对称量",
+      "understanding": "理解根个体无需确定"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "op.aime96.transform",
+    "solution_id": "AIME1996P5.transform",
+    "knowledge_id": "A.root_transform",
+    "name": "从新根集合反向构造多项式",
+    "aliases": [
+      "根集变换",
+      "多项式变量代换",
+      "根的反射"
+    ],
+    "application_level": "constructive",
+    "role": "breakthrough",
+    "cue": "每个新根都是总和减一个旧根。",
+    "action": "利用 P(S−x)=0 的根恰好为 S−a_i，再调整首项。",
+    "obstacle": "知道根系数却不会反向构造；忽略首一。",
+    "scaffold": "问当 x=S−a 时，哪个表达式自然为0？",
+    "dimensions": {
+      "knowledge": "根、因式分解与首一",
+      "operation": "代换并检验",
+      "discovery": "构造保持根对应的多项式",
+      "understanding": "理解新旧根的双向映射"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "classification_updated_in": "v0.5"
+  },
+  {
+    "id": "op.v05.gcd.direct",
+    "solution_id": "AMC10B2010P8.gcd",
+    "knowledge_id": "N.gcd",
+    "name": "用最大公约数统摄共同整除",
+    "aliases": [
+      "公因数",
+      "共同整除"
+    ],
+    "application_level": "basic",
+    "role": "routine",
+    "cue": "同一票价分别整除两个总数。",
+    "action": "求 gcd(48,64)=16 并把约束合并。",
+    "obstacle": "只取最大公约数本身，忘记其所有因子。",
+    "scaffold": "问票价8是否也允许；反向检验两组人数。",
+    "dimensions": {
+      "knowledge": "公约数定义",
+      "operation": "计算 gcd 并枚举",
+      "discovery": "直接由共同整除提示",
+      "understanding": "理解双向等价"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "op.v05.gcd.cancel",
+    "solution_id": "AMC10B2007P25.coprime",
+    "knowledge_id": "N.gcd",
+    "name": "用互素条件消去乘积中的未知因子",
+    "aliases": [
+      "互素消元",
+      "欧几里得引理"
+    ],
+    "application_level": "strategic",
+    "role": "breakthrough",
+    "cue": "分母同时含 a,b，且二者互素。",
+    "action": "把整性拆成 a|14b² 和 b|9a²，再消去互素因子。",
+    "obstacle": "试图在模 a 下除以不可逆量，或把必要当充分。",
+    "scaffold": "先问 a 能否含有14没有的质因子。",
+    "dimensions": {
+      "knowledge": "整除、互素消因子",
+      "operation": "从通分式推出两个必要条件",
+      "discovery": "主动利用互素缩小范围",
+      "understanding": "说明剩余有限候选仍须验证"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "op.v05.gcd.exact",
+    "solution_id": "AMC10A2020P24.progression",
+    "knowledge_id": "N.gcd",
+    "name": "将精确 gcd 拆成整除及排除额外因子",
+    "aliases": [
+      "精确最大公约数",
+      "奇数倍"
+    ],
+    "application_level": "fluent",
+    "role": "support",
+    "cue": "120=2·60，63=3·21。",
+    "action": "分别表达为奇倍数与可被21整除但商不被3整除。",
+    "obstacle": "把 gcd=21 误当21|n+120。",
+    "scaffold": "用 n=1077 作反例。",
+    "dimensions": {
+      "knowledge": "gcd 性质",
+      "operation": "约去共同因子",
+      "discovery": "识别精确等式比整除更强",
+      "understanding": "解释排除条件"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "op.v05.gcd.progression",
+    "solution_id": "AMC10A2020P24.progression",
+    "knowledge_id": "N.mod",
+    "name": "在候选等差数列内传播同余",
+    "aliases": [
+      "同余合并",
+      "同余筛选"
+    ],
+    "application_level": "strategic",
+    "role": "breakthrough",
+    "cue": "第二约束先得到步长120。",
+    "action": "代入第一约束得到7|j，按 j 检查。",
+    "obstacle": "将非互素模数直接乘起来。",
+    "scaffold": "先求 21|120j 的等价条件。",
+    "dimensions": {
+      "knowledge": "同余及互素",
+      "operation": "解线性整除",
+      "discovery": "先固定强约束",
+      "understanding": "最小性取决于候选覆盖"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "op.v05.mod.digits",
+    "solution_id": "AMC10B2017P23.moduli",
+    "knowledge_id": "N.mod",
+    "name": "选择互素模数并利用十进制结构",
+    "aliases": [
+      "模5",
+      "模9",
+      "同余分解",
+      "中国剩余定理"
+    ],
+    "application_level": "strategic",
+    "role": "breakthrough",
+    "cue": "45=5·9，10 在两个模数下简化不同。",
+    "action": "求两个余数再在0至44内唯一确定。",
+    "obstacle": "把模9的数字和法误用到模45。",
+    "scaffold": "问 10≡1 在哪个模数下成立；末位在哪个模数下足够？",
+    "dimensions": {
+      "knowledge": "同余、十进制",
+      "operation": "分别计算并合并",
+      "discovery": "选择与进制相容的模数",
+      "understanding": "说明互素保证唯一"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "op.v05.mod.cycle",
+    "solution_id": "IMO2009P1.cycle",
+    "knowledge_id": "N.mod",
+    "name": "闭环后构造共同乘积",
+    "aliases": [
+      "循环乘积",
+      "同余链",
+      "闭环反证"
+    ],
+    "application_level": "constructive",
+    "role": "breakthrough",
+    "cue": "最后一个待否定关系恰好闭合前面的链。",
+    "action": "反设闭环，沿任意起点扩展乘积直到同一整体。",
+    "obstacle": "把 aᵢ 当可逆元约掉，或只看到局部关系。",
+    "scaffold": "先计算 a₁a₂a₃ 与 a₁ 的同余；换一个起点试试。",
+    "dimensions": {
+      "knowledge": "同余乘法、归纳",
+      "operation": "验证逐因子扩展",
+      "discovery": "主动构造公共对象",
+      "understanding": "解释代表元区间为何推出相等"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "op.v05.factor.grid",
+    "solution_id": "AMC10A2019P11.exponents",
+    "knowledge_id": "N.factor",
+    "name": "将因子及完全幂表示为指数格点",
+    "aliases": [
+      "质因数指数",
+      "完全平方",
+      "完全立方"
+    ],
+    "application_level": "fluent",
+    "role": "support",
+    "cue": "整数有两个不同质因子，指数均受9限制。",
+    "action": "建立因子与指数对的双射。",
+    "obstacle": "把 201 当质数，或遗漏指数0。",
+    "scaffold": "列出 3^0·67^2 与3^6·67^0。",
+    "dimensions": {
+      "knowledge": "唯一分解",
+      "operation": "指数条件与乘法计数",
+      "discovery": "把因数转换为指数对象",
+      "understanding": "双射确保无重无漏"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "op.v05.count.inclusion",
+    "solution_id": "AMC10A2019P11.exponents",
+    "knowledge_id": "C.inclusion",
+    "name": "对平方因子与立方因子做容斥",
+    "aliases": [
+      "交集",
+      "容斥原理"
+    ],
+    "application_level": "strategic",
+    "role": "breakthrough",
+    "cue": "题意含“或”，两类有交集。",
+    "action": "交集是六次幂，再用二集合容斥。",
+    "obstacle": "把同时满足的因子计两次。",
+    "scaffold": "问指数6的因子在哪两类里。",
+    "dimensions": {
+      "knowledge": "并交集",
+      "operation": "分别计数及减交集",
+      "discovery": "识别重叠",
+      "understanding": "解释交集为何是六次幂"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "op.v05.geo.intersect",
+    "solution_id": "AMC82019P21.coordinates",
+    "knowledge_id": "G.coordinates",
+    "name": "由直线方程求顶点和底高",
+    "aliases": [
+      "直线交点",
+      "坐标法"
+    ],
+    "application_level": "basic",
+    "role": "routine",
+    "cue": "有一条水平直线。",
+    "action": "解三组交点并读取水平距离、竖直距离。",
+    "obstacle": "把斜边当高。",
+    "scaffold": "先画 y=5 与两斜线的交点。",
+    "dimensions": {
+      "knowledge": "直线方程、面积",
+      "operation": "解一次方程",
+      "discovery": "水平底直接提示",
+      "understanding": "说明高是垂距"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "op.v05.area.mid",
+    "solution_id": "AMC82019P24.areas",
+    "knowledge_id": "G.area_ratio",
+    "name": "由共高和中点传递面积",
+    "aliases": [
+      "等高",
+      "面积平分"
+    ],
+    "application_level": "basic",
+    "role": "routine",
+    "cue": "D 分 AC，E 平分 BD。",
+    "action": "求 ABD、DBC、ABE、AED 面积。",
+    "obstacle": "混淆底边所在直线。",
+    "scaffold": "标出同一顶点到 AC 或 BD 的垂距。",
+    "dimensions": {
+      "knowledge": "等高面积比",
+      "operation": "按比例分配已知面积",
+      "discovery": "共线关系直接提示",
+      "understanding": "为何无需具体角度"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "op.v05.area.close",
+    "solution_id": "AMC82019P24.areas",
+    "knowledge_id": "G.area_ratio",
+    "name": "选择未知面积并闭合面积方程",
+    "aliases": [
+      "面积法",
+      "面积消元"
+    ],
+    "application_level": "strategic",
+    "role": "breakthrough",
+    "cue": "EBF 与 DEF 等面积且 F 在 BC。",
+    "action": "以 x 表示目标及剩余面积，再利用 AD:DC。",
+    "obstacle": "只积累局部比例却无方程。",
+    "scaffold": "问哪一对以 AC 为底的三角形含目标区域。",
+    "dimensions": {
+      "knowledge": "面积比、可加性",
+      "operation": "写出面积方程",
+      "discovery": "选择能闭合的辅助区域",
+      "understanding": "解释为什么区域可相加"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "op.v05.area.affine",
+    "solution_id": "AMC82019P24.affine",
+    "knowledge_id": "G.coordinates",
+    "name": "选择仿射坐标把比例化为线性方程",
+    "aliases": [
+      "仿射坐标",
+      "向量基",
+      "坐标法"
+    ],
+    "application_level": "constructive",
+    "role": "breakthrough",
+    "cue": "仅有共线与比例，无角度或长度信息。",
+    "action": "用两条边作基并计算面积比（行列式比例）。",
+    "obstacle": "把斜坐标误当正交坐标直接算绝对面积。",
+    "scaffold": "先说明线性变换使所有面积乘相同非零系数。",
+    "dimensions": {
+      "knowledge": "非正交基、行列式面积比（额外先修）",
+      "operation": "求交点及行列式",
+      "discovery": "识别仿射不变性",
+      "understanding": "解释只算面积比而非绝对面积"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "op.v05.pigeon.partition",
+    "solution_id": "AHSME1961P39.pigeonhole",
+    "knowledge_id": "C.pigeonhole",
+    "name": "构造控制直径的四个抽屉",
+    "aliases": [
+      "几何抽屉",
+      "分区构造"
+    ],
+    "application_level": "constructive",
+    "role": "breakthrough",
+    "cue": "五个点，目标是找到一对距离小的点。",
+    "action": "划分四个直径≤√2/2的区域，统一处理边界。",
+    "obstacle": "按点数猜界，未限制每个容器的最大距离。",
+    "scaffold": "问若两点同在半边长方格，它们能相距多远？",
+    "dimensions": {
+      "knowledge": "抽屉原理、勾股",
+      "operation": "给定分区后应用",
+      "discovery": "主动构造4个容器",
+      "understanding": "解释容器直径和保证值"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "op.v05.pigeon.sharp",
+    "solution_id": "AHSME1961P39.pigeonhole",
+    "knowledge_id": "C.extreme",
+    "name": "构造达到保证界的点集",
+    "aliases": [
+      "锐界",
+      "最优性",
+      "取等构造"
+    ],
+    "application_level": "strategic",
+    "role": "support",
+    "cue": "要求最小的保证距离。",
+    "action": "选取四角及中心，核验最小两点距。",
+    "obstacle": "只证明所有点集满足上界，未证明不能更小。",
+    "scaffold": "试把点彼此尽量分开。",
+    "dimensions": {
+      "knowledge": "距离比较",
+      "operation": "逐类核验点对",
+      "discovery": "主动找紧例",
+      "understanding": "理解反例证实最优"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "op.v05.budget.group",
+    "solution_id": "AMC82019P19.budget",
+    "knowledge_id": "C.double_count",
+    "name": "由按队计分切换为按场计分",
+    "aliases": [
+      "整体估计",
+      "总分预算",
+      "计数对象转换"
+    ],
+    "application_level": "strategic",
+    "role": "breakthrough",
+    "cue": "前三队同分，内部比赛两队不能同时赢。",
+    "action": "以三队总分为研究对象，分类统计内战外战。",
+    "obstacle": "各队独立取最大分，忽略内战竞争。",
+    "scaffold": "问前三队的任一内部比赛最多贡献多少总分。",
+    "dimensions": {
+      "knowledge": "分类计数",
+      "operation": "计算比赛数量",
+      "discovery": "换研究对象为总量",
+      "understanding": "解释为什么总量控制个体同分"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "op.v05.budget.attain",
+    "solution_id": "AMC82019P19.budget",
+    "knowledge_id": "C.extreme",
+    "name": "设计可达到预算上界的赛果",
+    "aliases": [
+      "取等构造",
+      "可达性"
+    ],
+    "application_level": "constructive",
+    "role": "support",
+    "cue": "理论上每场应贡献3分且前三同分。",
+    "action": "外战全胜、内战每对平分两场胜负。",
+    "obstacle": "把两场都打平误认为分数最大。",
+    "scaffold": "问如何在不打平单场的情况下让两队总得分相等。",
+    "dimensions": {
+      "knowledge": "赛制计分",
+      "operation": "核对各队得分",
+      "discovery": "构造对称赛果",
+      "understanding": "区分上界与可达"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "op.v05.composition.shift",
+    "solution_id": "AMC82019P25.enumerate",
+    "knowledge_id": "C.composition",
+    "name": "先消去每个变量的下界",
+    "aliases": [
+      "下界平移",
+      "非负整数解"
+    ],
+    "application_level": "fluent",
+    "role": "support",
+    "cue": "每人至少2个。",
+    "action": "令每人份额减2，得到三个非负数和18。",
+    "obstacle": "把至少当作恰好。",
+    "scaffold": "每个合法原分配减2后还能唯一还原吗？",
+    "dimensions": {
+      "knowledge": "整数分配",
+      "operation": "一一平移",
+      "discovery": "选择先满足最低要求",
+      "understanding": "理解双射"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "op.v05.composition.enumerate",
+    "solution_id": "AMC82019P25.enumerate",
+    "knowledge_id": "C.composition",
+    "name": "固定一个分量进行完备枚举",
+    "aliases": [
+      "分类枚举",
+      "有序三元组"
+    ],
+    "application_level": "basic",
+    "role": "routine",
+    "cue": "给定第一人余量，其余两人互补。",
+    "action": "累加19−i。",
+    "obstacle": "漏掉0个额外苹果的情况。",
+    "scaffold": "列 i=0,1,18 三种边界。",
+    "dimensions": {
+      "knowledge": "非负整数解",
+      "operation": "有限求和",
+      "discovery": "固定变量直接",
+      "understanding": "分类互斥完备"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "op.v05.composition.bars",
+    "solution_id": "AMC82019P25.bars",
+    "knowledge_id": "C.composition",
+    "name": "构造星号隔板与有序整数解双射",
+    "aliases": [
+      "隔板法",
+      "星与棒"
+    ],
+    "application_level": "constructive",
+    "role": "breakthrough",
+    "cue": "余量可为0且三人身份不同。",
+    "action": "以两隔板分割18星号，选择位置。",
+    "obstacle": "不许隔板相邻导致漏计。",
+    "scaffold": "给 (0,18,0) 写出对应字符串。",
+    "dimensions": {
+      "knowledge": "组合数、双射",
+      "operation": "选择2个位置",
+      "discovery": "构造编码对象",
+      "understanding": "解释边界及唯一还原"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "op.v05.cauchy.ones",
+    "solution_id": "AHSME1977P29.cauchy",
+    "knowledge_id": "A.cauchy",
+    "name": "识别全1权重的多元柯西",
+    "aliases": [
+      "全1向量",
+      "平方和",
+      "最优常数"
+    ],
+    "application_level": "basic",
+    "role": "routine",
+    "cue": "左侧为三项和平方，右侧为各项平方之和。",
+    "action": "令三项为 x²,y²,z²，与全1配对。",
+    "obstacle": "混淆 x 与 x²，或只证 n=3 可用。",
+    "scaffold": "先写 (u+v+w)²≤3(u²+v²+w²)。",
+    "dimensions": {
+      "knowledge": "多元柯西",
+      "operation": "直接代换并取等",
+      "discovery": "结构明显",
+      "understanding": "用取等例子证明最优"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "op.v05.cauchy.weights",
+    "solution_id": "AHSME1961P40.cauchy",
+    "knowledge_id": "A.cauchy",
+    "name": "从线性约束识别柯西配对",
+    "aliases": [
+      "选择权重",
+      "内积",
+      "范数"
+    ],
+    "application_level": "strategic",
+    "role": "breakthrough",
+    "cue": "固定线性组合5x+12y，目标为长度。",
+    "action": "将两组系数与变量配对并检查等号可达。",
+    "obstacle": "只知道等号条件 x=y 的特例。",
+    "scaffold": "先把左式看成两个二维向量的内积。",
+    "dimensions": {
+      "knowledge": "一般柯西",
+      "operation": "计算范数及等号比例",
+      "discovery": "识别线性式为配对",
+      "understanding": "说明约束与等号相容"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "op.v05.geo.projection",
+    "solution_id": "AHSME1961P40.projection",
+    "knowledge_id": "G.coordinates",
+    "name": "将范数最小化转为点到直线距离",
+    "aliases": [
+      "垂足",
+      "投影",
+      "距离最值"
+    ],
+    "application_level": "strategic",
+    "role": "breakthrough",
+    "cue": "线性方程定义直线，根式定义距离。",
+    "action": "找垂足并用勾股说明全局最小。",
+    "obstacle": "误认为任意法向量长度就是答案。",
+    "scaffold": "画原点和约束直线，哪条连线最短？",
+    "dimensions": {
+      "knowledge": "坐标直线、垂直、勾股",
+      "operation": "解垂足比例",
+      "discovery": "转换研究对象",
+      "understanding": "说明几何最小与等号条件一致"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "op.v05.poly.sign",
+    "solution_id": "AIME2016IIP6.sign_eval",
+    "knowledge_id": "A.poly_eval",
+    "name": "用奇次代换将绝对值系数变为普通系数和",
+    "aliases": [
+      "系数绝对值和",
+      "交错系数",
+      "多项式代值"
+    ],
+    "application_level": "constructive",
+    "role": "breakthrough",
+    "cue": "指数均奇，P 的奇次项为负、偶次项为正。",
+    "action": "证明 Q(−x) 所有系数非负，再令 x=1。",
+    "obstacle": "直接把 P(−1) 当作系数绝对值和，未论证乘积。",
+    "scaffold": "先写 P(−x³)，观察其系数符号。",
+    "dimensions": {
+      "knowledge": "多项式代值、非负系数乘法",
+      "operation": "证明符号并计算",
+      "discovery": "利用符号选择变换",
+      "understanding": "说明代值等于目标的充分条件"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "op.v05.poly.roots",
+    "solution_id": "AIME2016IP11.forced_roots",
+    "knowledge_id": "A.root_factor",
+    "name": "由特殊值迫出根并提取公因式",
+    "aliases": [
+      "根传播",
+      "因式定理",
+      "特殊值"
+    ],
+    "application_level": "strategic",
+    "role": "breakthrough",
+    "cue": "恒等式两侧分别含 x−1、x+2。",
+    "action": "代入使一侧系数为零的值，再传播已知根。",
+    "obstacle": "以为有三个根就一定三次。",
+    "scaffold": "令 x=1 后，再问哪个代入能利用 P(1)=0。",
+    "dimensions": {
+      "knowledge": "因式定理、非零多项式",
+      "operation": "连续代入并提取因式",
+      "discovery": "选择消失系数",
+      "understanding": "解释剩余因子仍未知"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "op.v05.poly.period",
+    "solution_id": "AIME2016IP11.forced_roots",
+    "knowledge_id": "A.root_factor",
+    "name": "用无限根排除非恒定周期多项式",
+    "aliases": [
+      "周期多项式",
+      "无限根",
+      "多项式恒等式"
+    ],
+    "application_level": "strategic",
+    "role": "support",
+    "cue": "提取已知因式后得到 L(x+1)=L(x)。",
+    "action": "研究 L(x)−L(0) 在整数点的零点。",
+    "obstacle": "以为周期函数必恒定，忘记多项式限制。",
+    "scaffold": "举 sin(2πx) 作对照，再问非零多项式最多几个根。",
+    "dimensions": {
+      "knowledge": "非零多项式根数上界",
+      "operation": "导出无限零点",
+      "discovery": "选择差多项式",
+      "understanding": "区分一般函数与多项式"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "op.v05.vieta.sum",
+    "solution_id": "AIME1996P5.transform",
+    "knowledge_id": "A.vieta",
+    "name": "从系数读取旧根总和",
+    "aliases": [
+      "根和",
+      "韦达定理"
+    ],
+    "application_level": "basic",
+    "role": "routine",
+    "cue": "新根为两两之和。",
+    "action": "由首一三次多项式的二次项系数得 S=−3。",
+    "obstacle": "误把根和读成3。",
+    "scaffold": "写出三次多项式展开的二次项。",
+    "dimensions": {
+      "knowledge": "三次韦达",
+      "operation": "读取根和",
+      "discovery": "给定根和目标直接",
+      "understanding": "为何 S 用于根集反射"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "op.v05.binomial.sum",
+    "solution_id": "AHSME1954P10.eval",
+    "knowledge_id": "A.binomial",
+    "name": "由二项式展开识别项的系数",
+    "aliases": [
+      "二项式系数"
+    ],
+    "application_level": "basic",
+    "role": "support",
+    "cue": "目标是六次二项式展开后的系数总和。",
+    "action": "识别各项系数为 C(6,k)，或直接代入1。",
+    "obstacle": "把展开项的次数当作系数。",
+    "scaffold": "先写二次展开并区分单项式与系数。",
+    "dimensions": {
+      "knowledge": "二项式定理",
+      "operation": "识别系数",
+      "discovery": "题意直接要求",
+      "understanding": "理解系数和与代值的对应"
+    },
+    "origin": "ai_teaching_hypothesis",
+    "review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  }
+]

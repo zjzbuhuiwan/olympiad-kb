@@ -1,0 +1,79 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "sources/manifest.json — source manifest",
+ "type": "object",
+ "required": [
+  "schema",
+  "databases",
+  "literature"
+ ],
+ "properties": {
+  "schema": {
+   "type": "string"
+  },
+  "updated": {
+   "type": "string"
+  },
+  "databases": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "path",
+     "sha256",
+     "bytes"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "path": {
+      "type": "string"
+     },
+     "sha256": {
+      "type": "string"
+     },
+     "bytes": {
+      "type": "integer"
+     },
+     "records": {
+      "type": "integer"
+     },
+     "snapshot": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "literature": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "path",
+     "sha256",
+     "bytes"
+    ],
+    "properties": {
+     "path": {
+      "type": "string"
+     },
+     "sha256": {
+      "type": "string"
+     },
+     "bytes": {
+      "type": "integer"
+     },
+     "role": {
+      "type": "string"
+     },
+     "title": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ },
+ "additionalProperties": true
+}

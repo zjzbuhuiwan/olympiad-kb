@@ -1,0 +1,125 @@
+{
+  "id": "ineq.v14.japan2008p12",
+  "title": "Japan Qualifying 2008 P12",
+  "statement": "正整数a₁,…,aₙ，总和2008，n可变。求Σ前缀积的最大值。",
+  "equality": "最大(47·3^667−3)/2；上述为见证，未穷尽全部最优排列。",
+  "boundary": "不同于连续非负的高联2021题；目标是最大而非最小。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "6.5"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      313,
+      314
+    ],
+    "source_label": "Japan Qualifying 2008 P12"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v14.japan2008p12.s1",
+      "method": "交换排列并拆大项",
+      "sections": [
+        "6.5"
+      ],
+      "proof": "定义M_s为总和s时最大值，正整数组有限。相邻逆序交换至降序不减目标（仅一个前缀积变化）。若项a≥4，拆为(2,a−2)，前缀积贡献从Pa变为P(2a−2)>Pa，后续前缀积不减；重排。拆分次数有限（项数≤s），最终只剩1,2,3。末尾两1合为2不减，再重排，至多一个1。若s≥8且无3，则至少四个2，把前四个2换为3,3,2：前缀和均30，后续前缀积系数16→18。故可制造首项3，删除后得M_s=3(1+M_{s−3})（反向在最优余列前添3可达）。s=7经同样归整只剩(3,3,1),(3,2,2),(2,2,2,1)，最大22。2008=3·667+7，故M=(47·3^667−3)/2，667个3后接2,2,2,1达到。",
+      "mechanism": "正整数拆并制造首项",
+      "strategy_group": "正整数拆并制造首项",
+      "prerequisites": [
+        "前缀积",
+        "交换",
+        "局部构造",
+        "整数分配",
+        "递推",
+        "等比数列"
+      ],
+      "teaching_comparison": "数学研究记录；按实际任务选择证明与解释方式，不预设评分或学生能力。",
+      "source_pdf_pages": [
+        313,
+        314
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v14.japan2008p12.op1",
+        "ineq.v14.japan2008p12.op2",
+        "ineq.v14.japan2008p12.op3"
+      ],
+      "method_links": [
+        {
+          "section": "6.5",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "总和固定的正整数组",
+        "invariant": "整数总和",
+        "progress": "目标不减",
+        "closure": "余列总和s−3，正整数",
+        "termination": "拆分项数有限、合并1有限、递推s减3"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v14.japan2008p12.op1",
+      "solution_id": "ineq.v14.japan2008p12.s1",
+      "name": "交换排列并拆大项",
+      "role": "breakthrough",
+      "mathematical_content": "逆序交换；a≥4拆2,a−2",
+      "prerequisites": [
+        "前缀积",
+        "交换"
+      ],
+      "four_dimensions": {
+        "knowledge": "前缀积；交换",
+        "operation": "逆序交换；a≥4拆2,a−2",
+        "discovery": "前缀积对顺序敏感，拆分能同时增加局部贡献及后续乘积",
+        "understanding": "正整数保证有限"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.japan2008p12.op2",
+      "solution_id": "ineq.v14.japan2008p12.s1",
+      "name": "处理无3的退化结构",
+      "role": "breakthrough",
+      "mathematical_content": "30+16H≤30+18H",
+      "prerequisites": [
+        "局部构造",
+        "整数分配"
+      ],
+      "four_dimensions": {
+        "knowledge": "局部构造；整数分配",
+        "operation": "30+16H≤30+18H",
+        "discovery": "若仅1,2，四个2可重排成3,3,2而前缀和不损失",
+        "understanding": "合并末尾1后才保证有四个2"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.japan2008p12.op3",
+      "solution_id": "ineq.v14.japan2008p12.s1",
+      "name": "双向递推与基例",
+      "role": "support",
+      "mathematical_content": "M_s=3(1+M_{s−3}),M_7=22",
+      "prerequisites": [
+        "递推",
+        "等比数列"
+      ],
+      "four_dimensions": {
+        "knowledge": "递推；等比数列",
+        "operation": "M_s=3(1+M_{s−3}),M_7=22",
+        "discovery": null,
+        "understanding": "上界和构造下界都要证"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "前缀积对顺序敏感，拆分能同时增加局部贡献及后续乘积",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.4 detailed"
+}

@@ -1,0 +1,92 @@
+{
+  "id": "ineq.v11.nordic1990",
+  "title": "Nordic 1990 P2",
+  "statement": "实数 a₁,…,a_n。证明 (Σa_i³)^(1/3)≤(Σa_i²)^(1/2)，并确定等号。",
+  "equality": "全零，或恰一个正数而其余为零。",
+  "boundary": "立方根取实根；不是将带符号立方和直接称为范数。",
+  "application_level": "fluent",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "3.9"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      140
+    ],
+    "source_label": "Nordic 1990 P2"
+  },
+  "solutions": [
+    {
+      "method": "归一化降次",
+      "sections": [
+        "3.9"
+      ],
+      "proof": "Q=Σa_i²。若Q=0显然；否则 t_i=a_i/√Q，Σt_i²=1 且 −1≤t_i≤1，因此 t_i³≤t_i²。求和、复原并取实立方根。等号要求t_i∈{0,1}。",
+      "mechanism": "归一化降次",
+      "prerequisites": [
+        "齐次性",
+        "因式分解"
+      ],
+      "teaching_comparison": "避免直接引用需要绝对值的范数不等式。",
+      "source_pdf_pages": [
+        140
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.nordic1990.s1",
+      "operation_ids": [
+        "ineq.v11.nordic1990.op1",
+        "ineq.v11.nordic1990.op2"
+      ],
+      "strategy_group": "归一化降次",
+      "method_links": [
+        {
+          "section": "3.9",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "name": "平方和归一化",
+      "role": "breakthrough",
+      "mathematical_content": "t_i=a_i/√Q，把变量放进[-1,1]",
+      "prerequisites": [
+        "齐次性",
+        "平方和"
+      ],
+      "four_dimensions": {
+        "knowledge": "齐次性；平方和",
+        "operation": "t_i=a_i/√Q，把变量放进[-1,1]",
+        "discovery": "直接比较不同幂次不成立，先控制变量范围。",
+        "understanding": "零向量要单独处理。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.nordic1990.op1",
+      "solution_id": "ineq.v11.nordic1990.s1"
+    },
+    {
+      "name": "局部降次",
+      "role": "routine",
+      "mathematical_content": "t³≤t²，因为t²(1−t)≥0",
+      "prerequisites": [
+        "符号判断"
+      ],
+      "four_dimensions": {
+        "knowledge": "符号判断",
+        "operation": "t³≤t²，因为t²(1−t)≥0",
+        "discovery": null,
+        "understanding": "负数同样适用；等号非任意单一非零项。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.nordic1990.op2",
+      "solution_id": "ineq.v11.nordic1990.s1"
+    }
+  ],
+  "discovery": "直接比较不同幂次不成立，先控制变量范围。",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.1 detailed"
+}

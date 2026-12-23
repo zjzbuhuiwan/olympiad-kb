@@ -1,0 +1,102 @@
+{
+  "id": "ineq.v15.turkey2006p4",
+  "title": "Turkey 2nd Round 2006 P4",
+  "statement": "n≥2，正数aᵢ满足t=Σaᵢ=Σaᵢ²。证明Σ_{i≠j} aᵢ/aⱼ≥(n−1)²t/(t−1)。",
+  "equality": "当且仅当所有aᵢ相等，由约束共同值为1。",
+  "boundary": "不能在t=1时继续除法，正数及n≥2排除该情形。",
+  "application_level": "fluent",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "8.5"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      386
+    ],
+    "source_label": "Turkey 2nd Round 2006 P4"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v15.turkey2006p4.s1",
+      "method": "寻找可由条件消去的伴随和",
+      "sections": [
+        "8.5"
+      ],
+      "proof": "由Σ_{i≠j}aᵢaⱼ=t²−t>0得t>1。对全部有序对用柯西，(Σ aᵢ/aⱼ)(Σaᵢaⱼ)≥(Σ_{i≠j}aᵢ)²=(n−1)²t²，代入并除正数。",
+      "mechanism": "齐次补权与有序对柯西",
+      "strategy_group": "齐次补权与有序对柯西",
+      "prerequisites": [
+        "柯西",
+        "基本对称式",
+        "双重计数",
+        "柯西等号"
+      ],
+      "teaching_comparison": "先核验数学事实，再依专业任务选择说明方式；不预设评分或学习表现。",
+      "source_pdf_pages": [
+        386
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v15.turkey2006p4.op1",
+        "ineq.v15.turkey2006p4.op2"
+      ],
+      "method_links": [
+        {
+          "section": "8.5",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "正数组，n≥2",
+        "invariant": "给定一次二次和相等",
+        "progress": "柯西下界",
+        "closure": "t>1",
+        "termination": "一次求和"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v15.turkey2006p4.op1",
+      "solution_id": "ineq.v15.turkey2006p4.s1",
+      "name": "寻找可由条件消去的伴随和",
+      "role": "breakthrough",
+      "mathematical_content": "Σaᵢaⱼ=t(t−1)",
+      "prerequisites": [
+        "柯西",
+        "基本对称式"
+      ],
+      "four_dimensions": {
+        "knowledge": "柯西；基本对称式",
+        "operation": "Σaᵢaⱼ=t(t−1)",
+        "discovery": "比值与乘积配对后平方根为单变量",
+        "understanding": "有序对不是无序对"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v15.turkey2006p4.op2",
+      "solution_id": "ineq.v15.turkey2006p4.s1",
+      "name": "计数并除正量",
+      "role": "support",
+      "mathematical_content": "Σ_{i≠j}aᵢ=(n−1)t",
+      "prerequisites": [
+        "双重计数",
+        "柯西等号"
+      ],
+      "four_dimensions": {
+        "knowledge": "双重计数；柯西等号",
+        "operation": "Σ_{i≠j}aᵢ=(n−1)t",
+        "discovery": null,
+        "understanding": "等号要求分母变量全等"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "比值与乘积配对后平方根为单变量",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.5 detailed"
+}

@@ -1,0 +1,102 @@
+{
+  "id": "ineq.v15.russian2004",
+  "title": "All-Russian 2004 Grade 10 P4",
+  "statement": "n>3，正数xᵢ乘积1，循环下标。证明Σ 1/(1+xᵢ+xᵢxᵢ₊₁)>1。",
+  "equality": "严格，无等号；本档未研究最佳统一下界。",
+  "boundary": "不声称最佳统一常数；n=3原式恒等。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "8.7"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      392
+    ],
+    "source_label": "All-Russian 2004 Grade 10 P4"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v15.russian2004.s1",
+      "method": "乘积1转为循环相邻比",
+      "sections": [
+        "8.7"
+      ],
+      "proof": "令P₁=1,Pᵢ=x₁…xᵢ₋₁（2≤i≤n），循环Pₙ₊₁=P₁。因xᵢ=Pᵢ₊₁/Pᵢ，完整循环前缀分母1+xᵢ+…+xᵢ…xᵢ₊ₙ₋₂=(ΣPⱼ)/Pᵢ。故完整分母倒数之和恒1。n>3时短分母严格小于完整分母，各倒数严格大于对应完整项。",
+      "mechanism": "循环比例坐标与归一化权重",
+      "strategy_group": "循环比例坐标与归一化权重",
+      "prerequisites": [
+        "前缀积",
+        "换元",
+        "望远镜",
+        "正数"
+      ],
+      "teaching_comparison": "先核验数学事实，再依专业任务选择说明方式；不预设评分或学习表现。",
+      "source_pdf_pages": [
+        392
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v15.russian2004.op1",
+        "ineq.v15.russian2004.op2"
+      ],
+      "method_links": [
+        {
+          "section": "8.7",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "正数组乘积1",
+        "invariant": "循环比例",
+        "progress": "补分母使倒数减少",
+        "closure": "循环闭合",
+        "termination": "一次补齐"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v15.russian2004.op1",
+      "solution_id": "ineq.v15.russian2004.s1",
+      "name": "乘积1转为循环相邻比",
+      "role": "breakthrough",
+      "mathematical_content": "xᵢ=Pᵢ₊₁/Pᵢ",
+      "prerequisites": [
+        "前缀积",
+        "换元"
+      ],
+      "four_dimensions": {
+        "knowledge": "前缀积；换元",
+        "operation": "xᵢ=Pᵢ₊₁/Pᵢ",
+        "discovery": "循环一致性恰由乘积1保证",
+        "understanding": "P整体尺度任意"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v15.russian2004.op2",
+      "solution_id": "ineq.v15.russian2004.s1",
+      "name": "补齐分母到完整循环",
+      "role": "breakthrough",
+      "mathematical_content": "完整和恒1",
+      "prerequisites": [
+        "望远镜",
+        "正数"
+      ],
+      "four_dimensions": {
+        "knowledge": "望远镜；正数",
+        "operation": "完整和恒1",
+        "discovery": "完整前缀项可统一分母ΣP",
+        "understanding": "短分母长度3，n>3严格"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "循环一致性恰由乘积1保证",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.5 detailed"
+}

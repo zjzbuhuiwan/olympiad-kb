@@ -1,0 +1,121 @@
+{
+  "id": "ineq.v15.open2392013",
+  "title": "239 Open MO 2013 Grade 9 P8",
+  "statement": "正数a,b,c,d,e乘积1，证明a²/b²+b²/c²+c²/d²+d²/e²+e²/a²≥a+b+c+d+e。",
+  "equality": "当且仅当五数全1（AM–GM等号和循环关系）。",
+  "boundary": "可推广到m变量、指数(m−1)/2的配权；该推广未计为真题。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "8.3"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      381
+    ],
+    "source_label": "239 Open MO 2013 Grade 9 P8"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v15.open2392013.s1",
+      "method": "倒推指数配权",
+      "sections": [
+        "8.3"
+      ],
+      "proof": "对十个数用AM–GM：4a²/b²+3b²/c²+2c²/d²+d²/e²≥10[(a²/b²)^4(b²/c²)^3(c²/d²)^2(d²/e²)]^(1/10)=10a，因为乘积为a⁸/(bcde)²=a¹⁰。循环求和，每个比值总系数10，得结论。",
+      "mechanism": "指数配权与循环覆盖",
+      "strategy_group": "指数配权与循环覆盖",
+      "prerequisites": [
+        "指数法则",
+        "乘积约束",
+        "AM-GM",
+        "循环求和",
+        "均值等号"
+      ],
+      "teaching_comparison": "先核验数学事实，再依专业任务选择说明方式；不预设评分或学习表现。",
+      "source_pdf_pages": [
+        381
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v15.open2392013.op1",
+        "ineq.v15.open2392013.op2",
+        "ineq.v15.open2392013.op3"
+      ],
+      "method_links": [
+        {
+          "section": "8.3",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "正数乘积1",
+        "invariant": "循环比值积1",
+        "progress": "配权均值给局部下界",
+        "closure": "循环式同型",
+        "termination": "有限求和"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v15.open2392013.op1",
+      "solution_id": "ineq.v15.open2392013.s1",
+      "name": "倒推指数配权",
+      "role": "breakthrough",
+      "mathematical_content": "系数4,3,2,1,0",
+      "prerequisites": [
+        "指数法则",
+        "乘积约束"
+      ],
+      "four_dimensions": {
+        "knowledge": "指数法则；乘积约束",
+        "operation": "系数4,3,2,1,0",
+        "discovery": "目标a需要其他四变量各出现−2次，沿循环路径逐差配置权重",
+        "understanding": "权重是由指数守恒决定，不是猜测"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v15.open2392013.op2",
+      "solution_id": "ineq.v15.open2392013.s1",
+      "name": "均值并循环计数",
+      "role": "support",
+      "mathematical_content": "十个因子乘积=a¹⁰；每比值累计10",
+      "prerequisites": [
+        "AM-GM",
+        "循环求和"
+      ],
+      "four_dimensions": {
+        "knowledge": "AM-GM；循环求和",
+        "operation": "十个因子乘积=a¹⁰；每比值累计10",
+        "discovery": null,
+        "understanding": "所有权重非负整数"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v15.open2392013.op3",
+      "solution_id": "ineq.v15.open2392013.s1",
+      "name": "取等约束",
+      "role": "routine",
+      "mathematical_content": "所有相邻比值相等，乘积1⇒全1",
+      "prerequisites": [
+        "均值等号"
+      ],
+      "four_dimensions": {
+        "knowledge": "均值等号",
+        "operation": "所有相邻比值相等，乘积1⇒全1",
+        "discovery": null,
+        "understanding": "循环覆盖连接全部变量"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "目标a需要其他四变量各出现−2次，沿循环路径逐差配置权重",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.5 detailed"
+}

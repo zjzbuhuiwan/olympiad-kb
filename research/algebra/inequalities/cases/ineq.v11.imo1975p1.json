@@ -1,0 +1,105 @@
+{
+  "id": "ineq.v11.imo1975p1",
+  "title": "IMO 1975 P1",
+  "statement": "x₁≥…≥x_n，y₁≥…≥y_n 为实数；z 是 y 的任意排列。证明 Σ(x_i−y_i)²≤Σ(x_i−z_i)²。",
+  "equality": "当且仅当不存在 i<j 使 x_i>x_j 且 z_i<z_j；允许相等块内交换。",
+  "boundary": "x,y 可以为负；不能假定严格排序。",
+  "application_level": "fluent",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "3.2"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      96
+    ],
+    "source_label": "IMO 1975 P1"
+  },
+  "solutions": [
+    {
+      "method": "交换论证",
+      "sections": [
+        "3.2"
+      ],
+      "proof": "若 i<j 且 z_i<z_j，交换两项前后的平方和差为2(x_i−x_j)(z_j−z_i)≥0。用相邻逆序交换将 z 排成 y，平方和不增。若存在严格逆序，直接交换能严格改善；若无严格逆序，则各相等的x块内排序不改变目标，得到等号。",
+      "mechanism": "交换与排序",
+      "prerequisites": [
+        "平方展开",
+        "排序"
+      ],
+      "teaching_comparison": "若学生熟悉重排不等式，也可直接展开；交换证明更能揭示机制。",
+      "source_pdf_pages": [
+        96
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.imo1975p1.s1",
+      "operation_ids": [
+        "ineq.v11.imo1975p1.op1",
+        "ineq.v11.imo1975p1.op2"
+      ],
+      "strategy_group": "交换与排序",
+      "method_links": [
+        {
+          "section": "3.2",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "name": "局部交换差",
+      "role": "breakthrough",
+      "mathematical_content": "Δ=2(x_i−x_j)(z_j−z_i)",
+      "prerequisites": [
+        "平方展开",
+        "有序关系"
+      ],
+      "four_dimensions": {
+        "knowledge": "平方展开；有序关系",
+        "operation": "Δ=2(x_i−x_j)(z_j−z_i)",
+        "discovery": "平方目标中只改变两项，比较交换前后即可。",
+        "understanding": "排序不是额外条件，是合法地改变待比较排列。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.imo1975p1.op1",
+      "solution_id": "ineq.v11.imo1975p1.s1"
+    },
+    {
+      "name": "逆序消除",
+      "role": "support",
+      "mathematical_content": "相邻交换有限终止于非增排列",
+      "prerequisites": [
+        "逆序数",
+        "有限排序"
+      ],
+      "four_dimensions": {
+        "knowledge": "逆序数；有限排序",
+        "operation": "相邻交换有限终止于非增排列",
+        "discovery": null,
+        "understanding": "局部改善如何推出全局最优。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.imo1975p1.op2",
+      "solution_id": "ineq.v11.imo1975p1.s1"
+    }
+  ],
+  "discovery": "平方目标中只改变两项，比较交换前后即可。",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 19481,
+      "source_id": "aops:20260823205341792706_6979",
+      "source": "1975 IMO | International Contests | IMO",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "两个有序实数列与任意排列的平方距离完全一致",
+      "question_sha256": "f7286ddf7fc7bc1126b5ddeab9d57cdcfed34f7aab362277b9fbf64f704d3fee",
+      "question_snapshot": "我们考虑两个实数序列 $x_{1} \\geq x_{2} \\geq \\ldots \\geq x_{n}$ 和 $\\ y_{1} \\geq y_{2} \\geq \\ldots \\geq y_{n}.$ 设 $z_{1}, z_{2}, .\\ldots, z_{n}$ 是数 $y_{1}, y_{2}, \\ldots, y_{n}.$ 的一个排列。证明 $\\sum \\limits_{i=1}^{n} ( x_{i} -\\ y_{i} )^{2} \\leq \\sum \\limits_{i=1}^{n}$ $( x_{i} - z_{i})^{2}.$"
+    }
+  ],
+  "annotation_status": "v1.1 detailed"
+}

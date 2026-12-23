@@ -1,0 +1,56 @@
+{
+  "id": "ineq.v1.nordic2005",
+  "title": "Nordic 2005 P2",
+  "sections": [
+    "2.1"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      51
+    ],
+    "source_label": "Nordic 2005 P2",
+    "printed_pages": [
+      46
+    ]
+  },
+  "statement": "a,b,c>0。证明 Σ_cyc 2a²/(b+c)≥a+b+c。",
+  "equality": "a=b=c。",
+  "operations": [
+    {
+      "id": "ineq.v1.nordic2005.op1",
+      "name": "分式柯西直接合并"
+    }
+  ],
+  "discovery": "分子已有平方，分母和恰为目标。",
+  "boundary": "分母必须为正；不需要额外乘积条件。",
+  "application_level": "basic",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "solutions": [
+    {
+      "id": "ineq.v1.nordic2005.s1",
+      "method": "分式柯西直接合并",
+      "proof": "设 S=a+b+c。将分母写成(b+c)/2，分式柯西得原和≥S²/S=S。",
+      "origin": "source-informed re-derivation",
+      "section_status": "case-level only; proof-level mapping pending",
+      "strategy_group": null
+    }
+  ],
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 22441,
+      "source_id": "aops:20260823205341818723_9939",
+      "source": "2005 Nordic | International Contests | Nordic",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked mathematical statement; not official-source verification",
+      "question_sha256": "221cacb5b95ee1ec103bd5c40704ab2ff59ce7052588838b82c8f71bb175da83",
+      "question_snapshot": "设 $a,b,c$ 为正实数。证明 \\[\\frac{2a^2}{b+c} + \\frac{2b^2}{c+a} + \\frac{2c^2}{a+b} \\geq a+b+c\\]（当然，这是个玩笑！）\n\n已编辑，将 c 上的指数改为 2"
+    }
+  ],
+  "teaching_evidence_status": "problem-based hypothesis; no student observations",
+  "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
+  "annotation_status": "v1.0 original; detailed annotation pending"
+}

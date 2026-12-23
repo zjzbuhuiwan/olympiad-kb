@@ -1,0 +1,58 @@
+{
+  "id": "ineq.v1.zhautykov2019",
+  "title": "Zhautykov 2019 P2",
+  "sections": [
+    "1.7"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      47,
+      48
+    ],
+    "source_label": "Zhautykov 2019 P2",
+    "printed_pages": [
+      42,
+      43
+    ]
+  },
+  "statement": "2019个两两不同的正实数循环排列，求最大的 λ，使 Σ a_i/|a_{i+1}−a_{i+2}|>λ 恒成立。",
+  "equality": "λ=1010 是最大可行常数，但原和不取等。",
+  "operations": [
+    {
+      "id": "ineq.v1.zhautykov2019.op1",
+      "name": "构造有向图"
+    },
+    {
+      "id": "ineq.v1.zhautykov2019.op2",
+      "name": "抽取有向圈"
+    },
+    {
+      "id": "ineq.v1.zhautykov2019.op3",
+      "name": "AM–GM 乘积相消"
+    },
+    {
+      "id": "ineq.v1.zhautykov2019.op4",
+      "name": "极限逼近"
+    }
+  ],
+  "discovery": "分母差绝对值被较大邻项控制；选择邻项形成比值链，闭环保证乘积为1。",
+  "boundary": "严格性不能仅靠 AM–GM；最优常数需要构造逼近族，不能只证明下界。",
+  "application_level": "constructive",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "solutions": [
+    {
+      "id": "ineq.v1.zhautykov2019.s1",
+      "method": "构造有向图",
+      "proof": "从 i 连向 i+1、i+2 中较大数所在指标。出度1产生有向圈，圈长 k≥ceil(2019/2)=1010。沿圈每项严格大于 a_i/a_next，乘积为1，故原和>k≥1010。最优性：令 m=1009，a_{2i−1}=1+iε,a_{2i}=iε (1≤i≤m)，a_{2019}=1+√ε。ε充分小时两两不同；ε→0⁺ 时奇数项（含末项）趋1，偶数项趋0，故和趋1010。",
+      "origin": "source-informed re-derivation",
+      "section_status": "case-level only; proof-level mapping pending",
+      "strategy_group": null
+    }
+  ],
+  "database_links": [],
+  "teaching_evidence_status": "problem-based hypothesis; no student observations",
+  "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
+  "annotation_status": "v1.0 original; detailed annotation pending"
+}

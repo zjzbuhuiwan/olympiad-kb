@@ -1,0 +1,48 @@
+{
+  "id": "ineq.v1.pol1998",
+  "title": "Polish 1st Round 1998 P2",
+  "sections": [
+    "2.2"
+  ],
+  "source": {
+    "document": "数竞史学之代数不等式",
+    "pdf_pages": [
+      15
+    ],
+    "source_label": "Polish 1st Round 1998 P2",
+    "printed_pages": [
+      10
+    ]
+  },
+  "statement": "a,b,c,d为实数。证明 (a+b+c+d)²≤3(a²+b²+c²+d²)+6ab。",
+  "equality": "a+b=c=d。",
+  "operations": [
+    {
+      "id": "ineq.v1.pol1998.op1",
+      "name": "识别交叉项"
+    },
+    {
+      "id": "ineq.v1.pol1998.op2",
+      "name": "重排分组柯西"
+    }
+  ],
+  "discovery": "6ab 恰是 3(a+b)² 中的交叉项；不应机械地对4个变量作柯西。",
+  "boundary": "实数允许负；等号要求三个组相等，不要求四变量相等。",
+  "application_level": "fluent",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "solutions": [
+    {
+      "id": "ineq.v1.pol1998.s1",
+      "method": "识别交叉项",
+      "proof": "将右边写作3[(a+b)²+c²+d²]，对 a+b,c,d 作三项柯西。",
+      "origin": "source-informed re-derivation",
+      "section_status": "case-level only; proof-level mapping pending",
+      "strategy_group": null
+    }
+  ],
+  "database_links": [],
+  "teaching_evidence_status": "problem-based hypothesis; no student observations",
+  "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
+  "annotation_status": "v1.0 original; detailed annotation pending"
+}

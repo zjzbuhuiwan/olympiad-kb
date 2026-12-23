@@ -1,0 +1,225 @@
+{
+  "id": "ineq.v11.russian2003",
+  "title": "All-Russian 2003 Grade 9 P6",
+  "statement": "a,b,c>0，a+b+c=1。证明 Σ1/(1−a)≥Σ2/(1+a)。",
+  "equality": "a=b=c=1/3，且仅此。",
+  "boundary": "a∈(0,1) 保证分母正；不能因分母同号就忽略分子可能为负。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "3.4",
+    "4.1",
+    "4.5"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      109,
+      165,
+      188
+    ],
+    "source_label": "All-Russian 2003 Grade 9 P6"
+  },
+  "solutions": [
+    {
+      "method": "同序切比雪夫",
+      "sections": [
+        "3.4"
+      ],
+      "proof": "作差得 Σ(3a−1)/(1−a²)。u(t)=3t−1 与 w(t)=1/(1−t²) 在(0,1)均严格递增。切比雪夫给 Σu(a)w(a)≥(Σu)(Σw)/3=0。非全等时严格。",
+      "mechanism": "同序协变",
+      "prerequisites": [
+        "通分",
+        "切比雪夫"
+      ],
+      "teaching_comparison": "最适合已掌握切比雪夫的读者；强调题设零和结构。",
+      "source_pdf_pages": [
+        109
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.russian2003.s1",
+      "operation_ids": [
+        "ineq.v11.russian2003.op1",
+        "ineq.v11.russian2003.op2"
+      ],
+      "strategy_group": "同序协变",
+      "method_links": [
+        {
+          "section": "3.4",
+          "relationship": "source-informed research association"
+        }
+      ]
+    },
+    {
+      "method": "切线与余项",
+      "sections": [
+        "4.1"
+      ],
+      "proof": "对0<t<1，(3t−1)/(1−t²)−(27/8)(t−1/3)=(3t−1)²(3t+1)/[8(1−t²)]≥0。求和，一次偏差消失。系数27/8可由 t=1/3 处导数得到，亦可通过分母在标杆处的值直接构造。",
+      "mechanism": "局部线性证书",
+      "prerequisites": [
+        "通分",
+        "因式分解"
+      ],
+      "teaching_comparison": "不必假定学生懂微积分，直接通分更低门槛。",
+      "source_pdf_pages": [
+        165
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.russian2003.s2",
+      "operation_ids": [
+        "ineq.v11.russian2003.op3",
+        "ineq.v11.russian2003.op4"
+      ],
+      "strategy_group": "局部线性证书",
+      "method_links": [
+        {
+          "section": "4.1",
+          "relationship": "source-informed research association"
+        }
+      ]
+    },
+    {
+      "method": "标杆统一权重",
+      "sections": [
+        "4.5"
+      ],
+      "proof": "令 t₀=1/3，w(t)=1/(1−t²)。因 w 单调增，(3t−1)(w(t)−w(t₀))≥0。故 Σ(3a−1)w(a)≥w(t₀)Σ(3a−1)=0。此为校对稿分情况统一分母法的共同标杆版本。",
+      "mechanism": "局部线性证书",
+      "prerequisites": [
+        "单调性",
+        "因式分解"
+      ],
+      "teaching_comparison": "与切线等价，但揭示系数如何不靠导数得到。",
+      "source_pdf_pages": [
+        188
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.russian2003.s3",
+      "operation_ids": [
+        "ineq.v11.russian2003.op5",
+        "ineq.v11.russian2003.op6"
+      ],
+      "strategy_group": "局部线性证书",
+      "method_links": [
+        {
+          "section": "4.5",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "name": "联合改写题设与目标",
+      "role": "breakthrough",
+      "mathematical_content": "原差=Σu(a)w(a)，Σu=3Σa−3=0",
+      "prerequisites": [
+        "通分",
+        "线性约束"
+      ],
+      "four_dimensions": {
+        "knowledge": "通分；线性约束",
+        "operation": "原差=Σu(a)w(a)，Σu=3Σa−3=0",
+        "discovery": "寻找均值为零的偏差项，把题设嵌入目标。",
+        "understanding": "分子有正有负；同序乘积可直接处理实数。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.russian2003.op1",
+      "solution_id": "ineq.v11.russian2003.s1"
+    },
+    {
+      "name": "同序乘积估计",
+      "role": "routine",
+      "mathematical_content": "Σu_iw_i≥Σu_iΣw_i/3=0",
+      "prerequisites": [
+        "切比雪夫不等式"
+      ],
+      "four_dimensions": {
+        "knowledge": "切比雪夫不等式",
+        "operation": "Σu_iw_i≥Σu_iΣw_i/3=0",
+        "discovery": null,
+        "understanding": "严格单调保证非全等时至少一对严格。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.russian2003.op2",
+      "solution_id": "ineq.v11.russian2003.s1"
+    },
+    {
+      "name": "寻找可消偏差的线性界",
+      "role": "breakthrough",
+      "mathematical_content": "选 f(t) 的标杆1/3与线性项(27/8)(t−1/3)",
+      "prerequisites": [
+        "线性约束",
+        "因式分解（求导非必需）"
+      ],
+      "four_dimensions": {
+        "knowledge": "线性约束；因式分解（求导非必需）",
+        "operation": "选 f(t) 的标杆1/3与线性项(27/8)(t−1/3)",
+        "discovery": "f 在平均点为0，局部线性项求和必消。",
+        "understanding": "导数只提供候选线，全域余项才是证明。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.russian2003.op3",
+      "solution_id": "ineq.v11.russian2003.s2"
+    },
+    {
+      "name": "全域符号验证",
+      "role": "support",
+      "mathematical_content": "差值为非负平方×正因子",
+      "prerequisites": [
+        "因式分解",
+        "正分母"
+      ],
+      "four_dimensions": {
+        "knowledge": "因式分解；正分母",
+        "operation": "差值为非负平方×正因子",
+        "discovery": null,
+        "understanding": "仅切线相切不能保证全域同向。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.russian2003.op4",
+      "solution_id": "ineq.v11.russian2003.s2"
+    },
+    {
+      "name": "偏差与权重同号",
+      "role": "breakthrough",
+      "mathematical_content": "(3t−1)(w(t)−w(1/3))≥0",
+      "prerequisites": [
+        "单调性",
+        "符号乘积"
+      ],
+      "four_dimensions": {
+        "knowledge": "单调性；符号乘积",
+        "operation": "(3t−1)(w(t)−w(1/3))≥0",
+        "discovery": "目标已有零和分子，选择分子变号点作公共权重即可。",
+        "understanding": "同号保证差非负，无须逐个讨论正负分式。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.russian2003.op5",
+      "solution_id": "ineq.v11.russian2003.s3"
+    },
+    {
+      "name": "消去共同权重",
+      "role": "routine",
+      "mathematical_content": "w(1/3)Σ(3a−1)=0",
+      "prerequisites": [
+        "线性求和"
+      ],
+      "four_dimensions": {
+        "knowledge": "线性求和",
+        "operation": "w(1/3)Σ(3a−1)=0",
+        "discovery": null,
+        "understanding": "与切线证明同一局部界，不能计成第三种独立数学机制。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.russian2003.op6",
+      "solution_id": "ineq.v11.russian2003.s3"
+    }
+  ],
+  "discovery": "寻找均值为零的偏差项，把题设嵌入目标。；f 在平均点为0，局部线性项求和必消。；目标已有零和分子，选择分子变号点作公共权重即可。",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.1 detailed"
+}

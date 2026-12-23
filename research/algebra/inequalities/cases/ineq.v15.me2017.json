@@ -1,0 +1,100 @@
+{
+  "id": "ineq.v15.me2017",
+  "title": "Middle European 2017 Team P2",
+  "statement": "实数x,y,z和−1。求最小C使|x³+y³+z³+1|≤C|x⁵+y⁵+z⁵+1|。",
+  "equality": "最小9/10；取等为K=0或全−1/3。",
+  "boundary": "若只选择K=0作为见证，不能证明最佳常数。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "8.8"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      399
+    ],
+    "source_label": "Middle European 2017 Team P2"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v15.me2017.s1",
+      "method": "用同一个公共因子比较幂差",
+      "sections": [
+        "8.8"
+      ],
+      "proof": "记K=(x+y)(y+z)(z+x)，Q=Σx²+xy+yz+zx。由三次与五次幂差恒等式，目标化为3|K|≤5C|K|Q。K=0时恒等；K≠0时Q=(1+Σx²)/2≥2/3。故C=9/10充分；取x=y=z=−1/3，K非零且Q=2/3，证明必要。",
+      "mechanism": "公共因子消去与锐常数",
+      "strategy_group": "公共因子消去与锐常数",
+      "prerequisites": [
+        "三五次恒等式",
+        "绝对值",
+        "柯西"
+      ],
+      "teaching_comparison": "先核验数学事实，再依专业任务选择说明方式；不预设评分或学习表现。",
+      "source_pdf_pages": [
+        399
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v15.me2017.op1",
+        "ineq.v15.me2017.op2"
+      ],
+      "method_links": [
+        {
+          "section": "8.8",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "实三元组和−1",
+        "invariant": "固定和",
+        "progress": "公共因子与非负Q",
+        "closure": "除因子前分情况",
+        "termination": "一次配方/柯西"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v15.me2017.op1",
+      "solution_id": "ineq.v15.me2017.s1",
+      "name": "用同一个公共因子比较幂差",
+      "role": "breakthrough",
+      "mathematical_content": "3|K|与5|K|Q",
+      "prerequisites": [
+        "三五次恒等式",
+        "绝对值"
+      ],
+      "four_dimensions": {
+        "knowledge": "三五次恒等式；绝对值",
+        "operation": "3|K|与5|K|Q",
+        "discovery": "常数+1来自固定和−1的奇次幂",
+        "understanding": "K=0不能直接除"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v15.me2017.op2",
+      "solution_id": "ineq.v15.me2017.s1",
+      "name": "控制剩余二次量",
+      "role": "support",
+      "mathematical_content": "Q≥2/3",
+      "prerequisites": [
+        "柯西"
+      ],
+      "four_dimensions": {
+        "knowledge": "柯西",
+        "operation": "Q≥2/3",
+        "discovery": null,
+        "understanding": "锐见证需K≠0"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "常数+1来自固定和−1的奇次幂",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.5 detailed"
+}

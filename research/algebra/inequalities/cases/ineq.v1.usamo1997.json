@@ -1,0 +1,52 @@
+{
+  "id": "ineq.v1.usamo1997",
+  "title": "USAMO 1997 P5",
+  "sections": [
+    "1.4"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      29
+    ],
+    "source_label": "USAMO 1997 P5",
+    "printed_pages": [
+      24
+    ]
+  },
+  "statement": "a,b,c>0。证明 Σ_cyc 1/(a³+b³+abc)≤1/(abc)。",
+  "equality": "a=b=c。",
+  "operations": [
+    {
+      "id": "ineq.v1.usamo1997.op1",
+      "name": "幂次中和"
+    },
+    {
+      "id": "ineq.v1.usamo1997.op2",
+      "name": "公共因子提取"
+    },
+    {
+      "id": "ineq.v1.usamo1997.op3",
+      "name": "循环求和"
+    }
+  ],
+  "discovery": "不要只估计 a³+b³≥2(ab)^(3/2)；目标需要保留线性和 a+b+c。",
+  "boundary": "需保留目标所需的 a+b；仅用 a³+b³≥2(ab)^(3/2) 并不能直接得到所需公共因子。",
+  "application_level": "strategic",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "solutions": [
+    {
+      "id": "ineq.v1.usamo1997.s1",
+      "method": "幂次中和",
+      "proof": "a³+b³−ab(a+b)=(a+b)(a−b)²≥0，故分母≥ab(a+b+c)。原和≤Σ c/[abc(a+b+c)]=1/(abc)。",
+      "origin": "source-informed re-derivation",
+      "section_status": "case-level only; proof-level mapping pending",
+      "strategy_group": null
+    }
+  ],
+  "database_links": [],
+  "teaching_evidence_status": "problem-based hypothesis; no student observations",
+  "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
+  "annotation_status": "v1.0 original; detailed annotation pending"
+}

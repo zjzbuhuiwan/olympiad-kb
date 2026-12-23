@@ -1,0 +1,102 @@
+{
+  "id": "ineq.v15.imosl1998a1",
+  "title": "IMOSL 1998 A1",
+  "statement": "正数a₁,…,aₙ且S=Σaᵢ<1，证(∏aᵢ)(1−S)/[S∏(1−aᵢ)]≤1/n^{n+1}。",
+  "equality": "n=1恒等；n≥2仅所有n+1个变量=1/(n+1)。",
+  "boundary": "不同于人为引入理想知识分类；补变量由原式直接提示。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "8.2"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      378
+    ],
+    "source_label": "IMOSL 1998 A1"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v15.imosl1998a1.s1",
+      "method": "引入缺失余量",
+      "sections": [
+        "8.2"
+      ],
+      "proof": "补aₙ₊₁=1−S>0，则总和1，目标变成∏_{i=1}^{n+1} aᵢ/(1−aᵢ)。对每个分母1−aᵢ=Σ_{j≠i}aⱼ≥n(∏_{j≠i}aⱼ)^(1/n)。相乘，每个aⱼ在n个几何平均中各出现一次总指数，故分母积≥n^{n+1}∏aᵢ。",
+      "mechanism": "补全对称性与乘积计数",
+      "strategy_group": "补全对称性与乘积计数",
+      "prerequisites": [
+        "和约束",
+        "对称式",
+        "AM-GM",
+        "双重计数"
+      ],
+      "teaching_comparison": "先核验数学事实，再依专业任务选择说明方式；不预设评分或学习表现。",
+      "source_pdf_pages": [
+        378
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v15.imosl1998a1.op1",
+        "ineq.v15.imosl1998a1.op2"
+      ],
+      "method_links": [
+        {
+          "section": "8.2",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "aᵢ>0，S<1",
+        "invariant": "补变量后总和1",
+        "progress": "分母积下界",
+        "closure": "可逆地删除末项",
+        "termination": "一次补全"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v15.imosl1998a1.op1",
+      "solution_id": "ineq.v15.imosl1998a1.s1",
+      "name": "引入缺失余量",
+      "role": "breakthrough",
+      "mathematical_content": "aₙ₊₁=1−S",
+      "prerequisites": [
+        "和约束",
+        "对称式"
+      ],
+      "four_dimensions": {
+        "knowledge": "和约束；对称式",
+        "operation": "aₙ₊₁=1−S",
+        "discovery": "分子1−S与分母S恰组成同类一对",
+        "understanding": "严格S<1保证正"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v15.imosl1998a1.op2",
+      "solution_id": "ineq.v15.imosl1998a1.s1",
+      "name": "局部均值后全局消去",
+      "role": "support",
+      "mathematical_content": "每个aⱼ出现n次，总指数1",
+      "prerequisites": [
+        "AM-GM",
+        "双重计数"
+      ],
+      "four_dimensions": {
+        "knowledge": "AM-GM；双重计数",
+        "operation": "每个aⱼ出现n次，总指数1",
+        "discovery": null,
+        "understanding": "n=1的单元素均值恒等"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "分子1−S与分母S恰组成同类一对",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.5 detailed"
+}

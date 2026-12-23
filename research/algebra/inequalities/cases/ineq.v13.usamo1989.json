@@ -1,0 +1,120 @@
+{
+  "id": "ineq.v13.usamo1989",
+  "title": "USAMO 1989 P5",
+  "statement": "实数u,v满足F(u)=G(v)=8，其中F(t)=t+…+t⁸+10t⁹，G(t)=t+…+t¹⁰+10t¹¹。比较u,v。",
+  "equality": "严格u<v。",
+  "boundary": "该题不是真正迭代调整；极值点偏移为来源章节名称。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "7.2"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      321
+    ],
+    "source_label": "USAMO 1989 P5"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v13.usamo1989.s1",
+      "method": "确定根的合法区间",
+      "sections": [
+        "7.2"
+      ],
+      "proof": "对s>0，F(−s)=−s(1+9s⁸+10s⁹)/(1+s)<0，G同理，故u,v>0。两函数在正轴严格增。r=9/10时F(r)=G(r)=9，故u,v<r。F(t)−G(t)=t⁹(t+1)(9−10t)>0在(0,r)。G(u)<8=G(v)，所以u<v。",
+      "mechanism": "共同交点定位与单调逆像",
+      "strategy_group": "共同交点定位与单调逆像",
+      "prerequisites": [
+        "等比数列",
+        "单调性",
+        "因式分解",
+        "严格单调函数"
+      ],
+      "teaching_comparison": "关注局部构造的动机、合法性及全局证明义务；非学生实测。",
+      "source_pdf_pages": [
+        321
+      ],
+      "origin": "source-informed independent re-derivation",
+      "operation_ids": [
+        "ineq.v13.usamo1989.op1",
+        "ineq.v13.usamo1989.op2",
+        "ineq.v13.usamo1989.op3"
+      ],
+      "method_links": [
+        {
+          "section": "7.2",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "实根",
+        "invariant": "固定目标值8",
+        "progress": "利用比较函数单调映射",
+        "closure": "两根落在同一个符号区间",
+        "termination": "一次定位"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v13.usamo1989.op1",
+      "solution_id": "ineq.v13.usamo1989.s1",
+      "name": "确定根的合法区间",
+      "role": "support",
+      "mathematical_content": "负轴函数负，正轴递增",
+      "prerequisites": [
+        "等比数列",
+        "单调性"
+      ],
+      "four_dimensions": {
+        "knowledge": "等比数列；单调性",
+        "operation": "负轴函数负，正轴递增",
+        "discovery": null,
+        "understanding": "不能直接假设根正"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.usamo1989.op2",
+      "solution_id": "ineq.v13.usamo1989.s1",
+      "name": "寻找共同标杆",
+      "role": "breakthrough",
+      "mathematical_content": "F(r)=G(r)=9>8",
+      "prerequisites": [
+        "等比数列",
+        "因式分解"
+      ],
+      "four_dimensions": {
+        "knowledge": "等比数列；因式分解",
+        "operation": "F(r)=G(r)=9>8",
+        "discovery": "两多项式差因式提示r=9/10",
+        "understanding": "共同交点划分符号区间"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.usamo1989.op3",
+      "solution_id": "ineq.v13.usamo1989.s1",
+      "name": "同值点偏移",
+      "role": "support",
+      "mathematical_content": "G(u)<G(v)",
+      "prerequisites": [
+        "严格单调函数"
+      ],
+      "four_dimensions": {
+        "knowledge": "严格单调函数",
+        "operation": "G(u)<G(v)",
+        "discovery": null,
+        "understanding": "比较函数值而非直接比较系数"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": null,
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.3 detailed"
+}

@@ -1,0 +1,705 @@
+[
+  {
+    "id": "ineq.v1.profile.01",
+    "name": "补项与配权",
+    "tool": "AM–GM",
+    "case_ids": [
+      "ineq.v1.pol2001",
+      "ineq.v1.pol1995",
+      "ineq.v1.imosl1998a3",
+      "ineq.v1.imo2012p2",
+      "ineq.v1.pol2024"
+    ],
+    "research_insight": "先从目标幂次或等号倒推局部项数、权重；再检查附加项能否被整体约束吸收。",
+    "boundary": "局部等号可能不能同时成立；严格不等式与最优常数分开验证。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v1.profile.02",
+    "name": "根式与因式分解",
+    "tool": "AM–GM",
+    "case_ids": [
+      "ineq.v1.baltic2003",
+      "ineq.v1.romania2018",
+      "ineq.v1.apmo2005"
+    ],
+    "research_insight": "把根式识别为几何平均，借助条件选择能够消项或产生易估和式的因子。",
+    "boundary": "分式估计方向取决于分子符号与分母正性。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v1.profile.03",
+    "name": "幂次与指数配比",
+    "tool": "AM–GM / 恒等式",
+    "case_ids": [
+      "ineq.v1.russia1995",
+      "ineq.v1.usamo1997",
+      "ineq.v1.russia2013"
+    ],
+    "research_insight": "根据目标幂次、混合项或公共因子逆向设计放缩，必要时组合不同下界。",
+    "boundary": "高次幂并不对所有正数更大；权重与系数必须同步计算。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v1.profile.04",
+    "name": "分式微调与整体替换",
+    "tool": "AM–GM / Cauchy",
+    "case_ids": [
+      "ineq.v1.apmo2012",
+      "ineq.v1.korea2012",
+      "ineq.v1.japan2010",
+      "ineq.v1.imo2005p3"
+    ],
+    "research_insight": "目标分式先改写为能按指标消项、归一化、或直接合并的形式。",
+    "boundary": "遇到实数或零值先做符号与边界检查。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v1.profile.05",
+    "name": "循环结构与最优界",
+    "tool": "AM–GM / 图论",
+    "case_ids": [
+      "ineq.v1.zhautykov2019"
+    ],
+    "research_insight": "寻找比值闭环，使乘积相消；上、下确界由可行逼近族校准。",
+    "boundary": "此机制当前只有一道细标案例，不推断普遍适用。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v1.profile.06",
+    "name": "平方回收",
+    "tool": "恒等式 / AM–GM",
+    "case_ids": [
+      "ineq.v1.cps2012"
+    ],
+    "research_insight": "平方目标后重组交叉项，使部分表达式重新等于目标平方的固定倍数。",
+    "boundary": "移项需检查系数，最值需要等号见证。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v1.profile.07",
+    "name": "平方分子选择",
+    "tool": "Cauchy",
+    "case_ids": [
+      "ineq.v1.nordic2005",
+      "ineq.v1.imo1995p2",
+      "ineq.v1.korea2009",
+      "ineq.v1.korea2012"
+    ],
+    "research_insight": "先识别合并后的分子和、分母和，再决定如何将原分式写成平方分子。",
+    "boundary": "不是看到分式便使用柯西；须解释合并后的目标结构。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v1.profile.08",
+    "name": "重排与配权",
+    "tool": "Cauchy",
+    "case_ids": [
+      "ineq.v1.pol1998",
+      "ineq.v1.turkey2023",
+      "ineq.v1.cmo2003"
+    ],
+    "research_insight": "由交叉项、共享系数或约束选取分组与权重。",
+    "boundary": "取等是组间比例条件，不一定所有原变量相等。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v1.profile.09",
+    "name": "互补和式与二次配方",
+    "tool": "Cauchy / Hölder",
+    "case_ids": [
+      "ineq.v1.moscow1990",
+      "ineq.v1.imosl2018"
+    ],
+    "research_insight": "将两个或多个因子表达为同一辅助量的函数，再求二次式的界。",
+    "boundary": "Hölder 与普通柯西分开记录；必须检查全链条取等。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v1.profile.10",
+    "name": "补项换向",
+    "tool": "Cauchy",
+    "case_ids": [
+      "ineq.v1.csemo2017",
+      "ineq.v1.imo2005p3"
+    ],
+    "research_insight": "用总量减去平方分式和，将待求上界变成可用柯西的下界。",
+    "boundary": "不能直接反转柯西不等式。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v1.profile.11",
+    "name": "冻结主元与矩约束",
+    "tool": "Cauchy",
+    "case_ids": [
+      "ineq.v1.cwmi2010"
+    ],
+    "research_insight": "固定待估变量，把总质量和矩条件留给其余变量，再消元。",
+    "boundary": "统一界不代表每个主元都能达到。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v1.profile.12",
+    "name": "前缀和与系数平衡",
+    "tool": "Cauchy / 差分",
+    "case_ids": [
+      "ineq.v1.korea2005"
+    ],
+    "research_insight": "从前缀平均递推倒推局部差分，配成望远镜求和后使用整体柯西。",
+    "boundary": "有限长度严格性不等于统一常数的最佳性；该档案尚未证明最优常数。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v11.profile.13",
+    "name": "同序协变与零和偏差",
+    "tool": "cross-mechanism",
+    "case_ids": [
+      "ineq.v11.russian2003",
+      "ineq.v11.romania2022",
+      "ineq.v11.ctst2015",
+      "ineq.v11.balkan1984"
+    ],
+    "research_insight": "先从题设提取可消的和，再构造与之同序的权重；与局部标杆证书对比。",
+    "boundary": "同序要求所有配对一致；标杆法只需相对于变号点的符号一致。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v11.profile.14",
+    "name": "局部线性证书与截线",
+    "tool": "cross-mechanism",
+    "case_ids": [
+      "ineq.v11.russian2003",
+      "ineq.v11.balkan1984",
+      "ineq.v11.iran2021",
+      "ineq.v11.japan1997",
+      "ineq.v11.korea2011",
+      "ineq.v11.usamo2017",
+      "ineq.v11.cwmi2004"
+    ],
+    "research_insight": "由总和条件倒推线性界；全等点给候选切线，稀疏边界给候选截线。",
+    "boundary": "相切或过两点不是全域证明；验证余项；零权重可使局部等号非必要。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v11.profile.15",
+    "name": "约束驱动的局部多项式",
+    "tool": "cross-mechanism",
+    "case_ids": [
+      "ineq.v11.baltic2006",
+      "ineq.v11.romania2018tst",
+      "ineq.v11.csemo2006",
+      "ineq.v11.cwmi2004",
+      "ineq.v11.imosl1979"
+    ],
+    "research_insight": "根据已知幂和选择允许保留的系数，借端点单根、内部偶重根设计非负证书。",
+    "boundary": "先验证定义域；严格区分可行取等、最佳常数和统一上界。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v11.profile.16",
+    "name": "符号配权与分母替换",
+    "tool": "cross-mechanism",
+    "case_ids": [
+      "ineq.v11.russian2003",
+      "ineq.v11.romania2022",
+      "ineq.v11.russian2020",
+      "ineq.v1.imo2005p3",
+      "ineq.v1.apmo2012"
+    ],
+    "research_insight": "有符号分式不机械统一分母，先构造目标权重，再证明差为同号乘积或平方。",
+    "boundary": "分母正性、零分子和零分母边界必须单独检查。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v11.profile.17",
+    "name": "排序制造可估对象",
+    "tool": "cross-mechanism",
+    "case_ids": [
+      "ineq.v11.imo1975p1",
+      "ineq.v11.imo1978p5",
+      "ineq.v11.silk2014"
+    ],
+    "research_insight": "通过交换或重排把任意配对转化为逐项可估或具有共同因子的配对。",
+    "boundary": "重排是比较不同配对，不是任意置换原题。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v11.profile.18",
+    "name": "局部指数连乘",
+    "tool": "cross-mechanism",
+    "case_ids": [
+      "ineq.v1.imo2012p2",
+      "ineq.v11.imosl2017",
+      "ineq.v11.usamo1974"
+    ],
+    "research_insight": "乘积约束提示局部指数，设计能消去权或合并成已知积的均值估计。",
+    "boundary": "严格性与共同等号单独验证。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v11.profile.19",
+    "name": "前缀与差分的局部到整体",
+    "tool": "cross-mechanism",
+    "case_ids": [
+      "ineq.v11.cwmi2016",
+      "ineq.v11.vietnam1977",
+      "ineq.v1.korea2005",
+      "ineq.v11.russian2020"
+    ],
+    "research_insight": "将整体目标组织成相同外层权、相邻差或可比较的基准序列。",
+    "boundary": "单调性、端点、循环条件不同；不能把不同机制混同。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v11.profile.20",
+    "name": "矩与非负支持",
+    "tool": "cross-mechanism",
+    "case_ids": [
+      "ineq.v11.imosl1979",
+      "ineq.v1.cwmi2010"
+    ],
+    "research_insight": "把低阶矩关系变成平方和或主元剩余矩，进而约束可行支持集。",
+    "boundary": "权非负且矩条件精确；前者为零方差，后者为矩不等式。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v11.profile.21",
+    "name": "归一化与幂次控制",
+    "tool": "cross-mechanism",
+    "case_ids": [
+      "ineq.v11.nordic1990",
+      "ineq.v11.imosl2010",
+      "ineq.v11.mrO398"
+    ],
+    "research_insight": "先创造固定尺度或平移消项，再选择可比较的幂次。",
+    "boundary": "带符号立方和不是范数；Muirhead要求同次数。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v12.profile.22",
+    "name": "主项与非负余项设计",
+    "tool": "配方 / AM-GM / 二项式定理",
+    "case_ids": [
+      "ineq.v12.apmo2003",
+      "ineq.v12.sp2016",
+      "ineq.v12.russian1993",
+      "ineq.v12.russian2015",
+      "ineq.v1.romania2018"
+    ],
+    "research_insight": "从目标权重或等号点倒推主项，剩余部分通过平方或高阶正项控制。",
+    "boundary": "放缩与取等同时核查；根式平方必须检查两侧符号。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v12.profile.23",
+    "name": "周期覆盖与稀疏极值",
+    "tool": "周期分组 / 图论",
+    "case_ids": [
+      "ineq.v12.imosl2010a3",
+      "ineq.v12.romania2000",
+      "ineq.v12.cwmi2023",
+      "ineq.v12.cmo2011p1",
+      "ineq.v12.cwmi2018"
+    ],
+    "research_insight": "将重叠的局部约束重组为不交覆盖或可加边能量；寻找零项、二值及周期见证。",
+    "boundary": "必须覆盖所有目标项；不同周期长度有不同奇偶限制。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v12.profile.24",
+    "name": "整数差分与端点控制",
+    "tool": "离散降次 / 平方差",
+    "case_ids": [
+      "ineq.v12.gaolian2019",
+      "ineq.v12.turkey2017",
+      "ineq.v12.cmo2011p1"
+    ],
+    "research_insight": "先将二次型转差分，再利用整数平方下界，保留不能丢失的端点。",
+    "boundary": "CMO案例是连续型对照，不使用整数降次；等号计数依赖索引与固定端点。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v12.profile.25",
+    "name": "方差恒等式与中心化",
+    "tool": "拉格朗日恒等式 / Cauchy",
+    "case_ids": [
+      "ineq.v12.imosl1974q4",
+      "ineq.v12.imosl2006a4",
+      "ineq.v12.imo2003p5",
+      "ineq.v12.russian1978"
+    ],
+    "research_insight": "成对差平方统一整体平方和与均值；中心移动产生方差递推。",
+    "boundary": "区分有序对与无序对，只有整体平移不变的才可中心化。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v12.profile.26",
+    "name": "单调权重与部分和",
+    "tool": "Abel / 前缀和",
+    "case_ids": [
+      "ineq.v12.russian2000",
+      "ineq.v12.korea2016",
+      "ineq.v12.romania2008",
+      "ineq.v12.gaolian2001",
+      "ineq.v12.imosl1997q19"
+    ],
+    "research_insight": "阶梯分解、差分与求和次序交换把带权目标转为部分和；同一原理也适用于范数。",
+    "boundary": "符号切换条件比一般前缀非负条件更强；非负阶梯权重不能省。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v12.profile.27",
+    "name": "复数编码与特殊值",
+    "tool": "复数 / 多项式特殊值",
+    "case_ids": [
+      "ineq.v12.usamo2014",
+      "ineq.v12.zhongdeng529",
+      "ineq.v12.imo2008p2"
+    ],
+    "research_insight": "寻找目标因子或约束中的自然新变量，将多项式目标转为平方或模平方。",
+    "boundary": "IMO2008是实分式换元对照，不把它标作复数法；实根假设与实系数不同。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v12.profile.28",
+    "name": "差积恒等式与插值",
+    "tool": "Lagrange interpolation / 对称式",
+    "case_ids": [
+      "ineq.v12.korea2006",
+      "ineq.v12.vietnam2008",
+      "ineq.v12.imo2008p2"
+    ],
+    "research_insight": "复杂分母常由差积、倒数关系或变换后的对称量控制；识别恒等式后再放缩。",
+    "boundary": "节点必须互异；同一分母结构不一定要求用插值。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v12.profile.29",
+    "name": "核函数与非负平方证书",
+    "tool": "积分 / 离散二次型 / Cauchy",
+    "case_ids": [
+      "ineq.v12.baltic1990",
+      "ineq.v12.bulgaria2009",
+      "ineq.v12.simon2018",
+      "ineq.v12.imosl1997q19",
+      "ineq.v12.gaolian2001"
+    ],
+    "research_insight": "把分母和、min核解释为函数或向量内积；以平方和消去有符号交叉项，并处理最优线性泛函。",
+    "boundary": "积分收敛、退化方向和反解可行性分别核查；核逐元素大小不意味着任意符号向量上的二次型序。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v12.profile.30",
+    "name": "有序差分与负系数补偿",
+    "tool": "SOS-Schur / 平方差",
+    "case_ids": [
+      "ineq.v12.imo1983p6",
+      "ineq.v12.iran2016",
+      "ineq.v12.vietnam2008",
+      "ineq.v12.cwmi2018"
+    ],
+    "research_insight": "根据变量顺序、三角形余量与长短差关系，构造可控制的余项。",
+    "boundary": "不能把含负系数的SOS直接判定非负；循环对称不能任意交换变量。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v13.profile.31",
+    "name": "最小命题与局部合并闭合",
+    "tool": "归纳 / 凸性",
+    "case_ids": [
+      "ineq.v13.iran1998",
+      "ineq.v13.gaolian2018",
+      "ineq.v13.russian2018"
+    ],
+    "research_insight": "找到最小非平凡子问题，证明局部替换方向和同型闭合，再进行全局归纳。",
+    "boundary": "局部最优位置由结构决定；不能任意删点或合并。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v13.profile.32",
+    "name": "递归切断与核的自相似",
+    "tool": "强归纳 / 分组",
+    "case_ids": [
+      "ineq.v13.ctst2010p1",
+      "ineq.v13.cgmo2025",
+      "ineq.v13.polish2021"
+    ],
+    "research_insight": "切点可由最小谷、加权中位或系数核的自相似性决定。",
+    "boundary": "分组后要检查跨组贡献、子问题参数和严格缩小。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v13.profile.33",
+    "name": "归纳再赋值与加强参数",
+    "tool": "归纳 / 齐次化",
+    "case_ids": [
+      "ineq.v13.romania1999",
+      "ineq.v13.russian2007",
+      "ineq.v13.cwmi2018p2",
+      "ineq.v13.cgmo2015"
+    ],
+    "research_insight": "目标在删去一项后可能不再同型，扩大参数域或重新归一化可恢复归纳对象。",
+    "boundary": "加强命题须证明基例；重新赋值后验证参数域。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v13.profile.34",
+    "name": "制造可删除对象",
+    "tool": "调整归纳 / 平移",
+    "case_ids": [
+      "ineq.v13.imo2021p2",
+      "ineq.v13.gaolian2021",
+      "ineq.v13.ctst2010p1"
+    ],
+    "research_insight": "主动制造零项、相反数对或单位项，使新增部分可消去。",
+    "boundary": "临时对象可以不满足全部原条件，但最终归纳对象必须合法。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v13.profile.35",
+    "name": "固定和的局部二次化",
+    "tool": "二次函数 / 极端原理",
+    "case_ids": [
+      "ineq.v13.putnam2018",
+      "ineq.v13.cmo2012p4",
+      "ineq.v13.british2007",
+      "ineq.v13.imo1999p2"
+    ],
+    "research_insight": "在固定局部和或共有变量时，将问题降为二次函数，区分凸、凹、平坦方向。",
+    "boundary": "极值存在、允许区间、二级指标及严格性不能省。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v13.profile.36",
+    "name": "有限冻结与收敛平均化",
+    "tool": "SMV / 势函数",
+    "case_ids": [
+      "ineq.v13.romania1999",
+      "ineq.v13.imosl2016a1",
+      "ineq.v13.imosl1993a9",
+      "ineq.v13.gaolian2021"
+    ],
+    "research_insight": "冻结法靠离散计数终止；平均化靠平方偏差几何衰减；不可混同。",
+    "boundary": "目标单调不自动推出变量收敛；约束保持必须逐条验证。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v13.profile.37",
+    "name": "双随机均化与凸序",
+    "tool": "Karamata / Jensen / 向量范数",
+    "case_ids": [
+      "ineq.v13.cps2001",
+      "ineq.v13.iran2020",
+      "ineq.v12.korea2016"
+    ],
+    "research_insight": "通过非负行列和为1的权重或阶梯分解解释整体均化；具体题可直接用Jensen。",
+    "boundary": "阶梯权重案例是对照，不一定双随机；弱优超需单调凸性。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v13.profile.38",
+    "name": "极值结构的合法性与候选完备",
+    "tool": "乘子 / 紧集 / 单调性",
+    "case_ids": [
+      "ineq.v13.german2015",
+      "ineq.v13.putnam2018",
+      "ineq.v13.usamo1989",
+      "ineq.v13.cmo2012p4"
+    ],
+    "research_insight": "先限制合法域，再确定极值存在和可行结构；利用相减、单调或平坦方向排除其他候选。",
+    "boundary": "乘子方程仅必要条件；开域的极值存在性需证明。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v14.profile.39",
+    "name": "归纳基例设计与补偿项",
+    "tool": "强归纳 / 局部引理",
+    "case_ids": [
+      "ineq.v14.ctst2018p11",
+      "ineq.v14.romania2016",
+      "ineq.v14.cwmi2018p1",
+      "ineq.v13.cgmo2025"
+    ],
+    "research_insight": "规模下界、最小非平凡局部结构和参数闭合决定真正的基例。区分删点损失、跨组项和新增权重。",
+    "boundary": "不能仅因有n个变量就从n=1归纳；基例必须覆盖递归实际到达的规模。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v14.profile.40",
+    "name": "约束族闭合与非负权证书",
+    "tool": "归纳 / 凸组合 / AM-GM",
+    "case_ids": [
+      "ineq.v14.cmo2017p6",
+      "ineq.v13.ctst2010p1",
+      "ineq.v13.polish2021"
+    ],
+    "research_insight": "当题设是一整族约束时，证明新约束可由旧约束推出，或寻找非负权直接合成目标线性界。",
+    "boundary": "两种方法均需明确约束子集索引；非负权的存在须证明。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v14.profile.41",
+    "name": "离散断点与分段可行域",
+    "tool": "取整 / Abel / 调整",
+    "case_ids": [
+      "ineq.v14.ctst2017p2",
+      "ineq.v14.ctst2005p6",
+      "ineq.v13.imo2021p2",
+      "ineq.v13.putnam2018"
+    ],
+    "research_insight": "分段函数的断点及局部允许区间决定调整方向；参数改变可能改变最佳策略。",
+    "boundary": "ceil/floor左右连续性不同；顶点必须位于可行区间；不能跨分段使用同一凸性。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v14.profile.42",
+    "name": "保持总和的离散拆并",
+    "tool": "归纳 / 整数势函数",
+    "case_ids": [
+      "ineq.v14.japan2008p12",
+      "ineq.v14.apmo2002p1",
+      "ineq.v13.gaolian2021"
+    ],
+    "research_insight": "离散优化可以通过拆并或单位迁移制造标准构型；与连续平均化不同，可用项数、整数势函数或总和递减证明终止。",
+    "boundary": "前缀积依赖顺序；阶乘均化保持长度；不能互换两种终止依据。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v14.profile.43",
+    "name": "最佳参数的双向证据",
+    "tool": "SMV / AM-GM / 极限反例",
+    "case_ids": [
+      "ineq.v14.ctst2010p11",
+      "ineq.v14.ctst2018p11",
+      "ineq.v14.ctst2005p6",
+      "ineq.v14.canada2017p1"
+    ],
+    "research_insight": "证明充分性与必要性分离；目标的局部系数常决定阈值，反例可从同一系数变号构造。",
+    "boundary": "区分固定规模阈值、所有规模统一阈值、最大值和上确界。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v14.profile.44",
+    "name": "优超的低门槛等价推导",
+    "tool": "Karamata / Abel / Jensen",
+    "case_ids": [
+      "ineq.v14.apmo1996p5",
+      "ineq.v14.apmo2002p1",
+      "ineq.v14.miklos1953",
+      "ineq.v13.cps2001"
+    ],
+    "research_insight": "有的凸序不必调用全定理：局部均化、切线加Abel、循环Jensen可提供直接证明。",
+    "boundary": "弱优超只保证递增凸函数方向；等号要回到原约束。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v14.profile.45",
+    "name": "驻点的充分性证书",
+    "tool": "乘子 / 配方 / 凸性",
+    "case_ids": [
+      "ineq.v14.csemo2019p6",
+      "ineq.v13.german2015",
+      "ineq.v14.romania2012",
+      "ineq.v14.nordic1988p2"
+    ],
+    "research_insight": "区分必要驻点、严格凹二次型的全局证书、闭盒逐坐标凸性以及边界最优。",
+    "boundary": "极值存在、约束梯度、驻点可行及充分性须分别说明。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v15.profile.46",
+    "name": "低次对称关系与换元域",
+    "tool": "换元 / 韦达 / 配方",
+    "case_ids": [
+      "ineq.v15.moscow1998",
+      "ineq.v15.irantst2018",
+      "ineq.v15.sp2010",
+      "ineq.v12.imo2008p2"
+    ],
+    "research_insight": "从重复分式、平移乘积或非齐次约束提取基本对称关系，使目标成为低次多项式。",
+    "boundary": "新变量域可能更广；充分上界可放宽域，最佳值与等价解集必须核验反向可达。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v15.profile.47",
+    "name": "补全对称性与循环归一",
+    "tool": "补元 / 循环比例",
+    "case_ids": [
+      "ineq.v15.imosl1998a1",
+      "ineq.v15.russian2023",
+      "ineq.v15.russian2004",
+      "ineq.v15.mrj253"
+    ],
+    "research_insight": "缺失余量或完整循环分母可产生和为1的对称结构；原式提示新变量而不是先指定技巧。",
+    "boundary": "补入项的正性及是否可逆必须单列。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v15.profile.48",
+    "name": "指数配权与约束补次",
+    "tool": "AM-GM / Cauchy / 齐次化",
+    "case_ids": [
+      "ineq.v15.open2392013",
+      "ineq.v15.imosl2020a3",
+      "ineq.v15.cgmo2005p5",
+      "ineq.v15.turkey2006p4"
+    ],
+    "research_insight": "配权和补次可反向设计：使几何平均指数或柯西伴随量刚好由条件消去。",
+    "boundary": "乘除前核验符号；原题系数与推广的最佳系数分开。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v15.profile.49",
+    "name": "对称量可行域与最值恢复",
+    "tool": "pqr / Newton恒等式 / 实根条件",
+    "case_ids": [
+      "ineq.v15.usamo2018p1",
+      "ineq.v15.vietnam2004p5",
+      "ineq.v15.korea2014p7",
+      "ineq.v15.turkey2022p4"
+    ],
+    "research_insight": "对称量压缩后须判断是等价参数化还是必要外包络，再由单调性及原域见证完成最值。",
+    "boundary": "不能因对称就假设两变量相等；外包络不一定是完整可行域。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v15.profile.50",
+    "name": "海伦恒等式与退化边界",
+    "tool": "Heron / 三角形条件",
+    "case_ids": [
+      "ineq.v15.cmo1988p4",
+      "ineq.v15.iran2014p3",
+      "ineq.v12.sp2016"
+    ],
+    "research_insight": "将四次对称量解释为边长和差的符号；退化条件提供精确乘积或平方关系。",
+    "boundary": "面积解释仅适用于合法三角形，代数恒等式无此限制。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v15.profile.51",
+    "name": "交错结构与公共因子",
+    "tool": "Vandermonde / 奇次幂",
+    "case_ids": [
+      "ineq.v15.british2004p3",
+      "ineq.v15.me2017",
+      "ineq.v15.polish1952"
+    ],
+    "research_insight": "利用交错性、固定和与次数预知因子，再研究余因子符号和零集。",
+    "boundary": "公共因子为零时需独立处理；注意排列符号。",
+    "evidence_status": "case-supported; not learner-validated"
+  },
+  {
+    "id": "ineq.v15.profile.52",
+    "name": "构造实根而非只用韦达",
+    "tool": "韦达 / 介值定理 / 实根条件",
+    "case_ids": [
+      "ineq.v15.imosl2010a8",
+      "ineq.v15.cgmo2008p2",
+      "ineq.v15.korea2014p7",
+      "ineq.v15.turkey2022p4"
+    ],
+    "research_insight": "对称式可以被编码为多项式系数；实根存在与正根条件是可调用不等式的前置证据。",
+    "boundary": "单有系数关系不能推出实根性；必要和充分条件不可混淆。",
+    "evidence_status": "case-supported; not learner-validated"
+  }
+]

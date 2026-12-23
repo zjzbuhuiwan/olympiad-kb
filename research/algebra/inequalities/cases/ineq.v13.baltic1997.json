@@ -1,0 +1,129 @@
+{
+  "id": "ineq.v13.baltic1997",
+  "title": "Baltic Way 1997 P4",
+  "statement": "实数x₁,…,xₙ平均为a。证明Σ(xᵢ−a)²≤(Σ|xᵢ−a|)²/2。",
+  "equality": "当且仅当至多一个正偏差、至多一个负偏差（含全零）；非零时两者绝对值相等。",
+  "boundary": "与极端化可相连，但无需假设调整过程。",
+  "application_level": "basic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "7.4"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      331
+    ],
+    "source_label": "Baltic Way 1997 P4"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v13.baltic1997.s1",
+      "method": "将均值变为零",
+      "sections": [
+        "7.4"
+      ],
+      "proof": "令yᵢ=xᵢ−a，Σyᵢ=0。正项和与负项绝对值和均为s，故Σ|y|=2s，且Σy²≤s²+s²=2s²。",
+      "mechanism": "中心化与符号分组",
+      "strategy_group": "中心化与符号分组",
+      "prerequisites": [
+        "算术平均",
+        "非负平方和",
+        "非负交叉项"
+      ],
+      "teaching_comparison": "关注局部构造的动机、合法性及全局证明义务；非学生实测。",
+      "source_pdf_pages": [
+        331
+      ],
+      "origin": "source-informed independent re-derivation",
+      "operation_ids": [
+        "ineq.v13.baltic1997.op1",
+        "ineq.v13.baltic1997.op2",
+        "ineq.v13.baltic1997.op3"
+      ],
+      "method_links": [
+        {
+          "section": "7.4",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "任意实数组",
+        "invariant": "偏差、零和",
+        "progress": "分组平方界",
+        "closure": "中心化后允许负数",
+        "termination": "一次变换"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v13.baltic1997.op1",
+      "solution_id": "ineq.v13.baltic1997.s1",
+      "name": "将均值变为零",
+      "role": "support",
+      "mathematical_content": "y=x−a，Σy=0",
+      "prerequisites": [
+        "算术平均"
+      ],
+      "four_dimensions": {
+        "knowledge": "算术平均",
+        "operation": "y=x−a，Σy=0",
+        "discovery": null,
+        "understanding": "目标不变"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.baltic1997.op2",
+      "solution_id": "ineq.v13.baltic1997.s1",
+      "name": "正负质量分解",
+      "role": "breakthrough",
+      "mathematical_content": "两组各自平方和≤s²",
+      "prerequisites": [
+        "非负平方和"
+      ],
+      "four_dimensions": {
+        "knowledge": "非负平方和",
+        "operation": "两组各自平方和≤s²",
+        "discovery": "零和使两个符号组总质量相等",
+        "understanding": "不是对带符号全体直接平方"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.baltic1997.op3",
+      "solution_id": "ineq.v13.baltic1997.s1",
+      "name": "共同等号",
+      "role": "routine",
+      "mathematical_content": "各符号组至多一个非零",
+      "prerequisites": [
+        "非负交叉项"
+      ],
+      "four_dimensions": {
+        "knowledge": "非负交叉项",
+        "operation": "各符号组至多一个非零",
+        "discovery": null,
+        "understanding": "全零也取等"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": null,
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 17886,
+      "source_id": "aops:20260823205341778571_5384",
+      "source": "International Contests | Baltic Way | 1997 Baltic Way",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+      "question_sha256": "337d2eb20a0ae487eb08f910ba17d7558f670f45f43b3e3b7027f3b19082420a",
+      "question_snapshot": "证明 $x_1,\\ldots ,x_n$ 的算术平均数 $a$ 满足\n\\[ (x_1-a)^2+\\ldots +(x_n-a)^2\\le \\frac{1}{2}(|x_1-a|+\\ldots +|x_n-a|)^2\\]"
+    }
+  ],
+  "annotation_status": "v1.3 detailed"
+}

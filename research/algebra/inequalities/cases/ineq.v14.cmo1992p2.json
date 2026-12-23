@@ -1,0 +1,212 @@
+{
+  "id": "ineq.v14.cmo1992p2",
+  "title": "CMO 1992 P2",
+  "statement": "非负x₁,…,xₙ，a=min xᵢ，循环。证明Σ(1+xᵢ)/(1+xᵢ₊₁)≤n+Σ(xᵢ−a)²/(1+a)²，并求等号。",
+  "equality": "当且仅当全等。",
+  "boundary": "直接删任意点可能改变a，须重证。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "6.3"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      301
+    ],
+    "source_label": "CMO 1992 P2"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v14.cmo1992p2.s1",
+      "method": "选择可保留最小参数的删除项",
+      "sections": [
+        "6.3"
+      ],
+      "proof": "归纳删最大元b，左右邻p,q。删除对左端的增量减去1恰为(b−p)(b−q)/[(1+b)(1+q)]≤(b−a)²/(1+a)²。删去最大元后最小值仍为a（全等时亦然），右端增量就是1+(b−a)²/(1+a)²。基例n=1恒等。若b>a，分母严格大于(1+a)²，故原不全等时严格。",
+      "mechanism": "删除最大元与右端预算",
+      "strategy_group": "删除最大元与右端预算",
+      "prerequisites": [
+        "循环结构",
+        "极值",
+        "分式通分",
+        "归纳法"
+      ],
+      "teaching_comparison": "数学研究记录；按实际任务选择证明与解释方式，不预设评分或学生能力。",
+      "source_pdf_pages": [
+        301
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v14.cmo1992p2.op1",
+        "ineq.v14.cmo1992p2.op2",
+        "ineq.v14.cmo1992p2.op3"
+      ],
+      "method_links": [
+        {
+          "section": "6.3",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "非负循环",
+        "invariant": "最小值a",
+        "progress": "删点后左端超额由对应平方预算覆盖",
+        "closure": "剩余循环非负",
+        "termination": "每次减1"
+      }
+    },
+    {
+      "id": "ineq.v14.cmo1992p2.s2",
+      "method": "中心化后直接求和",
+      "sections": [
+        "6.3"
+      ],
+      "proof": "令tᵢ=(xᵢ−a)/(1+a)≥0，原左端减n=Σ(tᵢ−tᵢ₊₁)/(1+tᵢ₊₁)。利用Σ(tᵢ−tᵢ₊₁)=0，改写为Σ[tᵢ₊₁²−tᵢtᵢ₊₁]/(1+tᵢ₊₁)≤Σtᵢ²/(1+tᵢ)≤Σtᵢ²。任一tᵢ>0时末步严格。",
+      "mechanism": "零和主项与非负余项",
+      "strategy_group": "零和主项与非负余项",
+      "prerequisites": [
+        "归一化",
+        "分式",
+        "恒等式",
+        "非负性",
+        "正分母"
+      ],
+      "teaching_comparison": "直接法为本轮另推导；不需归纳，先修成本较低。嫁接法仍提供可迁移的局部重连研究。",
+      "source_pdf_pages": [
+        301
+      ],
+      "origin": "independent re-derivation in v1.4",
+      "operation_ids": [
+        "ineq.v14.cmo1992p2.op4",
+        "ineq.v14.cmo1992p2.op5",
+        "ineq.v14.cmo1992p2.op6"
+      ],
+      "method_links": [
+        {
+          "section": "6.3",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "非负t",
+        "invariant": "循环差和0",
+        "progress": "舍去非正交叉项",
+        "closure": "分母始终≥1",
+        "termination": "一次变形"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v14.cmo1992p2.op1",
+      "solution_id": "ineq.v14.cmo1992p2.s1",
+      "name": "选择可保留最小参数的删除项",
+      "role": "breakthrough",
+      "mathematical_content": "删除b并连p,q",
+      "prerequisites": [
+        "循环结构",
+        "极值"
+      ],
+      "four_dimensions": {
+        "knowledge": "循环结构；极值",
+        "operation": "删除b并连p,q",
+        "discovery": "右端依赖最小元，删最大元保持参数a且局部差同号",
+        "understanding": "n≥2时仍有最小元"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.cmo1992p2.op2",
+      "solution_id": "ineq.v14.cmo1992p2.s1",
+      "name": "比较重连增量",
+      "role": "breakthrough",
+      "mathematical_content": "局部增量≤1+(b−a)²/(1+a)²",
+      "prerequisites": [
+        "分式通分"
+      ],
+      "four_dimensions": {
+        "knowledge": "分式通分",
+        "operation": "局部增量≤1+(b−a)²/(1+a)²",
+        "discovery": "比较左右端删除前后的增量而非整式",
+        "understanding": "非全等时分母严格"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.cmo1992p2.op3",
+      "solution_id": "ineq.v14.cmo1992p2.s1",
+      "name": "归纳收口",
+      "role": "support",
+      "mathematical_content": "n减1至1",
+      "prerequisites": [
+        "归纳法"
+      ],
+      "four_dimensions": {
+        "knowledge": "归纳法",
+        "operation": "n减1至1",
+        "discovery": null,
+        "understanding": "n=2时p=q也可用"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.cmo1992p2.op4",
+      "solution_id": "ineq.v14.cmo1992p2.s2",
+      "name": "将最小元归零",
+      "role": "breakthrough",
+      "mathematical_content": "变成非负t的循环分式",
+      "prerequisites": [
+        "归一化",
+        "分式"
+      ],
+      "four_dimensions": {
+        "knowledge": "归一化；分式",
+        "operation": "变成非负t的循环分式",
+        "discovery": "右端的平方差提示直接令t=(x−a)/(1+a)",
+        "understanding": "t至少一个零但证明不依赖此点"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.cmo1992p2.op5",
+      "solution_id": "ineq.v14.cmo1992p2.s2",
+      "name": "利用循环零和消主项",
+      "role": "breakthrough",
+      "mathematical_content": "Σ(tᵢ−tᵢ₊₁)=0",
+      "prerequisites": [
+        "恒等式",
+        "非负性"
+      ],
+      "four_dimensions": {
+        "knowledge": "恒等式；非负性",
+        "operation": "Σ(tᵢ−tᵢ₊₁)=0",
+        "discovery": "分式分子差总和为0，可减去线性主部",
+        "understanding": "余项可直接比较"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.cmo1992p2.op6",
+      "solution_id": "ineq.v14.cmo1992p2.s2",
+      "name": "严格性检查",
+      "role": "routine",
+      "mathematical_content": "t²/(1+t)≤t²",
+      "prerequisites": [
+        "正分母"
+      ],
+      "four_dimensions": {
+        "knowledge": "正分母",
+        "operation": "t²/(1+t)≤t²",
+        "discovery": null,
+        "understanding": "非零t严格"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "右端依赖最小元，删最大元保持参数a且局部差同号",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.4 detailed"
+}

@@ -1,0 +1,112 @@
+{
+  "id": "ineq.v12.cwmi2018",
+  "title": "CWMI 2018 P6",
+  "statement": "n≥2，a₁≥…≥aₙ>0，aₙ₊₁=a₁。证明Σaᵢ/aᵢ₊₁−n≤Σ(aᵢ−aᵢ₊₁)²/(2a₁aₙ)。",
+  "equality": "取等当且仅当每个严格下降处的下一项等于aₙ，即至多两种不同取值（含常数）。",
+  "boundary": "最后一项逆向跳跃须先用望远镜移到前n−1项，不能按同号直接估计。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "5.9"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      275
+    ],
+    "source_label": "CWMI 2018 P6"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v12.cwmi2018.s1",
+      "method": "把反向边分摊",
+      "sections": [
+        "5.9"
+      ],
+      "proof": "令dᵢ=aᵢ−aᵢ₊₁≥0(i<n)。左端=Σ_{i<n}dᵢ(1/aᵢ₊₁−1/a₁)≤[1/(a₁aₙ)]Σdᵢ(a₁−aᵢ₊₁)。后和=Σaᵢ²−Σaᵢaᵢ₊₁=1/2Σ循环差平方。",
+      "mechanism": "分式差与循环平方",
+      "strategy_group": "分式差与循环平方",
+      "prerequisites": [
+        "望远镜",
+        "分式差",
+        "正性与排序",
+        "循环平方恒等式"
+      ],
+      "teaching_comparison": "按本解法的具体操作判断先修成本；不代表实际学生表现。",
+      "source_pdf_pages": [
+        275
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v12.cwmi2018.op1",
+        "ineq.v12.cwmi2018.op2",
+        "ineq.v12.cwmi2018.op3"
+      ],
+      "method_links": [
+        {
+          "section": "5.9",
+          "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v12.cwmi2018.op1",
+      "solution_id": "ineq.v12.cwmi2018.s1",
+      "name": "把反向边分摊",
+      "role": "breakthrough",
+      "mathematical_content": "L=Σdᵢ(1/aᵢ₊₁−1/a₁)",
+      "prerequisites": [
+        "望远镜",
+        "分式差"
+      ],
+      "four_dimensions": {
+        "knowledge": "望远镜；分式差",
+        "operation": "L=Σdᵢ(1/aᵢ₊₁−1/a₁)",
+        "discovery": "末边是唯一可能负的差，利用首末差等于前缀差和",
+        "understanding": "所有新项非负"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.cwmi2018.op2",
+      "solution_id": "ineq.v12.cwmi2018.s1",
+      "name": "统一正分母",
+      "role": "support",
+      "mathematical_content": "aᵢ₊₁≥aₙ",
+      "prerequisites": [
+        "正性与排序"
+      ],
+      "four_dimensions": {
+        "knowledge": "正性与排序",
+        "operation": "aᵢ₊₁≥aₙ",
+        "discovery": null,
+        "understanding": "仅严格下降处可能限制等号"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.cwmi2018.op3",
+      "solution_id": "ineq.v12.cwmi2018.s1",
+      "name": "交叉和转边平方",
+      "role": "support",
+      "mathematical_content": "Σdᵢ(a₁−aᵢ₊₁)=半差平方和",
+      "prerequisites": [
+        "循环平方恒等式"
+      ],
+      "four_dimensions": {
+        "knowledge": "循环平方恒等式",
+        "operation": "Σdᵢ(a₁−aᵢ₊₁)=半差平方和",
+        "discovery": null,
+        "understanding": "与CMO2011同一二次型"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "末边是唯一可能负的差，利用首末差等于前缀差和",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.2 detailed"
+}

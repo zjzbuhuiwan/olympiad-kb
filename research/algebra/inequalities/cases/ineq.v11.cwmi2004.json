@@ -1,0 +1,100 @@
+{
+  "id": "ineq.v11.cwmi2004",
+  "title": "CWMI 2004 P3",
+  "statement": "求实数k，使对任意a,b,c,d≥−1，Σa³+1≥kΣa。",
+  "equality": "唯一k=3/4；取等当且仅当每个变量∈{−1,1/2}。",
+  "boundary": "Σa可以为负，不能除以Σa而不分类。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "4.2",
+    "4.4"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      170,
+      183
+    ],
+    "source_label": "CWMI 2004 P3"
+  },
+  "solutions": [
+    {
+      "method": "双见证锁常数与重根证书",
+      "sections": [
+        "4.2",
+        "4.4"
+      ],
+      "proof": "全取−1得−3≥−4k，即k≥3/4；全取1/2得3/2≥2k，即k≤3/4。对t≥−1，t³+1/4−3t/4=(t+1)(2t−1)²/4≥0。求和证明唯一候选。",
+      "mechanism": "双取等点局部证书",
+      "prerequisites": [
+        "因式分解",
+        "参数必要性"
+      ],
+      "teaching_comparison": "一个解法同时有截线与局部多项式属性，不重复计数。",
+      "source_pdf_pages": [
+        170,
+        183
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.cwmi2004.s1",
+      "operation_ids": [
+        "ineq.v11.cwmi2004.op1",
+        "ineq.v11.cwmi2004.op2"
+      ],
+      "strategy_group": "双取等点局部证书",
+      "method_links": [
+        {
+          "section": "4.2",
+          "relationship": "source-informed research association"
+        },
+        {
+          "section": "4.4",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "name": "反向选择正负见证",
+      "role": "breakthrough",
+      "mathematical_content": "全−1与全1/2分别约束k的下界与上界",
+      "prerequisites": [
+        "一次不等式",
+        "代入"
+      ],
+      "four_dimensions": {
+        "knowledge": "一次不等式；代入",
+        "operation": "全−1与全1/2分别约束k的下界与上界",
+        "discovery": "待求系数乘的和可正可负，需要两侧例子。",
+        "understanding": "求所有参数不同于单向找最大或最小常数。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.cwmi2004.op1",
+      "solution_id": "ineq.v11.cwmi2004.s1"
+    },
+    {
+      "name": "局部多项式重根",
+      "role": "breakthrough",
+      "mathematical_content": "(t+1)(2t−1)²/4",
+      "prerequisites": [
+        "多项式因式分解"
+      ],
+      "four_dimensions": {
+        "knowledge": "多项式因式分解",
+        "operation": "(t+1)(2t−1)²/4",
+        "discovery": "边界−1为根，内点1/2为重根；它们决定证书。",
+        "understanding": "非负域来自t≥−1。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.cwmi2004.op2",
+      "solution_id": "ineq.v11.cwmi2004.s1"
+    }
+  ],
+  "discovery": "待求系数乘的和可正可负，需要两侧例子。；边界−1为根，内点1/2为重根；它们决定证书。",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.1 detailed"
+}

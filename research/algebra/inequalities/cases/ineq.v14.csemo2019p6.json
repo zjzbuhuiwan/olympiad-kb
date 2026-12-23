@@ -1,0 +1,123 @@
+{
+  "id": "ineq.v14.csemo2019p6",
+  "title": "CSEMO 2019 Grade 10 P6",
+  "statement": "给定非退化三角形三边a,b,c，正数x,y,z和1，求axy+byz+czx最大值。",
+  "equality": "唯一最大点(x₀,y₀,z₀)。",
+  "boundary": "乘子必要条件不能直接当全局充分条件；这里由严格凹性证实。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "7.7"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      352
+    ],
+    "source_label": "CSEMO 2019 Grade 10 P6"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v14.csemo2019p6.s1",
+      "method": "将三角形系数拆为正权",
+      "sections": [
+        "7.7"
+      ],
+      "proof": "令p=(a+c−b)/2,q=(a+b−c)/2,r=(b+c−a)/2>0，Δ=4(pq+qr+rp)=2ab+2bc+2ca−a²−b²−c²。F=p x(1−x)+q y(1−y)+r z(1−z)。令(x₀,y₀,z₀)=(2bp,2cq,2ar)/Δ，三数正且和1，满足p(1−2x₀)=q(1−2y₀)=r(1−2z₀)。展开F(x₀+u,y₀+v,z₀+w)，u+v+w=0，一次项消失，得到F=abc/Δ−pu²−qv²−rw²。故全局最大值abc/Δ。",
+      "mechanism": "约束驻点与全局平方证书",
+      "strategy_group": "约束驻点与全局平方证书",
+      "prerequisites": [
+        "Ravi代换",
+        "约束消元",
+        "线性方程",
+        "乘子条件",
+        "平方展开",
+        "零和"
+      ],
+      "teaching_comparison": "数学研究记录；按实际任务选择证明与解释方式，不预设评分或学生能力。",
+      "source_pdf_pages": [
+        352
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v14.csemo2019p6.op1",
+        "ineq.v14.csemo2019p6.op2",
+        "ineq.v14.csemo2019p6.op3"
+      ],
+      "method_links": [
+        {
+          "section": "7.7",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "正单纯形；三角形三边",
+        "invariant": "x+y+z=1",
+        "progress": "平方证书给全局上界",
+        "closure": "驻点正且和1",
+        "termination": "一次驻点构造与恒等式"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v14.csemo2019p6.op1",
+      "solution_id": "ineq.v14.csemo2019p6.s1",
+      "name": "将三角形系数拆为正权",
+      "role": "breakthrough",
+      "mathematical_content": "F=Σpᵢxᵢ(1−xᵢ)",
+      "prerequisites": [
+        "Ravi代换",
+        "约束消元"
+      ],
+      "four_dimensions": {
+        "knowledge": "Ravi代换；约束消元",
+        "operation": "F=Σpᵢxᵢ(1−xᵢ)",
+        "discovery": "目标在和1平面可写为各变量的凹二次项",
+        "understanding": "三角形余量正性是全局凹的来源"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.csemo2019p6.op2",
+      "solution_id": "ineq.v14.csemo2019p6.s1",
+      "name": "求驻点并验证可行",
+      "role": "support",
+      "mathematical_content": "x₀=2bp/Δ等",
+      "prerequisites": [
+        "线性方程",
+        "乘子条件"
+      ],
+      "four_dimensions": {
+        "knowledge": "线性方程；乘子条件",
+        "operation": "x₀=2bp/Δ等",
+        "discovery": null,
+        "understanding": "正且和1"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.csemo2019p6.op3",
+      "solution_id": "ineq.v14.csemo2019p6.s1",
+      "name": "把必要条件变成充分证书",
+      "role": "breakthrough",
+      "mathematical_content": "F−F₀=−pu²−qv²−rw²",
+      "prerequisites": [
+        "平方展开",
+        "零和"
+      ],
+      "four_dimensions": {
+        "knowledge": "平方展开；零和",
+        "operation": "F−F₀=−pu²−qv²−rw²",
+        "discovery": "驻点的一次项在约束平面消失，留下负平方和",
+        "understanding": "不靠枚举边界"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "目标在和1平面可写为各变量的凹二次项",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.4 detailed"
+}

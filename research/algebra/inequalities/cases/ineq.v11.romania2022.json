@@ -1,0 +1,160 @@
+{
+  "id": "ineq.v11.romania2022",
+  "title": "Romania District 2022 Grade 9 P2",
+  "statement": "x,y,z>0，Σ 2/(1+x³)=3。证明 Σ(1−x)/(1−x+x²)≥0。",
+  "equality": "x=y=z=1。",
+  "boundary": "分母始终正；u可为负，不能逐项用同一方向替换正负无关的权。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "3.4",
+    "4.5"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      110,
+      191,
+      192
+    ],
+    "source_label": "Romania District 2022 Grade 9 P2"
+  },
+  "solutions": [
+    {
+      "method": "因式分解后同序",
+      "sections": [
+        "3.4"
+      ],
+      "proof": "令 u(t)=(1−t³)/(1+t³)，w(t)=(1+t)/(1+t+t²)。有 f(t)=u(t)w(t)，且Σu=0。u严格递减；w=1/[1+t²/(1+t)] 亦严格递减，因为 t²/(1+t)=t−1+1/(1+t) 在正域严格递增（直接作差亦可）。由切比雪夫得Σf≥0。",
+      "mechanism": "同序协变",
+      "prerequisites": [
+        "因式分解",
+        "切比雪夫"
+      ],
+      "teaching_comparison": "重点在目标与条件的共同因子。",
+      "source_pdf_pages": [
+        110
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.romania2022.s1",
+      "operation_ids": [
+        "ineq.v11.romania2022.op1",
+        "ineq.v11.romania2022.op2"
+      ],
+      "strategy_group": "同序协变",
+      "method_links": [
+        {
+          "section": "3.4",
+          "relationship": "source-informed research association"
+        }
+      ]
+    },
+    {
+      "method": "共同标杆配权",
+      "sections": [
+        "4.5"
+      ],
+      "proof": "u(t)(w(t)−2/3)=(t−1)²(2t+1)/[3(1+t³)]≥0。求和后因Σu=0得到结论。此为自主重推，四变量同结构见校对稿第191–192页。",
+      "mechanism": "标杆配权证书",
+      "prerequisites": [
+        "分式因式分解"
+      ],
+      "teaching_comparison": "不需要切比雪夫；代数型学生可直接检查余项。",
+      "source_pdf_pages": [
+        110,
+        191,
+        192
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.romania2022.s2",
+      "operation_ids": [
+        "ineq.v11.romania2022.op3",
+        "ineq.v11.romania2022.op4"
+      ],
+      "strategy_group": "标杆配权证书",
+      "method_links": [
+        {
+          "section": "4.5",
+          "relationship": "analyst research association"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "name": "提取零和因子",
+      "role": "breakthrough",
+      "mathematical_content": "利用1±t³分解得到 u(t)w(t)",
+      "prerequisites": [
+        "立方和差分解",
+        "题设改写"
+      ],
+      "four_dimensions": {
+        "knowledge": "立方和差分解；题设改写",
+        "operation": "利用1±t³分解得到 u(t)w(t)",
+        "discovery": "题设的倒数立方形式提示先找与1−t同号的1−t³。",
+        "understanding": "不仅识别一个不等式，还需制造能用题设的公共因子。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.romania2022.op1",
+      "solution_id": "ineq.v11.romania2022.s1"
+    },
+    {
+      "name": "证明同序",
+      "role": "support",
+      "mathematical_content": "u,w均随t下降",
+      "prerequisites": [
+        "分式单调性"
+      ],
+      "four_dimensions": {
+        "knowledge": "分式单调性",
+        "operation": "u,w均随t下降",
+        "discovery": null,
+        "understanding": "不要求每项均正，只要求配对同序。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.romania2022.op2",
+      "solution_id": "ineq.v11.romania2022.s1"
+    },
+    {
+      "name": "按变号点选权",
+      "role": "breakthrough",
+      "mathematical_content": "w(1)=2/3；构造 f−(2/3)u 的非负余项",
+      "prerequisites": [
+        "因式分解",
+        "单调性"
+      ],
+      "four_dimensions": {
+        "knowledge": "因式分解；单调性",
+        "operation": "w(1)=2/3；构造 f−(2/3)u 的非负余项",
+        "discovery": "u 在1变号，选择此处权重即可让两偏差同号。",
+        "understanding": "与切比雪夫相比，不要求全域两列同序，只需标杆两侧符号相容。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.romania2022.op3",
+      "solution_id": "ineq.v11.romania2022.s2"
+    },
+    {
+      "name": "消去零和",
+      "role": "routine",
+      "mathematical_content": "Σ f≥(2/3)Σu=0",
+      "prerequisites": [
+        "线性求和"
+      ],
+      "four_dimensions": {
+        "knowledge": "线性求和",
+        "operation": "Σ f≥(2/3)Σu=0",
+        "discovery": null,
+        "understanding": "逐项取等仅 t=1。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.romania2022.op4",
+      "solution_id": "ineq.v11.romania2022.s2"
+    }
+  ],
+  "discovery": "题设的倒数立方形式提示先找与1−t同号的1−t³。；u 在1变号，选择此处权重即可让两偏差同号。",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.1 detailed"
+}

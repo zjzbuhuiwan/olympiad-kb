@@ -1,0 +1,126 @@
+{
+  "id": "ineq.v12.apmo2003",
+  "title": "APMO 2003 P4",
+  "statement": "n≥2为整数，a,b,c为非退化三角形边长，a+b+c=1。证明 (aⁿ+bⁿ)^(1/n)+(bⁿ+cⁿ)^(1/n)+(cⁿ+aⁿ)^(1/n)<1+2^(1/n)/2。",
+  "equality": "严格，无等号。令a=b=(1−c)/2、c→0⁺，左端趋右端，故常数尖锐。",
+  "boundary": "三角形非退化给a<1/2；c>0保证高阶余项严格正；n必须至少2。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "4.7"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      198
+    ],
+    "source_label": "APMO 2003 P4"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v12.apmo2003.s1",
+      "method": "按最小边组织根式",
+      "sections": [
+        "4.7"
+      ],
+      "proof": "设a≥b≥c>0，a,b<1/2，故第一根式<2^(1/n)/2。因c≤b，有cⁿ≤b^(n−1)c，而二项式展开 (b+c/n)ⁿ>bⁿ+b^(n−1)c，故第二根式<b+c/n；第三同理<a+c/n。求和并用2/n≤1。",
+      "mechanism": "主项与高阶余项",
+      "strategy_group": "主项与高阶余项",
+      "prerequisites": [
+        "排序",
+        "三角形不等式",
+        "二项式定理",
+        "极限",
+        "线性估计"
+      ],
+      "teaching_comparison": "按本解法的具体操作判断先修成本；不代表实际学生表现。",
+      "source_pdf_pages": [
+        198
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v12.apmo2003.op1",
+        "ineq.v12.apmo2003.op2",
+        "ineq.v12.apmo2003.op3"
+      ],
+      "method_links": [
+        {
+          "section": "4.7",
+          "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v12.apmo2003.op1",
+      "solution_id": "ineq.v12.apmo2003.s1",
+      "name": "按最小边组织根式",
+      "role": "breakthrough",
+      "mathematical_content": "设a≥b≥c；a,b<1/2",
+      "prerequisites": [
+        "排序",
+        "三角形不等式"
+      ],
+      "four_dimensions": {
+        "knowledge": "排序；三角形不等式",
+        "operation": "设a≥b≥c；a,b<1/2",
+        "discovery": "将最小边放入另外两根式，最大两边可用半周长控制",
+        "understanding": "对称性允许排序"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.apmo2003.op2",
+      "solution_id": "ineq.v12.apmo2003.s1",
+      "name": "构造完全幂",
+      "role": "breakthrough",
+      "mathematical_content": "cⁿ≤b^(n−1)c<(b+c/n)ⁿ−bⁿ",
+      "prerequisites": [
+        "二项式定理"
+      ],
+      "four_dimensions": {
+        "knowledge": "二项式定理",
+        "operation": "cⁿ≤b^(n−1)c<(b+c/n)ⁿ−bⁿ",
+        "discovery": "希望以b为主项、c为一阶修正",
+        "understanding": "严格性来自高次正项"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.apmo2003.op3",
+      "solution_id": "ineq.v12.apmo2003.s1",
+      "name": "求和并验证尖锐性",
+      "role": "support",
+      "mathematical_content": "a+b+2c/n≤1；c→0⁺",
+      "prerequisites": [
+        "极限",
+        "线性估计"
+      ],
+      "four_dimensions": {
+        "knowledge": "极限；线性估计",
+        "operation": "a+b+2c/n≤1；c→0⁺",
+        "discovery": null,
+        "understanding": "上确界不一定达到"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "将最小边放入另外两根式，最大两边可用半周长控制",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 17281,
+      "source_id": "aops:20260823205341773291_4779",
+      "source": "2003 APMO | International Contests | APMO",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+      "question_sha256": "72030bd8cbae1d286be04afbb4ead11828c8c32a371a82051dc75733303737b6",
+      "question_snapshot": "设 $a,b,c$ 为三角形的三边，且 $a+b+c=1$ ，设 $n\\ge 2$ 为整数。证明：\n\\[ \\sqrt[n]{a^n+b^n}+\\sqrt[n]{b^n+c^n}+\\sqrt[n]{c^n+a^n}<1+\\frac{\\sqrt[n]{2}}{2}. \\]"
+    }
+  ],
+  "annotation_status": "v1.2 detailed"
+}

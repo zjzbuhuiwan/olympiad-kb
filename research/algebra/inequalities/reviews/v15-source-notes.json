@@ -1,0 +1,23 @@
+[
+  {
+    "case_id": "ineq.v15.korea2014p7",
+    "status": "pdf_layout_verified_no_source_error",
+    "pdf_page": 410,
+    "note": "PDF在整个分式前有负号，正确四次和为−(p⁴+16p²−12p−32)/9。文本抽取若误将负号仅放在p⁴前会破坏取等见证；已核对版面并修正研究记录。"
+  },
+  {
+    "case_id": "ineq.v15.cgmo2005p5",
+    "status": "research_extension",
+    "note": "原题C=4严格；本轮另推导弱不等式最佳C=2+2√2，严格条件的可行系数上确界不取到。"
+  },
+  {
+    "case_id": "ineq.v15.usamo2018p1",
+    "status": "boundary_example",
+    "note": "等号三变量互异，不能无条件以两变量相等代替原问题。"
+  },
+  {
+    "case_id": "ineq.v14.ctst2005p6",
+    "status": "supplement_not_duplicate",
+    "note": "第8.7节给出两项柯西简洁证明；以增补记录关联旧题，不重复计题。"
+  }
+]

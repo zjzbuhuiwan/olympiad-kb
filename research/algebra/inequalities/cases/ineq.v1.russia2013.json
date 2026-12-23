@@ -1,0 +1,48 @@
+{
+  "id": "ineq.v1.russia2013",
+  "title": "All-Russian 2013 Grade 11 P6",
+  "sections": [
+    "1.5"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      38
+    ],
+    "source_label": "All-Russian 2013 Grade 11 P6",
+    "printed_pages": [
+      33
+    ]
+  },
+  "statement": "a,b,c,d>0，2(a+b+c+d)≥abcd。证明 a²+b²+c²+d²≥abcd。",
+  "equality": "a=b=c=d=2 时取等，且为唯一共同等号。",
+  "operations": [
+    {
+      "id": "ineq.v1.russia2013.op1",
+      "name": "同一量的多重下界"
+    },
+    {
+      "id": "ineq.v1.russia2013.op2",
+      "name": "指数配比消去乘积"
+    }
+  ],
+  "discovery": "目标 P 的指数1位于2和1/2之间；按1:2配比使指数与系数同时抵消。",
+  "boundary": "只用一个下界无法对所有 P 统一控制；不应任意相加。",
+  "application_level": "strategic",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "solutions": [
+    {
+      "id": "ineq.v1.russia2013.s1",
+      "method": "同一量的多重下界",
+      "proof": "记 P=abcd,T=a²+b²+c²+d²。由平方和与条件 T≥(Σa)²/4≥P²/16；AM–GM 又给 T≥4√P。将前一界乘后一界的平方：T³≥P³。",
+      "origin": "source-informed re-derivation",
+      "section_status": "case-level only; proof-level mapping pending",
+      "strategy_group": null
+    }
+  ],
+  "database_links": [],
+  "teaching_evidence_status": "problem-based hypothesis; no student observations",
+  "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
+  "annotation_status": "v1.0 original; detailed annotation pending"
+}

@@ -1,0 +1,119 @@
+[
+  {
+    "case_id": "ineq.v14.cmo2017p6",
+    "solution_id": "ineq.v14.cmo2017p6.s1",
+    "checkpoints": [
+      {
+        "id": "A",
+        "claim": "基例非负权重存在，并推出基例乘积比≤1",
+        "requires": []
+      },
+      {
+        "id": "B",
+        "claim": "存在两对不超参考值的可合并项",
+        "requires": []
+      },
+      {
+        "id": "C",
+        "claim": "合并后每个k元子集条件仍成立",
+        "requires": [
+          "B"
+        ]
+      },
+      {
+        "id": "D",
+        "claim": "应用归纳并恢复原乘积",
+        "requires": [
+          "A",
+          "C"
+        ]
+      },
+      {
+        "id": "E",
+        "claim": "取等构造和唯一性",
+        "requires": [
+          "D"
+        ]
+      }
+    ],
+    "boundary": "仅为数学证明依赖研究，不给分值；替代解法可能拥有完全不同的检查点。"
+  },
+  {
+    "case_id": "ineq.v14.ctst2018p11",
+    "solution_id": "ineq.v14.ctst2018p11.s1",
+    "checkpoints": [
+      {
+        "id": "A",
+        "claim": "四元环引理",
+        "requires": []
+      },
+      {
+        "id": "B",
+        "claim": "n=4k基例",
+        "requires": [
+          "A"
+        ]
+      },
+      {
+        "id": "C",
+        "claim": "删除最大元后窗口平方和不增",
+        "requires": []
+      },
+      {
+        "id": "D",
+        "claim": "归纳得到统一上界",
+        "requires": [
+          "B",
+          "C"
+        ]
+      },
+      {
+        "id": "E",
+        "claim": "几何数列证明尖锐性",
+        "requires": []
+      }
+    ],
+    "boundary": "D与E分别证明充分性与必要性；不能以找到逼近例代替证明上界。"
+  },
+  {
+    "case_id": "ineq.v14.ctst2010p11",
+    "solution_id": "ineq.v14.ctst2010p11.s1",
+    "checkpoints": [
+      {
+        "id": "A",
+        "claim": "固定两项和后的局部系数表达",
+        "requires": []
+      },
+      {
+        "id": "B",
+        "claim": "阈值以上系数非正",
+        "requires": [
+          "A"
+        ]
+      },
+      {
+        "id": "C",
+        "claim": "冻结保持约束并有限终止",
+        "requires": [
+          "B"
+        ]
+      },
+      {
+        "id": "D",
+        "claim": "阈值以下发散反例",
+        "requires": [
+          "A"
+        ]
+      },
+      {
+        "id": "E",
+        "claim": "固定n阈值的上确界为e",
+        "requires": [
+          "C",
+          "D"
+        ]
+      }
+    ],
+    "boundary": "反例分支独立于冻结证明；仅是研究记录，不是官方评分标准。"
+  }
+]

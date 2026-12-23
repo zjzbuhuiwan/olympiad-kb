@@ -1,0 +1,54 @@
+{
+  "id": "ineq.v1.cwmi2010",
+  "title": "CWMI 2010 P4",
+  "sections": [
+    "2.7"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      80,
+      81
+    ],
+    "source_label": "CWMI 2010 P4",
+    "printed_pages": [
+      75,
+      76
+    ]
+  },
+  "statement": "a_i,b_i≥0，Σ(a_i+b_i)=1，Σi(a_i−b_i)=0，Σi²(a_i+b_i)=10。证明 max(a_k,b_k)≤10/(10+k²)。",
+  "equality": "若 k 整除10且 j=10/k≤n，可令 b_k=10/(10+k²)、a_j=k²/(10+k²)，其他为0，达到该界；其余 k 不宣称可达。",
+  "operations": [
+    {
+      "id": "ineq.v1.cwmi2010.op1",
+      "name": "冻结主元"
+    },
+    {
+      "id": "ineq.v1.cwmi2010.op2",
+      "name": "剩余质量与矩估计"
+    },
+    {
+      "id": "ineq.v1.cwmi2010.op3",
+      "name": "柯西消二次项"
+    }
+  ],
+  "discovery": "先固定待估系数，再用其他变量满足的质量、一阶矩和二阶矩约束。",
+  "boundary": "各矩非负，才可乘上界；常数是统一界，不必每个 k 都能达到。",
+  "application_level": "constructive",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "solutions": [
+    {
+      "id": "ineq.v1.cwmi2010.s1",
+      "method": "冻结主元",
+      "proof": "固定 t=b_k。由柯西 (Σa_i)(Σi²a_i)≥(Σia_i)²。三个矩分别满足 Σa_i≤1−t，Σi²a_i≤10−k²t，Σia_i=Σib_i≥kt。故 (1−t)(10−k²t)≥k²t²，化简即 t≤10/(10+k²)。交换 a,b 得另一界。",
+      "origin": "source-informed re-derivation",
+      "section_status": "case-level only; proof-level mapping pending",
+      "strategy_group": null
+    }
+  ],
+  "database_links": [],
+  "teaching_evidence_status": "problem-based hypothesis; no student observations",
+  "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
+  "annotation_status": "v1.0 original; detailed annotation pending"
+}

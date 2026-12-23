@@ -1,0 +1,124 @@
+{
+  "id": "ineq.v11.imo2000p2",
+  "title": "IMO 2000 P2",
+  "statement": "a,b,c>0，abc=1。证明 (a−1+1/b)(b−1+1/c)(c−1+1/a)≤1。",
+  "equality": "a=b=c=1。",
+  "boundary": "原因子可为负；不可对三个因子直接使用正数乘法放缩。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "3.5"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      115
+    ],
+    "source_label": "IMO 2000 P2"
+  },
+  "solutions": [
+    {
+      "method": "比值换元与Schur",
+      "sections": [
+        "3.5"
+      ],
+      "proof": "令 a=x/y,b=y/z,c=z/x (x,y,z>0)。原式等价于 (x−y+z)(y−z+x)(z−x+y)≤xyz。展开，右减左等于 Σx³+3xyz−Σ_sym x²y=Σ_cyc x(x−y)(x−z)。令 x≥y≥z（差式对称），合并为 (x−y)²(x+y−z)+z(z−x)(z−y)≥0。",
+      "mechanism": "齐次化与对称差式",
+      "prerequisites": [
+        "比值换元",
+        "Schur"
+      ],
+      "teaching_comparison": "对于未学Schur的读者保留非负分解。",
+      "source_pdf_pages": [
+        115
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.imo2000p2.s1",
+      "operation_ids": [
+        "ineq.v11.imo2000p2.op1",
+        "ineq.v11.imo2000p2.op2",
+        "ineq.v11.imo2000p2.op3"
+      ],
+      "strategy_group": "齐次化与对称差式",
+      "method_links": [
+        {
+          "section": "3.5",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "name": "乘积条件齐次化",
+      "role": "breakthrough",
+      "mathematical_content": "a=x/y,b=y/z,c=z/x，将分式乘积变为齐次三次式",
+      "prerequisites": [
+        "比值代换",
+        "乘积约束"
+      ],
+      "four_dimensions": {
+        "knowledge": "比值代换；乘积约束",
+        "operation": "a=x/y,b=y/z,c=z/x，将分式乘积变为齐次三次式",
+        "discovery": "abc=1自然参数化；三因子都出现相邻变量的一次式。",
+        "understanding": "等价通分的分母xyz>0，无需原因子为正。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.imo2000p2.op1",
+      "solution_id": "ineq.v11.imo2000p2.s1"
+    },
+    {
+      "name": "识别舒尔差式",
+      "role": "breakthrough",
+      "mathematical_content": "目标差=Σx(x−y)(x−z)",
+      "prerequisites": [
+        "对称多项式",
+        "Schur"
+      ],
+      "four_dimensions": {
+        "knowledge": "对称多项式；Schur",
+        "operation": "目标差=Σx(x−y)(x−z)",
+        "discovery": "展开后三次对称项与Schur完全吻合。",
+        "understanding": "可直接证明Schur，无须预设学生熟悉该名称。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.imo2000p2.op2",
+      "solution_id": "ineq.v11.imo2000p2.s1"
+    },
+    {
+      "name": "排序后合并",
+      "role": "support",
+      "mathematical_content": "(x−y)²(x+y−z)+z(z−x)(z−y)≥0",
+      "prerequisites": [
+        "有序实数",
+        "因式分解"
+      ],
+      "four_dimensions": {
+        "knowledge": "有序实数；因式分解",
+        "operation": "(x−y)²(x+y−z)+z(z−x)(z−y)≥0",
+        "discovery": null,
+        "understanding": "正变量条件使等号仅全等。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.imo2000p2.op3",
+      "solution_id": "ineq.v11.imo2000p2.s1"
+    }
+  ],
+  "discovery": "abc=1自然参数化；三因子都出现相邻变量的一次式。；展开后三次对称项与Schur完全吻合。",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 19646,
+      "source_id": "aops:20260823205341794172_7144",
+      "source": "International Contests | IMO | 2000 IMO",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "乘积约束与三因子完全一致",
+      "question_sha256": "b2e6556c9c98218a011fc692f0bef1040d75116dd0fc6565656374a173a1470c",
+      "question_snapshot": "设 $ a, b, c$ 为正实数，且满足 $ abc \\equal{} 1$。证明：  \n\\[ \\left( a \\minus{} 1 \\plus{} \\frac 1b \\right) \\left( b \\minus{} 1 \\plus{} \\frac 1c \\right) \\left( c \\minus{} 1 \\plus{} \\frac 1a \\right) \\leq 1.\r\n\\]"
+    }
+  ],
+  "annotation_status": "v1.1 detailed"
+}

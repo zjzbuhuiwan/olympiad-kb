@@ -1,0 +1,119 @@
+{
+  "id": "ineq.v13.russian2018",
+  "title": "All-Russian 2018 Grade 11 P2",
+  "statement": "正数x₁,…,xₙ，n≥2，证明Σ(1+xᵢ²)/(1+xᵢxᵢ₊₁)≥n（循环）。",
+  "equality": "全等取等；若非全等，归纳取等要求删点后全等，再由局部差正排除。",
+  "boundary": "分母正；最大元可以不唯一。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "6.3"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      301
+    ],
+    "source_label": "All-Russian 2018 Grade 11 P2"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v13.russian2018.s1",
+      "method": "剥离常数主项",
+      "sections": [
+        "6.3"
+      ],
+      "proof": "令g(a,b)=a(a−b)/(1+ab)，目标Σg≥0。n=2时和为(a−b)²/(1+ab)。取最大项b，其左右邻为a,c。通分得g(a,b)+g(b,c)−g(a,c)=(b−a)(b−c)[1+a(a+b)+a²bc]/[(1+ab)(1+bc)(1+ac)]≥0。删除b重连，归纳。",
+      "mechanism": "最大元删除与嫁接",
+      "strategy_group": "最大元删除与嫁接",
+      "prerequisites": [
+        "分式作差",
+        "通分",
+        "最值",
+        "归纳法"
+      ],
+      "teaching_comparison": "关注局部构造的动机、合法性及全局证明义务；非学生实测。",
+      "source_pdf_pages": [
+        301
+      ],
+      "origin": "source-informed independent re-derivation",
+      "operation_ids": [
+        "ineq.v13.russian2018.op1",
+        "ineq.v13.russian2018.op2",
+        "ineq.v13.russian2018.op3"
+      ],
+      "method_links": [
+        {
+          "section": "6.3",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "正数循环",
+        "invariant": "其余正数及环结构",
+        "progress": "原循环和≥删后和",
+        "closure": "新环仍同型",
+        "termination": "每次删1至n=2"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v13.russian2018.op1",
+      "solution_id": "ineq.v13.russian2018.s1",
+      "name": "剥离常数主项",
+      "role": "support",
+      "mathematical_content": "原式−n=Σg",
+      "prerequisites": [
+        "分式作差"
+      ],
+      "four_dimensions": {
+        "knowledge": "分式作差",
+        "operation": "原式−n=Σg",
+        "discovery": null,
+        "understanding": "环边局部化"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.russian2018.op2",
+      "solution_id": "ineq.v13.russian2018.s1",
+      "name": "设计删点差值",
+      "role": "breakthrough",
+      "mathematical_content": "g(a,b)+g(b,c)−g(a,c)≥0",
+      "prerequisites": [
+        "通分",
+        "最值"
+      ],
+      "four_dimensions": {
+        "knowledge": "通分；最值",
+        "operation": "g(a,b)+g(b,c)−g(a,c)≥0",
+        "discovery": "删最大元使两个差同号",
+        "understanding": "删任意点不保证方向"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.russian2018.op3",
+      "solution_id": "ineq.v13.russian2018.s1",
+      "name": "重连及等号",
+      "role": "support",
+      "mathematical_content": "n→n−1，基例2",
+      "prerequisites": [
+        "归纳法"
+      ],
+      "four_dimensions": {
+        "knowledge": "归纳法",
+        "operation": "n→n−1，基例2",
+        "discovery": null,
+        "understanding": "删后全等但原不全等则局部差严格"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": null,
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.3 detailed"
+}

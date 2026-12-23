@@ -1,0 +1,180 @@
+{
+  "id": "ineq.v12.imosl1997q19",
+  "title": "IMOSL 1997 Q19",
+  "statement": "a₁≥…≥aₙ≥aₙ₊₁=0。证明√(Σaₖ)≤Σ√k(√aₖ−√aₖ₊₁)。",
+  "equality": "当且仅当至多一个xₖ非零，即a为某个常数前缀、后接零（含全零）。",
+  "boundary": "单调性使差分非负；核系数比较不能推广到任意带符号的x。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "5.10"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      279,
+      280
+    ],
+    "source_label": "IMOSL 1997 Q19"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v12.imosl1997q19.s1",
+      "method": "取根后差分",
+      "sections": [
+        "5.10"
+      ],
+      "proof": "置xₖ=√aₖ−√aₖ₊₁≥0，√aₖ=Σ_{j≥k}xⱼ。左端平方=Σkxₖ²+2Σ_{i<j}ixᵢxⱼ；右端平方=Σkxₖ²+2Σ_{i<j}√(ij)xᵢxⱼ。由i≤√(ij)且xᵢxⱼ≥0得结论。",
+      "mechanism": "离散平方核比较",
+      "strategy_group": "离散平方核比较",
+      "prerequisites": [
+        "单调数列",
+        "尾和",
+        "双重计数",
+        "非负和"
+      ],
+      "teaching_comparison": "按本解法的具体操作判断先修成本；不代表实际学生表现。",
+      "source_pdf_pages": [
+        279,
+        280
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v12.imosl1997q19.op1",
+        "ineq.v12.imosl1997q19.op2",
+        "ineq.v12.imosl1997q19.op3"
+      ],
+      "method_links": [
+        {
+          "section": "5.10",
+          "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    },
+    {
+      "id": "ineq.v12.imosl1997q19.s2",
+      "method": "阶梯向量三角不等式",
+      "sections": [
+        "5.10"
+      ],
+      "proof": "令vₖ为前k个坐标为1其余0的n维向量。向量(√a₁,…,√aₙ)=Σxₖvₖ；欧氏范数≤Σxₖ‖vₖ‖=Σ√k xₖ。",
+      "mechanism": "向量范数三角不等式",
+      "strategy_group": "离散平方核比较",
+      "prerequisites": [
+        "向量",
+        "阶梯分解",
+        "范数三角不等式"
+      ],
+      "teaching_comparison": "向量法与核比较在数学上相关，但解释侧重点不同；不作为完全无关策略。",
+      "source_pdf_pages": [
+        279,
+        280
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v12.imosl1997q19.op4",
+        "ineq.v12.imosl1997q19.op5"
+      ],
+      "method_links": [
+        {
+          "section": "5.10",
+          "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v12.imosl1997q19.op1",
+      "solution_id": "ineq.v12.imosl1997q19.s1",
+      "name": "取根后差分",
+      "role": "breakthrough",
+      "mathematical_content": "xₖ=√aₖ−√aₖ₊₁≥0",
+      "prerequisites": [
+        "单调数列",
+        "尾和"
+      ],
+      "four_dimensions": {
+        "knowledge": "单调数列；尾和",
+        "operation": "xₖ=√aₖ−√aₖ₊₁≥0",
+        "discovery": "右端已出现√a的相邻差，把它直接设为新变量",
+        "understanding": "端点0保证尾和表达"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.imosl1997q19.op2",
+      "solution_id": "ineq.v12.imosl1997q19.s1",
+      "name": "展开对比核",
+      "role": "support",
+      "mathematical_content": "min(i,j)≤√ij",
+      "prerequisites": [
+        "双重计数"
+      ],
+      "four_dimensions": {
+        "knowledge": "双重计数",
+        "operation": "min(i,j)≤√ij",
+        "discovery": null,
+        "understanding": "此处只需要在非负锥上比较"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.imosl1997q19.op3",
+      "solution_id": "ineq.v12.imosl1997q19.s1",
+      "name": "等号支持集",
+      "role": "routine",
+      "mathematical_content": "不同下标的系数差严格正，至多一个非零x",
+      "prerequisites": [
+        "非负和"
+      ],
+      "four_dimensions": {
+        "knowledge": "非负和",
+        "operation": "不同下标的系数差严格正，至多一个非零x",
+        "discovery": null,
+        "understanding": "回到原数列是常数前缀"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.imosl1997q19.op4",
+      "solution_id": "ineq.v12.imosl1997q19.s2",
+      "name": "构造前缀指示向量",
+      "role": "breakthrough",
+      "mathematical_content": "√a=Σxₖvₖ",
+      "prerequisites": [
+        "向量",
+        "阶梯分解"
+      ],
+      "four_dimensions": {
+        "knowledge": "向量；阶梯分解",
+        "operation": "√a=Σxₖvₖ",
+        "discovery": "单调向量分解为非负倍的阶梯向量",
+        "understanding": "与Abel的阶梯分解共享结构"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.imosl1997q19.op5",
+      "solution_id": "ineq.v12.imosl1997q19.s2",
+      "name": "欧氏三角不等式",
+      "role": "support",
+      "mathematical_content": "‖Σxv‖≤Σx‖v‖",
+      "prerequisites": [
+        "范数三角不等式"
+      ],
+      "four_dimensions": {
+        "knowledge": "范数三角不等式",
+        "operation": "‖Σxv‖≤Σx‖v‖",
+        "discovery": null,
+        "understanding": "不同v非平行，等号至多一项"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "右端已出现√a的相邻差，把它直接设为新变量",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.2 detailed"
+}

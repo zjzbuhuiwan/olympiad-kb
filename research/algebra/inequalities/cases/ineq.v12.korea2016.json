@@ -1,0 +1,122 @@
+{
+  "id": "ineq.v12.korea2016",
+  "title": "Korea National 2016 P6",
+  "statement": "a₁≥…≥aₙ>0，bᵢ>0。证明Σaᵢbᵢ/Σaᵢ≤max_{1≤j≤n}(b₁+…+bⱼ)/j。",
+  "equality": "当且仅当每个aⱼ>aⱼ₊₁的j满足Bⱼ/j=M（包括j=n）。",
+  "boundary": "bᵢ其实可为实数；aᵢ非增非负且总和正即可。",
+  "application_level": "fluent",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "5.2"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      240
+    ],
+    "source_label": "Korea National 2016 P6"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v12.korea2016.s1",
+      "method": "阶梯权重分解",
+      "sections": [
+        "5.2"
+      ],
+      "proof": "令aₙ₊₁=0、Bⱼ=Σ_{i≤j}bᵢ、M=max Bⱼ/j。Σaᵢbᵢ=Σ(aⱼ−aⱼ₊₁)Bⱼ≤MΣj(aⱼ−aⱼ₊₁)=MΣaⱼ。",
+      "mechanism": "单调权重分解",
+      "strategy_group": "单调权重分解",
+      "prerequisites": [
+        "Abel变换",
+        "加权平均",
+        "加权平均等号"
+      ],
+      "teaching_comparison": "按本解法的具体操作判断先修成本；不代表实际学生表现。",
+      "source_pdf_pages": [
+        240
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v12.korea2016.op1",
+        "ineq.v12.korea2016.op2",
+        "ineq.v12.korea2016.op3"
+      ],
+      "method_links": [
+        {
+          "section": "5.2",
+          "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v12.korea2016.op1",
+      "solution_id": "ineq.v12.korea2016.s1",
+      "name": "阶梯权重分解",
+      "role": "breakthrough",
+      "mathematical_content": "aᵢ=Σ_{j≥i}(aⱼ−aⱼ₊₁)",
+      "prerequisites": [
+        "Abel变换"
+      ],
+      "four_dimensions": {
+        "knowledge": "Abel变换",
+        "operation": "aᵢ=Σ_{j≥i}(aⱼ−aⱼ₊₁)",
+        "discovery": "非增权重可以分解为前缀指示函数的非负组合",
+        "understanding": "非负系数关键"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.korea2016.op2",
+      "solution_id": "ineq.v12.korea2016.s1",
+      "name": "前缀均值凸组合",
+      "role": "support",
+      "mathematical_content": "权为j(aⱼ−aⱼ₊₁)/Σa",
+      "prerequisites": [
+        "加权平均"
+      ],
+      "four_dimensions": {
+        "knowledge": "加权平均",
+        "operation": "权为j(aⱼ−aⱼ₊₁)/Σa",
+        "discovery": null,
+        "understanding": "权和1"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.korea2016.op3",
+      "solution_id": "ineq.v12.korea2016.s1",
+      "name": "等号定位",
+      "role": "routine",
+      "mathematical_content": "所有正权对应最大前缀均值",
+      "prerequisites": [
+        "加权平均等号"
+      ],
+      "four_dimensions": {
+        "knowledge": "加权平均等号",
+        "operation": "所有正权对应最大前缀均值",
+        "discovery": null,
+        "understanding": "不必所有b相等"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "非增权重可以分解为前缀指示函数的非负组合",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 27295,
+      "source_id": "aops:20260823205341874134_14793",
+      "source": "2016 Korea National Olympiad | Korea National Olympiad | National and Regional Contests",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+      "question_sha256": "e9a137fa242fe70ff7dd31be94c55e84c65fc049ae3590e6dbb43aa28eaee741",
+      "question_snapshot": "对于正整数 $n$，有 $n$ 个正实数 $a_1 \\ge a_2 \\ge a_3 \\cdots \\ge a_n$。\n对于所有正实数 $b_1, b_2, \\cdots b_n$，证明以下不等式。$$ \\frac{a_1b_1+a_2b_2 + \\cdots +a_nb_n}{a_1+a_2+ \\cdots a_n} \\le \\text{max}\\{ \\frac{b_1}{1}, \\frac{b_1+b_2}{2}, \\cdots, \\frac{b_1+b_2+ \\cdots +b_n}{n} \\} $$"
+    }
+  ],
+  "annotation_status": "v1.2 detailed"
+}

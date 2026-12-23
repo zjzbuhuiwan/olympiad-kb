@@ -1,0 +1,60 @@
+{
+  "id": "ineq.v1.moscow1990",
+  "title": "Moscow MO 1990 Grade 11 P1",
+  "sections": [
+    "2.5"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      71
+    ],
+    "source_label": "Moscow MO 1990 Grade 11 P1",
+    "printed_pages": [
+      66
+    ]
+  },
+  "statement": "x,y∈[−1,1]，求 x√(1−y²)+y√(1−x²) 的最大值。",
+  "equality": "最大值1；上述条件为全部最大值点。",
+  "operations": [
+    {
+      "id": "ineq.v1.moscow1990.op1",
+      "name": "点积柯西"
+    },
+    {
+      "id": "ineq.v1.moscow1990.op2",
+      "name": "互补和式"
+    },
+    {
+      "id": "ineq.v1.moscow1990.op3",
+      "name": "二次配方"
+    }
+  ],
+  "discovery": "两向量的平方模之和恒为2，故乘积只需要一个主元。",
+  "boundary": "平方界给绝对值上界；最大值仍需检查符号。",
+  "application_level": "fluent",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "solutions": [
+    {
+      "id": "ineq.v1.moscow1990.s1",
+      "method": "点积柯西",
+      "proof": "令 T=x²+y²。柯西给目标平方≤T(2−T)=1−(T−1)²≤1，故目标≤1。取 x,y≥0 且 x²+y²=1，目标等于1。",
+      "origin": "source-informed re-derivation",
+      "section_status": "case-level only; proof-level mapping pending",
+      "strategy_group": null
+    },
+    {
+      "id": "ineq.v1.moscow1990.s2",
+      "method": "三角代换",
+      "proof": "令 x=sin A,y=sin B，A,B∈[−π/2,π/2]。根式为 cos A,cos B（非负），目标=sin(A+B)≤1。在 A+B=π/2 时取等。",
+      "origin": "alternative derivation",
+      "section_status": "case-level only; proof-level mapping pending",
+      "strategy_group": null
+    }
+  ],
+  "database_links": [],
+  "teaching_evidence_status": "problem-based hypothesis; no student observations",
+  "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
+  "annotation_status": "v1.0 original; detailed annotation pending"
+}

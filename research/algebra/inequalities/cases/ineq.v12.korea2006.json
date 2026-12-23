@@ -1,0 +1,114 @@
+{
+  "id": "ineq.v12.korea2006",
+  "title": "Korea Final Round 2006 P4",
+  "statement": "互异实数a₁,a₂,a₃。定义bⱼ=∏_{i≠j}(1+aⱼaᵢ/(aⱼ−aᵢ))。证明1+|Σaⱼbⱼ|≤∏(1+|aⱼ|)，并求等号。",
+  "equality": "当且仅当三个a均非负；若正负兼有，一次项异号；若全非正且有负数，互异性保证至少两个负数，正二次项与负一次项异号。",
+  "boundary": "节点必须互异；分母差不可为零。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "5.5"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      258
+    ],
+    "source_label": "Korea Final Round 2006 P4"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v12.korea2006.s1",
+      "method": "按交叉项次数展开",
+      "sections": [
+        "5.5"
+      ],
+      "proof": "展开aⱼbⱼ。二次分式按无序对相加：aⱼ²aᵢ/(aⱼ−aᵢ)+aᵢ²aⱼ/(aᵢ−aⱼ)=aᵢaⱼ。三次项提出a₁a₂a₃后剩Σaⱼ²/∏_{i≠j}(aⱼ−aᵢ)=1（对t²作拉格朗日插值比较最高次系数）。故Σaⱼbⱼ=e₁+e₂+e₃；三角不等式完成。",
+      "mechanism": "插值系数消去",
+      "strategy_group": "插值系数消去",
+      "prerequisites": [
+        "乘法展开",
+        "成对通分",
+        "拉格朗日插值",
+        "基本对称多项式",
+        "绝对值"
+      ],
+      "teaching_comparison": "按本解法的具体操作判断先修成本；不代表实际学生表现。",
+      "source_pdf_pages": [
+        258
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v12.korea2006.op1",
+        "ineq.v12.korea2006.op2",
+        "ineq.v12.korea2006.op3"
+      ],
+      "method_links": [
+        {
+          "section": "5.5",
+          "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v12.korea2006.op1",
+      "solution_id": "ineq.v12.korea2006.s1",
+      "name": "按交叉项次数展开",
+      "role": "support",
+      "mathematical_content": "一次、二次配对、三次分式分离",
+      "prerequisites": [
+        "乘法展开",
+        "成对通分"
+      ],
+      "four_dimensions": {
+        "knowledge": "乘法展开；成对通分",
+        "operation": "一次、二次配对、三次分式分离",
+        "discovery": null,
+        "understanding": "保留符号"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.korea2006.op2",
+      "solution_id": "ineq.v12.korea2006.s1",
+      "name": "插值提取最高项",
+      "role": "breakthrough",
+      "mathematical_content": "Σaⱼ²/∏差=1",
+      "prerequisites": [
+        "拉格朗日插值"
+      ],
+      "four_dimensions": {
+        "knowledge": "拉格朗日插值",
+        "operation": "Σaⱼ²/∏差=1",
+        "discovery": "差积正是插值基底分母",
+        "understanding": "只需低次多项式插值"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.korea2006.op3",
+      "solution_id": "ineq.v12.korea2006.s1",
+      "name": "三角不等式取等",
+      "role": "support",
+      "mathematical_content": "Σaⱼbⱼ=e₁+e₂+e₃",
+      "prerequisites": [
+        "基本对称多项式",
+        "绝对值"
+      ],
+      "four_dimensions": {
+        "knowledge": "基本对称多项式；绝对值",
+        "operation": "Σaⱼbⱼ=e₁+e₂+e₃",
+        "discovery": null,
+        "understanding": "异号非零项导致严格"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": null,
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.2 detailed"
+}

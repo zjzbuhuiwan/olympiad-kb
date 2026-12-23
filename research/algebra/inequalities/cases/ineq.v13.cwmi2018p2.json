@@ -1,0 +1,125 @@
+{
+  "id": "ineq.v13.cwmi2018p2",
+  "title": "CWMI 2018 P2",
+  "statement": "正数x₁,…,xₙ，n≥2，∏xᵢ=1。证明Σ{xᵢ}<n−1/2（花括号表示小数部分）。",
+  "equality": "严格；常数尖锐性本档未证明。",
+  "boundary": "uv=1只在全1的退化情形。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "6.4"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      305,
+      306
+    ],
+    "source_label": "CWMI 2018 P2"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v13.cwmi2018p2.s1",
+      "method": "二元基例定位整数区间",
+      "sections": [
+        "6.4"
+      ],
+      "proof": "n=2，取x≤1≤y，xy=1，m=⌊y⌋≥1，则{x}+{y}≤1/y+y−m<1/(m+1)+1≤3/2（函数在[1,∞)非降且端点严格）。n+1时取最小两数u,v；除全1外uv<1，否则排序与乘积矛盾。合并uv后乘积仍1；{u}+{v}<1+{u}{v}≤1+uv=1+{uv}。用归纳。",
+      "mechanism": "最小元合并与小数部分",
+      "strategy_group": "最小元合并与小数部分",
+      "prerequisites": [
+        "小数部分",
+        "单调性",
+        "排序",
+        "乘积约束",
+        "非负乘积",
+        "归纳"
+      ],
+      "teaching_comparison": "关注局部构造的动机、合法性及全局证明义务；非学生实测。",
+      "source_pdf_pages": [
+        305,
+        306
+      ],
+      "origin": "source-informed independent re-derivation",
+      "operation_ids": [
+        "ineq.v13.cwmi2018p2.op1",
+        "ineq.v13.cwmi2018p2.op2",
+        "ineq.v13.cwmi2018p2.op3"
+      ],
+      "method_links": [
+        {
+          "section": "6.4",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "正数乘积1",
+        "invariant": "乘积",
+        "progress": "合并损失<1",
+        "closure": "新数组乘积1且正",
+        "termination": "n减1至2"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v13.cwmi2018p2.op1",
+      "solution_id": "ineq.v13.cwmi2018p2.s1",
+      "name": "二元基例定位整数区间",
+      "role": "support",
+      "mathematical_content": "y∈[m,m+1)",
+      "prerequisites": [
+        "小数部分",
+        "单调性"
+      ],
+      "four_dimensions": {
+        "knowledge": "小数部分；单调性",
+        "operation": "y∈[m,m+1)",
+        "discovery": null,
+        "understanding": "y=1时小数部分0"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.cwmi2018p2.op2",
+      "solution_id": "ineq.v13.cwmi2018p2.s1",
+      "name": "选择可控制的乘积",
+      "role": "breakthrough",
+      "mathematical_content": "最小两项乘积<1或全1",
+      "prerequisites": [
+        "排序",
+        "乘积约束"
+      ],
+      "four_dimensions": {
+        "knowledge": "排序；乘积约束",
+        "operation": "最小两项乘积<1或全1",
+        "discovery": "只有uv<1才能把乘积直接当小数部分",
+        "understanding": "不能任意合并"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.cwmi2018p2.op3",
+      "solution_id": "ineq.v13.cwmi2018p2.s1",
+      "name": "合并后的局部损失",
+      "role": "breakthrough",
+      "mathematical_content": "{u}+{v}<1+{uv}",
+      "prerequisites": [
+        "非负乘积",
+        "归纳"
+      ],
+      "four_dimensions": {
+        "knowledge": "非负乘积；归纳",
+        "operation": "{u}+{v}<1+{uv}",
+        "discovery": "小数部分均<1，利用(1−{u})(1−{v})>0",
+        "understanding": "严格性与归纳同时保留"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": null,
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.3 detailed"
+}

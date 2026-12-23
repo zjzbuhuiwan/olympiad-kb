@@ -1,0 +1,133 @@
+{
+  "id": "ineq.v14.apmo2002p1",
+  "title": "APMO 2002 P1",
+  "statement": "非负整数a₁,…,aₙ，A为算术平均。证明∏aᵢ!≥(⌊A⌋!)ⁿ。",
+  "equality": "若r=0，全q取等；若q=0，所有aᵢ∈{0,1}取等（含r=0）；若q≥1且r>0严格。",
+  "boundary": "不需要先讲Karamata；强结论是平衡向量的阶乘积最小。",
+  "application_level": "fluent",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "7.6"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      346
+    ],
+    "source_label": "APMO 2002 P1"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v14.apmo2002p1.s1",
+      "method": "局部阶乘比",
+      "sections": [
+        "7.6"
+      ],
+      "proof": "令Σa=nq+r，0≤r<n。若最大u与最小v相差≥2，将(u,v)改为(u−1,v+1)，乘积比（原/新）=u/(v+1)>1，且平方和下降2(u−v−1)>0。有限步后恰为n−r个q及r个q+1。故原积≥(q!)^{n−r}((q+1)!)^r≥(q!)ⁿ。",
+      "mechanism": "离散均化与阶乘凸性",
+      "strategy_group": "离散均化与阶乘凸性",
+      "prerequisites": [
+        "阶乘",
+        "整数",
+        "平方和",
+        "有限下降",
+        "整除余数"
+      ],
+      "teaching_comparison": "数学研究记录；按实际任务选择证明与解释方式，不预设评分或学生能力。",
+      "source_pdf_pages": [
+        346
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v14.apmo2002p1.op1",
+        "ineq.v14.apmo2002p1.op2",
+        "ineq.v14.apmo2002p1.op3"
+      ],
+      "method_links": [
+        {
+          "section": "7.6",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "非负整数数组",
+        "invariant": "总和",
+        "progress": "阶乘积下降",
+        "closure": "非负整数保持",
+        "termination": "平方和整数严格下降"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v14.apmo2002p1.op1",
+      "solution_id": "ineq.v14.apmo2002p1.s1",
+      "name": "局部阶乘比",
+      "role": "breakthrough",
+      "mathematical_content": "u/(v+1)>1",
+      "prerequisites": [
+        "阶乘",
+        "整数"
+      ],
+      "four_dimensions": {
+        "knowledge": "阶乘；整数",
+        "operation": "u/(v+1)>1",
+        "discovery": "阶乘相邻比简单，直接比较均化前后",
+        "understanding": "要求u−v≥2"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.apmo2002p1.op2",
+      "solution_id": "ineq.v14.apmo2002p1.s1",
+      "name": "整数势函数终止",
+      "role": "support",
+      "mathematical_content": "Δ平方和=−2(u−v−1)",
+      "prerequisites": [
+        "平方和",
+        "有限下降"
+      ],
+      "four_dimensions": {
+        "knowledge": "平方和；有限下降",
+        "operation": "Δ平方和=−2(u−v−1)",
+        "discovery": null,
+        "understanding": "非负整数势函数"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.apmo2002p1.op3",
+      "solution_id": "ineq.v14.apmo2002p1.s1",
+      "name": "均衡重数及等号",
+      "role": "routine",
+      "mathematical_content": "n−r个q，r个q+1",
+      "prerequisites": [
+        "整除余数"
+      ],
+      "four_dimensions": {
+        "knowledge": "整除余数",
+        "operation": "n−r个q，r个q+1",
+        "discovery": null,
+        "understanding": "0!=1!=1的退化"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "阶乘相邻比简单，直接比较均化前后",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 17273,
+      "source_id": "aops:20260823205341773223_4771",
+      "source": "International Contests | 2002 APMO | APMO",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+      "question_sha256": "50fc075ac4a0b23c8c42b9e50a66b7bc0962e4e8e7bab4375723a3c881e9e2f4",
+      "question_snapshot": "设 $a_1,a_2,a_3,\\ldots,a_n$ 是一个非负整数数列，其中 $n$ 是正整数。设\n\\[ A_n={a_1+a_2+\\cdots+a_n\\over n}\\ . \\]\n证明\n\\[ a_1!a_2!\\ldots a_n!\\ge\\left(\\lfloor A_n\\rfloor !\\right)^n \\]\n其中 $\\lfloor A_n\\rfloor$ 是不超过 $A_n$ 的最大整数，且 $a!=1\\times 2\\times\\cdots\\times a$ 对 $a\\ge 1$ 成立（以及 $0!=1$）。等号何时成立？"
+    }
+  ],
+  "annotation_status": "v1.4 detailed"
+}

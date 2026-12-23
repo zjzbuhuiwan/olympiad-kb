@@ -1,0 +1,121 @@
+{
+  "id": "ineq.v14.cwmi2018p1",
+  "title": "CWMI 2018 P1",
+  "statement": "实数x₁,…,x₂₀₁₈，任意i<j有xᵢ+xⱼ≥(−1)^{i+j}。求Σ i xᵢ最小值。",
+  "equality": "最小2018·2019/4=2037171/2；全1/2为见证。",
+  "boundary": "n较小时同型命题未必成立。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "6.4"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      305
+    ],
+    "source_label": "CWMI 2018 P1"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v14.cwmi2018p1.s1",
+      "method": "选取可归纳的权重差",
+      "sections": [
+        "6.4"
+      ],
+      "proof": "证明n≥7的同型命题Σ i xᵢ≥n(n+1)/4。n=7用(x₁+x₇)+(x₃+x₅)+2(x₃+x₇)+4(x₅+x₇)+2(x₂+x₆)+4(x₄+x₆)≥14，左边恰是目标。n→n+1时，x₂,…,xₙ₊₁重编号后下标和奇偶不变，故Σ_{i≥2}(i−1)xᵢ≥n(n+1)/4。奇偶两组各组成环，相邻两项和≥1，双计数给2Σx≥n+1。两式相加。取全1/2达到。",
+      "mechanism": "重编号与权重增量",
+      "strategy_group": "重编号与权重增量",
+      "prerequisites": [
+        "线性和",
+        "归纳",
+        "双重计数",
+        "奇偶",
+        "线性组合"
+      ],
+      "teaching_comparison": "数学研究记录；按实际任务选择证明与解释方式，不预设评分或学生能力。",
+      "source_pdf_pages": [
+        305
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v14.cwmi2018p1.op1",
+        "ineq.v14.cwmi2018p1.op2",
+        "ineq.v14.cwmi2018p1.op3"
+      ],
+      "method_links": [
+        {
+          "section": "6.4",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "实数组，n≥7，任意两项约束",
+        "invariant": "重编号下标和奇偶性",
+        "progress": "权重差化为可估总和",
+        "closure": "删首项仍满足同型条件",
+        "termination": "n减1至7"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v14.cwmi2018p1.op1",
+      "solution_id": "ineq.v14.cwmi2018p1.s1",
+      "name": "选取可归纳的权重差",
+      "role": "breakthrough",
+      "mathematical_content": "Σ i xᵢ=Σxᵢ+Σ_{i≥2}(i−1)xᵢ",
+      "prerequisites": [
+        "线性和",
+        "归纳"
+      ],
+      "four_dimensions": {
+        "knowledge": "线性和；归纳",
+        "operation": "Σ i xᵢ=Σxᵢ+Σ_{i≥2}(i−1)xᵢ",
+        "discovery": "权重i与i−1只差1，删首项后重编号",
+        "understanding": "约束奇偶不变"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.cwmi2018p1.op2",
+      "solution_id": "ineq.v14.cwmi2018p1.s1",
+      "name": "用奇偶环补总和",
+      "role": "breakthrough",
+      "mathematical_content": "2Σx≥n+1",
+      "prerequisites": [
+        "双重计数",
+        "奇偶"
+      ],
+      "four_dimensions": {
+        "knowledge": "双重计数；奇偶",
+        "operation": "2Σx≥n+1",
+        "discovery": "同奇偶约束为1，组织为环让每项出现两次",
+        "understanding": "每组至少3项"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.cwmi2018p1.op3",
+      "solution_id": "ineq.v14.cwmi2018p1.s1",
+      "name": "基例加权证书",
+      "role": "support",
+      "mathematical_content": "显式六项组合给14",
+      "prerequisites": [
+        "线性组合"
+      ],
+      "four_dimensions": {
+        "knowledge": "线性组合",
+        "operation": "显式六项组合给14",
+        "discovery": null,
+        "understanding": "不能假定n=2时同型下界成立"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "权重i与i−1只差1，删首项后重编号",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.4 detailed"
+}

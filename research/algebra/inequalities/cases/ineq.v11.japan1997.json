@@ -1,0 +1,93 @@
+{
+  "id": "ineq.v11.japan1997",
+  "title": "Japan Final Round 1997 P2",
+  "statement": "a,b,c>0。证明 Σ_cyc (b+c−a)²/((b+c)²+a²)≥3/5，并求等号。",
+  "equality": "a=b=c。",
+  "boundary": "齐次归一令a+b+c=3；t∈(0,3)，不能错误宣称整个实轴的切线界。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "4.1"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      164
+    ],
+    "source_label": "Japan Final Round 1997 P2"
+  },
+  "solutions": [
+    {
+      "method": "补项换向与切线",
+      "sections": [
+        "4.1"
+      ],
+      "proof": "归一化使Σa=3。记D(t)=2t²−6t+9>0。每个分子(3−2t)²=2D(t)−9，所以原题等价Σ1/D(a)≤3/5。恒等式 (2t+3)/25−1/D(t)=2(t−1)²(2t+1)/[25D(t)]≥0。求和得≤(2·3+9)/25=3/5。",
+      "mechanism": "补项换向与局部线性",
+      "prerequisites": [
+        "齐次化",
+        "分式恒等式"
+      ],
+      "teaching_comparison": "与2.6柯西求反的目标换向思想相通，但本题收束靠上切线。",
+      "source_pdf_pages": [
+        164
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.japan1997.s1",
+      "operation_ids": [
+        "ineq.v11.japan1997.op1",
+        "ineq.v11.japan1997.op2"
+      ],
+      "strategy_group": "补项换向与局部线性",
+      "method_links": [
+        {
+          "section": "4.1",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "name": "归一化与目标换向",
+      "role": "breakthrough",
+      "mathematical_content": "(3−2t)²=2D−9",
+      "prerequisites": [
+        "齐次性",
+        "恒等变形"
+      ],
+      "four_dimensions": {
+        "knowledge": "齐次性；恒等变形",
+        "operation": "(3−2t)²=2D−9",
+        "discovery": "平方分子与分母的二次项可互相消去，先把目标改为倒数和。",
+        "understanding": "等价变形时负系数−9导致方向反转。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.japan1997.op1",
+      "solution_id": "ineq.v11.japan1997.s1"
+    },
+    {
+      "name": "局部线性证书",
+      "role": "breakthrough",
+      "mathematical_content": "以t=1构造(2t+3)/25并验证差式",
+      "prerequisites": [
+        "因式分解",
+        "切线"
+      ],
+      "four_dimensions": {
+        "knowledge": "因式分解；切线",
+        "operation": "以t=1构造(2t+3)/25并验证差式",
+        "discovery": "总和固定，线性上界可直接求和；等号点提示斜率。",
+        "understanding": "导数不是证明；正域平方余项才是。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.japan1997.op2",
+      "solution_id": "ineq.v11.japan1997.s1"
+    }
+  ],
+  "discovery": "平方分子与分母的二次项可互相消去，先把目标改为倒数和。；总和固定，线性上界可直接求和；等号点提示斜率。",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.1 detailed"
+}

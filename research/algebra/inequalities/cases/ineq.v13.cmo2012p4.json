@@ -1,0 +1,135 @@
+{
+  "id": "ineq.v13.cmo2012p4",
+  "title": "CMO 2012 P4",
+  "statement": "a,b>0，f(x)=(x+a)(x+b)，非负x₁,…,xₙ和1，n≥2。求Σ_{i<j}min(f(xᵢ),f(xⱼ))最大值。",
+  "equality": "最大(n−1)(1/n+a+b+nab)/2；全等达到。由两正值组中至少较小组含正权、严格凸可知其他构型不能最优，故全等唯一。",
+  "boundary": "若两组相邻，端点可能和外邻组合并。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "7.3"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      326,
+      327
+    ],
+    "source_label": "CMO 2012 P4"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v13.cmo2012p4.s1",
+      "method": "排序消去min",
+      "sections": [
+        "7.3"
+      ],
+      "proof": "排序0≤x₁≤…≤xₙ，目标=Σ(n−i)f(xᵢ)。若两个相邻不同正值组u<v重数r,s，同时改u+t/r,v−t/s。合法t构成有界闭区间且0在内部，目标是凸二次函数，移端点不减且正值种数减少。最终k个正数均1/k，其余零；Fₖ=ab C(n,2)+(a+b)(k−1)/2+(k−1)/(2k)，随k严格增。取k=n。",
+      "mechanism": "分组端点调整",
+      "strategy_group": "分组端点调整",
+      "prerequisites": [
+        "单调性",
+        "计数",
+        "凸二次函数",
+        "约束",
+        "单调数列"
+      ],
+      "teaching_comparison": "关注局部构造的动机、合法性及全局证明义务；非学生实测。",
+      "source_pdf_pages": [
+        326,
+        327
+      ],
+      "origin": "source-informed independent re-derivation",
+      "operation_ids": [
+        "ineq.v13.cmo2012p4.op1",
+        "ineq.v13.cmo2012p4.op2",
+        "ineq.v13.cmo2012p4.op3"
+      ],
+      "method_links": [
+        {
+          "section": "7.3",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "非负有序单纯形",
+        "invariant": "总和、排序",
+        "progress": "目标不减",
+        "closure": "端点仍合法",
+        "termination": "不同正值数严格减"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v13.cmo2012p4.op1",
+      "solution_id": "ineq.v13.cmo2012p4.s1",
+      "name": "排序消去min",
+      "role": "support",
+      "mathematical_content": "F=Σ(n−i)f(xᵢ)",
+      "prerequisites": [
+        "单调性",
+        "计数"
+      ],
+      "four_dimensions": {
+        "knowledge": "单调性；计数",
+        "operation": "F=Σ(n−i)f(xᵢ)",
+        "discovery": null,
+        "understanding": "f在非负轴增"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.cmo2012p4.op2",
+      "solution_id": "ineq.v13.cmo2012p4.s1",
+      "name": "按重数同时调整",
+      "role": "breakthrough",
+      "mathematical_content": "u+t/r,v−t/s",
+      "prerequisites": [
+        "凸二次函数",
+        "约束"
+      ],
+      "four_dimensions": {
+        "knowledge": "凸二次函数；约束",
+        "operation": "u+t/r,v−t/s",
+        "discovery": "单点移动可能破坏等值组，整体移动保持和与次序",
+        "understanding": "合法区间端点合并或归零"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.cmo2012p4.op3",
+      "solution_id": "ineq.v13.cmo2012p4.s1",
+      "name": "有限终止与重数比较",
+      "role": "support",
+      "mathematical_content": "不同正值种数严格减少；比较Fₖ",
+      "prerequisites": [
+        "单调数列"
+      ],
+      "four_dimensions": {
+        "knowledge": "单调数列",
+        "operation": "不同正值种数严格减少；比较Fₖ",
+        "discovery": null,
+        "understanding": "严格凸排除旧构型最优"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": null,
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 12390,
+      "source_id": "加试:899",
+      "source": "CMO2012第4题",
+      "raw_score": 3.0,
+      "calibrated_score": 3.0,
+      "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+      "question_sha256": "e2ed95fdcf86a156701d43d4770dd0862695c559ad739585884e4f54a42c15f8",
+      "question_snapshot": "给定正实数 $a, b$，整数 $n \\ge 2$。设函数 $f(x) = (x + a)(x + b)$，非负实数 $x_1, x_2, \\cdots, x_n$ 满足 $x_1 + x_2 + \\cdots + x_n = 1$。求 $\\sum_{1 \\le i < j \\le n} \\min\\{f(x_i), f(x_j)\\}$ 的最大值。"
+    }
+  ],
+  "annotation_status": "v1.3 detailed"
+}

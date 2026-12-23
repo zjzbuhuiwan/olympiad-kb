@@ -1,0 +1,51 @@
+[
+  {
+    "id": "ineq.v15.supp.ctst2005p6",
+    "case_id": "ineq.v14.ctst2005p6",
+    "section": "8.7",
+    "type": "alternative_proof",
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        393
+      ]
+    },
+    "mechanism": "固定积的两项柯西下界及互逆配组",
+    "proof": "对x,y>0，(1+x)²≤(1+xy)(1+x/y)，由柯西得到1/(1+x)²≥y/[(1+xy)(x+y)]。交换x,y再相加，得1/(1+x)²+1/(1+y)²≥1/(1+xy)。用于(a,b),(c,d)，因(ab)(cd)=1，右端相加恒1。等号要求两对各自x=y=1，故全1。",
+    "comparison": "比v1.4固定积的二次函数法显著简洁，但得到的局部界通常不是固定积的最优界；旧证明仍有研究局部最小值及可行顶点的用途。",
+    "review": "AI re-derived from source; no independent review"
+  },
+  {
+    "id": "ineq.v15.supp.imo2008p2",
+    "case_id": "ineq.v12.imo2008p2",
+    "section": "8.1",
+    "type": "cross_method_reference",
+    "source": {
+      "document": "代数不等式校对用稿",
+      "pdf_pages": [
+        376,
+        377
+      ]
+    },
+    "mechanism": "循环分式换元与乘积展开",
+    "proof": "原档已有完整证明与有理参数族，本轮不复制题目或解法，只确认其在8.1节的来源关系。",
+    "comparison": "可与Iran TST 2018 P2的∏(x−2)=xyz对照；都是将分式中的平移关系转为低次对称约束。",
+    "review": "source section verified"
+  },
+  {
+    "id": "ineq.v15.supp.cgmo2005",
+    "case_id": "ineq.v15.cgmo2005p5",
+    "section": "8.5",
+    "type": "research_extension_not_original_problem",
+    "source": {
+      "document": "本轮独立推广（原题源PDF第385页）",
+      "pdf_pages": [
+        385
+      ]
+    },
+    "mechanism": "条件补次与最佳系数",
+    "proof": "研究弱不等式x²+C y²≤1的最佳C。令t=y/x∈(0,1)，原条件给x²=(1−t)/(1+t³)，于是(1−x²)/y²=(1+t²)/(t(1−t))。其导数分子t²+2t−1，故最小在t=√2−1处，为2+2√2。此t对应合法x>0,y=tx；故弱不等式最佳C=2+2√2，原题C=4严格。若要求严格不等式，允许C<2+2√2，其上确界不属于可行集合。",
+    "comparison": "区分原真题、模型提出的推广、锐常数及严格性。推广不是新增历史题，也未声称原创命题。",
+    "review": "AI mathematical research; not independently reviewed"
+  }
+]

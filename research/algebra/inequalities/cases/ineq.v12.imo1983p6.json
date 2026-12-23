@@ -1,0 +1,128 @@
+{
+  "id": "ineq.v12.imo1983p6",
+  "title": "IMO 1983 P6",
+  "statement": "非退化三角形边长a,b,c，证明a²b(a−b)+b²c(b−c)+c²a(c−a)≥0，并确定等号。",
+  "equality": "当且仅当a=b=c。",
+  "boundary": "原式仅循环对称，不能随意交换b,c；只需a最大。三角形条件为系数正性的来源。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "5.8"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      268,
+      269
+    ],
+    "source_label": "IMO 1983 P6"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v12.imo1983p6.s1",
+      "method": "选择循环最大元",
+      "sections": [
+        "5.8"
+      ],
+      "proof": "循环移位设a最大。直接展开得原式=a(b+c−a)(b−c)²+b(a+b−c)(a−b)(a−c)≥0。因三角形严格不等式及a≥b,c，各因子符号已知。",
+      "mechanism": "有序差分与三角形系数",
+      "strategy_group": "有序差分与三角形系数",
+      "prerequisites": [
+        "循环对称",
+        "排序",
+        "多项式恒等式",
+        "三角形条件",
+        "非负乘积"
+      ],
+      "teaching_comparison": "按本解法的具体操作判断先修成本；不代表实际学生表现。",
+      "source_pdf_pages": [
+        268,
+        269
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v12.imo1983p6.op1",
+        "ineq.v12.imo1983p6.op2",
+        "ineq.v12.imo1983p6.op3"
+      ],
+      "method_links": [
+        {
+          "section": "5.8",
+          "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v12.imo1983p6.op1",
+      "solution_id": "ineq.v12.imo1983p6.s1",
+      "name": "选择循环最大元",
+      "role": "support",
+      "mathematical_content": "通过循环移位令a最大",
+      "prerequisites": [
+        "循环对称",
+        "排序"
+      ],
+      "four_dimensions": {
+        "knowledge": "循环对称；排序",
+        "operation": "通过循环移位令a最大",
+        "discovery": null,
+        "understanding": "并不具有全对称性"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.imo1983p6.op2",
+      "solution_id": "ineq.v12.imo1983p6.s1",
+      "name": "重组为可控差分",
+      "role": "breakthrough",
+      "mathematical_content": "原式=a(b+c−a)(b−c)²+b(a+b−c)(a−b)(a−c)",
+      "prerequisites": [
+        "多项式恒等式",
+        "三角形条件"
+      ],
+      "four_dimensions": {
+        "knowledge": "多项式恒等式；三角形条件",
+        "operation": "原式=a(b+c−a)(b−c)²+b(a+b−c)(a−b)(a−c)",
+        "discovery": "希望因子含三角形余量b+c−a及a+b−c",
+        "understanding": "分解可展开核查；不把所有平方项系数自动当正"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.imo1983p6.op3",
+      "solution_id": "ineq.v12.imo1983p6.s1",
+      "name": "共同等号",
+      "role": "routine",
+      "mathematical_content": "首项迫使b=c，再由第二项迫使a=b",
+      "prerequisites": [
+        "非负乘积"
+      ],
+      "four_dimensions": {
+        "knowledge": "非负乘积",
+        "operation": "首项迫使b=c，再由第二项迫使a=b",
+        "discovery": null,
+        "understanding": "严格三角形必要"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": null,
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 19545,
+      "source_id": "aops:20260823205341793276_7043",
+      "source": "IMO | International Contests | 1983 IMO",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+      "question_sha256": "eea03e2b7974ae1baa00e43e5526ec226211944c64904633f4f3888d614c04f3",
+      "question_snapshot": "设 $ a$、$ b$ 和 $ c$ 为一个三角形的三边长。证明\n\\[ a^{2}b(a \\minus{} b) \\plus{} b^{2}c(b \\minus{} c) \\plus{} c^{2}a(c \\minus{} a)\\ge 0.\r\n\\]\n并确定等号成立的条件。"
+    }
+  ],
+  "annotation_status": "v1.2 detailed"
+}

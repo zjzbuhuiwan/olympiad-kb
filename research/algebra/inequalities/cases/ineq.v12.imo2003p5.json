@@ -1,0 +1,117 @@
+{
+  "id": "ineq.v12.imo2003p5",
+  "title": "IMO 2003 P5",
+  "statement": "n>2，x₁≤…≤xₙ为实数。证明(Σ_{i,j}|xᵢ−xⱼ|)²≤[2(n²−1)/3]Σ_{i,j}(xᵢ−xⱼ)²，且等号当且仅当等差数列。",
+  "equality": "当且仅当xᵢ为非降等差数列（含常数）。",
+  "boundary": "平移不改变差；排序不能忽略，等号比例常数非负。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "5.1"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      229,
+      230
+    ],
+    "source_label": "IMO 2003 P5",
+    "variant_note": "AoPS row 19667 states n positive instead of n>2; kept as variant candidate, not exact link. Inequality also holds trivially for n=1,2."
+  },
+  "solutions": [
+    {
+      "id": "ineq.v12.imo2003p5.s1",
+      "method": "中心化消去自由度",
+      "sections": [
+        "5.1"
+      ],
+      "proof": "平移使Σxᵢ=0。按排序收集系数，Σ_{i,j}|xᵢ−xⱼ|=2Σ(2i−n−1)xᵢ。柯西给平方≤4[n(n²−1)/3]Σxᵢ²；拉格朗日恒等式给Σ_{i,j}(xᵢ−xⱼ)²=2nΣxᵢ²。结合得结论。",
+      "mechanism": "系数收集与方差",
+      "strategy_group": "系数收集与方差",
+      "prerequisites": [
+        "平移不变性",
+        "排序",
+        "计数",
+        "柯西",
+        "拉格朗日恒等式"
+      ],
+      "teaching_comparison": "按本解法的具体操作判断先修成本；不代表实际学生表现。",
+      "source_pdf_pages": [
+        229,
+        230
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v12.imo2003p5.op1",
+        "ineq.v12.imo2003p5.op2",
+        "ineq.v12.imo2003p5.op3"
+      ],
+      "method_links": [
+        {
+          "section": "5.1",
+          "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v12.imo2003p5.op1",
+      "solution_id": "ineq.v12.imo2003p5.s1",
+      "name": "中心化消去自由度",
+      "role": "support",
+      "mathematical_content": "令Σx=0",
+      "prerequisites": [
+        "平移不变性"
+      ],
+      "four_dimensions": {
+        "knowledge": "平移不变性",
+        "operation": "令Σx=0",
+        "discovery": null,
+        "understanding": "无需假定原数列均值0"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.imo2003p5.op2",
+      "solution_id": "ineq.v12.imo2003p5.s1",
+      "name": "绝对差收集线性系数",
+      "role": "breakthrough",
+      "mathematical_content": "Σ|差|=2Σ(2i−n−1)xᵢ",
+      "prerequisites": [
+        "排序",
+        "计数"
+      ],
+      "four_dimensions": {
+        "knowledge": "排序；计数",
+        "operation": "Σ|差|=2Σ(2i−n−1)xᵢ",
+        "discovery": "有序对差可按每项出现次数重写",
+        "understanding": "双重求和系数2"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.imo2003p5.op3",
+      "solution_id": "ineq.v12.imo2003p5.s1",
+      "name": "柯西与全局方差",
+      "role": "support",
+      "mathematical_content": "Σ(2i−n−1)²=n(n²−1)/3；Σ差²=2nΣx²",
+      "prerequisites": [
+        "柯西",
+        "拉格朗日恒等式"
+      ],
+      "four_dimensions": {
+        "knowledge": "柯西；拉格朗日恒等式",
+        "operation": "Σ(2i−n−1)²=n(n²−1)/3；Σ差²=2nΣx²",
+        "discovery": null,
+        "understanding": "比例条件给等差数列"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": null,
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.2 detailed"
+}

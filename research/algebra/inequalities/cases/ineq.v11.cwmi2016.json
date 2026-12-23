@@ -1,0 +1,92 @@
+{
+  "id": "ineq.v11.cwmi2016",
+  "title": "CWMI 2016 P6",
+  "statement": "a_i≥0，S_k=Σ_{i≤k}a_i。证明 Σ_i(a_i S_i Σ_{j≥i}a_j²)≤Σ_i(a_i S_i)²。",
+  "equality": "当且仅当至多一个a_i非零。",
+  "boundary": "非负性保证S_i≤S_j、可逐项放缩；负数不适用。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "4.3"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      181
+    ],
+    "source_label": "CWMI 2016 P6"
+  },
+  "solutions": [
+    {
+      "method": "交换求和与系数统一",
+      "sections": [
+        "4.3"
+      ],
+      "proof": "左边=Σ_j a_j² Σ_{i≤j}a_i S_i。因S_i≤S_j且a_i≥0，内和≤S_jΣ_{i≤j}a_i=S_j²，逐j求和即得。等号若有两正项i<j，则S_i<S_j，j处严格；反之恒等。",
+      "mechanism": "系数统一与双重计数",
+      "prerequisites": [
+        "求和换序",
+        "前缀和"
+      ],
+      "teaching_comparison": "非常适合与以前的双重计数档案连接（旧库未取到，不造ID）。",
+      "source_pdf_pages": [
+        181
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.cwmi2016.s1",
+      "operation_ids": [
+        "ineq.v11.cwmi2016.op1",
+        "ineq.v11.cwmi2016.op2"
+      ],
+      "strategy_group": "系数统一与双重计数",
+      "method_links": [
+        {
+          "section": "4.3",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "name": "重排求和指标",
+      "role": "breakthrough",
+      "mathematical_content": "把Σ_iΣ_{j≥i}交换为Σ_j a_j²Σ_{i≤j}a_iS_i",
+      "prerequisites": [
+        "有限双重求和"
+      ],
+      "four_dimensions": {
+        "knowledge": "有限双重求和",
+        "operation": "把Σ_iΣ_{j≥i}交换为Σ_j a_j²Σ_{i≤j}a_iS_i",
+        "discovery": "右边天然含 a_j²，抽出它后比较剩余系数。",
+        "understanding": "不是盲目放缩，而是先使两边有相同的外层权重。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.cwmi2016.op1",
+      "solution_id": "ineq.v11.cwmi2016.s1"
+    },
+    {
+      "name": "用前缀单调统一系数",
+      "role": "support",
+      "mathematical_content": "Σ_{i≤j}a_i S_i≤S_j²",
+      "prerequisites": [
+        "非负数",
+        "前缀和"
+      ],
+      "four_dimensions": {
+        "knowledge": "非负数；前缀和",
+        "operation": "Σ_{i≤j}a_i S_i≤S_j²",
+        "discovery": null,
+        "understanding": "若a_i可负，前缀和不再单调。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.cwmi2016.op2",
+      "solution_id": "ineq.v11.cwmi2016.s1"
+    }
+  ],
+  "discovery": "右边天然含 a_j²，抽出它后比较剩余系数。",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.1 detailed"
+}

@@ -1,0 +1,92 @@
+{
+  "id": "ineq.v11.silk2014",
+  "title": "Silk Road MO 2014 P3",
+  "statement": "a,b,c≥0，a³+b³+c³+abc=4。证明 a³b+b³c+c³a≤3。",
+  "equality": "全等1可取等；由下述证明还得中位数y=1、重排取等；不声称完整求解所有等号点。",
+  "boundary": "AoPS 对应疑似题面末项 c³b，与此稿 c³a 不同，暂不合并。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "3.2"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      95
+    ],
+    "source_label": "Silk Road MO 2014 P3"
+  },
+  "solutions": [
+    {
+      "method": "重排后冻结中位数",
+      "sections": [
+        "3.2"
+      ],
+      "proof": "令x≥y≥z为a,b,c的排序。两组数 a²,b²,c² 与 ab,bc,ca 分别排序为 x²,y²,z² 和 xy,xz,yz。重排得原和≤x³y+xyz·y+z³y=y(4−y³)≤3，最后由 y⁴+3≥4y。",
+      "mechanism": "重排制造共享因子",
+      "prerequisites": [
+        "排序不等式",
+        "AM–GM"
+      ],
+      "teaching_comparison": "需先解释选取两组量的理由。",
+      "source_pdf_pages": [
+        95
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.silk2014.s1",
+      "operation_ids": [
+        "ineq.v11.silk2014.op1",
+        "ineq.v11.silk2014.op2"
+      ],
+      "strategy_group": "重排制造共享因子",
+      "method_links": [
+        {
+          "section": "3.2",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "name": "构造两组待配对量",
+      "role": "breakthrough",
+      "mathematical_content": "a³b=a²·ab；两组排序后得到 y(x³+xyz+z³)",
+      "prerequisites": [
+        "排序不等式",
+        "因式分解"
+      ],
+      "four_dimensions": {
+        "knowledge": "排序不等式；因式分解",
+        "operation": "a³b=a²·ab；两组排序后得到 y(x³+xyz+z³)",
+        "discovery": "分拆次数3+1为2+2，目的是使配对后共享中位数。",
+        "understanding": "重排的目标是调用题设，不是为了排序本身。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.silk2014.op1",
+      "solution_id": "ineq.v11.silk2014.s1"
+    },
+    {
+      "name": "单变量均值封闭",
+      "role": "support",
+      "mathematical_content": "y(4−y³)≤3",
+      "prerequisites": [
+        "AM–GM"
+      ],
+      "four_dimensions": {
+        "knowledge": "AM–GM",
+        "operation": "y(4−y³)≤3",
+        "discovery": null,
+        "understanding": "非负y允许直接用四项均值。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.silk2014.op2",
+      "solution_id": "ineq.v11.silk2014.s1"
+    }
+  ],
+  "discovery": "分拆次数3+1为2+2，目的是使配对后共享中位数。",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.1 detailed"
+}

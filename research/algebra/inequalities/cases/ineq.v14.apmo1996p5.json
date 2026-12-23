@@ -1,0 +1,114 @@
+{
+  "id": "ineq.v14.apmo1996p5",
+  "title": "APMO 1996 P5",
+  "statement": "非退化三角形三边a,b,c，证明√(a+b−c)+√(b+c−a)+√(c+a−b)≤√a+√b+√c，求等号。",
+  "equality": "当且仅当x=y=z，即a=b=c。",
+  "boundary": "来源用优超；本推导用局部凹性，数学机制相同，避免高阶先修。",
+  "application_level": "basic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "7.6"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      346
+    ],
+    "source_label": "APMO 1996 P5"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v14.apmo1996p5.s1",
+      "method": "三角形余量换元",
+      "sections": [
+        "7.6"
+      ],
+      "proof": "置x=(b+c−a)/2,y=(c+a−b)/2,z=(a+b−c)/2>0，右端=√(y+z)+√(z+x)+√(x+y)，左端=√(2x)+√(2y)+√(2z)。局部平方根凹性给√(x+y)≥(√(2x)+√(2y))/2，循环求和。",
+      "mechanism": "Ravi代换与局部均化",
+      "strategy_group": "Ravi代换与局部均化",
+      "prerequisites": [
+        "三角形不等式",
+        "Ravi代换",
+        "平方根凹性",
+        "AM-GM"
+      ],
+      "teaching_comparison": "数学研究记录；按实际任务选择证明与解释方式，不预设评分或学生能力。",
+      "source_pdf_pages": [
+        346
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v14.apmo1996p5.op1",
+        "ineq.v14.apmo1996p5.op2"
+      ],
+      "method_links": [
+        {
+          "section": "7.6",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "非退化三角形",
+        "invariant": "变换双向保持边长关系",
+        "progress": "两项均化使凹函数和不减",
+        "closure": "正余量",
+        "termination": "一次循环求和"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v14.apmo1996p5.op1",
+      "solution_id": "ineq.v14.apmo1996p5.s1",
+      "name": "三角形余量换元",
+      "role": "breakthrough",
+      "mathematical_content": "a=y+z等",
+      "prerequisites": [
+        "三角形不等式",
+        "Ravi代换"
+      ],
+      "four_dimensions": {
+        "knowledge": "三角形不等式；Ravi代换",
+        "operation": "a=y+z等",
+        "discovery": "根号内的a+b−c恰为余量，可把边表示为两项和",
+        "understanding": "非退化保证正"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.apmo1996p5.op2",
+      "solution_id": "ineq.v14.apmo1996p5.s1",
+      "name": "局部凹性合并",
+      "role": "support",
+      "mathematical_content": "√(x+y)≥(√2x+√2y)/2",
+      "prerequisites": [
+        "平方根凹性",
+        "AM-GM"
+      ],
+      "four_dimensions": {
+        "knowledge": "平方根凹性；AM-GM",
+        "operation": "√(x+y)≥(√2x+√2y)/2",
+        "discovery": null,
+        "understanding": "严格凹性等号"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "根号内的a+b−c恰为余量，可把边表示为两项和",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 17247,
+      "source_id": "aops:20260823205341772995_4745",
+      "source": "International Contests | 1996 APMO | APMO",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+      "question_sha256": "c20a860c5c56d4cf7b0349cc69115712f15d2618fd35028b22be807ccde881ed",
+      "question_snapshot": "设 $a$ 、 $b$ 、 $c$ 为一个三角形的三边长度。证明\n\\[ \\sqrt{a+b-c} + \\sqrt{b+c-a} + \\sqrt{c+a-b} \\leq \\sqrt{a} + \\sqrt{b} + \\sqrt{c} \\] \n并确定等号何时成立。"
+    }
+  ],
+  "annotation_status": "v1.4 detailed"
+}

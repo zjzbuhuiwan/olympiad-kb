@@ -1,0 +1,250 @@
+{
+  "id": "ineq.v1.imo2005p3",
+  "title": "IMO 2005 P3",
+  "sections": [
+    "2.3",
+    "4.5"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      64
+    ],
+    "source_label": "IMO 2005 P3",
+    "printed_pages": [
+      59
+    ]
+  },
+  "statement": "x,y,z>0，xyz≥1。证明 Σ_cyc (x⁵−x²)/(x⁵+y²+z²)≥0。",
+  "equality": "x=y=z=1。",
+  "operations": [
+    {
+      "id": "ineq.v1.imo2005p3.op1",
+      "name": "补项转换不等式方向"
+    },
+    {
+      "id": "ineq.v1.imo2005p3.op2",
+      "name": "选择配对构造整体下界"
+    },
+    {
+      "id": "ineq.v1.imo2005p3.op3",
+      "name": "循环估计"
+    },
+    {
+      "name": "构造目标分母",
+      "role": "breakthrough",
+      "mathematical_content": "E=x³Q，分式变成(x²−1/x)/Q",
+      "prerequisites": [
+        "分式变形",
+        "乘积约束"
+      ],
+      "four_dimensions": {
+        "knowledge": "分式变形；乘积约束",
+        "operation": "E=x³Q，分式变成(x²−1/x)/Q",
+        "discovery": "希望每项可合并到Q并用1/x≤yz控制。",
+        "understanding": "这是对有符号分子的定向换权，不是普通正分式放缩。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v1.imo2005p3.v11op4",
+      "solution_id": "ineq.v1.imo2005p3.s2"
+    },
+    {
+      "name": "验证差值为平方",
+      "role": "support",
+      "mathematical_content": "差=x²(x³−1)²(y²+z²)/(DE)≥0",
+      "prerequisites": [
+        "通分",
+        "因式分解"
+      ],
+      "four_dimensions": {
+        "knowledge": "通分；因式分解",
+        "operation": "差=x²(x³−1)²(y²+z²)/(DE)≥0",
+        "discovery": "E−D=(x³−1)(y²+z²)，与分子变号点一致。",
+        "understanding": "无需分正负两类，但要保证D,E均正。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v1.imo2005p3.v11op5",
+      "solution_id": "ineq.v1.imo2005p3.s2"
+    },
+    {
+      "name": "整体二次差收束",
+      "role": "routine",
+      "mathematical_content": "Σx²−Σ1/x≥Σx²−Σxy≥0",
+      "prerequisites": [
+        "乘积条件",
+        "平方和"
+      ],
+      "four_dimensions": {
+        "knowledge": "乘积条件；平方和",
+        "operation": "Σx²−Σ1/x≥Σx²−Σxy≥0",
+        "discovery": null,
+        "understanding": "局部等号要求每个x=1。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v1.imo2005p3.v11op6",
+      "solution_id": "ineq.v1.imo2005p3.s2"
+    },
+    {
+      "name": "目标补项换向",
+      "role": "breakthrough",
+      "mathematical_content": "分子=分母−Q，目标等价ΣQ/D≤3",
+      "prerequisites": [
+        "分式恒等变形"
+      ],
+      "four_dimensions": {
+        "knowledge": "分式恒等变形",
+        "operation": "分子=分母−Q，目标等价ΣQ/D≤3",
+        "discovery": "原分子有正有负，先转成正分式上界。",
+        "understanding": "改变了不等式方向。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v1.imo2005p3.annotated1",
+      "solution_id": "ineq.v1.imo2005p3.s1",
+      "legacy_operation_ids": [
+        "ineq.v1.imo2005p3.op1",
+        "ineq.v1.imo2005p3.op2",
+        "ineq.v1.imo2005p3.op3"
+      ]
+    },
+    {
+      "name": "乘积条件配对柯西",
+      "role": "breakthrough",
+      "mathematical_content": "D(yz+y²+z²)≥(x²√xyz+y²+z²)²≥Q²",
+      "prerequisites": [
+        "柯西",
+        "xyz≥1"
+      ],
+      "four_dimensions": {
+        "knowledge": "柯西；xyz≥1",
+        "operation": "D(yz+y²+z²)≥(x²√xyz+y²+z²)²≥Q²",
+        "discovery": "希望配对后出现x²，与Q的其他两项合并。",
+        "understanding": "正数条件是柯西根式配对前提。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v1.imo2005p3.annotated2",
+      "solution_id": "ineq.v1.imo2005p3.s1",
+      "legacy_operation_ids": [
+        "ineq.v1.imo2005p3.op1",
+        "ineq.v1.imo2005p3.op2",
+        "ineq.v1.imo2005p3.op3"
+      ]
+    },
+    {
+      "name": "循环对称量收束",
+      "role": "routine",
+      "mathematical_content": "Σ(yz+y²+z²)≤3Q",
+      "prerequisites": [
+        "平方差恒等式"
+      ],
+      "four_dimensions": {
+        "knowledge": "平方差恒等式",
+        "operation": "Σ(yz+y²+z²)≤3Q",
+        "discovery": null,
+        "understanding": "同时检查局部等号。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v1.imo2005p3.annotated3",
+      "solution_id": "ineq.v1.imo2005p3.s1",
+      "legacy_operation_ids": [
+        "ineq.v1.imo2005p3.op1",
+        "ineq.v1.imo2005p3.op2",
+        "ineq.v1.imo2005p3.op3"
+      ]
+    }
+  ],
+  "discovery": "分子可能为负，先改写为1−S/分母，再构造与乘积条件匹配的柯西配对。",
+  "boundary": "不能对可能为负的 x⁵−x² 直接使用正分子规则；xyz≥1 是关键。",
+  "application_level": "constructive",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "solutions": [
+    {
+      "id": "ineq.v1.imo2005p3.s1",
+      "method": "补项转换不等式方向",
+      "proof": "令 S=x²+y²+z²。目标等价于 Σ S/(x⁵+y²+z²)≤3。由柯西 (x⁵+y²+z²)(yz+y²+z²)≥(x²√(xyz)+y²+z²)²≥S²。因此每项≤(yz+y²+z²)/S。循环求和≤3，因 xy+yz+zx≤S。",
+      "origin": "source-informed re-derivation",
+      "mechanism": "整体柯西换向",
+      "strategy_group": "整体柯西换向",
+      "prerequisites": [
+        "柯西",
+        "平方和"
+      ],
+      "teaching_comparison": "与新符号配权不同：先改写为正分子再整体估计。",
+      "sections": [
+        "2.3"
+      ],
+      "source_pdf_pages": [
+        64
+      ],
+      "operation_ids": [
+        "ineq.v1.imo2005p3.annotated1",
+        "ineq.v1.imo2005p3.annotated2",
+        "ineq.v1.imo2005p3.annotated3"
+      ],
+      "method_links": [
+        {
+          "section": "2.3",
+          "relationship": "source-informed research association"
+        }
+      ]
+    },
+    {
+      "method": "符号配权",
+      "sections": [
+        "4.5"
+      ],
+      "proof": "令Q=x²+y²+z²,D=x⁵+y²+z²,E=x³Q。则 (x⁵−x²)/D−(x⁵−x²)/E=x²(x³−1)²(y²+z²)/(DE)≥0。循环相加得原和≥(Σx²−Σ1/x)/Q≥(Σx²−Σxy)/Q≥0，因xyz≥1。等号仅x=y=z=1。",
+      "mechanism": "标杆配权与对称量",
+      "prerequisites": [
+        "分式恒等式",
+        "平方和"
+      ],
+      "teaching_comparison": "无需柯西，局部证书暴露变号结构；与v1.0的整体柯西解法不同。",
+      "source_pdf_pages": [
+        190,
+        191
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v1.imo2005p3.s2",
+      "operation_ids": [
+        "ineq.v1.imo2005p3.v11op4",
+        "ineq.v1.imo2005p3.v11op5",
+        "ineq.v1.imo2005p3.v11op6"
+      ],
+      "strategy_group": "标杆配权与对称量",
+      "method_links": [
+        {
+          "section": "4.5",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 12486,
+      "source_id": "加试:985",
+      "source": "IMO2005第3题",
+      "raw_score": 3.6,
+      "calibrated_score": 3.6,
+      "statement_match": "AI checked mathematical statement; not official-source verification",
+      "question_sha256": "1bf87fc97f73ec72c3efaeb2011674f896e58225a0cdc46b42e3d5b60a0285af",
+      "question_snapshot": "设正实数 $x, y, z$ 满足 $xyz \\ge 1$. 求证：\n$$\n\\frac{x^5 - x^2}{x^5 + y^2 + z^2} + \\frac{y^5 - y^2}{y^5 + z^2 + x^2} + \\frac{z^5 - z^2}{z^5 + x^2 + y^2} \\ge 0.\n$$"
+    },
+    {
+      "bank": "aops",
+      "id": 19677,
+      "source_id": "aops:20260823205341794443_7175",
+      "source": "International Contests | IMO | 2005 IMO",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked mathematical statement; not official-source verification",
+      "question_sha256": "e4a8041001670facb25bfd7b1c1f96c40f04285294be35509a4e7c32979b2155",
+      "question_snapshot": "设 $x,y,z$ 为三个正实数，满足 $xyz\\geq 1$。证明：\n\\[ \\frac { x^5-x^2 }{x^5+y^2+z^2} + \\frac {y^5-y^2}{x^2+y^5+z^2} + \\frac {z^5-z^2}{x^2+y^2+z^5} \\geq 0 . \\]\nHojoo Lee，韩国"
+    }
+  ],
+  "teaching_evidence_status": "problem-based hypothesis; no student observations",
+  "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
+  "annotation_status": "v1.1 focal proof decomposed; original operations preserved"
+}

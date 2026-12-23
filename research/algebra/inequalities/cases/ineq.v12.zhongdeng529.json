@@ -1,0 +1,112 @@
+{
+  "id": "ineq.v12.zhongdeng529",
+  "title": "中等数学高529",
+  "statement": "实数x₁,…,xₙ，σₖ为基本对称多项式，σ₀=1。令A=Σ_{2k≤n}(−1)ᵏσ₂ₖ、B=Σ_{2k+1≤n}(−1)ᵏσ₂ₖ₊₁。证明∏(1+xⱼ²)≥2|AB|。",
+  "equality": "当且仅当|A|=|B|。",
+  "boundary": "实变量使A,B为实；σ₀=1不可遗漏。",
+  "application_level": "fluent",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "5.4"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      254
+    ],
+    "source_label": "中等数学高529"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v12.zhongdeng529.s1",
+      "method": "识别交替奇偶对称和",
+      "sections": [
+        "5.4"
+      ],
+      "proof": "展开∏(1+ixⱼ)=Σiᵏσₖ=A+iB。取模平方得到∏(1+xⱼ²)=A²+B²≥2|AB|。",
+      "mechanism": "复数乘积编码",
+      "strategy_group": "复数乘积编码",
+      "prerequisites": [
+        "基本对称多项式",
+        "i的周期",
+        "复数模",
+        "平方差"
+      ],
+      "teaching_comparison": "按本解法的具体操作判断先修成本；不代表实际学生表现。",
+      "source_pdf_pages": [
+        254
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v12.zhongdeng529.op1",
+        "ineq.v12.zhongdeng529.op2",
+        "ineq.v12.zhongdeng529.op3"
+      ],
+      "method_links": [
+        {
+          "section": "5.4",
+          "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v12.zhongdeng529.op1",
+      "solution_id": "ineq.v12.zhongdeng529.s1",
+      "name": "识别交替奇偶对称和",
+      "role": "breakthrough",
+      "mathematical_content": "∏(1+ixⱼ)=A+iB",
+      "prerequisites": [
+        "基本对称多项式",
+        "i的周期"
+      ],
+      "four_dimensions": {
+        "knowledge": "基本对称多项式；i的周期",
+        "operation": "∏(1+ixⱼ)=A+iB",
+        "discovery": "奇偶交替符号是i的幂的特征",
+        "understanding": "不必展开所有乘积"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.zhongdeng529.op2",
+      "solution_id": "ineq.v12.zhongdeng529.s1",
+      "name": "模平方分离",
+      "role": "support",
+      "mathematical_content": "∏(1+xⱼ²)=A²+B²",
+      "prerequisites": [
+        "复数模"
+      ],
+      "four_dimensions": {
+        "knowledge": "复数模",
+        "operation": "∏(1+xⱼ²)=A²+B²",
+        "discovery": null,
+        "understanding": "模的乘法性"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.zhongdeng529.op3",
+      "solution_id": "ineq.v12.zhongdeng529.s1",
+      "name": "二项平方",
+      "role": "routine",
+      "mathematical_content": "A²+B²−2|AB|=(|A|−|B|)²",
+      "prerequisites": [
+        "平方差"
+      ],
+      "four_dimensions": {
+        "knowledge": "平方差",
+        "operation": "A²+B²−2|AB|=(|A|−|B|)²",
+        "discovery": null,
+        "understanding": "完整等号条件"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "奇偶交替符号是i的幂的特征",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.2 detailed"
+}

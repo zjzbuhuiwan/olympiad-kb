@@ -1,0 +1,111 @@
+{
+  "id": "ineq.v11.iran2021",
+  "title": "Iran 3rd Round 2021 A1",
+  "statement": "a,b,c,d>0，a+b+c+d=4。证明 Σ_cyc 3ab/(3a²−4a+4)≤4。",
+  "equality": "a=b=c=d=1。",
+  "boundary": "分母=(3(t−2/3)²+8/3)>0；局部界乘的是正的相邻变量。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "4.1"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      163
+    ],
+    "source_label": "Iran 3rd Round 2021 A1"
+  },
+  "solutions": [
+    {
+      "method": "切线证书与环上乘积",
+      "sections": [
+        "4.1"
+      ],
+      "proof": "令 f(t)=3t/(3t²−4t+4)，在1处 f=1、f′=1/3。恒等式 (t+2)/3−f(t)=(t−1)²(3t+8)/[3(3t²−4t+4)]≥0。乘相邻变量并求和，原式≤[ab+bc+cd+da+2Σa]/3≤(4+8)/3=4，因为 (a+c)(b+d)≤4。",
+      "mechanism": "切线后循环重组",
+      "prerequisites": [
+        "切线或因式分解",
+        "AM–GM"
+      ],
+      "teaching_comparison": "切线可作为发现方式，不将求导列为唯一先修。",
+      "source_pdf_pages": [
+        163
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.iran2021.s1",
+      "operation_ids": [
+        "ineq.v11.iran2021.op1",
+        "ineq.v11.iran2021.op2",
+        "ineq.v11.iran2021.op3"
+      ],
+      "strategy_group": "切线后循环重组",
+      "method_links": [
+        {
+          "section": "4.1",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "name": "按取等点构造候选线",
+      "role": "breakthrough",
+      "mathematical_content": "f(t)≤(t+2)/3",
+      "prerequisites": [
+        "切线",
+        "分式因式分解"
+      ],
+      "four_dimensions": {
+        "knowledge": "切线；分式因式分解",
+        "operation": "f(t)≤(t+2)/3",
+        "discovery": "希望乘相邻变量后只保留二次交叉项及一次总和；全等点决定线。",
+        "understanding": "切线仅候选；平方余项证明全域。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.iran2021.op1",
+      "solution_id": "ineq.v11.iran2021.s1"
+    },
+    {
+      "name": "正权相乘后重组",
+      "role": "support",
+      "mathematical_content": "Σb(a+2)=ab+bc+cd+da+2Σa",
+      "prerequisites": [
+        "循环和",
+        "因式分解"
+      ],
+      "four_dimensions": {
+        "knowledge": "循环和；因式分解",
+        "operation": "Σb(a+2)=ab+bc+cd+da+2Σa",
+        "discovery": "环上相邻积是两组和之积。",
+        "understanding": "权重不固定为1，不能简单说一次偏差求和消失。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.iran2021.op2",
+      "solution_id": "ineq.v11.iran2021.s1"
+    },
+    {
+      "name": "组和均值",
+      "role": "routine",
+      "mathematical_content": "(a+c)(b+d)≤4",
+      "prerequisites": [
+        "AM–GM"
+      ],
+      "four_dimensions": {
+        "knowledge": "AM–GM",
+        "operation": "(a+c)(b+d)≤4",
+        "discovery": null,
+        "understanding": "局部等号已强制所有变量1。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.iran2021.op3",
+      "solution_id": "ineq.v11.iran2021.s1"
+    }
+  ],
+  "discovery": "希望乘相邻变量后只保留二次交叉项及一次总和；全等点决定线。",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.1 detailed"
+}

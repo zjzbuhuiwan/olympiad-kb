@@ -1,0 +1,123 @@
+{
+  "id": "ineq.v14.usamo1993p1",
+  "title": "USAMO 1993 P1",
+  "statement": "n≥2，正数a,b满足aⁿ=a+1，b^{2n}=b+3a。比较a,b。",
+  "equality": "严格a>b。",
+  "boundary": "不是迭代调整；来源归为极值点偏移。",
+  "application_level": "fluent",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "7.2"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      321,
+      322
+    ],
+    "source_label": "USAMO 1993 P1"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v14.usamo1993p1.s1",
+      "method": "先限制根的位置",
+      "sections": [
+        "7.2"
+      ],
+      "proof": "由aⁿ=a+1得a>1；b^{2n}=b+3a>3得b>1。F(t)=t^{2n}−t在[1,∞)严格增，且F(a)−F(b)=(a+1)²−4a=(a−1)²>0，故a>b。",
+      "mechanism": "共同单调函数比较",
+      "strategy_group": "共同单调函数比较",
+      "prerequisites": [
+        "幂函数",
+        "不等式",
+        "代入",
+        "单调性",
+        "严格单调"
+      ],
+      "teaching_comparison": "数学研究记录；按实际任务选择证明与解释方式，不预设评分或学生能力。",
+      "source_pdf_pages": [
+        321,
+        322
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v14.usamo1993p1.op1",
+        "ineq.v14.usamo1993p1.op2",
+        "ineq.v14.usamo1993p1.op3"
+      ],
+      "method_links": [
+        {
+          "section": "7.2",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "a,b>0，n≥2",
+        "invariant": "方程约束",
+        "progress": "共同函数值差>0",
+        "closure": "两根在同一严格单调区间",
+        "termination": "一次比较"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v14.usamo1993p1.op1",
+      "solution_id": "ineq.v14.usamo1993p1.s1",
+      "name": "先限制根的位置",
+      "role": "support",
+      "mathematical_content": "a,b>1",
+      "prerequisites": [
+        "幂函数",
+        "不等式"
+      ],
+      "four_dimensions": {
+        "knowledge": "幂函数；不等式",
+        "operation": "a,b>1",
+        "discovery": null,
+        "understanding": "全实域不一定单调"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.usamo1993p1.op2",
+      "solution_id": "ineq.v14.usamo1993p1.s1",
+      "name": "设计共同函数",
+      "role": "breakthrough",
+      "mathematical_content": "F(t)=t^{2n}−t",
+      "prerequisites": [
+        "代入",
+        "单调性"
+      ],
+      "four_dimensions": {
+        "knowledge": "代入；单调性",
+        "operation": "F(t)=t^{2n}−t",
+        "discovery": "将第一方程平方以匹配第二方程的次数",
+        "understanding": "差是平方"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.usamo1993p1.op3",
+      "solution_id": "ineq.v14.usamo1993p1.s1",
+      "name": "通过逆序比较根",
+      "role": "routine",
+      "mathematical_content": "F(a)>F(b)⇒a>b",
+      "prerequisites": [
+        "严格单调"
+      ],
+      "four_dimensions": {
+        "knowledge": "严格单调",
+        "operation": "F(a)>F(b)⇒a>b",
+        "discovery": null,
+        "understanding": "无需计算根"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": null,
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.4 detailed"
+}

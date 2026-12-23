@@ -1,0 +1,52 @@
+{
+  "id": "ineq.v1.cps2012",
+  "title": "Czech-Polish-Slovak Match 2012 P6",
+  "sections": [
+    "1.8"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      50
+    ],
+    "source_label": "Czech-Polish-Slovak Match 2012 P6",
+    "printed_pages": [
+      45
+    ]
+  },
+  "statement": "a,b,c,d>0，abcd=4，a²+b²+c²+d²=10。求 T=ab+bc+cd+da 的最大值。",
+  "equality": "最大值 √82；等号要求 a²+c²=b²+d²=5 且 (a−c)(b−d)=0。",
+  "operations": [
+    {
+      "id": "ineq.v1.cps2012.op1",
+      "name": "目标平方"
+    },
+    {
+      "id": "ineq.v1.cps2012.op2",
+      "name": "交叉项重组回收"
+    },
+    {
+      "id": "ineq.v1.cps2012.op3",
+      "name": "构造等号见证"
+    }
+  ],
+  "discovery": "平方后不必逐项估计，寻找能重新形成 T² 的交叉项。",
+  "boundary": "移项须使目标系数为正；证明最大值需要可行取等点。",
+  "application_level": "constructive",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "solutions": [
+    {
+      "id": "ineq.v1.cps2012.s1",
+      "method": "目标平方",
+      "proof": "T=(a+c)(b+d)。展开 T²=(a²+c²)(b²+d²)+2(ab+cd)(ad+bc)+16。两次 AM–GM 得 T²≤25+T²/2+16，故 T≤√82。取 a=c=√(5/2)，b,d 为方程 t²−√(41/5)t+8/5=0 的两正根。此时平方和为10，积为4，两个估计同时取等。",
+      "origin": "source-informed re-derivation",
+      "section_status": "case-level only; proof-level mapping pending",
+      "strategy_group": null
+    }
+  ],
+  "database_links": [],
+  "teaching_evidence_status": "problem-based hypothesis; no student observations",
+  "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
+  "annotation_status": "v1.0 original; detailed annotation pending"
+}

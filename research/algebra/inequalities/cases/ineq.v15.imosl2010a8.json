@@ -1,0 +1,136 @@
+{
+  "id": "ineq.v15.imosl2010a8",
+  "title": "IMOSL 2010 A8",
+  "statement": "正数a<b<c<d<e<f。S=a+c+e,T=b+d+f。证明2ST>√[3(S+T)(S(bd+bf+df)+T(ac+ae+ce))]。",
+  "equality": "严格，无等号。",
+  "boundary": "无交错次序时不能直接声称构造多项式有三个实根。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "8.10"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      408,
+      409
+    ],
+    "source_label": "IMOSL 2010 A8"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v15.imosl2010a8.s1",
+      "method": "倒推目标的根系数结构",
+      "sections": [
+        "8.10"
+      ],
+      "proof": "令P(t)=T(t−a)(t−c)(t−e)+S(t−b)(t−d)(t−f)。在a,b处P异号，在c,d处异号，在e,f处异号，故三段各有一正根α,β,γ且互异。韦达给α+β+γ=2ST/(S+T)，αβ+βγ+γα=[T(ac+ae+ce)+S(bd+bf+df)]/(S+T)。由(α+β+γ)²>3(αβ+βγ+γα)，乘正数并开平方得结论。",
+      "mechanism": "构造交错根多项式",
+      "strategy_group": "构造交错根多项式",
+      "prerequisites": [
+        "韦达",
+        "柯西",
+        "介值定理",
+        "符号",
+        "平方差"
+      ],
+      "teaching_comparison": "先核验数学事实，再依专业任务选择说明方式；不预设评分或学习表现。",
+      "source_pdf_pages": [
+        408,
+        409
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v15.imosl2010a8.op1",
+        "ineq.v15.imosl2010a8.op2",
+        "ineq.v15.imosl2010a8.op3"
+      ],
+      "method_links": [
+        {
+          "section": "8.10",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "严格交错正六元组",
+        "invariant": "构造系数对应",
+        "progress": "根差平方给严格界",
+        "closure": "三段根存在且正",
+        "termination": "一次构造"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v15.imosl2010a8.op1",
+      "solution_id": "ineq.v15.imosl2010a8.s1",
+      "name": "倒推目标的根系数结构",
+      "role": "breakthrough",
+      "mathematical_content": "P=T P₁+S P₂",
+      "prerequisites": [
+        "韦达",
+        "柯西"
+      ],
+      "four_dimensions": {
+        "knowledge": "韦达；柯西",
+        "operation": "P=T P₁+S P₂",
+        "discovery": "2ST与S+T提示加权两个三次多项式，让根和与根对积正好对应",
+        "understanding": "不是凭空猜某三根存在"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v15.imosl2010a8.op2",
+      "solution_id": "ineq.v15.imosl2010a8.s1",
+      "name": "交错性保证三正根",
+      "role": "breakthrough",
+      "mathematical_content": "三个互不相交区间各有根",
+      "prerequisites": [
+        "介值定理",
+        "符号"
+      ],
+      "four_dimensions": {
+        "knowledge": "介值定理；符号",
+        "operation": "三个互不相交区间各有根",
+        "discovery": "两个多项式根交错，端点处另一项符号交替",
+        "understanding": "实根存在性是实质证明任务"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v15.imosl2010a8.op3",
+      "solution_id": "ineq.v15.imosl2010a8.s1",
+      "name": "根上的基础不等式",
+      "role": "support",
+      "mathematical_content": "p²>3q",
+      "prerequisites": [
+        "平方差",
+        "韦达"
+      ],
+      "four_dimensions": {
+        "knowledge": "平方差；韦达",
+        "operation": "p²>3q",
+        "discovery": null,
+        "understanding": "互异产生严格"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "2ST与S+T提示加权两个三次多项式，让根和与根对积正好对应",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 9469,
+      "source_id": "加试:1308",
+      "source": "IMOSL代数2010第8题",
+      "raw_score": 4.6,
+      "calibrated_score": 4.6,
+      "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+      "question_sha256": "18c23e8997b0f6967c4f57000dd2bc45ba3590116ef056697f80af7da8c94e7c",
+      "question_snapshot": "设正实数 $a,b,c,d,e,f$ 满足 $a < b < c < d < e < f$. 记 $a + c + e = S$, $b + d + f = T$，求证：\n$$\n2ST > \\sqrt{3(S + T)[S(bd + bf + df) + T(ac + ae + ce)]}.\n$$"
+    }
+  ],
+  "annotation_status": "v1.5 detailed"
+}

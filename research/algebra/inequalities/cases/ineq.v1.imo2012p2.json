@@ -1,0 +1,174 @@
+{
+  "id": "ineq.v1.imo2012p2",
+  "title": "IMO 2012 P2",
+  "sections": [
+    "1.1"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      8,
+      9
+    ],
+    "source_label": "IMO 2012 P2",
+    "printed_pages": [
+      3,
+      4
+    ]
+  },
+  "statement": "n≥3，a₂,…,a_n>0 且 ∏a_k=1。证明 ∏(1+a_k)^k>n^n。",
+  "equality": "严格不等式，无取等。n=2 时则可取等。",
+  "operations": [
+    {
+      "id": "ineq.v1.imo2012p2.op1",
+      "name": "AM–GM 拆项配权"
+    },
+    {
+      "id": "ineq.v1.imo2012p2.op2",
+      "name": "望远镜乘积"
+    },
+    {
+      "id": "ineq.v1.imo2012p2.op3",
+      "name": "排除共同等号"
+    },
+    {
+      "name": "拆分常数",
+      "role": "breakthrough",
+      "mathematical_content": "将1拆成k−1个1/(k−1)，使k项积=a_k/(k−1)^(k−1)",
+      "prerequisites": [
+        "AM–GM",
+        "乘积指数"
+      ],
+      "four_dimensions": {
+        "knowledge": "AM–GM；乘积指数",
+        "operation": "将1拆成k−1个1/(k−1)，使k项积=a_k/(k−1)^(k−1)",
+        "discovery": "题设固定∏a_k，故局部目标要保留a_k的一次幂。",
+        "understanding": "项数不是随意选择，来自指数k。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v1.imo2012p2.annotated1",
+      "solution_id": "ineq.v1.imo2012p2.s1",
+      "legacy_operation_ids": [
+        "ineq.v1.imo2012p2.op1",
+        "ineq.v1.imo2012p2.op2",
+        "ineq.v1.imo2012p2.op3"
+      ]
+    },
+    {
+      "name": "望远镜连乘",
+      "role": "support",
+      "mathematical_content": "∏k^k/(k−1)^(k−1)=n^n",
+      "prerequisites": [
+        "连乘相消"
+      ],
+      "four_dimensions": {
+        "knowledge": "连乘相消",
+        "operation": "∏k^k/(k−1)^(k−1)=n^n",
+        "discovery": null,
+        "understanding": "系数相消是局部设计成功的关键。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v1.imo2012p2.annotated2",
+      "solution_id": "ineq.v1.imo2012p2.s1",
+      "legacy_operation_ids": [
+        "ineq.v1.imo2012p2.op1",
+        "ineq.v1.imo2012p2.op2",
+        "ineq.v1.imo2012p2.op3"
+      ]
+    },
+    {
+      "name": "共同等号排除",
+      "role": "support",
+      "mathematical_content": "若全取等则∏a_k=1/(n−1)!<1",
+      "prerequisites": [
+        "AM–GM等号",
+        "阶乘"
+      ],
+      "four_dimensions": {
+        "knowledge": "AM–GM等号；阶乘",
+        "operation": "若全取等则∏a_k=1/(n−1)!<1",
+        "discovery": null,
+        "understanding": "严格性不能由某一局部式直接断言。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v1.imo2012p2.annotated3",
+      "solution_id": "ineq.v1.imo2012p2.s1",
+      "legacy_operation_ids": [
+        "ineq.v1.imo2012p2.op1",
+        "ineq.v1.imo2012p2.op2",
+        "ineq.v1.imo2012p2.op3"
+      ]
+    }
+  ],
+  "discovery": "幂指数决定项数；把局部常数设计成可连乘相消的形式。",
+  "boundary": "局部估计取等不代表全局可取等。",
+  "application_level": "strategic",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "solutions": [
+    {
+      "id": "ineq.v1.imo2012p2.s1",
+      "method": "AM–GM 拆项配权",
+      "proof": "将 1 拆成 k−1 个 1/(k−1)。AM–GM 得 (1+a_k)^k≥k^k a_k/(k−1)^(k−1)。从 k=2 到 n 连乘，系数望远镜相消，得 n^n。若取等则每个 a_k=1/(k−1)，乘积为1/(n−1)!<1，矛盾。",
+      "origin": "source-informed re-derivation",
+      "mechanism": "局部指数连乘",
+      "strategy_group": "局部指数连乘",
+      "prerequisites": [
+        "AM–GM",
+        "阶乘"
+      ],
+      "teaching_comparison": "保留旧版微积分方案的合并待办；原v0.6不可读，不重造。",
+      "sections": [
+        "1.1"
+      ],
+      "source_pdf_pages": [
+        8,
+        9
+      ],
+      "operation_ids": [
+        "ineq.v1.imo2012p2.annotated1",
+        "ineq.v1.imo2012p2.annotated2",
+        "ineq.v1.imo2012p2.annotated3"
+      ],
+      "method_links": [
+        {
+          "section": "1.1",
+          "relationship": "source-informed research association"
+        }
+      ]
+    },
+    {
+      "id": "ineq.v1.imo2012p2.s2",
+      "method": "凸函数切线（同一局部界的等价推导）",
+      "proof": "对 u=(k−1)a_k>0，用凸函数 t↦t^k 在 t=1 的切线：[(u+k−1)/k]^k≥u。恢复原式即得相同局部界；连乘及严格性检查同主解。此为等价局部机制的另一推导，不视作独立策略。",
+      "origin": "alternative derivation",
+      "section_status": "case-level only; proof-level mapping pending",
+      "strategy_group": "局部指数连乘",
+      "mechanism": "同一局部指数界的凸切线推导",
+      "prerequisites": [
+        "凸函数切线",
+        "幂函数"
+      ],
+      "teaching_comparison": "局部界完全相同；微积分/凸性提供另一推导，不是独立整体策略。",
+      "sections": [
+        "1.1"
+      ]
+    }
+  ],
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 9211,
+      "source_id": "加试:1025",
+      "source": "IMO2012第2题",
+      "raw_score": 1.9,
+      "calibrated_score": 1.9,
+      "statement_match": "AI checked mathematical statement; not official-source verification",
+      "question_sha256": "d4e77e4ee356ef51669aa0f9ad9dd1481f5596b8b6d1dca6c6746d11bb61ada0",
+      "question_snapshot": "设整数 $n \\ge 3$，正实数 $a_2, a_3, \\cdots, a_n$ 满足 $a_2 a_3 \\cdots a_n = 1$。求证：\n\\[\n(1 + a_2)^2 (1 + a_3)^3 \\cdots (1 + a_n)^n > n^n.\n\\]"
+    }
+  ],
+  "teaching_evidence_status": "problem-based hypothesis; no student observations",
+  "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
+  "annotation_status": "v1.1 focal proof decomposed; original operations preserved"
+}

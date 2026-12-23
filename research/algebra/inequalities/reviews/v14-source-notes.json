@@ -1,0 +1,32 @@
+[
+  {
+    "case_id": "ineq.v14.ctst2005p6",
+    "status": "pdf_layout_verified_no_source_error",
+    "pdf_page": 371,
+    "note": "已查看PDF第371页原始版面，顶点值是整个分式(1−2t)/(1−t)²，等于1−t²/(1−t)²，并非原作者错误。文本提取丢失分数线范围，初步误读已撤回。"
+  },
+  {
+    "case_id": "ineq.v14.ctst2010p11",
+    "status": "research_extension",
+    "pdf_pages": [
+      369,
+      370
+    ],
+    "note": "从原解抽出每个固定n的充要阈值λ_n=(n/(n−1))^{n−1}，e仅是全部规模的上确界。"
+  },
+  {
+    "case_id": "ineq.v14.cmo2017p6",
+    "status": "alternative_derivation",
+    "note": "新增凸组合证书是本轮独立重推，不声称为原文解法。"
+  },
+  {
+    "case_id": "ineq.v14.ctst2017p2",
+    "status": "endpoint_clarification",
+    "note": "加强命题移动到x=2时单独处理；最小断点分母r保证其余前r−1项非整数。"
+  },
+  {
+    "case_id": "ineq.v14.cwmi2017p8",
+    "status": "equality_extension",
+    "note": "本轮补充尖锐性见证及n≥3的全等号条件，n=2另列。"
+  }
+]

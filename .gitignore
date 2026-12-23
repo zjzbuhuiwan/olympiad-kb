@@ -1,0 +1,16 @@
+# derived artefacts (rebuild with tools/build_database.py / build_ratings.py)
+build/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# editors / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+*.tmp

@@ -1,0 +1,135 @@
+{
+  "id": "ineq.v13.imo1999p2",
+  "title": "IMO 1999 P2",
+  "statement": "n≥2，非负xᵢ。求最小C使Σ_{i<j}xᵢxⱼ(xᵢ²+xⱼ²)≤C(Σxᵢ)⁴，并求等号。",
+  "equality": "C=1/8；全零或恰两个相等正项。",
+  "boundary": "全零或单正项单独考虑。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "7.5"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      338,
+      339
+    ],
+    "source_label": "IMO 1999 P2"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v13.imo1999p2.s1",
+      "method": "选择最小两正项",
+      "sections": [
+        "7.5"
+      ],
+      "proof": "若至少三个正项，取最小两项a≤b，其余和T≥b。合并成(0,a+b)后目标增量=ab[3(a+b)T−a²−b²]>0。有限次至多两正项。两项x,y时固定S=x+y，令p=xy∈[0,S²/4]，目标=p(S²−2p)，在该区间非降，最大S⁴/8在p=S²/4。全零或恰两相等正项取等。",
+      "mechanism": "合并最小正元",
+      "strategy_group": "合并最小正元",
+      "prerequisites": [
+        "对称和",
+        "排序",
+        "立方展开",
+        "二次函数",
+        "AM-GM"
+      ],
+      "teaching_comparison": "关注局部构造的动机、合法性及全局证明义务；非学生实测。",
+      "source_pdf_pages": [
+        338,
+        339
+      ],
+      "origin": "source-informed independent re-derivation",
+      "operation_ids": [
+        "ineq.v13.imo1999p2.op1",
+        "ineq.v13.imo1999p2.op2",
+        "ineq.v13.imo1999p2.op3"
+      ],
+      "method_links": [
+        {
+          "section": "7.5",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "非负数组",
+        "invariant": "总和S",
+        "progress": "目标严格增",
+        "closure": "合并仍非负",
+        "termination": "正项数减1至2"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v13.imo1999p2.op1",
+      "solution_id": "ineq.v13.imo1999p2.s1",
+      "name": "选择最小两正项",
+      "role": "breakthrough",
+      "mathematical_content": "T≥b",
+      "prerequisites": [
+        "对称和",
+        "排序"
+      ],
+      "four_dimensions": {
+        "knowledge": "对称和；排序",
+        "operation": "T≥b",
+        "discovery": "合并增加三次交叉项但丢失两项自身乘积，需要T足够大",
+        "understanding": "非任意两项可合并"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.imo1999p2.op2",
+      "solution_id": "ineq.v13.imo1999p2.s1",
+      "name": "计算目标增量",
+      "role": "breakthrough",
+      "mathematical_content": "ab[3(a+b)T−a²−b²]>0",
+      "prerequisites": [
+        "立方展开"
+      ],
+      "four_dimensions": {
+        "knowledge": "立方展开",
+        "operation": "ab[3(a+b)T−a²−b²]>0",
+        "discovery": null,
+        "understanding": "保持S"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.imo1999p2.op3",
+      "solution_id": "ineq.v13.imo1999p2.s1",
+      "name": "有限降维至二元",
+      "role": "support",
+      "mathematical_content": "p(S²−2p)≤S⁴/8",
+      "prerequisites": [
+        "二次函数",
+        "AM-GM"
+      ],
+      "four_dimensions": {
+        "knowledge": "二次函数；AM-GM",
+        "operation": "p(S²−2p)≤S⁴/8",
+        "discovery": null,
+        "understanding": "严格调整确定等号"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "合并增加三次交叉项但丢失两项自身乘积，需要T足够大",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 19642,
+      "source_id": "aops:20260823205341794137_7140",
+      "source": "1999 IMO | International Contests | IMO",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+      "question_sha256": "f03870398817b057fd97da07ccab499cbb354d3256a836a589dba3926968d89d",
+      "question_snapshot": "设 $n \\geq 2$ 为固定整数。求最小的常数 $C$，使得不等式\n\n\\[\\sum_{i<j} x_{i}x_{j} \\left(x^{2}_{i}+x^{2}_{j} \\right) \\leq C\r\n\\left(\\sum_{i}x_{i} \\right)^4\\]\n\n对任意 $x_{1}, \\ldots ,x_{n} \\geq 0$ 成立（左边的和由 $\\binom{n}{2}$ 项组成）。对于这个常数 $C$，请刻画等号成立的情形。"
+    }
+  ],
+  "annotation_status": "v1.3 detailed"
+}

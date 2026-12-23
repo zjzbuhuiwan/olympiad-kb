@@ -1,0 +1,112 @@
+{
+  "id": "ineq.v14.nordic1988p2",
+  "title": "Nordic 1988 P2",
+  "statement": "非零实数a≥b≥c。证明(a³−c³)/3≥abc[(a−b)/c+(b−c)/a]，求等号。",
+  "equality": "当且仅当a=b=c。",
+  "boundary": "顶点可能为0不属于原域，但作为全实域上界合法。",
+  "application_level": "basic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "7.1"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      317,
+      318
+    ],
+    "source_label": "Nordic 1988 P2"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v14.nordic1988p2.s1",
+      "method": "消去分母识别缺元",
+      "sections": [
+        "7.1"
+      ],
+      "proof": "右侧=(a−c)b(a+c−b)。若a=c恒等；若a>c，固定a,c，对b配方：b(a+c−b)=(a+c)²/4−(b−(a+c)/2)²。于是两端差=(a−c)[(b−(a+c)/2)²+(a−c)²/12]≥0。",
+      "mechanism": "固定两端点与二次配方",
+      "strategy_group": "固定两端点与二次配方",
+      "prerequisites": [
+        "代数展开",
+        "完全平方"
+      ],
+      "teaching_comparison": "数学研究记录；按实际任务选择证明与解释方式，不预设评分或学生能力。",
+      "source_pdf_pages": [
+        317,
+        318
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v14.nordic1988p2.op1",
+        "ineq.v14.nordic1988p2.op2"
+      ],
+      "method_links": [
+        {
+          "section": "7.1",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "非零a≥b≥c",
+        "invariant": "固定a,c",
+        "progress": "显式非负余项",
+        "closure": "无需实际改变b",
+        "termination": "一次配方"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v14.nordic1988p2.op1",
+      "solution_id": "ineq.v14.nordic1988p2.s1",
+      "name": "消去分母识别缺元",
+      "role": "breakthrough",
+      "mathematical_content": "(a−c)b(a+c−b)",
+      "prerequisites": [
+        "代数展开"
+      ],
+      "four_dimensions": {
+        "knowledge": "代数展开",
+        "operation": "(a−c)b(a+c−b)",
+        "discovery": "左端不含b，先把右端写成关于b的二次函数",
+        "understanding": "a,c非零，允许负数"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.nordic1988p2.op2",
+      "solution_id": "ineq.v14.nordic1988p2.s1",
+      "name": "配方并验证余项",
+      "role": "support",
+      "mathematical_content": "差=(a−c)[(b−(a+c)/2)²+(a−c)²/12]",
+      "prerequisites": [
+        "完全平方"
+      ],
+      "four_dimensions": {
+        "knowledge": "完全平方",
+        "operation": "差=(a−c)[(b−(a+c)/2)²+(a−c)²/12]",
+        "discovery": null,
+        "understanding": "a−c≥0决定符号"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "左端不含b，先把右端写成关于b的二次函数",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 22398,
+      "source_id": "aops:20260823205341818375_9896",
+      "source": "International Contests | Nordic | 1988 Nordic",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+      "question_sha256": "494196556de15370e5ab90428a0d1a2ae176d46feb55a808c78a4fcacd47382a",
+      "question_snapshot": "设 $a, b,$ 和 $c$ 为非零实数，且 $a \\ge  b  \\ge  c$。证明不等式 $\\frac{a^3 - c^3}{3} \\ge  abc (\\frac{a- b}{c}+ \\frac{b- c}{a})$。等号何时成立？"
+    }
+  ],
+  "annotation_status": "v1.4 detailed"
+}

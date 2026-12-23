@@ -1,0 +1,217 @@
+{
+  "id": "ineq.v1.imosl1998a3",
+  "title": "IMOSL 1998 A3",
+  "sections": [
+    "1.1"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      8
+    ],
+    "source_label": "IMOSL 1998 A3",
+    "printed_pages": [
+      3
+    ]
+  },
+  "statement": "x,y,z>0，xyz=1。证明 Σ_cyc x³/[(1+y)(1+z)]≥3/4。",
+  "equality": "x=y=z=1。",
+  "operations": [
+    {
+      "id": "ineq.v1.imosl1998a3.op1",
+      "name": "分母因子反向补项"
+    },
+    {
+      "id": "ineq.v1.imosl1998a3.op2",
+      "name": "循环消项"
+    },
+    {
+      "id": "ineq.v1.imosl1998a3.op3",
+      "name": "乘积约束转和"
+    },
+    {
+      "name": "三列整体合并",
+      "role": "breakthrough",
+      "mathematical_content": "用Hölder把三个局部分式合并为 s³/(s+3)²",
+      "prerequisites": [
+        "Hölder",
+        "分式结构"
+      ],
+      "four_dimensions": {
+        "knowledge": "Hölder；分式结构",
+        "operation": "用Hölder把三个局部分式合并为 s³/(s+3)²",
+        "discovery": "分子三次幂和两组正分母恰可构造三因子Hölder。",
+        "understanding": "此路径不需要人为选择1/8，但工具门槛更高。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v1.imosl1998a3.v11op4",
+      "solution_id": "ineq.v1.imosl1998a3.s2"
+    },
+    {
+      "name": "乘积条件控制s",
+      "role": "support",
+      "mathematical_content": "s≥3且s+3≤2s",
+      "prerequisites": [
+        "AM–GM"
+      ],
+      "four_dimensions": {
+        "knowledge": "AM–GM",
+        "operation": "s≥3且s+3≤2s",
+        "discovery": null,
+        "understanding": "等号需要s=3。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v1.imosl1998a3.v11op5",
+      "solution_id": "ineq.v1.imosl1998a3.s2"
+    },
+    {
+      "name": "从分母反补因子",
+      "role": "breakthrough",
+      "mathematical_content": "补(1+y)/8,(1+z)/8使乘积为x³/64",
+      "prerequisites": [
+        "AM–GM",
+        "分式结构"
+      ],
+      "four_dimensions": {
+        "knowledge": "AM–GM；分式结构",
+        "operation": "补(1+y)/8,(1+z)/8使乘积为x³/64",
+        "discovery": "分子三次方、分母两因子，提示构造三项积；全等点给权1/8。",
+        "understanding": "权重也可从求和后界的最优化倒推。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v1.imosl1998a3.annotated1",
+      "solution_id": "ineq.v1.imosl1998a3.s1",
+      "legacy_operation_ids": [
+        "ineq.v1.imosl1998a3.op1",
+        "ineq.v1.imosl1998a3.op2",
+        "ineq.v1.imosl1998a3.op3"
+      ]
+    },
+    {
+      "name": "循环消项",
+      "role": "support",
+      "mathematical_content": "Σ原式≥s/2−3/4",
+      "prerequisites": [
+        "循环求和"
+      ],
+      "four_dimensions": {
+        "knowledge": "循环求和",
+        "operation": "Σ原式≥s/2−3/4",
+        "discovery": null,
+        "understanding": "每个变量在补项中出现两次。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v1.imosl1998a3.annotated2",
+      "solution_id": "ineq.v1.imosl1998a3.s1",
+      "legacy_operation_ids": [
+        "ineq.v1.imosl1998a3.op1",
+        "ineq.v1.imosl1998a3.op2",
+        "ineq.v1.imosl1998a3.op3"
+      ]
+    },
+    {
+      "name": "乘积转和",
+      "role": "routine",
+      "mathematical_content": "s≥3",
+      "prerequisites": [
+        "AM–GM"
+      ],
+      "four_dimensions": {
+        "knowledge": "AM–GM",
+        "operation": "s≥3",
+        "discovery": null,
+        "understanding": "全等点满足所有局部等号。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v1.imosl1998a3.annotated3",
+      "solution_id": "ineq.v1.imosl1998a3.s1",
+      "legacy_operation_ids": [
+        "ineq.v1.imosl1998a3.op1",
+        "ineq.v1.imosl1998a3.op2",
+        "ineq.v1.imosl1998a3.op3"
+      ]
+    }
+  ],
+  "discovery": "分子是三次幂，尝试将两个分母因子作为另两项；1/8 由对称点取等倒推。",
+  "boundary": "配权必须兼顾求和后的系数，不能任意选。",
+  "application_level": "strategic",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "solutions": [
+    {
+      "id": "ineq.v1.imosl1998a3.s1",
+      "method": "分母因子反向补项",
+      "proof": "对 x³/[(1+y)(1+z)]、(1+y)/8、(1+z)/8 作三项 AM–GM，乘积为 x³/64，故三项和≥3x/4。循环相加并移项得原和≥(x+y+z)/2−3/4≥3/4。",
+      "origin": "source-informed re-derivation",
+      "mechanism": "局部补项配权",
+      "strategy_group": "局部补项配权",
+      "prerequisites": [
+        "AM–GM",
+        "循环和"
+      ],
+      "teaching_comparison": "无需Hölder，适合以局部构造为重点。",
+      "sections": [
+        "1.1"
+      ],
+      "source_pdf_pages": [
+        8
+      ],
+      "operation_ids": [
+        "ineq.v1.imosl1998a3.annotated1",
+        "ineq.v1.imosl1998a3.annotated2",
+        "ineq.v1.imosl1998a3.annotated3"
+      ],
+      "method_links": [
+        {
+          "section": "1.1",
+          "relationship": "source-informed research association"
+        }
+      ]
+    },
+    {
+      "method": "Hölder整体合并",
+      "sections": [
+        "1.1"
+      ],
+      "proof": "令s=x+y+z≥3。Hölder给 Σx³/[(1+y)(1+z)]≥s³/(s+3)²≥s/4≥3/4。等号在x=y=z=1。",
+      "mechanism": "Hölder整体合并",
+      "prerequisites": [
+        "Hölder",
+        "AM–GM"
+      ],
+      "teaching_comparison": "与补项法独立的整体估计机制；先修知识较高。",
+      "source_pdf_pages": [
+        8
+      ],
+      "origin": "v1.1 自主推导；第8页只为题面出处",
+      "id": "ineq.v1.imosl1998a3.s2",
+      "operation_ids": [
+        "ineq.v1.imosl1998a3.v11op4",
+        "ineq.v1.imosl1998a3.v11op5"
+      ],
+      "strategy_group": "Hölder整体合并",
+      "method_links": [
+        {
+          "section": "1.1",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 20929,
+      "source_id": "aops:20260823205341805760_8427",
+      "source": "International Contests | IMO Shortlist | 1998 IMO Shortlist",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked mathematical statement; not official-source verification",
+      "question_sha256": "ab1b977937f49dcf9472bd8aef655d907a9c1f5d52e3fcb6bbcc93b8a8a1a06a",
+      "question_snapshot": "设 $x,y$ 和 $z$ 为正实数，且满足 $xyz=1$。证明：\n\n\\[\r\n \\frac{x^{3}}{(1 + y)(1 + z)}+\\frac{y^{3}}{(1 + z)(1 + x)}+\\frac{z^{3}}{(1 + x)(1 + y)}\r\n \\geq \\frac{3}{4}. \r\n\\]"
+    }
+  ],
+  "teaching_evidence_status": "problem-based hypothesis; no student observations",
+  "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
+  "annotation_status": "v1.1 focal proof decomposed; original operations preserved"
+}

@@ -1,0 +1,112 @@
+{
+  "id": "ineq.v11.mrO398",
+  "title": "Mathematical Reflections O398",
+  "statement": "a,b,c,d>0，abcd≥1。证明 Σ_cyc 1/(a+b⁵+c⁵+d⁵)≤1。",
+  "equality": "a=b=c=d=1。",
+  "boundary": "Muirhead要求同次数对称幂和；本题可避免引入完整优超理论。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "3.6"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      125
+    ],
+    "source_label": "Mathematical Reflections O398"
+  },
+  "solutions": [
+    {
+      "method": "对称幂和与共同分母",
+      "sections": [
+        "3.6"
+      ],
+      "proof": "由加权AM–GM，(3b⁵+c⁵+d⁵)/5≥b³cd，循环相加得 b⁵+c⁵+d⁵≥bcd(b²+c²+d²)≥(b²+c²+d²)/a。故每项≤a/Q，其中Q=Σa²。又 Σa≥4，Q≥(Σa)²/4≥Σa。相加即得。",
+      "mechanism": "指数配齐与整体归一",
+      "prerequisites": [
+        "加权AM–GM",
+        "柯西"
+      ],
+      "teaching_comparison": "可将Muirhead仅作为扩展名称，证明不需完整理论。",
+      "source_pdf_pages": [
+        125
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.mrO398.s1",
+      "operation_ids": [
+        "ineq.v11.mrO398.op1",
+        "ineq.v11.mrO398.op2",
+        "ineq.v11.mrO398.op3"
+      ],
+      "strategy_group": "指数配齐与整体归一",
+      "method_links": [
+        {
+          "section": "3.6",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "name": "按乘积条件配齐指数",
+      "role": "breakthrough",
+      "mathematical_content": "用(5,0,0)优超(3,1,1)，即Σb⁵≥bcdΣb²",
+      "prerequisites": [
+        "加权AM–GM",
+        "齐次幂和"
+      ],
+      "four_dimensions": {
+        "knowledge": "加权AM–GM；齐次幂和",
+        "operation": "用(5,0,0)优超(3,1,1)，即Σb⁵≥bcdΣb²",
+        "discovery": "希望用 abcd≥1 把五次幂变成可与 a 合并的平方和，倒推 bcd·二次。",
+        "understanding": "优超并非任意不同次数的比较；直接AM–GM能给局部证书。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.mrO398.op1",
+      "solution_id": "ineq.v11.mrO398.s1"
+    },
+    {
+      "name": "归一分母",
+      "role": "support",
+      "mathematical_content": "a+Σ_{b,c,d}b⁵≥Q/a",
+      "prerequisites": [
+        "乘积约束",
+        "正分母"
+      ],
+      "four_dimensions": {
+        "knowledge": "乘积约束；正分母",
+        "operation": "a+Σ_{b,c,d}b⁵≥Q/a",
+        "discovery": null,
+        "understanding": "放缩后四个分母成为同一Q。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.mrO398.op2",
+      "solution_id": "ineq.v11.mrO398.s1"
+    },
+    {
+      "name": "平方和控制一次和",
+      "role": "routine",
+      "mathematical_content": "Q≥(Σa)²/4≥Σa",
+      "prerequisites": [
+        "柯西",
+        "AM–GM"
+      ],
+      "four_dimensions": {
+        "knowledge": "柯西；AM–GM",
+        "operation": "Q≥(Σa)²/4≥Σa",
+        "discovery": null,
+        "understanding": "Σa≥4来自乘积条件，而非逐项a≥1。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.mrO398.op3",
+      "solution_id": "ineq.v11.mrO398.s1"
+    }
+  ],
+  "discovery": "希望用 abcd≥1 把五次幂变成可与 a 合并的平方和，倒推 bcd·二次。",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.1 detailed"
+}

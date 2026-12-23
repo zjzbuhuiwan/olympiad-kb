@@ -1,0 +1,201 @@
+{
+  "id": "ineq.v12.vietnam2008",
+  "title": "Vietnam National 2008 P6",
+  "statement": "互异非负实数x,y,z。证明Σ_cyc 1/(x−y)²≥4/(xy+yz+zx)，并求等号。",
+  "equality": "当且仅当最小值z=0且(x−y)²=xy；另外两正数比为(3±√5)/2，允许排列。",
+  "boundary": "互异保证分母；最小值非负使Q≥P。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "5.5",
+    "5.9"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      257,
+      273
+    ],
+    "source_label": "Vietnam National 2008 P6"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v12.vietnam2008.s1",
+      "method": "选择最小元与差积",
+      "sections": [
+        "5.5",
+        "5.9"
+      ],
+      "proof": "设z最小，P=(x−z)(y−z)>0,d=x−y≠0,Q=xy+yz+zx。左端=1/d²+d²/P²+2/P≥4/P≥4/Q，因Q−P=z(2x+2y−z)≥0。",
+      "mechanism": "差平方重组",
+      "strategy_group": "差平方重组",
+      "prerequisites": [
+        "排序",
+        "平方差",
+        "均值不等式",
+        "二次方程"
+      ],
+      "teaching_comparison": "按本解法的具体操作判断先修成本；不代表实际学生表现。",
+      "source_pdf_pages": [
+        257,
+        273
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v12.vietnam2008.op1",
+        "ineq.v12.vietnam2008.op2",
+        "ineq.v12.vietnam2008.op3"
+      ],
+      "method_links": [
+        {
+          "section": "5.5",
+          "relationship": "research association; not necessarily independent method"
+        },
+        {
+          "section": "5.9",
+          "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    },
+    {
+      "id": "ineq.v12.vietnam2008.s2",
+      "method": "差倒数的恒等关系",
+      "sections": [
+        "5.5",
+        "5.9"
+      ],
+      "proof": "设A=1/(x−y),B=1/(y−z),C=1/(z−x)。因三差和为零，AB+BC+CA=0。左端=(A+B+C)²≥4A(B+C)=4/P≥4/Q。等号A=B+C等价d²=P。",
+      "mechanism": "差倒数配方",
+      "strategy_group": "差平方重组",
+      "prerequisites": [
+        "倒数通分",
+        "平方差"
+      ],
+      "teaching_comparison": "两个推导共享同一个局部平方余项，归为同一策略组。",
+      "source_pdf_pages": [
+        257,
+        273
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v12.vietnam2008.op4",
+        "ineq.v12.vietnam2008.op5"
+      ],
+      "method_links": [
+        {
+          "section": "5.5",
+          "relationship": "research association; not necessarily independent method"
+        },
+        {
+          "section": "5.9",
+          "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v12.vietnam2008.op1",
+      "solution_id": "ineq.v12.vietnam2008.s1",
+      "name": "选择最小元与差积",
+      "role": "breakthrough",
+      "mathematical_content": "(x−z)²+(y−z)²=d²+2P",
+      "prerequisites": [
+        "排序",
+        "平方差"
+      ],
+      "four_dimensions": {
+        "knowledge": "排序；平方差",
+        "operation": "(x−z)²+(y−z)²=d²+2P",
+        "discovery": "两个分母同含最小变量，乘积P适合合并",
+        "understanding": "P>0"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.vietnam2008.op2",
+      "solution_id": "ineq.v12.vietnam2008.s1",
+      "name": "分式重组后AM-GM",
+      "role": "support",
+      "mathematical_content": "1/d²+d²/P²≥2/P",
+      "prerequisites": [
+        "均值不等式"
+      ],
+      "four_dimensions": {
+        "knowledge": "均值不等式",
+        "operation": "1/d²+d²/P²≥2/P",
+        "discovery": null,
+        "understanding": "等号d²=P"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.vietnam2008.op3",
+      "solution_id": "ineq.v12.vietnam2008.s1",
+      "name": "边界与比值",
+      "role": "routine",
+      "mathematical_content": "Q≥P且等号z=0",
+      "prerequisites": [
+        "二次方程"
+      ],
+      "four_dimensions": {
+        "knowledge": "二次方程",
+        "operation": "Q≥P且等号z=0",
+        "discovery": null,
+        "understanding": "所有排列均可"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.vietnam2008.op4",
+      "solution_id": "ineq.v12.vietnam2008.s2",
+      "name": "构造倒数和平方",
+      "role": "breakthrough",
+      "mathematical_content": "AB+BC+CA=0",
+      "prerequisites": [
+        "倒数通分"
+      ],
+      "four_dimensions": {
+        "knowledge": "倒数通分",
+        "operation": "AB+BC+CA=0",
+        "discovery": "三个原差的和为零，倒数二次对称和也为零",
+        "understanding": "原差均非零"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.vietnam2008.op5",
+      "solution_id": "ineq.v12.vietnam2008.s2",
+      "name": "配方与目标分母",
+      "role": "support",
+      "mathematical_content": "(A+B+C)²≥4A(B+C)=4/P",
+      "prerequisites": [
+        "平方差"
+      ],
+      "four_dimensions": {
+        "knowledge": "平方差",
+        "operation": "(A+B+C)²≥4A(B+C)=4/P",
+        "discovery": null,
+        "understanding": "与主解均利用同一差积"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "两个分母同含最小变量，乘积P适合合并",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 31808,
+      "source_id": "aops:20260823205341913806_19306",
+      "source": "2008 Vietnam National Olympiad | Vietnam National Olympiad | National and Regional Contests",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+      "question_sha256": "a545e135fa1ef8713a05465e4f17eeaf9412750af331ce789ec0c57827b9312f",
+      "question_snapshot": "设 $ x, y, z$ 为互不相同的非负实数。证明\n\n\\[ \\frac{1}{(x\\minus{}y)^2} \\plus{} \\frac{1}{(y\\minus{}z)^2} \\plus{} \\frac{1}{(z\\minus{}x)^2} \\geq \\frac{4}{xy \\plus{} yz \\plus{} zx}.\\]\n\n等号何时成立？"
+    }
+  ],
+  "annotation_status": "v1.2 detailed"
+}

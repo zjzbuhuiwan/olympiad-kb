@@ -1,0 +1,137 @@
+{
+  "id": "ineq.v14.ctst2018p11",
+  "title": "CTST 2018 P11",
+  "statement": "正整数n,k满足n≥4k。对任意正数a₁,…,aₙ，循环下标，求Σ aᵢ/√(Σ_{j=0}^k aᵢ₊ⱼ²)的最小统一上界λ。",
+  "equality": "λ=n−k，是上确界，正数域不取等。",
+  "boundary": "删除最大元不可替换为任意项；基例需要四元引理。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "6.1"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      293,
+      294
+    ],
+    "source_label": "CTST 2018 P11"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v14.ctst2018p11.s1",
+      "method": "寻找最低规模四元环",
+      "sections": [
+        "6.1"
+      ],
+      "proof": "先证四元环引理：令uᵢ=cᵢ/√(cᵢ²+cᵢ₊₁²)，则∏uᵢ=∏√(1−uᵢ²)。由√[(1−u²)(1−v²)]≤1−uv，配对得u₁u₂u₃u₄≤(1−u₁u₂)(1−u₃u₄)，故u₁u₂+u₃u₄≤1。再由u+v≤1+uv得Σu≤3。n=4k时仅保留每个分母首尾两项，按模k分为k个四元环，得≤3k。n>4k时循环移位使aₙ最大，删除它。每个剩余窗口若原含aₙ，则用原窗口后第一项补入，平方和不增；否则不变。被删项的原贡献<1，归纳得<1+(n−1−k)=n−k。基例也严格，因为u,v∈(0,1)使u+v<1+uv。取aᵢ=q^{n−i},q→∞，前n−k项趋1，其余窗口含a₁，贡献趋0。",
+      "mechanism": "四元基例与滑动窗口删极大元",
+      "strategy_group": "四元基例与滑动窗口删极大元",
+      "prerequisites": [
+        "循环下标",
+        "Aczel不等式",
+        "滑动窗口",
+        "极大元",
+        "几何数列",
+        "极限"
+      ],
+      "teaching_comparison": "数学研究记录；按实际任务选择证明与解释方式，不预设评分或学生能力。",
+      "source_pdf_pages": [
+        293,
+        294
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v14.ctst2018p11.op1",
+        "ineq.v14.ctst2018p11.op2",
+        "ineq.v14.ctst2018p11.op3"
+      ],
+      "method_links": [
+        {
+          "section": "6.1",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "正数组，n≥4k",
+        "invariant": "k固定，循环窗口长度k+1",
+        "progress": "剩余项在缩短环中不减，被删项<1",
+        "closure": "n−1≥4k时同型",
+        "termination": "递归至4k，另作极限构造"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v14.ctst2018p11.op1",
+      "solution_id": "ineq.v14.ctst2018p11.s1",
+      "name": "寻找最低规模四元环",
+      "role": "breakthrough",
+      "mathematical_content": "∏u=∏√(1−u²)，配对推出Σu≤3",
+      "prerequisites": [
+        "循环下标",
+        "Aczel不等式"
+      ],
+      "four_dimensions": {
+        "knowledge": "循环下标；Aczel不等式",
+        "operation": "∏u=∏√(1−u²)，配对推出Σu≤3",
+        "discovery": "n=4k提示按模k形成四元环，先保留窗口首尾项",
+        "understanding": "四元基例不是n=1"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.ctst2018p11.op2",
+      "solution_id": "ineq.v14.ctst2018p11.s1",
+      "name": "删除最大元保持窗口比较",
+      "role": "breakthrough",
+      "mathematical_content": "Eᵢ²≤Dᵢ²，原剩余项≤新项",
+      "prerequisites": [
+        "滑动窗口",
+        "极大元"
+      ],
+      "four_dimensions": {
+        "knowledge": "滑动窗口；极大元",
+        "operation": "Eᵢ²≤Dᵢ²，原剩余项≤新项",
+        "discovery": "删除后窗口仍需有k+1项，补入项必须不大于删去项",
+        "understanding": "不能仅说删除分母一项"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.ctst2018p11.op3",
+      "solution_id": "ineq.v14.ctst2018p11.s1",
+      "name": "构造极限见证",
+      "role": "support",
+      "mathematical_content": "aᵢ=q^{n−i}",
+      "prerequisites": [
+        "几何数列",
+        "极限"
+      ],
+      "four_dimensions": {
+        "knowledge": "几何数列；极限",
+        "operation": "aᵢ=q^{n−i}",
+        "discovery": "长段递减使每个分子主导自身窗口",
+        "understanding": "严格界与最优常数分开"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "n=4k提示按模k形成四元环，先保留窗口首尾项",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 11225,
+      "source_id": "加试:3244",
+      "source": "中国TST2018第11题",
+      "raw_score": 5.2,
+      "calibrated_score": 5.2,
+      "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+      "question_sha256": "e87f2313bd82357afca1b1de139002f393b3b476b9c4da77ff40387ca28303d5",
+      "question_snapshot": "给定正整数 $n, k$，满足 $n \\ge 4k$. 求最小的实数 $\\lambda$，使得对任意正实数 $a_1, a_2, \\cdots, a_n$，都有\n$$ \\sum_{i=1}^{n} \\frac{a_i}{\\sqrt{a_i^2 + a_{i+1}^2 + \\cdots + a_{i+k}^2}} \\le \\lambda, $$\n其中脚标按模 $n$ 理解."
+    }
+  ],
+  "annotation_status": "v1.4 detailed"
+}

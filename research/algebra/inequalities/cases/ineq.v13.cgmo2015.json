@@ -1,0 +1,133 @@
+{
+  "id": "ineq.v13.cgmo2015",
+  "title": "CGMO 2015 P7",
+  "statement": "0<xᵢ<1，n≥2。证明Σ√(1−xᵢ)/xᵢ<√(n−1)/∏xᵢ。",
+  "equality": "严格，无等号。",
+  "boundary": "开区间端点不可直接代入原分式。",
+  "application_level": "fluent",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "6.3"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      302,
+      303
+    ],
+    "source_label": "CGMO 2015 P7"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v13.cgmo2015.s1",
+      "method": "乘积清分母",
+      "sections": [
+        "6.3"
+      ],
+      "proof": "乘积化后记Lₙ=Σ√(1−xᵢ)∏_{j≠i}xⱼ。n=2时柯西 L₂≤√[(x₂²+1−x₂)(x₁²+1−x₁)]<1。归纳时P=∏_{i<n}xᵢ<1，有Lₙ=xₙ Lₙ₋₁+P√(1−xₙ)<√(n−2)xₙ+P√(1−xₙ)≤√[(n−2+P²)(xₙ²+1−xₙ)]<√(n−1)。",
+      "mechanism": "归纳主项与新增项柯西嫁接",
+      "strategy_group": "归纳主项与新增项柯西嫁接",
+      "prerequisites": [
+        "正分母",
+        "柯西",
+        "递推",
+        "归纳"
+      ],
+      "teaching_comparison": "关注局部构造的动机、合法性及全局证明义务；非学生实测。",
+      "source_pdf_pages": [
+        302,
+        303
+      ],
+      "origin": "source-informed independent re-derivation",
+      "operation_ids": [
+        "ineq.v13.cgmo2015.op1",
+        "ineq.v13.cgmo2015.op2",
+        "ineq.v13.cgmo2015.op3"
+      ],
+      "method_links": [
+        {
+          "section": "6.3",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "xᵢ∈(0,1)",
+        "invariant": "旧变量定义域",
+        "progress": "Lₙ<√(n−1)",
+        "closure": "前n−1项同型",
+        "termination": "n减1至2"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v13.cgmo2015.op1",
+      "solution_id": "ineq.v13.cgmo2015.s1",
+      "name": "乘积清分母",
+      "role": "support",
+      "mathematical_content": "Lₙ=乘积×原和",
+      "prerequisites": [
+        "正分母"
+      ],
+      "four_dimensions": {
+        "knowledge": "正分母",
+        "operation": "Lₙ=乘积×原和",
+        "discovery": null,
+        "understanding": "不改变方向"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.cgmo2015.op2",
+      "solution_id": "ineq.v13.cgmo2015.s1",
+      "name": "寻找递推的二项点积",
+      "role": "breakthrough",
+      "mathematical_content": "Lₙ=xₙLₙ₋₁+P√(1−xₙ)",
+      "prerequisites": [
+        "柯西",
+        "递推"
+      ],
+      "four_dimensions": {
+        "knowledge": "柯西；递推",
+        "operation": "Lₙ=xₙLₙ₋₁+P√(1−xₙ)",
+        "discovery": "新增一项后旧和乘xₙ，另项带旧乘积",
+        "understanding": "P<1与xₙ²+1−xₙ<1"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.cgmo2015.op3",
+      "solution_id": "ineq.v13.cgmo2015.s1",
+      "name": "严格基例与归纳",
+      "role": "routine",
+      "mathematical_content": "n=2先证；n≥3应用",
+      "prerequisites": [
+        "归纳"
+      ],
+      "four_dimensions": {
+        "knowledge": "归纳",
+        "operation": "n=2先证；n≥3应用",
+        "discovery": null,
+        "understanding": "开区间保证严格"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": null,
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 11398,
+      "source_id": "加试:340",
+      "source": "女子2015第7题",
+      "raw_score": 2.7,
+      "calibrated_score": 2.7,
+      "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+      "question_sha256": "521baffdd9b7ef0269d95319f2dc24345dee824bda9e5bed1203c1e26ccc069c",
+      "question_snapshot": "设整数 $n \\ge 2$，$x_1, x_2, \\cdots, x_n \\in (0,1)$。求证：\n$$\n\\frac{\\sqrt{1 - x_1}}{x_1} + \\frac{\\sqrt{1 - x_2}}{x_2} + \\cdots + \\frac{\\sqrt{1 - x_n}}{x_n} < \\frac{\\sqrt{n - 1}}{x_1 x_2 \\cdots x_n}.\n$$"
+    }
+  ],
+  "annotation_status": "v1.3 detailed"
+}

@@ -1,0 +1,114 @@
+{
+  "id": "ineq.v14.canada2017p1",
+  "title": "Canada National 2017 P1",
+  "statement": "互异非负实数a,b,c，证明a²/(b−c)²+b²/(c−a)²+c²/(a−b)²>2。",
+  "equality": "严格；常数2尖锐，例如c=0,b=1,a=1+ε，ε→0⁺。",
+  "boundary": "与Vietnam 2008 P6平移方向相似，但此处变化的是分子。",
+  "application_level": "basic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "7.4"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      330
+    ],
+    "source_label": "Canada National 2017 P1"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v14.canada2017p1.s1",
+      "method": "识别平移不变分母",
+      "sections": [
+        "7.4"
+      ],
+      "proof": "由对称性设a>b>c≥0。整体减去c，三个差分母不变，各非负分子平方不增。故原式≥(a−c)²/(b−c)²+(b−c)²/(a−c)²>2，最后严格因为a≠b。",
+      "mechanism": "整体平移至零边界",
+      "strategy_group": "整体平移至零边界",
+      "prerequisites": [
+        "差值",
+        "非负域",
+        "AM-GM",
+        "极限"
+      ],
+      "teaching_comparison": "数学研究记录；按实际任务选择证明与解释方式，不预设评分或学生能力。",
+      "source_pdf_pages": [
+        330
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v14.canada2017p1.op1",
+        "ineq.v14.canada2017p1.op2"
+      ],
+      "method_links": [
+        {
+          "section": "7.4",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "互异非负三元组",
+        "invariant": "成对差",
+        "progress": "目标不增",
+        "closure": "平移后仍互异非负",
+        "termination": "一步制造零项"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v14.canada2017p1.op1",
+      "solution_id": "ineq.v14.canada2017p1.s1",
+      "name": "识别平移不变分母",
+      "role": "breakthrough",
+      "mathematical_content": "(a,b,c)→(a−c,b−c,0)",
+      "prerequisites": [
+        "差值",
+        "非负域"
+      ],
+      "four_dimensions": {
+        "knowledge": "差值；非负域",
+        "operation": "(a,b,c)→(a−c,b−c,0)",
+        "discovery": "整体平移可减少分子同时不改变分母",
+        "understanding": "非负性保证平方不增"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.canada2017p1.op2",
+      "solution_id": "ineq.v14.canada2017p1.s1",
+      "name": "互反项及尖锐性",
+      "role": "support",
+      "mathematical_content": "u²+u⁻²>2",
+      "prerequisites": [
+        "AM-GM",
+        "极限"
+      ],
+      "four_dimensions": {
+        "knowledge": "AM-GM；极限",
+        "operation": "u²+u⁻²>2",
+        "discovery": null,
+        "understanding": "不能取a=b，边界极限仅作见证"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "整体平移可减少分子同时不改变分母",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 15980,
+      "source_id": "aops:20260823205341761859_3478",
+      "source": "2017 Contests | 2017 Canada National Olympiad | AoPS Yearly Contest Collections",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+      "question_sha256": "4eba5820eeea361fe6b5fd2fb5de4a50278a73684eda274f9cc4492c41bc9a8e",
+      "question_snapshot": "对于两两不同的非负实数 $a,b,c$ ，证明 $$ \\frac{a^2}{(b-c)^2}+\\frac{b^2}{(c-a)^2}+\\frac{c^2}{(b-a)^2}>2 $$ 。"
+    }
+  ],
+  "annotation_status": "v1.4 detailed"
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "reference_label": "IMOSL 1998 A3",
+    "section_ids": [
+      "1.1"
+    ],
+    "aops_original_id": 20929,
+    "aops_source_id": "aops:20260823205341805760_8427",
+    "aops_source": "International Contests | IMO Shortlist | 1998 IMO Shortlist",
+    "match_status": "statement_text_checked",
+    "match_basis": "与校对用稿第8页所列 IMOSL 1998 A3 题面逐项核对：正实数 x,y,z、xyz=1、三个分式项及 3/4 右端一致。",
+    "rating_status": "not_in_numiyi_rating_index",
+    "solution_status": "present_but_unreviewed",
+    "warning": "AoPS 解答是数据库中的社区内容，不视为官方解答或已审核证明。"
+  }
+]

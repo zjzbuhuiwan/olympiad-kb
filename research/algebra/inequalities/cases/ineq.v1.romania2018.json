@@ -1,0 +1,67 @@
+{
+  "id": "ineq.v1.romania2018",
+  "title": "Romania National 2018 Grade 8 P3",
+  "sections": [
+    "1.2",
+    "1.3"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      13,
+      17
+    ],
+    "source_label": "Romania National 2018 Grade 8 P3",
+    "printed_pages": [
+      8,
+      12
+    ]
+  },
+  "statement": "a,b,c≥0，ab+bc+ca=3。证明 Σ_cyc a/(a²+7)≤3/8。",
+  "equality": "a=b=c=1。若某个变量0，其余两正且乘积3，第一步不可能对所有正分子同时取等。",
+  "operations": [
+    {
+      "id": "ineq.v1.romania2018.op1",
+      "name": "条件因式分解"
+    },
+    {
+      "id": "ineq.v1.romania2018.op2",
+      "name": "二次 AM–GM"
+    },
+    {
+      "id": "ineq.v1.romania2018.op3",
+      "name": "相同分母配对"
+    }
+  ],
+  "discovery": "常数7=3+4；3来自条件，4用于构造平方根及最终成对求和。",
+  "boundary": "任意两数之和均正；零分子不能直接要求局部取等条件。",
+  "application_level": "strategic",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "solutions": [
+    {
+      "id": "ineq.v1.romania2018.s1",
+      "method": "条件因式分解",
+      "proof": "由条件 a²+7=(a+b)(a+c)+4≥4√[(a+b)(a+c)]。再由倒数 AM–GM 得 a/[4√((a+b)(a+c))]≤(a/(a+b)+a/(a+c))/8。循环配对，每对和1，共3对。",
+      "origin": "source-informed re-derivation",
+      "section_status": "case-level only; proof-level mapping pending",
+      "strategy_group": null
+    }
+  ],
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 16396,
+      "source_id": "aops:20260823205341765418_3894",
+      "source": "2018 Romania National Olympiad | 2018 Contests | AoPS Yearly Contest Collections",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked mathematical statement; not official-source verification",
+      "question_sha256": "bc1769a6ab6e1410edbadcda5e034aaa40087f08a189f440099698e1e27589e2",
+      "question_snapshot": "设 $a, b, c \\ge 0$ 使得 $ab + bc + ca = 3$ 。证明： $$ \\frac{a}{a^2+7}+\\frac{b}{b^2+7}+\\frac{c}{c^2+7}\\le \\frac38 $$"
+    }
+  ],
+  "teaching_evidence_status": "problem-based hypothesis; no student observations",
+  "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
+  "annotation_status": "v1.0 original; detailed annotation pending"
+}

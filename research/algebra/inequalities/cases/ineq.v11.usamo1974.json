@@ -1,0 +1,93 @@
+{
+  "id": "ineq.v11.usamo1974",
+  "title": "USAMO 1974 P2",
+  "statement": "a,b,c>0。证明 a^a b^b c^c≥(abc)^((a+b+c)/3)。",
+  "equality": "a=b=c。",
+  "boundary": "权重必须归一化；变量不必≥1。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "3.7"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      127,
+      128
+    ],
+    "source_label": "USAMO 1974 P2"
+  },
+  "solutions": [
+    {
+      "method": "变量本身作权",
+      "sections": [
+        "3.7"
+      ],
+      "proof": "记S=a+b+c。对1/a,1/b,1/c取权a/S,b/S,c/S，加权AM–GM给3/S≥(a^a b^b c^c)^(-1/S)。故a^a b^b c^c≥(S/3)^S≥(abc)^(S/3)。",
+      "mechanism": "指数权重与倒数抵消",
+      "prerequisites": [
+        "加权AM–GM"
+      ],
+      "teaching_comparison": "重点解释权重选择而不是复述加权公式。",
+      "source_pdf_pages": [
+        127,
+        128
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.usamo1974.s1",
+      "operation_ids": [
+        "ineq.v11.usamo1974.op1",
+        "ineq.v11.usamo1974.op2"
+      ],
+      "strategy_group": "指数权重与倒数抵消",
+      "method_links": [
+        {
+          "section": "3.7",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "name": "由指数识别权重",
+      "role": "breakthrough",
+      "mathematical_content": "权a/S,b/S,c/S，与数1/a,1/b,1/c相配",
+      "prerequisites": [
+        "加权AM–GM",
+        "指数运算"
+      ],
+      "four_dimensions": {
+        "knowledge": "加权AM–GM；指数运算",
+        "operation": "权a/S,b/S,c/S，与数1/a,1/b,1/c相配",
+        "discovery": "变量既是底数也是指数；权乘倒数使算术平均简化。",
+        "understanding": "取负指数时不等号方向需转换。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.usamo1974.op1",
+      "solution_id": "ineq.v11.usamo1974.s1"
+    },
+    {
+      "name": "普通均值收束",
+      "role": "routine",
+      "mathematical_content": "S/3≥(abc)^(1/3)",
+      "prerequisites": [
+        "AM–GM"
+      ],
+      "four_dimensions": {
+        "knowledge": "AM–GM",
+        "operation": "S/3≥(abc)^(1/3)",
+        "discovery": null,
+        "understanding": "两次等号同时要求全等。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.usamo1974.op2",
+      "solution_id": "ineq.v11.usamo1974.s1"
+    }
+  ],
+  "discovery": "变量既是底数也是指数；权乘倒数使算术平均简化。",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.1 detailed"
+}

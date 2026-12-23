@@ -1,0 +1,56 @@
+{
+  "id": "ineq.v1.imosl2018",
+  "title": "IMOSL 2018 A7",
+  "sections": [
+    "2.5"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      74
+    ],
+    "source_label": "IMOSL 2018 A7",
+    "printed_pages": [
+      69
+    ]
+  },
+  "statement": "a,b,c,d≥0，a+b+c+d=100，求 S=∛[a/(b+7)]+∛[b/(c+7)]+∛[c/(d+7)]+∛[d/(a+7)] 的最大值。",
+  "equality": "最大值 8/∛7；(1,49,1,49) 及循环移位是取等见证。",
+  "operations": [
+    {
+      "id": "ineq.v1.imosl2018.op1",
+      "name": "Hölder 三因子分解"
+    },
+    {
+      "id": "ineq.v1.imosl2018.op2",
+      "name": "互补和式"
+    },
+    {
+      "id": "ineq.v1.imosl2018.op3",
+      "name": "二次配方"
+    },
+    {
+      "id": "ineq.v1.imosl2018.op4",
+      "name": "共同等号验证"
+    }
+  ],
+  "discovery": "将分式拆出 a/(a+7) 以与逆数和建立线性关系。",
+  "boundary": "本题核心工具是 Hölder，不能只标为普通柯西；这里未穷尽所有等号点。",
+  "application_level": "constructive",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "solutions": [
+    {
+      "id": "ineq.v1.imosl2018.s1",
+      "method": "Hölder 三因子分解",
+      "proof": "Hölder 对三因子 a+7,a/(a+7),1/(b+7)（循环）给 S³≤128(4−7T)T，其中 T=Σ1/(a+7)。二次配方得 (4−7T)T≤4/7，故 S≤8/∛7。取 (1,49,1,49)，三列因子成比例且 T=2/7。",
+      "origin": "source-informed re-derivation",
+      "section_status": "case-level only; proof-level mapping pending",
+      "strategy_group": null
+    }
+  ],
+  "database_links": [],
+  "teaching_evidence_status": "problem-based hypothesis; no student observations",
+  "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
+  "annotation_status": "v1.0 original; detailed annotation pending"
+}

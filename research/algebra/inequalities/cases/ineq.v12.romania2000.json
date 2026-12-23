@@ -1,0 +1,116 @@
+{
+  "id": "ineq.v12.romania2000",
+  "title": "Romania National 2000 Grade 9 P3",
+  "statement": "n≥2，xᵢ∈[0,1]，循环下标。求E=Σxᵢ²−Σxᵢxᵢ₊₁的最大值及所有等号点。",
+  "equality": "偶数n恰为交替0、1；奇数n恰为一条相等边其余交替。",
+  "boundary": "凸性严格才能排除内点最优；n=2循环边按两个方向计。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "4.8",
+    "5.9"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      205
+    ],
+    "source_label": "Romania National 2000 Grade 9 P3"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v12.romania2000.s1",
+      "method": "识别相邻差平方",
+      "sections": [
+        "4.8",
+        "5.9"
+      ],
+      "proof": "2E=Σ(xᵢ−xᵢ₊₁)²。固定其他坐标时E对单个坐标严格凸，故任何最大点都在{0,1}ⁿ。在二值环中2E是改变取值的边数，为偶数且≤n。因此最大值⌊n/2⌋。",
+      "mechanism": "平方差与二值环",
+      "strategy_group": "平方差与二值环",
+      "prerequisites": [
+        "平方展开",
+        "严格凸函数",
+        "环上异色边"
+      ],
+      "teaching_comparison": "按本解法的具体操作判断先修成本；不代表实际学生表现。",
+      "source_pdf_pages": [
+        205
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v12.romania2000.op1",
+        "ineq.v12.romania2000.op2",
+        "ineq.v12.romania2000.op3"
+      ],
+      "method_links": [
+        {
+          "section": "4.8",
+          "relationship": "research association; not necessarily independent method"
+        },
+        {
+          "section": "5.9",
+          "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v12.romania2000.op1",
+      "solution_id": "ineq.v12.romania2000.s1",
+      "name": "识别相邻差平方",
+      "role": "support",
+      "mathematical_content": "2E=Σ(xᵢ−xᵢ₊₁)²",
+      "prerequisites": [
+        "平方展开"
+      ],
+      "four_dimensions": {
+        "knowledge": "平方展开",
+        "operation": "2E=Σ(xᵢ−xᵢ₊₁)²",
+        "discovery": null,
+        "understanding": "闭环使每个平方出现两次"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.romania2000.op2",
+      "solution_id": "ineq.v12.romania2000.s1",
+      "name": "逐坐标端点化",
+      "role": "breakthrough",
+      "mathematical_content": "固定其余，E=xᵢ²−λxᵢ+C",
+      "prerequisites": [
+        "严格凸函数"
+      ],
+      "four_dimensions": {
+        "knowledge": "严格凸函数",
+        "operation": "固定其余，E=xᵢ²−λxᵢ+C",
+        "discovery": "平方差在区间中无内部最大点",
+        "understanding": "不是声称联合严格凸"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.romania2000.op3",
+      "solution_id": "ineq.v12.romania2000.s1",
+      "name": "奇偶约束完成最值",
+      "role": "breakthrough",
+      "mathematical_content": "2E≤最大偶数≤n",
+      "prerequisites": [
+        "环上异色边"
+      ],
+      "four_dimensions": {
+        "knowledge": "环上异色边",
+        "operation": "2E≤最大偶数≤n",
+        "discovery": "二值环每次翻转，回到起点须偶数次",
+        "understanding": "同时给出全部取等排列"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": null,
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.2 detailed"
+}

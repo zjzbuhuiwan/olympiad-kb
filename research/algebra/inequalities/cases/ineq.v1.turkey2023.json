@@ -1,0 +1,185 @@
+{
+  "id": "ineq.v1.turkey2023",
+  "title": "Turkey TST 2023 P6",
+  "sections": [
+    "2.4"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      69
+    ],
+    "source_label": "Turkey TST 2023 P6",
+    "printed_pages": [
+      64
+    ]
+  },
+  "statement": "a,b,c,d>0，求 (a²+b²+2c²+3d²)(2a²+3b²+6c²+6d²)/[(a+b)²(c+d)²] 的最小值。",
+  "equality": "最小值6；上述为一个见证，正比例缩放仍取等。",
+  "operations": [
+    {
+      "id": "ineq.v1.turkey2023.op1",
+      "name": "寻找共享分组"
+    },
+    {
+      "id": "ineq.v1.turkey2023.op2",
+      "name": "配权柯西"
+    },
+    {
+      "id": "ineq.v1.turkey2023.op3",
+      "name": "和约束转乘积"
+    },
+    {
+      "id": "ineq.v1.turkey2023.op4",
+      "name": "等号联立"
+    },
+    {
+      "name": "比较两个二次式系数比",
+      "role": "breakthrough",
+      "mathematical_content": "把a,d归为A=a²+3d²，b,c归为B=b²+2c²",
+      "prerequisites": [
+        "二次式",
+        "比例"
+      ],
+      "four_dimensions": {
+        "knowledge": "二次式；比例",
+        "operation": "把a,d归为A=a²+3d²，b,c归为B=b²+2c²",
+        "discovery": "分子两个二次式的对应系数比只分2与3两组。",
+        "understanding": "共享组量使后续两条柯西能互补。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v1.turkey2023.annotated1",
+      "solution_id": "ineq.v1.turkey2023.s1",
+      "legacy_operation_ids": [
+        "ineq.v1.turkey2023.op1",
+        "ineq.v1.turkey2023.op2",
+        "ineq.v1.turkey2023.op3",
+        "ineq.v1.turkey2023.op4"
+      ]
+    },
+    {
+      "name": "配权柯西",
+      "role": "breakthrough",
+      "mathematical_content": "(a+b)²/(A+B)≤a²/A+b²/B；6(c+d)²/(2A+3B)≤3d²/A+2c²/B",
+      "prerequisites": [
+        "分式柯西"
+      ],
+      "four_dimensions": {
+        "knowledge": "分式柯西",
+        "operation": "(a+b)²/(A+B)≤a²/A+b²/B；6(c+d)²/(2A+3B)≤3d²/A+2c²/B",
+        "discovery": "系数6由第二组权2A、3B的分子配齐得到。",
+        "understanding": "相加右边恰为2，而不是分别粗估各比值。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v1.turkey2023.annotated2",
+      "solution_id": "ineq.v1.turkey2023.s1",
+      "legacy_operation_ids": [
+        "ineq.v1.turkey2023.op1",
+        "ineq.v1.turkey2023.op2",
+        "ineq.v1.turkey2023.op3",
+        "ineq.v1.turkey2023.op4"
+      ]
+    },
+    {
+      "name": "从和到积",
+      "role": "routine",
+      "mathematical_content": "两个非负比值和≤2⇒积≤1",
+      "prerequisites": [
+        "AM–GM"
+      ],
+      "four_dimensions": {
+        "knowledge": "AM–GM",
+        "operation": "两个非负比值和≤2⇒积≤1",
+        "discovery": null,
+        "understanding": "目标为积的倒数。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v1.turkey2023.annotated3",
+      "solution_id": "ineq.v1.turkey2023.s1",
+      "legacy_operation_ids": [
+        "ineq.v1.turkey2023.op1",
+        "ineq.v1.turkey2023.op2",
+        "ineq.v1.turkey2023.op3",
+        "ineq.v1.turkey2023.op4"
+      ]
+    },
+    {
+      "name": "联立取等",
+      "role": "support",
+      "mathematical_content": "验证给定a,b,c,d使两柯西与AM–GM均取等",
+      "prerequisites": [
+        "比例等号",
+        "代入"
+      ],
+      "four_dimensions": {
+        "knowledge": "比例等号；代入",
+        "operation": "验证给定a,b,c,d使两柯西与AM–GM均取等",
+        "discovery": null,
+        "understanding": "证明最小值需实际可达。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v1.turkey2023.annotated4",
+      "solution_id": "ineq.v1.turkey2023.s1",
+      "legacy_operation_ids": [
+        "ineq.v1.turkey2023.op1",
+        "ineq.v1.turkey2023.op2",
+        "ineq.v1.turkey2023.op3",
+        "ineq.v1.turkey2023.op4"
+      ]
+    }
+  ],
+  "discovery": "观察两个二次式的系数比：a,d一组，b,c一组；将各组剩余部分合为1。",
+  "boundary": "不能只单独估计两个因子；配权及共同等号决定最佳常数。",
+  "application_level": "constructive",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "solutions": [
+    {
+      "id": "ineq.v1.turkey2023.s1",
+      "method": "寻找共享分组",
+      "proof": "令 A=a²+3d²,B=b²+2c²,U=A+B,V=2A+3B。配权柯西得 (a+b)²/U≤a²/A+b²/B，6(c+d)²/V≤3d²/A+2c²/B。二式相加≤2，故两非负左项乘积≤1，原式≥6。取 d=1,c=√(3/2),a=(27/2)^(1/4),b=6^(1/4)，验证两柯西及 AM–GM 同时取等。",
+      "origin": "source-informed re-derivation",
+      "mechanism": "共享分组与配权",
+      "strategy_group": "共享分组与配权",
+      "prerequisites": [
+        "配权柯西",
+        "AM–GM"
+      ],
+      "teaching_comparison": "重点解释如何从系数比得到共同组量。",
+      "sections": [
+        "2.4"
+      ],
+      "source_pdf_pages": [
+        69
+      ],
+      "operation_ids": [
+        "ineq.v1.turkey2023.annotated1",
+        "ineq.v1.turkey2023.annotated2",
+        "ineq.v1.turkey2023.annotated3",
+        "ineq.v1.turkey2023.annotated4"
+      ],
+      "method_links": [
+        {
+          "section": "2.4",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 12935,
+      "source_id": "aops:20260823205341735716_433",
+      "source": "2023 Contests | 2023 Turkey Team Selection Test",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked mathematical statement; not official-source verification",
+      "question_sha256": "13a60f5d088b3f2badf36980bbbb931d1c5920b10addecc769aacae965302834",
+      "question_snapshot": "设 $a,b,c,d$ 为正实数。求 $$  \\frac{(a^2+b^2+2c^2+3d^2)(2a^2+3b^2+6c^2+6d^2)}{(a+b)^2(c+d)^2} $$ 的最小值。"
+    }
+  ],
+  "teaching_evidence_status": "problem-based hypothesis; no student observations",
+  "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
+  "annotation_status": "v1.1 focal proof decomposed; original operations preserved"
+}

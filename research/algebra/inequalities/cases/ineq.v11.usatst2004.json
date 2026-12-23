@@ -1,0 +1,93 @@
+{
+  "id": "ineq.v11.usatst2004",
+  "title": "USA TST 2004 P1",
+  "statement": "实数a_i,b_i满足 (Σa_i²−1)(Σb_i²−1)>(Σa_ib_i−1)²。证明Σa_i²>1且Σb_i²>1。",
+  "equality": "严格前提；不存在边界等号情形。",
+  "boundary": "先由乘积严格正排除一正一负及零，再分情况。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "3.11"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      149
+    ],
+    "source_label": "USA TST 2004 P1"
+  },
+  "solutions": [
+    {
+      "method": "反证与Aczel型余项",
+      "sections": [
+        "3.11"
+      ],
+      "proof": "设u=√Σa_i²,v=√Σb_i²,w=Σa_ib_i。前提说明u,v同时>1或同时<1。若均<1，柯西给w≤uv<1，故(1−w)²≥(1−uv)²=(1−u²)(1−v²)+(u−v)²，与前提矛盾。",
+      "mechanism": "Aczel型差式",
+      "prerequisites": [
+        "柯西",
+        "反证"
+      ],
+      "teaching_comparison": "只需普通柯西和平方恒等式，可不先讲Aczel。",
+      "source_pdf_pages": [
+        149
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.usatst2004.s1",
+      "operation_ids": [
+        "ineq.v11.usatst2004.op1",
+        "ineq.v11.usatst2004.op2"
+      ],
+      "strategy_group": "Aczel型差式",
+      "method_links": [
+        {
+          "section": "3.11",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "name": "范数与点积压缩",
+      "role": "support",
+      "mathematical_content": "u,v,w；w≤uv",
+      "prerequisites": [
+        "柯西",
+        "实数平方根"
+      ],
+      "four_dimensions": {
+        "knowledge": "柯西；实数平方根",
+        "operation": "u,v,w；w≤uv",
+        "discovery": null,
+        "understanding": "三组和可通过范数和点积统一表达。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.usatst2004.op1",
+      "solution_id": "ineq.v11.usatst2004.s1"
+    },
+    {
+      "name": "反证逆向余项",
+      "role": "breakthrough",
+      "mathematical_content": "在u,v<1区间，(1−uv)²−(1−u²)(1−v²)=(u−v)²",
+      "prerequisites": [
+        "反证",
+        "平方恒等式"
+      ],
+      "four_dimensions": {
+        "knowledge": "反证；平方恒等式",
+        "operation": "在u,v<1区间，(1−uv)²−(1−u²)(1−v²)=(u−v)²",
+        "discovery": "要排除两负因子，比较题设两边的差而非套一般Aczel公式。",
+        "understanding": "平方比较依赖1−w≥1−uv>0。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.usatst2004.op2",
+      "solution_id": "ineq.v11.usatst2004.s1"
+    }
+  ],
+  "discovery": "要排除两负因子，比较题设两边的差而非套一般Aczel公式。",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.1 detailed"
+}

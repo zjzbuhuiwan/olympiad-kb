@@ -1,0 +1,121 @@
+{
+  "id": "ineq.v13.gaolian2021",
+  "title": "高联2021 A2 P3",
+  "statement": "非负a₁≥…≥aₙ，Σaᵢ=n，n≥2。求Σ_{k=1}ⁿ∏_{i≤k}aᵢ最小值。",
+  "equality": "最小n；仅全1或(n,0,…,0)。若a₁>1且a₂>0，局部差严格。",
+  "boundary": "中间整列不需要满足排序，只有删后的归纳对象必须满足。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "6.5"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      312
+    ],
+    "source_label": "高联2021 A2 P3"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v13.gaolian2021.s1",
+      "method": "制造可删除的1",
+      "sections": [
+        "6.5"
+      ],
+      "proof": "记Sₙ为目标。a₁≥1，令b=a₁+a₂−1≥a₂。把前两项换成(1,b)，差值=(a₁−1)[1+(a₂−1)C]，C=1+Σ_{k=3}ⁿ∏_{i=3}^kaᵢ。若a₂≥1显然非负；若a₂<1，C≤Σ_{j=0}^{n−2}a₂ʲ，括号≥a₂^{n−1}≥0。删首项1后剩(b,a₃,…,aₙ)降序且和n−1；归纳得Sₙ≥1+Sₙ₋₁≥n。",
+      "mechanism": "冻结首项后降维",
+      "strategy_group": "冻结首项后降维",
+      "prerequisites": [
+        "排序",
+        "总和",
+        "等比数列",
+        "符号",
+        "数学归纳法"
+      ],
+      "teaching_comparison": "关注局部构造的动机、合法性及全局证明义务；非学生实测。",
+      "source_pdf_pages": [
+        312
+      ],
+      "origin": "source-informed independent re-derivation",
+      "operation_ids": [
+        "ineq.v13.gaolian2021.op1",
+        "ineq.v13.gaolian2021.op2",
+        "ineq.v13.gaolian2021.op3"
+      ],
+      "method_links": [
+        {
+          "section": "6.5",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "非负降序且和n",
+        "invariant": "调整保持总和；删1后和n−1",
+        "progress": "目标不增",
+        "closure": "剩余降序且非负",
+        "termination": "n减1"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v13.gaolian2021.op1",
+      "solution_id": "ineq.v13.gaolian2021.s1",
+      "name": "制造可删除的1",
+      "role": "breakthrough",
+      "mathematical_content": "(a₁,a₂)→(1,a₁+a₂−1)",
+      "prerequisites": [
+        "排序",
+        "总和"
+      ],
+      "four_dimensions": {
+        "knowledge": "排序；总和",
+        "operation": "(a₁,a₂)→(1,a₁+a₂−1)",
+        "discovery": "目标是前缀乘积，首项1可使后续前缀积完全同型",
+        "understanding": "整列暂不必降序，删后降序"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.gaolian2021.op2",
+      "solution_id": "ineq.v13.gaolian2021.s1",
+      "name": "控制调整差",
+      "role": "breakthrough",
+      "mathematical_content": "C≤1+a₂+…+a₂^{n−2}",
+      "prerequisites": [
+        "等比数列",
+        "符号"
+      ],
+      "four_dimensions": {
+        "knowledge": "等比数列；符号",
+        "operation": "C≤1+a₂+…+a₂^{n−2}",
+        "discovery": "a₂<1时需要控制负系数乘尾部前缀和",
+        "understanding": "按a₂与1比较"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.gaolian2021.op3",
+      "solution_id": "ineq.v13.gaolian2021.s1",
+      "name": "归纳及取等",
+      "role": "support",
+      "mathematical_content": "Sₙ≥1+Sₙ₋₁≥n",
+      "prerequisites": [
+        "数学归纳法"
+      ],
+      "four_dimensions": {
+        "knowledge": "数学归纳法",
+        "operation": "Sₙ≥1+Sₙ₋₁≥n",
+        "discovery": null,
+        "understanding": "严格差排除其他等号"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "目标是前缀乘积，首项1可使后续前缀积完全同型",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.3 detailed"
+}

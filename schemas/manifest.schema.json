@@ -1,0 +1,78 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "manifest.json — Olympiad-KB repository manifest",
+ "type": "object",
+ "required": [
+  "name",
+  "version",
+  "released",
+  "counts",
+  "sources_manifest",
+  "derived",
+  "files"
+ ],
+ "properties": {
+  "name": {
+   "const": "olympiad-kb"
+  },
+  "version": {
+   "type": "string"
+  },
+  "released": {
+   "type": "string"
+  },
+  "schema": {
+   "type": "string"
+  },
+  "repository": {
+   "type": "string"
+  },
+  "counts": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "integer"
+   }
+  },
+  "sources_manifest": {
+   "const": "sources/manifest.json"
+  },
+  "derived": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "path",
+     "builder"
+    ],
+    "properties": {
+     "path": {
+      "type": "string"
+     },
+     "builder": {
+      "type": "string"
+     },
+     "inputs": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "records": {
+      "type": "integer"
+     },
+     "committed": {
+      "type": "boolean"
+     }
+    }
+   }
+  },
+  "files": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "string",
+    "pattern": "^[0-9a-f]{64}$"
+   }
+  }
+ },
+ "additionalProperties": true
+}

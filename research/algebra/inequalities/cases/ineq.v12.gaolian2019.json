@@ -1,0 +1,134 @@
+{
+  "id": "ineq.v12.gaolian2019",
+  "title": "高联2019 P2",
+  "statement": "整数1=a₁≤…≤a₂₀₁₉=99。令f=Σaᵢ²−Σ_{i=1}^{2017}aᵢaᵢ₊₂。求最小值及达到最小值的数组数。",
+  "equality": "最小7400，等号数组C(1968,48)；例如前1922项为1，2至49各重复两次，末项99。",
+  "boundary": "末端差不能一并降次，否则损失99所产生的二次约束；题目数组是2019项。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "4.10",
+    "5.9"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      215,
+      216
+    ],
+    "source_label": "高联2019 P2"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v12.gaolian2019.s1",
+      "method": "二步差平方分解",
+      "sections": [
+        "4.10",
+        "5.9"
+      ],
+      "proof": "2f=a₁²+a₂²+a₂₀₁₈²+a₂₀₁₉²+Σ_{i=1}^{2017}(aᵢ₊₂−aᵢ)²。对a₁,a₂及前2016个非负整数差使用u²≥u，望远镜得2f≥a₂₀₁₇+a₂₀₁₈+(99−a₂₀₁₇)²+a₂₀₁₈²+99²。令t=a₂₀₁₇，由a₂₀₁₈≥t≥1得f≥(t−49)²+7400。等号要求t=a₂₀₁₈=49,a₁=a₂=1，前2016个二步差为0或1；等价于前2018项中1到49各至少出现两次。令各重数减2，非负和=1920；隔板计数C(1968,48)。",
+      "mechanism": "整数降次与边界保留",
+      "strategy_group": "整数降次与边界保留",
+      "prerequisites": [
+        "平方展开",
+        "边界计数",
+        "整数u²≥u",
+        "望远镜",
+        "隔板法"
+      ],
+      "teaching_comparison": "按本解法的具体操作判断先修成本；不代表实际学生表现。",
+      "source_pdf_pages": [
+        215,
+        216
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v12.gaolian2019.op1",
+        "ineq.v12.gaolian2019.op2",
+        "ineq.v12.gaolian2019.op3"
+      ],
+      "method_links": [
+        {
+          "section": "4.10",
+          "relationship": "research association; not necessarily independent method"
+        },
+        {
+          "section": "5.9",
+          "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v12.gaolian2019.op1",
+      "solution_id": "ineq.v12.gaolian2019.s1",
+      "name": "二步差平方分解",
+      "role": "breakthrough",
+      "mathematical_content": "2f=四个端点平方+二步差平方和",
+      "prerequisites": [
+        "平方展开",
+        "边界计数"
+      ],
+      "four_dimensions": {
+        "knowledge": "平方展开；边界计数",
+        "operation": "2f=四个端点平方+二步差平方和",
+        "discovery": "将原二次型拆成奇偶链的能量和端点",
+        "understanding": "最后一个差单列"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.gaolian2019.op2",
+      "solution_id": "ineq.v12.gaolian2019.s1",
+      "name": "离散降次保留关键边界",
+      "role": "breakthrough",
+      "mathematical_content": "f≥(t−49)²+7400",
+      "prerequisites": [
+        "整数u²≥u",
+        "望远镜"
+      ],
+      "four_dimensions": {
+        "knowledge": "整数u²≥u；望远镜",
+        "operation": "f≥(t−49)²+7400",
+        "discovery": "前缀差可降次，最后一跳决定最优t",
+        "understanding": "实数不能使用u²≥u"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.gaolian2019.op3",
+      "solution_id": "ineq.v12.gaolian2019.s1",
+      "name": "等号转重数计数",
+      "role": "support",
+      "mathematical_content": "Σ(mₖ−2)=1920，C(1968,48)",
+      "prerequisites": [
+        "隔板法"
+      ],
+      "four_dimensions": {
+        "knowledge": "隔板法",
+        "operation": "Σ(mₖ−2)=1920，C(1968,48)",
+        "discovery": "二步差≤1迫使每个中间值至少出现两次",
+        "understanding": "必要充分条件均需验证"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "将原二次型拆成奇偶链的能量和端点",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 12264,
+      "source_id": "加试:785",
+      "source": "高联二试2019A第2题",
+      "raw_score": 3.3,
+      "calibrated_score": 3.3,
+      "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+      "question_sha256": "a6618119e073821596ece70e38aa1360773acd9ff748f1db5b347859de37af14",
+      "question_snapshot": "设整数 $a_1, a_2, \\cdots, a_{2019}$ 满足 $$1 = a_1 \\le a_2 \\le \\cdots \\le a_{2019} = 99.$$ 记 $$f = (a_1^2 + a_2^2 + \\cdots + a_{2019}^2) - (a_1 a_3 + a_2 a_4 + a_3 a_5 + \\cdots + a_{2017} a_{2019}).$$ 求 $f$ 的最小值 $f_0$，并确定使 $f = f_0$ 成立的数组 $(a_1, a_2, \\cdots, a_{2019})$ 的个数。"
+    }
+  ],
+  "annotation_status": "v1.2 detailed"
+}

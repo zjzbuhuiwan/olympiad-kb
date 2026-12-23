@@ -1,0 +1,176 @@
+{
+  "id": "ineq.v12.russian2000",
+  "title": "All-Russian 2000 Grade 10 P2",
+  "statement": "n≥2，−1<x₁<…<xₙ<1，Σxᵢ¹³=Σxᵢ。若y₁<…<yₙ，证明Σxᵢ¹³yᵢ<Σxᵢyᵢ。",
+  "equality": "严格，无等号。",
+  "boundary": "若y仅非降，结论变为≤；−1<x<1决定符号。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "5.2"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      239
+    ],
+    "source_label": "All-Russian 2000 Grade 10 P2"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v12.russian2000.s1",
+      "method": "从幂差判断符号",
+      "sections": [
+        "5.2"
+      ],
+      "proof": "令tᵢ=xᵢ¹³−xᵢ，Σt=0，符号由正到负且至少一正一负。因此前缀Tₖ≥0，T₁>0。Abel恒等式Σtᵢyᵢ=Tₙyₙ+Σ_{k<n}Tₖ(yₖ−yₖ₊₁)<0。",
+      "mechanism": "零和前缀与单调权重",
+      "strategy_group": "零和前缀与单调权重",
+      "prerequisites": [
+        "奇次幂",
+        "符号",
+        "离散分部求和",
+        "符号估计"
+      ],
+      "teaching_comparison": "按本解法的具体操作判断先修成本；不代表实际学生表现。",
+      "source_pdf_pages": [
+        239
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v12.russian2000.op1",
+        "ineq.v12.russian2000.op2",
+        "ineq.v12.russian2000.op3"
+      ],
+      "method_links": [
+        {
+          "section": "5.2",
+          "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    },
+    {
+      "id": "ineq.v12.russian2000.s2",
+      "method": "基准点符号配权",
+      "sections": [
+        "5.2"
+      ],
+      "proof": "取h在最后一个负x与第一个正x对应的y之间，因Σt=0，Σtᵢyᵢ=Σtᵢ(yᵢ−h)。每一非零t对应的乘积≤0，至少一项<0。",
+      "mechanism": "同号基准权重",
+      "strategy_group": "同号基准权重",
+      "prerequisites": [
+        "排序",
+        "零和"
+      ],
+      "teaching_comparison": "Abel适合更一般的前缀非负；基准法依赖单次符号切换。",
+      "source_pdf_pages": [
+        239
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v12.russian2000.op4",
+        "ineq.v12.russian2000.op5"
+      ],
+      "method_links": [
+        {
+          "section": "5.2",
+          "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v12.russian2000.op1",
+      "solution_id": "ineq.v12.russian2000.s1",
+      "name": "从幂差判断符号",
+      "role": "breakthrough",
+      "mathematical_content": "tᵢ先正后负，Σt=0⇒Tₖ≥0",
+      "prerequisites": [
+        "奇次幂",
+        "符号"
+      ],
+      "four_dimensions": {
+        "knowledge": "奇次幂；符号",
+        "operation": "tᵢ先正后负，Σt=0⇒Tₖ≥0",
+        "discovery": "整体零和约束与排序暗示前缀非负",
+        "understanding": "严格性需要非零t"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.russian2000.op2",
+      "solution_id": "ineq.v12.russian2000.s1",
+      "name": "Abel变换",
+      "role": "support",
+      "mathematical_content": "Σtᵢyᵢ=ΣTₖ(yₖ−yₖ₊₁)",
+      "prerequisites": [
+        "离散分部求和"
+      ],
+      "four_dimensions": {
+        "knowledge": "离散分部求和",
+        "operation": "Σtᵢyᵢ=ΣTₖ(yₖ−yₖ₊₁)",
+        "discovery": null,
+        "understanding": "前缀乘非正权"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.russian2000.op3",
+      "solution_id": "ineq.v12.russian2000.s1",
+      "name": "定位严格项",
+      "role": "routine",
+      "mathematical_content": "T₁>0且y₁−y₂<0",
+      "prerequisites": [
+        "符号估计"
+      ],
+      "four_dimensions": {
+        "knowledge": "符号估计",
+        "operation": "T₁>0且y₁−y₂<0",
+        "discovery": null,
+        "understanding": "不是每项都须严格"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.russian2000.op4",
+      "solution_id": "ineq.v12.russian2000.s2",
+      "name": "选择符号切换基准",
+      "role": "breakthrough",
+      "mathematical_content": "选择h使正t对应y<h，负t对应y>h",
+      "prerequisites": [
+        "排序",
+        "零和"
+      ],
+      "four_dimensions": {
+        "knowledge": "排序；零和",
+        "operation": "选择h使正t对应y<h，负t对应y>h",
+        "discovery": "不必计算全部前缀，只需利用单次符号切换",
+        "understanding": "零项不影响"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.russian2000.op5",
+      "solution_id": "ineq.v12.russian2000.s2",
+      "name": "逐项符号求和",
+      "role": "routine",
+      "mathematical_content": "Σt(y−h)<0",
+      "prerequisites": [
+        "零和"
+      ],
+      "four_dimensions": {
+        "knowledge": "零和",
+        "operation": "Σt(y−h)<0",
+        "discovery": null,
+        "understanding": "基准常数项消去"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "整体零和约束与排序暗示前缀非负",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.2 detailed"
+}

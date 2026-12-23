@@ -1,0 +1,93 @@
+{
+  "id": "ineq.v12.russian1993",
+  "title": "Russian Federal 1993 Grade 9 P1",
+  "statement": "实数a,b，证明a²+ab+b²≥3(a+b−1)。",
+  "equality": "当且仅当a=b=1。",
+  "boundary": "对任意实数成立；平移后交叉项不必非负。",
+  "application_level": "basic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "5.7"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      262,
+      263
+    ],
+    "source_label": "Russian Federal 1993 Grade 9 P1"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v12.russian1993.s1",
+      "method": "平移到等号点",
+      "sections": [
+        "5.7"
+      ],
+      "proof": "令u=a−1,v=b−1。两边差=u²+uv+v²=[u²+v²+(u+v)²]/2≥0。",
+      "mechanism": "中心化配方",
+      "strategy_group": "中心化配方",
+      "prerequisites": [
+        "二次式配方",
+        "完全平方"
+      ],
+      "teaching_comparison": "按本解法的具体操作判断先修成本；不代表实际学生表现。",
+      "source_pdf_pages": [
+        262,
+        263
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v12.russian1993.op1",
+        "ineq.v12.russian1993.op2"
+      ],
+      "method_links": [
+        {
+          "section": "5.7",
+          "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v12.russian1993.op1",
+      "solution_id": "ineq.v12.russian1993.s1",
+      "name": "平移到等号点",
+      "role": "breakthrough",
+      "mathematical_content": "u=a−1,v=b−1",
+      "prerequisites": [
+        "二次式配方"
+      ],
+      "four_dimensions": {
+        "knowledge": "二次式配方",
+        "operation": "u=a−1,v=b−1",
+        "discovery": "线性系数对称且猜测a=b=1使差为零",
+        "understanding": "可由线性方程求驻点"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.russian1993.op2",
+      "solution_id": "ineq.v12.russian1993.s1",
+      "name": "平方和重组",
+      "role": "routine",
+      "mathematical_content": "u²+uv+v²=(u²+v²+(u+v)²)/2",
+      "prerequisites": [
+        "完全平方"
+      ],
+      "four_dimensions": {
+        "knowledge": "完全平方",
+        "operation": "u²+uv+v²=(u²+v²+(u+v)²)/2",
+        "discovery": null,
+        "understanding": "全部平方非负"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "线性系数对称且猜测a=b=1使差为零",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.2 detailed"
+}

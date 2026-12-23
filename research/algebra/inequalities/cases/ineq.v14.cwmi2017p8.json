@@ -1,0 +1,127 @@
+{
+  "id": "ineq.v14.cwmi2017p8",
+  "title": "CWMI 2017 P8",
+  "statement": "正数a₁,…,aₙ，n≥2。证明Σ max(a₁,…,aᵢ)min(aᵢ,…,aₙ)≤ n/(2√(n−1)) Σaᵢ²。",
+  "equality": "常数尖锐，首项√(n−1)t、其余t为见证；n≥3时任一最大元在k>1会给严格界，故该见证是全部等号；n=2时a₁≤a₂恒等。",
+  "boundary": "不能忽略原尾部最小值跨切点；n=2等号特殊。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "6.2"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      298,
+      299
+    ],
+    "source_label": "CWMI 2017 P8"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v14.cwmi2017p8.s1",
+      "method": "首项极大特例",
+      "sections": [
+        "6.2"
+      ],
+      "proof": "记c₁=1,cₘ=m/(2√(m−1))(m≥2)，非降且m≥3严格。若最大元M位于首项，则左边≤M[m/(m−1)]Σ_{i=2}^m aᵢ≤cₘ(M²+Σ_{i=2}^m aᵢ²)，先AM–GM再柯西。等号可取M=√(m−1)t，其余t>0。一般取最大元aₖ=M；若k=m，前m−1项的尾最小值不变，末项M²；若1<k<m，前k−1项的尾最小值至多截断后的尾最小值，而后m−k+1项前缀最大值均M，可用首项最大情形。强归纳，两段各自系数≤cₘ。n=1的子段恒等。",
+      "mechanism": "最大元切断与规模系数",
+      "strategy_group": "最大元切断与规模系数",
+      "prerequisites": [
+        "极值",
+        "AM-GM",
+        "柯西",
+        "强归纳",
+        "尾最小值",
+        "一元单调",
+        "等号"
+      ],
+      "teaching_comparison": "数学研究记录；按实际任务选择证明与解释方式，不预设评分或学生能力。",
+      "source_pdf_pages": [
+        298,
+        299
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v14.cwmi2017p8.op1",
+        "ineq.v14.cwmi2017p8.op2",
+        "ineq.v14.cwmi2017p8.op3"
+      ],
+      "method_links": [
+        {
+          "section": "6.2",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "正数组",
+        "invariant": "子段顺序",
+        "progress": "每个子段≤自己的系数乘平方和",
+        "closure": "前段尾最小比较方向正确",
+        "termination": "强归纳至长度1或2"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v14.cwmi2017p8.op1",
+      "solution_id": "ineq.v14.cwmi2017p8.s1",
+      "name": "首项极大特例",
+      "role": "breakthrough",
+      "mathematical_content": "M m/(m−1) Σ尾项≤cₘ Σa²",
+      "prerequisites": [
+        "极值",
+        "AM-GM",
+        "柯西"
+      ],
+      "four_dimensions": {
+        "knowledge": "极值；AM-GM；柯西",
+        "operation": "M m/(m−1) Σ尾项≤cₘ Σa²",
+        "discovery": "前缀最大固定，使尾最小和可以直接比较",
+        "understanding": "长度1另定义"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.cwmi2017p8.op2",
+      "solution_id": "ineq.v14.cwmi2017p8.s1",
+      "name": "从全局最大处切断",
+      "role": "breakthrough",
+      "mathematical_content": "前段用归纳，后段用首项最大引理",
+      "prerequisites": [
+        "强归纳",
+        "尾最小值"
+      ],
+      "four_dimensions": {
+        "knowledge": "强归纳；尾最小值",
+        "operation": "前段用归纳，后段用首项最大引理",
+        "discovery": "最大元左右两段的前缀结构不同",
+        "understanding": "最大在末尾时尾段只有一项"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.cwmi2017p8.op3",
+      "solution_id": "ineq.v14.cwmi2017p8.s1",
+      "name": "系数单调与尖锐性",
+      "role": "support",
+      "mathematical_content": "c₁=c₂=1，cₘ严格增(m≥2)",
+      "prerequisites": [
+        "一元单调",
+        "等号"
+      ],
+      "four_dimensions": {
+        "knowledge": "一元单调；等号",
+        "operation": "c₁=c₂=1，cₘ严格增(m≥2)",
+        "discovery": null,
+        "understanding": "比较子问题规模"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "前缀最大固定，使尾最小和可以直接比较",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.4 detailed"
+}

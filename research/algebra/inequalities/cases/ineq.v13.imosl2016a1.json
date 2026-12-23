@@ -1,0 +1,146 @@
+{
+  "id": "ineq.v13.imosl2016a1",
+  "title": "IMOSL 2016 A1",
+  "statement": "正数a,b,c满足min(ab,bc,ca)≥1。证明∛[(1+a²)(1+b²)(1+c²)]≤1+[(a+b+c)/3]²。",
+  "equality": "当且仅当a=b=c（且共同值≥1）；不等两数使第一步严格。",
+  "boundary": "若没有xy≥1，平均化差值可为负。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "7.8"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      365
+    ],
+    "source_label": "IMOSL 2016 A1"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v13.imosl2016a1.s1",
+      "method": "构造局部平均化差值",
+      "sections": [
+        "7.8"
+      ],
+      "proof": "取最大、最小两数x,y，替为t=(x+y)/2。差(1+t²)²−(1+x²)(1+y²)=(x−y)²(x²+y²+6xy−8)/16≥0，因为xy≥1。新两数积t²≥xy，另一数z有zt=(zx+zy)/2≥1，和不变。记均值d及方差能量V=Σ(a−d)²，极差R，单步V减R²/2，且V≤R²，故V新≤V/2。连续性给极限全等目标界。",
+      "mechanism": "保约束的极端平均化与势函数",
+      "strategy_group": "保约束的极端平均化与势函数",
+      "prerequisites": [
+        "配方",
+        "AM-GM",
+        "均值",
+        "乘积约束",
+        "方差",
+        "极差"
+      ],
+      "teaching_comparison": "关注局部构造的动机、合法性及全局证明义务；非学生实测。",
+      "source_pdf_pages": [
+        365
+      ],
+      "origin": "source-informed independent re-derivation",
+      "operation_ids": [
+        "ineq.v13.imosl2016a1.op1",
+        "ineq.v13.imosl2016a1.op2",
+        "ineq.v13.imosl2016a1.op3"
+      ],
+      "method_links": [
+        {
+          "section": "7.8",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "正数，任意两项积≥1",
+        "invariant": "总和",
+        "progress": "乘积不减；V至少减半",
+        "closure": "两两乘积条件始终保持",
+        "termination": "V几何收敛至0；连续性"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v13.imosl2016a1.op1",
+      "solution_id": "ineq.v13.imosl2016a1.s1",
+      "name": "构造局部平均化差值",
+      "role": "breakthrough",
+      "mathematical_content": "差=(x−y)²(x²+y²+6xy−8)/16",
+      "prerequisites": [
+        "配方",
+        "AM-GM"
+      ],
+      "four_dimensions": {
+        "knowledge": "配方；AM-GM",
+        "operation": "差=(x−y)²(x²+y²+6xy−8)/16",
+        "discovery": "目标乘积中两个因子可在固定和时配成平方",
+        "understanding": "xy≥1保证系数非负"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.imosl2016a1.op2",
+      "solution_id": "ineq.v13.imosl2016a1.s1",
+      "name": "逐条核验可行性",
+      "role": "breakthrough",
+      "mathematical_content": "t²≥xy，zt≥1",
+      "prerequisites": [
+        "均值",
+        "乘积约束"
+      ],
+      "four_dimensions": {
+        "knowledge": "均值；乘积约束",
+        "operation": "t²≥xy，zt≥1",
+        "discovery": null,
+        "understanding": "只保持总和不够"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.imosl2016a1.op3",
+      "solution_id": "ineq.v13.imosl2016a1.s1",
+      "name": "构造收敛势函数",
+      "role": "breakthrough",
+      "mathematical_content": "V新≤V/2",
+      "prerequisites": [
+        "方差",
+        "极差"
+      ],
+      "four_dimensions": {
+        "knowledge": "方差；极差",
+        "operation": "V新≤V/2",
+        "discovery": "平均化未必有限步全等，使用平方偏差定量下降",
+        "understanding": "连续性把极限传回目标"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "目标乘积中两个因子可在固定和时配成平方",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 9497,
+      "source_id": "加试:1340",
+      "source": "IMOSL代数2016第1题",
+      "raw_score": 3.4,
+      "calibrated_score": 3.4,
+      "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+      "question_sha256": "43bf76e086434901d997a003fb355687c3ddbbe70f0008f347da3d5ec091ea92",
+      "question_snapshot": "设正实数 $a, b, c$ 满足 $\\min\\{ab, bc, ca\\} \\ge 1$. 求证：\n\\[\n\\sqrt[3]{(a^2+1)(b^2+1)(c^2+1)} \\le \\left(\\frac{a + b + c}{3}\\right)^2 + 1.\n\\]"
+    },
+    {
+      "bank": "aops",
+      "id": 21154,
+      "source_id": "aops:20260823205341807768_8652",
+      "source": "2016 IMO Shortlist | International Contests | IMO Shortlist",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+      "question_sha256": "34d0794704cde3fdbc7b5aac6e37295819b6a03f46f88d50604782762a601807",
+      "question_snapshot": "设 $a$、$b$、$c$ 为正实数，且满足 $\\min(ab,bc,ca) \\ge 1$。证明 $$ \\sqrt[3]{(a^2+1)(b^2+1)(c^2+1)} \\le \\left(\\frac{a+b+c}{3}\\right)^2 + 1. $$  \n由亚美尼亚的 Tigran Margaryan 提出"
+    }
+  ],
+  "annotation_status": "v1.3 detailed"
+}

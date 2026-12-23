@@ -1,0 +1,225 @@
+{
+  "id": "ineq.v13.romania1999",
+  "title": "Romania TST 1999 P4",
+  "statement": "正数a₁,…,aₙ，∏aᵢ=1。证明Σ1/(n−1+aᵢ)≤1。",
+  "equality": "n=1或2时原式恒等；n≥3全等取等（亦可由冻结法严格性证明）。",
+  "boundary": "n=2原题恒等，不能误判全等唯一。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "6.4",
+    "7.8"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      303,
+      304,
+      364
+    ],
+    "source_label": "Romania TST 1999 P4"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v13.romania1999.s1",
+      "method": "引入自由参数k",
+      "sections": [
+        "6.4",
+        "7.8"
+      ],
+      "proof": "加强为k≥n−1时Σ1/(k+aᵢ)≤n/(k+1)。n=1恒等。对n+1项取最大aₙ₊₁≥1，置t=(∏_{i≤n}aᵢ)^{1/n}≤1，归一化aᵢ/t及k/t≥n；前n项≤n/(k+t)，末项=tⁿ/(ktⁿ+1)。通分差(n+1)/(k+1)−n/(k+t)−tⁿ/(ktⁿ+1)=(t−1)² Σ_{j=0}^{n−1}[k(j+1)−n+j]tʲ/[(k+1)(k+t)(ktⁿ+1)]≥0。取k=n−1。",
+      "mechanism": "加强命题与归一化再赋值",
+      "strategy_group": "加强命题与归一化再赋值",
+      "prerequisites": [
+        "归纳法",
+        "加强命题",
+        "几何平均",
+        "代数",
+        "通分",
+        "多项式"
+      ],
+      "teaching_comparison": "关注局部构造的动机、合法性及全局证明义务；非学生实测。",
+      "source_pdf_pages": [
+        303,
+        304,
+        364
+      ],
+      "origin": "source-informed independent re-derivation",
+      "operation_ids": [
+        "ineq.v13.romania1999.op1",
+        "ineq.v13.romania1999.op2",
+        "ineq.v13.romania1999.op3"
+      ],
+      "method_links": [
+        {
+          "section": "6.4",
+          "relationship": "research association"
+        },
+        {
+          "section": "7.8",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "正数乘积1；加强参数k≥n−1",
+        "invariant": "归一化后乘积1",
+        "progress": "前n项由较强命题控制",
+        "closure": "k/t≥n",
+        "termination": "归纳至n=1"
+      }
+    },
+    {
+      "id": "ineq.v13.romania1999.s2",
+      "method": "跨1配对冻结",
+      "sections": [
+        "7.8"
+      ],
+      "proof": "n=1,2恒等。设n≥3,k=n−1。若非全1选a<1<b。若1/(k+a)+1/(k+b)≤1/k，则其余n−2项各<1/k，总和<1。否则由通分ab<k²，替换(a,b)为(1,ab)使和严格增，差为(a−1)(b−1)(ab−k²)/[(k+1)(k+a)(k+b)(k+ab)]。保持乘积且非1项数至少减1。有限步后全1或在前一分支终止，原和≤1，非全1严格。",
+      "mechanism": "跨1冻结与有限下降",
+      "strategy_group": "跨1冻结与有限下降",
+      "prerequisites": [
+        "乘积约束",
+        "分式通分",
+        "有限下降"
+      ],
+      "teaching_comparison": "与加强命题的归纳不同，本法不扩大参数域，但必须按局部差值的符号分支，并证明有限终止。",
+      "source_pdf_pages": [
+        364
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v13.romania1999.op4",
+        "ineq.v13.romania1999.op5",
+        "ineq.v13.romania1999.op6"
+      ],
+      "method_links": [
+        {
+          "section": "7.8",
+          "relationship": "source method"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "正数组乘积1，n≥3",
+        "invariant": "乘积及长度",
+        "progress": "和不减或直接证毕",
+        "closure": "替换后正且乘积1",
+        "termination": "非1变量数严格减少"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v13.romania1999.op1",
+      "solution_id": "ineq.v13.romania1999.s1",
+      "name": "引入自由参数k",
+      "role": "breakthrough",
+      "mathematical_content": "改证k≥n−1的一族不等式",
+      "prerequisites": [
+        "归纳法",
+        "加强命题"
+      ],
+      "four_dimensions": {
+        "knowledge": "归纳法；加强命题",
+        "operation": "改证k≥n−1的一族不等式",
+        "discovery": "固定n−1的分母参数在归一化后不能保持原形式",
+        "understanding": "参数域须随维数调整"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.romania1999.op2",
+      "solution_id": "ineq.v13.romania1999.s1",
+      "name": "取最大元并缩放",
+      "role": "breakthrough",
+      "mathematical_content": "aᵢ→aᵢ/t,k→k/t",
+      "prerequisites": [
+        "几何平均",
+        "代数"
+      ],
+      "four_dimensions": {
+        "knowledge": "几何平均；代数",
+        "operation": "aᵢ→aᵢ/t,k→k/t",
+        "discovery": "删最大元后剩余乘积≤1，缩放可恢复乘积1",
+        "understanding": "k/t足够大"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.romania1999.op3",
+      "solution_id": "ineq.v13.romania1999.s1",
+      "name": "构造剩余参数证书",
+      "role": "support",
+      "mathematical_content": "余项=(t−1)²乘非负系数和",
+      "prerequisites": [
+        "通分",
+        "多项式"
+      ],
+      "four_dimensions": {
+        "knowledge": "通分；多项式",
+        "operation": "余项=(t−1)²乘非负系数和",
+        "discovery": null,
+        "understanding": "n=1且k=1时系数为零"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.romania1999.op4",
+      "solution_id": "ineq.v13.romania1999.s2",
+      "name": "选择跨越1的两项",
+      "role": "breakthrough",
+      "mathematical_content": "选a<1<b，令k=n−1",
+      "prerequisites": [
+        "乘积约束",
+        "符号"
+      ],
+      "four_dimensions": {
+        "knowledge": "乘积约束；符号",
+        "operation": "选a<1<b，令k=n−1",
+        "discovery": "总乘积1，非全等时必有一小一大",
+        "understanding": "不能任意配对"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.romania1999.op5",
+      "solution_id": "ineq.v13.romania1999.s2",
+      "name": "局部差值分支",
+      "role": "breakthrough",
+      "mathematical_content": "若两原分式和≤1/k则直接结束；否则ab<k²，差=(a−1)(b−1)(ab−k²)/[(k+1)(k+a)(k+b)(k+ab)]>0",
+      "prerequisites": [
+        "分式通分",
+        "正分母"
+      ],
+      "four_dimensions": {
+        "knowledge": "分式通分；正分母",
+        "operation": "若两原分式和≤1/k则直接结束；否则ab<k²，差=(a−1)(b−1)(ab−k²)/[(k+1)(k+a)(k+b)(k+ab)]>0",
+        "discovery": "替换为1,ab后冻结一项，但差值符号依赖ab",
+        "understanding": "n=2时另有恒等；直接结束时n≥3其余各项严格<1/k"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.romania1999.op6",
+      "solution_id": "ineq.v13.romania1999.s2",
+      "name": "有限步冻结",
+      "role": "support",
+      "mathematical_content": "不等于1的变量数至少减一；最终全1",
+      "prerequisites": [
+        "单调量",
+        "计数"
+      ],
+      "four_dimensions": {
+        "knowledge": "单调量；计数",
+        "operation": "不等于1的变量数至少减一；最终全1",
+        "discovery": null,
+        "understanding": "不是无限平均化"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "固定n−1的分母参数在归一化后不能保持原形式",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.3 detailed"
+}

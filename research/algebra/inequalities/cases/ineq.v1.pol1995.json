@@ -1,0 +1,48 @@
+{
+  "id": "ineq.v1.pol1995",
+  "title": "Polish 3rd Round 1995 P4",
+  "sections": [
+    "1.1"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      7
+    ],
+    "source_label": "Polish 3rd Round 1995 P4",
+    "printed_pages": [
+      2
+    ]
+  },
+  "statement": "x_i>0，Σ1/x_i=n。求 Σ x_i^i/i 的最小值。",
+  "equality": "全部 x_i=1，最小值为调和和 H_n。",
+  "operations": [
+    {
+      "id": "ineq.v1.pol1995.op1",
+      "name": "AM–GM 补逆数"
+    },
+    {
+      "id": "ineq.v1.pol1995.op2",
+      "name": "利用约束消项"
+    }
+  ],
+  "discovery": "已知的是逆数和，补项应选择 1/x_i，而非固定常数。",
+  "boundary": "分母要求严格正；逐项等号必须同时成立。",
+  "application_level": "fluent",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "solutions": [
+    {
+      "id": "ineq.v1.pol1995.s1",
+      "method": "AM–GM 补逆数",
+      "proof": "对 x_i^i 与 i 个 1/x_i 作 AM–GM，乘积为1，故 x_i^i+i/x_i≥i+1。除以 i 求和，利用 Σ1/x_i=n，得下界 Σ1/i。",
+      "origin": "source-informed re-derivation",
+      "section_status": "case-level only; proof-level mapping pending",
+      "strategy_group": null
+    }
+  ],
+  "database_links": [],
+  "teaching_evidence_status": "problem-based hypothesis; no student observations",
+  "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
+  "annotation_status": "v1.0 original; detailed annotation pending"
+}

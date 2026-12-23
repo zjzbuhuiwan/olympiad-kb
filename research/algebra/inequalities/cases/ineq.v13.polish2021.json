@@ -1,0 +1,119 @@
+{
+  "id": "ineq.v13.polish2021",
+  "title": "Polish 3rd Round 2021 P2",
+  "statement": "对0≤i≤j≤n有实数f(i,j)，f(i,i)=0，且i≤j≤k≤ℓ时0≤f(i,ℓ)≤2max{f(i,j),f(j,k),f(k,ℓ)}。证明f(0,n)≤2Σf(k−1,k)。",
+  "equality": "本档证明所给界，不主张最佳常数或全部等号。",
+  "boundary": "中位边不能计入两侧。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "6.2"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      300
+    ],
+    "source_label": "Polish 3rd Round 2021 P2"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v13.polish2021.s1",
+      "method": "选择加权中位边",
+      "sections": [
+        "6.2"
+      ],
+      "proof": "对区间长强归纳。设边权wₖ≥0，总和S；取第一个使前缀和≥S/2的边j（S=0取j=1），于是左右去掉该边后的总权≤S/2。归纳得f(0,j−1),f(j,n)≤S，中间f(j−1,j)=wⱼ≤S；三段条件完成证明。",
+      "mechanism": "加权中位切断",
+      "strategy_group": "加权中位切断",
+      "prerequisites": [
+        "前缀和",
+        "非负权",
+        "强归纳",
+        "最大值"
+      ],
+      "teaching_comparison": "关注局部构造的动机、合法性及全局证明义务；非学生实测。",
+      "source_pdf_pages": [
+        300
+      ],
+      "origin": "source-informed independent re-derivation",
+      "operation_ids": [
+        "ineq.v13.polish2021.op1",
+        "ineq.v13.polish2021.op2",
+        "ineq.v13.polish2021.op3"
+      ],
+      "method_links": [
+        {
+          "section": "6.2",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "非负区间函数",
+        "invariant": "原三段公理与边权",
+        "progress": "两侧控制量≤S/2",
+        "closure": "左右区间长度严格下降",
+        "termination": "强归纳"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v13.polish2021.op1",
+      "solution_id": "ineq.v13.polish2021.s1",
+      "name": "选择加权中位边",
+      "role": "breakthrough",
+      "mathematical_content": "左右权各≤S/2",
+      "prerequisites": [
+        "前缀和",
+        "非负权"
+      ],
+      "four_dimensions": {
+        "knowledge": "前缀和；非负权",
+        "operation": "左右权各≤S/2",
+        "discovery": "递归因子2要求两侧权重不超过一半，中心边可直接控制",
+        "understanding": "按权重而非按长度"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.polish2021.op2",
+      "solution_id": "ineq.v13.polish2021.s1",
+      "name": "对子区间归纳",
+      "role": "support",
+      "mathematical_content": "左右f≤2×S/2",
+      "prerequisites": [
+        "强归纳"
+      ],
+      "four_dimensions": {
+        "knowledge": "强归纳",
+        "operation": "左右f≤2×S/2",
+        "discovery": null,
+        "understanding": "零长度用f(i,i)=0"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.polish2021.op3",
+      "solution_id": "ineq.v13.polish2021.s1",
+      "name": "三段合并",
+      "role": "routine",
+      "mathematical_content": "2max≤2S",
+      "prerequisites": [
+        "最大值"
+      ],
+      "four_dimensions": {
+        "knowledge": "最大值",
+        "operation": "2max≤2S",
+        "discovery": null,
+        "understanding": "S=0也成立"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "递归因子2要求两侧权重不超过一半，中心边可直接控制",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.3 detailed"
+}

@@ -1,0 +1,100 @@
+{
+  "id": "ineq.v13.iran2020",
+  "title": "Iran 3rd Round 2020 A2",
+  "statement": "实数向量a,b,c∈Rⁿ。证明‖3a−b−c‖+‖3b−c−a‖+‖3c−a−b‖≥‖a‖+‖b‖+‖c‖（欧氏范数）。",
+  "equality": "当且仅当X,Y,Z均为某同一向量的非负倍数（含零；等价于每个三角不等式取等）。",
+  "boundary": "欧氏等号不能直接推广至所有范数。",
+  "application_level": "fluent",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "7.6"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      345,
+      346
+    ],
+    "source_label": "Iran 3rd Round 2020 A2"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v13.iran2020.s1",
+      "method": "反解线性关系",
+      "sections": [
+        "7.6"
+      ],
+      "proof": "设X=3a−b−c、Y=3b−c−a、Z=3c−a−b。反解a=(2X+Y+Z)/4及循环式。由三角不等式，‖a‖≤(2‖X‖+‖Y‖+‖Z‖)/4；求和即得。",
+      "mechanism": "向量双随机均化",
+      "strategy_group": "向量双随机均化",
+      "prerequisites": [
+        "向量线性组合",
+        "三角不等式"
+      ],
+      "teaching_comparison": "关注局部构造的动机、合法性及全局证明义务；非学生实测。",
+      "source_pdf_pages": [
+        345,
+        346
+      ],
+      "origin": "source-informed independent re-derivation",
+      "operation_ids": [
+        "ineq.v13.iran2020.op1",
+        "ineq.v13.iran2020.op2"
+      ],
+      "method_links": [
+        {
+          "section": "7.6",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "实向量",
+        "invariant": "向量总和",
+        "progress": "三角不等式",
+        "closure": "反解为凸组合",
+        "termination": "一次反解"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v13.iran2020.op1",
+      "solution_id": "ineq.v13.iran2020.s1",
+      "name": "反解线性关系",
+      "role": "breakthrough",
+      "mathematical_content": "a=(2X+Y+Z)/4",
+      "prerequisites": [
+        "向量线性组合"
+      ],
+      "four_dimensions": {
+        "knowledge": "向量线性组合",
+        "operation": "a=(2X+Y+Z)/4",
+        "discovery": "目标是范数和，尝试把旧向量表示为新向量的凸组合",
+        "understanding": "系数非负且行列和1"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.iran2020.op2",
+      "solution_id": "ineq.v13.iran2020.s1",
+      "name": "范数凸性求和",
+      "role": "support",
+      "mathematical_content": "三组加权界的列权相消",
+      "prerequisites": [
+        "三角不等式"
+      ],
+      "four_dimensions": {
+        "knowledge": "三角不等式",
+        "operation": "三组加权界的列权相消",
+        "discovery": null,
+        "understanding": "适用于任意范数，但等号刻画依赖严格凸性"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "目标是范数和，尝试把旧向量表示为新向量的凸组合",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.3 detailed"
+}

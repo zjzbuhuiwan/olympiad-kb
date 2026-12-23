@@ -1,0 +1,124 @@
+{
+  "id": "ineq.v12.baltic1990",
+  "title": "Baltic Way 1990 P4",
+  "statement": "实数a₁,…,aₙ，证明Σ_{i,j}aᵢaⱼ/(i+j−1)≥0。",
+  "equality": "当且仅当所有aᵢ=0。",
+  "boundary": "有限和可交换；连续平方积分为零推出多项式恒零。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "5.6"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      259
+    ],
+    "source_label": "Baltic Way 1990 P4"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v12.baltic1990.s1",
+      "method": "识别分母指数核",
+      "sections": [
+        "5.6"
+      ],
+      "proof": "令P(t)=Σaᵢt^(i−1)，利用1/(i+j−1)=∫₀¹t^(i+j−2)dt。交换有限和与积分，原式=∫₀¹P(t)²dt≥0。",
+      "mechanism": "积分平方证书",
+      "strategy_group": "积分平方证书",
+      "prerequisites": [
+        "幂函数积分",
+        "有限求和交换",
+        "连续函数",
+        "多项式"
+      ],
+      "teaching_comparison": "按本解法的具体操作判断先修成本；不代表实际学生表现。",
+      "source_pdf_pages": [
+        259
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v12.baltic1990.op1",
+        "ineq.v12.baltic1990.op2",
+        "ineq.v12.baltic1990.op3"
+      ],
+      "method_links": [
+        {
+          "section": "5.6",
+          "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v12.baltic1990.op1",
+      "solution_id": "ineq.v12.baltic1990.s1",
+      "name": "识别分母指数核",
+      "role": "breakthrough",
+      "mathematical_content": "1/(i+j−1)=∫t^(i−1)t^(j−1)",
+      "prerequisites": [
+        "幂函数积分"
+      ],
+      "four_dimensions": {
+        "knowledge": "幂函数积分",
+        "operation": "1/(i+j−1)=∫t^(i−1)t^(j−1)",
+        "discovery": "i+j−1可视为幂积分的分母，指数可拆为两个指标之和",
+        "understanding": "有理分母不是独立逐项估计"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.baltic1990.op2",
+      "solution_id": "ineq.v12.baltic1990.s1",
+      "name": "双和合成平方",
+      "role": "support",
+      "mathematical_content": "ΣΣaᵢaⱼt^(i+j−2)=P²",
+      "prerequisites": [
+        "有限求和交换"
+      ],
+      "four_dimensions": {
+        "knowledge": "有限求和交换",
+        "operation": "ΣΣaᵢaⱼt^(i+j−2)=P²",
+        "discovery": null,
+        "understanding": "负系数也可处理"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.baltic1990.op3",
+      "solution_id": "ineq.v12.baltic1990.s1",
+      "name": "零积分等号",
+      "role": "routine",
+      "mathematical_content": "P≡0",
+      "prerequisites": [
+        "连续函数",
+        "多项式"
+      ],
+      "four_dimensions": {
+        "knowledge": "连续函数；多项式",
+        "operation": "P≡0",
+        "discovery": null,
+        "understanding": "不能仅从某个积分点取零推结论"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "i+j−1可视为幂积分的分母，指数可拆为两个指标之和",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 17759,
+      "source_id": "aops:20260823205341777464_5257",
+      "source": "International Contests | Baltic Way | 1990 Baltic Way",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+      "question_sha256": "016b92b50b4c077d252ea131ef8c01065f17c2765109eb96268bfe6486b4d4b8",
+      "question_snapshot": "证明：对于任意实数 $a_1, a_2, \\dots , a_n$ ，\n\n\\[ \\sum_{i,j=1}^n \\frac{a_ia_j}{i+j-1}\\ge 0.\\]"
+    }
+  ],
+  "annotation_status": "v1.2 detailed"
+}

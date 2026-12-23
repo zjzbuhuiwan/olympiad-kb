@@ -1,0 +1,114 @@
+{
+  "id": "ineq.v12.iran2016",
+  "title": "Iran 2nd Round 2016 P1",
+  "statement": "0<a≤b≤c，证明(c−a)²/(6c)≤(a+b+c)/3−3/(1/a+1/b+1/c)。",
+  "equality": "当且仅当a=b=c（不全等则B≥0时至少一个正系数短差项正；B<0时C+2B>0且A+2B>0）。",
+  "boundary": "负系数乘上界时方向反转；SOS形式不代表每项系数都非负。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "5.8"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      269
+    ],
+    "source_label": "Iran 2nd Round 2016 P1"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v12.iran2016.s1",
+      "method": "AM-HM差转加权平方",
+      "sections": [
+        "5.8"
+      ],
+      "proof": "记q=ab+bc+ca。差Q=A(a−b)²+B(c−a)²+C(b−c)²，其中A=c/(3q), B=b/(3q)−1/(6c), C=a/(3q)。若B≥0显然；若B<0，用(c−a)²≤2[(b−a)²+(c−b)²]，得Q≥(A+2B)(a−b)²+(C+2B)(b−c)²。C+2B=b(c−a)/(3cq)≥0，A≥C。",
+      "mechanism": "负系数补偿",
+      "strategy_group": "负系数补偿",
+      "prerequisites": [
+        "通分",
+        "平方差",
+        "柯西",
+        "序关系",
+        "代数通分"
+      ],
+      "teaching_comparison": "按本解法的具体操作判断先修成本；不代表实际学生表现。",
+      "source_pdf_pages": [
+        269
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v12.iran2016.op1",
+        "ineq.v12.iran2016.op2",
+        "ineq.v12.iran2016.op3"
+      ],
+      "method_links": [
+        {
+          "section": "5.8",
+          "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v12.iran2016.op1",
+      "solution_id": "ineq.v12.iran2016.s1",
+      "name": "AM-HM差转加权平方",
+      "role": "breakthrough",
+      "mathematical_content": "Q=A短差²+B长差²+C短差²",
+      "prerequisites": [
+        "通分",
+        "平方差"
+      ],
+      "four_dimensions": {
+        "knowledge": "通分；平方差",
+        "operation": "Q=A短差²+B长差²+C短差²",
+        "discovery": "均值之差自然出现差平方，目标是扣除长差项",
+        "understanding": "B可能负"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.iran2016.op2",
+      "solution_id": "ineq.v12.iran2016.s1",
+      "name": "按系数符号分情况",
+      "role": "breakthrough",
+      "mathematical_content": "B<0时B长差²≥2B(短差平方和)",
+      "prerequisites": [
+        "柯西",
+        "序关系"
+      ],
+      "four_dimensions": {
+        "knowledge": "柯西；序关系",
+        "operation": "B<0时B长差²≥2B(短差平方和)",
+        "discovery": "用两短差控制长差，负权时转为下界",
+        "understanding": "方向依赖B符号"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.iran2016.op3",
+      "solution_id": "ineq.v12.iran2016.s1",
+      "name": "检查补偿权",
+      "role": "support",
+      "mathematical_content": "C+2B=b(c−a)/(3cq)≥0",
+      "prerequisites": [
+        "代数通分"
+      ],
+      "four_dimensions": {
+        "knowledge": "代数通分",
+        "operation": "C+2B=b(c−a)/(3cq)≥0",
+        "discovery": null,
+        "understanding": "不全等时严格"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "均值之差自然出现差平方，目标是扣除长差项",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.2 detailed"
+}

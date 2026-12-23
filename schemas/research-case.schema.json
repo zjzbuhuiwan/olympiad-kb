@@ -1,0 +1,61 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "research/algebra/inequalities/cases/<id>.json — inequality research case (one problem per file)",
+ "description": "Olympiad-KB v2.0 dataset contract. additionalProperties is allowed for forward-compatible extension.",
+ "type": "object",
+ "required": [],
+ "properties": {
+  "annotation_status": {
+   "type": "string"
+  },
+  "application_level": {
+   "type": "string"
+  },
+  "application_level_scope": {
+   "type": "string"
+  },
+  "boundary": {
+   "type": "string"
+  },
+  "database_links": {
+   "type": "array"
+  },
+  "discovery": {
+   "type": "string"
+  },
+  "equality": {
+   "type": "string"
+  },
+  "id": {
+   "type": "string"
+  },
+  "mathematical_review": {
+   "type": "string"
+  },
+  "operations": {
+   "type": "array"
+  },
+  "sections": {
+   "type": "array"
+  },
+  "solutions": {
+   "type": "array"
+  },
+  "source": {
+   "type": "object"
+  },
+  "statement": {
+   "type": "string"
+  },
+  "teaching_evidence_status": {
+   "type": "string"
+  },
+  "teaching_review": {
+   "type": "string"
+  },
+  "title": {
+   "type": "string"
+  }
+ },
+ "additionalProperties": true
+}

@@ -1,0 +1,61 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "knowledge/nodes.json — math knowledge node",
+ "description": "Olympiad-KB v2.0 dataset contract. additionalProperties is allowed for forward-compatible extension.",
+ "type": "object",
+ "required": [],
+ "properties": {
+  "aliases": {
+   "type": "array"
+  },
+  "annotation_origin": {
+   "type": "string"
+  },
+  "broader_term": {
+   "type": "string"
+  },
+  "construction_basis": {
+   "type": "string"
+  },
+  "coverage_status": {
+   "type": "string"
+  },
+  "definition": {
+   "type": "string"
+  },
+  "diagnostic": {
+   "type": "string"
+  },
+  "domain": {
+   "type": "string"
+  },
+  "id": {
+   "type": "string"
+  },
+  "name": {
+   "type": "string"
+  },
+  "operation_evidence_ids": {
+   "type": "array"
+  },
+  "parent": {
+   "type": []
+  },
+  "practice": {
+   "type": "string"
+  },
+  "prerequisites": {
+   "type": "array"
+  },
+  "related": {
+   "type": "array"
+  },
+  "review": {
+   "type": "string"
+  },
+  "student_evidence": {
+   "type": "string"
+  }
+ },
+ "additionalProperties": true
+}

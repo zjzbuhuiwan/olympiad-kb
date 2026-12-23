@@ -1,0 +1,68 @@
+{
+  "id": "ineq.v1.japan2010",
+  "title": "Japan Final Round 2010 P4",
+  "sections": [
+    "2.3"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      63,
+      64
+    ],
+    "source_label": "Japan Final Round 2010 P4",
+    "printed_pages": [
+      58,
+      59
+    ]
+  },
+  "statement": "x,y,z>0。证明 Σ_cyc (1+xy+xz)/(1+y+z)²≥1。",
+  "equality": "x=y=z=1。",
+  "operations": [
+    {
+      "id": "ineq.v1.japan2010.op1",
+      "name": "柯西整体替换"
+    },
+    {
+      "id": "ineq.v1.japan2010.op2",
+      "name": "循环分式归一"
+    }
+  ],
+  "discovery": "目标1可写成 Σ x/(x+y+z)，倒推每个分式的目标界。",
+  "boundary": "x>0 才可使用 y/x,z/x；此处不能说任意全等正数都取等。",
+  "application_level": "fluent",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "solutions": [
+    {
+      "id": "ineq.v1.japan2010.s1",
+      "method": "柯西整体替换",
+      "proof": "由柯西 (1+y+z)²≤(1+xy+xz)(1+y/x+z/x)。因此每项≥x/(x+y+z)，相加得1。",
+      "origin": "source-informed re-derivation",
+      "section_status": "case-level only; proof-level mapping pending",
+      "strategy_group": "同一分式局部界",
+      "mechanism": "柯西或差值恒等式证明同一局部下界",
+      "teaching_comparison": "两条推导共享局部界；差值恒等式更直接揭示余项。",
+      "sections": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "ineq.v1.japan2010.s2",
+      "method": "直接差值恒等式",
+      "proof": "令 t=y+z>0。将 (1+xt)/(1+t)²−x/(x+t) 通分，分子为 t(x−1)²≥0；循环相加。与柯西具有同一局部下界，代数解释更直接。",
+      "origin": "alternative derivation",
+      "section_status": "case-level only; proof-level mapping pending",
+      "strategy_group": "同一分式局部界",
+      "mechanism": "柯西或差值恒等式证明同一局部下界",
+      "teaching_comparison": "两条推导共享局部界；差值恒等式更直接揭示余项。",
+      "sections": [
+        "2.3"
+      ]
+    }
+  ],
+  "database_links": [],
+  "teaching_evidence_status": "problem-based hypothesis; no student observations",
+  "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
+  "annotation_status": "v1.0 original; detailed annotation pending"
+}

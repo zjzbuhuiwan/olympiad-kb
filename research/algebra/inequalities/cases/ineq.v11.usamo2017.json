@@ -1,0 +1,113 @@
+{
+  "id": "ineq.v11.usamo2017",
+  "title": "USAMO 2017 P6",
+  "statement": "a,b,c,d≥0，Σa=4。求 Σ_cyc a/(b³+4) 的最小值。",
+  "equality": "2/3；(2,2,0,0)及循环移位为取等见证；本档不穷尽全部取等点。",
+  "boundary": "局部界右侧在b>3可负，但乘a≥0仍合法；不能误要求右侧始终正。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "4.2"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      170,
+      171
+    ],
+    "source_label": "USAMO 2017 P6"
+  },
+  "solutions": [
+    {
+      "method": "截线与相邻乘积",
+      "sections": [
+        "4.2"
+      ],
+      "proof": "对t≥0，1/(t³+4)−(1/4−t/12)=t(t+1)(t−2)²/[12(t³+4)]≥0。乘a后循环求和得 S≥1−(ab+bc+cd+da)/12≥1−4/12=2/3。末步因(a+c)(b+d)≤4。取(2,2,0,0)可达。",
+      "mechanism": "截线后循环重组",
+      "prerequisites": [
+        "因式分解",
+        "AM–GM"
+      ],
+      "teaching_comparison": "与Iran2021同样经局部线性界形成环上乘积，但取等点截然不同。",
+      "source_pdf_pages": [
+        170,
+        171
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.usamo2017.s1",
+      "operation_ids": [
+        "ineq.v11.usamo2017.op1",
+        "ineq.v11.usamo2017.op2",
+        "ineq.v11.usamo2017.op3"
+      ],
+      "strategy_group": "截线后循环重组",
+      "method_links": [
+        {
+          "section": "4.2",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "name": "由稀疏取等猜测截线",
+      "role": "breakthrough",
+      "mathematical_content": "连接t=0与t=2的函数值，得到1/4−t/12",
+      "prerequisites": [
+        "一次函数",
+        "因式分解"
+      ],
+      "four_dimensions": {
+        "knowledge": "一次函数；因式分解",
+        "operation": "连接t=0与t=2的函数值，得到1/4−t/12",
+        "discovery": "相邻积上界在两组和各2时达到；尝试边界两相邻变量2。",
+        "understanding": "候选点启发证书，不能替代全域检查。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.usamo2017.op1",
+      "solution_id": "ineq.v11.usamo2017.s1"
+    },
+    {
+      "name": "加权局部界连接组合结构",
+      "role": "breakthrough",
+      "mathematical_content": "Σa·b=(a+c)(b+d)",
+      "prerequisites": [
+        "循环和",
+        "AM–GM"
+      ],
+      "four_dimensions": {
+        "knowledge": "循环和；AM–GM",
+        "operation": "Σa·b=(a+c)(b+d)",
+        "discovery": "线性界乘相邻变量后出现恰可分组的边和。",
+        "understanding": "若更换环长度，二部图结构未必相同。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.usamo2017.op2",
+      "solution_id": "ineq.v11.usamo2017.s1"
+    },
+    {
+      "name": "构造取等见证",
+      "role": "support",
+      "mathematical_content": "(2,2,0,0)",
+      "prerequisites": [
+        "代入验证"
+      ],
+      "four_dimensions": {
+        "knowledge": "代入验证",
+        "operation": "(2,2,0,0)",
+        "discovery": null,
+        "understanding": "零权重的项不必满足局部取等。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.usamo2017.op3",
+      "solution_id": "ineq.v11.usamo2017.s1"
+    }
+  ],
+  "discovery": "相邻积上界在两组和各2时达到；尝试边界两相邻变量2。；线性界乘相邻变量后出现恰可分组的边和。",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.1 detailed"
+}

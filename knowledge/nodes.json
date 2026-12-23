@@ -1,0 +1,985 @@
+[
+  {
+    "id": "A.algebra",
+    "domain": "algebra",
+    "name": "代数恒等变形",
+    "aliases": [
+      "恒等式",
+      "因式分解",
+      "代数变形"
+    ],
+    "prerequisites": [],
+    "definition": "等价改写表达式，保持定义域。",
+    "practice": "能在已给目标形式下展开或配方。",
+    "diagnostic": "能否说明变形前后何时等价？",
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "operation_evidence_ids": [
+      "op.hl00.verify",
+      "op.aime01.symmetry"
+    ],
+    "coverage_status": "direct_operation_evidence",
+    "related": [],
+    "construction_basis": "inherited_v03_reviewed_by_operation_links"
+  },
+  {
+    "id": "A.amgm",
+    "domain": "algebra",
+    "name": "算术几何平均不等式",
+    "aliases": [
+      "AM-GM",
+      "AMGM",
+      "基本不等式",
+      "算术几何平均",
+      "均值不等式"
+    ],
+    "prerequisites": [
+      "A.algebra"
+    ],
+    "definition": "正数的算术平均不小于几何平均。",
+    "practice": "先二元，再多元、重复项与等号条件。",
+    "diagnostic": "给定指数 k，能否找出恰好 k 项且和为 1+x 的分解？",
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "operation_evidence_ids": [
+      "op.amgm.apply",
+      "op.amgm.split",
+      "op.ah51.amgm"
+    ],
+    "coverage_status": "direct_operation_evidence",
+    "related": [],
+    "construction_basis": "inherited_v03_reviewed_by_operation_links"
+  },
+  {
+    "id": "A.function",
+    "domain": "algebra",
+    "name": "函数方程与代入",
+    "aliases": [
+      "函数方程",
+      "函数方程代入"
+    ],
+    "prerequisites": [
+      "A.algebra"
+    ],
+    "definition": "利用恒等关系的量词，比较不同变量组合。",
+    "practice": "求 f(0)，比较保持 a+b 不变的两组输入。",
+    "diagnostic": "若右端只依赖 a+b，应如何主动消去右端？",
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "operation_evidence_ids": [
+      "op.fe.zero",
+      "op.fe.sum"
+    ],
+    "coverage_status": "direct_operation_evidence",
+    "related": [],
+    "construction_basis": "inherited_v03_reviewed_by_operation_links"
+  },
+  {
+    "id": "A.derivative",
+    "domain": "algebra",
+    "name": "导数与单调性",
+    "aliases": [
+      "微积分",
+      "求导",
+      "对数导数",
+      "导数"
+    ],
+    "prerequisites": [
+      "A.algebra"
+    ],
+    "definition": "用导数符号研究连续函数的单调和极值；非初等替代路径。",
+    "practice": "从符号表判定全局最小值，并检查边界。",
+    "diagnostic": "能否说明临界点为何是全局而非局部最小？",
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "operation_evidence_ids": [
+      "op.calculus.minimum"
+    ],
+    "coverage_status": "direct_operation_evidence",
+    "related": [],
+    "construction_basis": "inherited_v03_reviewed_by_operation_links"
+  },
+  {
+    "id": "A.sequence",
+    "domain": "algebra",
+    "name": "数列差分",
+    "aliases": [
+      "差分",
+      "离散单调",
+      "数列差分"
+    ],
+    "prerequisites": [
+      "A.algebra"
+    ],
+    "definition": "通过相邻项差值控制数列变化。",
+    "practice": "给出差分后判定单调；再尝试自行选取辅助量。",
+    "diagnostic": "能否把双边不等式改写成相邻项的符号条件？",
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "operation_evidence_ids": [
+      "op.seq.delta",
+      "op.seq.crossing",
+      "op.hl00.lift"
+    ],
+    "coverage_status": "direct_operation_evidence",
+    "related": [],
+    "construction_basis": "inherited_v03_reviewed_by_operation_links"
+  },
+  {
+    "id": "G.angle",
+    "domain": "geometry",
+    "name": "角度关系",
+    "aliases": [
+      "角追",
+      "角度追踪"
+    ],
+    "prerequisites": [],
+    "definition": "用三角形内角和、角平分线等关系比较角。",
+    "practice": "从已给角条件推出固定角，区分内外角。",
+    "diagnostic": "能否由角和条件推出 ∠BPC 固定？",
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "operation_evidence_ids": [
+      "op.geo.angle",
+      "op.hl03.angle",
+      "op.apmo15.chord"
+    ],
+    "coverage_status": "direct_operation_evidence",
+    "related": [],
+    "construction_basis": "inherited_v03_reviewed_by_operation_links"
+  },
+  {
+    "id": "G.circle",
+    "domain": "geometry",
+    "name": "圆周角与共圆",
+    "aliases": [
+      "圆周角",
+      "四点共圆",
+      "共圆"
+    ],
+    "prerequisites": [
+      "G.angle"
+    ],
+    "definition": "固定弦与同侧固定圆周角决定圆弧。",
+    "practice": "先证明共圆，再考虑圆心和距离。",
+    "diagnostic": "能否解释为什么同侧条件不可省略？",
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "operation_evidence_ids": [
+      "op.geo.locus",
+      "op.hl03.cyclic",
+      "op.apmo15.cyclic",
+      "op.ah51.thales"
+    ],
+    "coverage_status": "direct_operation_evidence",
+    "related": [],
+    "construction_basis": "inherited_v03_reviewed_by_operation_links"
+  },
+  {
+    "id": "G.distance",
+    "domain": "geometry",
+    "name": "圆上的距离极值",
+    "aliases": [
+      "圆上距离极值",
+      "距离极值"
+    ],
+    "prerequisites": [
+      "G.circle"
+    ],
+    "definition": "圆上点到外部点的距离至少为圆心距离减半径。",
+    "practice": "已知圆心时求最近点；由目标反向寻找圆心。",
+    "diagnostic": "为什么最近点必须在圆心与外点连线上？",
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "operation_evidence_ids": [
+      "op.geo.center"
+    ],
+    "coverage_status": "direct_operation_evidence",
+    "related": [],
+    "construction_basis": "inherited_v03_reviewed_by_operation_links"
+  },
+  {
+    "id": "N.mod",
+    "domain": "number_theory",
+    "name": "同余与平方剩余",
+    "aliases": [
+      "模运算",
+      "模3",
+      "平方剩余",
+      "余数",
+      "同余"
+    ],
+    "prerequisites": [],
+    "definition": "整数的余数类及运算；平方模 3 只有 0、1。",
+    "practice": "列余数表，检查迭代中余数如何改变。",
+    "diagnostic": "能否区分不变类与只进不出的类？",
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "operation_evidence_ids": [
+      "op.mod.square",
+      "op.apmo17.parity",
+      "op.ah91.reach",
+      "op.v05.gcd.progression",
+      "op.v05.mod.digits",
+      "op.v05.mod.cycle"
+    ],
+    "coverage_status": "direct_operation_evidence",
+    "related": [],
+    "construction_basis": "inherited_v03_reviewed_by_operation_links"
+  },
+  {
+    "id": "N.descent",
+    "domain": "number_theory",
+    "name": "最小元与下降",
+    "aliases": [
+      "最小元",
+      "无限递降",
+      "下降法",
+      "良序"
+    ],
+    "prerequisites": [
+      "N.mod"
+    ],
+    "definition": "以正整数良序或有限周期最小值导出矛盾；需实际下降。",
+    "practice": "给定下降规则验证终止，再自行构造下降的上界。",
+    "diagnostic": "为什么若只证明某些步下降，尚不能保证整段迭代终止？",
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "operation_evidence_ids": [
+      "op.nt.cycle",
+      "op.apmo17.descent"
+    ],
+    "coverage_status": "direct_operation_evidence",
+    "related": [],
+    "construction_basis": "inherited_v03_reviewed_by_operation_links"
+  },
+  {
+    "id": "C.bijection",
+    "domain": "combinatorics",
+    "name": "双射与递推计数",
+    "aliases": [
+      "双射",
+      "插入法",
+      "删除法",
+      "递推计数"
+    ],
+    "prerequisites": [],
+    "definition": "建立对象间的可逆对应，或分解为互斥完备的情形。",
+    "practice": "对小规模枚举并解释每个对象为何恰计一次。",
+    "diagnostic": "删除某对象后合法性与逆向插入分别怎样证明？",
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "operation_evidence_ids": [
+      "op.balance.insert"
+    ],
+    "coverage_status": "direct_operation_evidence",
+    "related": [],
+    "construction_basis": "inherited_v03_reviewed_by_operation_links"
+  },
+  {
+    "id": "C.dominance",
+    "domain": "combinatorics",
+    "name": "最大项支配",
+    "aliases": [
+      "二进制",
+      "最大项支配",
+      "超递增",
+      "符号判定"
+    ],
+    "prerequisites": [
+      "A.algebra"
+    ],
+    "definition": "若最大权值大于其他所有权值之和，带符号总和符号由最大项决定。",
+    "practice": "验证 2^j > 1+…+2^(j-1)，注意空前缀。",
+    "diagnostic": "为何把最轻权值移走不改变剩余非空前缀的合法性？",
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "operation_evidence_ids": [
+      "op.balance.sign",
+      "op.balance.records"
+    ],
+    "coverage_status": "direct_operation_evidence",
+    "related": [],
+    "construction_basis": "inherited_v03_reviewed_by_operation_links"
+  },
+  {
+    "id": "C.potential",
+    "domain": "combinatorics",
+    "name": "势函数与单调量",
+    "aliases": [
+      "势函数",
+      "能量函数",
+      "单调量",
+      "势能"
+    ],
+    "prerequisites": [
+      "A.algebra"
+    ],
+    "definition": "对状态定义量，控制每步增减；严格下降与不变量不同。",
+    "practice": "先验证给定量，再根据局部变化构造量。",
+    "diagnostic": "能否由两种转移的增量反求二次修正项？",
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "related": [
+      "C.invariant"
+    ],
+    "operation_evidence_ids": [
+      "op.coin.check",
+      "op.coin.construct"
+    ],
+    "coverage_status": "direct_operation_evidence",
+    "construction_basis": "inherited_v03_reviewed_by_operation_links"
+  },
+  {
+    "id": "C.average",
+    "domain": "combinatorics",
+    "name": "平均值与期望",
+    "aliases": [
+      "期望",
+      "线性期望",
+      "平均值",
+      "指示变量"
+    ],
+    "prerequisites": [
+      "A.algebra"
+    ],
+    "definition": "把整体平均转为局部量的平均或期望；双重计数是相关但不同的证明方法。",
+    "practice": "求单个位置为正面的比例，再求位置对同时为正面的比例。",
+    "diagnostic": "为何计算平方平均不能直接平方平均值？",
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "related": [
+      "C.double_count"
+    ],
+    "operation_evidence_ids": [
+      "op.coin.average"
+    ],
+    "coverage_status": "direct_operation_evidence",
+    "construction_basis": "inherited_v03_reviewed_by_operation_links"
+  },
+  {
+    "id": "A.convex_endpoint",
+    "domain": "algebra",
+    "name": "端点最大化",
+    "aliases": [
+      "端点替换",
+      "端点化",
+      "端点最大化"
+    ],
+    "prerequisites": [
+      "A.algebra"
+    ],
+    "definition": "固定其他变量后，凸二次式在闭区间的最大值可在端点取得。",
+    "practice": "用平方展开或弦线不等式证明端点界。",
+    "diagnostic": "能否逐个替换变量且不降低目标？",
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "operation_evidence_ids": [
+      "op.cmo11.endpoint"
+    ],
+    "coverage_status": "direct_operation_evidence",
+    "related": [],
+    "construction_basis": "inherited_v03_reviewed_by_operation_links"
+  },
+  {
+    "id": "N.digits",
+    "domain": "number_theory",
+    "name": "数位和与积",
+    "aliases": [
+      "数位构造",
+      "数位积",
+      "数位和"
+    ],
+    "prerequisites": [
+      "A.algebra"
+    ],
+    "definition": "十进制数的数位和与数位积由数位多重集确定。",
+    "practice": "用 1 增加和而保持积，用 2 调整积。",
+    "diagnostic": "若指定积为 2^r，能否实现指定的更大数位和？",
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "operation_evidence_ids": [
+      "op.apmo14.digits",
+      "op.apmo14.check"
+    ],
+    "coverage_status": "direct_operation_evidence",
+    "related": [],
+    "construction_basis": "inherited_v03_reviewed_by_operation_links"
+  },
+  {
+    "id": "C.cycle_cut",
+    "domain": "combinatorics",
+    "name": "环上异色边计数",
+    "aliases": [
+      "环上异色边",
+      "环上翻色"
+    ],
+    "prerequisites": [
+      "A.algebra"
+    ],
+    "definition": "二色环中颜色改变次数为偶数，不超过最大的偶数边数。",
+    "practice": "数一圈颜色翻转并检查奇偶。",
+    "diagnostic": "为什么奇数长度的环至少有一条同色边？",
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "operation_evidence_ids": [
+      "op.cmo11.cut"
+    ],
+    "coverage_status": "direct_operation_evidence",
+    "related": [],
+    "construction_basis": "inherited_v03_reviewed_by_operation_links"
+  },
+  {
+    "id": "A.vieta",
+    "domain": "algebra",
+    "name": "韦达定理",
+    "aliases": [
+      "根与系数关系",
+      "韦达公式",
+      "Vieta"
+    ],
+    "prerequisites": [
+      "A.algebra"
+    ],
+    "definition": "对首一 n 次多项式，根按重数计，系数依次为基本对称量的交替符号；非首一先除首项系数。",
+    "practice": "二次读取根和根积→三次及多元根系数关系→结合对称量处理未知根；特殊点代值及根集变换另见 A.poly_eval、A.root_transform。",
+    "diagnostic": "给定非首一三次多项式，能否按重数正确读取三个基本对称量？目标若是平移根的乘积，比较展开与直接代值（后者不是韦达本身）。",
+    "related": [
+      "A.symmetric",
+      "A.root_factor",
+      "A.poly_eval",
+      "A.root_transform"
+    ],
+    "parent": null,
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "construction_basis": "problem_operations_first",
+    "operation_evidence_ids": [
+      "op.amc03.vieta",
+      "op.amc22.vieta",
+      "op.aime01.vieta",
+      "op.v05.vieta.sum"
+    ],
+    "coverage_status": "direct_operation_evidence"
+  },
+  {
+    "id": "A.symmetric",
+    "domain": "algebra",
+    "name": "基本对称多项式",
+    "aliases": [
+      "基本对称式",
+      "初等对称多项式",
+      "初等对称式"
+    ],
+    "prerequisites": [
+      "A.algebra"
+    ],
+    "definition": "e_k 是所有 k 个不同索引变量乘积之和；基本对称多项式是对称多项式的一类，本档只研究基本对称量及简单改写，不覆盖一般对称多项式理论。",
+    "practice": "从 e₁,e₂,e₃ 读结构，按重复变量类型计数，利用 e₁²−2e₂ 求平方和。",
+    "diagnostic": "若 e₁=a,e₂=(a²−81)/2，哪一个自然对称量与 a 无关？",
+    "related": [
+      "A.vieta",
+      "A.amgm"
+    ],
+    "parent": null,
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "construction_basis": "problem_operations_first",
+    "broader_term": "对称多项式（上位概念；本档只覆盖基本对称量及其应用）",
+    "operation_evidence_ids": [
+      "op.amc03.sym",
+      "op.amc22.expand",
+      "op.amc21.sym",
+      "op.aime15.square",
+      "op.aime96.sym"
+    ],
+    "coverage_status": "direct_operation_evidence"
+  },
+  {
+    "id": "A.binomial",
+    "domain": "algebra",
+    "name": "二项式定理",
+    "aliases": [
+      "二项展开",
+      "二项式展开",
+      "binomial theorem"
+    ],
+    "prerequisites": [
+      "A.algebra"
+    ],
+    "definition": "(x+y)^n=Σ C(n,k)x^(n−k)y^k，n 为非负整数。",
+    "practice": "通项→系数和代值→只提取最高非零项。",
+    "diagnostic": "若最高次项抵消，如何选择真正需要的系数？",
+    "related": [
+      "A.vieta",
+      "A.symmetric",
+      "A.poly_eval",
+      "C.composition"
+    ],
+    "parent": null,
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "construction_basis": "problem_operations_first",
+    "operation_evidence_ids": [
+      "op.aime01.binomial",
+      "op.v05.binomial.sum"
+    ],
+    "coverage_status": "direct_operation_evidence"
+  },
+  {
+    "id": "A.cauchy",
+    "domain": "algebra",
+    "name": "柯西不等式",
+    "aliases": [
+      "柯西施瓦茨不等式",
+      "Cauchy-Schwarz",
+      "Cauchy Schwarz",
+      "柯西–施瓦茨"
+    ],
+    "prerequisites": [
+      "A.algebra"
+    ],
+    "definition": "(Σu_iv_i)²≤(Σu_i²)(Σv_i²)，等号向量线性相关；分式形式需分母正。",
+    "practice": "全1权重的直接应用→从固定线性组合选择配对。分式柯西及更复杂的配权构造尚缺真题支持。",
+    "diagnostic": "已知 a²+b²=1，求 a+b 的上界并检查等号；换成分式后该如何选向量？",
+    "related": [
+      "A.amgm",
+      "G.coordinates"
+    ],
+    "parent": null,
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "construction_basis": "problem_operations_first",
+    "operation_evidence_ids": [
+      "op.ah51.cauchy",
+      "op.v05.cauchy.ones",
+      "op.v05.cauchy.weights"
+    ],
+    "coverage_status": "direct_operation_evidence"
+  },
+  {
+    "id": "N.factor",
+    "domain": "number_theory",
+    "name": "质因数分解",
+    "aliases": [
+      "素因数分解",
+      "唯一分解定理",
+      "质因数"
+    ],
+    "prerequisites": [],
+    "definition": "大于1的整数唯一分解为质数幂之积（顺序不计）。",
+    "practice": "由乘积限制因子；把指数约束和大小约束结合。",
+    "diagnostic": "若六个正整数积16、和10，为什么不能有4作为其中一个？",
+    "related": [
+      "N.mod"
+    ],
+    "parent": null,
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "construction_basis": "problem_operations_first",
+    "operation_evidence_ids": [
+      "op.amc21.exp",
+      "op.v05.factor.grid"
+    ],
+    "coverage_status": "direct_operation_evidence"
+  },
+  {
+    "id": "C.invariant",
+    "domain": "combinatorics",
+    "name": "不变量",
+    "aliases": [
+      "不变性",
+      "守恒量",
+      "invariant"
+    ],
+    "prerequisites": [],
+    "definition": "沿合法操作保持相同值的函数或性质；与严格变化的势函数不同。",
+    "practice": "验证给定不变量→从变化表发现奇偶守恒→结合边界和构造。",
+    "diagnostic": "奇偶一致是否足以证明可达？给出额外必要条件或合法路径。",
+    "related": [
+      "C.potential",
+      "N.mod"
+    ],
+    "parent": null,
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "construction_basis": "problem_operations_first",
+    "operation_evidence_ids": [
+      "op.ah91.invariant",
+      "op.hl00.invariant"
+    ],
+    "coverage_status": "direct_operation_evidence"
+  },
+  {
+    "id": "A.induction",
+    "domain": "algebra",
+    "name": "数学归纳法",
+    "aliases": [
+      "归纳法",
+      "数学归纳",
+      "induction"
+    ],
+    "prerequisites": [],
+    "definition": "验证起点及 P(n)⇒P(n+1) 推出所有后续整数成立。",
+    "practice": "给定命题逐步验证；在耦合递推中同时追踪多个量。",
+    "diagnostic": "为什么仅证明 a_n 为平方可能不够推到下一项？",
+    "related": [
+      "A.sequence"
+    ],
+    "parent": null,
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "construction_basis": "problem_operations_first",
+    "operation_evidence_ids": [
+      "op.hl00.induct"
+    ],
+    "coverage_status": "direct_operation_evidence"
+  },
+  {
+    "id": "C.extreme",
+    "domain": "combinatorics",
+    "name": "极端原理",
+    "aliases": [
+      "极值原理",
+      "极端法",
+      "最小元法",
+      "extremal principle"
+    ],
+    "prerequisites": [],
+    "definition": "选择有限集合或有界离散集合中的极值对象，以利用其极端性质。",
+    "practice": "先确认存在极值，再选择能产生矛盾的集合与度量。",
+    "diagnostic": "周期最小元和整个无限序列最小元在反证中的角色有何不同？",
+    "related": [
+      "N.descent"
+    ],
+    "parent": null,
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "construction_basis": "problem_operations_first",
+    "operation_evidence_ids": [
+      "op.imo17.extreme",
+      "op.v05.pigeon.sharp",
+      "op.v05.budget.attain"
+    ],
+    "coverage_status": "direct_operation_evidence"
+  },
+  {
+    "id": "C.double_count",
+    "domain": "combinatorics",
+    "name": "双重计数",
+    "aliases": [
+      "双计数",
+      "二重计数",
+      "double counting"
+    ],
+    "prerequisites": [],
+    "definition": "用两种方式计算同一有限对象集合或带权总量。",
+    "practice": "边的两端计数→固定位置与固定状态两种统计方式→按比赛而非球队计算同一总分。",
+    "diagnostic": "若按座位数邻座，为什么总和需要除2；若固定状态统计正面，如何改为固定位置？",
+    "related": [
+      "C.average",
+      "C.bijection"
+    ],
+    "parent": null,
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "construction_basis": "problem_operations_first",
+    "operation_evidence_ids": [
+      "op.amc8.double",
+      "op.coin.double",
+      "op.v05.budget.group"
+    ],
+    "coverage_status": "direct_operation_evidence"
+  },
+  {
+    "id": "A.poly_eval",
+    "domain": "algebra",
+    "name": "多项式特殊值与系数提取",
+    "aliases": [
+      "多项式代值",
+      "特殊点代值",
+      "系数和",
+      "代值法"
+    ],
+    "prerequisites": [
+      "A.algebra"
+    ],
+    "definition": "从目标量反推代入点；P(1) 是系数和，P(−1) 是交错系数和，不能无条件当绝对值和。",
+    "practice": "先代值，再判断目标是否与代值相同。",
+    "diagnostic": "若系数符号不确定，P(−1) 是否仍等于绝对值和？",
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "operation_evidence_ids": [
+      "op.amc22.eval",
+      "op.ah54.eval",
+      "op.v05.poly.sign"
+    ],
+    "coverage_status": "direct_operation_evidence",
+    "related": [
+      "A.vieta",
+      "A.binomial",
+      "A.root_factor",
+      "A.root_transform"
+    ],
+    "construction_basis": "problem_operations_first"
+  },
+  {
+    "id": "A.root_factor",
+    "domain": "algebra",
+    "name": "多项式的根与因式分解",
+    "aliases": [
+      "因式定理",
+      "根式分解",
+      "多项式根",
+      "根与因式"
+    ],
+    "prerequisites": [
+      "A.algebra"
+    ],
+    "definition": "P(r)=0 等价于 x−r 为因式；完全分解需考虑次数、重数与首项系数。",
+    "practice": "由已知根提取因式，并检查剩余因子。",
+    "diagnostic": "仅知三个根，能否断定多项式恰为三次？",
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "operation_evidence_ids": [
+      "op.amc03.factor",
+      "op.v05.poly.roots",
+      "op.v05.poly.period"
+    ],
+    "coverage_status": "direct_operation_evidence",
+    "related": [
+      "A.vieta",
+      "A.poly_eval",
+      "A.root_transform"
+    ],
+    "construction_basis": "problem_operations_first"
+  },
+  {
+    "id": "A.root_transform",
+    "domain": "algebra",
+    "name": "多项式根集变换",
+    "aliases": [
+      "根集变换",
+      "根的平移",
+      "根的反射",
+      "多项式变量代换"
+    ],
+    "prerequisites": [
+      "A.root_factor"
+    ],
+    "definition": "通过可逆变量代换建立新旧根的对应；首一化须检查最高项。",
+    "practice": "给定 P 与 S，构造根为 S−r 的首一多项式。",
+    "diagnostic": "为什么 P(S−x) 的零点是 S−r？首项如何改变？",
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "operation_evidence_ids": [
+      "op.aime96.transform"
+    ],
+    "coverage_status": "direct_operation_evidence",
+    "related": [
+      "A.vieta",
+      "A.poly_eval",
+      "A.root_factor"
+    ],
+    "construction_basis": "problem_operations_first"
+  },
+  {
+    "id": "G.coordinates",
+    "domain": "geometry",
+    "name": "坐标与几何交点",
+    "aliases": [
+      "坐标法",
+      "解析几何",
+      "直线交点",
+      "坐标几何"
+    ],
+    "prerequisites": [
+      "A.algebra"
+    ],
+    "definition": "把几何对象表示为坐标关系，用方程求交点或几何量。",
+    "practice": "识别水平底边与垂直高度；选择简化比例的坐标。",
+    "diagnostic": "给出三条直线，哪些交点决定底边和高？",
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "operation_evidence_ids": [
+      "op.v05.geo.intersect",
+      "op.v05.area.affine",
+      "op.v05.geo.projection"
+    ],
+    "coverage_status": "direct_operation_evidence",
+    "related": [
+      "G.area_ratio",
+      "A.cauchy"
+    ],
+    "construction_basis": "problem_operations_first"
+  },
+  {
+    "id": "G.area_ratio",
+    "domain": "geometry",
+    "name": "三角形面积比",
+    "aliases": [
+      "面积比",
+      "等高面积",
+      "共底等高",
+      "面积法"
+    ],
+    "prerequisites": [],
+    "definition": "同底或等高三角形的面积比等于对应高或底之比；可利用面积可加性消元。",
+    "practice": "从共线底边读面积比；识别哪些区域面积可以相加。",
+    "diagnostic": "中点条件能推出哪两块面积相等？",
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "operation_evidence_ids": [
+      "op.v05.area.mid",
+      "op.v05.area.close"
+    ],
+    "coverage_status": "direct_operation_evidence",
+    "related": [
+      "G.coordinates"
+    ],
+    "construction_basis": "problem_operations_first"
+  },
+  {
+    "id": "N.gcd",
+    "domain": "number_theory",
+    "name": "最大公约数与互素消因子",
+    "aliases": [
+      "最大公约数",
+      "公因数",
+      "互素",
+      "互质",
+      "gcd",
+      "欧几里得引理"
+    ],
+    "prerequisites": [],
+    "definition": "公共因子刻画共同整除；若 gcd(a,b)=1 且 a|bc，则 a|c。精确 gcd 还要求排除额外公因子。",
+    "practice": "从公约数到因数枚举，从互素条件到消因子。",
+    "diagnostic": "a|bc 但 a,b 不互素时，能否推出 a|c？",
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "operation_evidence_ids": [
+      "op.v05.gcd.direct",
+      "op.v05.gcd.cancel",
+      "op.v05.gcd.exact"
+    ],
+    "coverage_status": "direct_operation_evidence",
+    "related": [
+      "N.mod"
+    ],
+    "construction_basis": "problem_operations_first",
+    "broader_term": "整除（上位概念，当前仅整理最大公约数与互素消因子的一组案例）"
+  },
+  {
+    "id": "C.pigeonhole",
+    "domain": "combinatorics",
+    "name": "抽屉原理与分类构造",
+    "aliases": [
+      "抽屉原理",
+      "鸽巢原理",
+      "抽屉构造"
+    ],
+    "prerequisites": [],
+    "definition": "把多于容器数量的对象放入互斥且覆盖全体的容器，必有容器含至少两个。",
+    "practice": "给定分区后使用抽屉原理；设计能控制距离的分区。",
+    "diagnostic": "为什么边界点也必须恰好分配到一个抽屉？",
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "operation_evidence_ids": [
+      "op.v05.pigeon.partition"
+    ],
+    "coverage_status": "direct_operation_evidence",
+    "related": [
+      "C.extreme"
+    ],
+    "construction_basis": "problem_operations_first"
+  },
+  {
+    "id": "C.inclusion",
+    "domain": "combinatorics",
+    "name": "容斥与补集计数",
+    "aliases": [
+      "容斥原理",
+      "容斥",
+      "补集计数",
+      "交集去重"
+    ],
+    "prerequisites": [],
+    "definition": "两集合并集大小为 |A|+|B|−|A∩B|；也可用全集减补集。",
+    "practice": "先明确计数对象，再识别重叠和全集。",
+    "diagnostic": "既是平方又是立方的因数应当计算几次？",
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "operation_evidence_ids": [
+      "op.v05.count.inclusion"
+    ],
+    "coverage_status": "direct_operation_evidence",
+    "related": [
+      "C.double_count"
+    ],
+    "construction_basis": "problem_operations_first"
+  },
+  {
+    "id": "C.composition",
+    "domain": "combinatorics",
+    "name": "整数分配与隔板双射",
+    "aliases": [
+      "隔板法",
+      "整数分拆",
+      "整数分配",
+      "非负整数解",
+      "有序分拆"
+    ],
+    "prerequisites": [],
+    "definition": "有序非负整数解的计数可转化为同类物品与隔板的排列；先消去下界。",
+    "practice": "固定一个变量枚举，或构造隔板双射。",
+    "diagnostic": "三个有区别的人各至少两件，为什么先分配两件不丢失方案？",
+    "annotation_origin": "ai_teaching_hypothesis",
+    "student_evidence": "none",
+    "review": "pending_human",
+    "operation_evidence_ids": [
+      "op.v05.composition.shift",
+      "op.v05.composition.enumerate",
+      "op.v05.composition.bars"
+    ],
+    "coverage_status": "direct_operation_evidence",
+    "related": [
+      "C.bijection",
+      "A.binomial"
+    ],
+    "construction_basis": "problem_operations_first"
+  }
+]

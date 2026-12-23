@@ -1,0 +1,105 @@
+{
+  "id": "ineq.v11.baltic2006",
+  "title": "Baltic Way 2006 P2",
+  "statement": "a_i∈[−2,17] (1≤i≤59)，Σa_i=0。证明Σa_i²≤2006。",
+  "equality": "等号不可能：若k项17、59−k项−2，和为19k−118≠0。",
+  "boundary": "题目只要求统一上界，不能称2006为最优值。",
+  "application_level": "fluent",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "4.4"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      182
+    ],
+    "source_label": "Baltic Way 2006 P2"
+  },
+  "solutions": [
+    {
+      "method": "端点二次证书",
+      "sections": [
+        "4.4"
+      ],
+      "proof": "由(a_i+2)(17−a_i)≥0得a_i²≤15a_i+34。求和得Σa_i²≤34·59=2006。若取等每项必须为两端点，但零和要求k=118/19非整数，故实际上严格。",
+      "mechanism": "端点二次证书",
+      "prerequisites": [
+        "因式分解",
+        "线性求和"
+      ],
+      "teaching_comparison": "非常适合作为局部多项式法的基础参照。",
+      "source_pdf_pages": [
+        182
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.baltic2006.s1",
+      "operation_ids": [
+        "ineq.v11.baltic2006.op1",
+        "ineq.v11.baltic2006.op2"
+      ],
+      "strategy_group": "端点二次证书",
+      "method_links": [
+        {
+          "section": "4.4",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "name": "端点乘积拟合",
+      "role": "breakthrough",
+      "mathematical_content": "(t+2)(17−t)≥0→t²≤15t+34",
+      "prerequisites": [
+        "区间符号",
+        "二次展开"
+      ],
+      "four_dimensions": {
+        "knowledge": "区间符号；二次展开",
+        "operation": "(t+2)(17−t)≥0→t²≤15t+34",
+        "discovery": "只有一次和约束，需以一次函数控制平方。",
+        "understanding": "两端点是局部取等，不保证整数个数兼容。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.baltic2006.op1",
+      "solution_id": "ineq.v11.baltic2006.s1"
+    },
+    {
+      "name": "总和消项与计数",
+      "role": "support",
+      "mathematical_content": "Σa_i=0；等号计数19k=118无整数解",
+      "prerequisites": [
+        "线性求和",
+        "整除"
+      ],
+      "four_dimensions": {
+        "knowledge": "线性求和；整除",
+        "operation": "Σa_i=0；等号计数19k=118无整数解",
+        "discovery": null,
+        "understanding": "给定上界与最佳常数应分开。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.baltic2006.op2",
+      "solution_id": "ineq.v11.baltic2006.s1"
+    }
+  ],
+  "discovery": "只有一次和约束，需以一次函数控制平方。",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 18045,
+      "source_id": "aops:20260823205341779942_5543",
+      "source": "2006 Baltic Way | International Contests | Baltic Way",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "区间、59项、零和、2006界完全一致",
+      "question_sha256": "39a7c3f5e965532af98dc687d150caa179560e8ec48a676bacc0783580d7d255",
+      "question_snapshot": "设实数 $a_i\\in [-2,17],\\ i=1,2,\\ldots,59,$ 满足 $a_1+a_2+\\ldots+a_{59}=0.$。证明：\n\\[a_1^2+a_2^2+\\ldots+a_{59}^2\\le 2006\\]"
+    }
+  ],
+  "annotation_status": "v1.1 detailed"
+}

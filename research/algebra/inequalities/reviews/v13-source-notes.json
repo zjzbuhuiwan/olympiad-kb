@@ -1,0 +1,12 @@
+[
+  {
+    "case_id": "ineq.v13.ctst2010p1",
+    "status": "core_statement_match_with_supplement",
+    "note": "PDF额外要求等号；数之谜仅要求证明不等式，明确关联核心命题。"
+  },
+  {
+    "case_id": "ineq.v13.gaolian2021",
+    "status": "not_matched",
+    "note": "校对稿标为高联2021 A2 P3；本轮未找到同题原库记录，不将A卷或A1卷其他题误关联。"
+  }
+]

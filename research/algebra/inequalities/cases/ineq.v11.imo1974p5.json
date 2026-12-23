@@ -1,0 +1,124 @@
+{
+  "id": "ineq.v11.imo1974p5",
+  "title": "IMO 1974 P5",
+  "statement": "a,b,c,d>0，求 S=a/(a+b+d)+b/(a+b+c)+c/(b+c+d)+d/(a+c+d) 的所有可能值。",
+  "equality": "值域(1,2)，两端均不取得。",
+  "boundary": "仅证明上下界不够；必须证明所有中间值可取。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "3.1"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      92
+    ],
+    "source_label": "IMO 1974 P5"
+  },
+  "solutions": [
+    {
+      "method": "统一分母与最大元",
+      "sections": [
+        "3.1"
+      ],
+      "proof": "记T=a+b+c+d，分母均<T，故S>1。循环重编号使a最大，后三项分母均≥b+c+d，其和≤1，首项<1，故S<2。取(1,ε,ε²,ε²)使S→1，取(1,ε,1,ε)使S→2。对任意中间值，选两组正数使S在其两侧，连接两点的线段仍在正域内，用介值定理得所需值。",
+      "mechanism": "最大元归一与值域",
+      "prerequisites": [
+        "分式比较",
+        "极限",
+        "介值定理"
+      ],
+      "teaching_comparison": "证明界较初等；完整值域需要连续性或另证显式参数覆盖。",
+      "source_pdf_pages": [
+        92
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.imo1974p5.s1",
+      "operation_ids": [
+        "ineq.v11.imo1974p5.op1",
+        "ineq.v11.imo1974p5.op2",
+        "ineq.v11.imo1974p5.op3"
+      ],
+      "strategy_group": "最大元归一与值域",
+      "method_links": [
+        {
+          "section": "3.1",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "name": "统一总和",
+      "role": "routine",
+      "mathematical_content": "S>Σa/T=1",
+      "prerequisites": [
+        "正分式比较"
+      ],
+      "four_dimensions": {
+        "knowledge": "正分式比较",
+        "operation": "S>Σa/T=1",
+        "discovery": null,
+        "understanding": "四个分母都严格缺一正项。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.imo1974p5.op1",
+      "solution_id": "ineq.v11.imo1974p5.s1"
+    },
+    {
+      "name": "最大元控制三个分母",
+      "role": "breakthrough",
+      "mathematical_content": "a=max后后三个分母≥b+c+d",
+      "prerequisites": [
+        "循环对称性",
+        "最大元"
+      ],
+      "four_dimensions": {
+        "knowledge": "循环对称性；最大元",
+        "operation": "a=max后后三个分母≥b+c+d",
+        "discovery": "上界2暗示将和拆为一个小于1的项与一组至多1的项。",
+        "understanding": "不能随意重排，只可循环重编号。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.imo1974p5.op2",
+      "solution_id": "ineq.v11.imo1974p5.s1"
+    },
+    {
+      "name": "构造逼近与连通性",
+      "role": "breakthrough",
+      "mathematical_content": "两组ε族逼近1和2；线段连续性填满中间值",
+      "prerequisites": [
+        "极限",
+        "介值定理"
+      ],
+      "four_dimensions": {
+        "knowledge": "极限；介值定理",
+        "operation": "两组ε族逼近1和2；线段连续性填满中间值",
+        "discovery": "下界让一个数支配而另一个小分母项也趋零；上界让隔项支配。",
+        "understanding": "界、端点可达性、值域三件事须区分。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.imo1974p5.op3",
+      "solution_id": "ineq.v11.imo1974p5.s1"
+    }
+  ],
+  "discovery": "上界2暗示将和拆为一个小于1的项与一组至多1的项。；下界让一个数支配而另一个小分母项也趋零；上界让隔项支配。",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 19473,
+      "source_id": "aops:20260823205341792635_6971",
+      "source": "1974 IMO | International Contests | IMO",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "人工式数学题面核对：四分式及值域任务一致",
+      "question_sha256": "85ecd28597dd960f0d15c96e692d3f9f470a97c2dedae55ff1da83b96cca1e86",
+      "question_snapshot": "变量 $a,b,c,d,$ 彼此独立地遍历正实数集合。表达式 \\[ S= \\frac{a}{a+b+d} + \\frac{b}{a+b+c} + \\frac{c}{b+c+d} + \\frac{d}{a+c+d} \\] 取哪些值？"
+    }
+  ],
+  "annotation_status": "v1.1 detailed"
+}

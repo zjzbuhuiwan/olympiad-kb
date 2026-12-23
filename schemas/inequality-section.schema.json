@@ -1,0 +1,61 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "research/algebra/inequalities/catalog/sections.json — merged method section",
+ "description": "Olympiad-KB v2.0 dataset contract. additionalProperties is allowed for forward-compatible extension.",
+ "type": "object",
+ "required": [],
+ "properties": {
+  "chapter_id": {
+   "type": "number"
+  },
+  "chapter_title": {
+   "type": "string"
+  },
+  "flagged_problem_refs": {
+   "type": "array"
+  },
+  "id": {
+   "type": "string"
+  },
+  "reference_count": {
+   "type": "number"
+  },
+  "references": {
+   "type": "array"
+  },
+  "research_case_ids": {
+   "type": "array"
+  },
+  "source": {
+   "type": "object"
+  },
+  "status": {
+   "type": "string"
+  },
+  "summary": {
+   "type": "string"
+  },
+  "summary_kind": {
+   "type": "string"
+  },
+  "summary_pdf_pages": {
+   "type": "array"
+  },
+  "summary_status": {
+   "type": "string"
+  },
+  "summary_v06": {
+   "type": "string"
+  },
+  "supplement_ids": {
+   "type": "array"
+  },
+  "taxonomy_status": {
+   "type": "string"
+  },
+  "title": {
+   "type": "string"
+  }
+ },
+ "additionalProperties": true
+}

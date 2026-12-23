@@ -1,0 +1,137 @@
+{
+  "id": "ineq.v15.korea2014p7",
+  "title": "Korea National 2014 P7",
+  "statement": "实数x,y,z满足Σ_cyc(x−y)²=8，x³+y³+z³=1。求Σx⁴最小值。",
+  "equality": "最小3；p=1时q=−1,r=−1，根为(1,1,−1)及排列。",
+  "boundary": "不可把外包络中每个p都当作可行点。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "8.10"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      410,
+      411
+    ],
+    "source_label": "Korea National 2014 P7"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v15.korea2014p7.s1",
+      "method": "压缩为p的函数",
+      "sections": [
+        "8.10"
+      ],
+      "proof": "置p=x+y+z,q=xy+yz+zx,r=xyz。条件给q=(p²−4)/3，r=(1−4p)/3。Newton恒等式得Σx⁴=(−p⁴−16p²+12p+32)/9。三根对应h(t)=t³−pt²+(p²−4)t/3+(4p−1)/3。驻点(p−2)/3,(p+2)/3，三实根必要条件h(前)≥0≥h(后)，即p³+24p+7≥0，p³+24p−25≤0。故p≤1且p>−7/24（p<0时由第一式推出）。作差Σx⁴−3=(1−p)(p³+p²+17p+5)/9；后因子严格递增，且在−7/24为1409/13824>0。故最小≥3，取(1,1,−1)达到。",
+      "mechanism": "Newton降维与三实根必要域",
+      "strategy_group": "Newton降维与三实根必要域",
+      "prerequisites": [
+        "基本对称量",
+        "Newton恒等式",
+        "三实根",
+        "导数",
+        "单调性",
+        "韦达"
+      ],
+      "teaching_comparison": "先核验数学事实，再依专业任务选择说明方式；不预设评分或学习表现。",
+      "source_pdf_pages": [
+        410,
+        411
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v15.korea2014p7.op1",
+        "ineq.v15.korea2014p7.op2",
+        "ineq.v15.korea2014p7.op3"
+      ],
+      "method_links": [
+        {
+          "section": "8.10",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "实三元组满足两等式",
+        "invariant": "p,q,r对应",
+        "progress": "一元多项式非负",
+        "closure": "只用实根必要条件及原域见证",
+        "termination": "一次消元"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v15.korea2014p7.op1",
+      "solution_id": "ineq.v15.korea2014p7.s1",
+      "name": "压缩为p的函数",
+      "role": "breakthrough",
+      "mathematical_content": "q=(p²−4)/3,r=(1−4p)/3",
+      "prerequisites": [
+        "基本对称量",
+        "Newton恒等式"
+      ],
+      "four_dimensions": {
+        "knowledge": "基本对称量；Newton恒等式",
+        "operation": "q=(p²−4)/3,r=(1−4p)/3",
+        "discovery": "两独立约束可消去q,r，目标成为p四次式",
+        "understanding": "并非p可取任意实数"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v15.korea2014p7.op2",
+      "solution_id": "ineq.v15.korea2014p7.s1",
+      "name": "借三次多项式限制p",
+      "role": "breakthrough",
+      "mathematical_content": "−7/24<p≤1",
+      "prerequisites": [
+        "三实根",
+        "导数"
+      ],
+      "four_dimensions": {
+        "knowledge": "三实根；导数",
+        "operation": "−7/24<p≤1",
+        "discovery": "驻点函数值符号提供p合法区间的外包络",
+        "understanding": "必要条件足以证明下界，无须完整刻画域"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v15.korea2014p7.op3",
+      "solution_id": "ineq.v15.korea2014p7.s1",
+      "name": "非负余项与取等恢复",
+      "role": "support",
+      "mathematical_content": "差=(1−p)H(p)/9",
+      "prerequisites": [
+        "单调性",
+        "韦达"
+      ],
+      "four_dimensions": {
+        "knowledge": "单调性；韦达",
+        "operation": "差=(1−p)H(p)/9",
+        "discovery": null,
+        "understanding": "p=1回代根集"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "两独立约束可消去q,r，目标成为p四次式",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 15160,
+      "source_id": "aops:20260823205341754785_2658",
+      "source": "2014 Contests | 2014 Korea National Olympiad | AoPS Yearly Contest Collections",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+      "question_sha256": "d51fead4749a2fa6356025a08f8eeaa4cf2e5539d2472a819b7c574d33a6cee4",
+      "question_snapshot": "设 $x, y, z$ 为满足以下条件的实数。$(x-y)^2+(y-z)^2+(z-x)^2=8, x^3+y^3+z^3=1$ 求 $x^4+y^4+z^4$ 的最小值。"
+    }
+  ],
+  "annotation_status": "v1.5 detailed"
+}

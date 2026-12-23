@@ -1,0 +1,137 @@
+{
+  "id": "ineq.v15.vietnam2004p5",
+  "title": "Vietnam National 2004 P5",
+  "statement": "正数x,y,z满足(x+y+z)³=32xyz。求Σx⁴/(x+y+z)⁴的最大、最小值。",
+  "equality": "最大9/128，最小(383−165√5)/256；取等分别为上述归一化数组的正比例及排列。",
+  "boundary": "只证明所需端点范围及可达，不声称完整刻画所有(p,q,r)区域。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "8.4"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      384
+    ],
+    "source_label": "Vietnam National 2004 P5"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v15.vietnam2004p5.s1",
+      "method": "归一化固定两基本对称量",
+      "sections": [
+        "8.4"
+      ],
+      "proof": "归一化a=4x/(x+y+z)等，p=4,r=2。记B=ab+bc+ca。Σa⁴=(16−2B)²−2(B²−16)=2(B²−32B+144)。由(b+c)²≥4bc得(a−2)(a²−6a+4)≥0，且0<a<4，故L=3−√5≤a≤2，其他同理。∏(a−2)=10−2B≤0⇒B≥5；∏(a−L)=2−LB+4L²−L³≥0⇒B≤(5√5−1)/2。二次式在此区间递减，除以4⁴。两端分别由(2,1,1)及(L,(1+√5)/2,(1+√5)/2)实现。",
+      "mechanism": "固定p,r后控制q可行区间",
+      "strategy_group": "固定p,r后控制q可行区间",
+      "prerequisites": [
+        "齐次性",
+        "对称式",
+        "判别式",
+        "AM-GM",
+        "因式分解",
+        "二次函数",
+        "等号"
+      ],
+      "teaching_comparison": "先核验数学事实，再依专业任务选择说明方式；不预设评分或学习表现。",
+      "source_pdf_pages": [
+        384
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v15.vietnam2004p5.op1",
+        "ineq.v15.vietnam2004p5.op2",
+        "ineq.v15.vietnam2004p5.op3"
+      ],
+      "method_links": [
+        {
+          "section": "8.4",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "正三元组p=4,r=2",
+        "invariant": "p,r",
+        "progress": "可行q界与目标单调",
+        "closure": "两端点均可实现",
+        "termination": "一次消元"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v15.vietnam2004p5.op1",
+      "solution_id": "ineq.v15.vietnam2004p5.s1",
+      "name": "归一化固定两基本对称量",
+      "role": "breakthrough",
+      "mathematical_content": "p=4,r=2",
+      "prerequisites": [
+        "齐次性",
+        "对称式"
+      ],
+      "four_dimensions": {
+        "knowledge": "齐次性；对称式",
+        "operation": "p=4,r=2",
+        "discovery": "条件固定和立方与积之比，选和为4",
+        "understanding": "目标归一后除256"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v15.vietnam2004p5.op2",
+      "solution_id": "ineq.v15.vietnam2004p5.s1",
+      "name": "单变量范围反推q区间",
+      "role": "breakthrough",
+      "mathematical_content": "L≤a,b,c≤2；∏(a−L)≥0，∏(a−2)≤0",
+      "prerequisites": [
+        "判别式",
+        "AM-GM",
+        "因式分解"
+      ],
+      "four_dimensions": {
+        "knowledge": "判别式；AM-GM；因式分解",
+        "operation": "L≤a,b,c≤2；∏(a−L)≥0，∏(a−2)≤0",
+        "discovery": "另两根的和与积决定判别式，控制每一根；用端点乘积得到q界",
+        "understanding": "不是任意p,q,r都对应正实根"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v15.vietnam2004p5.op3",
+      "solution_id": "ineq.v15.vietnam2004p5.s1",
+      "name": "单调性及端点恢复",
+      "role": "support",
+      "mathematical_content": "Σa⁴随B严格递减，端点原域可达",
+      "prerequisites": [
+        "二次函数",
+        "等号"
+      ],
+      "four_dimensions": {
+        "knowledge": "二次函数；等号",
+        "operation": "Σa⁴随B严格递减，端点原域可达",
+        "discovery": null,
+        "understanding": "最值对应不同的两相等结构"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "条件固定和立方与积之比，选和为4",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 31783,
+      "source_id": "aops:20260823205341913593_19281",
+      "source": "2004 Vietnam National Olympiad | Vietnam National Olympiad | National and Regional Contests",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+      "question_sha256": "f292ddfe6c1d44664c905329c2849415d7ab8b4b2d06fe2ec9e292f8af863a98",
+      "question_snapshot": "设 $x$、$y$、$z$ 为正实数，满足 $\\left(x+y+z\\right)^{3}=32xyz$  \n求 $P=\\frac{x^{4}+y^{4}+z^{4}}{\\left(x+y+z\\right)^{4}}$ 的最小值和最大值。"
+    }
+  ],
+  "annotation_status": "v1.5 detailed"
+}

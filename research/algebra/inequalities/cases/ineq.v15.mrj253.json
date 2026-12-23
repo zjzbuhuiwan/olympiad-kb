@@ -1,0 +1,104 @@
+{
+  "id": "ineq.v15.mrj253",
+  "title": "Mathematical Reflections J253",
+  "statement": "正数a,b,c满足abc=1。证Σ_cyc 1/(ab+a+2)≤3/4。",
+  "equality": "当且仅当u=v=w=1/3，循环比例表示给a=b=c=1。",
+  "boundary": "与前题使用同一个完整循环恒等式，不是新的独立定理。",
+  "application_level": "fluent",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "8.7"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      392,
+      393
+    ],
+    "source_label": "Mathematical Reflections J253"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v15.mrj253.s1",
+      "method": "识别重复分母主部",
+      "sections": [
+        "8.7"
+      ],
+      "proof": "设u=1/(1+a+ab),v=1/(1+b+bc),w=1/(1+c+ca)。由于abc=1，三个分母可统一成1+a+ab，故u+v+w=1。原式Σu/(1+u)=3−Σ1/(1+u)≤3−9/4=3/4（柯西）。",
+      "mechanism": "循环恒等式与概率单纯形",
+      "strategy_group": "循环恒等式与概率单纯形",
+      "prerequisites": [
+        "循环恒等式",
+        "分式换元",
+        "柯西",
+        "代数"
+      ],
+      "teaching_comparison": "先核验数学事实，再依专业任务选择说明方式；不预设评分或学习表现。",
+      "source_pdf_pages": [
+        392,
+        393
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v15.mrj253.op1",
+        "ineq.v15.mrj253.op2"
+      ],
+      "method_links": [
+        {
+          "section": "8.7",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "正数乘积1",
+        "invariant": "新变量和1",
+        "progress": "柯西给上界",
+        "closure": "正单纯形可由循环比例实现",
+        "termination": "一次换元"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v15.mrj253.op1",
+      "solution_id": "ineq.v15.mrj253.s1",
+      "name": "识别重复分母主部",
+      "role": "breakthrough",
+      "mathematical_content": "u+v+w=1",
+      "prerequisites": [
+        "循环恒等式",
+        "分式换元"
+      ],
+      "four_dimensions": {
+        "knowledge": "循环恒等式；分式换元",
+        "operation": "u+v+w=1",
+        "discovery": "+2相对于已知+1恒等分母只多1，先令倒数为新变量",
+        "understanding": "新变量正且和1"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v15.mrj253.op2",
+      "solution_id": "ineq.v15.mrj253.s1",
+      "name": "在单纯形上估计",
+      "role": "support",
+      "mathematical_content": "Σu/(1+u)=3−Σ1/(1+u)",
+      "prerequisites": [
+        "柯西",
+        "代数"
+      ],
+      "four_dimensions": {
+        "knowledge": "柯西；代数",
+        "operation": "Σu/(1+u)=3−Σ1/(1+u)",
+        "discovery": null,
+        "understanding": "等号返回原比例"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "+2相对于已知+1恒等分母只多1，先令倒数为新变量",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.5 detailed"
+}

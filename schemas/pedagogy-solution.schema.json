@@ -1,0 +1,49 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "pedagogy/solutions.json — teaching solution",
+ "description": "Olympiad-KB v2.0 dataset contract. additionalProperties is allowed for forward-compatible extension.",
+ "type": "object",
+ "required": [],
+ "properties": {
+  "added_in": {
+   "type": "string"
+  },
+  "alternatives": {
+   "type": "string"
+  },
+  "id": {
+   "type": "string"
+  },
+  "math_review": {
+   "type": "string"
+  },
+  "methods": {
+   "type": "array"
+  },
+  "origin": {
+   "type": "string"
+  },
+  "prerequisites": {
+   "type": "array"
+  },
+  "problem_id": {
+   "type": "string"
+  },
+  "proof": {
+   "type": "string"
+  },
+  "source_note": {
+   "type": "string"
+  },
+  "student_evidence": {
+   "type": "string"
+  },
+  "teaching_review": {
+   "type": "string"
+  },
+  "tradeoff": {
+   "type": "string"
+  }
+ },
+ "additionalProperties": true
+}

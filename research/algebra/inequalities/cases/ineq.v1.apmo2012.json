@@ -1,0 +1,56 @@
+{
+  "id": "ineq.v1.apmo2012",
+  "title": "APMO 2012 P5",
+  "sections": [
+    "1.6"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      43
+    ],
+    "source_label": "APMO 2012 P5",
+    "printed_pages": [
+      38
+    ]
+  },
+  "statement": "n≥2，a_i为实数且 Σa_i²=n。证明 Σ_{i<j}1/(n−a_i a_j)≤n/2。",
+  "equality": "所有 a_i=1 或所有 a_i=−1。",
+  "operations": [
+    {
+      "id": "ineq.v1.apmo2012.op1",
+      "name": "绝对值化及边界处理"
+    },
+    {
+      "id": "ineq.v1.apmo2012.op2",
+      "name": "分母微调"
+    },
+    {
+      "id": "ineq.v1.apmo2012.op3",
+      "name": "交叉柯西配对"
+    },
+    {
+      "id": "ineq.v1.apmo2012.op4",
+      "name": "按指标重排求和"
+    }
+  ],
+  "discovery": "n−a_i² 恰好等于其他平方和；希望得到可整体求和的分母。",
+  "boundary": "简版资料没有单独处理负乘积和 b_i=0；校对稿已补足。不能在负分子时直接按正分子规则换分母。",
+  "application_level": "constructive",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "solutions": [
+    {
+      "id": "ineq.v1.apmo2012.s1",
+      "method": "绝对值化及边界处理",
+      "proof": "n−a_i a_j≥n/2>0。换 a_i 为|a_i|使左端不减；若某 a_i²=n 则原和=(n−1)/2。否则令 b_i=n−a_i²>0，目标等价于 Σ2a_i a_j/(n−a_i a_j)≤n。对非负 a_i，有 2a_i a_j/(n−a_i a_j)≤4a_i a_j/(b_i+b_j)≤(a_i+a_j)²/(b_i+b_j)≤a_i²/b_j+a_j²/b_i（柯西）。求和右端=Σ_i (n−a_i²)/b_i=n。",
+      "origin": "source-informed re-derivation",
+      "section_status": "case-level only; proof-level mapping pending",
+      "strategy_group": null
+    }
+  ],
+  "database_links": [],
+  "teaching_evidence_status": "problem-based hypothesis; no student observations",
+  "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
+  "annotation_status": "v1.0 original; detailed annotation pending"
+}

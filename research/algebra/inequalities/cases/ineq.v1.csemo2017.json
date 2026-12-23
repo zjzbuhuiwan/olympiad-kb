@@ -1,0 +1,52 @@
+{
+  "id": "ineq.v1.csemo2017",
+  "title": "CSEMO 2017 Grade 11 P3",
+  "sections": [
+    "2.6"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      75
+    ],
+    "source_label": "CSEMO 2017 Grade 11 P3",
+    "printed_pages": [
+      70
+    ]
+  },
+  "statement": "a₁,…,a_{n+1}>0。证明 (Σ_{i=1}^n a_i)(Σ_{i=1}^n a_{i+1})≥(Σ a_i a_{i+1}/(a_i+a_{i+1}))(Σ(a_i+a_{i+1}))。",
+  "equality": "各 a_i/(a_i+a_{i+1}) 相同，即相邻项比固定（n=1 恒等）。",
+  "operations": [
+    {
+      "id": "ineq.v1.csemo2017.op1",
+      "name": "补项换向"
+    },
+    {
+      "id": "ineq.v1.csemo2017.op2",
+      "name": "分式柯西下界"
+    },
+    {
+      "id": "ineq.v1.csemo2017.op3",
+      "name": "调和型和式"
+    }
+  ],
+  "discovery": "柯西通常给平方分式下界；欲取上界，可将目标写为固定总量减去这种分式。",
+  "boundary": "“柯西求反”不是将柯西不等号直接反转。",
+  "application_level": "strategic",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "solutions": [
+    {
+      "id": "ineq.v1.csemo2017.s1",
+      "method": "补项换向",
+      "proof": "令 A=Σa_i,B=Σa_{i+1}。将每项改写 a_i−a_i²/(a_i+a_{i+1})。柯西给平方分式和≥A²/(A+B)，因此目标分式和≤A−A²/(A+B)=AB/(A+B)。",
+      "origin": "source-informed re-derivation",
+      "section_status": "case-level only; proof-level mapping pending",
+      "strategy_group": null
+    }
+  ],
+  "database_links": [],
+  "teaching_evidence_status": "problem-based hypothesis; no student observations",
+  "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
+  "annotation_status": "v1.0 original; detailed annotation pending"
+}

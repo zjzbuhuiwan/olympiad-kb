@@ -1,0 +1,111 @@
+{
+  "id": "ineq.v11.romania2018tst",
+  "title": "Romania TST 2018 P1",
+  "statement": "对任意n≥1及x_i≥−1、Σx_i³=0，求使Σx_i²≤cn恒成立的最小c。",
+  "equality": "4/3；8个−1和1个2可取等。一般取等需每项−1或2且数量比8:1。",
+  "boundary": "n可变；对每个固定n未必可达。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "4.4"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      182
+    ],
+    "source_label": "Romania TST 2018 P1"
+  },
+  "solutions": [
+    {
+      "method": "低次项缺失的多项式构造",
+      "sections": [
+        "4.4"
+      ],
+      "proof": "对t≥−1，t³−3t²+4=(t+1)(t−2)²≥0。求和并利用Σx³=0，得Σx²≤4n/3。取八个−1与一个2，立方和0、平方和12，n=9，证常数最优。",
+      "mechanism": "约束驱动的多项式证书",
+      "prerequisites": [
+        "因式分解",
+        "系数比较"
+      ],
+      "teaching_comparison": "本轮局部构造的核心案例，可不借助微积分。",
+      "source_pdf_pages": [
+        182
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.romania2018tst.s1",
+      "operation_ids": [
+        "ineq.v11.romania2018tst.op1",
+        "ineq.v11.romania2018tst.op2",
+        "ineq.v11.romania2018tst.op3"
+      ],
+      "strategy_group": "约束驱动的多项式证书",
+      "method_links": [
+        {
+          "section": "4.4",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "name": "由条件逆向限制多项式",
+      "role": "breakthrough",
+      "mathematical_content": "证书形式 t³−At²+B，不要线性项；设(t+1)(t−r)²，线性系数r²−2r=0，非平凡r=2",
+      "prerequisites": [
+        "多项式展开",
+        "区间符号"
+      ],
+      "four_dimensions": {
+        "knowledge": "多项式展开；区间符号",
+        "operation": "证书形式 t³−At²+B，不要线性项；设(t+1)(t−r)²，线性系数r²−2r=0，非平凡r=2",
+        "discovery": "已知三次和但未知一次和，所以设计证书时必须消去一次项。",
+        "understanding": "这是从题设倒推证书，而不是事后猜中因式。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.romania2018tst.op1",
+      "solution_id": "ineq.v11.romania2018tst.s1"
+    },
+    {
+      "name": "局部重根与整体常数",
+      "role": "support",
+      "mathematical_content": "A=3,B=4，Σt³=0推出4/3",
+      "prerequisites": [
+        "线性求和"
+      ],
+      "four_dimensions": {
+        "knowledge": "线性求和",
+        "operation": "A=3,B=4，Σt³=0推出4/3",
+        "discovery": null,
+        "understanding": "内点重根保证符号不变。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.romania2018tst.op2",
+      "solution_id": "ineq.v11.romania2018tst.s1"
+    },
+    {
+      "name": "等号计数见证",
+      "role": "support",
+      "mathematical_content": "−1与2的立方和抵消需要8:1",
+      "prerequisites": [
+        "整数计数",
+        "代入"
+      ],
+      "four_dimensions": {
+        "knowledge": "整数计数；代入",
+        "operation": "−1与2的立方和抵消需要8:1",
+        "discovery": null,
+        "understanding": "最优性来自实际可行见证。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.romania2018tst.op3",
+      "solution_id": "ineq.v11.romania2018tst.s1"
+    }
+  ],
+  "discovery": "已知三次和但未知一次和，所以设计证书时必须消去一次项。",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.1 detailed"
+}

@@ -1,0 +1,116 @@
+{
+  "id": "ineq.v12.imosl1974q4",
+  "title": "IMOSL 1974 Q4",
+  "statement": "五实数平方和为1。证明至少一对不同下标满足(aᵢ−aⱼ)²≤1/10。",
+  "equality": "尖锐；排序后aᵢ=(i−3)/√10。",
+  "boundary": "不同下标不要求不同取值；有重值则d=0。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "5.1"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      226,
+      227
+    ],
+    "source_label": "IMOSL 1974 Q4"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v12.imosl1974q4.s1",
+      "method": "排序并抽取最小间隔",
+      "sections": [
+        "5.1"
+      ],
+      "proof": "排序，设相邻最小差d≥0，则aⱼ−aᵢ≥(j−i)d。拉格朗日恒等式给Σ_{i<j}(aⱼ−aᵢ)²=5Σaᵢ²−(Σaᵢ)²≤5，而左侧≥50d²。",
+      "mechanism": "全局离散方差",
+      "strategy_group": "全局离散方差",
+      "prerequisites": [
+        "排序",
+        "相邻差",
+        "平方展开",
+        "双重计数",
+        "等差数列"
+      ],
+      "teaching_comparison": "按本解法的具体操作判断先修成本；不代表实际学生表现。",
+      "source_pdf_pages": [
+        226,
+        227
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v12.imosl1974q4.op1",
+        "ineq.v12.imosl1974q4.op2",
+        "ineq.v12.imosl1974q4.op3"
+      ],
+      "method_links": [
+        {
+          "section": "5.1",
+          "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v12.imosl1974q4.op1",
+      "solution_id": "ineq.v12.imosl1974q4.s1",
+      "name": "排序并抽取最小间隔",
+      "role": "breakthrough",
+      "mathematical_content": "aⱼ−aᵢ≥(j−i)d",
+      "prerequisites": [
+        "排序",
+        "相邻差"
+      ],
+      "four_dimensions": {
+        "knowledge": "排序；相邻差",
+        "operation": "aⱼ−aᵢ≥(j−i)d",
+        "discovery": "最小间隔可以控制每对差",
+        "understanding": "排序允许重值"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.imosl1974q4.op2",
+      "solution_id": "ineq.v12.imosl1974q4.s1",
+      "name": "拉格朗日恒等式",
+      "role": "support",
+      "mathematical_content": "Σ差平方=5Σa²−(Σa)²",
+      "prerequisites": [
+        "平方展开",
+        "双重计数"
+      ],
+      "four_dimensions": {
+        "knowledge": "平方展开；双重计数",
+        "operation": "Σ差平方=5Σa²−(Σa)²",
+        "discovery": null,
+        "understanding": "平均值项决定尖锐性"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.imosl1974q4.op3",
+      "solution_id": "ineq.v12.imosl1974q4.s1",
+      "name": "等差见证",
+      "role": "routine",
+      "mathematical_content": "中心化等差列平方和1",
+      "prerequisites": [
+        "等差数列"
+      ],
+      "four_dimensions": {
+        "knowledge": "等差数列",
+        "operation": "中心化等差列平方和1",
+        "discovery": null,
+        "understanding": "间距达到界"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "最小间隔可以控制每对差",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.2 detailed"
+}

@@ -1,0 +1,122 @@
+{
+  "id": "ineq.v13.iran1998",
+  "title": "Iran 2nd Round 1998 P1",
+  "statement": "实数a₁<…<aₙ，循环下标。证明Σ aᵢaᵢ₊₁⁴≥Σ aᵢ₊₁aᵢ⁴。",
+  "equality": "n≤2恒等；n≥3严格。",
+  "boundary": "n≤2是退化环。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "6.1"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      288,
+      289
+    ],
+    "source_label": "Iran 2nd Round 1998 P1"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v13.iran1998.s1",
+      "method": "抽取三元凸性",
+      "sections": [
+        "6.1"
+      ],
+      "proof": "令F为两边差。对u<v<w，由t⁴严格凸，(w−u)v⁴<(w−v)u⁴+(v−u)w⁴，移项即三元循环差>0。Fₙ−Fₙ₋₁恰为(a₁,aₙ₋₁,aₙ)三元差，因删末点只改变末两条边和闭合边。F₁=F₂=0，归纳即得。",
+      "mechanism": "三元局部差与循环三角化",
+      "strategy_group": "三元局部差与循环三角化",
+      "prerequisites": [
+        "凸函数",
+        "截线",
+        "循环和",
+        "归纳"
+      ],
+      "teaching_comparison": "关注局部构造的动机、合法性及全局证明义务；非学生实测。",
+      "source_pdf_pages": [
+        288,
+        289
+      ],
+      "origin": "source-informed independent re-derivation",
+      "operation_ids": [
+        "ineq.v13.iran1998.op1",
+        "ineq.v13.iran1998.op2",
+        "ineq.v13.iran1998.op3"
+      ],
+      "method_links": [
+        {
+          "section": "6.1",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "严格递增实数组",
+        "invariant": "剩余排序",
+        "progress": "Fₙ≥Fₙ₋₁",
+        "closure": "删末项仍严格递增",
+        "termination": "每次n减1"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v13.iran1998.op1",
+      "solution_id": "ineq.v13.iran1998.s1",
+      "name": "抽取三元凸性",
+      "role": "breakthrough",
+      "mathematical_content": "三元差=(w−v)u⁴+(v−u)w⁴−(w−u)v⁴",
+      "prerequisites": [
+        "凸函数",
+        "截线"
+      ],
+      "four_dimensions": {
+        "knowledge": "凸函数；截线",
+        "operation": "三元差=(w−v)u⁴+(v−u)w⁴−(w−u)v⁴",
+        "discovery": "循环表达式中每条有向边带反对称权，三点是最小非平凡环",
+        "understanding": "凸性对负数也成立"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.iran1998.op2",
+      "solution_id": "ineq.v13.iran1998.s1",
+      "name": "删点重连",
+      "role": "breakthrough",
+      "mathematical_content": "Fₙ=Fₙ₋₁+F₃(a₁,aₙ₋₁,aₙ)",
+      "prerequisites": [
+        "循环和",
+        "归纳"
+      ],
+      "four_dimensions": {
+        "knowledge": "循环和；归纳",
+        "operation": "Fₙ=Fₙ₋₁+F₃(a₁,aₙ₋₁,aₙ)",
+        "discovery": "将长环分成短环与三角形",
+        "understanding": "严格递增保留"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.iran1998.op3",
+      "solution_id": "ineq.v13.iran1998.s1",
+      "name": "基例及严格性",
+      "role": "routine",
+      "mathematical_content": "F₂=0；每个三元差正",
+      "prerequisites": [
+        "归纳"
+      ],
+      "four_dimensions": {
+        "knowledge": "归纳",
+        "operation": "F₂=0；每个三元差正",
+        "discovery": null,
+        "understanding": "不能对任意无序环使用"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "循环表达式中每条有向边带反对称权，三点是最小非平凡环",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.3 detailed"
+}

@@ -1,0 +1,114 @@
+{
+  "id": "ineq.v12.bulgaria2009",
+  "title": "Bulgaria National 2009 P6",
+  "statement": "实数aᵢ,bᵢ，正数cᵢ。证明(Σ_{i,j}aᵢaⱼ/(cᵢ+cⱼ))(Σ_{i,j}bᵢbⱼ/(cᵢ+cⱼ))≥(Σ_{i,j}aᵢbⱼ/(cᵢ+cⱼ))²。",
+  "equality": "当且仅当f,g在线性空间中线性相关（包括任一恒零）；若cᵢ重复，不要求逐个原系数成比例。",
+  "boundary": "cᵢ>0确保积分收敛；不能把普通有限维柯西等号直接套给原系数。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "5.6"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      261,
+      262
+    ],
+    "source_label": "Bulgaria National 2009 P6"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v12.bulgaria2009.s1",
+      "method": "分母核转内积",
+      "sections": [
+        "5.6"
+      ],
+      "proof": "令f(t)=Σaᵢt^(cᵢ−1/2),g(t)=Σbᵢt^(cᵢ−1/2)。每个核为∫₀¹t^(cᵢ+cⱼ−1)dt，三双和分别是∫f²,∫g²,∫fg。积分柯西即得。",
+      "mechanism": "积分内积",
+      "strategy_group": "积分内积",
+      "prerequisites": [
+        "幂函数积分",
+        "指数相加",
+        "积分柯西",
+        "线性相关"
+      ],
+      "teaching_comparison": "按本解法的具体操作判断先修成本；不代表实际学生表现。",
+      "source_pdf_pages": [
+        261,
+        262
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v12.bulgaria2009.op1",
+        "ineq.v12.bulgaria2009.op2",
+        "ineq.v12.bulgaria2009.op3"
+      ],
+      "method_links": [
+        {
+          "section": "5.6",
+          "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v12.bulgaria2009.op1",
+      "solution_id": "ineq.v12.bulgaria2009.s1",
+      "name": "分母核转内积",
+      "role": "breakthrough",
+      "mathematical_content": "1/(cᵢ+cⱼ)=∫t^(cᵢ−1/2)t^(cⱼ−1/2)",
+      "prerequisites": [
+        "幂函数积分",
+        "指数相加"
+      ],
+      "four_dimensions": {
+        "knowledge": "幂函数积分；指数相加",
+        "operation": "1/(cᵢ+cⱼ)=∫t^(cᵢ−1/2)t^(cⱼ−1/2)",
+        "discovery": "参数和可拆成两个函数的乘积",
+        "understanding": "平方可积性"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.bulgaria2009.op2",
+      "solution_id": "ineq.v12.bulgaria2009.s1",
+      "name": "整体函数柯西",
+      "role": "support",
+      "mathematical_content": "∫f²∫g²≥(∫fg)²",
+      "prerequisites": [
+        "积分柯西"
+      ],
+      "four_dimensions": {
+        "knowledge": "积分柯西",
+        "operation": "∫f²∫g²≥(∫fg)²",
+        "discovery": null,
+        "understanding": "先证明三量对应"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.bulgaria2009.op3",
+      "solution_id": "ineq.v12.bulgaria2009.s1",
+      "name": "识别退化权重",
+      "role": "support",
+      "mathematical_content": "等号取决于函数而非原向量",
+      "prerequisites": [
+        "线性相关"
+      ],
+      "four_dimensions": {
+        "knowledge": "线性相关",
+        "operation": "等号取决于函数而非原向量",
+        "discovery": null,
+        "understanding": "相同c可产生抵消"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "参数和可拆成两个函数的乘积",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.2 detailed"
+}

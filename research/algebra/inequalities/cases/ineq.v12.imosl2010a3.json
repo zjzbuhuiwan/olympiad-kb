@@ -1,0 +1,124 @@
+{
+  "id": "ineq.v12.imosl2010a3",
+  "title": "IMOSL 2010 A3",
+  "statement": "非负x₁,…,x₁₀₀满足每个循环三连项之和≤1。求Σxᵢxᵢ₊₂最大值。",
+  "equality": "最大值25/2；奇数位1/2、偶数位0是见证；不声称列全最优点。",
+  "boundary": "周期分组要求偶数长度；不可把同一约束重复计算而忽略覆盖。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "4.8"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      205
+    ],
+    "source_label": "IMOSL 2010 A3"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v12.imosl2010a3.s1",
+      "method": "找相邻乘积的共享约束",
+      "sections": [
+        "4.8"
+      ],
+      "proof": "将相邻两项乘积配对：x₂ᵢ₋₁x₂ᵢ₊₁+x₂ᵢx₂ᵢ₊₂≤(x₂ᵢ+x₂ᵢ₊₁)(1−x₂ᵢ−x₂ᵢ₊₁)≤1/4，因为两个外项各≤1−中间二项和。50组相加得25/2。",
+      "mechanism": "共享局部容量",
+      "strategy_group": "共享局部容量",
+      "prerequisites": [
+        "循环下标",
+        "非负乘积",
+        "配方",
+        "周期构造"
+      ],
+      "teaching_comparison": "按本解法的具体操作判断先修成本；不代表实际学生表现。",
+      "source_pdf_pages": [
+        205
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v12.imosl2010a3.op1",
+        "ineq.v12.imosl2010a3.op2",
+        "ineq.v12.imosl2010a3.op3"
+      ],
+      "method_links": [
+        {
+          "section": "4.8",
+          "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v12.imosl2010a3.op1",
+      "solution_id": "ineq.v12.imosl2010a3.s1",
+      "name": "找相邻乘积的共享约束",
+      "role": "breakthrough",
+      "mathematical_content": "两外项均≤1−x₂ᵢ−x₂ᵢ₊₁",
+      "prerequisites": [
+        "循环下标",
+        "非负乘积"
+      ],
+      "four_dimensions": {
+        "knowledge": "循环下标；非负乘积",
+        "operation": "两外项均≤1−x₂ᵢ−x₂ᵢ₊₁",
+        "discovery": "距离2的两个乘积共享中间两项形成的容量",
+        "understanding": "非负保证乘法方向"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.imosl2010a3.op2",
+      "solution_id": "ineq.v12.imosl2010a3.s1",
+      "name": "二次配方求局部界",
+      "role": "routine",
+      "mathematical_content": "t(1−t)≤1/4",
+      "prerequisites": [
+        "配方"
+      ],
+      "four_dimensions": {
+        "knowledge": "配方",
+        "operation": "t(1−t)≤1/4",
+        "discovery": null,
+        "understanding": "t∈[0,1]"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.imosl2010a3.op3",
+      "solution_id": "ineq.v12.imosl2010a3.s1",
+      "name": "零项构造与全覆盖",
+      "role": "support",
+      "mathematical_content": "(1/2,0)周期重复",
+      "prerequisites": [
+        "周期构造"
+      ],
+      "four_dimensions": {
+        "knowledge": "周期构造",
+        "operation": "(1/2,0)周期重复",
+        "discovery": "每一组中间和1/2，尝试交替零项",
+        "understanding": "验证每个三连项约束"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "距离2的两个乘积共享中间两项形成的容量",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 9465,
+      "source_id": "加试:1303",
+      "source": "IMOSL代数2010第3题",
+      "raw_score": 3.1,
+      "calibrated_score": 3.1,
+      "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+      "question_sha256": "9a63d1e1bc4eae285746a2eee470114d4b1a46c24f3b89e649d0f5bee7c8e321",
+      "question_snapshot": "设非负实数 $x_1, x_2, \\cdots, x_{100}$ 满足：对 $1 \\le i \\le 100$，有 $x_i + x_{i+1} + x_{i+2} \\le 1$，其中 $x_{101} = x_1, x_{102} = x_2$. 求 $\\sum_{i=1}^{100} x_i x_{i+2}$ 的最大值."
+    }
+  ],
+  "annotation_status": "v1.2 detailed"
+}

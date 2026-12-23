@@ -1,0 +1,92 @@
+{
+  "id": "ineq.v11.ctst2015",
+  "title": "CTST 2015 P16",
+  "statement": "n≥2，0<x₁≤…≤x_n，且 x₁/1≥x₂/2≥…≥x_n/n。设 A_n,G_n 为算术、几何平均，证明 A_n/G_n≤(n+1)/(2(n!)^(1/n))。",
+  "equality": "x_i=ci (c>0) 取等，且为全部等号。",
+  "boundary": "需要确认 i/x_i 单调非减；本题为同序切比雪夫。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "3.3"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      100
+    ],
+    "source_label": "CTST 2015 P16"
+  },
+  "solutions": [
+    {
+      "method": "构造互补单调列",
+      "sections": [
+        "3.3"
+      ],
+      "proof": "题设使 i/x_i 非减，与 x_i 同序。切比雪夫给 A_n·(Σ i/x_i)/n≤(Σi)/n=(n+1)/2。AM–GM 给 (Σ i/x_i)/n≥(n!)^(1/n)/G_n，合并即得。均值取等要求 i/x_i 常数，此时切比雪夫亦取等。",
+      "mechanism": "同序乘积与几何平均",
+      "prerequisites": [
+        "切比雪夫",
+        "AM–GM"
+      ],
+      "teaching_comparison": "解释同序构造；无需高级分析。",
+      "source_pdf_pages": [
+        100
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.ctst2015.s1",
+      "operation_ids": [
+        "ineq.v11.ctst2015.op1",
+        "ineq.v11.ctst2015.op2"
+      ],
+      "strategy_group": "同序乘积与几何平均",
+      "method_links": [
+        {
+          "section": "3.3",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "name": "互补列",
+      "role": "breakthrough",
+      "mathematical_content": "选 y_i=i/x_i，与x_i同序，且 x_i y_i=i",
+      "prerequisites": [
+        "倒数单调性",
+        "切比雪夫"
+      ],
+      "four_dimensions": {
+        "knowledge": "倒数单调性；切比雪夫",
+        "operation": "选 y_i=i/x_i，与x_i同序，且 x_i y_i=i",
+        "discovery": "目标 A/G 需要由乘积和得到 A，再用几何平均形成1/G。",
+        "understanding": "题设两条单调性分别保证两列同序。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.ctst2015.op1",
+      "solution_id": "ineq.v11.ctst2015.s1"
+    },
+    {
+      "name": "平均值桥接",
+      "role": "support",
+      "mathematical_content": "平均(y_i)≥几何平均(y_i)=(n!)^(1/n)/G_n",
+      "prerequisites": [
+        "AM–GM"
+      ],
+      "four_dimensions": {
+        "knowledge": "AM–GM",
+        "operation": "平均(y_i)≥几何平均(y_i)=(n!)^(1/n)/G_n",
+        "discovery": null,
+        "understanding": "两个平均不等式的方向须一致。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.ctst2015.op2",
+      "solution_id": "ineq.v11.ctst2015.s1"
+    }
+  ],
+  "discovery": "目标 A/G 需要由乘积和得到 A，再用几何平均形成1/G。",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.1 detailed"
+}

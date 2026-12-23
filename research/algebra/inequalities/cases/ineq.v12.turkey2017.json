@@ -1,0 +1,114 @@
+{
+  "id": "ineq.v12.turkey2017",
+  "title": "Turkey 2nd Round 2017 P5",
+  "statement": "正整数1=x₀≤x₁≤…≤x₂₀₁₇，后2017项恰有25种取值。证明f=Σ_{i=2}^{2017}xᵢ(xᵢ−xᵢ₋₂)≥623，并计数等号数组。",
+  "equality": "623；C(1992,23)组。",
+  "boundary": "固定x₀也计入1的重数，且末项25独立；不能把两种题的计数混同。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "4.10"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      214,
+      215
+    ],
+    "source_label": "Turkey 2nd Round 2017 P5"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v12.turkey2017.s1",
+      "method": "乘积转平方差",
+      "sections": [
+        "4.10"
+      ],
+      "proof": "2f=Σ_{i=2}^{2017}(xᵢ−xᵢ₋₂)²−1−x₁²+x₂₀₁₆²+x₂₀₁₇²。对整数差降次并消项，再用x₂₀₁₆≥x₁+23、x₂₀₁₇≥x₁+24，得2f≥x₁²+95x₁+1150≥1246。取等须x₁=1、x₂₀₁₆=24、x₂₀₁₇=25、二步差均为0或1；等价于x₀至x₂₀₁₆中1至24各至少两次，末项25。重数扣除48后总和1969，故C(1992,23)。",
+      "mechanism": "整数降次与边界保留",
+      "strategy_group": "整数降次与边界保留",
+      "prerequisites": [
+        "2u(u−v)=u²−v²+(u−v)²",
+        "整数平方",
+        "排序",
+        "隔板法"
+      ],
+      "teaching_comparison": "按本解法的具体操作判断先修成本；不代表实际学生表现。",
+      "source_pdf_pages": [
+        214,
+        215
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v12.turkey2017.op1",
+        "ineq.v12.turkey2017.op2",
+        "ineq.v12.turkey2017.op3"
+      ],
+      "method_links": [
+        {
+          "section": "4.10",
+          "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v12.turkey2017.op1",
+      "solution_id": "ineq.v12.turkey2017.s1",
+      "name": "乘积转平方差",
+      "role": "breakthrough",
+      "mathematical_content": "2f=差平方和+端点平方差",
+      "prerequisites": [
+        "2u(u−v)=u²−v²+(u−v)²"
+      ],
+      "four_dimensions": {
+        "knowledge": "2u(u−v)=u²−v²+(u−v)²",
+        "operation": "2f=差平方和+端点平方差",
+        "discovery": "乘积含有同一二步差，可转为平方能量",
+        "understanding": "与高联题不同的是起端负号"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.turkey2017.op2",
+      "solution_id": "ineq.v12.turkey2017.s1",
+      "name": "整性和不同值个数",
+      "role": "breakthrough",
+      "mathematical_content": "2f≥x₁²+95x₁+1150",
+      "prerequisites": [
+        "整数平方",
+        "排序"
+      ],
+      "four_dimensions": {
+        "knowledge": "整数平方；排序",
+        "operation": "2f≥x₁²+95x₁+1150",
+        "discovery": "25个不同整数提供两个末端下界",
+        "understanding": "末项和倒数第二项的下界不同"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.turkey2017.op3",
+      "solution_id": "ineq.v12.turkey2017.s1",
+      "name": "重数计数",
+      "role": "support",
+      "mathematical_content": "扣除24×2后余1969，C(1992,23)",
+      "prerequisites": [
+        "隔板法"
+      ],
+      "four_dimensions": {
+        "knowledge": "隔板法",
+        "operation": "扣除24×2后余1969，C(1992,23)",
+        "discovery": null,
+        "understanding": "包括固定x₀"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "乘积含有同一二步差，可转为平方能量",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.2 detailed"
+}

@@ -1,0 +1,110 @@
+{
+  "id": "ineq.v12.sp2016",
+  "title": "Saint Petersburg MO 2016 Grade 8 P7",
+  "statement": "三角形ABC内点T满足∠ATB=∠BTC=∠CTA=120°。证明2AB+2BC+2CA≥4AT+3BT+2CT。",
+  "equality": "内点时x,y,z>0，严格；退化边界不在题设内。",
+  "boundary": "平方前两侧非负；对称地选择被减弱的平方项才能配出指定系数。",
+  "application_level": "fluent",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "4.7"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      199
+    ],
+    "source_label": "Saint Petersburg MO 2016 Grade 8 P7"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v12.sp2016.s1",
+      "method": "余弦定理代数化",
+      "sections": [
+        "4.7"
+      ],
+      "proof": "置x=AT,y=BT,z=CT。由余弦定理，BC=√(y²+yz+z²)≥y+z/2，CA≥x+z/2，AB≥x+y/2。逐个平方验证，余项分别为3z²/4、3z²/4、3y²/4。加倍求和即得。",
+      "mechanism": "根式完全平方",
+      "strategy_group": "根式完全平方",
+      "prerequisites": [
+        "余弦定理",
+        "完全平方",
+        "线性求和"
+      ],
+      "teaching_comparison": "按本解法的具体操作判断先修成本；不代表实际学生表现。",
+      "source_pdf_pages": [
+        199
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v12.sp2016.op1",
+        "ineq.v12.sp2016.op2",
+        "ineq.v12.sp2016.op3"
+      ],
+      "method_links": [
+        {
+          "section": "4.7",
+          "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v12.sp2016.op1",
+      "solution_id": "ineq.v12.sp2016.s1",
+      "name": "余弦定理代数化",
+      "role": "support",
+      "mathematical_content": "边长平方=x²+xy+y²等",
+      "prerequisites": [
+        "余弦定理"
+      ],
+      "four_dimensions": {
+        "knowledge": "余弦定理",
+        "operation": "边长平方=x²+xy+y²等",
+        "discovery": null,
+        "understanding": "角度120°决定正交叉项"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.sp2016.op2",
+      "solution_id": "ineq.v12.sp2016.s1",
+      "name": "按目标权重配平方",
+      "role": "breakthrough",
+      "mathematical_content": "√(u²+uv+v²)≥u+v/2",
+      "prerequisites": [
+        "完全平方"
+      ],
+      "four_dimensions": {
+        "knowledge": "完全平方",
+        "operation": "√(u²+uv+v²)≥u+v/2",
+        "discovery": "右端系数4,3,2提示不同边选不同的主变量",
+        "understanding": "不能机械地对称放缩"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.sp2016.op3",
+      "solution_id": "ineq.v12.sp2016.s1",
+      "name": "叠加与严格性",
+      "role": "routine",
+      "mathematical_content": "相加；余项均正",
+      "prerequisites": [
+        "线性求和"
+      ],
+      "four_dimensions": {
+        "knowledge": "线性求和",
+        "operation": "相加；余项均正",
+        "discovery": null,
+        "understanding": "内点保证正距离"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": null,
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.2 detailed"
+}

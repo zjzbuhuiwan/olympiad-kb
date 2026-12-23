@@ -1,0 +1,232 @@
+{
+  "id": "ineq.v11.balkan1984",
+  "title": "Balkan MO 1984 P1",
+  "statement": "n≥2，a_i>0，Σa_i=1。证明 Σ a_i/(2−a_i)≥n/(2n−1)。",
+  "equality": "所有a_i=1/n。",
+  "boundary": "分母正；若推广到允许负数，需重检每一步。",
+  "application_level": "fluent",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "2.1",
+    "3.4",
+    "4.1"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      109,
+      164
+    ],
+    "source_label": "Balkan MO 1984 P1"
+  },
+  "solutions": [
+    {
+      "method": "切比雪夫与柯西",
+      "sections": [
+        "3.4"
+      ],
+      "proof": "a_i与1/(2−a_i)同序。切比雪夫给 Σa_i/(2−a_i)≥(1/n)Σ1/(2−a_i)；柯西给后者≥n/(2n−1)。",
+      "mechanism": "同序乘积与倒数和",
+      "prerequisites": [
+        "切比雪夫",
+        "柯西"
+      ],
+      "teaching_comparison": "两次工具；作为同序法的参照。",
+      "source_pdf_pages": [
+        109
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.balkan1984.s1",
+      "operation_ids": [
+        "ineq.v11.balkan1984.op1",
+        "ineq.v11.balkan1984.op2"
+      ],
+      "strategy_group": "同序乘积与倒数和",
+      "method_links": [
+        {
+          "section": "3.4",
+          "relationship": "source-informed research association"
+        }
+      ]
+    },
+    {
+      "method": "直接平方分子",
+      "sections": [
+        "2.1"
+      ],
+      "proof": "将 a_i/(2−a_i) 改写为 2/(2−a_i)−1。直接柯西得 Σa_i/(2−a_i)≥2n²/(2n−1)−n=n/(2n−1)。",
+      "mechanism": "直接倒数和",
+      "prerequisites": [
+        "分式变形",
+        "柯西"
+      ],
+      "teaching_comparison": "通常较短；注意此路径由本轮重推，并非2.1原目录出处。",
+      "source_pdf_pages": [
+        109
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.balkan1984.s2",
+      "operation_ids": [
+        "ineq.v11.balkan1984.op3",
+        "ineq.v11.balkan1984.op4"
+      ],
+      "strategy_group": "直接倒数和",
+      "method_links": [
+        {
+          "section": "2.1",
+          "relationship": "analyst research association"
+        }
+      ]
+    },
+    {
+      "method": "局部切线",
+      "sections": [
+        "4.1"
+      ],
+      "proof": "m=1/n。恒等式 t/(2−t)−m/(2−m)−2(t−m)/(2−m)²=2(t−m)²/[(2−t)(2−m)²]≥0。逐项相加，Σ(t−m)=0。",
+      "mechanism": "局部线性证书",
+      "prerequisites": [
+        "分式因式分解"
+      ],
+      "teaching_comparison": "揭示通用局部证书，虽比直接柯西稍长但迁移价值高。",
+      "source_pdf_pages": [
+        164
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.balkan1984.s3",
+      "operation_ids": [
+        "ineq.v11.balkan1984.op5",
+        "ineq.v11.balkan1984.op6"
+      ],
+      "strategy_group": "局部线性证书",
+      "method_links": [
+        {
+          "section": "4.1",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "name": "同序拆分",
+      "role": "support",
+      "mathematical_content": "由Σa_i=1抽取平均权",
+      "prerequisites": [
+        "切比雪夫"
+      ],
+      "four_dimensions": {
+        "knowledge": "切比雪夫",
+        "operation": "由Σa_i=1抽取平均权",
+        "discovery": "目标中的a_i可先与单调权重分离。",
+        "understanding": "随后需要控制权重和。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.balkan1984.op1",
+      "solution_id": "ineq.v11.balkan1984.s1"
+    },
+    {
+      "name": "倒数和下界",
+      "role": "routine",
+      "mathematical_content": "Σ1/(2−a_i)≥n²/(2n−1)",
+      "prerequisites": [
+        "柯西"
+      ],
+      "four_dimensions": {
+        "knowledge": "柯西",
+        "operation": "Σ1/(2−a_i)≥n²/(2n−1)",
+        "discovery": null,
+        "understanding": "分母和由条件固定。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.balkan1984.op2",
+      "solution_id": "ineq.v11.balkan1984.s1"
+    },
+    {
+      "name": "补项抽出倒数和",
+      "role": "breakthrough",
+      "mathematical_content": "a/(2−a)=2/(2−a)−1",
+      "prerequisites": [
+        "分式恒等变形"
+      ],
+      "four_dimensions": {
+        "knowledge": "分式恒等变形",
+        "operation": "a/(2−a)=2/(2−a)−1",
+        "discovery": "目标分母之和固定，分子是分母的线性函数。",
+        "understanding": "切比雪夫并非必需；可利用更直接的结构。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.balkan1984.op3",
+      "solution_id": "ineq.v11.balkan1984.s2"
+    },
+    {
+      "name": "柯西并约分",
+      "role": "routine",
+      "mathematical_content": "由Σ(2−a_i)=2n−1得到界",
+      "prerequisites": [
+        "柯西"
+      ],
+      "four_dimensions": {
+        "knowledge": "柯西",
+        "operation": "由Σ(2−a_i)=2n−1得到界",
+        "discovery": null,
+        "understanding": "等号对应所有分母相等。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.balkan1984.op4",
+      "solution_id": "ineq.v11.balkan1984.s2"
+    },
+    {
+      "name": "按平均点拟合线性界",
+      "role": "breakthrough",
+      "mathematical_content": "取 f(m) 与斜率2/(2−m)²",
+      "prerequisites": [
+        "通分",
+        "平均值"
+      ],
+      "four_dimensions": {
+        "knowledge": "通分；平均值",
+        "operation": "取 f(m) 与斜率2/(2−m)²",
+        "discovery": "已知总和提供可消掉的一次项。",
+        "understanding": "余项显式为平方，可不依赖微积分。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.balkan1984.op5",
+      "solution_id": "ineq.v11.balkan1984.s3"
+    },
+    {
+      "name": "求和消偏差",
+      "role": "routine",
+      "mathematical_content": "Σ(a_i−m)=0",
+      "prerequisites": [
+        "线性求和"
+      ],
+      "four_dimensions": {
+        "knowledge": "线性求和",
+        "operation": "Σ(a_i−m)=0",
+        "discovery": null,
+        "understanding": "局部取等全局可同时达到。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.balkan1984.op6",
+      "solution_id": "ineq.v11.balkan1984.s3"
+    }
+  ],
+  "discovery": "目标分母之和固定，分子是分母的线性函数。；已知总和提供可消掉的一次项。",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 17464,
+      "source_id": "aops:20260823205341774888_4962",
+      "source": "1984 Balkan MO | International Contests | Balkan MO",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "正数和为1及 n/(2n−1) 下界一致",
+      "question_sha256": "5c7684c7368f76742b73c2682d4a5f3b2ed05c37fa17f9d70f340e55089a086d",
+      "question_snapshot": "设 $n \\geq 2$ 为正整数，$a_{1},\\ldots , a_{n}$ 为正实数，且满足 $a_{1}+...+a_{n}= 1$。证明：\n\n\\[\\frac{a_{1}}{1+a_{2}+\\cdots +a_{n}}+\\cdots +\\frac{a_{n}}{1+a_{1}+a_{2}+\\cdots +a_{n-1}}\\geq \\frac{n}{2n-1}\\]"
+    }
+  ],
+  "annotation_status": "v1.1 detailed"
+}

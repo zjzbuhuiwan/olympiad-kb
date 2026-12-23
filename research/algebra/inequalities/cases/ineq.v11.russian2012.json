@@ -1,0 +1,93 @@
+{
+  "id": "ineq.v11.russian2012",
+  "title": "Russian Federal 2012 Grade 9 P1",
+  "statement": "黑板上若干实数，每个数的平方都大于任意两个其他位置数的乘积。问最多有几个数？",
+  "equality": "3；例1,2,−3。",
+  "boundary": "若有零，必须确保选取的是其他不同位置；以绝对值最小元为基准。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "4.6"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      192
+    ],
+    "source_label": "Russian Federal 2012 Grade 9 P1"
+  },
+  "solutions": [
+    {
+      "method": "最小绝对值与符号抽屉",
+      "sections": [
+        "4.6"
+      ],
+      "proof": "至少4个数时，取绝对值最小的a。余下至少3个数，若其中有零可取零与另一数，且a=0，乘积0≥a²；若无零，至少两数b,c同号，bc=|b||c|≥a²。均矛盾。1,2,−3满足各平方严格大于另两数乘积。",
+      "mechanism": "极端原理与符号分组",
+      "prerequisites": [
+        "绝对值",
+        "抽屉原理"
+      ],
+      "teaching_comparison": "提示此类不等式问题可由组合思想解决。",
+      "source_pdf_pages": [
+        192
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.russian2012.s1",
+      "operation_ids": [
+        "ineq.v11.russian2012.op1",
+        "ineq.v11.russian2012.op2"
+      ],
+      "strategy_group": "极端原理与符号分组",
+      "method_links": [
+        {
+          "section": "4.6",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "name": "选最小绝对值主元",
+      "role": "breakthrough",
+      "mathematical_content": "|b|,|c|≥|a|",
+      "prerequisites": [
+        "极端原理",
+        "绝对值"
+      ],
+      "four_dimensions": {
+        "knowledge": "极端原理；绝对值",
+        "operation": "|b|,|c|≥|a|",
+        "discovery": "待证冲突要使乘积大于某平方，选择绝对值最小者最有利。",
+        "understanding": "直接按数值大小排序不适合负数。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.russian2012.op1",
+      "solution_id": "ineq.v11.russian2012.s1"
+    },
+    {
+      "name": "符号抽屉",
+      "role": "support",
+      "mathematical_content": "余下三数非零时至少两数同号",
+      "prerequisites": [
+        "抽屉原理",
+        "乘积符号"
+      ],
+      "four_dimensions": {
+        "knowledge": "抽屉原理；乘积符号",
+        "operation": "余下三数非零时至少两数同号",
+        "discovery": "同号确保绝对值乘积等于实际乘积。",
+        "understanding": "零值另行处理。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.russian2012.op2",
+      "solution_id": "ineq.v11.russian2012.s1"
+    }
+  ],
+  "discovery": "待证冲突要使乘积大于某平方，选择绝对值最小者最有利。",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.1 detailed"
+}

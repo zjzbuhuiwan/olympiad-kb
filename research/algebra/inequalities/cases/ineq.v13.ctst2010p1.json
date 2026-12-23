@@ -1,0 +1,141 @@
+{
+  "id": "ineq.v13.ctst2010p1",
+  "title": "CTST 2010 P1",
+  "statement": "实数aᵢ,bᵢ(i=0,…,2n)，相邻aᵢ+aᵢ₊₁≥0，奇下标a₂ⱼ₊₁≤0；每个偶端区间Σ_{k=2p}^{2q}bₖ>0。证明Σ(−1)ⁱaᵢbᵢ≥0并求等号。",
+  "equality": "当且仅当所有aᵢ=0：取等迫使h=0及两段取等。",
+  "boundary": "最小值可选奇谷；任意切点未必合法。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "6.2",
+    "6.4"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      295,
+      296
+    ],
+    "source_label": "CTST 2010 P1"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v13.ctst2010p1.s1",
+      "method": "符号转为交错非负序",
+      "sections": [
+        "6.2",
+        "6.4"
+      ],
+      "proof": "置dᵢ=(−1)ⁱaᵢ，则d非负且偶峰≥相邻奇谷。允许n=0作为基例。取一个最小奇谷h=d₂ₜ₊₁；提取hΣb后该谷变0，余下左右两个偶端区间内d−h保持非负及交错序，b仍满足区间条件。分别用强归纳，两段非负，hΣb≥0。",
+      "mechanism": "谷值平移与区间切断",
+      "strategy_group": "谷值平移与区间切断",
+      "prerequisites": [
+        "符号",
+        "排序",
+        "最小元",
+        "线性和",
+        "强归纳法"
+      ],
+      "teaching_comparison": "关注局部构造的动机、合法性及全局证明义务；非学生实测。",
+      "source_pdf_pages": [
+        295,
+        296
+      ],
+      "origin": "source-informed independent re-derivation",
+      "operation_ids": [
+        "ineq.v13.ctst2010p1.op1",
+        "ineq.v13.ctst2010p1.op2",
+        "ineq.v13.ctst2010p1.op3"
+      ],
+      "method_links": [
+        {
+          "section": "6.2",
+          "relationship": "research association"
+        },
+        {
+          "section": "6.4",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "交错非负序；偶端区间b和正",
+        "invariant": "交错关系和区间条件",
+        "progress": "原和分为非负常量与子问题",
+        "closure": "两段长度均小于原序",
+        "termination": "强归纳至单点"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v13.ctst2010p1.op1",
+      "solution_id": "ineq.v13.ctst2010p1.s1",
+      "name": "符号转为交错非负序",
+      "role": "support",
+      "mathematical_content": "dᵢ=(−1)ⁱaᵢ",
+      "prerequisites": [
+        "符号",
+        "排序"
+      ],
+      "four_dimensions": {
+        "knowledge": "符号；排序",
+        "operation": "dᵢ=(−1)ⁱaᵢ",
+        "discovery": null,
+        "understanding": "偶峰非负来自邻奇谷"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.ctst2010p1.op2",
+      "solution_id": "ineq.v13.ctst2010p1.s1",
+      "name": "抽取最低奇谷",
+      "role": "breakthrough",
+      "mathematical_content": "d→d−h，hΣb单列",
+      "prerequisites": [
+        "最小元",
+        "线性和"
+      ],
+      "four_dimensions": {
+        "knowledge": "最小元；线性和",
+        "operation": "d→d−h，hΣb单列",
+        "discovery": "奇谷变零可以切断且子区间仍以偶端起止",
+        "understanding": "h≥0，Σb>0"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.ctst2010p1.op3",
+      "solution_id": "ineq.v13.ctst2010p1.s1",
+      "name": "强归纳闭合",
+      "role": "breakthrough",
+      "mathematical_content": "在[0,2t]与[2t+2,2n]归纳",
+      "prerequisites": [
+        "强归纳法"
+      ],
+      "four_dimensions": {
+        "knowledge": "强归纳法",
+        "operation": "在[0,2t]与[2t+2,2n]归纳",
+        "discovery": "两段分别保留所有偶端区间条件",
+        "understanding": "基例允许n=0；取等递归"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": null,
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 11076,
+      "source_id": "加试:3108",
+      "source": "中国TST2010第1题",
+      "raw_score": 3.6,
+      "calibrated_score": 3.6,
+      "statement_match": "AI checked core mathematical statement against PDF; not official-source verification; PDF adds equality question",
+      "question_sha256": "847430770d3615a6a5465220b78565146350e4e5fa7e50b1615b80b95e90f075",
+      "question_snapshot": "设实数 $a_i, b_i (i = 0, 1, \\cdots, 2n)$ 满足：\n(1) 对 $i = 0, 1, \\cdots, 2n - 1$，有 $a_i + a_{i+1} \\ge 0$；\n(2) 对 $j = 0, 1, \\cdots, n - 1$，有 $a_{2j+1} \\le 0$；\n(3) 对 $0 \\le p \\le q \\le n$，有 $\\sum_{k=2p}^{2q} b_k > 0$。\n求证：$\\sum_{i=0}^{2n} (-1)^i a_i b_i \\ge 0$。"
+    }
+  ],
+  "annotation_status": "v1.3 detailed"
+}

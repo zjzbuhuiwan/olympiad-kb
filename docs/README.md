@@ -1,0 +1,13 @@
+# docs 索引
+
+| 文件 | 内容 |
+|---|---|
+| [architecture.md](architecture.md) | v2.0 架构、目录与数据合同、CLI 参考、扩展方式 |
+| [migration-v2.md](migration-v2.md) | 四阶段重构记录与验收结果 |
+| [research-principles.md](archive/v15/research-principles.md) | 长期研究约束（v1.4 整理） |
+| [research-paradigm.md](archive/v15/research-paradigm.md) | 跨板块研究范式草案 |
+| [security-note.md](security-note.md) | 旧 v0.6 归档中无关讲义的说明 |
+| [archive/v06/](archive/v06/) | v0.6 的设计、教学、知识地图、来源、测试报告与 v03–v06 迭代说明 |
+| [archive/v15/](archive/v15/) | v1.5 的研究原则与范式原文 |
+
+> `archive/` 中的文档是**历史原文**：里面的路径（如 `scripts/teaching.py`、`data/problems.sqlite`）对应的是 v0.6/v1.5 的旧布局。当前布局请以 architecture.md 为准；历史文档中的局限与结论保留当时的状态。

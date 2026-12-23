@@ -1,0 +1,93 @@
+{
+  "id": "ineq.v11.csemo2006",
+  "title": "CSEMO 2006 P6",
+  "statement": "a,b,c>0，a+b+c=1。求最小m，使 mΣa³≥6Σa²+1。",
+  "equality": "m=27；a=b=c=1/3。",
+  "boundary": "取等点猜测需先给必要下界，再证明全域。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "4.4"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      183
+    ],
+    "source_label": "CSEMO 2006 P6"
+  },
+  "solutions": [
+    {
+      "method": "内点重根构造",
+      "sections": [
+        "4.4"
+      ],
+      "proof": "全等代入得m≥27。对t>0，27t³−6t²−5t+4/3=(3t−1)²(9t+4)/3≥0。求和利用Σa=1得到27Σa³≥6Σa²+5−4=6Σa²+1。",
+      "mechanism": "内点重根证书",
+      "prerequisites": [
+        "因式分解",
+        "一次和"
+      ],
+      "teaching_comparison": "与Romania2018相比较：有一次和就可以保留线性项。",
+      "source_pdf_pages": [
+        183
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.csemo2006.s1",
+      "operation_ids": [
+        "ineq.v11.csemo2006.op1",
+        "ineq.v11.csemo2006.op2"
+      ],
+      "strategy_group": "内点重根证书",
+      "method_links": [
+        {
+          "section": "4.4",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "name": "必要常数",
+      "role": "routine",
+      "mathematical_content": "全等代入给m≥27",
+      "prerequisites": [
+        "代入",
+        "一次不等式"
+      ],
+      "four_dimensions": {
+        "knowledge": "代入；一次不等式",
+        "operation": "全等代入给m≥27",
+        "discovery": null,
+        "understanding": "必要性不足以证明可行。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.csemo2006.op1",
+      "solution_id": "ineq.v11.csemo2006.s1"
+    },
+    {
+      "name": "逆向拟合线性余项",
+      "role": "breakthrough",
+      "mathematical_content": "令g(t)=27t³−6t²，拟合g(t)≥5t−4/3；重根t=1/3确定系数",
+      "prerequisites": [
+        "多项式重根",
+        "系数比较"
+      ],
+      "four_dimensions": {
+        "knowledge": "多项式重根；系数比较",
+        "operation": "令g(t)=27t³−6t²，拟合g(t)≥5t−4/3；重根t=1/3确定系数",
+        "discovery": "已知一次和，选择线性界即可闭合；全等提供内点重根。",
+        "understanding": "不用微积分亦可由系数配出重根。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.csemo2006.op2",
+      "solution_id": "ineq.v11.csemo2006.s1"
+    }
+  ],
+  "discovery": "已知一次和，选择线性界即可闭合；全等提供内点重根。",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.1 detailed"
+}

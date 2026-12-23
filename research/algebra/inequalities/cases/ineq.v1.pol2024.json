@@ -1,0 +1,48 @@
+{
+  "id": "ineq.v1.pol2024",
+  "title": "Polish 2nd Round 2024 P5",
+  "sections": [
+    "1.1"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      8
+    ],
+    "source_label": "Polish 2nd Round 2024 P5",
+    "printed_pages": [
+      3
+    ]
+  },
+  "statement": "a,b,c,x,y,z>0，5a+4b+3c=5x+4y+3z。证明 a⁵/x⁴+b⁴/y³+c³/z²≥x+y+z。",
+  "equality": "a=x,b=y,c=z。",
+  "operations": [
+    {
+      "id": "ineq.v1.pol2024.op1",
+      "name": "幂次配权"
+    },
+    {
+      "id": "ineq.v1.pol2024.op2",
+      "name": "线性约束消项"
+    }
+  ],
+  "discovery": "题设系数5、4、3正好与三个幂次一致，局部界可按目标逆向设计。",
+  "boundary": "正分母；推广至整数 m≥2，实指数版本需要另用凸性。",
+  "application_level": "fluent",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "solutions": [
+    {
+      "id": "ineq.v1.pol2024.s1",
+      "method": "幂次配权",
+      "proof": "AM–GM 对 a⁵/x⁴ 与4个x得 a⁵/x⁴≥5a−4x；同理 b⁴/y³≥4b−3y，c³/z²≥3c−2z。相加，代入线性条件。",
+      "origin": "source-informed re-derivation",
+      "section_status": "case-level only; proof-level mapping pending",
+      "strategy_group": null
+    }
+  ],
+  "database_links": [],
+  "teaching_evidence_status": "problem-based hypothesis; no student observations",
+  "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
+  "annotation_status": "v1.0 original; detailed annotation pending"
+}

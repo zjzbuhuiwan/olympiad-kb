@@ -1,0 +1,60 @@
+{
+  "id": "ineq.v1.cmo2003",
+  "title": "CMO 2003 P6",
+  "sections": [
+    "2.4"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      70
+    ],
+    "source_label": "CMO 2003 P6",
+    "printed_pages": [
+      65
+    ]
+  },
+  "statement": "a,b,c,d>0，ab+cd=1，x_i²+y_i²=1 (i=1,…,4)。证明 (ay₁+by₂+cy₃+dy₄)²+(ax₄+bx₃+cx₂+dx₁)²≤2[(a²+b²)/(ab)+(c²+d²)/(cd)]。",
+  "equality": "等号当且仅当两次配权柯西等号及四个补入平方均为0；例如 a=b=c=d=1/√2、所有点取同一单位向量可取等。",
+  "operations": [
+    {
+      "id": "ineq.v1.cmo2003.op1",
+      "name": "按条件配权分组"
+    },
+    {
+      "id": "ineq.v1.cmo2003.op2",
+      "name": "平方补项与交叉消除"
+    }
+  ],
+  "discovery": "ab+cd=1提示柯西权重；单位圆条件提示将 x_i²+y_i² 配回常数。",
+  "boundary": "AoPS 同题将 x,y 全局互换，数学等价；不要将某一项换元而遗漏其余项。",
+  "application_level": "constructive",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "solutions": [
+    {
+      "id": "ineq.v1.cmo2003.s1",
+      "method": "按条件配权分组",
+      "proof": "由配权柯西，将两个平方各拆成前两项和后两项，用权 ab,cd。得上界 G₁/(ab)+G₂/(cd)，其中 G₁=(ay₁+by₂)²+(ax₄+bx₃)²，G₂=(cy₃+dy₄)²+(cx₂+dx₁)²。令 E₁=(ax₁−bx₂)²+(by₃−ay₄)²，E₂=(dy₁−cy₂)²+(cx₃−dx₄)²，R=y₁y₂+x₃x₄−x₁x₂−y₃y₄。展开并用单位圆条件得 G₁+E₁=2(a²+b²)+2abR，G₂+E₂=2(c²+d²)−2cdR。除以各自的权再相加，交叉项相消；去掉非负的 E₁/(ab)+E₂/(cd) 即得结论。",
+      "origin": "source-informed re-derivation",
+      "section_status": "case-level only; proof-level mapping pending",
+      "strategy_group": null
+    }
+  ],
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 25491,
+      "source_id": "aops:20260823205341858271_12989",
+      "source": "China National Olympiad | 2003 China National Olympiad | National and Regional Contests",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked; global interchange of x_i and y_i in the two sources",
+      "question_sha256": "2166a783dec117ac267055b4d8c756f983017b3baaeb9b715dcef5804e17b66d",
+      "question_snapshot": "设 $a,b,c,d$ 为正实数，且 $ab+cd=1$ 与 $x_i,y_i$ 为实数，满足对 $i=1,2,3,4$ 有 $x_i^2+y_i^2=1$ 。证明：\n\\[(ax_1+bx_2+cx_3+dx_4)^2+(ay_4+by_3+cy_2+dy_1)^2\\le 2\\left(\\frac{a^2+b^2}{ab}+\\frac{c^2+d^2}{cd}\\right).\\]\n\n李胜宏"
+    }
+  ],
+  "teaching_evidence_status": "problem-based hypothesis; no student observations",
+  "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
+  "annotation_status": "v1.0 original; detailed annotation pending"
+}

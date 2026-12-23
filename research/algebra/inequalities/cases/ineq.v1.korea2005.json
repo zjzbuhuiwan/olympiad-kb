@@ -1,0 +1,56 @@
+{
+  "id": "ineq.v1.korea2005",
+  "title": "Korea Final Round 2005 P2",
+  "sections": [
+    "2.8"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      85
+    ],
+    "source_label": "Korea Final Round 2005 P2",
+    "printed_pages": [
+      80
+    ]
+  },
+  "statement": "a_i>0，证明对任意正整数 N，Σ_{k=1}^N [(a₁+…+a_k)/k]²≤4Σ_{k=1}^N a_k²。",
+  "equality": "正数列、有限 N 时严格；未在本档案中证明4为最优统一常数。",
+  "operations": [
+    {
+      "id": "ineq.v1.korea2005.op1",
+      "name": "前缀平均差分"
+    },
+    {
+      "id": "ineq.v1.korea2005.op2",
+      "name": "系数平衡"
+    },
+    {
+      "id": "ineq.v1.korea2005.op3",
+      "name": "望远镜消项"
+    },
+    {
+      "id": "ineq.v1.korea2005.op4",
+      "name": "整体柯西"
+    }
+  ],
+  "discovery": "从前缀平均的递推式反向表达 a_k，将局部二次余项配成相邻差。",
+  "boundary": "简版存在漏写平方/指标的排版问题，使用校对稿的正确差分形式。",
+  "application_level": "constructive",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "solutions": [
+    {
+      "id": "ineq.v1.korea2005.s1",
+      "method": "前缀平均差分",
+      "proof": "令 α₀=0,α_k=(a₁+…+a_k)/k，则 a_k=kα_k−(k−1)α_{k−1}。由 2uv≤u²+v²，α_k²−2α_ka_k≤(k−1)α_{k−1}²−kα_k²。求和望远镜相消得 Σα_k²≤2Σα_ka_k−Nα_N²≤2Σα_ka_k。再用柯西得 Σα_k²≤2√(Σα_k²·Σa_k²)，除以正平方根并平方。",
+      "origin": "source-informed re-derivation",
+      "section_status": "case-level only; proof-level mapping pending",
+      "strategy_group": null
+    }
+  ],
+  "database_links": [],
+  "teaching_evidence_status": "problem-based hypothesis; no student observations",
+  "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
+  "annotation_status": "v1.0 original; detailed annotation pending"
+}

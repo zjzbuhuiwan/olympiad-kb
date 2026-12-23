@@ -1,0 +1,176 @@
+{
+  "id": "ineq.v1.imo1995p2",
+  "title": "IMO 1995 P2",
+  "sections": [
+    "2.1"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      52
+    ],
+    "source_label": "IMO 1995 P2",
+    "printed_pages": [
+      47
+    ]
+  },
+  "statement": "a,b,c>0，abc=1。证明 Σ_cyc 1/[a³(b+c)]≥3/2。",
+  "equality": "a=b=c=1。",
+  "operations": [
+    {
+      "id": "ineq.v1.imo1995p2.op1",
+      "name": "主动选择平方分子"
+    },
+    {
+      "id": "ineq.v1.imo1995p2.op2",
+      "name": "利用乘积条件改写"
+    },
+    {
+      "id": "ineq.v1.imo1995p2.op3",
+      "name": "柯西后约分"
+    },
+    {
+      "name": "乘积条件代入",
+      "role": "routine",
+      "mathematical_content": "1/a=bc",
+      "prerequisites": [
+        "乘积约束"
+      ],
+      "four_dimensions": {
+        "knowledge": "乘积约束",
+        "operation": "1/a=bc",
+        "discovery": null,
+        "understanding": "仅为合法代换。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v1.imo1995p2.annotated1",
+      "solution_id": "ineq.v1.imo1995p2.s1",
+      "legacy_operation_ids": [
+        "ineq.v1.imo1995p2.op1",
+        "ineq.v1.imo1995p2.op2",
+        "ineq.v1.imo1995p2.op3"
+      ]
+    },
+    {
+      "name": "主动选择平方分子",
+      "role": "breakthrough",
+      "mathematical_content": "1/[a³(b+c)]=(bc)²/[a(b+c)]",
+      "prerequisites": [
+        "柯西",
+        "分式变形"
+      ],
+      "four_dimensions": {
+        "knowledge": "柯西；分式变形",
+        "operation": "1/[a³(b+c)]=(bc)²/[a(b+c)]",
+        "discovery": "让平方分子和与分母和同为二次对称量q的倍数。",
+        "understanding": "这是解法的真正构造，而非代入公式。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v1.imo1995p2.annotated2",
+      "solution_id": "ineq.v1.imo1995p2.s1",
+      "legacy_operation_ids": [
+        "ineq.v1.imo1995p2.op1",
+        "ineq.v1.imo1995p2.op2",
+        "ineq.v1.imo1995p2.op3"
+      ]
+    },
+    {
+      "name": "合并分式柯西",
+      "role": "routine",
+      "mathematical_content": "原和≥q²/(2q)=q/2",
+      "prerequisites": [
+        "分式柯西"
+      ],
+      "four_dimensions": {
+        "knowledge": "分式柯西",
+        "operation": "原和≥q²/(2q)=q/2",
+        "discovery": null,
+        "understanding": "q>0可约分。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v1.imo1995p2.annotated3",
+      "solution_id": "ineq.v1.imo1995p2.s1",
+      "legacy_operation_ids": [
+        "ineq.v1.imo1995p2.op1",
+        "ineq.v1.imo1995p2.op2",
+        "ineq.v1.imo1995p2.op3"
+      ]
+    },
+    {
+      "name": "均值收束",
+      "role": "support",
+      "mathematical_content": "q=ab+bc+ca≥3",
+      "prerequisites": [
+        "AM–GM"
+      ],
+      "four_dimensions": {
+        "knowledge": "AM–GM",
+        "operation": "q=ab+bc+ca≥3",
+        "discovery": null,
+        "understanding": "乘积(ab)(bc)(ca)=1。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v1.imo1995p2.annotated4",
+      "solution_id": "ineq.v1.imo1995p2.s1",
+      "legacy_operation_ids": [
+        "ineq.v1.imo1995p2.op1",
+        "ineq.v1.imo1995p2.op2",
+        "ineq.v1.imo1995p2.op3"
+      ]
+    }
+  ],
+  "discovery": "从 1/a³ 分出 1/a²=(bc)²；分母中的二次对称量与分子和相同。",
+  "boundary": "若 abc≠1，这一改写不成立。",
+  "application_level": "strategic",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "solutions": [
+    {
+      "id": "ineq.v1.imo1995p2.s1",
+      "method": "主动选择平方分子",
+      "proof": "利用 1/a=bc，把每项改写为 (bc)²/[a(b+c)]。记 q=ab+bc+ca，柯西给下界 q²/(2q)=q/2≥3/2（AM–GM）。",
+      "origin": "source-informed re-derivation",
+      "mechanism": "主动平方分子",
+      "strategy_group": "主动平方分子",
+      "prerequisites": [
+        "柯西",
+        "AM–GM"
+      ],
+      "teaching_comparison": "重点解释平方分子如何主动选择。",
+      "sections": [
+        "2.1"
+      ],
+      "source_pdf_pages": [
+        52
+      ],
+      "operation_ids": [
+        "ineq.v1.imo1995p2.annotated1",
+        "ineq.v1.imo1995p2.annotated2",
+        "ineq.v1.imo1995p2.annotated3",
+        "ineq.v1.imo1995p2.annotated4"
+      ],
+      "method_links": [
+        {
+          "section": "2.1",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 19616,
+      "source_id": "aops:20260823205341793904_7114",
+      "source": "IMO | International Contests | 1995 IMO",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "AI checked mathematical statement; not official-source verification",
+      "question_sha256": "a2bfa42768d39b585d18e0de83a18fca38f345b35535309f68523509c3611d13",
+      "question_snapshot": "设 $ a$、$ b$、$ c$ 为正实数，且满足 $ abc \\equal{} 1$。证明：\n\\[ \\frac {1}{a^{3}\\left(b \\plus{} c\\right)} \\plus{} \\frac {1}{b^{3}\\left(c \\plus{} a\\right)} \\plus{} \\frac {1}{c^{3}\\left(a \\plus{} b\\right)}\\geq \\frac {3}{2}.\r\n\\]"
+    }
+  ],
+  "teaching_evidence_status": "problem-based hypothesis; no student observations",
+  "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
+  "annotation_status": "v1.1 focal proof decomposed; original operations preserved"
+}

@@ -1,0 +1,969 @@
+[
+  {
+    "id": "IMO2012P2.amgm",
+    "problem_id": "IMO2012P2",
+    "methods": [
+      "A.amgm"
+    ],
+    "prerequisites": [
+      "A.amgm",
+      "A.algebra"
+    ],
+    "proof": "对 k=2,…,n，将 1+aₖ 写成 aₖ 与 k−1 个 1/(k−1) 的和。AM–GM 给出 (1+aₖ)^k≥aₖ·k^k/(k−1)^(k−1)。连乘并用 ∏aₖ=1，常数望远镜消去得到 ≥n^n。全等号要求 aₖ=1/(k−1)，其积为1/(n−1)!<1，矛盾，故严格大于。",
+    "tradeoff": "无需微积分；难点在分配常数与设计可消去的局部界。",
+    "alternatives": "IMO2012P2.calculus",
+    "origin": "ai_reconstruction",
+    "source_note": "题面：Singapore Mathematical Society Mathematical Medley 38(2)；相同 AM–GM 思路可参照 https://eulersolve.org/imo/2012/2/（非官方解答）。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "IMO2012P2.calculus",
+    "problem_id": "IMO2012P2",
+    "methods": [
+      "A.derivative"
+    ],
+    "prerequisites": [
+      "A.derivative",
+      "A.algebra"
+    ],
+    "proof": "令 gₖ(x)=(1+x)^k/x，x>0。其对数导数为 ((k−1)x−1)/(x(1+x))，故先减后增，在 x=1/(k−1) 处最小，值 k^k/(k−1)^(k−1)。逐项相乘并检验等号，同初等解。",
+    "tradeoff": "计算机械化，但额外要求导数与全局极值；若读者无微积分基础，优先初等解。",
+    "alternatives": "IMO2012P2.amgm",
+    "origin": "ai_derivation",
+    "source_note": null,
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "IMO2019P1.additive",
+    "problem_id": "IMO2019P1",
+    "methods": [
+      "A.function"
+    ],
+    "prerequisites": [
+      "A.function",
+      "A.algebra"
+    ],
+    "proof": "记 c=f(0)。比较 (a,0) 与 (0,a)，得 f(2a)=2f(a)−c。原式与 (0,a+b) 比较，得 f(a+b)=f(a)+f(b)−c。于是 f(n)−c 为整数上的加法函数，故 f(n)=kn+c（k 为整数，对正负整数由加法性推出）。代回得 k²=2k、(k−2)c=0，因此 f≡0 或 f(n)=2n+c（c 任意整数）；直接代入成立。",
+    "tradeoff": "整数定义域使加法性足以线性化；不需要实数 Cauchy 方程的正则性理论。",
+    "alternatives": null,
+    "origin": "ai_derivation",
+    "source_note": null,
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "IMO2014P1.crossing",
+    "problem_id": "IMO2014P1",
+    "methods": [
+      "A.sequence"
+    ],
+    "prerequisites": [
+      "A.sequence",
+      "A.algebra"
+    ],
+    "proof": "设 Dₙ=∑_{i=0}^n aᵢ−n aₙ。D₁=a₀>0，Dₙ₊₁−Dₙ=−n(aₙ₊₁−aₙ)≤−n，故严格递减且最终非正。题设不等式恰为 Dₙ>0、Dₙ₊₁≤0（第二式用 Dₙ₊₁=∑_{i=0}^n aᵢ−n aₙ₊₁）。严格单调跨零恰一次，完成证明。",
+    "tradeoff": "关键在把双边条件转为相邻辅助量符号；计算本身仅初等变形。",
+    "alternatives": null,
+    "origin": "ai_derivation",
+    "source_note": null,
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "IMO2006P1.locus",
+    "problem_id": "IMO2006P1",
+    "methods": [
+      "G.angle",
+      "G.circle",
+      "G.distance"
+    ],
+    "prerequisites": [
+      "G.angle",
+      "G.circle",
+      "G.distance"
+    ],
+    "proof": "由题设及角度分解得 ∠PBC+∠PCB=(B+C)/2，故 ∠BPC=90°+A/2=∠BIC。I,P 同在 BC 的 A 侧，故 B,C,I,P 共圆（P=I 时结论直接）。设 D 是 AI 与 ABC 外接圆除 A 外的交点，即不含 A 的弧 BC 中点。DB=DC，且 ∠DBI=∠DBC+B/2=A/2+B/2=∠BID（I 在 AD 上，外角定理），所以 DB=DI=DC。D 为 BIC 圆心，A,I,D 依次共线，AD=AI+DI。三角不等式 AP≥AD−DP=AI；等号要求 P 位于 D 到 A 的射线上，且 DP=DI，唯一 P=I。",
+    "tradeoff": "圆周角本身常规；逆向寻找距离极值所需的圆心是策略。",
+    "alternatives": null,
+    "origin": "ai_derivation",
+    "source_note": null,
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "IMO2017P1.descent",
+    "problem_id": "IMO2017P1",
+    "methods": [
+      "N.mod",
+      "N.descent",
+      "C.extreme"
+    ],
+    "prerequisites": [
+      "N.mod",
+      "N.descent"
+    ],
+    "proof": "答案是所有正的 3 的倍数。模3为2时永不遇平方，始终加3。3的倍数始终为3的倍数；若当前 m≥6，则 (m−3)^2≥m 且为3的倍数，加3直到首次平方，随后平方根≤m−3。因此经有限段下降到3，再按3→6→9→3循环。若初值模3为1，要无限重复则确定性迭代进入周期；不能进入模2（之后严格增加）或模0（模1的平方根不可能模0）。周期最小元 m≡1 mod3 且 m≥4（迭代始终>1）。(m−2)^2≥m，且同余1；从 m 到首次平方再开方所得≤m−2，违反周期最小性。故其他初值不成立。",
+    "tradeoff": "平方剩余只是入口，难点是给首次平方设上界、构造下降并论证周期最小元。",
+    "alternatives": null,
+    "origin": "ai_derivation",
+    "source_note": null,
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "IMO2011P4.insert",
+    "problem_id": "IMO2011P4",
+    "methods": [
+      "C.bijection",
+      "C.dominance"
+    ],
+    "prerequisites": [
+      "C.bijection",
+      "C.dominance"
+    ],
+    "proof": "删掉最轻砝码1。非空剩余前缀的带符号重量和符号由最大砝码决定，且是非零偶数；增删1不改变其正负。删去1并把重量减半，得到 n−1 个砝码的合法方案。反向把重量加倍：首位只能左放1，其他 n−1 个插入位置左右均可，保持所有前缀合法，且互逆。因此 a₀=1，aₙ=(2n−1)aₙ₋₁，答案 (2n−1)!!。",
+    "tradeoff": "无须生成函数，须解释前缀合法性与逆向计数。",
+    "alternatives": "IMO2011P4.records",
+    "origin": "inherited_and_reconstructed",
+    "source_note": "原 scripts/evidence.json, examples[source_id=加试:1021]；原始解答库缺失，未重核原解析的缺陷。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "IMO2011P4.records",
+    "problem_id": "IMO2011P4",
+    "methods": [
+      "C.dominance",
+      "C.bijection"
+    ],
+    "prerequisites": [
+      "C.dominance",
+      "C.bijection"
+    ],
+    "proof": "固定权值放置顺序。每次新纪录最大砝码必须放左；非纪录最大值左右均可，因为此前最大值严格支配前缀。若排列有 r 个从左到右纪录，合法方案数为 2^(n−r)。对所有排列求和：将最小元素插入 n−1 元排列，首位新增一个纪录（权重不变），其他 n−1 个位置不新增纪录（权重乘2）。故总权重递推同上，得 (2n−1)!!。",
+    "tradeoff": "纪录视角使局部合法条件可见，但额外引入加权排列；与插入法共享递推，不声称完全独立方法。",
+    "alternatives": "IMO2011P4.insert",
+    "origin": "ai_derivation",
+    "source_note": null,
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "IMO2019P5.potential",
+    "problem_id": "IMO2019P5",
+    "methods": [
+      "C.potential",
+      "C.average",
+      "C.double_count"
+    ],
+    "prerequisites": [
+      "C.potential",
+      "C.average",
+      "A.algebra"
+    ],
+    "proof": "设 k 是正面数，s 为所有正面位置（从1编号）之和。定义 F=2s−k²。由于 s≥k(k+1)/2，故 F≥k≥0，且 k=0 时 F=0。若第 k 枚从反变正，(s,k)→(s+k,k+1)，F 变化 2k−(2k+1)=−1；从正变反时变化 −2k−(−2k+1)=−1。因此有限步终止且 L=F。均匀所有状态，E[s]=n(n+1)/4；k 是 n 个0/1指示变量之和，E[k²]=n/2+2·C(n,2)/4=n(n+1)/4。故 E[L]=n(n+1)/4。",
+    "tradeoff": "可用双计数代替概率术语；难点不是算期望，而是根据两种转移设计势函数。",
+    "alternatives": null,
+    "origin": "ai_derivation",
+    "source_note": null,
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "CNHL2000P2.lift",
+    "problem_id": "CNHL2000P2",
+    "methods": [
+      "A.sequence",
+      "A.algebra",
+      "C.invariant",
+      "A.induction"
+    ],
+    "prerequisites": [
+      "A.sequence",
+      "A.algebra"
+    ],
+    "proof": "由首项递推得 b₀=0。令 x₀=1,y₀=0，xₙ₊₁=2xₙ+3yₙ，yₙ₊₁=xₙ+2yₙ。直接展开得 xₙ²−3yₙ² 恒为1。设 Aₙ=xₙ²,Bₙ=2xₙyₙ，利用 3yₙ²=xₙ²−1 展开可得 Aₙ₊₁=7Aₙ+6Bₙ−3，Bₙ₊₁=8Aₙ+7Bₙ−4。初值相同，递推唯一，故 aₙ=Aₙ 为整数平方。",
+    "tradeoff": "验证只需展开与归纳；发现二维参数化更难。a₂ 为冗余相容条件。",
+    "alternatives": null,
+    "origin": "ai_derivation",
+    "source_note": null,
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "CNHL2003P1.cyclic",
+    "problem_id": "CNHL2003P1",
+    "methods": [
+      "G.angle",
+      "G.circle"
+    ],
+    "prerequisites": [
+      "G.angle",
+      "G.circle"
+    ],
+    "proof": "按模180°的直线有向角，(QP,QA)=(DC,AD)+(AD,AQ)=(BC,BA)+(BP,BC)=(BP,BA)，故 P,A,Q,B 共圆。于是 (BD,BQ)=(BD,QP)+(QP,QB)=(BD,CD)+(AP,AB)=(AB,AC)+(AP,AB)=(AP,AC)。在原题位置关系下对应所求普通角相等。亦可按来源别证1的普通角和直接追角。",
+    "tradeoff": "不必使用切线长度或托勒密；有向角需解释普通角的对应，按图核实角位置。",
+    "alternatives": null,
+    "origin": "ai_reconstruction",
+    "source_note": "https://www.5idoc.com/doc/a421196953.html（别证1；有向角写法为 AI 改写）",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "CMO2011P1.endpoint",
+    "problem_id": "CMO2011P1",
+    "methods": [
+      "A.convex_endpoint",
+      "C.cycle_cut"
+    ],
+    "prerequisites": [
+      "A.algebra",
+      "A.convex_endpoint",
+      "C.cycle_cut"
+    ],
+    "proof": "左端等于 1/2 Σ(aᵢ−aᵢ₊₁)²。若 M=m 则结论直接。否则固定区间 [m,M]；逐个固定其他坐标，目标关于该坐标是凸二次式，故可移至 m 或 M 而不减目标。所有坐标端点化后，每条边贡献 0 或 (M−m)²/2。环上翻色次数为偶数，至多 2⌊n/2⌋，故得界。交替端点（奇环留一同色边）可取等。",
+    "tradeoff": "可只用二次式端点比较，无须微积分；题面来源有印刷冲突，引用时标明。",
+    "alternatives": null,
+    "origin": "ai_derivation",
+    "source_note": null,
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "APMO2014P1.digits",
+    "problem_id": "APMO2014P1",
+    "methods": [
+      "N.digits"
+    ],
+    "prerequisites": [
+      "N.digits",
+      "A.algebra"
+    ],
+    "proof": "取整数 k 足够大使 2^k>2(k+n−1)。预设 Sᵢ=2^(k+i−1)，Pᵢ=Sᵢ₋₁（循环）。令 rᵢ=log₂Pᵢ（此处只是整数指数），aᵢ 由 rᵢ 个2 和 Sᵢ−2rᵢ 个1组成。后者非负，且两项数量为整数。则其和为 Sᵢ，积为 Pᵢ，全部满足。可取 k≥n+3。",
+    "tradeoff": "核心是解耦数位和与数位积；运算只是计数。",
+    "alternatives": null,
+    "origin": "ai_reconstruction",
+    "source_note": "https://www.apmo-official.org/static/solutions/apmo2014_sol.pdf#page=1",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "APMO2015P1.cyclic",
+    "problem_id": "APMO2015P1",
+    "methods": [
+      "G.angle",
+      "G.circle"
+    ],
+    "prerequisites": [
+      "G.angle",
+      "G.circle"
+    ],
+    "proof": "使用模180°有向角。由 BXDZ 共圆与共线关系得 (DZ,DY)=(BZ,BA)；由 ABZC 共圆得 (BZ,BA)=(CZ,CY)，故 Z,D,C,Y 共圆。由两圆分别得 (ZA,ZB)=(CA,CB)=(CY,CD)=(ZY,ZD)。注意 ZD 与 ZV、ZY 与 ZW 共线，所以 ∠AZB 与 ∠WZV 相等模180°，故两弦 AB、VW 等长。",
+    "tradeoff": "只需角追与等弦；若用普通角需考虑补角。",
+    "alternatives": null,
+    "origin": "ai_reconstruction",
+    "source_note": "https://www.apmo-official.org/static/solutions/apmo2015_sol.pdf#page=1（Alternative solution 1）",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "APMO2017P1.parity",
+    "problem_id": "APMO2017P1",
+    "methods": [
+      "N.mod",
+      "N.descent"
+    ],
+    "prerequisites": [
+      "N.mod",
+      "N.descent",
+      "A.algebra"
+    ],
+    "proof": "令 mᵢ=nᵢ−29，每窗口可作三正两负的和为0。模2下每窗口总和为0，相邻窗口相减得 mᵢ≡mᵢ₊₅。因 gcd(5,2017)=1，全环同奇偶；五项和为偶，故全偶。除以2仍保持三正两负等式；若有非零项则不可能被所有 2^t 整除，矛盾。全为0成立，原数列全29。",
+    "tradeoff": "模2消除未知排列，互素传播与下降是两个独立策略。",
+    "alternatives": null,
+    "origin": "ai_reconstruction",
+    "source_note": "https://apmo-official.org/static/solutions/apmo2017_sol.pdf#page=1",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "AMC10A2003P5.vieta",
+    "problem_id": "AMC10A2003P5",
+    "methods": [
+      "A.vieta",
+      "A.symmetric"
+    ],
+    "prerequisites": [
+      "A.vieta",
+      "A.symmetric"
+    ],
+    "proof": "d+e=−3/2,de=−5/2。目标=de−(d+e)+1=0。",
+    "tradeoff": "不求根；适用于不可简单分解的同类题。",
+    "alternatives": "AMC10A2003P5.factor",
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见关联锚点；证明为本轮独立重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "AMC10A2003P5.factor",
+    "problem_id": "AMC10A2003P5",
+    "methods": [
+      "A.root_factor"
+    ],
+    "prerequisites": [
+      "A.root_factor"
+    ],
+    "proof": "2x²+3x−5=(x−1)(2x+5)。一根为1，目标含零因子。",
+    "tradeoff": "本题更短；但依赖恰好有易识别的根。",
+    "alternatives": "AMC10A2003P5.vieta",
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见关联锚点；证明为本轮独立重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "AMC10A2022P16.expand",
+    "problem_id": "AMC10A2022P16",
+    "methods": [
+      "A.vieta",
+      "A.symmetric"
+    ],
+    "prerequisites": [
+      "A.vieta",
+      "A.symmetric"
+    ],
+    "proof": "设根 r,s,t，三组基本对称量分别为39/10,29/10,6/10。新体积为 rst+2(rs+st+tr)+4(r+s+t)+8=30。",
+    "tradeoff": "将几何量转为对称代数式，便于迁移。",
+    "alternatives": "AMC10A2022P16.eval",
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见关联锚点；证明为本轮独立重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "AMC10A2022P16.eval",
+    "problem_id": "AMC10A2022P16",
+    "methods": [
+      "A.poly_eval"
+    ],
+    "prerequisites": [
+      "A.root_factor",
+      "A.poly_eval"
+    ],
+    "proof": "P(x)=10(x−r)(x−s)(x−t)。代 x=−2，有 P(−2)=−10(r+2)(s+2)(t+2)=−300，故所求乘积30。",
+    "tradeoff": "更短；关键是从目标逆向选择代入点，不是展开技巧。",
+    "alternatives": "AMC10A2022P16.expand",
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见关联锚点；证明为本轮独立重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "AMC10A2021P14.roots",
+    "problem_id": "AMC10A2021P14",
+    "methods": [
+      "A.vieta",
+      "A.symmetric",
+      "N.factor"
+    ],
+    "prerequisites": [
+      "A.vieta",
+      "A.symmetric",
+      "N.factor"
+    ],
+    "proof": "根的和10、积16，故根为2^{e_i}，e_i≥0 且 Σe_i=4。因 2^e≥1+e，且 e≥2 严格，Σ2^{e_i}=10=6+4 迫使 e_i∈{0,1}。根为1,1,2,2,2,2。B=−[C(4,3)·8+2C(4,2)·4+C(4,1)·2]=−88。",
+    "tradeoff": "整数性和等号条件确定根；组合计数替代逐项展开。",
+    "alternatives": null,
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见关联锚点；证明为本轮独立重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "AIME2015IIP6.squares",
+    "problem_id": "AIME2015IIP6",
+    "methods": [
+      "A.vieta",
+      "A.symmetric"
+    ],
+    "prerequisites": [
+      "A.vieta",
+      "A.symmetric"
+    ],
+    "proof": "根 r≤s≤t 满足 r+s+t=a、rs+st+tr=(a²−81)/2，故 r²+s²+t²=81。因 3t²≥81 且 t²≤79，t 为6、7、8。分别有 r²+s²=45、32、17；按 s≤t 且 r≤s 检查平方数，得 (3,6,6),(4,4,7),(1,4,8)。前两组和15，后一组和13；故 a=15，c=2rst 分别216、224，答案440。",
+    "tradeoff": "消去参数比求根更有效，有限枚举必须证明完整。",
+    "alternatives": null,
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见关联锚点；证明为本轮独立重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "AHSME1954P10.eval",
+    "problem_id": "AHSME1954P10",
+    "methods": [
+      "A.poly_eval",
+      "A.binomial"
+    ],
+    "prerequisites": [
+      "A.poly_eval",
+      "A.binomial"
+    ],
+    "proof": "令 a=b=1，每个单项式值为1，故系数和等于 (1+1)^6=64。",
+    "tradeoff": "无需逐项展开；也可用 ΣC(6,k)=2^6。",
+    "alternatives": null,
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见关联锚点；证明为本轮独立重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "AIME2001IP3.leading",
+    "problem_id": "AIME2001IP3",
+    "methods": [
+      "A.binomial",
+      "A.vieta"
+    ],
+    "prerequisites": [
+      "A.binomial",
+      "A.vieta"
+    ],
+    "proof": "最高2001次项抵消；2000次系数2001/2，1999次系数−C(2001,2)/4。故根和=C(2001,2)/(2·2001)=500。",
+    "tradeoff": "关键是确定实际次数，再选择需要展开的项。",
+    "alternatives": "AIME2001IP3.symmetry",
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见关联锚点；证明为本轮独立重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "AIME2001IP3.symmetry",
+    "problem_id": "AIME2001IP3",
+    "methods": [
+      "A.algebra",
+      "A.binomial"
+    ],
+    "prerequisites": [
+      "A.algebra",
+      "A.binomial"
+    ],
+    "proof": "多项式在 x→1/2−x 下不变。最高次抵消且2000次项非零，故有2000个根（按重数）。根集在该映射下不变，设根和 T，则 T=2000/2−T，故 T=500。",
+    "tradeoff": "不需要韦达比值计算；要能理解根集对称与次数。",
+    "alternatives": "AIME2001IP3.leading",
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见关联锚点；证明为本轮独立重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "AHSME1951P43.amgm",
+    "problem_id": "AHSME1951P43",
+    "methods": [
+      "A.amgm"
+    ],
+    "prerequisites": [
+      "A.amgm"
+    ],
+    "proof": "A 对两边同加减或同乘除正数保持不等号方向；B 由二元 AM–GM 且不等时严格；C 由 uv≤((u+v)/2)² 且相等取等；D 两边差为 (a−b)²/4>0。E 错：固定 uv=P>0 时 u+v≥2√P，相等给最小值；令 u→∞、v=P/u，和无上界。",
+    "tradeoff": "直接比较方向，不能作为学生普遍掌握的证据。",
+    "alternatives": null,
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见关联锚点；证明为本轮独立重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "AHSME1951P32.cauchy",
+    "problem_id": "AHSME1951P32",
+    "methods": [
+      "A.cauchy",
+      "G.circle"
+    ],
+    "prerequisites": [
+      "A.cauchy",
+      "G.circle"
+    ],
+    "proof": "直径所对圆周角为直角。令 a=AC,b=BC，则 a²+b²=AB²，(a+b)²≤2(a²+b²)，故 a+b≤√2 AB；等号 a=b。",
+    "tradeoff": "只需二元柯西；也可由 (a−b)²≥0 推得。",
+    "alternatives": null,
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见关联锚点；证明为本轮独立重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "AMC82018P11.pairs",
+    "problem_id": "AMC82018P11",
+    "methods": [
+      "C.double_count"
+    ],
+    "prerequisites": [
+      "C.double_count"
+    ],
+    "proof": "两人的无序位置对等可能，共 C(6,2)=15。邻接边横4竖3，共7；概率7/15。另一计数：四个角度数2，两个中间度数3，总度数14，每条边两端各计一次，仍为7。",
+    "tradeoff": "边分类简单；按顶点计数体现双重计数。",
+    "alternatives": null,
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见关联锚点；证明为本轮独立重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "AHSME1991P28.parity",
+    "problem_id": "AHSME1991P28",
+    "methods": [
+      "C.invariant",
+      "N.mod"
+    ],
+    "prerequisites": [
+      "C.invariant",
+      "N.mod"
+    ],
+    "proof": "白球数始终偶数，且起始100；唯一减少白球的规则 WWW→BW 减2，使用前至少3白，故偶数白始终≥2。五个候选仅两白可能。可达构造：49次 BBB→B 得2黑100白；两次 BWW→WW 去掉两黑；再重复 WWW→BW 与 BWW→WW 的组合，每轮白减2，直到2白。",
+    "tradeoff": "不变量给必要条件；白球下界及合法操作序列给充分性。",
+    "alternatives": null,
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见关联锚点；证明为本轮独立重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "AIME1996P5.symmetric",
+    "problem_id": "AIME1996P5",
+    "methods": [
+      "A.vieta",
+      "A.symmetric"
+    ],
+    "prerequisites": [
+      "A.vieta",
+      "A.symmetric"
+    ],
+    "proof": "记 e₁=a+b+c=−3,e₂=ab+bc+ca=4,e₃=abc=11。新根积=(a+b)(b+c)(c+a)=e₁e₂−e₃=−23，故常数项23。",
+    "tradeoff": "较短；需要识别或推导对称恒等式。",
+    "alternatives": "AIME1996P5.transform",
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见关联锚点；证明为本轮独立重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "AIME1996P5.transform",
+    "problem_id": "AIME1996P5",
+    "methods": [
+      "A.root_transform"
+    ],
+    "prerequisites": [
+      "A.root_transform",
+      "A.vieta"
+    ],
+    "proof": "记 S=a+b+c=−3。新根是 S−a,S−b,S−c，故构造首一多项式 Q(x)=−P(S−x)。Q(0)=−P(−3)=23。",
+    "tradeoff": "直接构造新根对应多项式，适用于更一般的根集平移/反射；但需解释为什么乘负号。",
+    "alternatives": "AIME1996P5.symmetric",
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见关联锚点；证明为本轮独立重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none"
+  },
+  {
+    "id": "AMC10B2010P8.gcd",
+    "problem_id": "AMC10B2010P8",
+    "methods": [
+      "N.gcd",
+      "N.factor"
+    ],
+    "prerequisites": [
+      "N.gcd",
+      "N.factor"
+    ],
+    "proof": "设票价 d>0，则 d|48 且 d|64 等价于 d|16（由最大公约数性质）；16=2⁴，正因子为1,2,4,8,16，共5种。",
+    "tradeoff": "不需猜购票人数；要说明充分性。",
+    "alternatives": null,
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见锚点来源；证明为 AI 重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "AMC10B2007P25.coprime",
+    "problem_id": "AMC10B2007P25",
+    "methods": [
+      "N.gcd",
+      "N.factor"
+    ],
+    "prerequisites": [
+      "N.gcd",
+      "N.factor"
+    ],
+    "proof": "通分得 (9a²+14b²)/(9ab)。整性推出 a|14b²、b|9a²；互素推出 a|14、b|9。故 a∈{1,2,7,14}, b∈{1,3,9}。b=1 时 14/(9a) 不整（a|14 且与9互素）；b=9 时 (a²+126)/(9a) 的分子不被3整除；b=3 时表达式=(a+14/a)/3，四个 a 的和分别15,9,9,15，均被3整除。共4对。",
+    "tradeoff": "必要条件并非充分，须返回原整性。",
+    "alternatives": null,
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见锚点来源；证明为 AI 重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "AMC10A2020P24.progression",
+    "problem_id": "AMC10A2020P24",
+    "methods": [
+      "N.gcd",
+      "N.mod"
+    ],
+    "prerequisites": [
+      "N.gcd",
+      "N.mod"
+    ],
+    "proof": "第二式等价于 n+63 为60的奇数倍，故 n=1077+120j (j≥0)。第一式要求 21|n+120=1197+120j，等价于7|j。j=0 时 gcd=63；j=7 时 n=1917，n+120=21·97 且 gcd(3,97)=1，第二式仍成立。最小性由 j 的候选顺序保证。数位和18。",
+    "tradeoff": "按一个约束生成候选比盲用互素版 CRT 更透明。",
+    "alternatives": null,
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见锚点来源；证明为 AI 重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "AMC10B2017P23.moduli",
+    "problem_id": "AMC10B2017P23",
+    "methods": [
+      "N.mod",
+      "N.digits",
+      "N.gcd"
+    ],
+    "prerequisites": [
+      "N.mod",
+      "N.digits",
+      "N.gcd"
+    ],
+    "proof": "模5只看末位4，故 N≡4 (mod 5)。模9有10≡1，拼接整数等价于加各块，因此 N≡1+…+44=990≡0 (mod 9)。设余数 r=9k，0≤k≤4；9k≡4 (mod 5) 得 k=1，余数9。",
+    "tradeoff": "无需构造79位整数；模5、9的不同性质都重要。",
+    "alternatives": null,
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见锚点来源；证明为 AI 重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "IMO2009P1.cycle",
+    "problem_id": "IMO2009P1",
+    "methods": [
+      "N.mod"
+    ],
+    "prerequisites": [
+      "N.mod"
+    ],
+    "proof": "反设最后一个整除也成立，令下标循环。于是 aᵢaᵢ₊₁≡aᵢ (mod n) 对所有 i 成立。对任意 i，从 aᵢ 出发逐个乘入后继因子，归纳得 aᵢaᵢ₊₁…aᵢ₊ₗ≡aᵢ (0≤l≤k−1)。取 l=k−1，则同一个全体乘积 P≡aᵢ (mod n) 对每个 i 成立，故所有 aᵢ 同余。它们均在1至 n，必相等，矛盾。",
+    "tradeoff": "不需要模 n 下除法；同余链通过共同乘积汇聚。",
+    "alternatives": null,
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见锚点来源；证明为 AI 重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "AMC10A2019P11.exponents",
+    "problem_id": "AMC10A2019P11",
+    "methods": [
+      "N.factor",
+      "C.inclusion"
+    ],
+    "prerequisites": [
+      "N.factor",
+      "C.inclusion"
+    ],
+    "proof": "201=3·67（67为质数）。因子唯一写成3^i·67^j，0≤i,j≤9。平方要求 i,j 均偶，有25个；立方要求均为3的倍数，有16个；交集要求均为6的倍数，有4个。因此并集25+16−4=37。",
+    "tradeoff": "指数网格把整除条件变成集合；不能重复计交集。",
+    "alternatives": null,
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见锚点来源；证明为 AI 重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "AMC82019P21.coordinates",
+    "problem_id": "AMC82019P21",
+    "methods": [
+      "G.coordinates"
+    ],
+    "prerequisites": [
+      "G.coordinates"
+    ],
+    "proof": "令 y=5 得两交点(4,5),(−4,5)；令1+x=1−x 得(0,1)。水平底长8，竖直高度4，面积16。",
+    "tradeoff": "直接坐标读图，不必求三边。",
+    "alternatives": null,
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见锚点来源；证明为 AI 重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "AMC82019P24.areas",
+    "problem_id": "AMC82019P24",
+    "methods": [
+      "G.area_ratio"
+    ],
+    "prerequisites": [
+      "G.area_ratio"
+    ],
+    "proof": "[ABD]=120，[DBC]=240；BE=ED 使[ABE]=[AED]=60。设[EBF]=x，则[DEF]=x，且[ADF]=60+x、[DFC]=240−2x。由共高面积比 (60+x)/(240−2x)=1/2，解得 x=30。",
+    "tradeoff": "利用面积可加性，无需引入坐标；识别有效的共高三角形是难点。",
+    "alternatives": "AMC82019P24.affine",
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见锚点来源；证明为 AI 重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "AMC82019P24.affine",
+    "problem_id": "AMC82019P24",
+    "methods": [
+      "G.coordinates",
+      "G.area_ratio"
+    ],
+    "prerequisites": [
+      "G.coordinates",
+      "G.area_ratio"
+    ],
+    "proof": "取 A 为原点，以向量 C−A、B−A 为坐标基（不要求垂直），则 A=(0,0), C=(1,0), B=(0,1), D=(1/3,0), E=(1/6,1/2)。AE 上 y=3x，BC 上 x+y=1，故 F=(1/4,3/4)。三角形 EBF 面积与 ABC 比为 |det(B−E,F−E)|/1=|(-1/6)(1/4)−(1/2)(1/12)|=1/12，故30。",
+    "tradeoff": "一般仿射基下的行列式面积比需要额外知识；适合作替代而非默认。",
+    "alternatives": "AMC82019P24.areas",
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见锚点来源；证明为 AI 重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "AHSME1961P39.pigeonhole",
+    "problem_id": "AHSME1961P39",
+    "methods": [
+      "C.pigeonhole",
+      "C.extreme"
+    ],
+    "prerequisites": [
+      "C.pigeonhole",
+      "C.extreme"
+    ],
+    "proof": "把正方形切为四个边长1/2的小方格，边界统一分给其中一个相邻格。五点至少有两点同格，距离≤√2/2。取四角及中心，任意点对距离≥√2/2，故无法降低保证值。",
+    "tradeoff": "上界与取到上界是两个独立论证。",
+    "alternatives": null,
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见锚点来源；证明为 AI 重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "AMC82019P19.budget",
+    "problem_id": "AMC82019P19",
+    "methods": [
+      "C.extreme",
+      "C.double_count"
+    ],
+    "prerequisites": [
+      "C.extreme",
+      "C.double_count"
+    ],
+    "proof": "前三队彼此有6场，与其余三队有18场。每场最多给前三队3分，故三队总分≤72，每队≤24。令前三队全胜其余队，前三队的每对球队各赢一场；各队外战18分、内战6分，均为24，其余队至多6分，确为前三。",
+    "tradeoff": "按比赛而非按球队统计资源；需要显式构造。",
+    "alternatives": null,
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见锚点来源；证明为 AI 重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "AMC82019P25.enumerate",
+    "problem_id": "AMC82019P25",
+    "methods": [
+      "C.composition"
+    ],
+    "prerequisites": [
+      "C.composition"
+    ],
+    "proof": "先每人给2个，剩18个。固定第一人额外得到 i∈{0,…,18}，其余二人的非负额外数之和为18−i，有19−i种。总数19+…+1=190。",
+    "tradeoff": "不需要组合数公式；自然解释分类完备。",
+    "alternatives": "AMC82019P25.bars",
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见锚点来源；证明为 AI 重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "AMC82019P25.bars",
+    "problem_id": "AMC82019P25",
+    "methods": [
+      "C.composition"
+    ],
+    "prerequisites": [
+      "C.composition",
+      "A.binomial"
+    ],
+    "proof": "将每人先得2个后余下的18个苹果用18个星号表示，插入2个隔板得到三个有序区段（允许空段）。从20个位置选2个放隔板，方案数 C(20,2)=190。",
+    "tradeoff": "公式更短，但须解释相邻隔板及两端隔板代表0。",
+    "alternatives": "AMC82019P25.enumerate",
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见锚点来源；证明为 AI 重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "AHSME1977P29.cauchy",
+    "problem_id": "AHSME1977P29",
+    "methods": [
+      "A.cauchy"
+    ],
+    "prerequisites": [
+      "A.cauchy"
+    ],
+    "proof": "对向量 (x²,y²,z²) 与 (1,1,1) 用柯西得 n=3 可行。取 x=y=z=1 得9≤3n，n≥3，故最小为3。",
+    "tradeoff": "须同时证明成立和最小性。",
+    "alternatives": null,
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见锚点来源；证明为 AI 重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "AHSME1961P40.cauchy",
+    "problem_id": "AHSME1961P40",
+    "methods": [
+      "A.cauchy"
+    ],
+    "prerequisites": [
+      "A.cauchy"
+    ],
+    "proof": "60²=(5x+12y)²≤169(x²+y²)，故范数≥60/13。等号要求 (x,y)=λ(5,12)，取 λ=60/169 确实满足约束。",
+    "tradeoff": "从已知线性式识别权重，不必解出 x,y。",
+    "alternatives": "AHSME1961P40.projection",
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见锚点来源；证明为 AI 重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "AHSME1961P40.projection",
+    "problem_id": "AHSME1961P40",
+    "methods": [
+      "G.coordinates",
+      "A.algebra"
+    ],
+    "prerequisites": [
+      "G.coordinates",
+      "A.algebra"
+    ],
+    "proof": "把 (x,y) 看作直线5x+12y=60 上的点。原点至该直线的最短线段垂直于直线，方向为法向量(5,12)。垂足 λ(5,12) 满足169λ=60，长度60/13；任意其他点由勾股定理距离更长。",
+    "tradeoff": "几何意义清楚；需要理解法向量或直线垂足。",
+    "alternatives": "AHSME1961P40.cauchy",
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见锚点来源；证明为 AI 重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "AIME2016IIP6.sign_eval",
+    "problem_id": "AIME2016IIP6",
+    "methods": [
+      "A.poly_eval",
+      "A.algebra"
+    ],
+    "prerequisites": [
+      "A.poly_eval",
+      "A.algebra"
+    ],
+    "proof": "因各代换指数为奇数，Q(−x)=∏P(−x^(2j+1))，每个因子的系数非负，乘积也非负；故 (−1)^i aᵢ≥0，|aᵢ|=(−1)^i aᵢ。因此 Σ|aᵢ|=Q(−1)=P(−1)^5=(3/2)^5=243/32，m+n=275。",
+    "tradeoff": "先证明符号结构，再代值；直接代−1未必适用于其他多项式。",
+    "alternatives": null,
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见锚点来源；证明为 AI 重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "AIME2016IP11.forced_roots",
+    "problem_id": "AIME2016IP11",
+    "methods": [
+      "A.root_factor",
+      "A.function",
+      "A.poly_eval"
+    ],
+    "prerequisites": [
+      "A.root_factor",
+      "A.function",
+      "A.poly_eval"
+    ],
+    "proof": "代 x=1,0,−2 依次得 P(1)=P(0)=P(−1)=0，写 P(x)=x(x−1)(x+1)L(x)。代回恒等式并在多项式环约去非零公因式 (x−1)x(x+1)(x+2)，得 L(x+1)=L(x)。于是 L(n)=L(0) 对所有非负整数成立，多项式 L−L(0) 有无限根，必恒零。记 L=c≠0，由36c²=24c 得 c=2/3。代入7/2 得105/4，答案109。",
+    "tradeoff": "无需假定次数；消去公因式用恒等式而非逐点除以零。",
+    "alternatives": null,
+    "origin": "ai_derivation_after_public_statement_check",
+    "source_note": "题面见锚点来源；证明为 AI 重述或推导，非官方原文。",
+    "math_review": "ai_self_checked_not_independent",
+    "teaching_review": "pending_human",
+    "student_evidence": "none",
+    "added_in": "v0.5"
+  }
+]

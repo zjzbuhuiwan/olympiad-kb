@@ -1,0 +1,92 @@
+{
+  "id": "ineq.v11.pol2020",
+  "title": "Polish 1st Round 2020 P6",
+  "statement": "a,b,c,d>0，a,c>1，b,d<1。证明 Σ_cyc a/(ab+c+1)>1。",
+  "equality": "严格，无等号。",
+  "boundary": "每个相邻乘积的两因子分处1两侧；若允许等号，严格性需重验。",
+  "application_level": "fluent",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "3.1"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      91
+    ],
+    "source_label": "Polish 1st Round 2020 P6"
+  },
+  "solutions": [
+    {
+      "method": "统一分母",
+      "sections": [
+        "3.1"
+      ],
+      "proof": "(a−1)(b−1)<0，故 ab+1<a+b；循环同理。记 T=a+b+c+d，每个分母严格小于T，正分子保证原和>Σa/T=1。",
+      "mechanism": "公共分母归一",
+      "prerequisites": [
+        "因式分解",
+        "正分式放缩"
+      ],
+      "teaching_comparison": "只需初等代数；重点解释为什么目标1提示统一分母。",
+      "source_pdf_pages": [
+        91
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.pol2020.s1",
+      "operation_ids": [
+        "ineq.v11.pol2020.op1",
+        "ineq.v11.pol2020.op2"
+      ],
+      "strategy_group": "公共分母归一",
+      "method_links": [
+        {
+          "section": "3.1",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "name": "标杆乘积",
+      "role": "breakthrough",
+      "mathematical_content": "ab+1−a−b=(a−1)(b−1)<0",
+      "prerequisites": [
+        "因式分解",
+        "符号判断"
+      ],
+      "four_dimensions": {
+        "knowledge": "因式分解；符号判断",
+        "operation": "ab+1−a−b=(a−1)(b−1)<0",
+        "discovery": "目标1提示统一总和分母；相邻数跨越1提供恰当符号。",
+        "understanding": "分母比较与分子正性必须联动。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.pol2020.op1",
+      "solution_id": "ineq.v11.pol2020.s1"
+    },
+    {
+      "name": "归一求和",
+      "role": "routine",
+      "mathematical_content": "Σa/T=1",
+      "prerequisites": [
+        "分式加法"
+      ],
+      "four_dimensions": {
+        "knowledge": "分式加法",
+        "operation": "Σa/T=1",
+        "discovery": null,
+        "understanding": "严格局部界相加保持严格。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.pol2020.op2",
+      "solution_id": "ineq.v11.pol2020.s1"
+    }
+  ],
+  "discovery": "目标1提示统一总和分母；相邻数跨越1提供恰当符号。",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.1 detailed"
+}

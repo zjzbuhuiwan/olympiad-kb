@@ -1,0 +1,992 @@
+[
+  {
+    "id": "IMO2012P2",
+    "source_id": "加试:1025",
+    "domain": "algebra",
+    "contest": "IMO",
+    "source": "IMO2012第2题",
+    "statement_evidence": {
+      "url": "https://sgmathsociety.org/smsmedley/Vol-38-2/IMO%202012%20Problems.pdf#page=1",
+      "location": "PDF 第1页，P2",
+      "status": "public_statement_checked",
+      "summary": "正数 a₂,…,aₙ 之积为1，n≥3，证明 ∏(1+aₖ)^k>n^n。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available"
+    },
+    "structures": [
+      "乘积约束",
+      "变指数",
+      "局部估计",
+      "连乘消去"
+    ],
+    "selection_reason": "同样的均值不等式，直接套用与构造 k 项的难度明显不同；可以比较微积分替代。",
+    "student_evidence": "none",
+    "source_kind": "original_rating_index",
+    "rating_status": "snapshot_linked"
+  },
+  {
+    "id": "IMO2019P1",
+    "source_id": "加试:1059",
+    "domain": "algebra",
+    "contest": "IMO",
+    "source": "IMO2019第1题",
+    "statement_evidence": {
+      "url": "https://bmos.ukmt.org.uk/home/imo-2019.pdf#page=1",
+      "location": "PDF 第1页，P1",
+      "status": "public_statement_checked",
+      "summary": "求整数到整数的函数，满足 f(2a)+2f(b)=f(f(a+b)) 对所有整数 a,b 成立。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available"
+    },
+    "structures": [
+      "函数复合",
+      "固定和",
+      "整数定义域"
+    ],
+    "selection_reason": "展示特殊值计算与主动固定和消元的差别。",
+    "student_evidence": "none",
+    "source_kind": "original_rating_index",
+    "rating_status": "snapshot_linked"
+  },
+  {
+    "id": "IMO2014P1",
+    "source_id": "加试:1036",
+    "domain": "algebra",
+    "contest": "IMO",
+    "source": "IMO2014第1题",
+    "statement_evidence": {
+      "url": "https://bmos.ukmt.org.uk/home/imo-2014-day1.pdf#page=1",
+      "location": "PDF 第1页，P1",
+      "status": "public_statement_checked",
+      "summary": "严格递增正整数列 a₀,a₁,…，证明唯一 n≥1 满足 aₙ<(a₀+…+aₙ)/n≤aₙ₊₁。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available"
+    },
+    "structures": [
+      "前缀和",
+      "唯一性",
+      "单调跨零"
+    ],
+    "selection_reason": "提供辅助量构造与差分验证的分层参照。",
+    "student_evidence": "none",
+    "source_kind": "original_rating_index",
+    "rating_status": "snapshot_linked"
+  },
+  {
+    "id": "IMO2006P1",
+    "source_id": "加试:989",
+    "domain": "geometry",
+    "contest": "IMO",
+    "source": "IMO2006第1题",
+    "statement_evidence": {
+      "url": "https://bmos.ukmt.org.uk/news/20060712-00-imoday1.shtml",
+      "location": "Problem 1",
+      "status": "public_statement_checked",
+      "summary": "ABC 内心 I，内点 P 满足 ∠PBA+∠PCA=∠PBC+∠PCB。证明 AP≥AI，等号仅 P=I。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available"
+    },
+    "structures": [
+      "固定弦",
+      "角和",
+      "轨迹",
+      "距离最小"
+    ],
+    "selection_reason": "角追是局部操作；把条件转成圆轨迹并找出圆心才是关键。",
+    "student_evidence": "none",
+    "source_kind": "original_rating_index",
+    "rating_status": "snapshot_linked"
+  },
+  {
+    "id": "IMO2017P1",
+    "source_id": "加试:1047",
+    "domain": "number_theory",
+    "contest": "IMO",
+    "source": "IMO2017第1题",
+    "statement_evidence": {
+      "url": "https://bmos.ukmt.org.uk/home/imo-2017.pdf#page=1",
+      "location": "PDF 第1页，P1",
+      "status": "public_statement_checked",
+      "summary": "a₀>1 为整数，平方数取平方根，否则加3；求存在某值无限次出现的初值。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available"
+    },
+    "structures": [
+      "整数迭代",
+      "模3",
+      "周期",
+      "下降"
+    ],
+    "selection_reason": "区分列余数表、分类动态行为和构造严格下降。",
+    "student_evidence": "none",
+    "source_kind": "original_rating_index",
+    "rating_status": "snapshot_linked"
+  },
+  {
+    "id": "IMO2011P4",
+    "source_id": "加试:1021",
+    "domain": "combinatorics",
+    "contest": "IMO",
+    "source": "IMO2011第4题",
+    "statement_evidence": {
+      "url": "https://bmos.ukmt.org.uk/home/imo-2011.pdf#page=2",
+      "location": "PDF 第2页，P4",
+      "status": "public_statement_checked",
+      "summary": "依次把 1,2,4,…,2^(n−1) 各放到左右盘之一，使任何前缀右盘不重于左盘；求方案数。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available"
+    },
+    "structures": [
+      "超递增权值",
+      "前缀合法",
+      "计数",
+      "插入删除"
+    ],
+    "selection_reason": "直接复用原 evidence.json 的初等思路，并补充固定排列下的纪录最大值计数视角。",
+    "student_evidence": "none",
+    "source_kind": "original_rating_index",
+    "rating_status": "snapshot_linked"
+  },
+  {
+    "id": "IMO2019P5",
+    "source_id": "加试:1063",
+    "domain": "combinatorics",
+    "contest": "IMO",
+    "source": "IMO2019第5题",
+    "statement_evidence": {
+      "url": "https://bmos.ukmt.org.uk/home/imo-2019.pdf#page=2",
+      "location": "PDF 第2页，P5",
+      "status": "public_statement_checked",
+      "summary": "n 枚硬币排成一列，若恰有 k>0 枚正面则翻第 k 枚；证明终止并求均匀初始状态的平均步数。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available"
+    },
+    "structures": [
+      "状态转移",
+      "终止性",
+      "势函数",
+      "平均值"
+    ],
+    "selection_reason": "局部变化可反推全局势函数；与仅需验证既有势函数形成层次差异。",
+    "student_evidence": "none",
+    "source_kind": "original_rating_index",
+    "rating_status": "snapshot_linked"
+  },
+  {
+    "id": "CNHL2000P2",
+    "source_id": "加试:687",
+    "domain": "algebra",
+    "contest": "高联二试",
+    "source": "高联二试2000第2题",
+    "statement_evidence": {
+      "url": "https://www.gaokao.com/e/20090831/4b8bcedb7ad3e.shtml",
+      "location": "加试第二题；递推式另核 https://www.5idoc.com/doc/4a21644979.html",
+      "status": "public_statement_checked",
+      "summary": "a₀=1,a₁=4,a₂=49；aₙ₊₁=7aₙ+6bₙ−3，bₙ₊₁=8aₙ+7bₙ−4，证明各 aₙ 为完全平方。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available",
+      "source_tier": "secondary_archive_two_sources"
+    },
+    "structures": [
+      "线性递推",
+      "完全平方",
+      "辅助数列",
+      "不变量"
+    ],
+    "selection_reason": "比较递推验证与反向设计平方参数。",
+    "student_evidence": "none",
+    "source_kind": "original_rating_index",
+    "rating_status": "snapshot_linked"
+  },
+  {
+    "id": "CNHL2003P1",
+    "source_id": "加试:695",
+    "domain": "geometry",
+    "contest": "高联二试",
+    "source": "高联二试2003第1题",
+    "statement_evidence": {
+      "url": "https://www.5idoc.com/doc/a421196953.html",
+      "location": "第二试第一题，别证1；另核 https://www.5idoc.com/doc/7120869264.html",
+      "status": "public_statement_checked",
+      "summary": "圆外 P 引切线 PA、PB，割线依次交 C、D，Q 在 CD 上，∠DAQ=∠PBC，证 ∠DBQ=∠PAC。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available",
+      "source_tier": "secondary_archive_two_sources"
+    },
+    "structures": [
+      "切割线",
+      "圆周角",
+      "辅助共圆"
+    ],
+    "selection_reason": "用角追发现隐含共圆；与较长的托勒密路线对照。",
+    "student_evidence": "none",
+    "source_kind": "original_rating_index",
+    "rating_status": "snapshot_linked"
+  },
+  {
+    "id": "CMO2011P1",
+    "source_id": "加试:890",
+    "domain": "algebra",
+    "contest": "CMO",
+    "source": "CMO2011第1题",
+    "statement_evidence": {
+      "url": "https://www.problems.cc/p/ZEYnqu",
+      "location": "题库汇编印刷页44误印 M−n；另一题库 https://www.problems.cc/p/ZEYnqu 明列 M−m 与定义；仍需核原卷。",
+      "status": "public_statement_conflict_disclosed",
+      "summary": "n≥3，循环实数列，M,m 为最大最小，证 Σaᵢ²−Σaᵢaᵢ₊₁≤⌊n/2⌋(M−m)²。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available",
+      "source_tier": "secondary_conflicting_typo",
+      "conflicting_url": "https://upload.xuanyan.ws/chinese-mathematical-olympiads.pdf#page=48"
+    },
+    "structures": [
+      "循环和",
+      "平方差",
+      "端点替换",
+      "环上染色"
+    ],
+    "selection_reason": "从代数局部凸性转化为组合奇偶约束。",
+    "student_evidence": "none",
+    "source_kind": "original_rating_index",
+    "rating_status": "snapshot_linked"
+  },
+  {
+    "id": "APMO2014P1",
+    "source_id": "加试:2232",
+    "domain": "number_theory",
+    "contest": "APMO",
+    "source": "亚太地区数学奥林匹克2014第1题",
+    "statement_evidence": {
+      "url": "https://www.apmo-official.org/static/solutions/apmo2014_sol.pdf#page=1",
+      "location": "官方解答第1页第1题",
+      "status": "public_statement_checked",
+      "summary": "对任意正整数 n，构造 n 个正整数使数位和严格递增，且每项数位和等于下一项数位积（循环）。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available",
+      "source_tier": "official_solutions"
+    },
+    "structures": [
+      "数位和",
+      "数位积",
+      "循环约束",
+      "构造"
+    ],
+    "selection_reason": "用可独立调节的两类数位实现全局约束。",
+    "student_evidence": "none",
+    "source_kind": "original_rating_index",
+    "rating_status": "snapshot_linked"
+  },
+  {
+    "id": "APMO2015P1",
+    "source_id": "加试:2235",
+    "domain": "geometry",
+    "contest": "APMO",
+    "source": "亚太地区数学奥林匹克2015第1题",
+    "statement_evidence": {
+      "url": "https://www.apmo-official.org/static/solutions/apmo2015_sol.pdf#page=1",
+      "location": "官方解答第1页第1题",
+      "status": "public_statement_checked",
+      "summary": "D 在 BC 上，过 D 的直线交 AB 于 X、射线 AC 于 Y；BXD 外接圆与 ABC 外接圆再交 Z，ZD、ZY 再交 ABC 外接圆于 V、W，证明 AB=VW。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available",
+      "source_tier": "official_solutions"
+    },
+    "structures": [
+      "圆周角",
+      "辅助共圆",
+      "等弦"
+    ],
+    "selection_reason": "对照高联2003P1：相同的辅助共圆操作，但目标是等弦。",
+    "student_evidence": "none",
+    "source_kind": "original_rating_index",
+    "rating_status": "snapshot_linked"
+  },
+  {
+    "id": "APMO2017P1",
+    "source_id": "加试:2245",
+    "domain": "number_theory",
+    "contest": "APMO",
+    "source": "亚太地区数学奥林匹克2017第1题",
+    "statement_evidence": {
+      "url": "https://apmo-official.org/static/solutions/apmo2017_sol.pdf#page=1",
+      "location": "官方解答第1页第1题",
+      "status": "public_statement_checked",
+      "summary": "2017 个整数围成一环，每连续五项可排列成 a−b+c−d+e=29，求所有数列。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available",
+      "source_tier": "official_solutions"
+    },
+    "structures": [
+      "循环窗口",
+      "模2",
+      "周期",
+      "无限下降"
+    ],
+    "selection_reason": "将局部奇偶条件传播至全局，再构造可重复下降。",
+    "student_evidence": "none",
+    "source_kind": "original_rating_index",
+    "rating_status": "snapshot_linked"
+  },
+  {
+    "id": "AMC10A2003P5",
+    "source_id": "external:AMC10A2003P5",
+    "domain": "algebra",
+    "contest": "AMC 10",
+    "source": "2003 AMC 10A P5",
+    "source_kind": "external_contest",
+    "rating_status": "not_in_snapshot",
+    "statement_evidence": {
+      "url": "https://live.poshenloh.com/past-contests/amc10/2003A",
+      "location": "2003 AMC 10A P5",
+      "status": "public_statement_checked",
+      "source_tier": "licensed_secondary_transcription",
+      "summary": "d,e 为 2x²+3x−5=0 的根，求 (d−1)(e−1)。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available"
+    },
+    "structures": [
+      "二次方程",
+      "根的对称式"
+    ],
+    "selection_reason": "同题可因式分解或直接用根与系数关系。",
+    "student_evidence": "none"
+  },
+  {
+    "id": "AMC10A2022P16",
+    "source_id": "external:AMC10A2022P16",
+    "domain": "algebra",
+    "contest": "AMC 10",
+    "source": "2022 AMC 10A P16",
+    "source_kind": "external_contest",
+    "rating_status": "not_in_snapshot",
+    "statement_evidence": {
+      "url": "https://live.poshenloh.com/past-contests/amc10/2022A",
+      "location": "2022 AMC 10A P16",
+      "status": "public_statement_checked",
+      "source_tier": "licensed_secondary_transcription",
+      "summary": "长方体三边是 10x³−39x²+29x−6 的根，各增加2，求新体积。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available"
+    },
+    "structures": [
+      "根平移",
+      "三次多项式",
+      "对称乘积"
+    ],
+    "selection_reason": "从逐根求值转向整体量；可比较对称式与代值。",
+    "student_evidence": "none"
+  },
+  {
+    "id": "AMC10A2021P14",
+    "source_id": "external:AMC10A2021P14",
+    "domain": "algebra",
+    "contest": "AMC 10",
+    "source": "2021 AMC 10A Spring P14",
+    "source_kind": "external_contest",
+    "rating_status": "not_in_snapshot",
+    "statement_evidence": {
+      "url": "https://live.poshenloh.com/past-contests/amc10/2021A",
+      "location": "2021 AMC 10A Spring P14",
+      "status": "public_statement_checked",
+      "source_tier": "licensed_secondary_transcription",
+      "summary": "首一六次多项式 z⁶−10z⁵+Az⁴+Bz³+Cz²+Dz+16 的根均为正整数，求 B。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available"
+    },
+    "structures": [
+      "整数根",
+      "和积约束",
+      "对称乘积"
+    ],
+    "selection_reason": "根和根积不是终点，需利用整数结构并计数。",
+    "student_evidence": "none"
+  },
+  {
+    "id": "AIME2015IIP6",
+    "source_id": "external:AIME2015IIP6",
+    "domain": "algebra",
+    "contest": "AIME",
+    "source": "2015 AIME II P6",
+    "source_kind": "external_contest",
+    "rating_status": "not_in_snapshot",
+    "statement_evidence": {
+      "url": "https://live.poshenloh.com/past-contests/aime/2015II/problem/6",
+      "location": "2015 AIME II P6",
+      "status": "public_statement_checked",
+      "source_tier": "licensed_secondary_transcription",
+      "summary": "P=2x³−2ax²+(a²−81)x−c 的根为正整数。知道 a 后 c 恰有两个可能值，求两值之和。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available"
+    },
+    "structures": [
+      "根和",
+      "平方和",
+      "有限枚举"
+    ],
+    "selection_reason": "从系数关系发现与 a 无关的平方和。",
+    "student_evidence": "none"
+  },
+  {
+    "id": "AHSME1954P10",
+    "source_id": "external:AHSME1954P10",
+    "domain": "algebra",
+    "contest": "AMC 12/AHSME",
+    "source": "1954 AHSME P10",
+    "source_kind": "external_contest",
+    "rating_status": "not_in_snapshot",
+    "statement_evidence": {
+      "url": "https://live.poshenloh.com/past-contests/amc12/1954/problem/10?practice=1",
+      "location": "1954 AHSME P10",
+      "status": "public_statement_checked",
+      "source_tier": "licensed_secondary_transcription",
+      "summary": "求 (a+b)^6 展开后各项数值系数之和。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available"
+    },
+    "structures": [
+      "系数和",
+      "特殊值"
+    ],
+    "selection_reason": "初等代值与展开的对照。",
+    "student_evidence": "none"
+  },
+  {
+    "id": "AIME2001IP3",
+    "source_id": "external:AIME2001IP3",
+    "domain": "algebra",
+    "contest": "AIME",
+    "source": "2001 AIME I P3",
+    "source_kind": "external_contest",
+    "rating_status": "not_in_snapshot",
+    "statement_evidence": {
+      "url": "https://live.poshenloh.com/past-contests/aime/2001I/problem/3",
+      "location": "2001 AIME I P3",
+      "status": "public_statement_checked",
+      "source_tier": "licensed_secondary_transcription",
+      "summary": "求 x^2001+(1/2−x)^2001=0 全部根之和，已知无重根。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available"
+    },
+    "structures": [
+      "最高项消去",
+      "二项展开",
+      "根和"
+    ],
+    "selection_reason": "只需要最高两个非零系数，避免完整展开。",
+    "student_evidence": "none"
+  },
+  {
+    "id": "AHSME1951P43",
+    "source_id": "external:AHSME1951P43",
+    "domain": "algebra",
+    "contest": "AMC 12/AHSME",
+    "source": "1951 AHSME P43",
+    "source_kind": "external_contest",
+    "rating_status": "not_in_snapshot",
+    "statement_evidence": {
+      "url": "https://live.poshenloh.com/past-contests/amc12/1951",
+      "location": "1951 AHSME P43",
+      "status": "public_statement_checked",
+      "source_tier": "licensed_secondary_transcription",
+      "summary": "在若干关于正数均值和最值的断言中找错误；其中固定正乘积时相等取得最大和的说法错误。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available"
+    },
+    "structures": [
+      "固定乘积",
+      "等号条件"
+    ],
+    "selection_reason": "基础层判断不等式方向与最值，避免只记相等。",
+    "student_evidence": "none"
+  },
+  {
+    "id": "AHSME1951P32",
+    "source_id": "external:AHSME1951P32",
+    "domain": "geometry",
+    "contest": "AMC 12/AHSME",
+    "source": "1951 AHSME P32",
+    "source_kind": "external_contest",
+    "rating_status": "not_in_snapshot",
+    "statement_evidence": {
+      "url": "https://live.poshenloh.com/past-contests/amc12/1951",
+      "location": "1951 AHSME P32",
+      "status": "public_statement_checked",
+      "source_tier": "licensed_secondary_transcription",
+      "summary": "ABC 内接以 AB 为直径的半圆，比较 AC+BC 与 √2 AB。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available"
+    },
+    "structures": [
+      "直角三角形",
+      "平方和约束"
+    ],
+    "selection_reason": "柯西在已知平方和下给和的直接上界，也可平方差。",
+    "student_evidence": "none"
+  },
+  {
+    "id": "AMC82018P11",
+    "source_id": "external:AMC82018P11",
+    "domain": "combinatorics",
+    "contest": "AMC 8",
+    "source": "2018 AMC 8 P11",
+    "source_kind": "external_contest",
+    "rating_status": "not_in_snapshot",
+    "statement_evidence": {
+      "url": "https://live.poshenloh.com/past-contests/amc8/2018",
+      "location": "2018 AMC 8 P11",
+      "status": "public_statement_checked",
+      "source_tier": "licensed_secondary_transcription",
+      "summary": "六人随机坐在2×3座位，求指定两人横向或纵向相邻的概率。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available"
+    },
+    "structures": [
+      "无序对",
+      "网格邻接",
+      "概率"
+    ],
+    "selection_reason": "局部邻接计数与有序/无序口径。",
+    "student_evidence": "none"
+  },
+  {
+    "id": "AHSME1991P28",
+    "source_id": "external:AHSME1991P28",
+    "domain": "combinatorics",
+    "contest": "AMC 12/AHSME",
+    "source": "1991 AHSME P28",
+    "source_kind": "external_contest",
+    "rating_status": "not_in_snapshot",
+    "statement_evidence": {
+      "url": "https://live.poshenloh.com/past-contests/amc12/1991/problem/28",
+      "location": "1991 AHSME P28",
+      "status": "public_statement_checked",
+      "source_tier": "licensed_secondary_transcription",
+      "summary": "黑白球各100；每次按 BBB→B、BBW→BW、BWW→WW、WWW→BW 替换。选可达的末态（候选为一黑、一白、两黑、两白、黑白各一）。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available"
+    },
+    "structures": [
+      "状态转移",
+      "奇偶性",
+      "可达性"
+    ],
+    "selection_reason": "不变量只能排除，达到目标还须构造；同时有非负边界。",
+    "student_evidence": "none"
+  },
+  {
+    "id": "AIME1996P5",
+    "source_id": "external:AIME1996P5",
+    "domain": "algebra",
+    "contest": "AIME",
+    "source": "1996 AIME P5",
+    "source_kind": "external_contest",
+    "rating_status": "not_in_snapshot",
+    "statement_evidence": {
+      "url": "https://live.poshenloh.com/past-contests/aime/1996",
+      "location": "1996 AIME P5",
+      "status": "public_statement_checked",
+      "source_tier": "licensed_secondary_transcription",
+      "summary": "P=x³+3x²+4x−11 的根为 a,b,c；首一三次 Q 的根为 a+b,b+c,c+a，求其常数项。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available"
+    },
+    "structures": [
+      "根集变换",
+      "对称量",
+      "构造多项式"
+    ],
+    "selection_reason": "同题从对称恒等式与根集仿射变换两条路线研究。",
+    "student_evidence": "none"
+  },
+  {
+    "id": "AMC10B2010P8",
+    "source_id": "external:AMC10B2010P8",
+    "domain": "number_theory",
+    "contest": "AMC 10",
+    "source": "AMC 10 2010B P8",
+    "statement_evidence": {
+      "url": "https://live.poshenloh.com/past-contests/amc10/2010B",
+      "location": "公开试卷列表中的 P8；题意中文概述，非全文",
+      "status": "public_statement_checked",
+      "summary": "整数票价同时整除两组总费用48和64，求可能票价数。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available",
+      "source_tier": "licensed_public_republication"
+    },
+    "structures": [
+      "共同整除",
+      "因数计数"
+    ],
+    "selection_reason": "直接公因数与互素消元的低门槛对照。",
+    "student_evidence": "none",
+    "source_kind": "external_contest",
+    "rating_status": "not_in_snapshot",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "AMC10B2007P25",
+    "source_id": "external:AMC10B2007P25",
+    "domain": "number_theory",
+    "contest": "AMC 10",
+    "source": "AMC 10 2007B P25",
+    "statement_evidence": {
+      "url": "https://live.poshenloh.com/past-contests/amc10/2007B/problem/25?practice=1",
+      "location": "公开试卷列表中的 P25；题意中文概述，非全文",
+      "status": "public_statement_checked",
+      "summary": "互素正整数 a,b 使 a/b+14b/(9a) 为整数，求有序对数。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available",
+      "source_tier": "licensed_public_republication"
+    },
+    "structures": [
+      "互素",
+      "分式整性",
+      "有限枚举"
+    ],
+    "selection_reason": "将无限整数搜索转为有限因数候选。",
+    "student_evidence": "none",
+    "source_kind": "external_contest",
+    "rating_status": "not_in_snapshot",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "AMC10A2020P24",
+    "source_id": "external:AMC10A2020P24",
+    "domain": "number_theory",
+    "contest": "AMC 10",
+    "source": "AMC 10 2020A P24",
+    "statement_evidence": {
+      "url": "https://live.poshenloh.com/past-contests/amc10/2020A",
+      "location": "公开试卷列表中的 P24；题意中文概述，非全文",
+      "status": "public_statement_checked",
+      "summary": "求满足 gcd(63,n+120)=21 与 gcd(n+63,120)=60 的最小 n>1000 的数位和。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available",
+      "source_tier": "licensed_public_republication"
+    },
+    "structures": [
+      "精确最大公约数",
+      "同余",
+      "最小解"
+    ],
+    "selection_reason": "区别整除与精确 gcd，练习约束合并和最小性。",
+    "student_evidence": "none",
+    "source_kind": "external_contest",
+    "rating_status": "not_in_snapshot",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "AMC10B2017P23",
+    "source_id": "external:AMC10B2017P23",
+    "domain": "number_theory",
+    "contest": "AMC 10",
+    "source": "AMC 10 2017B P23",
+    "statement_evidence": {
+      "url": "https://live.poshenloh.com/past-contests/amc10/2017B",
+      "location": "公开试卷列表中的 P23；题意中文概述，非全文",
+      "status": "public_statement_checked",
+      "summary": "将1至44依次拼成整数 N，求 N 除45的余数。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available",
+      "source_tier": "licensed_public_republication"
+    },
+    "structures": [
+      "十进制拼接",
+      "同余分解",
+      "互素模数"
+    ],
+    "selection_reason": "比较局部十进制结构和整体模数。",
+    "student_evidence": "none",
+    "source_kind": "external_contest",
+    "rating_status": "not_in_snapshot",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "IMO2009P1",
+    "source_id": "加试:1006",
+    "domain": "number_theory",
+    "contest": "IMO",
+    "source": "IMO2009第1题",
+    "statement_evidence": {
+      "url": "https://bmos.ukmt.org.uk/home/imo-2009.pdf#page=1",
+      "location": "第1页 P1（截图核对）",
+      "status": "public_statement_checked",
+      "summary": "n 正整数，a₁,…,aₖ 为1至 n 内互异整数，k≥2，且 n|aᵢ(aᵢ₊₁−1) (i<k)；证明 n 不整除 aₖ(a₁−1)。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available",
+      "source_tier": "contest_paper_hosted_by_bmos"
+    },
+    "structures": [
+      "同余链",
+      "闭环",
+      "整体乘积",
+      "反证"
+    ],
+    "selection_reason": "常规同余乘法与主动闭环构造的区别。",
+    "student_evidence": "none",
+    "source_kind": "original_rating_index",
+    "rating_status": "snapshot_linked",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "AMC10A2019P11",
+    "source_id": "external:AMC10A2019P11",
+    "domain": "number_theory",
+    "contest": "AMC 10",
+    "source": "AMC 10 2019A P11",
+    "statement_evidence": {
+      "url": "https://live.poshenloh.com/past-contests/amc10/2019A",
+      "location": "公开试卷列表中的 P11；题意中文概述，非全文",
+      "status": "public_statement_checked",
+      "summary": "求 201⁹ 的正因子中平方数或立方数（含同时满足）个数。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available",
+      "source_tier": "licensed_public_republication"
+    },
+    "structures": [
+      "质因数指数",
+      "容斥",
+      "完全幂"
+    ],
+    "selection_reason": "数论结构与组合计数的自然连接。",
+    "student_evidence": "none",
+    "source_kind": "external_contest",
+    "rating_status": "not_in_snapshot",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "AMC82019P21",
+    "source_id": "external:AMC82019P21",
+    "domain": "geometry",
+    "contest": "AMC 8",
+    "source": "AMC 8 2019 P21",
+    "statement_evidence": {
+      "url": "https://live.poshenloh.com/past-contests/amc8/2019",
+      "location": "公开试卷列表中的 P21；题意中文概述，非全文",
+      "status": "public_statement_checked",
+      "summary": "求 y=5、y=1+x、y=1−x 三条直线围成的三角形面积。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available",
+      "source_tier": "licensed_public_republication"
+    },
+    "structures": [
+      "直线交点",
+      "水平底边",
+      "对称"
+    ],
+    "selection_reason": "基础坐标几何操作的参照。",
+    "student_evidence": "none",
+    "source_kind": "external_contest",
+    "rating_status": "not_in_snapshot",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "AMC82019P24",
+    "source_id": "external:AMC82019P24",
+    "domain": "geometry",
+    "contest": "AMC 8",
+    "source": "AMC 8 2019 P24",
+    "statement_evidence": {
+      "url": "https://live.poshenloh.com/past-contests/amc8/2019",
+      "location": "公开试卷列表中的 P24；题意中文概述，非全文",
+      "status": "public_statement_checked",
+      "summary": "ABC 面积360，D 在 AC 上且 AD:DC=1:2，E 为 BD 中点，AE 与 BC 交于 F，求 EBF 面积。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available",
+      "source_tier": "licensed_public_republication"
+    },
+    "structures": [
+      "共线底边",
+      "中点",
+      "面积比",
+      "仿射坐标"
+    ],
+    "selection_reason": "比较纯面积法和坐标方法的研究成本。",
+    "student_evidence": "none",
+    "source_kind": "external_contest",
+    "rating_status": "not_in_snapshot",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "AHSME1961P39",
+    "source_id": "external:AHSME1961P39",
+    "domain": "combinatorics",
+    "contest": "AHSME",
+    "source": "AHSME 1961 P39",
+    "statement_evidence": {
+      "url": "https://live.poshenloh.com/zh/past-contests/amc12/1961/problem/39",
+      "location": "公开试卷列表中的 P39；题意中文概述，非全文",
+      "status": "public_statement_checked",
+      "summary": "单位正方形内或边界任取5点，求保证存在距离不超过 a 的点对的最小 a。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available",
+      "source_tier": "licensed_public_republication"
+    },
+    "structures": [
+      "几何分区",
+      "抽屉原理",
+      "锐界"
+    ],
+    "selection_reason": "区分抽屉原理本身、分区设计和最优性。",
+    "student_evidence": "none",
+    "source_kind": "external_contest",
+    "rating_status": "not_in_snapshot",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "AMC82019P19",
+    "source_id": "external:AMC82019P19",
+    "domain": "combinatorics",
+    "contest": "AMC 8",
+    "source": "AMC 8 2019 P19",
+    "statement_evidence": {
+      "url": "https://live.poshenloh.com/past-contests/amc8/2019",
+      "location": "公开试卷列表中的 P19；题意中文概述，非全文",
+      "status": "public_statement_checked",
+      "summary": "6队两两赛两次，胜3平1负0；前三名同分，求各自最高分。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available",
+      "source_tier": "licensed_public_republication"
+    },
+    "structures": [
+      "比赛计分",
+      "整体上界",
+      "可达性"
+    ],
+    "selection_reason": "从个体分数转向整体预算，再验证锐界。",
+    "student_evidence": "none",
+    "source_kind": "external_contest",
+    "rating_status": "not_in_snapshot",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "AMC82019P25",
+    "source_id": "external:AMC82019P25",
+    "domain": "combinatorics",
+    "contest": "AMC 8",
+    "source": "AMC 8 2019 P25",
+    "statement_evidence": {
+      "url": "https://live.poshenloh.com/past-contests/amc8/2019",
+      "location": "公开试卷列表中的 P25；题意中文概述，非全文",
+      "status": "public_statement_checked",
+      "summary": "24个同类苹果分给3个有区别的人，每人至少2个，求分配方式数。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available",
+      "source_tier": "licensed_public_republication"
+    },
+    "structures": [
+      "下界平移",
+      "整数分配",
+      "隔板"
+    ],
+    "selection_reason": "比较初等枚举和隔板双射。",
+    "student_evidence": "none",
+    "source_kind": "external_contest",
+    "rating_status": "not_in_snapshot",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "AHSME1977P29",
+    "source_id": "external:AHSME1977P29",
+    "domain": "algebra",
+    "contest": "AHSME",
+    "source": "AHSME 1977 P29",
+    "statement_evidence": {
+      "url": "https://live.poshenloh.com/past-contests/amc12/1977/problem/29",
+      "location": "公开试卷列表中的 P29；题意中文概述，非全文",
+      "status": "public_statement_checked",
+      "summary": "求对任意实数 x,y,z 都满足 (x²+y²+z²)²≤n(x⁴+y⁴+z⁴) 的最小整数 n。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available",
+      "source_tier": "licensed_public_republication"
+    },
+    "structures": [
+      "平方和",
+      "柯西",
+      "最优常数"
+    ],
+    "selection_reason": "直接柯西及等号例子，不需要构造复杂权重。",
+    "student_evidence": "none",
+    "source_kind": "external_contest",
+    "rating_status": "not_in_snapshot",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "AHSME1961P40",
+    "source_id": "external:AHSME1961P40",
+    "domain": "algebra",
+    "contest": "AHSME",
+    "source": "AHSME 1961 P40",
+    "statement_evidence": {
+      "url": "https://live.poshenloh.com/past-contests/amc12/1961/solutions",
+      "location": "公开试卷列表中的 P40；题意中文概述，非全文",
+      "status": "public_statement_checked",
+      "summary": "实数 x,y 满足5x+12y=60，求 √(x²+y²) 的最小值。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available",
+      "source_tier": "licensed_public_republication"
+    },
+    "structures": [
+      "线性约束",
+      "范数",
+      "投影"
+    ],
+    "selection_reason": "同一问题比较柯西权重与几何投影。",
+    "student_evidence": "none",
+    "source_kind": "external_contest",
+    "rating_status": "not_in_snapshot",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "AIME2016IIP6",
+    "source_id": "external:AIME2016IIP6",
+    "domain": "algebra",
+    "contest": "AIME",
+    "source": "AIME 2016II P6",
+    "statement_evidence": {
+      "url": "https://live.poshenloh.com/past-contests/aime/2016II",
+      "location": "公开试卷列表中的 P6；题意中文概述，非全文",
+      "status": "public_statement_checked",
+      "summary": "P(x)=1−x/3+x²/6，Q(x)=∏_{j=0}^4 P(x^(2j+1))=Σaᵢxⁱ；若系数绝对值和=m/n（既约），求 m+n。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available",
+      "source_tier": "licensed_public_republication"
+    },
+    "structures": [
+      "系数符号",
+      "奇次代换",
+      "特殊值"
+    ],
+    "selection_reason": "将系数绝对值和转换成可计算代值。",
+    "student_evidence": "none",
+    "source_kind": "external_contest",
+    "rating_status": "not_in_snapshot",
+    "added_in": "v0.5"
+  },
+  {
+    "id": "AIME2016IP11",
+    "source_id": "external:AIME2016IP11",
+    "domain": "algebra",
+    "contest": "AIME",
+    "source": "AIME 2016I P11",
+    "statement_evidence": {
+      "url": "https://live.poshenloh.com/past-contests/aime/2016I",
+      "location": "公开试卷列表中的 P11；题意中文概述，非全文",
+      "status": "public_statement_checked",
+      "summary": "非零多项式 P 满足 (x−1)P(x+1)=(x+2)P(x) 对所有实数成立，且 P(2)²=P(3)；P(7/2)=m/n，求 m+n。",
+      "checked_on": "2026-12-23",
+      "local_text_status": "not_available",
+      "source_tier": "licensed_public_republication"
+    },
+    "structures": [
+      "多项式恒等式",
+      "根的传播",
+      "周期多项式"
+    ],
+    "selection_reason": "区别主动找根、因式提取与证明剩余因子为常数。",
+    "student_evidence": "none",
+    "source_kind": "external_contest",
+    "rating_status": "not_in_snapshot",
+    "added_in": "v0.5"
+  }
+]

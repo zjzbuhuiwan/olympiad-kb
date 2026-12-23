@@ -1,0 +1,124 @@
+{
+  "id": "ineq.v12.usamo2014",
+  "title": "USAMO 2014 P1",
+  "statement": "实系数首一四次p(t)=t⁴+at³+bt²+ct+d的四根xᵢ均实，b−d≥5。求∏(1+xᵢ²)最小值。",
+  "equality": "最小16；完整等号条件为b−d=5且c=a（仍须满足实根题设）；(t−1)⁴是见证。",
+  "boundary": "实系数保证共轭；实根保证乘积为正数。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "5.4"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      255
+    ],
+    "source_label": "USAMO 2014 P1"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v12.usamo2014.s1",
+      "method": "因子解释为复数模",
+      "sections": [
+        "5.4"
+      ],
+      "proof": "利用i²=−1，∏(1+xᵢ²)=p(i)p(−i)=(1−b+d)²+(c−a)²≥16。取p(t)=(t−1)⁴，b−d=5，乘积16。",
+      "mechanism": "复数特殊值",
+      "strategy_group": "复数特殊值",
+      "prerequisites": [
+        "复数",
+        "根与因式",
+        "复数幂次",
+        "二项式展开"
+      ],
+      "teaching_comparison": "按本解法的具体操作判断先修成本；不代表实际学生表现。",
+      "source_pdf_pages": [
+        255
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v12.usamo2014.op1",
+        "ineq.v12.usamo2014.op2",
+        "ineq.v12.usamo2014.op3"
+      ],
+      "method_links": [
+        {
+          "section": "5.4",
+          "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v12.usamo2014.op1",
+      "solution_id": "ineq.v12.usamo2014.s1",
+      "name": "因子解释为复数模",
+      "role": "breakthrough",
+      "mathematical_content": "∏(1+x²)=p(i)p(−i)",
+      "prerequisites": [
+        "复数",
+        "根与因式"
+      ],
+      "four_dimensions": {
+        "knowledge": "复数；根与因式",
+        "operation": "∏(1+x²)=p(i)p(−i)",
+        "discovery": "1+x²=(i−x)(−i−x)，可通过多项式代值避免展开",
+        "understanding": "与韦达关系不同，重点是特殊值"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.usamo2014.op2",
+      "solution_id": "ineq.v12.usamo2014.s1",
+      "name": "实虚部分离",
+      "role": "support",
+      "mathematical_content": "p(i)=1−b+d+(c−a)i",
+      "prerequisites": [
+        "复数幂次"
+      ],
+      "four_dimensions": {
+        "knowledge": "复数幂次",
+        "operation": "p(i)=1−b+d+(c−a)i",
+        "discovery": null,
+        "understanding": "模平方产生非负余项"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.usamo2014.op3",
+      "solution_id": "ineq.v12.usamo2014.s1",
+      "name": "验证可行取等点",
+      "role": "routine",
+      "mathematical_content": "(t−1)⁴满足所有条件",
+      "prerequisites": [
+        "二项式展开"
+      ],
+      "four_dimensions": {
+        "knowledge": "二项式展开",
+        "operation": "(t−1)⁴满足所有条件",
+        "discovery": null,
+        "understanding": "系数满足不一定自动实根"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "1+x²=(i−x)(−i−x)，可通过多项式代值避免展开",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 10542,
+      "source_id": "加试:2625",
+      "source": "美国数学奥林匹克2014第1题",
+      "raw_score": 2.4,
+      "calibrated_score": 2.4,
+      "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+      "question_sha256": "45325e1b5eb9a5445dd12b235781ded095b407d53b19f3795afea91de06454be",
+      "question_snapshot": "设实数 $a, b, c, d$ 满足 $b - d \\ge 5$，实数 $x_1, x_2, x_3, x_4$ 是多项式 $P(x) = x^4 + ax^3 + bx^2 + cx + d$ 的根，求 $(x_1^2 + 1)(x_2^2 + 1)(x_3^2 + 1)(x_4^2 + 1)$ 的最小值."
+    }
+  ],
+  "annotation_status": "v1.2 detailed"
+}

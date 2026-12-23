@@ -1,0 +1,137 @@
+# Olympiad-KB v2.0
+
+> 中学奥林匹克数学知识库 · 单一当前版本 · 由 Git 管理历史
+
+Olympiad-KB 是面向数学研究者与 AI Agent 的共同基础：它把**原始资料**、**数学知识**、**专题研究**、**教学研究**与**调用程序**分开维护，所有检索只读。
+
+当前主线版本：**2.0.0**（2026-12-24）。
+
+## 这个仓库回答什么问题
+
+- 这道竞赛题的题面、出处、原评分（数之谜七分制 / AoPS）是什么？
+- 某个数学知识（如 AM–GM、柯西不等式）有哪些已标注的教学操作、先修与证据？
+- 《数竞史学》代数不等式方法目录的 115 节分别讲了什么、对应哪些原始题目？
+- 不等式专题的 152 道研究案例里，有没有可复用的机制、适用边界、换元证书或增补证明？
+
+## 目录结构
+
+| 路径 | 职责 |
+|---|---|
+| `README.md` | 本文件：项目介绍与快速开始 |
+| `AGENTS.md` | 所有开发 Agent 必须遵循的规范 |
+| `CHANGELOG.md` | 重要版本变化 |
+| `manifest.json` | 当前版本、数据计数、文件指纹（`files`） |
+| `sources/` | 原始数据库、文献与出处清单（**只读、仅保留一份**） |
+| `knowledge/` | 通用数学知识节点（35 个） |
+| `pedagogy/` | 教学层：教学题目、解法、操作、证据（v0.6 继承） |
+| `research/` | 各数学板块的专题研究（当前：`algebra/inequalities/`） |
+| `skills/` | 轻量 Agent Skill 入口 |
+| `src/` | 统一查询与数据处理程序（`olympiad_kb` 包） |
+| `schemas/` | 各类数据的格式规范（JSON Schema） |
+| `tests/` | 自动化测试 |
+| `tools/` | 数据构建（合并库 / 评分索引 / manifest） |
+| `docs/` | 架构、迁移记录、研究范式与历史文档 |
+| `.github/` | CI 工作流 |
+
+## 快速开始
+
+只依赖 **Python 3.10+** 与标准库；无需安装任何第三方包。
+
+```bash
+git clone https://github.com/zjzbuhuiwan/olympiad-kb.git
+cd olympiad-kb
+
+python3 tools/build_database.py    # 从两份原始 DB 生成 build/problems.sqlite（22,798 行，gitignore）
+python3 kb.py validate             # 数据完整性 + 指纹检查
+python3 kb.py stats                # 数据规模
+python3 kb.py search "柯西"         # 跨板块统一检索
+```
+
+常用查询：
+
+```bash
+python3 kb.py problems search-problems --question "xyz=1" --limit 5
+python3 kb.py problems get-problem --source-id "加试:1025"
+python3 kb.py ratings 高联2024AP1 CMO2023P1
+python3 kb.py teaching search --method 均值不等式 --role breakthrough
+python3 kb.py teaching profile AM-GM
+python3 kb.py inequality section 1.1
+python3 kb.py inequality crosswalk "IMO 2012 P2"
+python3 kb.py research discover "柯西" --limit 5
+python3 kb.py research case ineq.v15.korea2014p7
+python3 kb.py research stats
+```
+
+每个命令组都支持 `--help`，例如 `python3 kb.py research --help`。
+
+`build/problems.sqlite` 是派生数据（**不入库**）：任何时候都可以用 `tools/build_database.py` 从 `sources/databases/` 重建；`build/ratings.jsonl` 同理。评测（`validate`）不依赖构建产物。
+
+## v2.0 数据规模
+
+| 内容 | 数量 | 位置 |
+|---|---:|---|
+| 合并查询数据库（派生） | 22,798 条 = AoPS 19,477 + 数之谜 3,321 | `build/problems.sqlite` |
+| 数之谜评分索引（派生） | 3,321 条 | `build/ratings.jsonl` |
+| 通用数学知识节点 | 35 | `knowledge/nodes.json` |
+| 教学题目 / 解法 / 操作 | 39 / 48 / 82 | `pedagogy/*.json` |
+| 代数不等式方法目录 | 12 章 115 节 | `research/algebra/inequalities/catalog/sections.json` |
+| 不等式研究案例 | 152（其中 v1.5 新增 22） | `research/algebra/inequalities/cases/<id>.json` |
+| 研究推导 / 操作 / 详细标注 | 170 / 465 / 387 | 同上（每题的 `solutions`、`operations`） |
+| 跨题研究专题 | 52 | `.../profiles.json` |
+| 增补记录 / 证明依赖试点 | 3 / 3 | `.../supplements.json`、`.../reviews/proof-research-pilot.json` |
+| 已覆盖方法小节 | 72 / 115 | `.../catalog/sections.json` 的 `research_case_ids` |
+| 文献 | 7 份 PDF | `sources/literature/` |
+| 原始数据库 | 2 份（只读） | `sources/databases/` |
+
+完整计数以 `manifest.json` 的 `counts` 为准。
+
+## 设计原则
+
+1. **单一当前知识库。** `main` 上永远只有一套有效文件；不再创建 `olympiad-kb-v1.6/` 之类的版本目录，也不再上传整包 ZIP。
+2. **原始资料只保留一份。** AoPS 与数之谜数据库、7 份来源文献各存一份，指纹记录在 `sources/manifest.json`。原始资料只读。
+3. **派生数据自动重建。** 合并 SQLite 与评分索引不再入库；用 `tools/` 生成。
+4. **一题一文件。** 152 道研究题各占 `cases/<稳定 ID>.json`，多人/多 Agent 可以并行修改而不冲突；统一索引由程序自动构建（`cases/index.json` 只记录顺序与 ID）。
+5. **目录合并维护。** 115 节方法目录把 v0.6 的来源字段与 v1.5 的研究字段合并成一份 `sections.json`，不再各自维护两套。
+6. **证据分层。** 数学证明、教学假设、学生实证与审核状态分开存放，不互相替代。
+7. **版本由 Git 管理。** 重要节点用 tag / GitHub Release 标记；历史需要时用 `git checkout <tag>` 查看。v2.0.0 的发布说明见 [CHANGELOG.md](CHANGELOG.md) 与 [docs/migration-v2.md](docs/migration-v2.md)。
+8. **Skill 按需读取。** `skills/olympiad-kb/SKILL.md` 只是轻量入口，不内嵌数据。
+
+## 数据流
+
+```
+sources/  (原始 DB + PDF，只读)
+   │  tools/build_database.py
+   ▼
+build/problems.sqlite  (派生，gitignore)
+   │
+   ├── kb.py problems / ratings / teaching / inequality  → 题库与教学层查询
+   └── kb.py research / inequality                       → 不等式研究档案查询
+          ▲
+          │
+research/algebra/inequalities/  (一题一文件的研究数据)
+knowledge/ + pedagogy/          (通用知识与教学层)
+   ▲
+   │ python3 tools/update_manifest.py      (重新生成计数与指纹)
+manifest.json  →  kb.py validate  (CI 中执行)
+```
+
+## 证据与使用边界
+
+- 数之谜的 `raw_score` 是七分制选手平均分的**存档原值**；`calibrated_score` / `difficulty` 是另存字段，不自动换算。AoPS 没有评分，不得跨库借分。
+- 教学层的 `application_level`、`role`、`annotation_origin` 等是 **AI 教学假设**（`student_evidence: none`），不是学生等级、实测难度或赛事要求。
+- 不等式研究中的 `math_review` / `teaching_review` / `status` 等字段保留原审核状态；`source_label_only` 的出处候选不等于逐字核对过的题目，AI 推导不等于官方解答。
+- 字面检索（关键词、二元组相似度）只用于召回候选，不是语义证明、排他性结论或数学分类。
+- 原始资料的版权与授权状况沿用来源方约定；引用与再分发前请自行核对。
+
+## 版本历史
+
+- **v2.0.0** (2026-12-24) — 仓库重构：单仓库分模块、数据去重、一题一文件、统一 CLI/Skill、Git 版本管理。四阶段记录见 [docs/migration-v2.md](docs/migration-v2.md)。
+- v1.5 / v0.6 / v1.2 / v1.0 — 重构前以独立压缩包交付的版本，保留在 Git 历史与 `archive/pre-v2.0` 标签中（见 docs/security-note.md 关于旧包的说明）。
+
+## 相关文档
+
+- [AGENTS.md](AGENTS.md) — 协作/开发规范
+- [docs/architecture.md](docs/architecture.md) — 架构与数据结构
+- [docs/migration-v2.md](docs/migration-v2.md) — 四阶段重构记录与验收
+- [docs/research-principles.md](docs/research-principles.md)、[docs/research-paradigm.md](docs/research-paradigm.md) — 研究原则与范式
+- [docs/security-note.md](docs/security-note.md) — 关于旧 v0.6 归档的说明

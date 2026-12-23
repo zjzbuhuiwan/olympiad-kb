@@ -1,0 +1,176 @@
+{
+  "id": "ineq.v14.ctst2017p2",
+  "title": "CTST 2017 P2",
+  "statement": "实数x>1，正整数n。证明Σ_{k=1}^n {kx}/⌊kx⌋ < Σ_{k=1}^n 1/(2k−1)。",
+  "equality": "严格，无等号。",
+  "boundary": "取整函数的左右连续性决定移动方向。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "6.2",
+    "6.5",
+    "5.2"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      296,
+      297,
+      314,
+      315,
+      316
+    ],
+    "source_label": "CTST 2017 P2"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v14.ctst2017p2.s1",
+      "method": "作差并选择Abel权",
+      "sections": [
+        "6.2",
+        "6.5",
+        "5.2"
+      ],
+      "proof": "差值=ΣAₖBₖ，其中Aₖ=2⌊kx⌋−(2k−1)x，Bₖ=k/[(2k−1)⌊kx⌋]>0严格递减（比较相邻分式）。只需前缀ΣAⱼ≥0且A₁>0。等价于2Σ_{j≤m}⌊jx⌋≥m²x。x≥2由⌊jx⌋≥jx−1得。1<x<2时加强为2Σ⌈jx−1⌉≥m²x，并按m强归纳（m=0为空和，m=1显然）。若无jx为整数，向右移至首个断点y≤2，ceil(jx−1)至断点保持不变；若y=2，直接算得2Σ(2j−1)=2m²。否则令r为最小使ry整数的正下标。对1≤j<r，⌈jy−1⌉+⌈(r−j)y−1⌉=ry−1；第r项=ry−1，尾段由整数ry平移化为长度m−r的同型命题。于是2Σ⌈jy−1⌉≥(r+1)(ry−1)+2ry(m−r)+(m−r)²y=m²y+ry−(r+1)≥m²y（ry≥r+1）。由ceil(jx−1)≤floor(jx)得前缀界。Abel求和，n≥2第一项A₁(B₁−B₂)>0，n=1直接。",
+      "mechanism": "断点调整与前缀证书",
+      "strategy_group": "断点调整与前缀证书",
+      "prerequisites": [
+        "取整",
+        "Abel变换",
+        "ceil与floor",
+        "分段常数",
+        "取整配对",
+        "强归纳",
+        "前缀和",
+        "单调性"
+      ],
+      "teaching_comparison": "数学研究记录；按实际任务选择证明与解释方式，不预设评分或学生能力。",
+      "source_pdf_pages": [
+        296,
+        297,
+        314,
+        315,
+        316
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v14.ctst2017p2.op1",
+        "ineq.v14.ctst2017p2.op2",
+        "ineq.v14.ctst2017p2.op3",
+        "ineq.v14.ctst2017p2.op4"
+      ],
+      "method_links": [
+        {
+          "section": "6.2",
+          "relationship": "research association"
+        },
+        {
+          "section": "6.5",
+          "relationship": "research association"
+        },
+        {
+          "section": "5.2",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "x>1，m非负整数",
+        "invariant": "移动区间内ceil和不变",
+        "progress": "证明更强断点界；Abel正权",
+        "closure": "尾段仍同一y、长度缩小",
+        "termination": "强归纳；断点有限"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v14.ctst2017p2.op1",
+      "solution_id": "ineq.v14.ctst2017p2.s1",
+      "name": "作差并选择Abel权",
+      "role": "breakthrough",
+      "mathematical_content": "AₖBₖ，Bₖ严格递减",
+      "prerequisites": [
+        "取整",
+        "Abel变换"
+      ],
+      "four_dimensions": {
+        "knowledge": "取整；Abel变换",
+        "operation": "AₖBₖ，Bₖ严格递减",
+        "discovery": "分式差逐项可能负，寻找正递减权与可控制前缀",
+        "understanding": "不能直接逐项比较"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.ctst2017p2.op2",
+      "solution_id": "ineq.v14.ctst2017p2.s1",
+      "name": "加强取整命题并移动到断点",
+      "role": "breakthrough",
+      "mathematical_content": "移动右端使右侧增大而左侧不变",
+      "prerequisites": [
+        "ceil与floor",
+        "分段常数"
+      ],
+      "four_dimensions": {
+        "knowledge": "ceil与floor；分段常数",
+        "operation": "移动右端使右侧增大而左侧不变",
+        "discovery": "floor在整数断点跳跃，改用左连续的ceil(jx−1)",
+        "understanding": "断点2单列"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.ctst2017p2.op3",
+      "solution_id": "ineq.v14.ctst2017p2.s1",
+      "name": "用最小分母切断",
+      "role": "breakthrough",
+      "mathematical_content": "前r项成对，尾m−r归纳",
+      "prerequisites": [
+        "取整配对",
+        "强归纳"
+      ],
+      "four_dimensions": {
+        "knowledge": "取整配对；强归纳",
+        "operation": "前r项成对，尾m−r归纳",
+        "discovery": "ry整数让互补项取整和固定，尾段可平移",
+        "understanding": "r最小确保中间jy非整数"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.ctst2017p2.op4",
+      "solution_id": "ineq.v14.ctst2017p2.s1",
+      "name": "Abel严格性",
+      "role": "support",
+      "mathematical_content": "ΣA≥0，A₁>0",
+      "prerequisites": [
+        "前缀和",
+        "单调性"
+      ],
+      "four_dimensions": {
+        "knowledge": "前缀和；单调性",
+        "operation": "ΣA≥0，A₁>0",
+        "discovery": null,
+        "understanding": "n=1单证"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "分式差逐项可能负，寻找正递减权与可控制前缀",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 11215,
+      "source_id": "加试:3235",
+      "source": "中国TST2017第2题",
+      "raw_score": 5.6,
+      "calibrated_score": 5.6,
+      "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+      "question_sha256": "ac3d6ba8e7c32e998336d52ff6a926cd436dcfa1606a33f62a64ca5a53574242",
+      "question_snapshot": "设实数 $x > 1$，$n$ 是正整数. 求证：\n$$\\sum_{k=1}^n \\frac{\\{kx\\}}{[kx]} < \\sum_{k=1}^n \\frac{1}{2k-1}.$$"
+    }
+  ],
+  "annotation_status": "v1.4 detailed"
+}

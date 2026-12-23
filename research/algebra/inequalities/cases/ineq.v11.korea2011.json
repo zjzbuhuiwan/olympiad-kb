@@ -1,0 +1,95 @@
+{
+  "id": "ineq.v11.korea2011",
+  "title": "Korea Final Round 2011 P4",
+  "statement": "a,b,c≥0，a+b+c=1。求 Σ1/(a²−4a+9) 的最大值。",
+  "equality": "7/18；(1,0,0)的排列且仅此。",
+  "boundary": "非负变量允许边界；不能预设全等取等。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "4.2"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      169,
+      170
+    ],
+    "source_label": "Korea Final Round 2011 P4"
+  },
+  "solutions": [
+    {
+      "method": "端点截线",
+      "sections": [
+        "4.2"
+      ],
+      "proof": "f(t)=1/(t²−4t+9)，连接(0,1/9),(1,1/6)得线性式(t+2)/18。差=(t+2)/18−f(t)=t(t−1)²/[18(t²−4t+9)]≥0 (t≥0)。求和≤7/18，且每项t∈{0,1}才能取等。",
+      "mechanism": "双端点局部证书",
+      "prerequisites": [
+        "一次函数",
+        "因式分解"
+      ],
+      "teaching_comparison": "和切线法对比：端点拟合优于均值点猜测。",
+      "source_pdf_pages": [
+        169,
+        170
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.korea2011.s1",
+      "operation_ids": [
+        "ineq.v11.korea2011.op1",
+        "ineq.v11.korea2011.op2"
+      ],
+      "strategy_group": "双端点局部证书",
+      "method_links": [
+        {
+          "section": "4.2",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "name": "边界猜测与截线",
+      "role": "breakthrough",
+      "mathematical_content": "f(0)=1/9,f(1)=1/6，拟合直线(t+2)/18",
+      "prerequisites": [
+        "一次函数",
+        "候选等号"
+      ],
+      "four_dimensions": {
+        "knowledge": "一次函数；候选等号",
+        "operation": "f(0)=1/9,f(1)=1/6，拟合直线(t+2)/18",
+        "discovery": "和为1且取值在[0,1]；边界分配是需要检验的候选。",
+        "understanding": "选直线不能只凭函数看起来凸；差式直接验。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.korea2011.op1",
+      "solution_id": "ineq.v11.korea2011.s1"
+    },
+    {
+      "name": "全域余项与见证",
+      "role": "support",
+      "mathematical_content": "t(t−1)²≥0；(1,0,0)可行",
+      "prerequisites": [
+        "因式分解",
+        "非负性"
+      ],
+      "four_dimensions": {
+        "knowledge": "因式分解；非负性",
+        "operation": "t(t−1)²≥0；(1,0,0)可行",
+        "discovery": null,
+        "understanding": "有端点0单根、1重根的证书。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.korea2011.op2",
+      "solution_id": "ineq.v11.korea2011.s1"
+    }
+  ],
+  "discovery": "和为1且取值在[0,1]；边界分配是需要检验的候选。",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.1 detailed"
+}

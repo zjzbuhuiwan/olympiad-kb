@@ -1,0 +1,121 @@
+{
+  "id": "ineq.v13.cps2001",
+  "title": "Czech-Polish-Slovak Match 2001 P1",
+  "statement": "正数a₁,…,aₙ，n≥2，循环。证明∏(1+aᵢ³)≥∏(1+aᵢ²aᵢ₊₁)。",
+  "equality": "当且仅当所有aᵢ相等。",
+  "boundary": "这是一种凸序证明，不要求反复调整。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "7.6"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      345
+    ],
+    "source_label": "Czech-Polish-Slovak Match 2001 P1"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v13.cps2001.s1",
+      "method": "对数转乘积为和",
+      "sections": [
+        "7.6"
+      ],
+      "proof": "令uᵢ=3log aᵢ，vᵢ=(2uᵢ+uᵢ₊₁)/3。φ(t)=log(1+eᵗ)严格凸。逐项Jensen得φ(vᵢ)≤(2φ(uᵢ)+φ(uᵢ₊₁))/3；求和、取指数。亦可直接用(1+a³)^(2/3)(1+b³)^(1/3)≥1+a²b（Hölder或三项AM-GM后展开）。",
+      "mechanism": "循环双随机均化",
+      "strategy_group": "循环双随机均化",
+      "prerequisites": [
+        "对数",
+        "指数",
+        "凸性",
+        "Jensen",
+        "Jensen等号"
+      ],
+      "teaching_comparison": "关注局部构造的动机、合法性及全局证明义务；非学生实测。",
+      "source_pdf_pages": [
+        345
+      ],
+      "origin": "source-informed independent re-derivation",
+      "operation_ids": [
+        "ineq.v13.cps2001.op1",
+        "ineq.v13.cps2001.op2",
+        "ineq.v13.cps2001.op3"
+      ],
+      "method_links": [
+        {
+          "section": "7.6",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "正数组",
+        "invariant": "对数总和",
+        "progress": "凸函数和不增",
+        "closure": "加权平均合法",
+        "termination": "一次均化"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v13.cps2001.op1",
+      "solution_id": "ineq.v13.cps2001.s1",
+      "name": "对数转乘积为和",
+      "role": "breakthrough",
+      "mathematical_content": "vᵢ=(2uᵢ+uᵢ₊₁)/3",
+      "prerequisites": [
+        "对数",
+        "指数"
+      ],
+      "four_dimensions": {
+        "knowledge": "对数；指数",
+        "operation": "vᵢ=(2uᵢ+uᵢ₊₁)/3",
+        "discovery": "混合幂是对数空间的加权平均",
+        "understanding": "变量正"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.cps2001.op2",
+      "solution_id": "ineq.v13.cps2001.s1",
+      "name": "识别双随机权重",
+      "role": "breakthrough",
+      "mathematical_content": "Σφ(v)≤Σφ(u)",
+      "prerequisites": [
+        "凸性",
+        "Jensen"
+      ],
+      "four_dimensions": {
+        "knowledge": "凸性；Jensen",
+        "operation": "Σφ(v)≤Σφ(u)",
+        "discovery": "每个u在全部平均中权重和为1",
+        "understanding": "不必调用完整Karamata定理"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.cps2001.op3",
+      "solution_id": "ineq.v13.cps2001.s1",
+      "name": "严格凸等号",
+      "role": "routine",
+      "mathematical_content": "相邻u相等⇒全等",
+      "prerequisites": [
+        "Jensen等号"
+      ],
+      "four_dimensions": {
+        "knowledge": "Jensen等号",
+        "operation": "相邻u相等⇒全等",
+        "discovery": null,
+        "understanding": "循环连接所有点"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "混合幂是对数空间的加权平均",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.3 detailed"
+}

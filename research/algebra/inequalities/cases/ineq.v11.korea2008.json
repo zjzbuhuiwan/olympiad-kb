@@ -1,0 +1,105 @@
+{
+  "id": "ineq.v11.korea2008",
+  "title": "Korea National 2008 P2",
+  "statement": "x_i>i (1≤i≤n)，求 (Σx_i)²/Σ√(x_i²−i²) 的最小值。",
+  "equality": "n(n+1)，当且仅当 x_i=√2 i。",
+  "boundary": "分母严格正。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "3.10"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      145
+    ],
+    "source_label": "Korea National 2008 P2"
+  },
+  "solutions": [
+    {
+      "method": "向量三角不等式",
+      "sections": [
+        "3.10"
+      ],
+      "proof": "记u_i=√(x_i²−i²)>0，v_i=(u_i,i)。因||v_i||=x_i，三角不等式给(Σx_i)²≥(Σu_i)²+(Σi)²≥2(Σu_i)(Σi)。除以Σu_i得 n(n+1)。取等需所有v_i同向且Σu_i=Σi，即u_i=i。",
+      "mechanism": "向量三角闭合",
+      "prerequisites": [
+        "欧氏范数",
+        "AM–GM"
+      ],
+      "teaching_comparison": "直角三角形或向量解释均可；不必引入一般Lp空间。",
+      "source_pdf_pages": [
+        145
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.korea2008.s1",
+      "operation_ids": [
+        "ineq.v11.korea2008.op1",
+        "ineq.v11.korea2008.op2"
+      ],
+      "strategy_group": "向量三角闭合",
+      "method_links": [
+        {
+          "section": "3.10",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "name": "构造直角分量",
+      "role": "breakthrough",
+      "mathematical_content": "x_i²=u_i²+i²",
+      "prerequisites": [
+        "根式",
+        "欧氏范数"
+      ],
+      "four_dimensions": {
+        "knowledge": "根式；欧氏范数",
+        "operation": "x_i²=u_i²+i²",
+        "discovery": "分母中的根式提示把每个x_i当作向量长度。",
+        "understanding": "不能对根式直接逐项分离而保持最优界。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.korea2008.op1",
+      "solution_id": "ineq.v11.korea2008.s1"
+    },
+    {
+      "name": "三角与均值",
+      "role": "support",
+      "mathematical_content": "向量和的两个坐标分别为Σu_i、Σi，平方后AM–GM",
+      "prerequisites": [
+        "向量三角不等式",
+        "AM–GM"
+      ],
+      "four_dimensions": {
+        "knowledge": "向量三角不等式；AM–GM",
+        "operation": "向量和的两个坐标分别为Σu_i、Σi，平方后AM–GM",
+        "discovery": null,
+        "understanding": "第一步将根式和变成整体可控对象。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.korea2008.op2",
+      "solution_id": "ineq.v11.korea2008.s1"
+    }
+  ],
+  "discovery": "分母中的根式提示把每个x_i当作向量长度。",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 27284,
+      "source_id": "aops:20260823205341874038_14782",
+      "source": "Korea National Olympiad | 2008 Korean National Olympiad | National and Regional Contests",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "xi>i及最值表达式一致",
+      "question_sha256": "f1fef9c5a726c7a7cb6990660819c523651fdf8dab26fceab07f5dd2a70b6486",
+      "question_snapshot": "我们有 $x_i >i$ 对所有 $1 \\le i \\le n$ 成立。\n求 $\\frac{(\\sum_{i=1}^n x_i)^2}{\\sum_{i=1}^n \\sqrt{x^2_i - i^2}}$ 的最小值。"
+    }
+  ],
+  "annotation_status": "v1.1 detailed"
+}

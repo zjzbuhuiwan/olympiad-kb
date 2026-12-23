@@ -1,0 +1,149 @@
+{
+  "id": "ineq.v12.gaolian2001",
+  "title": "高联2001 P2",
+  "statement": "n≥2，xᵢ≥0，Σxᵢ²+2Σ_{k<j}√(k/j)xₖxⱼ=1。求Σxᵢ最大与最小值。",
+  "equality": "最小1当且仅当恰一xᵢ=1其余0；最大D，等号由上述唯一尾和向量给出。",
+  "boundary": "不仅要得到柯西界，还需保证反解x非负；n=1时两界重合。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "5.10"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      280,
+      281
+    ],
+    "source_label": "高联2001 P2"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v12.gaolian2001.s1",
+      "method": "识别加权min核",
+      "sections": [
+        "5.10"
+      ],
+      "proof": "因√(k/j)≤1，有(Σxᵢ)²≥1，最小1。为求最大，置yₖ=xₖ/√k，Tₖ=Σ_{j≥k}yⱼ。条件化为ΣTₖ²=1（min核）。Abel变换Σxₖ=Σ√k(Tₖ−Tₖ₊₁)=ΣdₖTₖ，其中dₖ=√k−√(k−1)>0。柯西得最大≤D=√Σdₖ²。取Tₖ=dₖ/D，Tₙ₊₁=0；dₖ递减，故xₖ=√k(Tₖ−Tₖ₊₁)≥0且达到D。",
+      "mechanism": "离散核白化与Abel",
+      "strategy_group": "离散核白化与Abel",
+      "prerequisites": [
+        "平方根换元",
+        "双重计数",
+        "差分",
+        "Abel变换",
+        "柯西",
+        "单调性",
+        "非负交叉项"
+      ],
+      "teaching_comparison": "按本解法的具体操作判断先修成本；不代表实际学生表现。",
+      "source_pdf_pages": [
+        280,
+        281
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v12.gaolian2001.op1",
+        "ineq.v12.gaolian2001.op2",
+        "ineq.v12.gaolian2001.op3",
+        "ineq.v12.gaolian2001.op4"
+      ],
+      "method_links": [
+        {
+          "section": "5.10",
+          "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v12.gaolian2001.op1",
+      "solution_id": "ineq.v12.gaolian2001.s1",
+      "name": "识别加权min核",
+      "role": "breakthrough",
+      "mathematical_content": "令y=x/√k，二次型=ΣT²",
+      "prerequisites": [
+        "平方根换元",
+        "双重计数"
+      ],
+      "four_dimensions": {
+        "knowledge": "平方根换元；双重计数",
+        "operation": "令y=x/√k，二次型=ΣT²",
+        "discovery": "√(k/j)=min(k,j)/√(kj)",
+        "understanding": "换元将复杂系数变为标准核"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.gaolian2001.op2",
+      "solution_id": "ineq.v12.gaolian2001.s1",
+      "name": "Abel变换目标线性式",
+      "role": "breakthrough",
+      "mathematical_content": "Σx=ΣdₖTₖ",
+      "prerequisites": [
+        "差分",
+        "Abel变换"
+      ],
+      "four_dimensions": {
+        "knowledge": "差分；Abel变换",
+        "operation": "Σx=ΣdₖTₖ",
+        "discovery": "尾和平方已归一，目标也应使用尾和",
+        "understanding": "d为递减正数"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.gaolian2001.op3",
+      "solution_id": "ineq.v12.gaolian2001.s1",
+      "name": "柯西取等可行性",
+      "role": "support",
+      "mathematical_content": "T=d/D⇒x≥0",
+      "prerequisites": [
+        "柯西",
+        "单调性"
+      ],
+      "four_dimensions": {
+        "knowledge": "柯西；单调性",
+        "operation": "T=d/D⇒x≥0",
+        "discovery": null,
+        "understanding": "不能遗漏非负限制"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.gaolian2001.op4",
+      "solution_id": "ineq.v12.gaolian2001.s1",
+      "name": "最小值与支持集",
+      "role": "routine",
+      "mathematical_content": "Σx≥1，恰一非零取等",
+      "prerequisites": [
+        "非负交叉项"
+      ],
+      "four_dimensions": {
+        "knowledge": "非负交叉项",
+        "operation": "Σx≥1，恰一非零取等",
+        "discovery": null,
+        "understanding": "最小与最大机制不同"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "√(k/j)=min(k,j)/√(kj)",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 12159,
+      "source_id": "加试:690",
+      "source": "高联二试2001第2题",
+      "raw_score": 4.0,
+      "calibrated_score": 4.0,
+      "statement_match": "AI checked mathematical statement against PDF; not official-source verification",
+      "question_sha256": "f65933083e1aa2c467f81df808b649622a317f59650755e8a09162b0428d945a",
+      "question_snapshot": "给定整数 $n \\ge 2$。设非负实数 $x_1, x_2, \\cdots, x_n$ 满足\n\\[\n\\sum_{i=1}^{n} x_i^2 + 2 \\sum_{1 \\le k < j \\le n} \\sqrt{\\frac{k}{j}} x_k x_j = 1.\n\\]\n求 $\\sum_{i=1}^{n} x_i$ 的最大值与最小值。"
+    }
+  ],
+  "annotation_status": "v1.2 detailed"
+}

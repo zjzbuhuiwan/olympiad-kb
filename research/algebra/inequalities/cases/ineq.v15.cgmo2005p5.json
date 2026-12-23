@@ -1,0 +1,112 @@
+{
+  "id": "ineq.v15.cgmo2005p5",
+  "title": "CGMO 2005 P5",
+  "statement": "正数x,y满足x³+y³=x−y。证明x²+4y²<1。",
+  "equality": "严格，无等号；系数4不是最佳，进一步推广另记。",
+  "boundary": "不把已证明的系数4称作锐常数。",
+  "application_level": "basic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "8.5"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      385
+    ],
+    "source_label": "CGMO 2005 P5"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v15.cgmo2005p5.s1",
+      "method": "借条件齐次化",
+      "sections": [
+        "8.5"
+      ],
+      "proof": "由约束x>y>0。乘正数x−y，右端减左端=(x³+y³)−(x²+4y²)(x−y)=y[(x−2y)²+y²]>0。",
+      "mechanism": "条件补齐次数与平方余项",
+      "strategy_group": "条件补齐次数与平方余项",
+      "prerequisites": [
+        "正因子",
+        "等式替换",
+        "配方"
+      ],
+      "teaching_comparison": "先核验数学事实，再依专业任务选择说明方式；不预设评分或学习表现。",
+      "source_pdf_pages": [
+        385
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v15.cgmo2005p5.op1",
+        "ineq.v15.cgmo2005p5.op2"
+      ],
+      "method_links": [
+        {
+          "section": "8.5",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "x,y>0，x³+y³=x−y",
+        "invariant": "乘正因子等价",
+        "progress": "非负平方且严格",
+        "closure": "无除零",
+        "termination": "一次恒等变形"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v15.cgmo2005p5.op1",
+      "solution_id": "ineq.v15.cgmo2005p5.s1",
+      "name": "借条件齐次化",
+      "role": "breakthrough",
+      "mathematical_content": "乘(x−y)>0",
+      "prerequisites": [
+        "正因子",
+        "等式替换"
+      ],
+      "four_dimensions": {
+        "knowledge": "正因子；等式替换",
+        "operation": "乘(x−y)>0",
+        "discovery": "目标二次与常数不同次，乘x−y可用已知三次关系",
+        "understanding": "先检查符号"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v15.cgmo2005p5.op2",
+      "solution_id": "ineq.v15.cgmo2005p5.s1",
+      "name": "配方严格性",
+      "role": "routine",
+      "mathematical_content": "y[(x−2y)²+y²]>0",
+      "prerequisites": [
+        "配方"
+      ],
+      "four_dimensions": {
+        "knowledge": "配方",
+        "operation": "y[(x−2y)²+y²]>0",
+        "discovery": null,
+        "understanding": "y>0保证严格"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "目标二次与常数不同次，乘x−y可用已知三次关系",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 10503,
+      "source_id": "加试:259",
+      "source": "女子2005第5题",
+      "raw_score": 1.9,
+      "calibrated_score": 1.9,
+      "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+      "question_sha256": "71ae9ec27487f23552186638397d032ebcfa441838945e600b0ea6559a922ca8",
+      "question_snapshot": "设正实数 $x, y$ 满足 $x^3 + y^3 = x - y$，求证：$x^2 + 4y^2 < 1$。"
+    }
+  ],
+  "annotation_status": "v1.5 detailed"
+}

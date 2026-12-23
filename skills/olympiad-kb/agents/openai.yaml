@@ -1,0 +1,13 @@
+interface:
+  display_name: 中学数学竞赛知识库 · Olympiad-KB v2.0
+  short_description: 检索数竞史学方法目录、数之谜评分、AoPS 真题、教学操作与不等式研究档案
+  default_prompt: 请用 $olympiad-kb 结合数竞史学方法目录、数之谜与 AoPS 真题，比较候选解法的先修知识、关键突破和认知障碍，并标明来源核验状态。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

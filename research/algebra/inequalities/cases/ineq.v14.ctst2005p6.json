@@ -1,0 +1,143 @@
+{
+  "id": "ineq.v14.ctst2005p6",
+  "title": "CTST 2005 P6",
+  "statement": "正数a,b,c,d满足abcd=1。证明Σ1/(1+a)²≥1（四变量和式）。",
+  "equality": "当且仅当全1。",
+  "boundary": "盲目平均化对小积t无效；原PDF正确顶点值为(1−2t)/(1−t)²，与本档案写法完全等价。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "7.3",
+    "7.8"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      371,
+      372
+    ],
+    "source_label": "CTST 2005 P6"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v14.ctst2005p6.s1",
+      "method": "把固定积对化为单参数",
+      "sections": [
+        "7.3",
+        "7.8"
+      ],
+      "proof": "固定一对积t=ab，令w=1/[(1+a)(1+b)]，0<w≤1/(1+√t)²。两项平方倒数和=1−2tw+(t−1)²w²。若t≥1/4，最小在w上端，值2/(1+√t)²（t=1为线性；t≠1的顶点t/(t−1)²≥上端等价√t≥1/2）。若t<1/4，顶点可达，最小1−t²/(1−t)²。排序a≤b≤c≤d，t=ab≤1，cd=1/t≥1。t≥1/4时两对和≥2(1+t)/(1+√t)²≥1，等号t=1且a=b=c=d=1。t<1/4时两对和≥1−t²/(1−t)²+2t/(1+√t)²>1，因为通分后的增量为t(2−4√t+t)/(1−t)²>0。",
+      "mechanism": "固定积二次函数的可行顶点",
+      "strategy_group": "固定积二次函数的可行顶点",
+      "prerequisites": [
+        "二元对称量",
+        "二次函数",
+        "配方",
+        "二次极值",
+        "排序",
+        "分情况"
+      ],
+      "teaching_comparison": "数学研究记录；按实际任务选择证明与解释方式，不预设评分或学生能力。",
+      "source_pdf_pages": [
+        371,
+        372
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v14.ctst2005p6.op1",
+        "ineq.v14.ctst2005p6.op2",
+        "ineq.v14.ctst2005p6.op3"
+      ],
+      "method_links": [
+        {
+          "section": "7.3",
+          "relationship": "research association"
+        },
+        {
+          "section": "7.8",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "正数组abcd=1",
+        "invariant": "两对乘积固定且互逆",
+        "progress": "每对使用合法二次最小值",
+        "closure": "w范围由可行正根决定",
+        "termination": "有限两分支"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v14.ctst2005p6.op1",
+      "solution_id": "ineq.v14.ctst2005p6.s1",
+      "name": "把固定积对化为单参数",
+      "role": "breakthrough",
+      "mathematical_content": "w=1/[(1+a)(1+b)]",
+      "prerequisites": [
+        "二元对称量",
+        "二次函数"
+      ],
+      "four_dimensions": {
+        "knowledge": "二元对称量；二次函数",
+        "operation": "w=1/[(1+a)(1+b)]",
+        "discovery": "分式和通分后仅依赖a+b与ab，令分母倒数为参数",
+        "understanding": "w合法范围由AM-GM给出"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.ctst2005p6.op2",
+      "solution_id": "ineq.v14.ctst2005p6.s1",
+      "name": "检查顶点是否在允许区间",
+      "role": "breakthrough",
+      "mathematical_content": "t<1/4时最小1−t²/(1−t)²，否则端点",
+      "prerequisites": [
+        "配方",
+        "二次极值"
+      ],
+      "four_dimensions": {
+        "knowledge": "配方；二次极值",
+        "operation": "t<1/4时最小1−t²/(1−t)²，否则端点",
+        "discovery": "不能一律把a,b平均化，顶点可能在内部",
+        "understanding": "原PDF分数线覆盖整个1−2t；(1−2t)/(1−t)²=1−t²/(1−t)²。纯文本抽取若丢失分数线范围会造成误读。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.ctst2005p6.op3",
+      "solution_id": "ineq.v14.ctst2005p6.s1",
+      "name": "利用互逆积组合",
+      "role": "support",
+      "mathematical_content": "ab=t≤1,cd=1/t；分别估计",
+      "prerequisites": [
+        "排序",
+        "分情况"
+      ],
+      "four_dimensions": {
+        "knowledge": "排序；分情况",
+        "operation": "ab=t≤1,cd=1/t；分别估计",
+        "discovery": null,
+        "understanding": "小t情形严格"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "分式和通分后仅依赖a+b与ab，令分母倒数为参数",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 10965,
+      "source_id": "加试:3008",
+      "source": "中国TST2005第6题",
+      "raw_score": 3.5,
+      "calibrated_score": 3.5,
+      "statement_match": "AI checked core mathematical statement against PDF; not official-source verification",
+      "question_sha256": "0b5275b589a08009bb3c5f6de1bf43af8d131b4666287dc47dd0d28cb1a0fdbd",
+      "question_snapshot": "设正实数 $a, b, c, d$ 满足 $abcd = 1$. 求证：\n$$ \\frac{1}{(1+a)^2} + \\frac{1}{(1+b)^2} + \\frac{1}{(1+c)^2} + \\frac{1}{(1+d)^2} \\ge 1. $$"
+    }
+  ],
+  "annotation_status": "v1.4 detailed"
+}

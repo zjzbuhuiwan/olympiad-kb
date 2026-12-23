@@ -1,0 +1,100 @@
+{
+  "id": "ineq.v15.british2004p3",
+  "title": "British 2nd Round 2004 P3",
+  "statement": "实数a,b,c,d和0。证明Σa³>0当且仅当Σa⁵>0。",
+  "equality": "三、五次和同时为零当且仅当K=0，即四变量可配成两组相反数（含全零）。",
+  "boundary": "更高奇次幂关系未在本档证明。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "8.8"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      398
+    ],
+    "source_label": "British 2nd Round 2004 P3"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v15.british2004p3.s1",
+      "method": "消去零和末变量",
+      "sections": [
+        "8.8"
+      ],
+      "proof": "置d=−(a+b+c)。令K=(a+b)(b+c)(c+a)，Q=a²+b²+c²+ab+bc+ca=(a²+b²+c²+d²)/2。展开三次、五次幂恒等式得Σa³=−3K，Σa⁵=−5KQ。全零时两侧均不成立；否则Q>0，故同号。",
+      "mechanism": "奇次幂公共因子",
+      "strategy_group": "奇次幂公共因子",
+      "prerequisites": [
+        "奇次幂",
+        "因式分解",
+        "平方和"
+      ],
+      "teaching_comparison": "先核验数学事实，再依专业任务选择说明方式；不预设评分或学习表现。",
+      "source_pdf_pages": [
+        398
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v15.british2004p3.op1",
+        "ineq.v15.british2004p3.op2"
+      ],
+      "method_links": [
+        {
+          "section": "8.8",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "实四元组和0",
+        "invariant": "零和",
+        "progress": "同一因子控制符号",
+        "closure": "零因子单列",
+        "termination": "一次分解"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v15.british2004p3.op1",
+      "solution_id": "ineq.v15.british2004p3.s1",
+      "name": "消去零和末变量",
+      "role": "breakthrough",
+      "mathematical_content": "K=(a+b)(b+c)(c+a)",
+      "prerequisites": [
+        "奇次幂",
+        "因式分解"
+      ],
+      "four_dimensions": {
+        "knowledge": "奇次幂；因式分解",
+        "operation": "K=(a+b)(b+c)(c+a)",
+        "discovery": "d的奇次幂为和的奇次幂之负，提示公共差因子",
+        "understanding": "不是一般四元奇次和直接同号"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v15.british2004p3.op2",
+      "solution_id": "ineq.v15.british2004p3.s1",
+      "name": "余因子正性",
+      "role": "support",
+      "mathematical_content": "Q=Σ四数平方/2",
+      "prerequisites": [
+        "平方和"
+      ],
+      "four_dimensions": {
+        "knowledge": "平方和",
+        "operation": "Q=Σ四数平方/2",
+        "discovery": null,
+        "understanding": "全零另处理"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "d的奇次幂为和的奇次幂之负，提示公共差因子",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.5 detailed"
+}

@@ -1,0 +1,114 @@
+{
+  "id": "ineq.v11.vietnam1977",
+  "title": "Vietnam National 1977 P5",
+  "statement": "实数列a₀,…,a_{n+1}满足a₀=a_{n+1}=0，|a_{k−1}−2a_k+a_{k+1}|≤1。证明|a_k|≤k(n+1−k)/2。",
+  "equality": "对每个内点可由a_k=±k(n+1−k)/2同时达到。",
+  "boundary": "边界两端点为零很关键；离散凸性符号需核对。",
+  "application_level": "constructive",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "4.9"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      207,
+      208
+    ],
+    "source_label": "Vietnam National 1977 P5"
+  },
+  "solutions": [
+    {
+      "method": "二次比较序列",
+      "sections": [
+        "4.9"
+      ],
+      "proof": "设N=n+1,q_k=k(N−k)/2，则q₀=q_N=0，Δ²q_k=−1。b_k=a_k−q_k满足Δ²b≥0，故相邻差非递减；前k个差的平均≤全部N个差平均0，故b_k≤0。对−a同理得下界；±q满足条件。",
+      "mechanism": "差分比较原理",
+      "prerequisites": [
+        "有限差分",
+        "二次函数"
+      ],
+      "teaching_comparison": "数学思想可迁移到数列/离散凸性专题；不要求微积分。",
+      "source_pdf_pages": [
+        207,
+        208
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.vietnam1977.s1",
+      "operation_ids": [
+        "ineq.v11.vietnam1977.op1",
+        "ineq.v11.vietnam1977.op2",
+        "ineq.v11.vietnam1977.op3"
+      ],
+      "strategy_group": "差分比较原理",
+      "method_links": [
+        {
+          "section": "4.9",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "name": "构造饱和二阶差的基准",
+      "role": "breakthrough",
+      "mathematical_content": "q_k=k(N−k)/2，端点0，Δ²q=−1",
+      "prerequisites": [
+        "二次函数",
+        "有限差分"
+      ],
+      "four_dimensions": {
+        "knowledge": "二次函数；有限差分",
+        "operation": "q_k=k(N−k)/2，端点0，Δ²q=−1",
+        "discovery": "条件给二阶差界，自然构造达到该界且满足端点的二次序列。",
+        "understanding": "要同时匹配两端边界与差分，不能仅凭形状猜测。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.vietnam1977.op1",
+      "solution_id": "ineq.v11.vietnam1977.s1"
+    },
+    {
+      "name": "离散凸性比较",
+      "role": "support",
+      "mathematical_content": "Δ²b≥0⇒相邻差非递减⇒b_k≤0",
+      "prerequisites": [
+        "单调平均",
+        "有限差分"
+      ],
+      "four_dimensions": {
+        "knowledge": "单调平均；有限差分",
+        "operation": "Δ²b≥0⇒相邻差非递减⇒b_k≤0",
+        "discovery": "把非齐次界转化为同一端点下的凸序列。",
+        "understanding": "这是离散比较原理，不需要连续导数。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.vietnam1977.op2",
+      "solution_id": "ineq.v11.vietnam1977.s1"
+    },
+    {
+      "name": "对负序列复用",
+      "role": "routine",
+      "mathematical_content": "对−a重复得−a_k≤q_k",
+      "prerequisites": [
+        "绝对值",
+        "对称性"
+      ],
+      "four_dimensions": {
+        "knowledge": "绝对值；对称性",
+        "operation": "对−a重复得−a_k≤q_k",
+        "discovery": null,
+        "understanding": "±q给出最佳界见证。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.vietnam1977.op3",
+      "solution_id": "ineq.v11.vietnam1977.s1"
+    }
+  ],
+  "discovery": "条件给二阶差界，自然构造达到该界且满足端点的二次序列。",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.1 detailed"
+}

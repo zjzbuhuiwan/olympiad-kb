@@ -1,0 +1,121 @@
+{
+  "id": "ineq.v15.irantst2018",
+  "title": "Iran TST 2018 P2",
+  "statement": "互异实数a,b,c，求最小k使Σ_cyc(2a/(a−b))²+k≥4Σ_cyc 2a/(a−b)。",
+  "equality": "k=8；等号当且仅当原数组对应s=4，见证(4,1,−2)。",
+  "boundary": "与IMO 2008 P2共享乘积展开机制；不把分式变换误称全域双射。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "8.1"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      374
+    ],
+    "source_label": "Iran TST 2018 P2"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v15.irantst2018.s1",
+      "method": "寻找分式新变量",
+      "sections": [
+        "8.1"
+      ],
+      "proof": "令x=2a/(a−b),y=2b/(b−c),z=2c/(c−a)。逐项有x−2=2b/(a−b)，故(x−2)(y−2)(z−2)=xyz，无需除以a,b,c。展开得xy+yz+zx=2(x+y+z)−4。记s=x+y+z，则目标差=(s−4)²+k−8。k=8充分；取(a,b,c)=(4,1,−2)，(x,y,z)=(8/3,2/3,2/3)，s=4，证明必要。",
+      "mechanism": "循环分式与平移乘积恒等式",
+      "strategy_group": "循环分式与平移乘积恒等式",
+      "prerequisites": [
+        "分式换元",
+        "循环结构",
+        "基本对称量",
+        "配方",
+        "最佳常数"
+      ],
+      "teaching_comparison": "先核验数学事实，再依专业任务选择说明方式；不预设评分或学习表现。",
+      "source_pdf_pages": [
+        374
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v15.irantst2018.op1",
+        "ineq.v15.irantst2018.op2",
+        "ineq.v15.irantst2018.op3"
+      ],
+      "method_links": [
+        {
+          "section": "8.1",
+          "relationship": "research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "a,b,c互异实数",
+        "invariant": "循环分式恒等式",
+        "progress": "配方得统一界",
+        "closure": "原域见证单独核验",
+        "termination": "一次换元"
+      }
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v15.irantst2018.op1",
+      "solution_id": "ineq.v15.irantst2018.s1",
+      "name": "寻找分式新变量",
+      "role": "breakthrough",
+      "mathematical_content": "∏(x−2)=xyz",
+      "prerequisites": [
+        "分式换元",
+        "循环结构"
+      ],
+      "four_dimensions": {
+        "knowledge": "分式换元；循环结构",
+        "operation": "∏(x−2)=xyz",
+        "discovery": "x−2的分子自动轮换至下一变量",
+        "understanding": "零原变量也合法，不可除以a,b,c"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v15.irantst2018.op2",
+      "solution_id": "ineq.v15.irantst2018.s1",
+      "name": "降为一元平方",
+      "role": "support",
+      "mathematical_content": "Σx²=s²−4s+8",
+      "prerequisites": [
+        "基本对称量",
+        "配方"
+      ],
+      "four_dimensions": {
+        "knowledge": "基本对称量；配方",
+        "operation": "Σx²=s²−4s+8",
+        "discovery": null,
+        "understanding": "新条件仅是必要关系，不能无证反推任意新数组可实现"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v15.irantst2018.op3",
+      "solution_id": "ineq.v15.irantst2018.s1",
+      "name": "原域见证",
+      "role": "support",
+      "mathematical_content": "(4,1,−2)使s=4",
+      "prerequisites": [
+        "最佳常数"
+      ],
+      "four_dimensions": {
+        "knowledge": "最佳常数",
+        "operation": "(4,1,−2)使s=4",
+        "discovery": null,
+        "understanding": "平方下界必须原域可达"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "x−2的分子自动轮换至下一变量",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.5 detailed"
+}

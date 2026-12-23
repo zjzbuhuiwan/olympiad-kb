@@ -1,0 +1,64 @@
+{
+  "id": "ineq.v1.korea2012",
+  "title": "Korea Final Round 2012 P1",
+  "sections": [
+    "1.6",
+    "2.1",
+    "2.3"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      42,
+      65
+    ],
+    "source_label": "Korea Final Round 2012 P1",
+    "printed_pages": [
+      37,
+      60
+    ]
+  },
+  "statement": "x,y,z>0。证明 Σ_cyc (2x²+xy)/(y+√(zx)+z)²≥1。",
+  "equality": "x=y=z。",
+  "operations": [
+    {
+      "id": "ineq.v1.korea2012.op1",
+      "name": "根式分母整体替换"
+    },
+    {
+      "id": "ineq.v1.korea2012.op2",
+      "name": "补项重组"
+    },
+    {
+      "id": "ineq.v1.korea2012.op3",
+      "name": "平方分子选择"
+    }
+  ],
+  "discovery": "识别 y+√(zx)+z 为点积，分母应被替换为可循环求和的形式。",
+  "boundary": "两种解法的柯西配对不同，但共享分母替换策略。",
+  "application_level": "strategic",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "solutions": [
+    {
+      "id": "ineq.v1.korea2012.s1",
+      "method": "根式分母整体替换",
+      "proof": "由柯西 (y+√(zx)+z)²≤(y+2z)(x+y+z)。记 S=x+y+z，原和≥(1/S)Σ x(2x+y)/(y+2z)。利用 x(2x+y)/(y+2z)+x=2Sx/(y+2z)，只需 Σ x/(y+2z)≥1。分式柯西给下界 S²/[3(xy+yz+zx)]≥1。",
+      "origin": "source-informed re-derivation",
+      "section_status": "case-level only; proof-level mapping pending",
+      "strategy_group": null
+    },
+    {
+      "id": "ineq.v1.korea2012.s2",
+      "method": "两次柯西直接闭合",
+      "proof": "(y+√(zx)+z)²≤(xy+2x²)(y/x+z/x+z²/x²)。所以每项≥x²/(xy+xz+z²)。循环后再用分式柯西，分母和恰为 S²，直接得1。局部第一步等号要求 x=z，三组同时取等要求 x=y=z。",
+      "origin": "source-informed alternative; 校对稿第65页",
+      "section_status": "case-level only; proof-level mapping pending",
+      "strategy_group": null
+    }
+  ],
+  "database_links": [],
+  "teaching_evidence_status": "problem-based hypothesis; no student observations",
+  "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
+  "annotation_status": "v1.0 original; detailed annotation pending"
+}

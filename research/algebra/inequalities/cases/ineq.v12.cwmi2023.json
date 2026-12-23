@@ -1,0 +1,112 @@
+{
+  "id": "ineq.v12.cwmi2023",
+  "title": "CWMI 2023 P5",
+  "statement": "非负a₁,…,a₁₀₀满足每个2≤i≤99有max(aᵢ₋₁+aᵢ,aᵢ+aᵢ₊₁)≥i。求Σaᵢ最小值。",
+  "equality": "最小值1683；所给周期稀疏列是见证。",
+  "boundary": "非负性使最大二项和≤三项和；a₁未覆盖但非负。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "4.8"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      206
+    ],
+    "source_label": "CWMI 2023 P5"
+  },
+  "solutions": [
+    {
+      "id": "ineq.v12.cwmi2023.s1",
+      "method": "选择不交约束",
+      "sections": [
+        "4.8"
+      ],
+      "proof": "对i=3,6,…,99，aᵢ₋₁+aᵢ+aᵢ₊₁≥i。这些三元组互不相交，覆盖2至100，故总和≥3+6+…+99=1683。令aₖ=k+1若k≡2 mod3，否则0。i≡0时左邻=i，i≡1时右邻=i+2，i≡2时自身=i+1，满足约束。",
+      "mechanism": "不交覆盖与稀疏见证",
+      "strategy_group": "不交覆盖与稀疏见证",
+      "prerequisites": [
+        "非负和",
+        "模3分类",
+        "等差数列",
+        "同余分类"
+      ],
+      "teaching_comparison": "按本解法的具体操作判断先修成本；不代表实际学生表现。",
+      "source_pdf_pages": [
+        206
+      ],
+      "origin": "source-informed re-derivation",
+      "operation_ids": [
+        "ineq.v12.cwmi2023.op1",
+        "ineq.v12.cwmi2023.op2",
+        "ineq.v12.cwmi2023.op3"
+      ],
+      "method_links": [
+        {
+          "section": "4.8",
+          "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "id": "ineq.v12.cwmi2023.op1",
+      "solution_id": "ineq.v12.cwmi2023.s1",
+      "name": "选择不交约束",
+      "role": "breakthrough",
+      "mathematical_content": "i=3,6,…,99",
+      "prerequisites": [
+        "非负和",
+        "模3分类"
+      ],
+      "four_dimensions": {
+        "knowledge": "非负和；模3分类",
+        "operation": "i=3,6,…,99",
+        "discovery": "每个条件覆盖三项，选择间距3避免重复计数",
+        "understanding": "只需要覆盖除非负剩余项之外的变量"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.cwmi2023.op2",
+      "solution_id": "ineq.v12.cwmi2023.s1",
+      "name": "计算等差和",
+      "role": "routine",
+      "mathematical_content": "3+6+…+99=1683",
+      "prerequisites": [
+        "等差数列"
+      ],
+      "four_dimensions": {
+        "knowledge": "等差数列",
+        "operation": "3+6+…+99=1683",
+        "discovery": null,
+        "understanding": "33项"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.cwmi2023.op3",
+      "solution_id": "ineq.v12.cwmi2023.s1",
+      "name": "构造周期零项",
+      "role": "breakthrough",
+      "mathematical_content": "aₖ=k+1(k≡2 mod3)",
+      "prerequisites": [
+        "同余分类"
+      ],
+      "four_dimensions": {
+        "knowledge": "同余分类",
+        "operation": "aₖ=k+1(k≡2 mod3)",
+        "discovery": "令每组三项仅一项承担约束",
+        "understanding": "需验证未被选入的全部约束"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    }
+  ],
+  "discovery": "每个条件覆盖三项，选择间距3避免重复计数",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [],
+  "annotation_status": "v1.2 detailed"
+}

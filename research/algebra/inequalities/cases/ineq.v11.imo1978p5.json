@@ -1,0 +1,103 @@
+{
+  "id": "ineq.v11.imo1978p5",
+  "title": "IMO 1978 P5",
+  "statement": "a₁,a₂,…为两两不同的正整数。证明对任意正整数n，Σ_{k=1}^n a_k/k²≥Σ_{k=1}^n 1/k。",
+  "equality": "固定n，等号当且仅当 a_k=k (1≤k≤n)。",
+  "boundary": "不同正整数是 b_k≥k 的必要结构；不能直接假设原 a_k≥k。",
+  "application_level": "strategic",
+  "application_level_scope": "focal task, not learner measurement",
+  "sections": [
+    "3.2"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      96
+    ],
+    "source_label": "IMO 1978 P5"
+  },
+  "solutions": [
+    {
+      "method": "先重排再降到整数下界",
+      "sections": [
+        "3.2"
+      ],
+      "proof": "将前n项按递增排序为 b₁<…<b_n。重排不等式（权1/k²严格递减）给 Σa_k/k²≥Σb_k/k²。由正整数互异，b_k≥k，故后者≥Σ1/k。两步等号要求原序列已递增且 b_k=k。",
+      "mechanism": "重排后逐项支配",
+      "prerequisites": [
+        "排序不等式",
+        "整数序"
+      ],
+      "teaching_comparison": "相比直接套重排，更值得解释为什么排序使互异条件可用。",
+      "source_pdf_pages": [
+        96
+      ],
+      "origin": "source-informed independent re-derivation",
+      "id": "ineq.v11.imo1978p5.s1",
+      "operation_ids": [
+        "ineq.v11.imo1978p5.op1",
+        "ineq.v11.imo1978p5.op2"
+      ],
+      "strategy_group": "重排后逐项支配",
+      "method_links": [
+        {
+          "section": "3.2",
+          "relationship": "source-informed research association"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "name": "权重反序配对",
+      "role": "breakthrough",
+      "mathematical_content": "降序权1/k²与递增b配对得到最小和",
+      "prerequisites": [
+        "排序不等式"
+      ],
+      "four_dimensions": {
+        "knowledge": "排序不等式",
+        "operation": "降序权1/k²与递增b配对得到最小和",
+        "discovery": "不能逐项估计原序列；先使目标不增并创造逐项界。",
+        "understanding": "数值排序不改变集合，但改变带权和。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.imo1978p5.op1",
+      "solution_id": "ineq.v11.imo1978p5.s1"
+    },
+    {
+      "name": "互异整数下界",
+      "role": "support",
+      "mathematical_content": "第k小正整数 b_k≥k",
+      "prerequisites": [
+        "整数序关系"
+      ],
+      "four_dimensions": {
+        "knowledge": "整数序关系",
+        "operation": "第k小正整数 b_k≥k",
+        "discovery": "排序后互异性转化为可逐项使用的条件。",
+        "understanding": "若允许重复，界失效。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "id": "ineq.v11.imo1978p5.op2",
+      "solution_id": "ineq.v11.imo1978p5.s1"
+    }
+  ],
+  "discovery": "不能逐项估计原序列；先使目标不增并创造逐项界。",
+  "mathematical_review": "AI re-derived, not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "database_links": [
+    {
+      "bank": "aops",
+      "id": 19496,
+      "source_id": "aops:20260823205341792843_6994",
+      "source": "1978 IMO | International Contests | IMO",
+      "raw_score": null,
+      "calibrated_score": null,
+      "statement_match": "单射 f(k) 与互异正整数序列等价",
+      "question_sha256": "2d47c8cc8eb96e87c11442eacfa2b9721910fb6a1dd6c90c4645ad225fb6ec15",
+      "question_snapshot": "设 $f$ 是从 ${1,2,3,\\ldots}$ 到自身的单射函数。证明对于任意 $n$，我们有：$\\sum_{k=1}^{n} f(k)k^{-2} \\geq \\sum_{k=1}^{n} k^{-1}.$"
+    }
+  ],
+  "annotation_status": "v1.1 detailed"
+}

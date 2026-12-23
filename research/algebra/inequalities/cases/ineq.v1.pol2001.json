@@ -1,0 +1,48 @@
+{
+  "id": "ineq.v1.pol2001",
+  "title": "Polish 3rd Round 2001 P1",
+  "sections": [
+    "1.1"
+  ],
+  "source": {
+    "document": "代数不等式校对用稿",
+    "pdf_pages": [
+      6
+    ],
+    "source_label": "Polish 3rd Round 2001 P1",
+    "printed_pages": [
+      1
+    ]
+  },
+  "statement": "n≥2，x_i≥0。证明 Σ i x_i ≤ n(n−1)/2 + Σ x_i^i（i=1,…,n）。",
+  "equality": "x₂=…=x_n=1，x₁任意非负。",
+  "operations": [
+    {
+      "id": "ineq.v1.pol2001.op1",
+      "name": "AM–GM 补常数"
+    },
+    {
+      "id": "ineq.v1.pol2001.op2",
+      "name": "逐项求和"
+    }
+  ],
+  "discovery": "目标中的 i 与幂指数 i 对齐，常数由项数倒推。",
+  "boundary": "非负即可；不要对 i=1 强加等号限制。",
+  "application_level": "basic",
+  "mathematical_review": "AI re-derived; not independently reviewed",
+  "teaching_review": "hypothesis_only",
+  "solutions": [
+    {
+      "id": "ineq.v1.pol2001.s1",
+      "method": "AM–GM 补常数",
+      "proof": "对 i≥2，将 x_i^i 与 i−1 个 1 作 AM–GM：x_i^i+i−1≥i x_i。i=1 恒等，求和即得。",
+      "origin": "source-informed re-derivation",
+      "section_status": "case-level only; proof-level mapping pending",
+      "strategy_group": null
+    }
+  ],
+  "database_links": [],
+  "teaching_evidence_status": "problem-based hypothesis; no student observations",
+  "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
+  "annotation_status": "v1.0 original; detailed annotation pending"
+}
