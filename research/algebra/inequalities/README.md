@@ -2,16 +2,17 @@
 
 来源：用户提供的《数竞史学之代数不等式》资料与《代数不等式校对用稿》。
 
-## 现状（v2.1.0）
+## 现状（v2.2.0）
 
-并入 v1.6（第 9 章）、v1.7（第 10 章）、v1.8（第 11–12 章）研究增量之后：
+并入 v1.6（第 9 章）、v1.7（第 10 章）、v1.8（第 11–12 章）研究增量，以及 v1.9 内容审校（第一批）之后：
 
 - 方法目录：**12 章 115 节**（`catalog/sections.json`）；**115 / 115 节均有研究案例**（`status: representative_case_researched`）。
-  - `references` 879 行、741 个唯一出处标签；42 条 v0.6 flagged 标记保留。
+  - `references` 875 行、737 个唯一出处标签（v2.1 为 879/741；v2.2 审校删去 4 条伪出处碎片）；42 条 v0.6 flagged 标记保留。
 - 研究案例：**246 道**（`cases/<id>.json`，一题一文件；`cases/index.json` 只记录顺序）。
-  - 推导 **271** 条、操作 **702** 条（其中 **624** 条含详细数学标注）、换元/变换证书 **167** 条。
-  - 来源链接 89 条（84 道题），bank aops / shuzhimi；1 条题面冲突显式记录。
-- 专题：**87 个**跨题研究 `profiles.json`；增补 **15** 条 `supplements.json`；数学工具（引理）**9** 个 `tools.json`。
+  - 推导 **275** 条、操作 **709** 条（其中 **637** 条含详细数学标注）、换元/变换证书 **171** 条。
+  - 来源链接 91 条（86 道题），bank aops / shuzhimi；1 条题面冲突显式记录。
+- 专题：**87 个**跨题研究 `profiles.json`；增补 **15** 条 `supplements.json`；数学工具（引理）**9** 个 `tools.json`；方法档案 **8** 份 `method-research.json`。
+- 审校：v1.9 内容审校（第一批）修订 12 案 / 11 条目录 / 89 条 crosswalk；新增 824 行题头索引与 audit 待核清单（`audit/`）。
 - 审核/试点：`reviews/`（证明依赖试点 3 条；来源订正 v1.2–v1.8；statement-conflicts 1 条）。
 - 历史：`history/`（55 页、927 条未核验索引候选）。
 - 覆盖率：`coverage.json`（逐节统计 + `docs/coverage.md`）。
@@ -29,7 +30,12 @@
 | `profiles.json` | 87 个跨题专题（id、name、tool、case_ids、research_insight、boundary） |
 | `tools.json` | 9 个数学工具/引理（id、title、kind、sections、statement、proof、case_ids、review） |
 | `supplements.json` | 15 条增补（旧题增补、跨章节关联、推广；不重复计题） |
-| `coverage.json` | 逐节覆盖统计（出处数、已核题面链接、主档、推导、操作、工具、增补、独立审核、学生实证） |
+| `coverage.json` | 逐节覆盖统计（出处数、已核题面链接、主档、推导、操作、工具、方法档案、增补、独立审核、学生实证） |
+| `method-research.json` | 8 份方法档案（3.7/3.9/3.10/3.11/5.10/7.2/8.7/8.9）：原理、证明、识别、失败边界、案例引用 |
+| `audit/audit-v19.json` | v1.9 审计清单：31 个跨节待核候选、87 个反向题名关联、1 个未决、5 项 not_done |
+| `audit/content-review-v21.json` / `docs/content-review-v21.md` | 对 v2.1.0 的完整内容审稿（review JSON + 报告原文） |
+| `audit/content-review-v21-followup.json` | 本轮审稿的应用记录：已改项 + 25 条 cross-section 待审候选（不自动当成同题） |
+| `audit/body-headings-v19.json` | 824 行题头索引（115 节；状态：same_section_case_label 269 / unmatched 511 / cross_section_candidate_only 31 / same_section_supplement 13） |
 | `crosswalk/source-labels.json` | 735 条出处标签索引（v1.5 起点 + v1.6 更新 + v1.7/v1.8 追加；checked_links 89） |
 | `crosswalk/reference-crosswalk-v06.json` | v0.6 的 711 条出处-小节映射 |
 | `crosswalk/aops-statement-matches-v06.json` | v0.6 的 1 条逐字核对过的 AoPS 匹配 |
@@ -47,6 +53,8 @@ python3 kb.py research case ineq.v18.korea2014p7
 python3 kb.py research discover "柯西" --limit 5
 python3 kb.py research tools --section 10.7
 python3 kb.py research tool ineq.v17.tool.hf
+python3 kb.py research methods --section 8.7   # v1.9 方法档案
+python3 kb.py research audit                    # v1.9 审计清单
 python3 kb.py research supplements --section 9.5
 python3 kb.py research proof-research ineq.v14.cmo2017p6
 python3 kb.py research history 二次方程 --limit 5

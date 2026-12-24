@@ -7,7 +7,9 @@
   "application_level": "constructive",
   "application_level_scope": "focal task, not learner measurement",
   "sections": [
-    "10.5"
+    "10.5",
+    "1.3",
+    "3.5"
   ],
   "source": {
     "document": "代数不等式校对用稿",
@@ -22,6 +24,7 @@
       "id": "ineq.v17.gaolian2005p2.s1",
       "method": "解线性系统识别余弦",
       "sections": [
+        "1.3",
         "10.5"
       ],
       "proof": "线性消元得x=(b²+c²−a²)/(2bc)，y,z循环。正性使a²<b²+c²及循环，故a,b,c满足严格三角形不等式并构成锐角三角形，x=cos A等。设u=cot A,v=cot B,w=cot C>0，uv+vw+wu=1，则u²+1=(u+v)(u+w)。每项x²/(1+x)=u²−u³/√(1+u²)≥u²−(u³/2)(1/(u+v)+1/(u+w))。循环相加后用(u³+v³)/(u+v)=u²−uv+v²，得目标≥(uv+vw+wu)/2=1/2。",
@@ -35,8 +38,10 @@
         "AM-GM",
         "立方和"
       ],
-      "teaching_comparison": "数学研究记录；根据实际任务选择先修与解释路径，不预设评分。",
+      "teaching_comparison": "消元后余弦形式是识别三角形的线索；证明锐角存在性后，余切关系使均值估计闭合。与舒尔法共享消元，但不共享主证书。",
       "source_pdf_pages": [
+        25,
+        26,
         492,
         493
       ],
@@ -48,8 +53,12 @@
       ],
       "method_links": [
         {
+          "section": "1.3",
+          "relationship": "same geometric strategy; audit-located source"
+        },
+        {
           "section": "10.5",
-          "relationship": "research association"
+          "relationship": "same geometric strategy; audit-located source"
         }
       ],
       "transformation_certificate": {
@@ -59,6 +68,45 @@
         "closure": "三角存在和逆代入",
         "termination": "一次换元"
       }
+    },
+    {
+      "id": "ineq.v17.gaolian2005p2.v19.s1",
+      "method": "分式柯西与四次 Schur",
+      "sections": [
+        "3.5"
+      ],
+      "proof": "由线性系统得 x=(b²+c²−a²)/(2bc)，y,z循环；正性保证三个分子与分母正。设 A=a²+b²+c²,p=a+b+c,D=Σ_cyc bc(b+c−a)。分式柯西给 Σ x²/(1+x)=Σ (b²+c²−a²)²/[2bc((b+c)²−a²)]≥A²/(2pD)。展开 A²−pD=Σ a²(a−b)(a−c)。不妨 a≥b≥c>0，前两项合为 (a−b)[a²(a−c)−b²(b−c)]≥0，末项 c²(c−a)(c−b)≥0；若 a>b，括号严格正；若 a=b>c，末项严格正。故 A²≥pD，且等号仅 a=b=c。此时 x=y=z=1/2 满足原系统，目标为1/2。",
+      "mechanism": "平方分子合并后出现四次对称余量",
+      "strategy_group": "ineq.v17.gaolian2005p2.v19.2",
+      "prerequisites": [
+        "线性消元",
+        "分式柯西",
+        "因式分解"
+      ],
+      "teaching_comparison": "不需要三角函数；难点是识别公共因子 p 与展开余量的 Schur 形态，而非会背 Schur 即能想到。",
+      "source_pdf_pages": [
+        123,
+        124
+      ],
+      "origin": "audit-informed re-derivation; cited source location from v2.1 audit; not verbatim transcription",
+      "operation_ids": [
+        "ineq.v17.gaolian2005p2.v19.op1",
+        "ineq.v17.gaolian2005p2.v19.op2"
+      ],
+      "method_links": [
+        {
+          "section": "3.5",
+          "relationship": "proof-level research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "六变量正，原线性系统",
+        "invariant": "消元等价；分母正",
+        "progress": "A²−pD≥0",
+        "closure": "a=b=c，原系统逆代入",
+        "termination": "不涉及迭代；有限代数或求和推导。"
+      },
+      "mathematical_review": "AI re-derived from audit; not independently reviewed"
     }
   ],
   "operations": [
@@ -113,6 +161,42 @@
         "operation": "1/√(XY)≤(1/X+1/Y)/2，负号反向",
         "discovery": null,
         "understanding": "等号要求各余切相等"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.gaolian2005p2.v19.op1",
+      "solution_id": "ineq.v17.gaolian2005p2.v19.s1",
+      "name": "消元后集中分母",
+      "role": "breakthrough",
+      "mathematical_content": "Σ x²/(1+x)≥A²/(2pD)",
+      "prerequisites": [
+        "线性消元",
+        "分式柯西"
+      ],
+      "four_dimensions": {
+        "knowledge": "线性消元；分式柯西",
+        "operation": "Σ x²/(1+x)≥A²/(2pD)",
+        "discovery": "观察 (b+c)²−a² 可提出共同的 p。",
+        "understanding": "正性确保柯西分母合法。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v17.gaolian2005p2.v19.op2",
+      "solution_id": "ineq.v17.gaolian2005p2.v19.s1",
+      "name": "四次余量排序证书",
+      "role": "breakthrough",
+      "mathematical_content": "A²−pD=Σ a²(a−b)(a−c)≥0",
+      "prerequisites": [
+        "展开",
+        "排序"
+      ],
+      "four_dimensions": {
+        "knowledge": "展开；排序",
+        "operation": "A²−pD=Σ a²(a−b)(a−c)≥0",
+        "discovery": "柯西后的目标是 A²≥pD，检查齐次对称差。",
+        "understanding": "排序只用于对称余量；等号必须回到原系统。"
       },
       "teaching_status": "research hypothesis; no student evidence"
     }

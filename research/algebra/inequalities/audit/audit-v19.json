@@ -1,0 +1,392 @@
+{
+  "base": "v1.8 standalone archive; v2.1 content audit is advisory, not the actual v2.1 repository snapshot",
+  "body_heading_count": 824,
+  "normalized_title_count": 685,
+  "heading_status_counts": {
+    "same_section_case_label": 269,
+    "unmatched_label": 511,
+    "cross_section_candidate_only": 31,
+    "same_section_supplement": 13
+  },
+  "pending_cross_section": [
+    {
+      "section": "1.6",
+      "pdf_page": 41,
+      "label": "Russian Federal 2020 Grade 9 P10",
+      "case_ids": [
+        "ineq.v11.russian2020"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "1.8",
+      "pdf_page": 49,
+      "label": "IMOSL 2020 A3",
+      "case_ids": [
+        "ineq.v15.imosl2020a3"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "2.2",
+      "pdf_page": 60,
+      "label": "USAMO 2009 P4",
+      "case_ids": [
+        "ineq.v18.usamo2009p4"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "2.3",
+      "pdf_page": 66,
+      "label": "CTST 2005 P6",
+      "case_ids": [
+        "ineq.v14.ctst2005p6"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "2.6",
+      "pdf_page": 74,
+      "label": "IMOSL 2018 A7",
+      "case_ids": [
+        "ineq.v1.imosl2018"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "2.6",
+      "pdf_page": 76,
+      "label": "Iran 3rd Round 2021 A1",
+      "case_ids": [
+        "ineq.v11.iran2021"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "3.8",
+      "pdf_page": 134,
+      "label": "Romania National 2012 Grade 10 P3",
+      "case_ids": [
+        "ineq.v14.romania2012"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "3.10",
+      "pdf_page": 146,
+      "label": "Iran 3rd Round 2020 A2",
+      "case_ids": [
+        "ineq.v13.iran2020"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "3.11",
+      "pdf_page": 150,
+      "label": "Korea National 2008 P2",
+      "case_ids": [
+        "ineq.v11.korea2008"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "3.11",
+      "pdf_page": 150,
+      "label": "CTST 2018 P11",
+      "case_ids": [
+        "ineq.v14.ctst2018p11"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "3.12",
+      "pdf_page": 158,
+      "label": "CWMI 2018 P2",
+      "case_ids": [
+        "ineq.v13.cwmi2018p2"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "3.12",
+      "pdf_page": 161,
+      "label": "RMM 2010 P2",
+      "case_ids": [
+        "ineq.v18.rmm2010p2"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "4.3",
+      "pdf_page": 173,
+      "label": "All-Russian 2000 Grade 10 P2",
+      "case_ids": [
+        "ineq.v12.russian2000"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "4.3",
+      "pdf_page": 174,
+      "label": "Korea National 2016 P6",
+      "case_ids": [
+        "ineq.v12.korea2016"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "4.3",
+      "pdf_page": 175,
+      "label": "CMO 1992 P2",
+      "case_ids": [
+        "ineq.v14.cmo1992p2"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "4.3",
+      "pdf_page": 180,
+      "label": "CWMI 2018 P6",
+      "case_ids": [
+        "ineq.v12.cwmi2018"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "4.4",
+      "pdf_page": 181,
+      "label": "CWMI 2016 P6",
+      "case_ids": [
+        "ineq.v11.cwmi2016"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "4.4",
+      "pdf_page": 183,
+      "label": "IMOSL 2010 A2",
+      "case_ids": [
+        "ineq.v11.imosl2010"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "4.6",
+      "pdf_page": 193,
+      "label": "Russian Federal 2023 Grade 11 P9",
+      "case_ids": [
+        "ineq.v15.russian2023"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "4.6",
+      "pdf_page": 195,
+      "label": "CWMI 2018 P2",
+      "case_ids": [
+        "ineq.v13.cwmi2018p2"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "5.2",
+      "pdf_page": 241,
+      "label": "CWMI 2016 P6",
+      "case_ids": [
+        "ineq.v11.cwmi2016"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "5.6",
+      "pdf_page": 258,
+      "label": "Korea Final Round 2006 P4",
+      "case_ids": [
+        "ineq.v12.korea2006"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "7.1",
+      "pdf_page": 319,
+      "label": "Iran 2nd Round 2016 P1",
+      "case_ids": [
+        "ineq.v12.iran2016"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "7.4",
+      "pdf_page": 331,
+      "label": "Vietnam National 2008 P6",
+      "case_ids": [
+        "ineq.v12.vietnam2008"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "7.4",
+      "pdf_page": 332,
+      "label": "IMO 2003 P5",
+      "case_ids": [
+        "ineq.v12.imo2003p5"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "7.6",
+      "pdf_page": 347,
+      "label": "IMO 1999 P2",
+      "case_ids": [
+        "ineq.v13.imo1999p2"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "7.6",
+      "pdf_page": 348,
+      "label": "CSEMO 2014 Grade 11 P4",
+      "case_ids": [
+        "ineq.v18.csemo2014p4"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "8.5",
+      "pdf_page": 384,
+      "label": "Vietnam National 2004 P5",
+      "case_ids": [
+        "ineq.v15.vietnam2004p5"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "8.7",
+      "pdf_page": 391,
+      "label": "CMO 1988 P4",
+      "case_ids": [
+        "ineq.v15.cmo1988p4"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "8.7",
+      "pdf_page": 394,
+      "label": "USAMO 1997 P5",
+      "case_ids": [
+        "ineq.v1.usamo1997"
+      ],
+      "status": "cross_section_candidate_only"
+    },
+    {
+      "section": "10.10",
+      "pdf_page": 505,
+      "label": "CSEMO 2014 Grade 10 P5",
+      "case_ids": [
+        "ineq.v17.csemo2014p5"
+      ],
+      "status": "cross_section_candidate_only"
+    }
+  ],
+  "reverse_label_only_added": [
+    "ineq.v12.sp2016",
+    "ineq.v12.romania2000",
+    "ineq.v12.cwmi2023",
+    "ineq.v12.turkey2017",
+    "ineq.v12.imosl1974q4",
+    "ineq.v12.imo2003p5",
+    "ineq.v12.russian2000",
+    "ineq.v12.romania2008",
+    "ineq.v12.russian1978",
+    "ineq.v12.zhongdeng529",
+    "ineq.v12.korea2006",
+    "ineq.v12.bulgaria2009",
+    "ineq.v12.russian1993",
+    "ineq.v12.russian2015",
+    "ineq.v12.iran2016",
+    "ineq.v12.cwmi2018",
+    "ineq.v12.simon2018",
+    "ineq.v12.imosl1997q19",
+    "ineq.v13.iran1998",
+    "ineq.v13.polish2021",
+    "ineq.v13.russian2018",
+    "ineq.v13.romania1999",
+    "ineq.v13.russian2007",
+    "ineq.v13.cwmi2018p2",
+    "ineq.v13.gaolian2021",
+    "ineq.v13.british2007",
+    "ineq.v13.usamo1989",
+    "ineq.v13.putnam2018",
+    "ineq.v13.cps2001",
+    "ineq.v13.iran2020",
+    "ineq.v14.romania2016",
+    "ineq.v14.cwmi2017p8",
+    "ineq.v14.cmo1992p2",
+    "ineq.v14.cwmi2018p1",
+    "ineq.v14.japan2008p12",
+    "ineq.v14.romania2012",
+    "ineq.v14.usamo1993p1",
+    "ineq.v14.miklos1953",
+    "ineq.v14.csemo2019p6",
+    "ineq.v15.moscow1998",
+    "ineq.v15.irantst2018",
+    "ineq.v15.sp2010",
+    "ineq.v15.imosl1998a1",
+    "ineq.v15.russian2023",
+    "ineq.v15.open2392013",
+    "ineq.v15.turkey2006p4",
+    "ineq.v15.iran2014p3",
+    "ineq.v15.russian2004",
+    "ineq.v15.mrj253",
+    "ineq.v15.british2004p3",
+    "ineq.v15.polish1952",
+    "ineq.v15.turkey2022p4",
+    "ineq.v16.japan2008p9",
+    "ineq.v16.cwmi2016p1",
+    "ineq.v16.romania2015",
+    "ineq.v16.romania2013",
+    "ineq.v16.putnam1950",
+    "ineq.v16.putnam1961",
+    "ineq.v16.polish2016",
+    "ineq.v16.romania2013tst",
+    "ineq.v16.cmo2007p1",
+    "ineq.v16.moscow1988",
+    "ineq.v16.korea2024",
+    "ineq.v16.polish1999",
+    "ineq.v16.csemo2010",
+    "ineq.v16.putnam1948",
+    "ineq.v16.romania2012complex",
+    "ineq.v16.romania2022complex",
+    "ineq.v16.cmo1986p3",
+    "ineq.v16.ctst2003p16",
+    "ineq.v16.putnam2013b2",
+    "ineq.v17.putnam1984",
+    "ineq.v17.romania1989",
+    "ineq.v17.russian1995p5",
+    "ineq.v17.romania2007p23",
+    "ineq.v17.polish1981",
+    "ineq.v17.me2019p1",
+    "ineq.v17.korea1998p4",
+    "ineq.v17.iran2005p5",
+    "ineq.v17.iran2006a5",
+    "ineq.v17.csemo2014p5",
+    "ineq.v17.turkey2013p6",
+    "ineq.v17.mrj53",
+    "ineq.v17.mrs372",
+    "ineq.v17.mro392",
+    "ineq.v17.mrs394",
+    "ineq.v17.mro547"
+  ],
+  "unresolved_reverse_case_ids": [
+    "ineq.v15.me2017"
+  ],
+  "not_done": [
+    "v2.1-specific 4 fragment records and 10 status conflicts absent from v1.8 crosswalk: reconcile in unified repository",
+    "remaining cross-section candidates require statement and proof inspection",
+    "remaining 72 legacy operation cards lack four-dimension fields",
+    "no independent expert review or student evidence",
+    "machine-readable audit JSON not supplied"
+  ],
+  "evidence_status": "AI re-derived; not independently reviewed"
+}

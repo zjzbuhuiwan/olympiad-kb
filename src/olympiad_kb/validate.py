@@ -37,6 +37,8 @@ def collect_counts():
     prof = store.load_profiles()
     supp = store.load_supplements()
     tools = store.read_json(paths.INEQUALITIES / "tools.json")
+    methods = store.read_json(paths.INEQUALITIES / "method-research.json")
+    headings = store.read_json(paths.INEQUALITIES / "audit" / "body-headings-v19.json")
     hp = store.read_json(paths.INEQUALITIES / "history" / "pages.json")
     hi = store.read_json(paths.INEQUALITIES / "history" / "index-candidates.json")
     return {
@@ -51,6 +53,8 @@ def collect_counts():
         "research_operations": sum(len(c["operations"]) for c in cases),
         "research_profiles": len(prof),
         "research_tools": len(tools),
+        "research_methods": len(methods),
+        "audit_body_headings": len(headings),
         "research_supplements": len(supp),
         "history_pages": len(hp),
         "history_index_entries": len(hi),
@@ -85,9 +89,12 @@ def run(mode: str = "dev"):
     cases = store.load_cases()
     prof = store.load_profiles()
     tools = store.read_json(paths.INEQUALITIES / "tools.json")
+    methods = store.read_json(paths.INEQUALITIES / "method-research.json")
+    headings = store.read_json(paths.INEQUALITIES / "audit" / "body-headings-v19.json")
     for name, rows in (("knowledge", k), ("pedagogy_operations", op),
                        ("pedagogy_problems", p), ("pedagogy_solutions", s),
-                       ("research_profiles", prof), ("research_tools", tools)):
+                       ("research_profiles", prof), ("research_tools", tools),
+                       ("research_methods", methods)):
         ids = [r["id"] for r in rows]
         check(len(ids) == len(set(ids)), "duplicate ids in " + name)
     check(len({x["id"] for x in sec}) == len(sec), "duplicate section ids")
@@ -122,6 +129,7 @@ def run(mode: str = "dev"):
     cid = {c["id"] for c in cases}
     secids = {x["id"] for x in sec}
     tids = {x["id"] for x in tools}
+    mids = {x["id"] for x in methods}
     check(all(x in cid for x in store.load_case_ids()), "case index lists missing file")
     check(all(c in cid for x in sec for c in x.get("research_case_ids", [])), "section -> unknown case id")
     check(all(c in cid for x in sec for c in x.get("supplementary_case_ids", [])), "section -> unknown supplementary case id")
@@ -133,6 +141,17 @@ def run(mode: str = "dev"):
     check(all(x.get("section") in secids for x in supp), "supplement -> unknown section id")
     check(all(x in suppids for x in sec for x in x.get("supplement_ids", [])), "section -> unknown supplement id")
     check(all(x in tids for x in sec for x in x.get("tool_ids", [])), "section -> unknown tool id")
+    check(all(x in mids for x in sec for x in x.get("method_research_ids", [])), "section -> unknown method id")
+    for m in methods:
+        check(m.get("section") in secids, "method -> unknown section id: " + m["id"])
+        check(all(x in cid for x in m.get("case_ids", [])), "method -> unknown case id: " + m["id"])
+        check(bool(m.get("principle")) and bool(m.get("proof")), "method missing principle/proof: " + m["id"])
+    check(len(headings) == 824, "body-headings-v19.json count != 824")
+    check(all(h.get("section") in secids for h in headings), "body heading -> unknown section")
+    check(all(x in cid for h in headings for x in h.get("case_ids", [])), "body heading -> unknown case id")
+    audit = store.read_json(paths.INEQUALITIES / "audit" / "audit-v19.json")
+    check(audit.get("body_heading_count") == len(headings), "audit body_heading_count mismatch")
+    check(sum(audit.get("heading_status_counts", {}).values()) == len(headings), "audit heading status counts mismatch")
     for t in tools:
         check(all(x in secids for x in t.get("sections", [])), "tool -> unknown section id: " + t["id"])
         check(all(x in cid for x in t.get("case_ids", [])), "tool -> unknown case id: " + t["id"])

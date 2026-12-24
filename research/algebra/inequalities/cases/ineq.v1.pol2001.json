@@ -19,11 +19,37 @@
   "operations": [
     {
       "id": "ineq.v1.pol2001.op1",
-      "name": "AM–GM 补常数"
+      "name": "AM–GM 补常数",
+      "mathematical_content": "x_i^i+(i−1)≥i x_i (i≥2)",
+      "prerequisites": [
+        "AM–GM"
+      ],
+      "solution_id": "ineq.v1.pol2001.s1",
+      "four_dimensions": {
+        "knowledge": "AM–GM",
+        "operation": "x_i^i+(i−1)≥i x_i (i≥2)",
+        "discovery": "线性项系数与幂指数均为 i；补 i−1 个1使均值恰有 i 项。",
+        "understanding": "i=1 是恒等，不能要求 x₁=1。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "role": "breakthrough"
     },
     {
       "id": "ineq.v1.pol2001.op2",
-      "name": "逐项求和"
+      "name": "逐项求和",
+      "mathematical_content": "Σ_{i=1}^n(i−1)=n(n−1)/2",
+      "prerequisites": [
+        "等差求和"
+      ],
+      "solution_id": "ineq.v1.pol2001.s1",
+      "four_dimensions": {
+        "knowledge": "等差求和",
+        "operation": "Σ_{i=1}^n(i−1)=n(n−1)/2",
+        "discovery": "右侧常数由每个局部证书累计而来。",
+        "understanding": "所有局部余量非负，整体取等当且仅当 i≥2 的项全取等。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "role": "support"
     }
   ],
   "discovery": "目标中的 i 与幂指数 i 对齐，常数由项数倒推。",
@@ -38,11 +64,15 @@
       "proof": "对 i≥2，将 x_i^i 与 i−1 个 1 作 AM–GM：x_i^i+i−1≥i x_i。i=1 恒等，求和即得。",
       "origin": "source-informed re-derivation",
       "section_status": "case-level only; proof-level mapping pending",
-      "strategy_group": null
+      "strategy_group": null,
+      "operation_ids": [
+        "ineq.v1.pol2001.op1",
+        "ineq.v1.pol2001.op2"
+      ]
     }
   ],
   "database_links": [],
   "teaching_evidence_status": "problem-based hypothesis; no student observations",
   "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
-  "annotation_status": "v1.0 original; detailed annotation pending"
+  "annotation_status": "v1.9 targeted detailed annotation; no student evidence"
 }

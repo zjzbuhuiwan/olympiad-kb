@@ -2,7 +2,7 @@
   "id": "ineq.v18.gaolian2025p2",
   "title": "高联2025 P2",
   "statement": "整数m≥2,n≥k≥2；x1≥…≥xn≥0，Σxi^m≥1、Σxi≤k。证明Σ_{i≤k}xi≥1。",
-  "equality": "可取x1=1，其余0；不声称已分类全部取等。",
+  "equality": "全部等号：任意 m≥2 时 (1,0,…,0)；另当 m=2 且 n≥k² 时，前 k² 项为1/k，其余0。",
   "boundary": "反设前段和<1才保证所有xi<1，幂次降阶不能无条件使用。",
   "application_level": "strategic",
   "application_level_scope": "focal task, not learner measurement",
@@ -32,7 +32,7 @@
         "平方",
         "总量约束"
       ],
-      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "teaching_comparison": "断点 x_k 同时控制尾部平方和与前部亏额；等号必须追踪每条估计，不能从单个稀疏见证推断唯一。",
       "source_pdf_pages": [
         588
       ],
@@ -97,6 +97,24 @@
   "discovery": "用第k项把相反的两侧估计接起来",
   "mathematical_review": "AI re-derived; not independently reviewed",
   "teaching_review": "hypothesis_only",
-  "database_links": [],
-  "annotation_status": "v1.8 detailed"
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 12329,
+      "source_id": "加试:843",
+      "raw_score": 4.4,
+      "statement_match": "AI checked mathematical statement against local bank; not official-source verification",
+      "source": "高联二试2025A第2题",
+      "calibrated_score": 4.4,
+      "question_snapshot": "设 $m,n,k$ 都是正整数，$m \\ge 2$，且 $n \\ge k \\ge 2$，实数 $x_1 \\ge x_2 \\ge \\cdots \\ge x_n \\ge 0$，满足以下两个条件：\n\n(i) $x_1^m + x_2^m + \\cdots + x_n^m \\ge 1$；\n\n(ii) $x_1 + x_2 + \\cdots + x_n \\le k$.\n\n求证：$x_1 + x_2 + \\cdots + x_k \\ge 1$.",
+      "question_sha256": "1e02710a9dea4003ec7047956d7139451c45194fdc168cc04eea23912eac1f13"
+    }
+  ],
+  "annotation_status": "v1.8 detailed",
+  "equality_research": {
+    "proof": "设前 k 项和 S=1，t=x_k，则全部 x_i≤1。尾平方和≤tΣ尾x_i≤t(k−1)=tΣ前(1−x_i)≤Σ前x_i(1−x_i)，故1≤Σx_i^m≤Σx_i²≤1。若 t=0，尾全零，前每项 x_i(1−x_i)=0，仅一个1。若 t>0，前各项<1，幂次比较取等迫使 m=2；末步取等使前项均为 t=1/k；尾平方界取等使尾各项为0或t，总和界取等使总和k，故恰 k² 个1/k。两类代入均满足条件。",
+    "origin": "audit extension; AI re-derived",
+    "status": "not independently reviewed"
+  },
+  "source_identity_note": "数之谜标为高联二试2025A第2题；4.4仅辅助，不代表独立教学难度。"
 }

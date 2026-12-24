@@ -2,7 +2,7 @@
   "id": "ineq.v18.russian1968p10",
   "title": "All-Russian 1968 Grade 10 P10",
   "statement": "ai、bi各为1,1/2,…,1/n的排列，且ai+bi递减（非增）。证明am+bm≤4/m (1≤m≤n)。",
-  "equality": "证明原题上界；未研究最佳常数及全部等号。",
+  "equality": "原界4/m对每个有限 m 严格；固定 m 的精确最大值为1/⌊(m+1)/2⌋+1/⌈(m+1)/2⌉，统一常数4最佳。未分类最优排列。",
   "boundary": "大项阈值使用严格大于；重复值来自两个独立排列。此档不声明4/m为锐常数。",
   "application_level": "fluent",
   "application_level_scope": "focal task, not learner measurement",
@@ -32,7 +32,7 @@
         "鸽巢",
         "排序"
       ],
-      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "teaching_comparison": "固定名次的整数阈值容量与统一渐近常数是不同问题；反向配对是锐性构造，不只是上界推理。",
       "source_pdf_pages": [
         564
       ],
@@ -98,5 +98,10 @@
   "mathematical_review": "AI re-derived; not independently reviewed",
   "teaching_review": "hypothesis_only",
   "database_links": [],
-  "annotation_status": "v1.8 detailed"
+  "annotation_status": "v1.8 detailed",
+  "sharpness_research": {
+    "proof": "取 p=⌊(m+1)/2⌋,q=⌈(m+1)/2⌉，p+q=m+1。大于1/p的 a 位置有p−1个，大于1/q的 b 位置有q−1个。前m对中至少一对同时不超过两阈值，因此第m对和≤1/p+1/q。反配前m个倒数 (1/i,1/(m+1−i))，其和=(m+1)/(i(m+1−i))，最小值在 i=p,q 取得；余项同序配对后按和排序，至少m对达到该下界。奇数m 时 m·4/(m+1)→4，统一常数4不可改小。",
+    "origin": "audit extension; AI re-derived",
+    "status": "not independently reviewed"
+  }
 }

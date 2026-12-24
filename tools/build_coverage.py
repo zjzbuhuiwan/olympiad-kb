@@ -24,6 +24,7 @@ def build():
     cases = store.load_cases()
     by_id = {c["id"]: c for c in cases}
     tools = store.read_json(paths.INEQUALITIES / "tools.json")
+    methods = store.read_json(paths.INEQUALITIES / "method-research.json")
     supps = store.load_supplements()
     xwalk = store.read_json(paths.INEQUALITIES / "crosswalk" / "source-labels.json")
 
@@ -57,6 +58,7 @@ def build():
             "detailed_operation_count": sum(1 for o in ops if "mathematical_content" in o),
             "transformation_certificates": sum(1 for x in sols if "transformation_certificate" in x),
             "tool_count": len(s.get("tool_ids", [])),
+            "method_research_count": sum(1 for m in methods if m.get("section") == s["id"]),
             "supplement_count": len(s.get("supplement_ids", [])),
             "supplementary_case_count": len(s.get("supplementary_case_ids", [])),
             "independent_math_review_count": indep_sol,
@@ -73,6 +75,7 @@ def build():
                          "solutions": sum(r["solution_count"] for r in rs),
                          "operations": sum(r["operation_count"] for r in rs),
                          "tools": sum(r["tool_count"] for r in rs),
+                         "methods": sum(r["method_research_count"] for r in rs),
                          "supplements": sum(r["supplement_count"] for r in rs)})
 
     totals = {
@@ -83,7 +86,8 @@ def build():
         "research_cases": len(cases),
         "solutions": sum(len(c.get("solutions", [])) for c in cases),
         "operations": sum(len(c.get("operations", [])) for c in cases),
-        "tools": len(tools), "supplements": len(supps),
+        "tools": len(tools), "methods": len(methods), "supplements": len(supps),
+        "sections_with_methods": sum(bool(r["method_research_count"]) for r in rows),
         "independent_math_review_records": sum(r["independent_math_review_count"] for r in rows),
         "student_evidence_records": 0,
     }
@@ -106,16 +110,16 @@ def write_markdown(obj):
     lines = ["# 代数不等式方法覆盖率（v2.1.0）", "",
              "自动生成，请勿手改；运行 `python3 tools/build_coverage.py` 重新生成。", "",
              f"- 小节：**{obj['totals']['sections']}**；有研究案例：**{obj['totals']['sections_with_research_case']}**",
-             f"- 研究案例 {obj['totals']['research_cases']}；推导 {obj['totals']['solutions']}；操作 {obj['totals']['operations']}；工具 {obj['totals']['tools']}；增补 {obj['totals']['supplements']}",
+             f"- 研究案例 {obj['totals']['research_cases']}；推导 {obj['totals']['solutions']}；操作 {obj['totals']['operations']}；工具 {obj['totals']['tools']}；方法档案 {obj['totals']['methods']}；增补 {obj['totals']['supplements']}",
              f"- 独立数学审核记录：{obj['totals']['independent_math_review_records']}；学生实证记录：{obj['totals']['student_evidence_records']}（当前全库缺口）", "",
-             "| 章 | 标题 | 小节 | 有案例 | 推导 | 操作 | 工具 | 增补 |", "|---|---|---:|---:|---:|---:|---:|---:|"]
+             "| 章 | 标题 | 小节 | 有案例 | 推导 | 操作 | 工具 | 方法 | 增补 |", "|---|---|---:|---:|---:|---:|---:|---:|---:|"]
     for c in obj["chapters"]:
-        lines.append(f"| {c['chapter_id']} | {c['chapter_title']} | {c['sections']} | {c['with_research_case']} | {c['solutions']} | {c['operations']} | {c['tools']} | {c['supplements']} |")
+        lines.append(f"| {c['chapter_id']} | {c['chapter_title']} | {c['sections']} | {c['with_research_case']} | {c['solutions']} | {c['operations']} | {c['tools']} | {c['methods']} | {c['supplements']} |")
     lines += ["", "## 逐节数据", "",
-              "| 小节 | 标题 | 出处 | 已核题面链接 | 主档 | 推导 | 操作 | 工具 | 增补 | 补充案例 | 独立数学审核 | 学生实证 |",
-              "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
+              "| 小节 | 标题 | 出处 | 已核题面链接 | 主档 | 推导 | 操作 | 工具 | 方法 | 增补 | 补充案例 | 独立数学审核 | 学生实证 |",
+              "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
     for r in obj["sections"]:
-        lines.append(f"| {r['id']} | {r['title']} | {r['reference_count']} | {r['statement_checked_links']} | {r['research_case_count']} | {r['solution_count']} | {r['operation_count']} | {r['tool_count']} | {r['supplement_count']} | {r['supplementary_case_count']} | {r['independent_math_review_count']} | {r['student_evidence_records']} |")
+        lines.append(f"| {r['id']} | {r['title']} | {r['reference_count']} | {r['statement_checked_links']} | {r['research_case_count']} | {r['solution_count']} | {r['operation_count']} | {r['tool_count']} | {r['method_research_count']} | {r['supplement_count']} | {r['supplementary_case_count']} | {r['independent_math_review_count']} | {r['student_evidence_records']} |")
     return "\n".join(lines) + "\n"
 
 

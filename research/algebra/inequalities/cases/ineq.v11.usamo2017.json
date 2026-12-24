@@ -7,7 +7,8 @@
   "application_level": "constructive",
   "application_level_scope": "focal task, not learner measurement",
   "sections": [
-    "4.2"
+    "4.2",
+    "2.6"
   ],
   "source": {
     "document": "代数不等式校对用稿",
@@ -48,6 +49,40 @@
           "relationship": "source-informed research association"
         }
       ]
+    },
+    {
+      "id": "ineq.v11.usamo2017.v19.s1",
+      "method": "均值控制补余项",
+      "sections": [
+        "2.6"
+      ],
+      "proof": "对 t>0，由 AM–GM 得 t³+4=t³/2+t³/2+4≥3t²。因此 1/(t³+4)=1/4−t³/[4(t³+4)]≥1/4−t/12；t=0 直接成立。乘 a 并循环求和，S≥1−(a+c)(b+d)/12≥2/3。取(2,2,0,0)达到。",
+      "mechanism": "通过补余项把立方分母降为线性截线",
+      "strategy_group": "截线后循环重组",
+      "prerequisites": [
+        "AM–GM",
+        "分式拆项"
+      ],
+      "teaching_comparison": "与原截线证书同一局部估计，区别在于如何发现；先拆成常数减非负分式，再用均值降幂。",
+      "source_pdf_pages": [],
+      "origin": "verified bank solution, shuzhimi 加试:2648; AI re-derived; original §2.6 proof association pending",
+      "operation_ids": [
+        "ineq.v11.usamo2017.v19.op1"
+      ],
+      "method_links": [
+        {
+          "section": "2.6",
+          "relationship": "proof-level research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "a,b,c,d≥0，和4",
+        "invariant": "同一截线余量",
+        "progress": "AM–GM 降幂",
+        "closure": "t=0另验；(2,2,0,0)取等",
+        "termination": "不涉及迭代；有限代数或求和推导。"
+      },
+      "mathematical_review": "AI re-derived from audit; not independently reviewed"
     }
   ],
   "operations": [
@@ -103,11 +138,40 @@
       "teaching_status": "research hypothesis; no student evidence",
       "id": "ineq.v11.usamo2017.op3",
       "solution_id": "ineq.v11.usamo2017.s1"
+    },
+    {
+      "id": "ineq.v11.usamo2017.v19.op1",
+      "solution_id": "ineq.v11.usamo2017.v19.s1",
+      "name": "拆常数并降幂",
+      "role": "breakthrough",
+      "mathematical_content": "1/(t³+4)=1/4−t³/[4(t³+4)]≥1/4−t/12",
+      "prerequisites": [
+        "AM–GM"
+      ],
+      "four_dimensions": {
+        "knowledge": "AM–GM",
+        "operation": "1/(t³+4)=1/4−t³/[4(t³+4)]≥1/4−t/12",
+        "discovery": "希望循环乘积可因式分解，故把分母估计转化为线性项。",
+        "understanding": "除以t²前先处理零点。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     }
   ],
   "discovery": "相邻积上界在两组和各2时达到；尝试边界两相邻变量2。；线性界乘相邻变量后出现恰可分组的边和。",
   "mathematical_review": "AI re-derived, not independently reviewed",
   "teaching_review": "hypothesis_only",
-  "database_links": [],
+  "database_links": [
+    {
+      "bank": "shuzhimi",
+      "id": 10567,
+      "source_id": "加试:2648",
+      "raw_score": 3.3,
+      "statement_match": "AI checked mathematical statement against local bank; not official-source verification",
+      "source": "美国数学奥林匹克2017第6题",
+      "calibrated_score": 3.3,
+      "question_snapshot": "设非负实数 $a, b, c, d$ 满足 $a + b + c + d = 4$。求 $\\frac{a}{b^3 + 4} + \\frac{b}{c^3 + 4} + \\frac{c}{d^3 + 4} + \\frac{d}{a^3 + 4}$ 的最小值。",
+      "question_sha256": "0d30929a282ccff9d18991dcf4701bca900db249ed9f2dfb82798169aa34e568"
+    }
+  ],
   "annotation_status": "v1.1 detailed"
 }

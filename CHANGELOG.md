@@ -1,5 +1,32 @@
 # Changelog
 
+## [2.2.0] — 2026-12-24
+
+并入 **v1.9 不等式专题内容审校（第一批）**。
+
+### v2.1 内容审稿的后续应用
+
+- 6 条 summary 采用 `review.proposed_content_edits`（5.10/7.2/8.7/8.9/3.6/3.10）；v1.9 文本保留在 `summary_v19_audited`。
+- `ineq.v16.polish1999.op1` 两个字段改为 review 指定公式（保留示性条件下标）。
+- 删除 4 条非题名碎片 references：references 879→875、唯一 label 741→737。
+- crosswalk：10 条状态改 `case_statement_links_checked`；补 88 条反向 `case_ids`（1 条异名映射）。
+- `audit/content-review-v21.json`、`docs/content-review-v21.md`、`audit/content-review-v21-followup.json` 存档；25 条 cross-section 同名仍为 pending，不自动认定同题。
+
+### Added
+
+- `method-research.json`：8 份方法档案（3.7 加权均值、3.9 范数比较、3.10 闵可夫斯基、3.11 奥采尔、5.10 部分和平方核、7.2 根的位置比较、8.7 循环分式恒等式、8.9 三元交错多项式）——原理、证明、识别条件、失败边界、案例引用、review/teaching 状态。
+- `audit/audit-v19.json`、`audit/body-headings-v19.json`：审校清单（824 行题头索引；31 个 cross-section 待核候选；87 个反向题名关联；1 个未决）。
+- CLI：`research methods [--section]`、`research method <id>`、`research audit`；`research section <id>` 返回 `methods`。
+- sections 新字段 `method_research_ids[]`；coverage 新 `method_research_count` / `totals.methods`。
+
+### Changed (v1.9 审校结果)
+
+- 12 份案例修订（after-canonical-sha256 全部匹配）；11 条方法目录更新（3 条补 research_case_ids；8 条升级 `summary` 为数学修订摘要并保留 `prior_extracted_summary`）；89 条 crosswalk 更新。
+- **推导 271 → 275**；**操作 702 → 709**；**详细标注 624 → 637**；**变换证书 167 → 171**；case 的 database_links **89 → 91**（86 案）；crosswalk checked_links 仍为 89。案例 246、专题 87、工具 9、增补 15、115/115 节覆盖不变。
+- 计数：`research_stats` 增加 `methods` 8、`body_headings` 824、`pending_cross_section` 31；新增 `research_methods`、`audit_body_headings` 由 manifest 管理。
+- 证据边界不变：`math_review` 仍为 AI 自检/未独立审核；`student_evidence` 0；audit 的 5 项 `not_done` 公开保留（跨节候选待核、72 个旧简略操作缺四维、无独立专家审核等）。
+
+
 ## [2.1.0] — 2026-12-24
 
 并入 v1.6（第 9 章）、v1.7（第 10 章）、v1.8（第 11–12 章）研究增量，并按 v2.0 审查意见完成检索与校验增强。

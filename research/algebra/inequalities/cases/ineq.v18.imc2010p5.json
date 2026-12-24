@@ -36,7 +36,7 @@
         "Gram矩阵",
         "行列式"
       ],
-      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "teaching_comparison": "Gram 法解释任意维相关矩阵的正整数逐项幂保持半正定；该题本身不必使用矩阵，见初等版。",
       "source_pdf_pages": [
         618,
         619
@@ -60,6 +60,43 @@
         "closure": "n=1原约束；全1取等；不分类所有幂次等号。",
         "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
       }
+    },
+    {
+      "id": "ineq.v18.imc2010p5.v19.s1",
+      "method": "配方、幂差分解与柯西",
+      "sections": [
+        "12.8"
+      ],
+      "proof": "条件等价于 (a−bc)²≤(1−b²)(1−c²)。对 n≥1，|a^n−(bc)^n|≤|a−bc|Σ_{j=0}^{n−1}|a|^{n−1−j}|bc|^j≤√[(1−b²)(1−c²)]Σ|b|^j|c|^j≤√[(1−b²)Σ b^{2j}·(1−c²)Σ c^{2j}]=√[(1−b^{2n})(1−c^{2n})]。最后使用有限几何和乘积恒等式，不除以1−b²或1−c²，故端点仍成立。平方并展开即结论。",
+      "mechanism": "同一配方证书由幂差与柯西传递",
+      "strategy_group": "ineq.v18.imc2010p5.v19.2",
+      "prerequisites": [
+        "配方",
+        "幂差因式分解",
+        "柯西",
+        "有限等比和"
+      ],
+      "teaching_comparison": "先将条件与目标都对 a 配方，再比较 a−bc 和 a^n−(bc)^n；直接展开高次多项式反而遮蔽结构。",
+      "source_pdf_pages": [],
+      "origin": "new elementary alternative supplied by audit; independently of source proof, AI re-derived",
+      "operation_ids": [
+        "ineq.v18.imc2010p5.v19.op1",
+        "ineq.v18.imc2010p5.v19.op2"
+      ],
+      "method_links": [
+        {
+          "section": "12.8",
+          "relationship": "proof-level research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "a,b,c∈[−1,1]，n正整数",
+        "invariant": "配方后为平方距离界",
+        "progress": "幂差和由柯西分离 b,c",
+        "closure": "有限几何和在端点不需除法",
+        "termination": "不涉及迭代；有限代数或求和推导。"
+      },
+      "mathematical_review": "AI re-derived from audit; not independently reviewed"
     }
   ],
   "operations": [
@@ -117,11 +154,60 @@
         "understanding": "不是普通矩阵幂"
       },
       "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.imc2010p5.v19.op1",
+      "solution_id": "ineq.v18.imc2010p5.v19.s1",
+      "name": "同时配方条件和目标",
+      "role": "breakthrough",
+      "mathematical_content": "(a−bc)²≤(1−b²)(1−c²)",
+      "prerequisites": [
+        "配方"
+      ],
+      "four_dimensions": {
+        "knowledge": "配方",
+        "operation": "(a−bc)²≤(1−b²)(1−c²)",
+        "discovery": "目标的幂次形式与条件同型。",
+        "understanding": "右端非负，平方根合法。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.imc2010p5.v19.op2",
+      "solution_id": "ineq.v18.imc2010p5.v19.s1",
+      "name": "幂差桥梁与分离",
+      "role": "breakthrough",
+      "mathematical_content": "Σ|b|^j|c|^j≤√(Σb^{2j}Σc^{2j})",
+      "prerequisites": [
+        "幂差分解",
+        "柯西"
+      ],
+      "four_dimensions": {
+        "knowledge": "幂差分解；柯西",
+        "operation": "Σ|b|^j|c|^j≤√(Σb^{2j}Σc^{2j})",
+        "discovery": "幂差因式的每项可由 |a|≤1 降为 b,c 的乘积。",
+        "understanding": "利用有限和乘积恒等式保留 ±1 端点。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     }
   ],
   "discovery": "题面正是相关矩阵行列式",
   "mathematical_review": "AI re-derived; not independently reviewed",
   "teaching_review": "hypothesis_only",
   "database_links": [],
-  "annotation_status": "v1.8 detailed"
+  "annotation_status": "v1.8 detailed",
+  "prerequisite_assessment": {
+    "source_method": [
+      "Gram矩阵",
+      "张量幂"
+    ],
+    "elementary_alternative": "ineq.v18.imc2010p5.v19.s1",
+    "known_lower_prerequisites": [
+      "高中代数",
+      "数列",
+      "柯西"
+    ],
+    "advanced_value": "一般相关矩阵的整数逐项幂保持半正定",
+    "status": "研究判断，不是赛事规则或最低先修的证明"
+  }
 }

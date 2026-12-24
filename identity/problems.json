@@ -1,15 +1,15 @@
 {
  "schema": "olympiad-kb/problem-identity@2.1",
- "version": "2.1.0",
+ "version": "2.2.0",
  "generated": "2026-12-24",
  "counts": {
   "identities": 283,
   "with_teaching": 39,
   "with_research": 246,
-  "with_bank_record": 96,
+  "with_bank_record": 98,
   "cross_module_linked": 2,
-  "module_linked_to_bank": 94,
-  "single_module": 187
+  "module_linked_to_bank": 96,
+  "single_module": 185
  },
  "notice": "身份索引仅汇拢既有显式关联（教学 source_id / 研究 database_links）与规范化标题匹配；不替代各模块 ID，也不重新核验题面。",
  "identities": [
@@ -2449,16 +2449,38 @@
    "label": "USAMO 2017 P6",
    "aliases": [
     "ineq.v11.usamo2017",
-    "USAMO 2017 P6"
+    "USAMO 2017 P6",
+    "加试:2648",
+    "美国数学奥林匹克2017第6题"
    ],
    "teaching_problem_ids": [],
    "research_case_ids": [
     "ineq.v11.usamo2017"
    ],
-   "bank_records": [],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:2648",
+     "source": "美国数学奥林匹克2017第6题",
+     "contest": "美国数学奥林匹克",
+     "year": 2017,
+     "number": 6,
+     "raw_score": 3.3,
+     "difficulty": 5
+    }
+   ],
    "external_source_ids": [],
-   "status": "single_module",
-   "evidence": []
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v11.usamo2017",
+     "bank": "shuzhimi",
+     "source_id": "加试:2648",
+     "statement_match": "AI checked mathematical statement against local bank; not official-source verification",
+     "question_sha256": "0d30929a282ccff9d18991dcf4701bca900db249ed9f2dfb82798169aa34e568"
+    }
+   ]
   },
   {
    "id": "ineq.v11.usatst2004",
@@ -6231,16 +6253,38 @@
    "label": "高联2025 P2",
    "aliases": [
     "ineq.v18.gaolian2025p2",
-    "高联2025 P2"
+    "高联2025 P2",
+    "加试:843",
+    "高联二试2025A第2题"
    ],
    "teaching_problem_ids": [],
    "research_case_ids": [
     "ineq.v18.gaolian2025p2"
    ],
-   "bank_records": [],
+   "bank_records": [
+    {
+     "bank": "shuzhimi",
+     "source_id": "加试:843",
+     "source": "高联二试2025A第2题",
+     "contest": "高联二试",
+     "year": 2025,
+     "number": 2,
+     "raw_score": 4.4,
+     "difficulty": 5
+    }
+   ],
    "external_source_ids": [],
-   "status": "single_module",
-   "evidence": []
+   "status": "module_linked_to_bank",
+   "evidence": [
+    {
+     "kind": "research_database_link",
+     "research_case_id": "ineq.v18.gaolian2025p2",
+     "bank": "shuzhimi",
+     "source_id": "加试:843",
+     "statement_match": "AI checked mathematical statement against local bank; not official-source verification",
+     "question_sha256": "1e02710a9dea4003ec7047956d7139451c45194fdc168cc04eea23912eac1f13"
+    }
+   ]
   },
   {
    "id": "ineq.v18.german1983p3",

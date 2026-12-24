@@ -116,7 +116,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "1.2",
@@ -202,7 +203,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "1.3",
@@ -228,7 +230,8 @@
   "status": "representative_case_researched",
   "research_case_ids": [
    "ineq.v1.romania2018",
-   "ineq.v1.apmo2005"
+   "ineq.v1.apmo2005",
+   "ineq.v17.gaolian2005p2"
   ],
   "references": [
    {
@@ -336,7 +339,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "1.4",
@@ -464,7 +468,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "1.5",
@@ -529,7 +534,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "1.6",
@@ -605,7 +611,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "1.7",
@@ -664,7 +671,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "1.8",
@@ -717,7 +725,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "2.1",
@@ -822,7 +831,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "2.2",
@@ -917,7 +927,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "2.3",
@@ -1012,7 +1023,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "2.4",
@@ -1068,7 +1080,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "2.5",
@@ -1142,7 +1155,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "2.6",
@@ -1167,7 +1181,8 @@
   },
   "status": "representative_case_researched",
   "research_case_ids": [
-   "ineq.v1.csemo2017"
+   "ineq.v1.csemo2017",
+   "ineq.v11.usamo2017"
   ],
   "references": [
    {
@@ -1229,7 +1244,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "2.7",
@@ -1300,7 +1316,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "2.8",
@@ -1389,7 +1406,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "3.1",
@@ -1463,7 +1481,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "3.2",
@@ -1564,7 +1583,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "3.3",
@@ -1674,7 +1694,8 @@
   ],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "3.4",
@@ -1763,7 +1784,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "3.5",
@@ -1788,7 +1810,8 @@
   },
   "status": "representative_case_researched",
   "research_case_ids": [
-   "ineq.v11.imo2000p2"
+   "ineq.v11.imo2000p2",
+   "ineq.v17.gaolian2005p2"
   ],
   "references": [
    {
@@ -1902,15 +1925,16 @@
   ],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "3.6",
   "chapter_id": 3,
   "chapter_title": "各种不等式",
   "title": "米尔黑德不等式",
-  "summary": "利用乘积条件补齐单项式的次数，将目标转化为对称幂和之间的比较，再按指数向量的优超关系应用Muirhead 不等式。",
-  "summary_status": "layout_extracted_candidate",
+  "summary": "在非负变量上比较次数相同的对称单项式平均。将指数向量降序排列，逐个比较前缀和并核实总和相等，例如 (5,0,0) 优超 (3,1,1)。循环和须先判断能否改写成完整对称平均。",
+  "summary_status": "AI mathematical revision based on v2.1 content audit; not verbatim source",
   "summary_pdf_pages": [
    125
   ],
@@ -1943,27 +1967,24 @@
     "candidate_case_ids": [
      "ineq.v11.mrO398"
     ]
-   },
-   {
-    "label": "i ≥(P4",
-    "status": "listed_unverified",
-    "pdf_page": null,
-    "candidate_case_ids": []
    }
   ],
-  "reference_count": 3,
+  "reference_count": 2,
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": [],
+  "summary_v19_audited": "利用乘积条件补齐单项式的次数，将目标转化为对称幂和之间的比较，再按指数向量的优超关系应用Muirhead 不等式。",
+  "prior_extracted_summary": "利用乘积条件补齐单项式的次数，将目标转化为对称幂和之间的比较，再按指数向量的优超关系应用Muirhead 不等式。"
  },
  {
   "id": "3.7",
   "chapter_id": 3,
   "chapter_title": "各种不等式",
   "title": "加权平均值不等式",
-  "summary": "加权平均值不等式的一些使用技巧",
-  "summary_status": "layout_extracted_candidate",
+  "summary": "x_i>0，w_i≥0，Σw_i=1 时 Σw_ix_i≥∏x_i^{w_i}。零权忽略；正权项全相等取等。 权重与指数、分母系数或目标线性约束相配。 权未归一或含负权不能直接套。例如权2,2、x=y=3，未经归一的加权和12小于乘积81。",
+  "summary_status": "AI mathematical revision based on audit and existing cases; not verbatim source",
   "summary_pdf_pages": [
    127
   ],
@@ -2032,7 +2053,11 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "prior_extracted_summary": "加权平均值不等式的一些使用技巧",
+  "method_research_ids": [
+   "ineq.v19.method.3.7"
+  ]
  },
  {
   "id": "3.8",
@@ -2109,15 +2134,16 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "3.9",
   "chapter_id": 3,
   "chapter_title": "各种不等式",
   "title": "范数不等式",
-  "summary": "范数不等式的使用技巧。",
-  "summary_status": "layout_extracted_candidate",
+  "summary": "有限向量，0<p<q： (Σ|x_i|^q)^{1/q}≤(Σ|x_i|^p)^{1/p}；非零时等号仅至多一个非零分量。 同一列的不同幂和；先归一到 p 次幂和为1。 有符号奇次和不是范数；p<1 时不能引用范数三角不等式。",
+  "summary_status": "AI mathematical revision based on audit and existing cases; not verbatim source",
   "summary_pdf_pages": [
    140
   ],
@@ -2189,15 +2215,19 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "prior_extracted_summary": "范数不等式的使用技巧。",
+  "method_research_ids": [
+   "ineq.v19.method.3.9"
+  ]
  },
  {
   "id": "3.10",
   "chapter_id": 3,
   "chapter_title": "各种不等式",
   "title": "闵可夫斯基不等式",
-  "summary": "Minkowski 不等式的使用技巧。",
-  "summary_status": "layout_extracted_candidate",
+  "summary": "尝试将每一项写成向量长度，检查各坐标之和是否恰好受条件控制。欧氏范数三角不等式取等要求所有非零向量同向。",
+  "summary_status": "AI mathematical revision based on audit and existing cases; not verbatim source",
   "summary_pdf_pages": [
    144
   ],
@@ -2254,15 +2284,20 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "prior_extracted_summary": "Minkowski 不等式的使用技巧。",
+  "method_research_ids": [
+   "ineq.v19.method.3.10"
+  ],
+  "summary_v19_audited": "欧氏向量 ||Σv_i||₂≤Σ||v_i||₂；取等当且仅当所有非零向量同向。 根式可识别为长度，分量和受控。 仅共线不够，v 与−v抵消；不能把方向条件删去。"
  },
  {
   "id": "3.11",
   "chapter_id": 3,
   "chapter_title": "各种不等式",
   "title": "奥采尔不等式",
-  "summary": "Aczel 不等式的使用技巧。",
-  "summary_status": "layout_extracted_candidate",
+  "summary": "a₀>||a||₂，b₀>||b||₂ 时 (a₀b₀−a·b)²≥(a₀²−||a||²)(b₀²−||b||²)。取等当 a/a₀=b/b₀。 两个正的平方差及内积差，先归一首项。 脱离正锥域不能直接使用；取 a₀=b₀=1、a=(2,0)、b=(0,2)，左1而右9。",
+  "summary_status": "AI mathematical revision based on audit and existing cases; not verbatim source",
   "summary_pdf_pages": [
    148
   ],
@@ -2327,7 +2362,11 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "prior_extracted_summary": "Aczel 不等式的使用技巧。",
+  "method_research_ids": [
+   "ineq.v19.method.3.11"
+  ]
  },
  {
   "id": "3.12",
@@ -2434,7 +2473,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "4.1",
@@ -2520,7 +2560,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "4.2",
@@ -2609,7 +2650,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "4.3",
@@ -2735,7 +2777,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "4.4",
@@ -2830,7 +2873,8 @@
   "summary_v06": "根据变量范围与预期取等点构造带重根的局部多项式，使差值分解为符号确定的因子，再",
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "4.5",
@@ -2920,7 +2964,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "4.6",
@@ -3004,7 +3049,8 @@
   "summary_v06": "选取位于同一标杆一侧的两个数，使其偏差乘积非负，据此建立局部不等式，再借助题",
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "4.7",
@@ -3086,7 +3132,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "4.8",
@@ -3145,7 +3192,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "4.9",
@@ -3222,7 +3270,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "4.10",
@@ -3286,7 +3335,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "4.11",
@@ -3369,7 +3419,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "5.1",
@@ -3494,7 +3545,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "5.2",
@@ -3617,7 +3669,8 @@
   ],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "5.3",
@@ -3675,7 +3728,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "5.4",
@@ -3741,7 +3795,8 @@
   ],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "5.5",
@@ -3814,7 +3869,8 @@
   ],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "5.6",
@@ -3884,7 +3940,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "5.7",
@@ -3961,7 +4018,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "5.8",
@@ -4037,7 +4095,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "5.9",
@@ -4136,15 +4195,16 @@
   ],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "5.10",
   "chapter_id": 5,
   "chapter_title": "代数变形",
   "title": "部分和平方分解",
-  "summary": "这是一个在和式恒等变形中，先将二重求和变为一重求和，再利用换元处理如下两类和式的技巧：",
-  "summary_status": "layout_extracted_candidate",
+  "summary": "遇到 min(i,j) 核时，以 min(i,j)=Σ_{k=1}^n 1_{k≤i}1_{k≤j} 交换求和，得到 Σ_{i,j} min(i,j)x_i x_j=Σ_k(Σ_{i=k}^n x_i)²。类似地，n+1−max(i,j) 对应前缀和平方。",
+  "summary_status": "AI mathematical revision based on audit and existing cases; not verbatim source",
   "summary_pdf_pages": [
    279
   ],
@@ -4213,7 +4273,12 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "prior_extracted_summary": "这是一个在和式恒等变形中，先将二重求和变为一重求和，再利用换元处理如下两类和式的技巧：",
+  "method_research_ids": [
+   "ineq.v19.method.5.10"
+  ],
+  "summary_v19_audited": "实数 x_i：Σ_{i,j=1}^n min(i,j)x_ix_j=Σ_{k=1}^n(Σ_{i≥k}x_i)²≥0，等号当且仅当全零。 系数 min(i,j) 表示两个下标共有的阈值个数。 x_i 可有负号，不能随意补交叉项；若增量权重为负则一般不再非负。"
  },
  {
   "id": "6.1",
@@ -4305,7 +4370,8 @@
   ],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "6.2",
@@ -4372,7 +4438,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "6.3",
@@ -4446,7 +4513,8 @@
   ],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "6.4",
@@ -4521,7 +4589,8 @@
   "summary_v06": "再把归纳所得结论还原到原数组。",
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "6.5",
@@ -4587,7 +4656,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "7.1",
@@ -4658,15 +4728,16 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "7.2",
   "chapter_id": 7,
   "chapter_title": "不等式中的调整法",
   "title": "极值点偏移",
-  "summary": "“极值点偏移”已经是一个被广泛接受的名字，大概率会沿用。",
-  "summary_status": "source_checked; source editorial note rather than mathematical summary",
+  "summary": "比较两个方程的根时，先锁定根所在区间和单调性。把一个方程的根代入另一方程，以函数值差的符号确定根的相对位置。",
+  "summary_status": "AI mathematical revision based on audit and existing cases; not verbatim source",
   "summary_pdf_pages": [
    320
   ],
@@ -4722,7 +4793,12 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "prior_extracted_summary": "“极值点偏移”已经是一个被广泛接受的名字，大概率会沿用。",
+  "method_research_ids": [
+   "ineq.v19.method.7.2"
+  ],
+  "summary_v19_audited": "若 G 在包含两根 u,v 的区间严格递增且 G(v)=T，则 G(u)<T ⇔ u<v；递减时反向。 两个方程难显式求根，但可比较同一函数在根处的值。 先确定共同单调区间，否则 G(t)=t² 在−2与1处不能按大小判断根次序。"
  },
  {
   "id": "7.3",
@@ -4796,7 +4872,8 @@
   ],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "7.4",
@@ -4879,7 +4956,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "7.5",
@@ -4961,7 +5039,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "7.6",
@@ -5070,7 +5149,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "7.7",
@@ -5170,19 +5250,14 @@
     "status": "listed_unverified",
     "pdf_page": 352,
     "candidate_case_ids": []
-   },
-   {
-    "label": "而p 有界时，三个变量都介于1/p2 与p 之间。因此F 在正数约束面上能取得最小值。",
-    "status": "listed_unverified",
-    "pdf_page": null,
-    "candidate_case_ids": []
    }
   ],
-  "reference_count": 13,
+  "reference_count": 12,
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "7.8",
@@ -5279,7 +5354,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "8.1",
@@ -5358,7 +5434,8 @@
    "ineq.v15.supp.imo2008p2"
   ],
   "tool_ids": [],
-  "supplementary_case_ids": []
+  "supplementary_case_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "8.2",
@@ -5416,7 +5493,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "8.3",
@@ -5494,7 +5572,8 @@
   ],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "8.4",
@@ -5555,7 +5634,8 @@
   ],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "8.5",
@@ -5639,7 +5719,8 @@
    "ineq.v15.supp.cgmo2005"
   ],
   "tool_ids": [],
-  "supplementary_case_ids": []
+  "supplementary_case_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "8.6",
@@ -5717,15 +5798,16 @@
   ],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "8.7",
   "chapter_id": 8,
   "chapter_title": "三元不等式",
   "title": "循环分式恒等式",
-  "summary": "如果abc = 1 则有恒等式P",
-  "summary_status": "layout_extracted_candidate",
+  "summary": "正数 a,b,c 满足 abc=1 时，Σ_cyc 1/(1+a+ab)=1。三项统一分母 1+a+ab 后，分子依次为 1、a、ab。一般情形设 x_i=P_{i+1}/P_i，利用循环前缀积化为同一分母。",
+  "summary_status": "AI mathematical revision based on audit and existing cases; not verbatim source",
   "summary_pdf_pages": [
    392
   ],
@@ -5809,7 +5891,12 @@
    "ineq.v15.supp.ctst2005p6"
   ],
   "tool_ids": [],
-  "supplementary_case_ids": []
+  "supplementary_case_ids": [],
+  "prior_extracted_summary": "如果abc = 1 则有恒等式P",
+  "method_research_ids": [
+   "ineq.v19.method.8.7"
+  ],
+  "summary_v19_audited": "a,b,c>0，abc=1 时 Σ_cyc 1/(1+a+ab)=1。多元正数乘积1时，完整循环前缀乘积分母倒数之和为1。 乘积约束使循环分母可统一。 短前缀通常不是恒等1；允许负数时可能分母为0。"
  },
  {
   "id": "8.8",
@@ -5891,15 +5978,16 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "8.9",
   "chapter_id": 8,
   "chapter_title": "三元不等式",
   "title": "三次曲线恒等式",
-  "summary": "把三元交错三次式或三次曲线的共线条件因式分解为三个差因子与变量和的乘积，再用条件控制其符号、零点或大小。",
-  "summary_status": "layout_extracted_candidate",
+  "summary": "先判总次数。三元交错多项式含因子 (a−b)(b−c)(c−a)。齐次三次时商是常数，齐次四次时商为常数乘 (a+b+c)。另可把三次曲线上的共线条件转为三次方程，利用韦达关系处理。",
+  "summary_status": "AI mathematical revision based on audit and existing cases; not verbatim source",
   "summary_pdf_pages": [
    401
   ],
@@ -5973,7 +6061,12 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "prior_extracted_summary": "把三元交错三次式或三次曲线的共线条件因式分解为三个差因子与变量和的乘积，再用条件控制其符号、零点或大小。",
+  "method_research_ids": [
+   "ineq.v19.method.8.9"
+  ],
+  "summary_v19_audited": "交错齐次多项式含 Δ=(a−b)(b−c)(c−a)。三次商为常数；四次商为常数倍(a+b+c)。Polish 1952 P3 表达式为四次而非三次，恰为 Δ(a+b+c)。 交换两变量变号；检查相等超平面与总次数。 仅循环对称不必交错；a³+b³+c³不含Δ。"
  },
  {
   "id": "8.10",
@@ -6050,7 +6143,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "9.1",
@@ -6138,7 +6232,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "9.2",
@@ -6219,7 +6314,8 @@
    "ineq.v16.supp.zhautykov2019"
   ],
   "tool_ids": [],
-  "supplementary_case_ids": []
+  "supplementary_case_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "9.3",
@@ -6284,7 +6380,8 @@
   "summary_v06": "将待估复数或向量表示为另一组量的线性组合，选择相互补足的系数应用三角不等式，再",
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "9.4",
@@ -6372,7 +6469,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "9.5",
@@ -6445,7 +6543,8 @@
    "ineq.v16.supp.korea2016"
   ],
   "tool_ids": [],
-  "supplementary_case_ids": []
+  "supplementary_case_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "9.6",
@@ -6518,7 +6617,8 @@
   ],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "9.7",
@@ -6600,7 +6700,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "9.8",
@@ -6708,7 +6809,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "9.9",
@@ -6809,7 +6911,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "9.10",
@@ -6879,21 +6982,16 @@
     "status": "listed_unverified",
     "pdf_page": 459,
     "candidate_case_ids": []
-   },
-   {
-    "label": "OPn 是单位向量，其中P1, P2, · · · , Pn 与l 在同一平",
-    "status": "listed_unverified",
-    "pdf_page": null,
-    "candidate_case_ids": []
    }
   ],
-  "reference_count": 8,
+  "reference_count": 7,
   "flagged_problem_refs": [],
   "supplement_ids": [
    "ineq.v16.supp.cmo1986"
   ],
   "tool_ids": [],
-  "supplementary_case_ids": []
+  "supplementary_case_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "9.11",
@@ -6970,7 +7068,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "9.12",
@@ -7048,7 +7147,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "10.1",
@@ -7107,7 +7207,8 @@
   "flagged_problem_refs": [],
   "supplement_ids": [],
   "tool_ids": [],
-  "supplementary_case_ids": []
+  "supplementary_case_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "10.2",
@@ -7172,21 +7273,16 @@
     "status": "listed_unverified",
     "pdf_page": 478,
     "candidate_case_ids": []
-   },
-   {
-    "label": "j=1 xj = P1981",
-    "status": "listed_unverified",
-    "pdf_page": null,
-    "candidate_case_ids": []
    }
   ],
-  "reference_count": 7,
+  "reference_count": 6,
   "flagged_problem_refs": [],
   "supplement_ids": [
    "ineq.v17.supp.imosl1997q19"
   ],
   "tool_ids": [],
-  "supplementary_case_ids": []
+  "supplementary_case_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "10.3",
@@ -7250,7 +7346,8 @@
   "flagged_problem_refs": [],
   "supplement_ids": [],
   "tool_ids": [],
-  "supplementary_case_ids": []
+  "supplementary_case_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "10.4",
@@ -7321,7 +7418,8 @@
   "flagged_problem_refs": [],
   "supplement_ids": [],
   "tool_ids": [],
-  "supplementary_case_ids": []
+  "supplementary_case_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "10.5",
@@ -7417,7 +7515,8 @@
   ],
   "supplement_ids": [],
   "tool_ids": [],
-  "supplementary_case_ids": []
+  "supplementary_case_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "10.6",
@@ -7476,7 +7575,8 @@
   "flagged_problem_refs": [],
   "supplement_ids": [],
   "tool_ids": [],
-  "supplementary_case_ids": []
+  "supplementary_case_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "10.7",
@@ -7584,7 +7684,8 @@
   "tool_ids": [
    "ineq.v17.tool.radius_discriminant"
   ],
-  "supplementary_case_ids": []
+  "supplementary_case_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "10.8",
@@ -7665,7 +7766,8 @@
   "tool_ids": [
    "ineq.v17.tool.hf"
   ],
-  "supplementary_case_ids": []
+  "supplementary_case_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "10.9",
@@ -7731,7 +7833,8 @@
   "tool_ids": [
    "ineq.v17.tool.oppenheim"
   ],
-  "supplementary_case_ids": []
+  "supplementary_case_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "10.10",
@@ -7787,7 +7890,8 @@
   "tool_ids": [
    "ineq.v17.tool.radius_discriminant"
   ],
-  "supplementary_case_ids": []
+  "supplementary_case_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "11.1",
@@ -7882,7 +7986,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "11.2",
@@ -7937,7 +8042,8 @@
   ],
   "supplement_ids": [
    "ineq.v18.supp.01"
-  ]
+  ],
+  "method_research_ids": []
  },
  {
   "id": "11.3",
@@ -8031,7 +8137,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "11.4",
@@ -8115,7 +8222,8 @@
    "ineq.v18.tool.discrete_crossing"
   ],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "11.5",
@@ -8187,7 +8295,8 @@
    "ineq.v18.tool.rounding_mass"
   ],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "11.6",
@@ -8263,7 +8372,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "11.7",
@@ -8328,7 +8438,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "11.8",
@@ -8455,7 +8566,8 @@
    "ineq.v18.supp.04",
    "ineq.v18.supp.07",
    "ineq.v18.supp.08"
-  ]
+  ],
+  "method_research_ids": []
  },
  {
   "id": "11.9",
@@ -8545,7 +8657,8 @@
    "ineq.v18.tool.graph_simplex"
   ],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "11.10",
@@ -8591,7 +8704,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "11.11",
@@ -8685,7 +8799,8 @@
   ],
   "supplement_ids": [
    "ineq.v18.supp.05"
-  ]
+  ],
+  "method_research_ids": []
  },
  {
   "id": "11.12",
@@ -8755,7 +8870,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "12.1",
@@ -8823,7 +8939,8 @@
   ],
   "supplement_ids": [
    "ineq.v18.supp.02"
-  ]
+  ],
+  "method_research_ids": []
  },
  {
   "id": "12.2",
@@ -8899,7 +9016,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "12.3",
@@ -8974,7 +9092,8 @@
    "ineq.v18.tool.monotone_chord"
   ],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "12.4",
@@ -9044,7 +9163,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "12.5",
@@ -9132,7 +9252,8 @@
   "flagged_problem_refs": [],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "12.6",
@@ -9230,7 +9351,8 @@
   ],
   "supplement_ids": [
    "ineq.v18.supp.03"
-  ]
+  ],
+  "method_research_ids": []
  },
  {
   "id": "12.7",
@@ -9355,7 +9477,8 @@
   ],
   "supplement_ids": [
    "ineq.v18.supp.06"
-  ]
+  ],
+  "method_research_ids": []
  },
  {
   "id": "12.8",
@@ -9415,7 +9538,8 @@
   ],
   "tool_ids": [],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  },
  {
   "id": "12.9",
@@ -9512,6 +9636,7 @@
    "ineq.v18.tool.finite_elimination"
   ],
   "supplementary_case_ids": [],
-  "supplement_ids": []
+  "supplement_ids": [],
+  "method_research_ids": []
  }
 ]

@@ -11,8 +11,8 @@ from olympiad_kb import paths, store, validate, version  # noqa: E402
 
 class DataIntegrityTests(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(version.__version__, "2.1.0")
-        self.assertEqual(store.load_manifest()["version"], "2.1.0")
+        self.assertEqual(version.__version__, "2.2.0")
+        self.assertEqual(store.load_manifest()["version"], "2.2.0")
 
     def test_validate_ok(self):
         result = validate.run("release")
@@ -37,9 +37,9 @@ class DataIntegrityTests(unittest.TestCase):
         sec = store.load_sections()
         self.assertEqual(len(sec), 115)
         self.assertEqual(len({s["id"] for s in sec}), 115)
-        self.assertEqual(sum(s["reference_count"] for s in sec), 879)
+        self.assertEqual(sum(s["reference_count"] for s in sec), 875)
         labels = {r["label"] for s in sec for r in s["references"]}
-        self.assertEqual(len(labels), 741)
+        self.assertEqual(len(labels), 737)
         self.assertEqual(sum(len(s["flagged_problem_refs"]) for s in sec), 42)
         self.assertTrue(any("summary_v06" in s for s in sec))
         self.assertEqual(sum(bool(s["research_case_ids"]) for s in sec), 115)
@@ -58,12 +58,39 @@ class DataIntegrityTests(unittest.TestCase):
 
     def test_research_counts(self):
         cases = store.load_cases()
-        self.assertEqual(sum(len(c["solutions"]) for c in cases), 271)
-        self.assertEqual(sum(len(c["operations"]) for c in cases), 702)
-        self.assertEqual(sum(1 for c in cases for o in c["operations"] if "mathematical_content" in o), 624)
+        self.assertEqual(sum(len(c["solutions"]) for c in cases), 275)
+        self.assertEqual(sum(len(c["operations"]) for c in cases), 709)
+        self.assertEqual(sum(1 for c in cases for o in c["operations"] if "mathematical_content" in o), 637)
         self.assertEqual(len(store.load_profiles()), 87)
         self.assertEqual(len(store.load_supplements()), 15)
         self.assertEqual(len(store.read_json(paths.INEQUALITIES / "tools.json")), 9)
+        self.assertEqual(len(store.read_json(paths.INEQUALITIES / "method-research.json")), 8)
+        self.assertEqual(len(store.read_json(paths.INEQUALITIES / "audit" / "body-headings-v19.json")), 824)
+
+    def test_v21_content_review_applied(self):
+        sec = {s["id"]: s for s in store.load_sections()}
+        # review proposed summary adopted
+        self.assertTrue(sec["3.6"]["summary"].startswith("在非负变量上比较次数相同的对称单项式平均"))
+        self.assertTrue(sec["3.10"]["summary"].startswith("尝试将每一项写成向量长度"))
+        # fragments are not section references anymore
+        for sid, label in (("3.6", "i ≥(P4"),
+                           ("7.7", "而p 有界时，三个变量都介于1/p2 与p 之间。因此F 在正数约束面上能取得最小值。"),
+                           ("9.10", "OPn 是单位向量，其中P1, P2, · · · , Pn 与l 在同一平"),
+                           ("10.2", "j=1 xj = P1981")):
+            self.assertNotIn(label, [r["label"] for r in sec[sid]["references"]])
+        # operation formula restored with indicator conditions
+        c = store.read_json(paths.CASES_DIR / "ineq.v16.polish1999.json")
+        op = next(o for o in c["operations"] if o["id"] == "ineq.v16.polish1999.op1")
+        self.assertIn("1_{u>t}", op["mathematical_content"])
+        self.assertIn("1_{v>t}", op["four_dimensions"]["operation"])
+        # crosswalk statuses changed + all 88 reverse case ids exist
+        xw = store.read_json(paths.INEQUALITIES / "crosswalk" / "source-labels.json")
+        xm = {x["label"]: x for x in xw}
+        self.assertEqual(xm["USAMO 2009 P4"]["status"], "case_statement_links_checked")
+        allids = {c for x in xw for c in (x.get("case_ids") or [])}
+        for cid in ("ineq.v12.bulgaria2009", "ineq.v15.me2017"):
+            self.assertIn(cid, allids)
+        self.assertTrue((paths.INEQUALITIES / "audit" / "content-review-v21-followup.json").is_file())
 
     def test_pedagogy_layer_present(self):
         self.assertEqual(len(store.load_knowledge_nodes()), 35)

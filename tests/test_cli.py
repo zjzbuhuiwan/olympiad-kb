@@ -78,10 +78,13 @@ class CLITests(unittest.TestCase):
     def test_research_stats(self):
         st = self.jcli("research", "stats")
         self.assertEqual(st["cases"], 246)
-        self.assertEqual(st["solutions"], 271)
-        self.assertEqual(st["operations"], 702)
+        self.assertEqual(st["solutions"], 275)
+        self.assertEqual(st["operations"], 709)
         self.assertEqual(st["profiles"], 87)
         self.assertEqual(st["tools"], 9)
+        self.assertEqual(st["methods"], 8)
+        self.assertEqual(st["body_headings"], 824)
+        self.assertEqual(st["pending_cross_section"], 31)
         self.assertEqual(st["supplementary_records"], 15)
         self.assertEqual(st["sections"], 115)
         self.assertEqual(st["researched_sections"], 115)
@@ -95,6 +98,19 @@ class CLITests(unittest.TestCase):
         self.assertEqual(len(sec["cases"]), 2)
         self.assertEqual(len(sec["supplements"]), 1)
         self.assertIn("supplements", sec)
+        self.assertEqual(len(sec["methods"]), 1)
+
+    def test_v19_methods_and_audit(self):
+        ms = self.jcli("research", "methods", "--section", "8.7")
+        self.assertEqual(len(ms), 1)
+        self.assertEqual(ms[0]["id"], "ineq.v19.method.8.7")
+        m = self.jcli("research", "method", "ineq.v19.method.8.7")
+        self.assertTrue(m and m[0]["principle"])
+        audit = self.jcli("research", "audit")
+        self.assertEqual(audit["body_heading_count"], 824)
+        self.assertEqual(len(audit["pending_cross_section"]), 31)
+        sec = self.jcli("research", "section", "8.7")
+        self.assertEqual(sec["methods"][0]["name"], "循环分式恒等式")
 
     def test_research_case_catalog_section(self):
         case = self.jcli("research", "case", "ineq.v15.korea2014p7")
@@ -171,7 +187,7 @@ class CLITests(unittest.TestCase):
 
     def test_stats_command(self):
         st = self.jcli("stats")
-        self.assertEqual(st["version"], "2.1.0")
+        self.assertEqual(st["version"], "2.2.0")
 
 
 if __name__ == "__main__":

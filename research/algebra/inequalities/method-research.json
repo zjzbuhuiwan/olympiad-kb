@@ -1,0 +1,140 @@
+[
+ {
+  "id": "ineq.v19.method.3.7",
+  "section": "3.7",
+  "name": "加权均值",
+  "principle": "x_i>0，w_i≥0，Σw_i=1 时 Σw_ix_i≥∏x_i^{w_i}。零权忽略；正权项全相等取等。",
+  "proof": "由 log 凹性或有理权复制普通 AM–GM 后取极限。",
+  "recognition": "权重与指数、分母系数或目标线性约束相配。",
+  "failure": "权未归一或含负权不能直接套。例如权2,2、x=y=3，未经归一的加权和12小于乘积81。",
+  "case_ids": [
+   "ineq.v11.usamo1974"
+  ],
+  "related_sections": [],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis"
+ },
+ {
+  "id": "ineq.v19.method.3.9",
+  "section": "3.9",
+  "name": "范数比较",
+  "principle": "有限向量，0<p<q： (Σ|x_i|^q)^{1/q}≤(Σ|x_i|^p)^{1/p}；非零时等号仅至多一个非零分量。",
+  "proof": "设 t_i=|x_i|/||x||_p≤1，则 Σt_i^q≤Σt_i^p=1；零向量直接处理。",
+  "recognition": "同一列的不同幂和；先归一到 p 次幂和为1。",
+  "failure": "有符号奇次和不是范数；p<1 时不能引用范数三角不等式。",
+  "case_ids": [
+   "ineq.v11.nordic1990",
+   "ineq.v11.imosl2010"
+  ],
+  "related_sections": [],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis"
+ },
+ {
+  "id": "ineq.v19.method.3.10",
+  "section": "3.10",
+  "name": "闵可夫斯基",
+  "principle": "欧氏向量 ||Σv_i||₂≤Σ||v_i||₂；取等当且仅当所有非零向量同向。",
+  "proof": "平方展开，用内积柯西逐对估计；等号要求每对非零向量正比例。",
+  "recognition": "根式可识别为长度，分量和受控。",
+  "failure": "仅共线不够，v 与−v抵消；不能把方向条件删去。",
+  "case_ids": [
+   "ineq.v11.korea2008"
+  ],
+  "related_sections": [
+   "3.9",
+   "10.2"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis"
+ },
+ {
+  "id": "ineq.v19.method.3.11",
+  "section": "3.11",
+  "name": "奥采尔不等式",
+  "principle": "a₀>||a||₂，b₀>||b||₂ 时 (a₀b₀−a·b)²≥(a₀²−||a||²)(b₀²−||b||²)。取等当 a/a₀=b/b₀。",
+  "proof": "令 u=||a||/a₀,v=||b||/b₀<1，归一内积≤uv；(1−uv)²−(1−u²)(1−v²)=(u−v)²。结合柯西等号。",
+  "recognition": "两个正的平方差及内积差，先归一首项。",
+  "failure": "脱离正锥域不能直接使用；取 a₀=b₀=1、a=(2,0)、b=(0,2)，左1而右9。",
+  "case_ids": [
+   "ineq.v11.usatst2004"
+  ],
+  "related_sections": [
+   "3.9",
+   "2.1"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis"
+ },
+ {
+  "id": "ineq.v19.method.5.10",
+  "section": "5.10",
+  "name": "部分和平方核",
+  "principle": "实数 x_i：Σ_{i,j=1}^n min(i,j)x_ix_j=Σ_{k=1}^n(Σ_{i≥k}x_i)²≥0，等号当且仅当全零。",
+  "proof": "展开尾和平方；更一般 K(i,j)=Σ_{k≤min(i,j)}w_k，w_k≥0，得到加权平方。与9.7阈值计数相关。",
+  "recognition": "系数 min(i,j) 表示两个下标共有的阈值个数。",
+  "failure": "x_i 可有负号，不能随意补交叉项；若增量权重为负则一般不再非负。",
+  "case_ids": [
+   "ineq.v12.simon2018",
+   "ineq.v12.imosl1997q19",
+   "ineq.v12.gaolian2001"
+  ],
+  "related_sections": [
+   "9.7"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis"
+ },
+ {
+  "id": "ineq.v19.method.7.2",
+  "section": "7.2",
+  "name": "根的位置比较",
+  "principle": "若 G 在包含两根 u,v 的区间严格递增且 G(v)=T，则 G(u)<T ⇔ u<v；递减时反向。",
+  "proof": "严格单调性即保序；若只非减，则严格函数值差仍推出严格次序，但逆命题未必。",
+  "recognition": "两个方程难显式求根，但可比较同一函数在根处的值。",
+  "failure": "先确定共同单调区间，否则 G(t)=t² 在−2与1处不能按大小判断根次序。",
+  "case_ids": [
+   "ineq.v13.usamo1989",
+   "ineq.v14.usamo1993p1"
+  ],
+  "related_sections": [],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis"
+ },
+ {
+  "id": "ineq.v19.method.8.7",
+  "section": "8.7",
+  "name": "循环分式恒等式",
+  "principle": "a,b,c>0，abc=1 时 Σ_cyc 1/(1+a+ab)=1。多元正数乘积1时，完整循环前缀乘积分母倒数之和为1。",
+  "proof": "三元统一分母1+a+ab，分子1,a,ab；多元令 P₁=1,P_{i+1}=P_i x_i，则分母=(ΣP_j)/P_i。",
+  "recognition": "乘积约束使循环分母可统一。",
+  "failure": "短前缀通常不是恒等1；允许负数时可能分母为0。",
+  "case_ids": [
+   "ineq.v15.russian2004",
+   "ineq.v15.mrj253"
+  ],
+  "related_sections": [
+   "8.8"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis"
+ },
+ {
+  "id": "ineq.v19.method.8.9",
+  "section": "8.9",
+  "name": "三元交错多项式",
+  "principle": "交错齐次多项式含 Δ=(a−b)(b−c)(c−a)。三次商为常数；四次商为常数倍(a+b+c)。Polish 1952 P3 表达式为四次而非三次，恰为 Δ(a+b+c)。",
+  "proof": "交换相等变量得零，各差因子整除且互素；商对称，次数决定形式，代入(0,1,2)定系数。",
+  "recognition": "交换两变量变号；检查相等超平面与总次数。",
+  "failure": "仅循环对称不必交错；a³+b³+c³不含Δ。",
+  "case_ids": [
+   "ineq.v15.polish1952",
+   "ineq.v15.turkey2022p4"
+  ],
+  "related_sections": [
+   "8.10"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis"
+ }
+]

@@ -22,8 +22,7 @@
       "id": "ineq.v16.ctst2014p17.s1",
       "method": "利用循环差分的移位特征",
       "sections": [
-        "9.11",
-        "9.9"
+        "9.11"
       ],
       "proof": "令ω=e^{2πi/n}、Z_r=Σ zₖω^{−rk}。单位根正交给Σ|z|²=(1/n)Σ|Z|²，Σ|Δz|²=(1/n)Σ4sin²(πr/n)|Z_r|²。令M=max_r 4sin²(πr/n)，则n min|Δz|²≤Σ|Δz|²≤MΣ|z|²。偶n取r=n/2，M=4；奇n取r=(n−1)/2，M=4cos²(π/(2n))。取zₖ=ω^{rk}，每项非零且每条差同模，单一频率达到两步等号。",
       "mechanism": "循环差分频率谱与锐性",
@@ -35,7 +34,7 @@
         "Parseval",
         "极值"
       ],
-      "teaching_comparison": "按实际任务选择先修与解释方式，不预设学生能力或评分。",
+      "teaching_comparison": "单位根正交对角化循环差分；奇数时没有频率恰好等于 π。几何版用辐角闭合解释同一损失，不需傅里叶。",
       "source_pdf_pages": [
         466
       ],
@@ -48,11 +47,7 @@
       "method_links": [
         {
           "section": "9.11",
-          "relationship": "research association"
-        },
-        {
-          "section": "9.9",
-          "relationship": "research association"
+          "relationship": "DFT proof"
         }
       ],
       "transformation_certificate": {
@@ -62,6 +57,46 @@
         "closure": "最大频率构型可达",
         "termination": "有限变换"
       }
+    },
+    {
+      "id": "ineq.v16.ctst2014p17.v19.s1",
+      "method": "余弦定理、辐角闭合与凸性",
+      "sections": [
+        "9.9"
+      ],
+      "proof": "若最小相邻距离为0，结论显然；否则缩放为1。记 S=Σ|z_k|²。逐边由 |z_{k+1}−z_k|²≤2(|z_k|²+|z_{k+1}|²) 得边贡献≥1/2。偶数 n 得 S≥n/4，交替 ±1/2 取等。奇数 n≥3，取 θ_k=arg(z_{k+1}/z_k)∈[0,2π)，其和为2mπ。若所有 θ_k∈(π/2,3π/2)，由余弦定理和 2uv≤u²+v²（cosθ<0）得边贡献≥1/[2sin²(θ_k/2)]。f(t)=csc²t 在(0,π)严格凸，f″=2csc²t(1+3cot²t)>0；Jensen 及 |mπ/n−π/2|≥π/(2n) 得 S≥n/[4cos²(π/(2n))]。若某角在区间外，cosθ≥0，该边贡献≥1，其他边≥1/2，故 S≥(n+1)/4。此界足够：n=3 时 sin²(π/6)=1/4，n≥5 时 sin²(π/(2n))<π²/(4n²)<1/(n+1)（π²<10，4n²>10(n+1)）。奇数构型 z_k=e^{(n−1)kπi/n}/[2cos(π/(2n))] 非零、闭合且相邻差为1，达到所求界。",
+      "mechanism": "辐角总和的整数约束造成奇数损失",
+      "strategy_group": "ineq.v16.ctst2014p17.v19.2",
+      "prerequisites": [
+        "余弦定理",
+        "复数辐角",
+        "Jensen 凸性"
+      ],
+      "teaching_comparison": "无需 DFT，但需论证 csc² 凸性和角域分支；能用几何解释闭合条件为何导致奇偶差异。",
+      "source_pdf_pages": [
+        457,
+        458,
+        459
+      ],
+      "origin": "audit-informed re-derivation; cited source location from v2.1 audit; not verbatim transcription",
+      "operation_ids": [
+        "ineq.v16.ctst2014p17.v19.op1",
+        "ineq.v16.ctst2014p17.v19.op2"
+      ],
+      "method_links": [
+        {
+          "section": "9.9",
+          "relationship": "proof-level research association"
+        }
+      ],
+      "transformation_certificate": {
+        "domain": "n>1，循环非零复数；零差另处理",
+        "invariant": "缩放后最小差1；辐角和为2mπ",
+        "progress": "分角域下界与 Jensen",
+        "closure": "偶交替与奇数正星形构型可达",
+        "termination": "不涉及迭代；有限代数或求和推导。"
+      },
+      "mathematical_review": "AI re-derived from audit; not independently reviewed"
     }
   ],
   "operations": [
@@ -116,6 +151,42 @@
         "operation": "zₖ=ω^{rk}",
         "discovery": "单一最大特征频率消除其他能量，同时各边长相同",
         "understanding": "非零、循环合法"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.ctst2014p17.v19.op1",
+      "solution_id": "ineq.v16.ctst2014p17.v19.s1",
+      "name": "按余弦符号分角域",
+      "role": "breakthrough",
+      "mathematical_content": "cosθ≥0 时边贡献≥1；cosθ<0 时边贡献≥1/[2sin²(θ/2)]",
+      "prerequisites": [
+        "余弦定理",
+        "均值不等式"
+      ],
+      "four_dimensions": {
+        "knowledge": "余弦定理；均值不等式",
+        "operation": "cosθ≥0 时边贡献≥1；cosθ<0 时边贡献≥1/[2sin²(θ/2)]",
+        "discovery": "钝角时才能用径长平方和控制负交叉项。",
+        "understanding": "不能把钝角域估计无条件推广到锐角。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v16.ctst2014p17.v19.op2",
+      "solution_id": "ineq.v16.ctst2014p17.v19.s1",
+      "name": "辐角闭合与奇偶",
+      "role": "breakthrough",
+      "mathematical_content": "Σθ_k=2mπ；奇 n 时 |mπ/n−π/2|≥π/(2n)",
+      "prerequisites": [
+        "复数辐角",
+        "凸性"
+      ],
+      "four_dimensions": {
+        "knowledge": "复数辐角；凸性",
+        "operation": "Σθ_k=2mπ；奇 n 时 |mπ/n−π/2|≥π/(2n)",
+        "discovery": "每条边若接近反向会降低半径，闭合迫使偏离。",
+        "understanding": "还需检查区间外单边估计以及可达构型。"
       },
       "teaching_status": "research hypothesis; no student evidence"
     }

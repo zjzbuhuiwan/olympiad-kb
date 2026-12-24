@@ -7,7 +7,7 @@ ROOT=paths.REPO_ROOT; D=paths.INEQUALITIES; SOURCES=paths.SOURCES/'databases'
 def load(n):
  if n=='cases':return store.load_cases()
  if n=='catalog':return store.load_sections()
- return json.loads((D/({'profiles':'profiles.json','proof-research-pilot-v14':'reviews/proof-research-pilot.json','research-supplements-v15':'supplements.json','supplements':'supplements.json','history-index-candidates':'history/index-candidates.json','history-pages':'history/pages.json','tools':'tools.json','crosswalk':'crosswalk/source-labels.json'}[n])).read_text(encoding='utf-8'))
+ return json.loads((D/({'profiles':'profiles.json','proof-research-pilot-v14':'reviews/proof-research-pilot.json','research-supplements-v15':'supplements.json','supplements':'supplements.json','history-index-candidates':'history/index-candidates.json','history-pages':'history/pages.json','tools':'tools.json','crosswalk':'crosswalk/source-labels.json','methods':'method-research.json','audit':'audit/audit-v19.json','body-headings':'audit/body-headings-v19.json'}[n])).read_text(encoding='utf-8'))
 def output(v):print(json.dumps(v,ensure_ascii=False,indent=2))
 def norm(s):return re.sub(r'\s+','',s.casefold().replace('–','-').replace('—','-'))
 def hit(q,s):return norm(q) in norm(s if isinstance(s,str) else json.dumps(s,ensure_ascii=False))
@@ -77,6 +77,9 @@ def main(argv=None):
  a=sp.add_parser('supplements');a.add_argument('id',nargs='?',default='');a.add_argument('--section')
  a=sp.add_parser('tools');a.add_argument('--section');a.add_argument('--limit',type=int,default=100)
  a=sp.add_parser('tool');a.add_argument('id')
+ a=sp.add_parser('methods');a.add_argument('--section');a.add_argument('--limit',type=int,default=100)
+ a=sp.add_parser('method');a.add_argument('id')
+ a=sp.add_parser('audit')
  a=sp.add_parser('discover');a.add_argument('query',nargs='?',default='');a.add_argument('--section');a.add_argument('--limit',type=int,default=10)
  a=sp.add_parser('search');a.add_argument('query',nargs='?',default='');a.add_argument('--section');a.add_argument('--level',choices=['basic','fluent','strategic','constructive']);a.add_argument('--bank',choices=['aops','shuzhimi']);a.add_argument('--min-score',type=float);a.add_argument('--max-score',type=float);a.add_argument('--limit',type=int,default=100)
  a=sp.add_parser('profile');a.add_argument('query',nargs='?',default='')
@@ -92,7 +95,7 @@ def main(argv=None):
   s=next((r for r in cat if r['id']==a.id),None)
   if s:
    tools=load('tools');supps=load('supplements')
-   output({'catalog':s,'cases':[by[i] for i in s['research_case_ids']],'supplements':[x for x in supps if x.get('section')==s['id'] or x['id'] in s.get('supplement_ids',[])],'tools':[x for x in tools if x['id'] in s.get('tool_ids',[])],'supplementary_cases':[by[i] for i in s.get('supplementary_case_ids',[]) if i in by]})
+   output({'catalog':s,'cases':[by[i] for i in s['research_case_ids']],'supplements':[x for x in supps if x.get('section')==s['id'] or x['id'] in s.get('supplement_ids',[])],'tools':[x for x in tools if x['id'] in s.get('tool_ids',[])],'methods':[x for x in load('methods') if x['section']==s['id']],'supplementary_cases':[by[i] for i in s.get('supplementary_case_ids',[]) if i in by]})
   else: output({'catalog':None,'cases':[]})
  elif a.cmd=='case':output(lookup_case(cases,a.id))
  elif a.cmd=='compare':
@@ -112,6 +115,12 @@ def main(argv=None):
   ts=load('tools');output([r for r in ts if not a.section or a.section in r.get('sections',[])][:max(0,a.limit)])
  elif a.cmd=='tool':
   output([r for r in load('tools') if r['id']==a.id])
+ elif a.cmd=='methods':
+  ms=load('methods');output([r for r in ms if not a.section or r['section']==a.section][:max(0,a.limit)])
+ elif a.cmd=='method':
+  output([r for r in load('methods') if r['id']==a.id])
+ elif a.cmd=='audit':
+  output(load('audit'))
  elif a.cmd=='discover':
   out=[]
   for c,reasons in related_search(a.query,cases,cat,profiles):
@@ -149,7 +158,7 @@ def main(argv=None):
   output(out);return 0 if all(r['ok'] for r in out) else 1
  elif a.cmd=='stats':
   cross=load('crosswalk')
-  output({'cases':len(cases),'cases_by_series':dict(sorted(collections.Counter(re.match(r'ineq\.(v\d+)\.',c['id']).group(1) for c in cases).items(), key=lambda kv:int(kv[0][1:]))),'solutions':sum(len(c['solutions']) for c in cases),'operations':sum(len(c['operations']) for c in cases),'detailed_operations':sum('mathematical_content' in o for c in cases for o in c['operations']),'transformation_certificates':sum('transformation_certificate' in s for c in cases for s in c['solutions']),'profiles':len(profiles),'tools':len(load('tools')),'supplementary_records':len(load('supplements')),'proof_research_pilot_cases':len(load('proof-research-pilot-v14')),'sections':len(cat),'researched_sections':sum(bool(r['research_case_ids']) for r in cat),'sections_with_tools':sum(bool(r.get('tool_ids')) for r in cat),'sections_with_supplementary_cases':sum(bool(r.get('supplementary_case_ids')) for r in cat),'bank_links':sum(len(c['database_links']) for c in cases),'linked_cases':sum(bool(c['database_links']) for c in cases),'bank_records':{b:len_db(b) for b in ('aops','shuzhimi')},'reference_candidate_lines':sum(len(r.get('references',r.get('reference_candidates',[]))) for r in cat),'reference_candidate_labels':len(cross),'checked_links_total':sum(len(r.get('checked_links',[])) for r in cross),'candidate_labels_with_exact_source':sum(bool(r['source_label_candidates']) for r in cross),'historical_pages':len(load('history-pages'))})
+  output({'cases':len(cases),'cases_by_series':dict(sorted(collections.Counter(re.match(r'ineq\.(v\d+)\.',c['id']).group(1) for c in cases).items(), key=lambda kv:int(kv[0][1:]))),'solutions':sum(len(c['solutions']) for c in cases),'operations':sum(len(c['operations']) for c in cases),'detailed_operations':sum('mathematical_content' in o for c in cases for o in c['operations']),'transformation_certificates':sum('transformation_certificate' in s for c in cases for s in c['solutions']),'profiles':len(profiles),'tools':len(load('tools')),'methods':len(load('methods')),'body_headings':len(load('body-headings')),'pending_cross_section':len(load('audit').get('pending_cross_section',[])),'supplementary_records':len(load('supplements')),'proof_research_pilot_cases':len(load('proof-research-pilot-v14')),'sections':len(cat),'researched_sections':sum(bool(r['research_case_ids']) for r in cat),'sections_with_tools':sum(bool(r.get('tool_ids')) for r in cat),'sections_with_supplementary_cases':sum(bool(r.get('supplementary_case_ids')) for r in cat),'bank_links':sum(len(c['database_links']) for c in cases),'linked_cases':sum(bool(c['database_links']) for c in cases),'bank_records':{b:len_db(b) for b in ('aops','shuzhimi')},'reference_candidate_lines':sum(len(r.get('references',r.get('reference_candidates',[]))) for r in cat),'reference_candidate_labels':len(cross),'checked_links_total':sum(len(r.get('checked_links',[])) for r in cross),'candidate_labels_with_exact_source':sum(bool(r['source_label_candidates']) for r in cross),'historical_pages':len(load('history-pages'))})
  return 0
 def len_db(b):
  with closing(connect(b)) as c:return c.execute('SELECT count(*) FROM questions').fetchone()[0]

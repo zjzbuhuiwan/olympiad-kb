@@ -31,7 +31,7 @@
         "分式裂项",
         "柯西"
       ],
-      "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
+      "teaching_comparison": "看到平方分母与 x_i² 增量后，先构造递减核右端点矩形；有限终点保证严格性，不必假设每个 x_i 非零。",
       "source_pdf_pages": [
         599
       ],
@@ -51,7 +51,16 @@
         "invariant": "Δs/(1+s)²≤1/(1+s_prev)−1/(1+s)",
         "progress": "|Σxi/(1+si)|²≤n·能量<n",
         "closure": "严格；实际绝对值也严格小于√n，不主张常数锐。",
-        "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
+        "termination": "有限区间相加，无迭代；严格性见证明。"
+      },
+      "discovery_variant": {
+        "method": "面积解释（同一证书）",
+        "proof": "令 s_i=Σ_{j≤i}x_j²。函数 f(t)=(1+t)^{-2} 在非负轴递减，故右端点矩形 Δs_i f(s_i)≤∫_{s_{i−1}}^{s_i}f(t)dt。零宽区间合法；求和≤1−1/(1+s_n)<1。柯西给 |Σ x_i/(1+s_i)|²<n。无积分版本使用相邻倒数差。",
+        "source_pdf_pages": [
+          599
+        ],
+        "origin": "audit-informed re-derivation; cited source location from v2.1 audit; not verbatim transcription",
+        "independent_strategy": false
       }
     }
   ],

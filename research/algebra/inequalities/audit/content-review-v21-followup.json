@@ -1,0 +1,226 @@
+{
+ "schema": "olympiad-kb/content-review-application@2.2",
+ "review_version": "2.1.0",
+ "review_commit": "302aa6e6282fd22c3f94834defa4ad95943fd0c2",
+ "applied": {
+  "summary_edits": 6,
+  "operation_edits": 2,
+  "non_reference_fragments_removed": [
+   {
+    "section": "3.6",
+    "label": "i ≥(P4"
+   },
+   {
+    "section": "7.7",
+    "label": "而p 有界时，三个变量都介于1/p2 与p 之间。因此F 在正数约束面上能取得最小值。"
+   },
+   {
+    "section": "9.10",
+    "label": "OPn 是单位向量，其中P1, P2, · · · , Pn 与l 在同一平"
+   },
+   {
+    "section": "10.2",
+    "label": "j=1 xj = P1981"
+   }
+  ],
+  "crosswalk_status_changed": 10,
+  "reverse_case_ids_added": 88,
+  "bank_link_proposals": 2
+ },
+ "source_files": {
+  "json": "content-review-v21.json",
+  "markdown": "docs/content-review-v21.md"
+ },
+ "items": {
+  "review_cross_section": {
+   "total": 28,
+   "resolved": 3,
+   "pending": 25,
+   "pending_items": [
+    {
+     "section": "1.6",
+     "pdf_page": 41,
+     "heading": "Russian Federal 2020 Grade 9 P10",
+     "case_id": "ineq.v11.russian2020"
+    },
+    {
+     "section": "1.8",
+     "pdf_page": 49,
+     "heading": "IMOSL 2020 A3",
+     "case_id": "ineq.v15.imosl2020a3"
+    },
+    {
+     "section": "2.2",
+     "pdf_page": 60,
+     "heading": "USAMO 2009 P4",
+     "case_id": "ineq.v18.usamo2009p4"
+    },
+    {
+     "section": "2.3",
+     "pdf_page": 66,
+     "heading": "CTST 2005 P6",
+     "case_id": "ineq.v14.ctst2005p6"
+    },
+    {
+     "section": "2.6",
+     "pdf_page": 76,
+     "heading": "Iran 3rd Round 2021 A1",
+     "case_id": "ineq.v11.iran2021"
+    },
+    {
+     "section": "3.8",
+     "pdf_page": 134,
+     "heading": "Romania National 2012 Grade 10 P3",
+     "case_id": "ineq.v14.romania2012"
+    },
+    {
+     "section": "3.10",
+     "pdf_page": 146,
+     "heading": "Iran 3rd Round 2020 A2",
+     "case_id": "ineq.v13.iran2020"
+    },
+    {
+     "section": "3.11",
+     "pdf_page": 150,
+     "heading": "Korea National 2008 P2",
+     "case_id": "ineq.v11.korea2008"
+    },
+    {
+     "section": "3.11",
+     "pdf_page": 150,
+     "heading": "CTST 2018 P11",
+     "case_id": "ineq.v14.ctst2018p11"
+    },
+    {
+     "section": "3.12",
+     "pdf_page": 158,
+     "heading": "CWMI 2018 P2",
+     "case_id": "ineq.v13.cwmi2018p2"
+    },
+    {
+     "section": "3.12",
+     "pdf_page": 161,
+     "heading": "RMM 2010 P2",
+     "case_id": "ineq.v18.rmm2010p2"
+    },
+    {
+     "section": "4.3",
+     "pdf_page": 173,
+     "heading": "All-Russian 2000 Grade 10 P2",
+     "case_id": "ineq.v12.russian2000"
+    },
+    {
+     "section": "4.3",
+     "pdf_page": 174,
+     "heading": "Korea National 2016 P6",
+     "case_id": "ineq.v12.korea2016"
+    },
+    {
+     "section": "4.3",
+     "pdf_page": 175,
+     "heading": "CMO 1992 P2",
+     "case_id": "ineq.v14.cmo1992p2"
+    },
+    {
+     "section": "4.3",
+     "pdf_page": 180,
+     "heading": "CWMI 2018 P6",
+     "case_id": "ineq.v12.cwmi2018"
+    },
+    {
+     "section": "4.4",
+     "pdf_page": 183,
+     "heading": "IMOSL 2010 A2",
+     "case_id": "ineq.v11.imosl2010"
+    },
+    {
+     "section": "4.6",
+     "pdf_page": 193,
+     "heading": "Russian Federal 2023 Grade 11 P9",
+     "case_id": "ineq.v15.russian2023"
+    },
+    {
+     "section": "4.6",
+     "pdf_page": 195,
+     "heading": "CWMI 2018 P2",
+     "case_id": "ineq.v13.cwmi2018p2"
+    },
+    {
+     "section": "5.2",
+     "pdf_page": 241,
+     "heading": "CWMI 2016 P6",
+     "case_id": "ineq.v11.cwmi2016"
+    },
+    {
+     "section": "7.1",
+     "pdf_page": 319,
+     "heading": "Iran 2nd Round 2016 P1",
+     "case_id": "ineq.v12.iran2016"
+    },
+    {
+     "section": "7.4",
+     "pdf_page": 331,
+     "heading": "Vietnam National 2008 P6",
+     "case_id": "ineq.v12.vietnam2008"
+    },
+    {
+     "section": "7.4",
+     "pdf_page": 332,
+     "heading": "IMO 2003 P5",
+     "case_id": "ineq.v12.imo2003p5"
+    },
+    {
+     "section": "7.6",
+     "pdf_page": 347,
+     "heading": "IMO 1999 P2",
+     "case_id": "ineq.v13.imo1999p2"
+    },
+    {
+     "section": "7.6",
+     "pdf_page": 348,
+     "heading": "CSEMO 2014 Grade 11 P4",
+     "case_id": "ineq.v18.csemo2014p4"
+    },
+    {
+     "section": "8.7",
+     "pdf_page": 394,
+     "heading": "USAMO 1997 P5",
+     "case_id": "ineq.v1.usamo1997"
+    }
+   ]
+  },
+  "section_cases_without_same_local_heading": [
+   {
+    "section": "11.8",
+    "case_id": "ineq.v18.putnam1996b3",
+    "label": "Putnam 1996 B3"
+   },
+   {
+    "section": "2.1",
+    "case_id": "ineq.v11.balkan1984",
+    "label": "Balkan MO 1984 P1"
+   },
+   {
+    "section": "4.5",
+    "case_id": "ineq.v11.romania2022",
+    "label": "Romania District 2022 Grade 9 P2"
+   },
+   {
+    "section": "5.9",
+    "case_id": "ineq.v12.romania2000",
+    "label": "Romania National 2000 Grade 9 P3"
+   },
+   {
+    "section": "5.9",
+    "case_id": "ineq.v12.gaolian2019",
+    "label": "高联2019 P2"
+   },
+   {
+    "section": "7.3",
+    "case_id": "ineq.v14.romania2012",
+    "label": "Romania National 2012 Grade 10 P3"
+   }
+  ],
+  "notice": "pending items are title-level candidates only; they are NOT auto-linked as same problem."
+ }
+}

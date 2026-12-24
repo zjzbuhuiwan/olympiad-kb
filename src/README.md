@@ -10,13 +10,13 @@ src/olympiad_kb/
   ratings.py       数之谜评分精确查询
   teaching.py     教学层：search / profile / get / compare / ladder / audit-db / validate
   inequality.py   115 节方法目录（v0.6 风格）+ 出处映射
-  research.py     不等式研究全套（v1.5 风格）
+  research.py     不等式研究全套（v1.5 风格 + v1.9 methods/audit）
   unified.py      跨板块统一检索（identity/教学/小节/案例/工具/增补/题库）
   validate.py     完整性校验：默认 dev，--release 加 counts+指纹
   cli.py          统一入口 dispatch
   identity.py     跨模块题目身份联查（lookup）
   coverage.py     覆盖率查询（coverage）
-  version.py      __version__ = 2.1.0
+  version.py      __version__ = 2.2.0
 ```
 
 入口有两个等价形式：

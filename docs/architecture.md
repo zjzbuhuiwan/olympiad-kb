@@ -85,7 +85,7 @@
 
 - `summary` 取 v1.5 的 `source_summary`（更完整）；若与 v0.6 `summary` 不同，保留 `summary_v06`（4 节）。
 - `source` 字段来自 v0.6：`term`、`document`、`version`、`pdf_page`、`printed_page`、`earlier_edition_pdf_page`、`earlier_edition_match`。
-- `references` 是并集（879 行、741 个唯一 label）：`label`、`status`（v0.6 的 `listed_unverified` / `needs_verification`，仅 v1.5 有则 `source_label_only`）、`pdf_page`、`candidate_case_ids[]`（v1.5 候选）。
+- `references` 是并集（v2.2 审校删去 4 条伪出处后为 875 行、737 个唯一 label；v2.1 为 879/741）：`label`、`status`（v0.6 的 `listed_unverified` / `needs_verification`，仅 v1.5 有则 `source_label_only`）、`pdf_page`、`candidate_case_ids[]`（v1.5 候选）。
 - `research_case_ids`、`status`、`supplement_ids` 来自 v1.5；`flagged_problem_refs`、`summary_kind`、`taxonomy_status` 来自 v0.6。
 
 ### 3.5 派生数据 `build/`（不入库）
@@ -180,3 +180,29 @@ python3 kb.py research --help
   `Olympiad-KB-v<version>-offline.zip`（含根 SKILL.md，离线可用）、`Olympiad-KB-v<version>.sqlite`（结构化快照）与 `SHA256SUMS.txt` 并上传 Release。
 - 验收：v1.6 的 180 案/201 推导/541 操作、v1.7 的 22/24/61/8专题/3工具、v1.8 的 44/46/100/18专题/6工具，合并后
   246/271/702/87/9/15 全部一致；115/115 节已覆盖；`kb.py validate --release` 与 40+ 测试通过。
+
+
+## 9. v2.2.0 增量（v1.9 内容审校 第一批）
+
+- 修订 12 份案例（`cases-updates.json` 全量替换；after-canonical-sha256 匹配）、11 条方法目录、89 条 crosswalk；改动前 sha256 与 v2.1.0 数据一致。
+- 计数：推导 275、操作 709、详细标注 637、变换证书 171；database_links 91 条（86 案）；crosswalk 的 `checked_links_total` 仍为 89。
+- 新增 `method-research.json`：8 个方法档案（3.7 加权均值、3.9 范数比较、3.10 闵可夫斯基、3.11 奥采尔、5.10 部分和平方核、7.2 根的位置比较、8.7 循环分式恒等式、8.9 三元交错多项式）。
+  sections 新增 `method_research_ids[]`；`research section <id>` 返回 `methods`；`research methods [--section]` / `research method <id>`。
+- 新增 `audit/`：`audit-v19.json`（`body_heading_count` 824、`pending_cross_section` 31、`reverse_label_only_added` 87、`unresolved_reverse_case_ids` 1、`heading_status_counts`）、`body-headings-v19.json`（824 行）。
+- CLI：`research methods` / `research method` / `research audit`；`research stats` 新增 `methods` / `body_headings` / `pending_cross_section`，`solutions` 275、`operations` 709、`detailed_operations` 637、`bank_links` 91、`linked_cases` 86。
+- coverage 重新生成：新增 `method_research_count` 与 totals.methods；`statement_checked_links` 随 crosswalk 更新。
+- 未变的边界：`math_review` 仍为 AI 自检/未独立审核；学生实证 0；31 个 cross-section 候选未核验；audit 的 5 项 not_done 仍公开列出。
+
+
+## 10. v2.2.0 的 v2.1 内容审稿应用
+
+依据 `Olympiad-KB-v2.1-content-review.json` 与 `Olympiad-KB-v2.1-content-audit.md`（原文存档在 `audit/content-review-v21.json`、`docs/content-review-v21.md`）：
+
+- 6 条 summary 改为 review `proposed` 文本（5.10、7.2、8.7、8.9、3.6、3.10）；v1.9 的旧文本保存在 `summary_v19_audited`；`prior_extracted_summary` 保留更早抽取摘要。3.6 的 `summary_status` 改为 AI 修订。
+- `ineq.v16.polish1999.op1` 的 `mathematical_content` 与 4 维 operation 字段改为 review 公式：整数 L≤u,v≤U 时 `|u−v|=Σ_{t=L}^{U−1}|1_{u>t}−1_{v>t}|`。
+- 删除 4 条非题名碎片（3.6 `i ≥(P4`、7.7 长句、9.10 `OPn 是单位向量…`、10.2 `j=1 xj = P1981`）的 section references，并重算 `reference_count`：879→875、唯一 label 741→737。
+- 10 条 crosswalk 状态改为 `case_statement_links_checked`（如 USAMO 2009 P4、CMO 2023 P4、IMOSL 2021 A5）。
+- 88 条主档反向 `case_ids` 已补入 crosswalk（87 条同名标签；1 条异名 `ineq.v15.me2017` → `Middle European 2017 Team 2`，section 8.8）。
+- 28 条 cross-section 同名候选：v1.9 已将 3 条（1.3、3.5 高联2005P2；2.6 USAMO2017P6）列入主档；其余 25 条在 `audit/content-review-v21-followup.json` 中记为 `pending`，**不自动当作同题**。
+- 6 条 `section_cases_without_same_local_heading` 原样记录在 followup。
+- `audit-v19.json` 的 `not_done` 仍然保留：独立数学审核 0、学生实证 0、72 个旧简略操作缺四维；本次不对证明作独立认证。

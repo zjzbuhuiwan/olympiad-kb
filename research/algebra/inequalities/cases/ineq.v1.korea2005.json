@@ -15,23 +15,76 @@
     ]
   },
   "statement": "a_i>0，证明对任意正整数 N，Σ_{k=1}^N [(a₁+…+a_k)/k]²≤4Σ_{k=1}^N a_k²。",
-  "equality": "正数列、有限 N 时严格；未在本档案中证明4为最优统一常数。",
+  "equality": "有限正数列严格；对所有 N 统一的系数4最佳。",
   "operations": [
     {
       "id": "ineq.v1.korea2005.op1",
-      "name": "前缀平均差分"
+      "name": "前缀平均差分",
+      "mathematical_content": "α_k=(Σ_{i≤k}a_i)/k；a_k=kα_k−(k−1)α_{k−1}",
+      "prerequisites": [
+        "部分和",
+        "差分"
+      ],
+      "solution_id": "ineq.v1.korea2005.s1",
+      "four_dimensions": {
+        "knowledge": "部分和；差分",
+        "operation": "α_k=(Σ_{i≤k}a_i)/k；a_k=kα_k−(k−1)α_{k−1}",
+        "discovery": "原式是前缀平均的平方，反解单项以建立相邻平均的关系。",
+        "understanding": "α₀=0；k=1 仍成立。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "role": "breakthrough"
     },
     {
       "id": "ineq.v1.korea2005.op2",
-      "name": "系数平衡"
+      "name": "系数平衡",
+      "mathematical_content": "α_k²−2α_ka_k≤(k−1)α_{k−1}²−kα_k²",
+      "prerequisites": [
+        "配方"
+      ],
+      "solution_id": "ineq.v1.korea2005.s1",
+      "four_dimensions": {
+        "knowledge": "配方",
+        "operation": "α_k²−2α_ka_k≤(k−1)α_{k−1}²−kα_k²",
+        "discovery": "希望出现相邻平方差；两边之差=(k−1)(α_k−α_{k−1})²。",
+        "understanding": "系数 k−1 非负，不能漏掉端点。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "role": "support"
     },
     {
       "id": "ineq.v1.korea2005.op3",
-      "name": "望远镜消项"
+      "name": "望远镜消项",
+      "mathematical_content": "Σα_k²≤2Σα_ka_k−Nα_N²",
+      "prerequisites": [
+        "望远镜求和"
+      ],
+      "solution_id": "ineq.v1.korea2005.s1",
+      "four_dimensions": {
+        "knowledge": "望远镜求和",
+        "operation": "Σα_k²≤2Σα_ka_k−Nα_N²",
+        "discovery": "相邻系数刚好抵消。",
+        "understanding": "正数列使终端损失严格为正。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "role": "support"
     },
     {
       "id": "ineq.v1.korea2005.op4",
-      "name": "整体柯西"
+      "name": "整体柯西",
+      "mathematical_content": "Σα_k²≤2√[(Σα_k²)(Σa_k²)]",
+      "prerequisites": [
+        "柯西"
+      ],
+      "solution_id": "ineq.v1.korea2005.s1",
+      "four_dimensions": {
+        "knowledge": "柯西",
+        "operation": "Σα_k²≤2√[(Σα_k²)(Σa_k²)]",
+        "discovery": "目标是两列平方和的比较，交叉和已出现。",
+        "understanding": "全零情形无需除法；正数域可除以平方根。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "role": "support"
     }
   ],
   "discovery": "从前缀平均的递推式反向表达 a_k，将局部二次余项配成相邻差。",
@@ -46,11 +99,23 @@
       "proof": "令 α₀=0,α_k=(a₁+…+a_k)/k，则 a_k=kα_k−(k−1)α_{k−1}。由 2uv≤u²+v²，α_k²−2α_ka_k≤(k−1)α_{k−1}²−kα_k²。求和望远镜相消得 Σα_k²≤2Σα_ka_k−Nα_N²≤2Σα_ka_k。再用柯西得 Σα_k²≤2√(Σα_k²·Σa_k²)，除以正平方根并平方。",
       "origin": "source-informed re-derivation",
       "section_status": "case-level only; proof-level mapping pending",
-      "strategy_group": null
+      "strategy_group": null,
+      "operation_ids": [
+        "ineq.v1.korea2005.op1",
+        "ineq.v1.korea2005.op2",
+        "ineq.v1.korea2005.op3",
+        "ineq.v1.korea2005.op4"
+      ],
+      "teaching_comparison": "有限 N 的端点损失与统一常数锐性并不矛盾；用前缀平均约为2/√k的慢衰减数列检验锐性。"
     }
   ],
   "database_links": [],
   "teaching_evidence_status": "problem-based hypothesis; no student observations",
   "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
-  "annotation_status": "v1.0 original; detailed annotation pending"
+  "annotation_status": "v1.9 targeted detailed annotation; no student evidence",
+  "sharpness_research": {
+    "proof": "取 a_k=1/√k。由递减函数的积分比较，Σ_{i≤k}i^{-1/2}≥∫_1^{k+1}t^{-1/2}dt=2(√(k+1)−1)，故 √k α_k≥2(√(1+1/k)−1/√k)→2；反向由 Σ_{i≤k}i^{-1/2}≤1+∫_1^k t^{-1/2}dt=2√k−1 得 √k α_k≤2。对任意 ε>0，充分大 k 有 α_k²≥(2−ε)²/k。因调和和发散，liminf_N Σα_k²/Σa_k²≥(2−ε)²；原界给 limsup≤4，令 ε→0 得极限4。",
+    "origin": "v1.9 new sharpness research; AI re-derived",
+    "status": "not independently reviewed"
+  }
 }

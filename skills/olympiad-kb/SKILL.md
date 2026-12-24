@@ -1,9 +1,9 @@
 ---
 name: olympiad-kb
-description: 查询 Olympiad-KB v2.1 中学数学竞赛知识库：真题与出处、数之谜评分、通用知识与教学操作、数竞史学代数不等式 115 节方法目录、246 道不等式研究案例与 9 个数学工具。用于撰写/修订/评审竞赛数学解析、比较候选解法、判断先修与认知障碍、设计脚手架、查来源与审核状态时；按需渐进检索，严格区分数学证明、教学假设与学生证据。
+description: 查询 Olympiad-KB v2.2 中学数学竞赛知识库：真题与出处、数之谜评分、通用知识与教学操作、数竞史学代数不等式 115 节方法目录、246 道不等式研究案例（275 条推导）与 9 个数学工具、8 份方法档案。用于撰写/修订/评审竞赛数学解析、比较候选解法、判断先修与认知障碍、设计脚手架、查来源与审核状态时；按需渐进检索，严格区分数学证明、教学假设与学生证据。
 ---
 
-# Olympiad-KB v2.1 · 轻量 Skill 入口
+# Olympiad-KB v2.2 · 轻量 Skill 入口
 
 本 Skill 不内嵌数据，只说明如何调用同一个仓库里的知识库。**先确认版本，再按需检索，不要一次加载整个数据目录。**
 
@@ -12,7 +12,7 @@ description: 查询 Olympiad-KB v2.1 中学数学竞赛知识库：真题与出�
 设仓库根目录为 `$S`（含 `manifest.json`、`kb.py` 的目录；本文件在 `$S/skills/olympiad-kb/`）。
 
 ```bash
-cat "$S/manifest.json"        # version（应为 2.1.0）、counts、files 指纹
+cat "$S/manifest.json"        # version（应为 2.2.0）、counts、files 指纹
 python3 "$S/kb.py" validate   # dev：结构/引用（快）
 python3 "$S/kb.py" validate --release   # 发布：counts + 全文件指纹
 python3 "$S/kb.py" stats      # 数据规模
@@ -40,6 +40,8 @@ python3 "$S/tools/build_database.py"    # 从 sources/ 两份原始 DB 重建（
 | 不等式研究案例与证明 | `python3 "$S/kb.py" research case ineq.v18.korea2014p7` |
 | 方法小节的 主档+增补+工具 | `python3 "$S/kb.py" research section 10.7` |
 | 数学工具（引理） | `python3 "$S/kb.py" research tools --section 10.7`、`research tool <id>` |
+| 方法档案（v1.9） | `python3 "$S/kb.py" research methods --section 8.7`、`research method <id>` |
+| 审计清单（v1.9） | `python3 "$S/kb.py" research audit` |
 | 研究统计 / 目录 / 专题 | `python3 "$S/kb.py" research stats`、`research catalog --chapter 10`、`research profile 柯西` |
 | 覆盖率/缺口统计 | `python3 "$S/kb.py" coverage`、`coverage --section 8.7` |
 
@@ -76,7 +78,8 @@ python3 "$S/tools/build_database.py"    # 从 sources/ 两份原始 DB 重建（
 | 教学题目/解法/操作 39/48/82 | `pedagogy/{problems,solutions,operations}.json` |
 | 方法目录 115 节（合并） | `research/algebra/inequalities/catalog/sections.json` |
 | 研究案例 246（一题一文件） | `research/algebra/inequalities/cases/<id>.json` |
-| 跨题专题 87 / 工具 9 / 增补 15 | `.../profiles.json`、`.../tools.json`、`.../supplements.json` |
+| 跨题专题 87 / 工具 9 / 增补 15 / 方法档案 8 | `.../profiles.json`、`.../tools.json`、`.../supplements.json`、`.../method-research.json` |
+| 审校/题头索引 | `.../audit/audit-v19.json`、`.../audit/body-headings-v19.json` |
 | 覆盖率 | `.../coverage.json`、`docs/coverage.md` |
 | 审核 / 历史 / crosswalk | `.../reviews/`、`.../history/`、`.../crosswalk/` |
 | 来源指纹 | `sources/manifest.json` |

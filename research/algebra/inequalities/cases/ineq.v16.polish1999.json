@@ -33,7 +33,7 @@
         "配方",
         "累计计数"
       ],
-      "teaching_comparison": "按实际任务选择先修与解释方式，不预设学生能力或评分。",
+      "teaching_comparison": "发现障碍不是示性函数的定义，而是想到逐阈值计数并统一组内与跨组的计数口径；差为 (A−B)²。",
       "source_pdf_pages": [
         439
       ],
@@ -64,16 +64,16 @@
       "solution_id": "ineq.v16.polish1999.s1",
       "name": "距离拆成跨阈值次数",
       "role": "breakthrough",
-      "mathematical_content": "|u−v|=Σ|1−1|",
+      "mathematical_content": "整数 L≤u,v≤U 时，|u−v|=Σ_{t=L}^{U−1}|1_{u>t}−1_{v>t}|。",
       "prerequisites": [
         "示性函数",
         "双重计数"
       ],
       "four_dimensions": {
         "knowledge": "示性函数；双重计数",
-        "operation": "|u−v|=Σ|1−1|",
+        "operation": "整数 L≤u,v≤U 时，|u−v|=Σ_{t=L}^{U−1}|1_{u>t}−1_{v>t}|。",
         "discovery": "整数距离正好计数夹在两数之间的整数切点",
-        "understanding": "实数版需积分"
+        "understanding": "每个阈值仅在 u、v 分居两侧时贡献1；组内无序对为 A(n−A)，跨组有序对为 A(n−B)+B(n−A)。实数版改用积分。"
       },
       "teaching_status": "research hypothesis; no student evidence"
     },
