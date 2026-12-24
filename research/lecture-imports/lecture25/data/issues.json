@@ -258,5 +258,40 @@
     "note": "原库正实数且参数固定为1；讲义非负实数及0≤λ≤n。需核对推广，不强行合并。",
     "source_id": "aops:20260823205341860227_13222",
     "relation": "parameter_generalization"
+  },
+  {
+    "case_id": "basic-ineq.162",
+    "kind": "verified_related_origin",
+    "note": "原库2011 CMO题面没有 n≥3 的限制；讲义限定 n≥3。n=1,2可独立验证，但不擅自更改原讲义。",
+    "source_id": "aops:20260823205341746078_1652",
+    "relation": "restricted_variant"
+  },
+  {
+    "case_id": "basic-ineq.167",
+    "kind": "verified_related_origin",
+    "note": "1999 Canada National Olympiad原题为非负实数和为1及非严格上界、求等号；讲义为正实数齐次严格版。",
+    "source_id": "aops:20260823205341856090_12731",
+    "relation": "restricted_homogeneous_variant"
+  },
+  {
+    "case_id": "basic-ineq.219",
+    "kind": "verified_related_origin",
+    "note": "原库2015 Romania TST为实数集合和集、差集；指数映射把加减变成乘除，有限集基数不变。仅登记数学等价变换，不认定历史来源。",
+    "source_id": "aops:20260823205341758189_3056",
+    "relation": "equivalent_transform"
+  },
+  {
+    "case_id": "lingyu-ineq.092",
+    "kind": "verified_related_origin",
+    "note": "原库西部2007 P4误差阈值1/2007；讲义1/2019。可统一推广到任意正误差。",
+    "source_id": "加试:108",
+    "relation": "parameter_variant"
+  },
+  {
+    "case_id": "basic-ineq.174",
+    "kind": "verified_related_origin",
+    "note": "原库倒数和中为1/a−1/b+1/c，讲义为1/a+1/b+1/c；不认定同一题面。",
+    "source_id": "aops:20260823205341897188_17412",
+    "relation": "sign_variant"
   }
 ]

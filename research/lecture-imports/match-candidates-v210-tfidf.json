@@ -1,0 +1,5954 @@
+[
+  {
+    "occurrence_id": "lecture24.algebra100.001",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341765434_3896",
+        "source": "2018 Serbia JBMO TST | 2018 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.32123
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341857384_12886",
+        "source": "2014 Chile TST IMO | Chile TST IMO | National and Regional Contests",
+        "similarity": 0.31716
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:248",
+        "source": "女子2004第2题",
+        "similarity": 0.29704
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.002",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341765393_3891",
+        "source": "2018 Romania National Olympiad | 2018 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.36098
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341761774_3468",
+        "source": "2017 Bulgaria JBMO TST | 2017 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.34831
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341894066_17055",
+        "source": "Romania Team Selection Test | 2022 Romania Team Selection Test | National and Regional Contests",
+        "similarity": 0.33786
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.003",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2723",
+        "source": "美国TST2004第1题",
+        "similarity": 0.23765
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341911547_19046",
+        "source": "USA Team Selection Test | 2004 USA Team Selection Test | National and Regional Contests",
+        "similarity": 0.23765
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341886140_16140",
+        "source": "JBMO TST - Romania | 2000 Junior Balkan Team Selection Tests - Romania | National and Regional Contests",
+        "similarity": 0.2106
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.004",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341873518_14723",
+        "source": "2021 Kazakhstan National Olympiad | Kazakhstan National Olympiad | National and Regional Contests",
+        "similarity": 0.32281
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341881019_15573",
+        "source": "Moldova Team Selection Test | 2006 Moldova Team Selection Test | National and Regional Contests",
+        "similarity": 0.30916
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341812782_9223",
+        "source": "International Contests | JBMO ShortLists | 2023 JBMO Shortlist",
+        "similarity": 0.3052
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.005",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1278",
+        "source": "IMOSL代数2006第4题",
+        "similarity": 0.2436
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341807311_8600",
+        "source": "International Contests | IMO Shortlist | 2006 IMO Shortlist",
+        "similarity": 0.2415
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341898775_17590",
+        "source": "Singapore Team Selection Test | 2007 Singapore Team Selection Test | National and Regional Contests",
+        "similarity": 0.2415
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.006",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341789186_6589",
+        "source": "International Contests | IberoAmerican | 2005 IberoAmerican",
+        "similarity": 0.31437
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:162",
+        "source": "西部2014第3题",
+        "similarity": 0.26635
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341871709_14519",
+        "source": "Iran Team Selection Test | 2007 Iran Team Selection Test | National and Regional Contests",
+        "similarity": 0.21325
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.008",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:274",
+        "source": "女子2007第4题",
+        "similarity": 0.16154
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341848794_11888",
+        "source": "2025 Bosnia and Herzegovina Junior BMO TST | JBMO TST - Bosnia and Herzegovina | National and Regional Contests",
+        "similarity": 0.1453
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341763484_3670",
+        "source": "2017 Contests | 2017 Turkey EGMO TST | AoPS Yearly Contest Collections",
+        "similarity": 0.13842
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.009",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341847942_11787",
+        "source": "Bosnia Herzegovina Team Selection Test | 2002 Bosnia Herzegovina Team Selection Test | National and Regional Contests",
+        "similarity": 0.25142
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341884201_15935",
+        "source": "Peru IMO TST | 2007 Peru IMO TST | National and Regional Contests",
+        "similarity": 0.2514
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341834163_10182",
+        "source": "International Contests | Rioplatense Mathematical Olympiad, Level 3 | 2022 Rioplatense Mathematical Olympiad",
+        "similarity": 0.21491
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.010",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341759445_3200",
+        "source": "2016 Contests | 2016 Croatia Team Selection Test | AoPS Yearly Contest Collections",
+        "similarity": 0.37847
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341833437_10098",
+        "source": "1997 Rioplatense Mathematical Olympiad, Level 3 | International Contests | Rioplatense Mathematical Olympiad, Level 3",
+        "similarity": 0.37064
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341887338_16279",
+        "source": "JBMO TST - Romania | 2011 Junior Balkan Team Selection Tests - Romania | National and Regional Contests",
+        "similarity": 0.37
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.011",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341768402_4218",
+        "source": "2019 Contests | AoPS Yearly Contest Collections | 2019 Vietnam National Olympiad",
+        "similarity": 0.29799
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341772862_4730",
+        "source": "1993 APMO | International Contests | APMO",
+        "similarity": 0.28098
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341801861_7994",
+        "source": "International Contests | IMO Longlists | 1988 IMO Longlists",
+        "similarity": 0.28098
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.012",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:298",
+        "source": "女子2010第4题",
+        "similarity": 0.36138
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341776161_5107",
+        "source": "International Contests | 2009 Balkan MO Shortlist | Balkan MO Shortlist",
+        "similarity": 0.36
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:354",
+        "source": "女子2017第5题",
+        "similarity": 0.3102
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.013",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341741655_1112",
+        "source": "2009 Contests | AoPS Yearly Contest Collections | 2009 Kyrgyzstan National Olympiad",
+        "similarity": 0.73958
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341841489_11041",
+        "source": "Tuymaada Olympiad | 2022 Tuymaada Olympiad | International Contests",
+        "similarity": 0.39463
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341778797_5410",
+        "source": "International Contests | 1999 Baltic Way | Baltic Way",
+        "similarity": 0.38609
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.014",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341790705_6753",
+        "source": "International Contests | IMC | 2001 IMC",
+        "similarity": 0.39984
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341910623_18939",
+        "source": "2007 Ukraine Team Selection Test | Ukraine Team Selection Test | National and Regional Contests",
+        "similarity": 0.16895
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2472",
+        "source": "日本数学奥林匹克2012第3题",
+        "similarity": 0.16567
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.015",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341743270_1309",
+        "source": "2010 Contests | 2010 China Team Selection Test | AoPS Yearly Contest Collections",
+        "similarity": 0.36647
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3099",
+        "source": "中国TST2010第11题",
+        "similarity": 0.31789
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341878414_15273",
+        "source": "2005 Junior Balkan Team Selection Tests - Moldova | JBMO TST - Moldova | National and Regional Contests",
+        "similarity": 0.29901
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.016",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341781646_5739",
+        "source": "International Contests | 2022 Benelux | Benelux",
+        "similarity": 0.43509
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341855183_12623",
+        "source": "Canada National Olympiad | 1975 Canada National Olympiad | National and Regional Contests",
+        "similarity": 0.40313
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341855086_12612",
+        "source": "Canada National Olympiad | 1974 Canada National Olympiad | National and Regional Contests",
+        "similarity": 0.37933
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.017",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341788092_6465",
+        "source": "International Contests | Hungary-Israel Binational | 2007 Hungary-Israel Binational",
+        "similarity": 0.23935
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341900484_17787",
+        "source": "2000 Switzerland Team Selection Test | Switzerland Team Selection Test | National and Regional Contests",
+        "similarity": 0.13011
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341905637_18359",
+        "source": "2024 JBMO TST - Turkey | JBMO TST - Turkey | National and Regional Contests",
+        "similarity": 0.12593
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.018",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341747787_1865",
+        "source": "2011 Romania Team Selection Test | 2011 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.28218
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:612",
+        "source": "东南2021第3题",
+        "similarity": 0.25408
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341799791_7777",
+        "source": "IMO Longlists | International Contests | 1985 IMO Longlists",
+        "similarity": 0.23174
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.019",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341740312_962",
+        "source": "2009 China Team Selection Test | 2009 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.23514
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1204",
+        "source": "IMOSL几何2017第8题",
+        "similarity": 0.23259
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341765738_3931",
+        "source": "2018 USA Team Selection Test | 2018 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.23259
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.020",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3214",
+        "source": "中国TST2016第2题",
+        "similarity": 0.30446
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341759253_3178",
+        "source": "2016 China Team Selection Test | 2016 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.29809
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341793060_7019",
+        "source": "International Contests | IMO | 1980 IMO",
+        "similarity": 0.22347
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.021",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:322",
+        "source": "女子2013第5题",
+        "similarity": 0.26102
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2666",
+        "source": "美国数学奥林匹克2020第6题",
+        "similarity": 0.2431
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341858489_13015",
+        "source": "China National Olympiad | 2008 China National Olympiad | National and Regional Contests",
+        "similarity": 0.23871
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.022",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:681",
+        "source": "高联二试1998第2题",
+        "similarity": 0.54279
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341775801_5065",
+        "source": "International Contests | Balkan MO Shortlist | 2007 Balkan MO Shortlist",
+        "similarity": 0.52447
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:42",
+        "source": "北方2024第2题",
+        "similarity": 0.45074
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.023",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341857779_12933",
+        "source": "1993 China National Olympiad | China National Olympiad | National and Regional Contests",
+        "similarity": 0.21948
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341817565_9798",
+        "source": "2006 Mediterranean Mathematics Olympiad | International Contests | Mediterranean Mathematics Olympiad",
+        "similarity": 0.21174
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2638",
+        "source": "美国数学奥林匹克2016第2题",
+        "similarity": 0.18158
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.024",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341894016_17049",
+        "source": "2018 Romania Team Selection Tests | Romania Team Selection Test | National and Regional Contests",
+        "similarity": 0.30638
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341811448_9071",
+        "source": "International Contests | JBMO ShortLists | 2011 JBMO Shortlist",
+        "similarity": 0.24609
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341797654_7535",
+        "source": "IMO Longlists | International Contests | 1977 IMO Longlists",
+        "similarity": 0.24441
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.025",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341766789_4029",
+        "source": "2019 China Team Selection Test | 2019 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.35639
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341803285_8153",
+        "source": "International Contests | 1990 IMO Longlists | IMO Longlists",
+        "similarity": 0.32136
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3377",
+        "source": "中国TST2024第21题",
+        "similarity": 0.31958
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.026",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341868783_14184",
+        "source": "India IMO Training Camp | 2005 India IMO Training Camp | National and Regional Contests",
+        "similarity": 0.8584
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:486",
+        "source": "东南2012第4题",
+        "similarity": 0.16215
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341767636_4128",
+        "source": "2019 Kosovo Team Selection Test | 2019 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.14604
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.027",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341880674_15534",
+        "source": "2002 Moldova Team Selection Test | Moldova Team Selection Test | National and Regional Contests",
+        "similarity": 0.39041
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341911166_19001",
+        "source": "2019 Ukraine Team Selection Test | Ukraine Team Selection Test | National and Regional Contests",
+        "similarity": 0.35996
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341748497_1953",
+        "source": "2012 Bulgaria National Olympiad | 2012 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.3306
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.028",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341803277_8152",
+        "source": "International Contests | 1990 IMO Longlists | IMO Longlists",
+        "similarity": 0.26883
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341790806_6764",
+        "source": "International Contests | 2002 IMC | IMC",
+        "similarity": 0.21778
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341814155_9385",
+        "source": "International Contests | 2022 | KoMaL A Problems 2021",
+        "similarity": 0.21006
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.029",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341856827_12820",
+        "source": "Chile National Olympiad | 1999 Chile National Olympiad | National and Regional Contests",
+        "similarity": 0.55162
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341851719_12216",
+        "source": "2009 Brazil  Team Selection Test | Brazil Team Selection Test | National and Regional Contests",
+        "similarity": 0.54277
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341774034_4864",
+        "source": "1990 Austrian-Polish Competition | International Contests | Austrian-Polish",
+        "similarity": 0.48413
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.030",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:352",
+        "source": "女子2017第3题",
+        "similarity": 0.33789
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:322",
+        "source": "女子2013第5题",
+        "similarity": 0.31632
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341758365_3076",
+        "source": "2015 Taiwan TST Round 2 | AoPS Yearly Contest Collections | 2015 Contests",
+        "similarity": 0.31322
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.031",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341876710_15075",
+        "source": "1987 Mexico National Olympiad | Mexico National Olympiad | National and Regional Contests",
+        "similarity": 0.25859
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341864502_13726",
+        "source": "2013 German National Olympiad | German National Olympiad | National and Regional Contests",
+        "similarity": 0.23692
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341792843_6994",
+        "source": "1978 IMO | International Contests | IMO",
+        "similarity": 0.19739
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.032",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341865011_13785",
+        "source": "2004 Germany Team Selection Test | Germany Team Selection Test | National and Regional Contests",
+        "similarity": 0.22132
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341900782_17820",
+        "source": "2019 Switzerland Team Selection Test | Switzerland Team Selection Test | National and Regional Contests",
+        "similarity": 0.21653
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341878438_15276",
+        "source": "2005 Junior Balkan Team Selection Tests - Moldova | JBMO TST - Moldova | National and Regional Contests",
+        "similarity": 0.21053
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.033",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:984",
+        "source": "IMO2005第2题",
+        "similarity": 0.44166
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341796785_7438",
+        "source": "IMO Longlists | International Contests | 1972 IMO Longlists",
+        "similarity": 0.37485
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341784747_6078",
+        "source": "2017 Czech-Polish-Slovak Junior Match | International Contests | Czech-Polish-Slovak Junior Match",
+        "similarity": 0.30098
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.034",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341800194_7822",
+        "source": "IMO Longlists | International Contests | 1985 IMO Longlists",
+        "similarity": 0.36507
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341873695_14743",
+        "source": "1996 Korea National Olympiad | Korea National Olympiad | National and Regional Contests",
+        "similarity": 0.36108
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341797654_7535",
+        "source": "IMO Longlists | International Contests | 1977 IMO Longlists",
+        "similarity": 0.35412
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.035",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341795291_7271",
+        "source": "International Contests | 1967 IMO Longlists | IMO Longlists",
+        "similarity": 0.30183
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341901001_17846",
+        "source": "1994 Taiwan National Olympiad | Taiwan National Olympiad | National and Regional Contests",
+        "similarity": 0.20928
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341800584_7866",
+        "source": "IMO Longlists | International Contests | 1986 IMO Longlists",
+        "similarity": 0.18092
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.036",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341807539_8626",
+        "source": "2007 IMO Shortlist | International Contests | IMO Shortlist",
+        "similarity": 0.10372
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341848794_11888",
+        "source": "2025 Bosnia and Herzegovina Junior BMO TST | JBMO TST - Bosnia and Herzegovina | National and Regional Contests",
+        "similarity": 0.10282
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341858612_13029",
+        "source": "China Team Selection Test | 1986 China Team Selection Test | National and Regional Contests",
+        "similarity": 0.09572
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.037",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341791478_6840",
+        "source": "International Contests | IMC | 2018 IMC",
+        "similarity": 0.20431
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341814053_9373",
+        "source": "International Contests | 2021 | KoMaL A Problems 2020",
+        "similarity": 0.20255
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341790284_6705",
+        "source": "International Contests | 1996 IMC | IMC",
+        "similarity": 0.18351
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.038",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341864296_13701",
+        "source": "2008 German National Olympiad | German National Olympiad | National and Regional Contests",
+        "similarity": 0.34899
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341855532_12664",
+        "source": "Canada National Olympiad | 1984 Canada National Olympiad | National and Regional Contests",
+        "similarity": 0.2359
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341900893_17833",
+        "source": "2023 Switzerland Team Selection Test | Switzerland Team Selection Test | National and Regional Contests",
+        "similarity": 0.19796
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.039",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341857550_12905",
+        "source": "China National Olympiad | 1987 China National Olympiad | National and Regional Contests",
+        "similarity": 0.31509
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341853291_12399",
+        "source": "1989 Bulgaria National Olympiad | Bulgaria National Olympiad | National and Regional Contests",
+        "similarity": 0.25628
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341891292_16736",
+        "source": "Romania Team Selection Test | 1979 Romania Team Selection Tests | National and Regional Contests",
+        "similarity": 0.25183
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.040",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341869193_14232",
+        "source": "India National Olympiad | 1987 India National Olympiad | National and Regional Contests",
+        "similarity": 0.33521
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3719",
+        "source": "俄罗斯数学奥林匹克2022第6题",
+        "similarity": 0.2703
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341802724_8090",
+        "source": "International Contests | IMO Longlists | 1989 IMO Longlists",
+        "similarity": 0.25969
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.041",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:42",
+        "source": "北方2024第2题",
+        "similarity": 0.29981
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341779194_5457",
+        "source": "International Contests | 2001 Baltic Way | Baltic Way",
+        "similarity": 0.29477
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3353",
+        "source": "中国TST2023第21题",
+        "similarity": 0.28687
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.042",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341788940_6562",
+        "source": "International Contests | 2001 IberoAmerican | IberoAmerican",
+        "similarity": 0.19241
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341851409_12180",
+        "source": "1998 Brazil Team Selection Test | Brazil Team Selection Test | National and Regional Contests",
+        "similarity": 0.17785
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341775395_5019",
+        "source": "1999 Balkan MO | International Contests | Balkan MO",
+        "similarity": 0.16775
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.043",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341813696_9330",
+        "source": "KoMaL A Problems 2018 | International Contests | 2019",
+        "similarity": 0.40962
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341879699_15421",
+        "source": "2003 Moldova National Olympiad | Moldova National Olympiad | National and Regional Contests",
+        "similarity": 0.34512
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341772129_4643",
+        "source": "2021 Saudi Arabia IMO TST | 2021 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.3259
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.044",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341732486_056",
+        "source": "2022 Contests | 2022 Cyprus TST",
+        "similarity": 0.31869
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341907095_18529",
+        "source": "2002 National Olympiad First Round | National Olympiad First Round | National and Regional Contests",
+        "similarity": 0.23751
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341864296_13701",
+        "source": "2008 German National Olympiad | German National Olympiad | National and Regional Contests",
+        "similarity": 0.2117
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.045",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341807257_8594",
+        "source": "International Contests | IMO Shortlist | 2006 IMO Shortlist",
+        "similarity": 0.12576
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341818240_9880",
+        "source": "Middle European Mathematical Olympiad | International Contests | 2023 Middle European Mathematical Olympiad",
+        "similarity": 0.10235
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341814285_9401",
+        "source": "KoMaL A Problems 2022 | International Contests | 2023",
+        "similarity": 0.09487
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.046",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341873968_14774",
+        "source": "2007 Korea National Olympiad | Korea National Olympiad | National and Regional Contests",
+        "similarity": 0.83625
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341756123_2817",
+        "source": "2014 Vietnam National Olympiad | 2014 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.35461
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341895538_17224",
+        "source": "2019 Saudi Arabia BMO TST | Saudi Arabia BMO TST | National and Regional Contests",
+        "similarity": 0.338
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.047",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341913789_19304",
+        "source": "2008 Vietnam National Olympiad | Vietnam National Olympiad | National and Regional Contests",
+        "similarity": 0.29501
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341847686_11756",
+        "source": "Bosnia and Herzegovina IMO TST | 2022 Bosnia and Herzegovina IMO TST | National and Regional Contests",
+        "similarity": 0.26891
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341870253_14354",
+        "source": "India National Olympiad | 2005 India National Olympiad | National and Regional Contests",
+        "similarity": 0.26128
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.048",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341763952_3725",
+        "source": "2018 China National Olympiad | 2018 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.60294
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341870512_14384",
+        "source": "Indonesia TST | 2007 Indonesia TST | National and Regional Contests",
+        "similarity": 0.17273
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341783517_5954",
+        "source": "2004 Cono Sur Olympiad | International Contests | Cono Sur Olympiad",
+        "similarity": 0.13996
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.049",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341785336_6145",
+        "source": "Czech-Polish-Slovak Match | 2002 Czech-Polish-Slovak Match | International Contests",
+        "similarity": 0.46424
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341749186_1988",
+        "source": "2012 Contests | AoPS Yearly Contest Collections | 2012 France Team Selection Test",
+        "similarity": 0.42175
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341854836_12583",
+        "source": "Canada National Olympiad | 1971 Canada National Olympiad | National and Regional Contests",
+        "similarity": 0.38597
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.050",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341796902_7450",
+        "source": "IMO Longlists | International Contests | 1972 IMO Longlists",
+        "similarity": 0.1237
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341817841_9832",
+        "source": "2008 Middle European Mathematical Olympiad | Middle European Mathematical Olympiad | International Contests",
+        "similarity": 0.09697
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341787391_6383",
+        "source": "International Contests | 1992 Hungary-Israel Binational | Hungary-Israel Binational",
+        "similarity": 0.09434
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.051",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:975",
+        "source": "CMO2025第5题",
+        "similarity": 0.36099
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341855094_12613",
+        "source": "Canada National Olympiad | 1974 Canada National Olympiad | National and Regional Contests",
+        "similarity": 0.329
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341858553_13022",
+        "source": "2026 China National Olympiad | China National Olympiad | National and Regional Contests",
+        "similarity": 0.31471
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.052",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1378",
+        "source": "IMOSL代数2021第3题",
+        "similarity": 0.25316
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341873695_14743",
+        "source": "1996 Korea National Olympiad | Korea National Olympiad | National and Regional Contests",
+        "similarity": 0.23338
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341813404_9295",
+        "source": "International Contests | 2003 Junior Balkan MO | Junior Balkan MO",
+        "similarity": 0.21235
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.053",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2901",
+        "source": "美国TSTST2019第6题",
+        "similarity": 0.48237
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341904071_18178",
+        "source": "Thailand National Olympiad | 2020 Thailand Mathematical Olympiad | National and Regional Contests",
+        "similarity": 0.32474
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341893790_17024",
+        "source": "Romania Team Selection Test | 2015 Romania Team Selection Tests | National and Regional Contests",
+        "similarity": 0.31383
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.054",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341764160_3749",
+        "source": "2018 China Team Selection Test | 2018 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.37264
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341740856_1026",
+        "source": "2009 India IMO Training Camp | 2009 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.20935
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341742522_1218",
+        "source": "2009 South africa National Olympiad | 2009 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.20058
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.055",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341790781_6761",
+        "source": "International Contests | IMC | 2001 IMC",
+        "similarity": 0.2002
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341861092_13329",
+        "source": "1999 Croatia National Olympiad | Croatia National Olympiad | National and Regional Contests",
+        "similarity": 0.19472
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341773187_4767",
+        "source": "International Contests | 2001 APMO | APMO",
+        "similarity": 0.17497
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.056",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341901338_17885",
+        "source": "2002 Taiwan National Olympiad | Taiwan National Olympiad | National and Regional Contests",
+        "similarity": 0.45468
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341841627_11058",
+        "source": "Macedonian Junior Macedonian Mathematical Olympiad | 2016 Macedonia JBMO TST | Junior Olympiads",
+        "similarity": 0.38092
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:371",
+        "source": "女子2019第6题",
+        "similarity": 0.28391
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.057",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341894970_17159",
+        "source": "Russian Team Selection Tests | Russian TST 2022 | National and Regional Contests",
+        "similarity": 0.5178
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2135",
+        "source": "罗马尼亚大师杯预选题2021第1题",
+        "similarity": 0.5178
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341834852_10262",
+        "source": "Romanian Masters of Mathematics Collection | International Contests | 2021 Romanian Master of Mathematics Shortlist",
+        "similarity": 0.40134
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.058",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:975",
+        "source": "CMO2025第5题",
+        "similarity": 0.41223
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341858553_13022",
+        "source": "2026 China National Olympiad | China National Olympiad | National and Regional Contests",
+        "similarity": 0.36039
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341817515_9792",
+        "source": "International Contests | 2005 Mediterranean Mathematics Olympiad | Mediterranean Mathematics Olympiad",
+        "similarity": 0.32718
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.059",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1276",
+        "source": "IMOSL代数2006第2题",
+        "similarity": 0.28346
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341859549_13139",
+        "source": "2002 China Team Selection Test | China Team Selection Test | National and Regional Contests",
+        "similarity": 0.21002
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341807276_8596",
+        "source": "International Contests | IMO Shortlist | 2006 IMO Shortlist",
+        "similarity": 0.20567
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.060",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341787934_6447",
+        "source": "International Contests | Hungary-Israel Binational | 2003 Hungary-Israel Binational",
+        "similarity": 0.47644
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341781181_5686",
+        "source": "2025 Baltic Way | International Contests | Baltic Way",
+        "similarity": 0.28888
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341750489_2150",
+        "source": "2012 Romania National Olympiad | 2012 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.27906
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.061",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2666",
+        "source": "美国数学奥林匹克2020第6题",
+        "similarity": 0.51358
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341889285_16504",
+        "source": "1999 Romania National Olympiad | Romania National Olympiad | National and Regional Contests",
+        "similarity": 0.50765
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341774008_4861",
+        "source": "International Contests | Austrian-Polish | 1989 Austrian-Polish Competition",
+        "similarity": 0.46879
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.062",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341894806_17140",
+        "source": "Russian TST 2019 | Russian Team Selection Tests | National and Regional Contests",
+        "similarity": 0.24187
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341898823_17595",
+        "source": "2008 Singapore Team Selection Test | Singapore Team Selection Test | National and Regional Contests",
+        "similarity": 0.19867
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341878303_15259",
+        "source": "2001 Junior Balkan Team Selection Tests - Moldova | JBMO TST - Moldova | National and Regional Contests",
+        "similarity": 0.19761
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.063",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341874038_14782",
+        "source": "Korea National Olympiad | 2008 Korean National Olympiad | National and Regional Contests",
+        "similarity": 0.3038
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341901347_17886",
+        "source": "2002 Taiwan National Olympiad | Taiwan National Olympiad | National and Regional Contests",
+        "similarity": 0.29279
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341893930_17039",
+        "source": "2018 Romania Team Selection Tests | Romania Team Selection Test | National and Regional Contests",
+        "similarity": 0.28764
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.064",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341912731_19181",
+        "source": "1983 Vietnam National Olympiad | Vietnam National Olympiad | National and Regional Contests",
+        "similarity": 0.16596
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341864798_13762",
+        "source": "German National Olympiad 3rd Round | 2024 German National Olympiad 3rd Round | National and Regional Contests",
+        "similarity": 0.1645
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341870716_14407",
+        "source": "2011 Indonesia TST | Indonesia TST | National and Regional Contests",
+        "similarity": 0.15177
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.065",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341756625_2876",
+        "source": "2015 China National Olympiad | 2015 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.33405
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341774008_4861",
+        "source": "International Contests | Austrian-Polish | 1989 Austrian-Polish Competition",
+        "similarity": 0.28866
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3420",
+        "source": "中国TST2026第3题",
+        "similarity": 0.23492
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.066",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341871921_14541",
+        "source": "2022 Iran Team Selection Test | Iran Team Selection Test | National and Regional Contests",
+        "similarity": 0.39199
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341804385_8275",
+        "source": "International Contests | 1975 IMO Shortlist | IMO Shortlist",
+        "similarity": 0.22475
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341880428_15506",
+        "source": "1997 Moldova Team Selection Test | Moldova Team Selection Test | National and Regional Contests",
+        "similarity": 0.21218
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.067",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341860536_13260",
+        "source": "China Team Selection Test | 2007 China Team Selection Test | National and Regional Contests",
+        "similarity": 0.47657
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3032",
+        "source": "中国TST2007第10题",
+        "similarity": 0.47657
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341780064_5557",
+        "source": "International Contests | 2007 Baltic Way | Baltic Way",
+        "similarity": 0.41265
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.068",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341898034_17507",
+        "source": "Serbia Team Selection Test | 1997 Yugoslav Team Selection Test | National and Regional Contests",
+        "similarity": 0.23573
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341798602_7644",
+        "source": "International Contests | IMO Longlists | 1982 IMO Longlists",
+        "similarity": 0.17874
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341904852_18268",
+        "source": "Thailand TST Selection Test | 2017 Thailand TSTST | National and Regional Contests",
+        "similarity": 0.1755
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.069",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1513",
+        "source": "IMOSL数论2017第6题",
+        "similarity": 0.32459
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3",
+        "source": "北方2017第3题",
+        "similarity": 0.31615
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341756972_2914",
+        "source": "2015 German National Olympiad | 2015 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.29266
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.070",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341858217_12983",
+        "source": "China National Olympiad | 2002 China National Olympiad | National and Regional Contests",
+        "similarity": 0.26627
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341873695_14743",
+        "source": "1996 Korea National Olympiad | Korea National Olympiad | National and Regional Contests",
+        "similarity": 0.26426
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341792843_6994",
+        "source": "1978 IMO | International Contests | IMO",
+        "similarity": 0.25498
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.072",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341861585_13389",
+        "source": "2002 Croatia Team Selection Test | Croatia Team Selection Test | National and Regional Contests",
+        "similarity": 0.37152
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341792455_6950",
+        "source": "International Contests | IMO | 1970 IMO",
+        "similarity": 0.32008
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341895172_17182",
+        "source": "Saudi Arabia BMO TST | 2011 Saudi Arabia BMO TST | National and Regional Contests",
+        "similarity": 0.30654
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.073",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341759367_3191",
+        "source": "2016 China Team Selection Test | 2016 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.19288
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3207",
+        "source": "中国TST2016第13题",
+        "similarity": 0.18925
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341797256_7490",
+        "source": "1976 IMO Longlists | International Contests | IMO Longlists",
+        "similarity": 0.17226
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.074",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:290",
+        "source": "女子2009第4题",
+        "similarity": 0.23729
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341868336_14133",
+        "source": "India IMO Training Camp | 2001 India IMO Training Camp | National and Regional Contests",
+        "similarity": 0.2169
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341736928_572",
+        "source": "2024 Israel TST | 2024 Contests",
+        "similarity": 0.19961
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.075",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341863791_13647",
+        "source": "German National Olympiad | 1985 German National Olympiad | National and Regional Contests",
+        "similarity": 0.23395
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341790905_6775",
+        "source": "2003 IMC | International Contests | IMC",
+        "similarity": 0.22809
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341761224_3404",
+        "source": "2016 Taiwan TST Round 3 | 2016 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.19706
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.076",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341900423_17780",
+        "source": "1999 Switzerland Team Selection Test | Switzerland Team Selection Test | National and Regional Contests",
+        "similarity": 0.32915
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341893725_17016",
+        "source": "Romania Team Selection Test | 2015 Romania Team Selection Tests | National and Regional Contests",
+        "similarity": 0.32853
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1378",
+        "source": "IMOSL代数2021第3题",
+        "similarity": 0.31444
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.077",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341856545_12786",
+        "source": "1990 Chile National Olympiad | Chile National Olympiad | National and Regional Contests",
+        "similarity": 0.47278
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341893725_17016",
+        "source": "Romania Team Selection Test | 2015 Romania Team Selection Tests | National and Regional Contests",
+        "similarity": 0.40979
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:498",
+        "source": "东南2013第8题",
+        "similarity": 0.38757
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.078",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341817515_9792",
+        "source": "International Contests | 2005 Mediterranean Mathematics Olympiad | Mediterranean Mathematics Olympiad",
+        "similarity": 0.45625
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2226",
+        "source": "亚太地区数学奥林匹克2012第5题",
+        "similarity": 0.36465
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3407",
+        "source": "中国TST2025第6题",
+        "similarity": 0.34416
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.079",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:480",
+        "source": "东南2011第6题",
+        "similarity": 0.30383
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341884222_15937",
+        "source": "Peru IMO TST | 2007 Peru IMO TST | National and Regional Contests",
+        "similarity": 0.28153
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341881838_15666",
+        "source": "2012 Morocco TST | Morocco TST | National and Regional Contests",
+        "similarity": 0.27334
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.080",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2666",
+        "source": "美国数学奥林匹克2020第6题",
+        "similarity": 0.63835
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341901347_17886",
+        "source": "2002 Taiwan National Olympiad | Taiwan National Olympiad | National and Regional Contests",
+        "similarity": 0.40747
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341851930_12240",
+        "source": "2019 Brazil  Team Selection Test | Brazil Team Selection Test | National and Regional Contests",
+        "similarity": 0.39146
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.081",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341754309_2603",
+        "source": "2014 Contests | 2014 India IMO Training Camp | AoPS Yearly Contest Collections",
+        "similarity": 0.31433
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341848016_11796",
+        "source": "2005 Bosnia and Herzegovina Team Selection Test | Bosnia Herzegovina Team Selection Test | National and Regional Contests",
+        "similarity": 0.29069
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341899954_17726",
+        "source": "2004 South africa National Olympiad | South Africa National Olympiad | National and Regional Contests",
+        "similarity": 0.26359
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.082",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:681",
+        "source": "高联二试1998第2题",
+        "similarity": 0.52773
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341775801_5065",
+        "source": "International Contests | Balkan MO Shortlist | 2007 Balkan MO Shortlist",
+        "similarity": 0.43079
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341817376_9775",
+        "source": "International Contests | 2000 Mediterranean Mathematics Olympiad | Mediterranean Mathematics Olympiad",
+        "similarity": 0.38155
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.083",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341855996_12720",
+        "source": "1996 Canada National Olympiad | Canada National Olympiad | National and Regional Contests",
+        "similarity": 0.18251
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341774859_4959",
+        "source": "2006 Austrian-Polish Competition | International Contests | Austrian-Polish",
+        "similarity": 0.17059
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341801476_7966",
+        "source": "International Contests | 1987 IMO Longlists | IMO Longlists",
+        "similarity": 0.16026
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.084",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341893218_16957",
+        "source": "Romania Team Selection Test | 2005 Romania Team Selection Test | National and Regional Contests",
+        "similarity": 0.36817
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341901347_17886",
+        "source": "2002 Taiwan National Olympiad | Taiwan National Olympiad | National and Regional Contests",
+        "similarity": 0.35555
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341860227_13222",
+        "source": "China Team Selection Test | 2006 China Team Selection Test | National and Regional Contests",
+        "similarity": 0.33945
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.085",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:327",
+        "source": "女子2014第2题",
+        "similarity": 0.27517
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341732554_064",
+        "source": "2022 Contests | 2022 India National Olympiad",
+        "similarity": 0.24167
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341768712_4252",
+        "source": "2020 Contests | AoPS Yearly Contest Collections | 2020 China Team Selection Test",
+        "similarity": 0.24002
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.086",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341851839_12230",
+        "source": "Brazil Team Selection Test | 2018 Brazil  Team Selection Test | National and Regional Contests",
+        "similarity": 0.37993
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3420",
+        "source": "中国TST2026第3题",
+        "similarity": 0.35594
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341891274_16734",
+        "source": "Romania Team Selection Test | 1979 Romania Team Selection Tests | National and Regional Contests",
+        "similarity": 0.32652
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.087",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341757902_3023",
+        "source": "2015 Contests | 2015 Kosovo Team Selection Test | AoPS Yearly Contest Collections",
+        "similarity": 0.31159
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341792181_6919",
+        "source": "1965 IMO | International Contests | IMO",
+        "similarity": 0.2624
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3088",
+        "source": "中国TST2009第23题",
+        "similarity": 0.23655
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.088",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3137",
+        "source": "中国TST2011第9题",
+        "similarity": 0.27189
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341746127_1658",
+        "source": "2011 Contests | 2011 China Team Selection Test | AoPS Yearly Contest Collections",
+        "similarity": 0.27189
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3650",
+        "source": "俄罗斯数学奥林匹克2019第18题",
+        "similarity": 0.21817
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra100.089",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341913224_19238",
+        "source": "1996 Vietnam National Olympiad | Vietnam National Olympiad | National and Regional Contests",
+        "similarity": 0.42128
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341851435_12183",
+        "source": "1998 Brazil Team Selection Test | Brazil Team Selection Test | National and Regional Contests",
+        "similarity": 0.4129
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341862331_13473",
+        "source": "2006 Estonia National Olympiad | Estonia National Olympiad | National and Regional Contests",
+        "similarity": 0.40936
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.functional.002",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341769510_4345",
+        "source": "2020 Contests | AoPS Yearly Contest Collections | 2020 Korea National Olympiad",
+        "similarity": 0.44592
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341805995_8454",
+        "source": "1999 IMO Shortlist | International Contests | IMO Shortlist",
+        "similarity": 0.39003
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341910192_18890",
+        "source": "Turkey Team Selection Test | 2000 Turkey Team Selection Test | National and Regional Contests",
+        "similarity": 0.38696
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.functional.005",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341885116_16020",
+        "source": "2024 Peru IMO TST | Peru IMO TST | National and Regional Contests",
+        "similarity": 0.5441
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341818142_9868",
+        "source": "Middle European Mathematical Olympiad | International Contests | 2022 Middle European Mathematical Olympiad",
+        "similarity": 0.42213
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1337",
+        "source": "IMOSL代数2015第5题",
+        "similarity": 0.36249
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.functional.006",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1359",
+        "source": "IMOSL代数2018第5题",
+        "similarity": 0.64689
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341766477_3993",
+        "source": "2019 Brazil National Olympiad | 2019 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.41518
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341737588_650",
+        "source": "2024 Contests | 2024 Switzerland Team Selection Test",
+        "similarity": 0.36611
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.functional.010",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341833800_10140",
+        "source": "International Contests | Rioplatense Mathematical Olympiad, Level 3 | 2007 Rioplatense Mathematical Olympiad, Level 3",
+        "similarity": 0.37097
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341835107_10293",
+        "source": "2024 Romanian Master of Mathematics Shortlist | International Contests | Romanian Masters of Mathematics Collection",
+        "similarity": 0.34363
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2155",
+        "source": "罗马尼亚大师杯预选题2024第2题",
+        "similarity": 0.34363
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.functional.016",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341911207_19005",
+        "source": "2024 Uruguay IMO TST | Uruguay IMO Team Selection Test | National and Regional Contests",
+        "similarity": 0.47544
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341808979_8789",
+        "source": "International Contests | 2007 International Zhautykov Olympiad | International Zhautykov Olympiad",
+        "similarity": 0.44951
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2431",
+        "source": "欧洲女子数学奥林匹克2026第3题",
+        "similarity": 0.44835
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.functional.020",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1268",
+        "source": "IMOSL代数2004第6题",
+        "similarity": 0.26998
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2542",
+        "source": "美国数学奥林匹克2000第1题",
+        "similarity": 0.2671
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2259",
+        "source": "亚太地区数学奥林匹克2019第5题",
+        "similarity": 0.22846
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.functional.021",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1012",
+        "source": "IMO2010第1题",
+        "similarity": 0.43213
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341872652_14626",
+        "source": "Italy TST | 2002 Italy TST | National and Regional Contests",
+        "similarity": 0.30728
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341849791_11988",
+        "source": "Brazil National Olympiad | 1995 Brazil National Olympiad | National and Regional Contests",
+        "similarity": 0.29497
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.functional.025",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341753501_2507",
+        "source": "2013 Uzbekistan National Olympiad | 2013 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.36069
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341871183_14460",
+        "source": "Indonesia TST | 2023 Indonesia TST | National and Regional Contests",
+        "similarity": 0.2461
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341848281_11828",
+        "source": "JBMO TST - Bosnia and Herzegovina | 2006 Bosnia and Herzegovina Junior BMO TST | National and Regional Contests",
+        "similarity": 0.2394
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.functional.031",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341882241_15713",
+        "source": "Dutch IMO TST | 2008 Dutch IMO TST | National and Regional Contests",
+        "similarity": 0.26771
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341768893_4273",
+        "source": "2020 Contests | 2020 Greece JBMO TST | AoPS Yearly Contest Collections",
+        "similarity": 0.21596
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341845247_11480",
+        "source": "Belarus Team Selection Test | 2016 Belarus Team Selection Test | National and Regional Contests",
+        "similarity": 0.21095
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.functional.032",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341879732_15425",
+        "source": "2005 Moldova National Olympiad | Moldova National Olympiad | National and Regional Contests",
+        "similarity": 0.4474
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341734237_259",
+        "source": "2023 Israel TST | 2023 Contests",
+        "similarity": 0.38605
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341898673_17578",
+        "source": "Singapore Team Selection Test | 2004 Singapore Team Selection Test | National and Regional Contests",
+        "similarity": 0.37817
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.functional.039",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1298",
+        "source": "IMOSL代数2009第5题",
+        "similarity": 0.39354
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341891099_16715",
+        "source": "Romania National Olympiad | 2025 Romania National Olympiad | National and Regional Contests",
+        "similarity": 0.38212
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341806287_8485",
+        "source": "2001 IMO Shortlist | International Contests | IMO Shortlist",
+        "similarity": 0.33866
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.functional.041",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341886237_16151",
+        "source": "2001 Junior Balkan Team Selection Tests - Romania | JBMO TST - Romania | National and Regional Contests",
+        "similarity": 0.32557
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341912629_19169",
+        "source": "Vietnam National Olympiad | 1981 Vietnam National Olympiad | National and Regional Contests",
+        "similarity": 0.16984
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341886520_16184",
+        "source": "2004 Junior Balkan Team Selection Tests - Romania | JBMO TST - Romania | National and Regional Contests",
+        "similarity": 0.1638
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.polynomial.042",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341790345_6712",
+        "source": "1997 IMC | International Contests | IMC",
+        "similarity": 0.12254
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341799763_7774",
+        "source": "IMO Longlists | International Contests | 1985 IMO Longlists",
+        "similarity": 0.10738
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341842594_11172",
+        "source": "Argentina National Olympiad | 2020 Argentina National Olympiad | National and Regional Contests",
+        "similarity": 0.08077
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.polynomial.043",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1592",
+        "source": "IMOSL组合2007第1题",
+        "similarity": 0.1759
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:167",
+        "source": "西部2014第8题",
+        "similarity": 0.17498
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341888908_16461",
+        "source": "Romania National Olympiad | 1997 Romania National Olympiad | National and Regional Contests",
+        "similarity": 0.14812
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.polynomial.044",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341840096_10877",
+        "source": "International Contests | 2025 TOURNAMENT OF TOWNS | 2024",
+        "similarity": 0.24506
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341909622_18824",
+        "source": "Turkey Junior National Olympiad | 2024 Turkey Junior National Olympiad | National and Regional Contests",
+        "similarity": 0.20975
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341847263_11705",
+        "source": "Belarusian National Olympiad | 2024 Belarusian National Olympiad | National and Regional Contests",
+        "similarity": 0.20165
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.polynomial.045",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341912172_19117",
+        "source": "1962 Vietnam National Olympiad | Vietnam National Olympiad | National and Regional Contests",
+        "similarity": 0.1821
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341889114_16485",
+        "source": "Romania National Olympiad | 1998 Romania National Olympiad | National and Regional Contests",
+        "similarity": 0.16964
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341893087_16941",
+        "source": "Romania Team Selection Test | 2004 Romania Team Selection Test | National and Regional Contests",
+        "similarity": 0.1643
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.polynomial.047",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341857827_12939",
+        "source": "China National Olympiad | 1994 China National Olympiad | National and Regional Contests",
+        "similarity": 0.24814
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341784599_6060",
+        "source": "2014 Czech-Polish-Slovak Junior Match | International Contests | Czech-Polish-Slovak Junior Match",
+        "similarity": 0.16916
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341880569_15522",
+        "source": "2001 Moldova Team Selection Test | Moldova Team Selection Test | National and Regional Contests",
+        "similarity": 0.16404
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.polynomial.048",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341834050_10169",
+        "source": "International Contests | Rioplatense Mathematical Olympiad, Level 3 | 2018 Rioplatense Mathematical Olympiad, Level 3",
+        "similarity": 0.31274
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341871024_14442",
+        "source": "2021 Indonesia TST | Indonesia TST | National and Regional Contests",
+        "similarity": 0.31274
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341905566_18351",
+        "source": "2018 JBMO TST-Turkey | JBMO TST - Turkey | National and Regional Contests",
+        "similarity": 0.31274
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.polynomial.049",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341901784_17936",
+        "source": "2014 Taiwan TST Round 1 | TST Round 1 | National and Regional Contests",
+        "similarity": 0.74747
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341754277_2599",
+        "source": "2014 Contests | 2014 India IMO Training Camp | AoPS Yearly Contest Collections",
+        "similarity": 0.55375
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341813539_9311",
+        "source": "International Contests | KoMaL A Problems 2017 | 2018",
+        "similarity": 0.26278
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.polynomial.050",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341791636_6858",
+        "source": "International Contests | 2022 IMC | IMC",
+        "similarity": 0.2563
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341891331_16740",
+        "source": "1981 Romania Team Selection Tests | Romania Team Selection Test | National and Regional Contests",
+        "similarity": 0.24875
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341863084_13562",
+        "source": "2023 Estonia Team Selection Test | Estonia Team Selection Test | National and Regional Contests",
+        "similarity": 0.23705
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.polynomial.053",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341898614_17571",
+        "source": "Singapore Team Selection Test | 2000 Singapore Team Selection Test | National and Regional Contests",
+        "similarity": 0.22136
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341767793_4146",
+        "source": "2019 Moldova Team Selection Test | 2019 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.19046
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341856322_12759",
+        "source": "Canada National Olympiad | 2004 Canada National Olympiad | National and Regional Contests",
+        "similarity": 0.18465
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.polynomial.057",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:358",
+        "source": "女子2018第1题",
+        "similarity": 0.35039
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341862627_13508",
+        "source": "2007 Estonia Team Selection Test | Estonia Team Selection Test | National and Regional Contests",
+        "similarity": 0.26157
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341891188_16725",
+        "source": "Romania Team Selection Test | 1978 Romania Team Selection Test | National and Regional Contests",
+        "similarity": 0.21615
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.polynomial.059",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341866485_13958",
+        "source": "1993 Greece National Olympiad | Greece National Olympiad | National and Regional Contests",
+        "similarity": 0.27507
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341839477_10805",
+        "source": "International Contests | 2019 Tournament Of Towns | Tournament Of Towns",
+        "similarity": 0.24385
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:321",
+        "source": "女子2013第3题",
+        "similarity": 0.21058
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.inequality_training.131",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341884335_15950",
+        "source": "2010 Peru IMO TST | Peru IMO TST | National and Regional Contests",
+        "similarity": 0.39792
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341757738_3004",
+        "source": "2015 Contests | AoPS Yearly Contest Collections | 2015 Junior Balkan Team Selection Tests - Romania",
+        "similarity": 0.38091
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341897624_17461",
+        "source": "Serbia JBMO TST | 2011 Serbia JBMO TST | National and Regional Contests",
+        "similarity": 0.37326
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.inequality_training.133",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341896620_17346",
+        "source": "Saudi Arabia JBMO TST | 2017 Saudi Arabia JBMO TST | National and Regional Contests",
+        "similarity": 0.48876
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341763149_3629",
+        "source": "2017 Contests | AoPS Yearly Contest Collections | 2017 Moldova Team Selection Test",
+        "similarity": 0.47897
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341878164_15242",
+        "source": "2021 Moldova EGMO TST | EGMO TST - Moldova | National and Regional Contests",
+        "similarity": 0.33887
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.inequality_training.137",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1292",
+        "source": "IMOSL代数2008第5题",
+        "similarity": 0.90046
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341740540_988",
+        "source": "2009 Germany Team Selection Test | 2009 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.90046
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341835504_10339",
+        "source": "Silk Road | International Contests | 2015 Silk Road",
+        "similarity": 0.50416
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.inequality_training.141",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341748179_1914",
+        "source": "2011 Contests | 2011 Uzbekistan National Olympiad | AoPS Yearly Contest Collections",
+        "similarity": 0.30809
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341884230_15938",
+        "source": "Peru IMO TST | 2007 Peru IMO TST | National and Regional Contests",
+        "similarity": 0.23473
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1279",
+        "source": "IMOSL代数2006第5题",
+        "similarity": 0.23473
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.inequality_training.143",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341851719_12216",
+        "source": "2009 Brazil  Team Selection Test | Brazil Team Selection Test | National and Regional Contests",
+        "similarity": 0.19917
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341783197_5917",
+        "source": "1996 Cono Sur Olympiad | International Contests | Cono Sur Olympiad",
+        "similarity": 0.19456
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341867377_14022",
+        "source": "2008 Greece Team Selection Test | Greece Team Selection Test | National and Regional Contests",
+        "similarity": 0.17727
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.inequality_training.144",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341899828_17712",
+        "source": "2002 South africa National Olympiad | South Africa National Olympiad | National and Regional Contests",
+        "similarity": 0.29235
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341897624_17461",
+        "source": "Serbia JBMO TST | 2011 Serbia JBMO TST | National and Regional Contests",
+        "similarity": 0.26184
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341735208_375",
+        "source": "2023 Romania National Olympiad | 2023 Contests",
+        "similarity": 0.25116
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.inequality_training.145",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341792189_6920",
+        "source": "1965 IMO | International Contests | IMO",
+        "similarity": 0.26987
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341771009_4516",
+        "source": "2021 Dutch IMO TST | 2021 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.25318
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341851719_12216",
+        "source": "2009 Brazil  Team Selection Test | Brazil Team Selection Test | National and Regional Contests",
+        "similarity": 0.24093
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.inequality_training.147",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341854079_12492",
+        "source": "2009 Bulgaria National Olympiad | Bulgaria National Olympiad | National and Regional Contests",
+        "similarity": 0.44619
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341736588_533",
+        "source": "2024 Contests | 2024 Germany Team Selection Test",
+        "similarity": 0.18925
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341876281_15027",
+        "source": "Malaysian IMO Team Selection Test | 2025 Malaysian IMO Team Selection Test | National and Regional Contests",
+        "similarity": 0.17533
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.inequality_training.148",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341737465_635",
+        "source": "2024 Contests | 2024 Moldova Team Selection Test",
+        "similarity": 0.41534
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341879390_15387",
+        "source": "2002 Moldova National Olympiad | Moldova National Olympiad | National and Regional Contests",
+        "similarity": 0.29843
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341886912_16230",
+        "source": "2007 Junior Balkan Team Selection Tests - Romania | JBMO TST - Romania | National and Regional Contests",
+        "similarity": 0.27163
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.inequality_training.191",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341834163_10182",
+        "source": "International Contests | Rioplatense Mathematical Olympiad, Level 3 | 2022 Rioplatense Mathematical Olympiad",
+        "similarity": 0.43092
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341796338_7388",
+        "source": "International Contests | IMO Longlists | 1970 IMO Longlists",
+        "similarity": 0.32124
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341745390_1568",
+        "source": "2010 Slovenia National Olympiad | 2010 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.30342
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.inequality_training.192",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2637",
+        "source": "美国数学奥林匹克2016第1题",
+        "similarity": 0.31848
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341892355_16856",
+        "source": "Romania Team Selection Test | 1998 Romania Team Selection Test | National and Regional Contests",
+        "similarity": 0.26854
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341800113_7813",
+        "source": "IMO Longlists | International Contests | 1985 IMO Longlists",
+        "similarity": 0.2584
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.inequality_training.196",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341813404_9295",
+        "source": "International Contests | 2003 Junior Balkan MO | Junior Balkan MO",
+        "similarity": 0.23187
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341884754_15978",
+        "source": "2015 Peru IMO TST | Peru IMO TST | National and Regional Contests",
+        "similarity": 0.23128
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341802418_8056",
+        "source": "International Contests | IMO Longlists | 1989 IMO Longlists",
+        "similarity": 0.20807
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.inequality_training.197",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341887081_16250",
+        "source": "JBMO TST - Romania | 2008 Junior Balkan Team Selection Tests - Romania | National and Regional Contests",
+        "similarity": 0.37949
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341895056_17169",
+        "source": "Saudi Arabia BMO TST | 2010 Saudi Arabia BMO TST | National and Regional Contests",
+        "similarity": 0.34543
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2676",
+        "source": "美国数学奥林匹克2022第4题",
+        "similarity": 0.33153
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.inequality_training.198",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341756306_2839",
+        "source": "2015 Azerbaijan JBMO TST | 2015 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.28909
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341753252_2478",
+        "source": "2013 Turkey Junior National Olympiad | 2013 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.27215
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:60",
+        "source": "西部2001第4题",
+        "similarity": 0.26844
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.inequality_training.199",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341881846_15667",
+        "source": "2012 Morocco TST | Morocco TST | National and Regional Contests",
+        "similarity": 0.18179
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341849050_11919",
+        "source": "2023 Brazil EGMO Team Selection Test | Brazil EGMO TST | National and Regional Contests",
+        "similarity": 0.18165
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341846335_11597",
+        "source": "Belarusian National Olympiad | 2010 Belarusian National Olympiad | National and Regional Contests",
+        "similarity": 0.17391
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.inequality_training.200",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:371",
+        "source": "女子2019第6题",
+        "similarity": 0.36732
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341880375_15500",
+        "source": "Moldova Team Selection Test | 1996 Moldova Team Selection Test | National and Regional Contests",
+        "similarity": 0.34742
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341868107_14106",
+        "source": "India EGMO 2022 TST | India EGMO TST | National and Regional Contests",
+        "similarity": 0.31107
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.complex61_80.061",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341799198_7710",
+        "source": "International Contests | IMO Longlists | 1983 IMO Longlists",
+        "similarity": 0.32262
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:678",
+        "source": "高联二试1997第2题",
+        "similarity": 0.28037
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341754013_2567",
+        "source": "2014 Contests | 2014 China Team Selection Test | AoPS Yearly Contest Collections",
+        "similarity": 0.2676
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.complex61_80.063",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1585",
+        "source": "IMOSL组合2006第1题",
+        "similarity": 0.17684
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341881390_15616",
+        "source": "Moldova Team Selection Test | 2016 Moldova Team Selection Test | National and Regional Contests",
+        "similarity": 0.13897
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341804340_8270",
+        "source": "International Contests | 1973 IMO Shortlist | IMO Shortlist",
+        "similarity": 0.13195
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.complex61_80.065",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341871425_14487",
+        "source": "Iran Team Selection Test | 2002 Iran Team Selection Test | National and Regional Contests",
+        "similarity": 0.29576
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341732554_064",
+        "source": "2022 Contests | 2022 India National Olympiad",
+        "similarity": 0.28268
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341898104_17515",
+        "source": "Serbia Team Selection Test | 2004 Serbia Team Selection Test | National and Regional Contests",
+        "similarity": 0.16732
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.complex61_80.066",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341759253_3178",
+        "source": "2016 China Team Selection Test | 2016 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.56709
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3214",
+        "source": "中国TST2016第2题",
+        "similarity": 0.53262
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341890874_16689",
+        "source": "Romania National Olympiad | 2022 Romania National Olympiad | National and Regional Contests",
+        "similarity": 0.42524
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.complex61_80.067",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341893023_16933",
+        "source": "Romania Team Selection Test | 2004 Romania Team Selection Test | National and Regional Contests",
+        "similarity": 0.32126
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341791046_6791",
+        "source": "International Contests | 2004 IMC | IMC",
+        "similarity": 0.21944
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341754538_2630",
+        "source": "2014 Contests | 2014 Iran Team Selection Test | AoPS Yearly Contest Collections",
+        "similarity": 0.20604
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.complex61_80.069",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341769636_4359",
+        "source": "2020 Contests | 2020 Latvia Baltic Way TST | AoPS Yearly Contest Collections",
+        "similarity": 0.19957
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341839530_10811",
+        "source": "International Contests | 2019 Tournament Of Towns | Tournament Of Towns",
+        "similarity": 0.19802
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341875053_14897",
+        "source": "2017 Latvia Baltic Way TST | Latvia BW TST | National and Regional Contests",
+        "similarity": 0.1372
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.complex61_80.070",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:874",
+        "source": "CMO2008第3题",
+        "similarity": 0.13191
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341768571_4236",
+        "source": "2020 Contests | 2020 Bulgaria National Olympiad | AoPS Yearly Contest Collections",
+        "similarity": 0.12264
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2785",
+        "source": "美国TST2014第4题",
+        "similarity": 0.11872
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.complex61_80.071",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341893023_16933",
+        "source": "Romania Team Selection Test | 2004 Romania Team Selection Test | National and Regional Contests",
+        "similarity": 0.20581
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341857514_12901",
+        "source": "China National Olympiad | 1986 China National Olympiad | National and Regional Contests",
+        "similarity": 0.14862
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341791046_6791",
+        "source": "International Contests | 2004 IMC | IMC",
+        "similarity": 0.13717
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.complex61_80.072",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3181",
+        "source": "中国TST2014第17题",
+        "similarity": 0.35829
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341754013_2567",
+        "source": "2014 Contests | 2014 China Team Selection Test | AoPS Yearly Contest Collections",
+        "similarity": 0.34142
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3560",
+        "source": "俄罗斯数学奥林匹克2014第18题",
+        "similarity": 0.15785
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.complex61_80.075",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341860696_13280",
+        "source": "China Team Selection Test | 2008 China Team Selection Test | National and Regional Contests",
+        "similarity": 0.22085
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3073",
+        "source": "中国TST2008第6题",
+        "similarity": 0.22085
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341837668_10592",
+        "source": "International Contests | 2002 Tournament Of Towns | Tournament Of Towns",
+        "similarity": 0.1787
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.complex61_80.076",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341776161_5107",
+        "source": "International Contests | 2009 Balkan MO Shortlist | Balkan MO Shortlist",
+        "similarity": 0.14547
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341860873_13302",
+        "source": "1997 Croatia National Olympiad | Croatia National Olympiad | National and Regional Contests",
+        "similarity": 0.11143
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341843580_11287",
+        "source": "2020 Azerbaijan IMO TST | Azerbaijan IMO TST | National and Regional Contests",
+        "similarity": 0.10593
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.complex61_80.077",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341732590_068",
+        "source": "2022 Contests | 2022 Indonesia TST",
+        "similarity": 0.16434
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341813943_9360",
+        "source": "International Contests | 2020 | KoMaL A Problems 2019",
+        "similarity": 0.16434
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:463",
+        "source": "东南2009第4题",
+        "similarity": 0.16434
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.complex61_80.078",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:174",
+        "source": "西部2015第7题",
+        "similarity": 0.15964
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341857827_12939",
+        "source": "China National Olympiad | 1994 China National Olympiad | National and Regional Contests",
+        "similarity": 0.15332
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341848866_11897",
+        "source": "Brazil Cono Sur TST | 2020 Brazil Cono Sur TST | National and Regional Contests",
+        "similarity": 0.1245
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.complex61_80.079",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341839578_10817",
+        "source": "2020 | International Contests | 2021 Tournament of Towns",
+        "similarity": 0.39158
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341913149_19229",
+        "source": "1994 Vietnam National Olympiad | Vietnam National Olympiad | National and Regional Contests",
+        "similarity": 0.27276
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341801851_7993",
+        "source": "International Contests | IMO Longlists | 1988 IMO Longlists",
+        "similarity": 0.24451
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.complex61_80.080",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341884754_15978",
+        "source": "2015 Peru IMO TST | Peru IMO TST | National and Regional Contests",
+        "similarity": 0.25102
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341802418_8056",
+        "source": "International Contests | IMO Longlists | 1989 IMO Longlists",
+        "similarity": 0.17546
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341752997_2448",
+        "source": "2013 Romania National Olympiad | 2013 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.16851
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra_test_20261031.001",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341816274_9641",
+        "source": "International Contests | Lusophon Mathematical Olympiad | 2023 Lusophon Mathematical Olympiad",
+        "similarity": 0.32255
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341888020_16359",
+        "source": "JBMO TST - Romania | 2022 Junior Balkan Team Selection Tests - Romania | National and Regional Contests",
+        "similarity": 0.31324
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341834291_10197",
+        "source": "International Contests | Rioplatense Mathematical Olympiad, Level 3 | 2022 Rioplatense Mathematical Olympiad",
+        "similarity": 0.26107
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra_test_20261031.002",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341770849_4498",
+        "source": "2021 China Team Selection Test | 2021 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.27036
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341912620_19168",
+        "source": "1980 Vietnam National Olympiad | Vietnam National Olympiad | National and Regional Contests",
+        "similarity": 0.26977
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1382",
+        "source": "IMOSL代数2021第7题",
+        "similarity": 0.22543
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra_test_20261031.003",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341806333_8490",
+        "source": "2001 IMO Shortlist | International Contests | IMO Shortlist",
+        "similarity": 0.09408
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341836361_10440",
+        "source": "International Contests | Tournament Of Towns | 1988 Tournament Of Towns",
+        "similarity": 0.09055
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341743860_1381",
+        "source": "2010 Indonesia TST | 2010 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.0861
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra_test_20261031.004",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341797117_7474",
+        "source": "International Contests | 1974 IMO Longlists | IMO Longlists",
+        "similarity": 0.18525
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341879680_15419",
+        "source": "2003 Moldova National Olympiad | Moldova National Olympiad | National and Regional Contests",
+        "similarity": 0.12353
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341833763_10136",
+        "source": "International Contests | 2006 Rioplatense Mathematical Olympiad, Level 3 | Rioplatense Mathematical Olympiad, Level 3",
+        "similarity": 0.11539
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.algebra_test_20261031.005",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341888315_16392",
+        "source": "JBMO TST - Romania | 2025 Junior Balkan Team Selection Tests - Romania | National and Regional Contests",
+        "similarity": 0.16997
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341796494_7405",
+        "source": "International Contests | 1971 IMO Longlists | IMO Longlists",
+        "similarity": 0.12507
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341783926_5981",
+        "source": "2016 Cono Sur Olympiad | International Contests | Cono Sur Olympiad",
+        "similarity": 0.12475
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.inequality_test_20261031.001",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:309",
+        "source": "女子2011第7题",
+        "similarity": 0.16565
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341905163_18304",
+        "source": "Thailand TST Selection Test | 2020 Thailand TSTST | National and Regional Contests",
+        "similarity": 0.14698
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341810645_8978",
+        "source": "International Contests | 2006 JBMO ShortLists | JBMO ShortLists",
+        "similarity": 0.14111
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.inequality_test_20261031.002",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2369",
+        "source": "欧洲女子数学奥林匹克2016第1题",
+        "similarity": 0.13901
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341910771_18955",
+        "source": "Ukraine Team Selection Test | 2009 Ukraine Team Selection Test | National and Regional Contests",
+        "similarity": 0.13589
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:994",
+        "source": "IMO2007第1题",
+        "similarity": 0.13372
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.inequality_test_20261031.003",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2678",
+        "source": "美国数学奥林匹克2022第6题",
+        "similarity": 0.16094
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341839846_10847",
+        "source": "International Contests | 2022 | 2023 Tournament of Towns",
+        "similarity": 0.16094
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1539",
+        "source": "IMOSL数论2021第2题",
+        "similarity": 0.16094
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.inequality_test_20261031.004",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341848016_11796",
+        "source": "2005 Bosnia and Herzegovina Team Selection Test | Bosnia Herzegovina Team Selection Test | National and Regional Contests",
+        "similarity": 0.18959
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3460",
+        "source": "俄罗斯数学奥林匹克2009第20题",
+        "similarity": 0.18865
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:295",
+        "source": "女子2010第1题",
+        "similarity": 0.1866
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.inequality_test_20261031.005",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3675",
+        "source": "俄罗斯数学奥林匹克2021第10题",
+        "similarity": 0.13038
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341858908_13065",
+        "source": "China Team Selection Test | 1992 China Team Selection Test | National and Regional Contests",
+        "similarity": 0.12745
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341734816_330",
+        "source": "2023 Contests | 2023 Moldova EGMO TST",
+        "similarity": 0.0925
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lecture24.inequality_test_20261031.006",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341779041_5439",
+        "source": "2000 Baltic Way | International Contests | Baltic Way",
+        "similarity": 0.17422
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341884754_15978",
+        "source": "2015 Peru IMO TST | Peru IMO TST | National and Regional Contests",
+        "similarity": 0.1658
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341788133_6470",
+        "source": "Hungary-Israel Binational | International Contests | 2008 Hungary-Israel Binational",
+        "similarity": 0.15887
+      }
+    ]
+  },
+  {
+    "occurrence_id": "algebra-four-202611.001",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341880313_15493",
+        "source": "Moldova Team Selection Test | 1994 Moldova Team Selection Test | National and Regional Contests",
+        "similarity": 0.34743
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341756140_2819",
+        "source": "2014 Vietnam National Olympiad | 2014 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.26323
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341742254_1185",
+        "source": "2009 Contests | 2009 Romania National Olympiad | AoPS Yearly Contest Collections",
+        "similarity": 0.24051
+      }
+    ]
+  },
+  {
+    "occurrence_id": "algebra-four-202611.002",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341793632_7084",
+        "source": "International Contests | IMO | 1989 IMO",
+        "similarity": 0.24814
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:165",
+        "source": "西部2014第6题",
+        "similarity": 0.20674
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3675",
+        "source": "俄罗斯数学奥林匹克2021第10题",
+        "similarity": 0.16011
+      }
+    ]
+  },
+  {
+    "occurrence_id": "algebra-four-202611.003",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341818641_9929",
+        "source": "2001 Nordic | International Contests | Nordic",
+        "similarity": 0.2345
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341754490_2624",
+        "source": "2014 Contests | 2014 Iran Team Selection Test | AoPS Yearly Contest Collections",
+        "similarity": 0.19738
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341836230_10424",
+        "source": "1986 Tournament Of Towns | International Contests | Tournament Of Towns",
+        "similarity": 0.19025
+      }
+    ]
+  },
+  {
+    "occurrence_id": "algebra-four-202611.004",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341762059_3501",
+        "source": "2017 Contests | 2017 China Team Selection Test | AoPS Yearly Contest Collections",
+        "similarity": 0.2393
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341744066_1406",
+        "source": "2010 Contests | AoPS Yearly Contest Collections | 2010 Kazakhstan National Olympiad",
+        "similarity": 0.19316
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341891746_16787",
+        "source": "Romania Team Selection Test | 1990 Romania Team Selection Test | National and Regional Contests",
+        "similarity": 0.1914
+      }
+    ]
+  },
+  {
+    "occurrence_id": "algebra100.037",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341854345_12524",
+        "source": "Bulgaria Team Selection Test | 2004 Bulgaria Team Selection Test | National and Regional Contests",
+        "similarity": 0.14374
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341833658_10124",
+        "source": "International Contests | Rioplatense Mathematical Olympiad, Level 3 | 2004 Rioplatense Mathematical Olympiad, Level 3",
+        "similarity": 0.1368
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341797537_7522",
+        "source": "IMO Longlists | International Contests | 1977 IMO Longlists",
+        "similarity": 0.12397
+      }
+    ]
+  },
+  {
+    "occurrence_id": "algebra100.041",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2735",
+        "source": "美国TST2006第1题",
+        "similarity": 0.15262
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341858094_12969",
+        "source": "2000 China National Olympiad | China National Olympiad | National and Regional Contests",
+        "similarity": 0.15084
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2738",
+        "source": "美国TST2006第4题",
+        "similarity": 0.13282
+      }
+    ]
+  },
+  {
+    "occurrence_id": "algebra100.042",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341742342_1196",
+        "source": "2009 Romania Team Selection Test | 2009 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.20719
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341775395_5019",
+        "source": "1999 Balkan MO | International Contests | Balkan MO",
+        "similarity": 0.1712
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341876742_15079",
+        "source": "Mexico National Olympiad | 1988 Mexico National Olympiad | National and Regional Contests",
+        "similarity": 0.16071
+      }
+    ]
+  },
+  {
+    "occurrence_id": "algebra100.043",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341768359_4213",
+        "source": "2019 Contests | AoPS Yearly Contest Collections | 2019 USA TSTST",
+        "similarity": 0.33151
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341805639_8413",
+        "source": "1997 IMO Shortlist | International Contests | IMO Shortlist",
+        "similarity": 0.21139
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3416",
+        "source": "中国TST2026第1题",
+        "similarity": 0.20874
+      }
+    ]
+  },
+  {
+    "occurrence_id": "algebra100.044",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341745194_1544",
+        "source": "2010 Romania Team Selection Test | 2010 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.18457
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341886148_16141",
+        "source": "JBMO TST - Romania | 2000 Junior Balkan Team Selection Tests - Romania | National and Regional Contests",
+        "similarity": 0.1734
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341741687_1116",
+        "source": "2009 Contests | AoPS Yearly Contest Collections | 2009 Kyrgyzstan National Olympiad",
+        "similarity": 0.16656
+      }
+    ]
+  },
+  {
+    "occurrence_id": "algebra100.096",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341894113_17061",
+        "source": "Romania Team Selection Test | 2024 Romania Team Selection Tests | National and Regional Contests",
+        "similarity": 0.33767
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341777582_5271",
+        "source": "Baltic Way | International Contests | 1991 Baltic Way",
+        "similarity": 0.26388
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341740201_949",
+        "source": "2009 China National Olympiad | 2009 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.26292
+      }
+    ]
+  },
+  {
+    "occurrence_id": "algebra100.097",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341837678_10593",
+        "source": "International Contests | 2002 Tournament Of Towns | Tournament Of Towns",
+        "similarity": 0.38907
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341740094_942",
+        "source": "2009 Canada National Olympiad | 2009 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.32874
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341802690_8087",
+        "source": "International Contests | IMO Longlists | 1989 IMO Longlists",
+        "similarity": 0.28503
+      }
+    ]
+  },
+  {
+    "occurrence_id": "algebra100.098",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341795825_7332",
+        "source": "International Contests | IMO Longlists | 1969 IMO Longlists",
+        "similarity": 0.18351
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341899600_17686",
+        "source": "South Africa National Olympiad | 1997 South africa National Olympiad | National and Regional Contests",
+        "similarity": 0.15743
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341770551_4464",
+        "source": "2021 Bulgaria National Olympiad | 2021 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.15397
+      }
+    ]
+  },
+  {
+    "occurrence_id": "algebra100.099",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341786002_6222",
+        "source": "International Contests | 2007 Danube Mathematical Competition | Danube Competition in Mathematics",
+        "similarity": 0.24337
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:165",
+        "source": "西部2014第6题",
+        "similarity": 0.20018
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2369",
+        "source": "欧洲女子数学奥林匹克2016第1题",
+        "similarity": 0.1996
+      }
+    ]
+  },
+  {
+    "occurrence_id": "algebra100.100",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341855183_12623",
+        "source": "Canada National Olympiad | 1975 Canada National Olympiad | National and Regional Contests",
+        "similarity": 0.24666
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2185",
+        "source": "罗马尼亚大师杯预选题2024第1题",
+        "similarity": 0.20157
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341768411_4219",
+        "source": "2019 Contests | AoPS Yearly Contest Collections | 2019 Vietnam National Olympiad",
+        "similarity": 0.19013
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.162",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341746078_1652",
+        "source": "2011 China National Olympiad | 2011 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.47907
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:890",
+        "source": "CMO2011第1题",
+        "similarity": 0.32248
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341746251_1673",
+        "source": "2011 Contests | 2011 China Team Selection Test | AoPS Yearly Contest Collections",
+        "similarity": 0.17972
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.164",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341758164_3053",
+        "source": "2015 Contests | AoPS Yearly Contest Collections | 2015 Romania National Olympiad",
+        "similarity": 0.43547
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341848040_11799",
+        "source": "2005 Bosnia and Herzegovina Team Selection Test | Bosnia Herzegovina Team Selection Test | National and Regional Contests",
+        "similarity": 0.36158
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341860850_13299",
+        "source": "Colombia Team Selection Test | 2005 Colombia Team Selection Test | National and Regional Contests",
+        "similarity": 0.36158
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.167",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341856090_12731",
+        "source": "1999 Canada National Olympiad | Canada National Olympiad | National and Regional Contests",
+        "similarity": 0.49014
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341765099_3857",
+        "source": "2018 Moldova Team Selection Test | 2018 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.48734
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341788037_6459",
+        "source": "International Contests | 2006 Hungary-Israel Binational | Hungary-Israel Binational",
+        "similarity": 0.4356
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.168",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341757894_3022",
+        "source": "2015 Contests | 2015 Kosovo Team Selection Test | AoPS Yearly Contest Collections",
+        "similarity": 0.21108
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341885365_16049",
+        "source": "2010 Puerto Rico Team Selection Test | Puerto Rico Team Selection Test | National and Regional Contests",
+        "similarity": 0.18929
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341904271_18201",
+        "source": "2018 Thailand TST | Thailand Team Selection Test | National and Regional Contests",
+        "similarity": 0.18272
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.169",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341833069_10053",
+        "source": "International Contests | 2017 Pan-African Shortlist | Pan-African Shortlist",
+        "similarity": 0.27271
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341748179_1914",
+        "source": "2011 Contests | 2011 Uzbekistan National Olympiad | AoPS Yearly Contest Collections",
+        "similarity": 0.26049
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341899828_17712",
+        "source": "2002 South africa National Olympiad | South Africa National Olympiad | National and Regional Contests",
+        "similarity": 0.25319
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.170",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341848638_11870",
+        "source": "2018 Bosnia and Herzegovina Junior BMO TST | JBMO TST - Bosnia and Herzegovina | National and Regional Contests",
+        "similarity": 0.3041
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341835531_10342",
+        "source": "Silk Road | International Contests | 2016 Silk Road",
+        "similarity": 0.26462
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341890756_16676",
+        "source": "Romania National Olympiad | 2008 Romania National Olympiad | National and Regional Contests",
+        "similarity": 0.22065
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.171",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341750009_2090",
+        "source": "2012 Contests | 2012 Kyrgyzstan National Olympiad | AoPS Yearly Contest Collections",
+        "similarity": 0.39339
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:783",
+        "source": "高联二试2018B第4题",
+        "similarity": 0.27705
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341801520_7971",
+        "source": "International Contests | 1987 IMO Longlists | IMO Longlists",
+        "similarity": 0.26815
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.172",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341879136_15356",
+        "source": "2001 Moldova National Olympiad | Moldova National Olympiad | National and Regional Contests",
+        "similarity": 0.34027
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1317",
+        "source": "IMOSL代数2012第2题",
+        "similarity": 0.33994
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341796158_7368",
+        "source": "International Contests | IMO Longlists | 1970 IMO Longlists",
+        "similarity": 0.27918
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.173",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341808767_8765",
+        "source": "International Olympiad of Metropolises | International Contests | 2021 IOM",
+        "similarity": 0.14972
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341857057_12846",
+        "source": "2013 Chile National Olympiad | Chile National Olympiad | National and Regional Contests",
+        "similarity": 0.14742
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341805354_8381",
+        "source": "1996 IMO Shortlist | International Contests | IMO Shortlist",
+        "similarity": 0.13908
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.174",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341897188_17412",
+        "source": "2010 Saudi Arabia Pre-TST | Saudi Arabia Pre-TST + Training Tests | National and Regional Contests",
+        "similarity": 0.54167
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341896490_17333",
+        "source": "Saudi Arabia JBMO TST | 2015 Saudi Arabia JBMO TST | National and Regional Contests",
+        "similarity": 0.39434
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341835384_10324",
+        "source": "Silk Road | 2009 Silk Road | International Contests",
+        "similarity": 0.33352
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.177",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341884942_16000",
+        "source": "2019 Peru IMO TST | Peru IMO TST | National and Regional Contests",
+        "similarity": 0.22265
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341891919_16806",
+        "source": "Romania Team Selection Test | 1993 Romania Team Selection Test | National and Regional Contests",
+        "similarity": 0.2033
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341888781_16446",
+        "source": "Romania National Olympiad | 1996 Romania National Olympiad | National and Regional Contests",
+        "similarity": 0.20255
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.178",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341889947_16582",
+        "source": "Romania National Olympiad | 2004 Romania National Olympiad | National and Regional Contests",
+        "similarity": 0.20584
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341762637_3568",
+        "source": "2017 India National Olympiad | 2017 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.16141
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341835879_10383",
+        "source": "International Contests | Simon Marais Mathematical Competition | 2024 Simon Marais Mathematical Competition",
+        "similarity": 0.16104
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.179",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341733110_128",
+        "source": "2023 Contests | 2023 Brazil Team Selection Test",
+        "similarity": 0.2032
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:723",
+        "source": "高联二试2011A第3题",
+        "similarity": 0.17935
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341910432_18917",
+        "source": "Turkey Team Selection Test | 2005 Turkey Team Selection Test | National and Regional Contests",
+        "similarity": 0.1762
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.180",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3719",
+        "source": "俄罗斯数学奥林匹克2022第6题",
+        "similarity": 0.42478
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341856737_12809",
+        "source": "1996 Chile National Olympiad | Chile National Olympiad | National and Regional Contests",
+        "similarity": 0.40482
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341869193_14232",
+        "source": "India National Olympiad | 1987 India National Olympiad | National and Regional Contests",
+        "similarity": 0.35367
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.183",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:530",
+        "source": "东南2016第10题",
+        "similarity": 0.1707
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341749606_2040",
+        "source": "2012 Contests | 2012 JBMO TST - Macedonia | AoPS Yearly Contest Collections",
+        "similarity": 0.15246
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341845221_11477",
+        "source": "Belarus Team Selection Test | 2016 Belarus Team Selection Test | National and Regional Contests",
+        "similarity": 0.15246
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.184",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341833069_10053",
+        "source": "International Contests | 2017 Pan-African Shortlist | Pan-African Shortlist",
+        "similarity": 0.35349
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341899828_17712",
+        "source": "2002 South africa National Olympiad | South Africa National Olympiad | National and Regional Contests",
+        "similarity": 0.32857
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341912629_19169",
+        "source": "Vietnam National Olympiad | 1981 Vietnam National Olympiad | National and Regional Contests",
+        "similarity": 0.32767
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.185",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341878690_15305",
+        "source": "2010 Junior Balkan Team Selection Tests - Moldova | JBMO TST - Moldova | National and Regional Contests",
+        "similarity": 0.30846
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341799942_7794",
+        "source": "IMO Longlists | International Contests | 1985 IMO Longlists",
+        "similarity": 0.26774
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341756936_2910",
+        "source": "2015 FYROM JBMO Team Selection Test | AoPS Yearly Contest Collections | 2015 Contests",
+        "similarity": 0.23878
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.186",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341747181_1789",
+        "source": "2011 Morocco National Olympiad | 2011 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.9133
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341861857_13420",
+        "source": "1997 Estonia National Olympiad | Estonia National Olympiad | National and Regional Contests",
+        "similarity": 0.38408
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341885412_16055",
+        "source": "2010 Puerto Rico Team Selection Test | Puerto Rico Team Selection Test | National and Regional Contests",
+        "similarity": 0.3543
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.187",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341774068_4868",
+        "source": "International Contests | 1991 Austrian-Polish Competition | Austrian-Polish",
+        "similarity": 0.57208
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341811674_9097",
+        "source": "2015 JBMO Shortlist | International Contests | JBMO ShortLists",
+        "similarity": 0.49866
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341897504_17448",
+        "source": "2016 Saudi Arabia Pre-TST | Saudi Arabia Pre-TST + Training Tests | National and Regional Contests",
+        "similarity": 0.45682
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.189",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341835393_10325",
+        "source": "Silk Road | International Contests | 2010 Silk Road",
+        "similarity": 0.64998
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341734455_286",
+        "source": "2023 Junior Balkan Team Selection Tests - Romania | 2023 Contests",
+        "similarity": 0.19781
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341854785_12577",
+        "source": "1970 Canada National Olympiad | Canada National Olympiad | National and Regional Contests",
+        "similarity": 0.19683
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.190",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:60",
+        "source": "西部2001第4题",
+        "similarity": 0.4359
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341817448_9784",
+        "source": "2003 Mediterranean Mathematics Olympiad | International Contests | Mediterranean Mathematics Olympiad",
+        "similarity": 0.37482
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341882745_15771",
+        "source": "Macedonian Junior Balkan MO TST | 2025 Macedonian Junior Balkan MO TST | National and Regional Contests",
+        "similarity": 0.36004
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.201",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1278",
+        "source": "IMOSL代数2006第4题",
+        "similarity": 0.23861
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341807311_8600",
+        "source": "International Contests | IMO Shortlist | 2006 IMO Shortlist",
+        "similarity": 0.23655
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341898775_17590",
+        "source": "Singapore Team Selection Test | 2007 Singapore Team Selection Test | National and Regional Contests",
+        "similarity": 0.23655
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.203",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341750390_2138",
+        "source": "2012 Puerto Rico Team Selection Test | 2012 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.458
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341892202_16839",
+        "source": "Romania Team Selection Test | 1996 Romania Team Selection Test | National and Regional Contests",
+        "similarity": 0.38924
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341749967_2085",
+        "source": "2012 Kosovo Team Selection Test | 2012 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.3654
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.204",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341867997_14093",
+        "source": "Hong Kong Team Selection Test | 2022 Hong Kong TST | National and Regional Contests",
+        "similarity": 0.2818
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341737862_681",
+        "source": "2024 Turkey Team Selection Test | 2024 Contests",
+        "similarity": 0.27271
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341853037_12370",
+        "source": "Bulgaria National Olympiad | 1979 Bulgaria National Olympiad | National and Regional Contests",
+        "similarity": 0.19437
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.205",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341802690_8087",
+        "source": "International Contests | IMO Longlists | 1989 IMO Longlists",
+        "similarity": 0.34198
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341772084_4638",
+        "source": "2021 Saudi Arabia BMO TST | AoPS Yearly Contest Collections | 2021 Contests",
+        "similarity": 0.33913
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341796777_7437",
+        "source": "International Contests | 1971 IMO Longlists | IMO Longlists",
+        "similarity": 0.30831
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.206",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341857384_12886",
+        "source": "2014 Chile TST IMO | Chile TST IMO | National and Regional Contests",
+        "similarity": 0.32398
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341732607_070",
+        "source": "2022 Contests | 2022 Indonesia TST",
+        "similarity": 0.30784
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341873204_14688",
+        "source": "2005 Kazakhstan National Olympiad | Kazakhstan National Olympiad | National and Regional Contests",
+        "similarity": 0.27714
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.207",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341749967_2085",
+        "source": "2012 Kosovo Team Selection Test | 2012 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.26404
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341846567_11625",
+        "source": "Belarusian National Olympiad | 2014 Belarusian National Olympiad | National and Regional Contests",
+        "similarity": 0.25138
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341800265_7830",
+        "source": "IMO Longlists | International Contests | 1985 IMO Longlists",
+        "similarity": 0.24497
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.208",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341744993_1521",
+        "source": "2010 Romania National Olympiad | 2010 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.35256
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3504",
+        "source": "俄罗斯数学奥林匹克2011第3题",
+        "similarity": 0.33071
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341907335_18557",
+        "source": "2003 National Olympiad First Round | National Olympiad First Round | National and Regional Contests",
+        "similarity": 0.31219
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.209",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341870319_14362",
+        "source": "India National Olympiad | 2007 India National Olympiad | National and Regional Contests",
+        "similarity": 0.53199
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341851884_12235",
+        "source": "Brazil Team Selection Test | 2018 Brazil  Team Selection Test | National and Regional Contests",
+        "similarity": 0.50797
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341875791_14982",
+        "source": "Lithuania National Olympiad | 2022 Lithuania National Olympiad | National and Regional Contests",
+        "similarity": 0.49827
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.210",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341767801_4147",
+        "source": "2019 Moldova Team Selection Test | 2019 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.28108
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341753252_2478",
+        "source": "2013 Turkey Junior National Olympiad | 2013 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.26107
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341811794_9111",
+        "source": "International Contests | 2016 JBMO Shortlist | JBMO ShortLists",
+        "similarity": 0.24838
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.212",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341786085_6232",
+        "source": "International Contests | 2012 Danube Mathematical Competition | Danube Competition in Mathematics",
+        "similarity": 0.41025
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341839349_10789",
+        "source": "International Contests | 2019 Tournament Of Towns | Tournament Of Towns",
+        "similarity": 0.32146
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341747581_1839",
+        "source": "2011 Contests | AoPS Yearly Contest Collections | 2011 Romania National Olympiad",
+        "similarity": 0.21992
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.213",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341795324_7275",
+        "source": "International Contests | 1967 IMO Longlists | IMO Longlists",
+        "similarity": 0.28556
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341780610_5620",
+        "source": "2021 Baltic Way | International Contests | Baltic Way",
+        "similarity": 0.21569
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341785589_6174",
+        "source": "Czech-Polish-Slovak Match | International Contests | 2008 Czech-Polish-Slovak Match",
+        "similarity": 0.19291
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.214",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341747916_1881",
+        "source": "2011 Contests | AoPS Yearly Contest Collections | 2011 Turkey Junior National Olympiad",
+        "similarity": 0.28173
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341865536_13846",
+        "source": "Germany Team Selection Test | 2012 Germany Team Selection Test | National and Regional Contests",
+        "similarity": 0.22685
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341897292_17424",
+        "source": "2011 Saudi Arabia Pre-TST | Saudi Arabia Pre-TST + Training Tests | National and Regional Contests",
+        "similarity": 0.22501
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.219",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341758189_3056",
+        "source": "2015 Contests | AoPS Yearly Contest Collections | 2015 Romania National Olympiad",
+        "similarity": 0.47155
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341817758_9822",
+        "source": "Middle European Mathematical Olympiad | International Contests | 2007 Middle European Mathematical Olympiad",
+        "similarity": 0.31133
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341850472_12069",
+        "source": "Brazil National Olympiad | 2017 Brazil National Olympiad | National and Regional Contests",
+        "similarity": 0.30022
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.220",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341863502_13613",
+        "source": "2005 Georgia Team Selection Test | Georgia Team Selection Test | National and Regional Contests",
+        "similarity": 0.44283
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341897760_17476",
+        "source": "Serbia JBMO TST | 2023 Serbia JBMO TST | National and Regional Contests",
+        "similarity": 0.39773
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341742904_1264",
+        "source": "2010 Contests | AoPS Yearly Contest Collections | 2010 BMO TST",
+        "similarity": 0.36148
+      }
+    ]
+  },
+  {
+    "occurrence_id": "basic-ineq.222",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341733965_226",
+        "source": "2023 Contests | 2023 India IMO Training Camp",
+        "similarity": 0.24969
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341795324_7275",
+        "source": "International Contests | 1967 IMO Longlists | IMO Longlists",
+        "similarity": 0.17846
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341790852_6769",
+        "source": "International Contests | 2002 IMC | IMC",
+        "similarity": 0.16903
+      }
+    ]
+  },
+  {
+    "occurrence_id": "complex-poly-l6.001",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:574",
+        "source": "东南2019第11题",
+        "similarity": 0.42629
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341898534_17563",
+        "source": "1996 Singapore Team Selection Test | Singapore Team Selection Test | National and Regional Contests",
+        "similarity": 0.35752
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341761868_3479",
+        "source": "2017 Contests | 2017 Canada National Olympiad | AoPS Yearly Contest Collections",
+        "similarity": 0.3174
+      }
+    ]
+  },
+  {
+    "occurrence_id": "complex-poly-l6.002",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341791393_6831",
+        "source": "2008 IMC | International Contests | IMC",
+        "similarity": 0.28937
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341853953_12477",
+        "source": "2007 Bulgaria National Olympiad | Bulgaria National Olympiad | National and Regional Contests",
+        "similarity": 0.24257
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341738136_712",
+        "source": "2024 Contests | 2024 Vietnam Team Selection Test",
+        "similarity": 0.20353
+      }
+    ]
+  },
+  {
+    "occurrence_id": "complex-poly-l6.006",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341840455_10920",
+        "source": "Tuymaada Olympiad | International Contests | 2000 Tuymaada Olympiad",
+        "similarity": 0.46435
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341872033_14554",
+        "source": "1996 Israel National Olympiad | Israel National Olympiad | National and Regional Contests",
+        "similarity": 0.28512
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341906057_18408",
+        "source": "National Olympiad First Round | 1999 National Olympiad First Round | National and Regional Contests",
+        "similarity": 0.24113
+      }
+    ]
+  },
+  {
+    "occurrence_id": "complex-poly-l6.007",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341818958_9968",
+        "source": "International Contests | 2018 Nordic | Nordic",
+        "similarity": 0.29789
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341833069_10053",
+        "source": "International Contests | 2017 Pan-African Shortlist | Pan-African Shortlist",
+        "similarity": 0.2773
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341899828_17712",
+        "source": "2002 South africa National Olympiad | South Africa National Olympiad | National and Regional Contests",
+        "similarity": 0.25775
+      }
+    ]
+  },
+  {
+    "occurrence_id": "complex-poly-l6.009",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341813131_9264",
+        "source": "International Contests | 2024 JBMO Shortlist | JBMO ShortLists",
+        "similarity": 0.17126
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341887463_16294",
+        "source": "2012 Junior Balkan Team Selection Tests - Romania | JBMO TST - Romania | National and Regional Contests",
+        "similarity": 0.14646
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341798387_7619",
+        "source": "International Contests | 1979 IMO Longlists | IMO Longlists",
+        "similarity": 0.13793
+      }
+    ]
+  },
+  {
+    "occurrence_id": "complex-poly-l6.010",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341840079_10875",
+        "source": "2024 Tournament of Towns | International Contests | 2023",
+        "similarity": 0.33774
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341868035_14097",
+        "source": "Hong Kong Team Selection Test | 2024 Hong Kong TST | National and Regional Contests",
+        "similarity": 0.2152
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341905415_18333",
+        "source": "2024 Thailand TSTST | Thailand TST Selection Test | National and Regional Contests",
+        "similarity": 0.20898
+      }
+    ]
+  },
+  {
+    "occurrence_id": "complex-poly-l6.011",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341857514_12901",
+        "source": "China National Olympiad | 1986 China National Olympiad | National and Regional Contests",
+        "similarity": 0.49969
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:908",
+        "source": "CMO2014第1题",
+        "similarity": 0.33394
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1171",
+        "source": "CMO2020第1题",
+        "similarity": 0.20858
+      }
+    ]
+  },
+  {
+    "occurrence_id": "complex-poly-l6.013",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341904887_18272",
+        "source": "Thailand TST Selection Test | 2017 Thailand TSTST | National and Regional Contests",
+        "similarity": 0.36821
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341760653_3337",
+        "source": "2016 Latvia National Olympiad | 2016 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.27061
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2981",
+        "source": "中国TST2004第2题",
+        "similarity": 0.23504
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lingyu-ineq.076",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341788706_6534",
+        "source": "International Contests | 1996 IberoAmerican | IberoAmerican",
+        "similarity": 0.41079
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341798959_7684",
+        "source": "International Contests | IMO Longlists | 1983 IMO Longlists",
+        "similarity": 0.23016
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341912731_19181",
+        "source": "1983 Vietnam National Olympiad | Vietnam National Olympiad | National and Regional Contests",
+        "similarity": 0.22514
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lingyu-ineq.077",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341808553_8740",
+        "source": "International Mathematical Olympic Revenge | International Contests | 2017 International Olympic Revenge",
+        "similarity": 0.23082
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341909224_18778",
+        "source": "Turkey Junior National Olympiad | 2001 Turkey Junior National Olympiad | National and Regional Contests",
+        "similarity": 0.2053
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341839882_10851",
+        "source": "International Contests | 2022 | 2023 Tournament of Towns",
+        "similarity": 0.18969
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lingyu-ineq.078",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341857633_12915",
+        "source": "1989 China National Olympiad | China National Olympiad | National and Regional Contests",
+        "similarity": 0.28878
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341889427_16521",
+        "source": "Romania National Olympiad | 2001 Romania National Olympiad | National and Regional Contests",
+        "similarity": 0.2474
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341894025_17050",
+        "source": "Romania Team Selection Test | 2022 Romania Team Selection Test | National and Regional Contests",
+        "similarity": 0.22064
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lingyu-ineq.079",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341876710_15075",
+        "source": "1987 Mexico National Olympiad | Mexico National Olympiad | National and Regional Contests",
+        "similarity": 0.23335
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341837864_10614",
+        "source": "International Contests | Tournament Of Towns | 2003 Tournament Of Towns",
+        "similarity": 0.20014
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2585",
+        "source": "美国数学奥林匹克2007第3题",
+        "similarity": 0.19062
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lingyu-ineq.080",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341813547_9312",
+        "source": "International Contests | KoMaL A Problems 2017 | 2018",
+        "similarity": 0.28792
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341789212_6592",
+        "source": "International Contests | IberoAmerican | 2006 IberoAmerican",
+        "similarity": 0.22134
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341781141_5682",
+        "source": "2025 Baltic Way | International Contests | Baltic Way",
+        "similarity": 0.1673
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lingyu-ineq.083",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341745194_1544",
+        "source": "2010 Romania Team Selection Test | 2010 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.48798
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341772708_4712",
+        "source": "International Contests | 1989 APMO | APMO",
+        "similarity": 0.35686
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341806278_8484",
+        "source": "2001 IMO Shortlist | International Contests | IMO Shortlist",
+        "similarity": 0.34893
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lingyu-ineq.084",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341836545_10461",
+        "source": "1991 Tournament Of Towns | International Contests | Tournament Of Towns",
+        "similarity": 0.32051
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341804693_8310",
+        "source": "1991 IMO Shortlist | International Contests | IMO Shortlist",
+        "similarity": 0.29779
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341790598_6741",
+        "source": "International Contests | 1999 IMC | IMC",
+        "similarity": 0.29294
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lingyu-ineq.086",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341813404_9295",
+        "source": "International Contests | 2003 Junior Balkan MO | Junior Balkan MO",
+        "similarity": 0.23212
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341887506_16299",
+        "source": "JBMO TST - Romania | 2013 Junior Balkan Team Selection Tests - Romania | National and Regional Contests",
+        "similarity": 0.19227
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341881739_15655",
+        "source": "2005 Morocco National Olympiad | Morocco National Olympiad | National and Regional Contests",
+        "similarity": 0.16924
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lingyu-ineq.087",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1303",
+        "source": "IMOSL代数2010第3题",
+        "similarity": 0.25717
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:397",
+        "source": "女子2022第8题",
+        "similarity": 0.25024
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341857748_12929",
+        "source": "1992 China National Olympiad | China National Olympiad | National and Regional Contests",
+        "similarity": 0.22191
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lingyu-ineq.088",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341857633_12915",
+        "source": "1989 China National Olympiad | China National Olympiad | National and Regional Contests",
+        "similarity": 0.30064
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341836545_10461",
+        "source": "1991 Tournament Of Towns | International Contests | Tournament Of Towns",
+        "similarity": 0.2589
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341790598_6741",
+        "source": "International Contests | 1999 IMC | IMC",
+        "similarity": 0.21702
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lingyu-ineq.089",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341807573_8630",
+        "source": "2007 IMO Shortlist | International Contests | IMO Shortlist",
+        "similarity": 0.5435
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341873309_14700",
+        "source": "2007 Kazakhstan National Olympiad | Kazakhstan National Olympiad | National and Regional Contests",
+        "similarity": 0.34052
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341818781_9946",
+        "source": "International Contests | 2006 Nordic | Nordic",
+        "similarity": 0.34052
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lingyu-ineq.090",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341893120_16945",
+        "source": "Romania Team Selection Test | 2005 Romania Team Selection Test | National and Regional Contests",
+        "similarity": 0.26895
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341857633_12915",
+        "source": "1989 China National Olympiad | China National Olympiad | National and Regional Contests",
+        "similarity": 0.25789
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341836545_10461",
+        "source": "1991 Tournament Of Towns | International Contests | Tournament Of Towns",
+        "similarity": 0.25093
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lingyu-ineq.091",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3665",
+        "source": "俄罗斯数学奥林匹克2017第12题",
+        "similarity": 0.4371
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341860858_13300",
+        "source": "Colombia Team Selection Test | 2005 Colombia Team Selection Test | National and Regional Contests",
+        "similarity": 0.24005
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341800215_7824",
+        "source": "IMO Longlists | International Contests | 1985 IMO Longlists",
+        "similarity": 0.23728
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lingyu-ineq.092",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:108",
+        "source": "西部2007第4题",
+        "similarity": 0.6472
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341852527_12310",
+        "source": "2014 Bulgaria JBMO TST | Bulgaria JBMO Team Selection Test | National and Regional Contests",
+        "similarity": 0.25686
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2471",
+        "source": "日本数学奥林匹克2012第1题",
+        "similarity": 0.22746
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lingyu-ineq.093",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:180",
+        "source": "西部2016第6题",
+        "similarity": 0.21446
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341790456_6725",
+        "source": "1998 IMC | International Contests | IMC",
+        "similarity": 0.18794
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341880627_15528",
+        "source": "2002 Moldova Team Selection Test | Moldova Team Selection Test | National and Regional Contests",
+        "similarity": 0.18132
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lingyu-ineq.095",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3377",
+        "source": "中国TST2024第21题",
+        "similarity": 0.3022
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341845577_11508",
+        "source": "2024 Belarus Team Selection Test | Belarus Team Selection Test | National and Regional Contests",
+        "similarity": 0.29424
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:131",
+        "source": "西部2010第3题",
+        "similarity": 0.27667
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lingyu-ineq.097",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341763052_3617",
+        "source": "2017 Macedonia National Olympiad | 2017 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.15358
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341839662_10826",
+        "source": "2020 | International Contests | 2021 Tournament of Towns",
+        "similarity": 0.14538
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341803997_8231",
+        "source": "1992 IMO Longlists | International Contests | IMO Longlists",
+        "similarity": 0.13368
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lingyu-ineq.098",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341770849_4498",
+        "source": "2021 China Team Selection Test | 2021 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.21721
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3310",
+        "source": "中国TST2021第22题",
+        "similarity": 0.20741
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341910087_18878",
+        "source": "Turkey Team Selection Test | 1997 Turkey Team Selection Test | National and Regional Contests",
+        "similarity": 0.17605
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lingyu-ineq.099",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341804693_8310",
+        "source": "1991 IMO Shortlist | International Contests | IMO Shortlist",
+        "similarity": 0.33961
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341799371_7730",
+        "source": "International Contests | 1984 IMO Longlists | IMO Longlists",
+        "similarity": 0.26601
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341771877_4613",
+        "source": "2021 Romania National Olympiad | 2021 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.21968
+      }
+    ]
+  },
+  {
+    "occurrence_id": "lingyu-ineq.100",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:935",
+        "source": "CMO2018第5题",
+        "similarity": 0.18363
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341766706_4020",
+        "source": "2019 Contests | 2019 China National Olympiad | AoPS Yearly Contest Collections",
+        "similarity": 0.17518
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341869134_14225",
+        "source": "1986 India National Olympiad | India National Olympiad | National and Regional Contests",
+        "similarity": 0.15586
+      }
+    ]
+  },
+  {
+    "occurrence_id": "mock-20261107.001",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341770402_4447",
+        "source": "2020 Contests | AoPS Yearly Contest Collections | 2020 Vietnam National Olympiad",
+        "similarity": 0.23671
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341895309_17198",
+        "source": "2015 Saudi Arabia BMO TST | Saudi Arabia BMO TST | National and Regional Contests",
+        "similarity": 0.16234
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341835700_10362",
+        "source": "Silk Road | International Contests | 2025 Silk Road",
+        "similarity": 0.14747
+      }
+    ]
+  },
+  {
+    "occurrence_id": "mock-20261107.002",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341895334_17201",
+        "source": "2016 Saudi Arabia BMO TST | Saudi Arabia BMO TST | National and Regional Contests",
+        "similarity": 0.2258
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341852173_12269",
+        "source": "2015 Bulgaria EGMO TST | Bulgaria EGMO TST | National and Regional Contests",
+        "similarity": 0.2258
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1661",
+        "source": "IMOSL组合2016第5题",
+        "similarity": 0.2258
+      }
+    ]
+  },
+  {
+    "occurrence_id": "mock-20261107.003",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341843496_11277",
+        "source": "Azerbaijan EGMO TST | 2017 Azerbaijan EGMO TST | National and Regional Contests",
+        "similarity": 0.21007
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341732919_106",
+        "source": "2022 Contests | 2022 Turkey Team Selection Test",
+        "similarity": 0.17339
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341911677_19061",
+        "source": "2006 USA Team Selection Test | USA Team Selection Test | National and Regional Contests",
+        "similarity": 0.166
+      }
+    ]
+  },
+  {
+    "occurrence_id": "mock-20261107.004",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341915292_19475",
+        "source": "2025 Costa Rica TST OIM | Costa Rica Iberoamerican Team Selection Tests | Team Selection Tests",
+        "similarity": 0.0
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341915300_19476",
+        "source": "2025 Costa Rica TST OIM | Costa Rica Iberoamerican Team Selection Tests | Team Selection Tests",
+        "similarity": 0.0
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1",
+        "source": "北方2017第1题",
+        "similarity": 0.0
+      }
+    ]
+  },
+  {
+    "occurrence_id": "yipai-algebra.081",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341799005_7689",
+        "source": "International Contests | IMO Longlists | 1983 IMO Longlists",
+        "similarity": 0.2072
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341804921_8336",
+        "source": "International Contests | 1993 IMO Shortlist | IMO Shortlist",
+        "similarity": 0.14489
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341770638_4474",
+        "source": "2021 China National Olympiad | 2021 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.14155
+      }
+    ]
+  },
+  {
+    "occurrence_id": "yipai-algebra.082",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341901809_17939",
+        "source": "2017 Taiwan TST Round 1 | TST Round 1 | National and Regional Contests",
+        "similarity": 0.9148
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341900715_17812",
+        "source": "2015 Switzerland Team Selection Test | Switzerland Team Selection Test | National and Regional Contests",
+        "similarity": 0.58277
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341853642_12439",
+        "source": "Bulgaria National Olympiad | 2000 Bulgaria National Olympiad | National and Regional Contests",
+        "similarity": 0.58068
+      }
+    ]
+  },
+  {
+    "occurrence_id": "yipai-algebra.084",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341790905_6775",
+        "source": "2003 IMC | International Contests | IMC",
+        "similarity": 0.21389
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341891536_16763",
+        "source": "Romania Team Selection Test | 1988 Romania Team Selection Test | National and Regional Contests",
+        "similarity": 0.2058
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341891773_16790",
+        "source": "Romania Team Selection Test | 1990 Romania Team Selection Test | National and Regional Contests",
+        "similarity": 0.16256
+      }
+    ]
+  },
+  {
+    "occurrence_id": "yipai-algebra.085",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341857550_12905",
+        "source": "China National Olympiad | 1987 China National Olympiad | National and Regional Contests",
+        "similarity": 0.26319
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341883271_15832",
+        "source": "Peru Cono Sur TST | 2006 Team Selection Test For CSMO | National and Regional Contests",
+        "similarity": 0.23727
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341860520_13258",
+        "source": "China Team Selection Test | 2007 China Team Selection Test | National and Regional Contests",
+        "similarity": 0.17623
+      }
+    ]
+  },
+  {
+    "occurrence_id": "yipai-algebra.086",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1349",
+        "source": "IMOSL代数2017第3题",
+        "similarity": 0.24597
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341868998_14209",
+        "source": "India IMO Training Camp | 2017 India IMO Training Camp | National and Regional Contests",
+        "similarity": 0.22135
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3733",
+        "source": "俄罗斯数学奥林匹克2023第1题",
+        "similarity": 0.17789
+      }
+    ]
+  },
+  {
+    "occurrence_id": "yipai-algebra.088",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341747140_1784",
+        "source": "2011 Morocco National Olympiad | 2011 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.32489
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341792584_6965",
+        "source": "1973 IMO | International Contests | IMO",
+        "similarity": 0.29592
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341890802_16681",
+        "source": "Romania National Olympiad | 2008 Romania National Olympiad | National and Regional Contests",
+        "similarity": 0.27328
+      }
+    ]
+  },
+  {
+    "occurrence_id": "yipai-algebra.089",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341739966_926",
+        "source": "2009 BMO TST | 2009 Contests | AoPS Yearly Contest Collections",
+        "similarity": 0.198
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341839733_10834",
+        "source": "International Contests | 2021 | 2022 Tournament of Towns",
+        "similarity": 0.19142
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341855425_12651",
+        "source": "1981 Canada National Olympiad | Canada National Olympiad | National and Regional Contests",
+        "similarity": 0.1664
+      }
+    ]
+  },
+  {
+    "occurrence_id": "yipai-algebra.090",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341883707_15881",
+        "source": "Peru EGMO TST | 2018 Peru EGMO TST | National and Regional Contests",
+        "similarity": 0.17701
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341833346_10087",
+        "source": "International Contests | 1995 Rioplatense Mathematical Olympiad, Level 3 | Rioplatense Mathematical Olympiad, Level 3",
+        "similarity": 0.16846
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341771513_4574",
+        "source": "2021 Contests | AoPS Yearly Contest Collections | 2021 JBMO TST - Turkey",
+        "similarity": 0.15256
+      }
+    ]
+  },
+  {
+    "occurrence_id": "yipai-algebra.091",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341779389_5479",
+        "source": "Baltic Way | International Contests | 2002 Baltic Way",
+        "similarity": 0.15231
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341835820_10376",
+        "source": "International Contests | Simon Marais Mathematical Competition | 2021 Simon Marais Mathematical Competition",
+        "similarity": 0.13463
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2251",
+        "source": "亚太地区数学奥林匹克2018第2题",
+        "similarity": 0.13042
+      }
+    ]
+  },
+  {
+    "occurrence_id": "yipai-algebra.093",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341903035_18060",
+        "source": "Thailand National Olympiad | 2004 Thailand Mathematical Olympiad | National and Regional Contests",
+        "similarity": 0.18909
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341856059_12727",
+        "source": "1998 Canada National Olympiad | Canada National Olympiad | National and Regional Contests",
+        "similarity": 0.18909
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3507",
+        "source": "俄罗斯数学奥林匹克2011第6题",
+        "similarity": 0.16538
+      }
+    ]
+  },
+  {
+    "occurrence_id": "yipai-algebra.094",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341914132_19343",
+        "source": "Vietnam Team Selection Test | 1996 Vietnam Team Selection Test | National and Regional Contests",
+        "similarity": 0.26021
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341880471_15511",
+        "source": "1998 Moldova Team Selection Test | Moldova Team Selection Test | National and Regional Contests",
+        "similarity": 0.1965
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341786085_6232",
+        "source": "International Contests | 2012 Danube Mathematical Competition | Danube Competition in Mathematics",
+        "similarity": 0.19177
+      }
+    ]
+  },
+  {
+    "occurrence_id": "yipai-algebra.097",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341764955_3841",
+        "source": "2018 Contests | AoPS Yearly Contest Collections | 2018 Kazakhstan National Olympiad",
+        "similarity": 0.2813
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2529",
+        "source": "日本数学奥林匹克2024第2题",
+        "similarity": 0.23092
+      },
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:724",
+        "source": "高联二试2011A第4题",
+        "similarity": 0.13933
+      }
+    ]
+  },
+  {
+    "occurrence_id": "yipai-algebra.098",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341805001_8345",
+        "source": "International Contests | 1994 IMO Shortlist | IMO Shortlist",
+        "similarity": 0.21381
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341746203_1667",
+        "source": "2011 Contests | 2011 China Team Selection Test | AoPS Yearly Contest Collections",
+        "similarity": 0.18778
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341834118_10177",
+        "source": "International Contests | 2019 Rioplatense Mathematical Olympiad, Level 3 | Rioplatense Mathematical Olympiad, Level 3",
+        "similarity": 0.17713
+      }
+    ]
+  },
+  {
+    "occurrence_id": "yipai-algebra.099",
+    "status": "unverified_tfidf_candidates",
+    "candidates": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3648",
+        "source": "俄罗斯数学奥林匹克2019第16题",
+        "similarity": 0.42543
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341868980_14207",
+        "source": "India IMO Training Camp | 2017 India IMO Training Camp | National and Regional Contests",
+        "similarity": 0.22558
+      },
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341782169_5799",
+        "source": "International Contests | CentroAmerican | 2004 CentroAmerican",
+        "similarity": 0.1491
+      }
+    ]
+  }
+]

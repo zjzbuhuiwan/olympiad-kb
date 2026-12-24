@@ -2109,6 +2109,15 @@
     "canonical_candidate_id": "lecture24.algebra100.056",
     "collection_tags": [
       "Algebra 100 Problems"
+    ],
+    "related_bank_origins": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341901338_17885",
+        "source": "2002 Taiwan National Olympiad | Taiwan National Olympiad | National and Regional Contests",
+        "relation": "restricted_equivalence",
+        "comparison": "2002 Taiwan National Olympiad为四个正变量且≤1/2；讲义n≥4并允许0导致分母可能为0。正数n=4时交叉相乘等价。"
+      }
     ]
   },
   {
@@ -2785,7 +2794,7 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
+    "review_status": "counterexample_verified",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
     "approved_proofs": [],
@@ -3334,6 +3343,24 @@
     "canonical_candidate_id": "IMO2019P1",
     "collection_tags": [
       "函数方程专题讲义"
+    ],
+    "verified_contest_label": "IMO Shortlist 2019 A1",
+    "source_evidence": [
+      {
+        "occurrence_id": "lecture24.functional.001",
+        "source_label": "IMO Shortlist 2019 A1",
+        "evidence_kind": "official_document",
+        "match_scope": "same_statement",
+        "url": "https://www.imo-official.org/assets/documents/problems/2019/IMO2019SL.pdf#page=6",
+        "locator": "PDF第6页，A1",
+        "comparison": "已目视核对官方题页的完整条件与目标，与原题库一致。",
+        "bank_id": "加试:1059",
+        "checked_on": "2026-12-24",
+        "source_aliases": [
+          "IMO 2019 P1"
+        ],
+        "reverified_v210": true
+      }
     ]
   },
   {
@@ -3401,7 +3428,9 @@
         "locator": "P4",
         "comparison": "AoPS赛事转录，立方和与函数乘积一致",
         "bank_id": null,
-        "checked_on": "2026-12-24"
+        "checked_on": "2026-12-24",
+        "reverified_v210": true,
+        "reverified_on": "2026-12-24"
       }
     ],
     "verified_contest_label": "Iran Mathematical Olympiad 2018 Round 2 P4"
@@ -3574,7 +3603,9 @@
         "source_aliases": [
           "IMO Shortlist 2015 A4"
         ],
-        "additional_url": "https://www.imo-official.org/assets/documents/problems/2015/IMO2015SL.pdf#page=4"
+        "additional_url": "https://www.imo-official.org/assets/documents/problems/2015/IMO2015SL.pdf#page=4",
+        "reverified_v210": true,
+        "reverified_on": "2026-12-24"
       }
     ],
     "verified_contest_label": "IMO 2015 P5",
@@ -3602,10 +3633,31 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "needs_review",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.functional.006.proof.01",
+        "statement": "f:(0,∞)→(0,∞)，满足 (x+1/x)f(y)=f(xy)+f(y/x)，求所有 f。",
+        "proof": "令 g(t)=f(e^t)，则 g(u+v)+g(u−v)=2cosh(v)g(u)。取 u=0 知偶部为 g(0)cosh(t)，奇部 h 满足同一式。互换 u,v 并用奇性得 h(u+v)=h(u)cosh(v)+h(v)cosh(u)。分别按 (u+v)+w 与 u+(v+w) 展开，消去共同项得 h(w)sinh(u)sinh(v)=h(u)sinh(v)sinh(w)。固定 v,w≠0，得 h(u)=B sinh(u)。因此 f(x)=A x+D/x；正值要求 A,D≥0 且不全为0（分别令x→∞、x→0排除负系数），反代均成立。",
+        "variant": "as_stated",
+        "knowledge": [
+          "奇偶分解",
+          "双曲函数",
+          "函数加法公式"
+        ],
+        "prerequisites": [
+          "指数与双曲函数基本恒等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.10 AI re-derivation",
+        "source_ids": [
+          "lecture-40b30d162c7d032c"
+        ]
+      }
+    ],
     "issues": [
       {
         "case_id": "lecture24.functional.006",
@@ -3632,7 +3684,9 @@
         "locator": "A5",
         "comparison": "官方值域 R，讲义值域 R>0，属受限版本",
         "bank_id": "加试:1359",
-        "checked_on": "2026-12-24"
+        "checked_on": "2026-12-24",
+        "reverified_v210": true,
+        "reverified_on": "2026-12-24"
       }
     ],
     "related_origin_label": "IMO Shortlist 2018 A5",
@@ -3644,6 +3698,11 @@
         "relation": "restricted_variant",
         "comparison": "官方及原库值域R，讲义值域正实数。"
       }
+    ],
+    "tags": [
+      "奇偶分解",
+      "双曲函数",
+      "函数加法公式"
     ]
   },
   {
@@ -3708,6 +3767,14 @@
       "整数加法子群",
       "周期",
       "参数分类"
+    ],
+    "corroborating_bank_records": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341748625_1969",
+        "source": "2012 Contests | AoPS Yearly Contest Collections | 2012 China Team Selection Test",
+        "question_sha256": "532408af4f1665bb93d3a027a04adcd2c6140de53b99eeb70d961176e4008bfe"
+      }
     ]
   },
   {
@@ -3825,7 +3892,9 @@
         "locator": "P3",
         "comparison": "AoPS赛事转录，正有理数三元约束和函数和一致",
         "bank_id": null,
-        "checked_on": "2026-12-24"
+        "checked_on": "2026-12-24",
+        "reverified_v210": true,
+        "reverified_on": "2026-12-24"
       }
     ],
     "verified_contest_label": "Korea Mathematical Olympiad 2020 Final P3"
@@ -4019,6 +4088,14 @@
     "canonical_candidate_id": "shuzhimi:加试:3135",
     "collection_tags": [
       "函数方程专题讲义"
+    ],
+    "corroborating_bank_records": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341746179_1664",
+        "source": "2011 Contests | 2011 China Team Selection Test | AoPS Yearly Contest Collections",
+        "question_sha256": "3168a40608a40262886095aeb266b4d86436cace5de0d545005d407aa4cca2e7"
+      }
     ]
   },
   {
@@ -4112,10 +4189,31 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.functional.016.proof.01",
+        "statement": "求所有实数 c，使存在 f:R→R 满足 f(f(x)+f(y))+cxy=f(x+y)。",
+        "proof": "记 a=f(0)。取 y=0 得 f(a+t)=t 对所有 t∈f(R) 成立。取 y=−x 得 f(f(x)+f(−x))=a+cx²。若 c>0，值域包含[a,∞)，故 f(u)=u−a 在 u≥2a 上成立。取 x,y 充分大，使 x,y,x+y,x+y−2a 均≥2a，代入得 cxy=2a；固定 x≠0 改变 y 矛盾。c<0 同理在 u≤2a 的半直线上取充分小的负 x,y。故 c=0；此时 f≡0 可行。",
+        "variant": "as_stated",
+        "knowledge": [
+          "值域",
+          "半直线仿射",
+          "参数排除"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.10 AI re-derivation",
+        "source_ids": [
+          "lecture-71a0e44c4047234e"
+        ]
+      }
+    ],
     "original_source": "Polish Mathematical Olympiad 2018 Final P3",
     "original_bank_id": null,
     "original_source_status": "external_statement_matched",
@@ -4133,10 +4231,17 @@
         "locator": "2018-04-18 P3",
         "comparison": "实函数存在性及参数 c 的方程一致",
         "bank_id": null,
-        "checked_on": "2026-12-24"
+        "checked_on": "2026-12-24",
+        "reverified_v210": true,
+        "reverified_on": "2026-12-24"
       }
     ],
-    "verified_contest_label": "Polish Mathematical Olympiad 2018 Final P3"
+    "verified_contest_label": "Polish Mathematical Olympiad 2018 Final P3",
+    "tags": [
+      "值域",
+      "半直线仿射",
+      "参数排除"
+    ]
   },
   {
     "id": "lecture24.functional.017",
@@ -4640,7 +4745,9 @@
         "locator": "00.5.11.1",
         "comparison": "赛事数据库给出作者、年级和编号；三元函数不等式一致",
         "bank_id": null,
-        "checked_on": "2026-12-24"
+        "checked_on": "2026-12-24",
+        "reverified_v210": true,
+        "reverified_on": "2026-12-24"
       }
     ],
     "verified_contest_label": "All-Russian Mathematical Olympiad 2000 Grade 11 Day 1 P1"
@@ -4724,7 +4831,9 @@
         "locator": "A5",
         "comparison": "官方指数为3；讲义明确列出校勘原题，上传指数2不能合并",
         "bank_id": "加试:1305",
-        "checked_on": "2026-12-24"
+        "checked_on": "2026-12-24",
+        "reverified_v210": true,
+        "reverified_on": "2026-12-24"
       }
     ],
     "related_origin_label": "IMO Shortlist 2010 A5",
@@ -4783,7 +4892,9 @@
         "locator": "A1",
         "comparison": "原有加试:1355匹配，新增官方题面证据",
         "bank_id": "加试:1355",
-        "checked_on": "2026-12-24"
+        "checked_on": "2026-12-24",
+        "reverified_v210": true,
+        "reverified_on": "2026-12-24"
       }
     ],
     "verified_contest_label": "IMO Shortlist 2018 A1"
@@ -4862,6 +4973,30 @@
         "source": "IMOSL代数2019第7题",
         "question_sha256": "eca41218183afb11ade3964f9aefd6fda122d062374ee25c6a80aea422e9f5d4"
       }
+    ],
+    "corroborating_bank_records": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341770102_4413",
+        "source": "2020 Contests | 2020 Taiwan TST Round 3 | AoPS Yearly Contest Collections",
+        "question_sha256": "2a82d80e96425909d026524e180f2c72fdb76971cc6b432fb8b9f5c963a91cfb"
+      }
+    ],
+    "verified_contest_label": "IMO Shortlist 2019 A7",
+    "source_evidence": [
+      {
+        "occurrence_id": "lecture24.functional.029",
+        "source_label": "IMO Shortlist 2019 A7",
+        "evidence_kind": "official_document",
+        "match_scope": "same_statement",
+        "url": "https://www.imo-official.org/assets/documents/problems/2019/IMO2019SL.pdf#page=7",
+        "locator": "PDF第7页，A7",
+        "comparison": "已目视核对官方题页的完整条件与目标，与原题库一致。",
+        "bank_id": "加试:1367",
+        "checked_on": "2026-12-24",
+        "source_aliases": [],
+        "reverified_v210": true
+      }
     ]
   },
   {
@@ -4900,6 +5035,22 @@
         "source": "IMOSL代数2012第6题",
         "question_sha256": "04c7efdff311b169f45d40ca67ee1d4ab6dd2f5ade925efe0c543568714c3331"
       }
+    ],
+    "verified_contest_label": "IMO Shortlist 2012 A6",
+    "source_evidence": [
+      {
+        "occurrence_id": "lecture24.functional.030",
+        "source_label": "IMO Shortlist 2012 A6",
+        "evidence_kind": "official_document",
+        "match_scope": "same_statement",
+        "url": "https://www.imo-official.org/assets/documents/problems/2012/IMO2012SL.pdf#page=4",
+        "locator": "PDF第4页，A6",
+        "comparison": "已目视核对官方题页的完整条件与目标，与原题库一致。",
+        "bank_id": "加试:1321",
+        "checked_on": "2026-12-24",
+        "source_aliases": [],
+        "reverified_v210": true
+      }
     ]
   },
   {
@@ -4920,10 +5071,31 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "needs_review",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.functional.031.proof.01",
+        "statement": "求所有 f:Z≥0→Z≥0 满足 f³(n)=f(n+1)+1（上标表示迭代）。",
+        "proof": "对原式再施 f，并与原式在 f(n+1) 处的等价计算比较，得 f⁴(n+1)=f⁴(n)+1（具体：原式在 f(n) 处给 f⁴(n)=f(f(n)+1)+1；原式在 n 处再施 f 给 f⁴(n)=f(f(n+1)+1)，结合前式在 n+1 处即得）。故 f⁴(n)=n+c，c≥1。f(n+c)=f(n)+c，令 g=f+1，则 g²(n)=n+c 且 g(n+c)=g(n)+c。f,g 在模c上诱导置换（其四次或二次迭代为恒等余类映射）。令 S=∑_{n=0}^{c−1}(f(n)−n)，以周期性逐次求和 f⁴(n)−n 得 c²=4S；同理 g² 给 c²=2(S+c)，故 c=4。设 d=g(0)>0，则 g(d)=4；d≥4 与正性及平移律矛盾，d=1使 f(0)=0，d=3使 f(3)=3，均与 f⁴(n)=n+4 矛盾。故 d=2,g(2)=4，余类0与2互换。余类1、3若各自固定，则 g² 的增量为8的倍数而非4，故也互换。写 g(1)=3+4k，g(3)=5−4k，正性给 k=0或1。因此 f(n)=n+1，或 f(n)=n+1 (n偶)，n+5 (n≡1 mod4)，n−3 (n≡3 mod4)。后者在四个余类上的 f³(4m+r) 依次为4m+7,4m+4,4m+1,4m+6，与 f(4m+r+1)+1 一致，前者显然成立。",
+        "variant": "as_stated",
+        "knowledge": [
+          "函数迭代",
+          "模余类置换",
+          "双计数"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.10 AI re-derivation",
+        "source_ids": [
+          "lecture-557fc8994f5bb9f8"
+        ]
+      }
+    ],
     "issues": [
       {
         "case_id": "lecture24.functional.031",
@@ -4950,10 +5122,17 @@
         "locator": "A5",
         "comparison": "非负整数域及三次迭代方程一致",
         "bank_id": null,
-        "checked_on": "2026-12-24"
+        "checked_on": "2026-12-24",
+        "reverified_v210": true,
+        "reverified_on": "2026-12-24"
       }
     ],
-    "verified_contest_label": "IMO Shortlist 2013 A5"
+    "verified_contest_label": "IMO Shortlist 2013 A5",
+    "tags": [
+      "函数迭代",
+      "模余类置换",
+      "双计数"
+    ]
   },
   {
     "id": "lecture24.functional.032",
@@ -5016,12 +5195,15 @@
         "source_label": "Zhautykov Olympiad 2011 P2",
         "evidence_kind": "contest_archive",
         "match_scope": "same_statement",
-        "url": "https://www.matol.kz/olympiads/256",
-        "locator": "P2",
+        "url": "https://matematickitalent.mk/uploads/books/STdWcQiKZUSB-sK3dLrv2A.pdf#page=1",
+        "locator": "双语赛事试卷，第1页，Day 1 P2",
         "comparison": "赛事题目档案，完整等式一致",
         "bank_id": null,
         "checked_on": "2026-12-24",
-        "additional_url": "https://matematickitalent.mk/uploads/books/STdWcQiKZUSB-sK3dLrv2A.pdf#page=1"
+        "additional_url": "https://matematickitalent.mk/uploads/books/STdWcQiKZUSB-sK3dLrv2A.pdf#page=1",
+        "reverified_v210": true,
+        "reverified_on": "2026-12-24",
+        "previous_url": "https://www.matol.kz/olympiads/256"
       }
     ],
     "verified_contest_label": "Zhautykov Olympiad 2011 P2"
@@ -5228,6 +5410,30 @@
       "平移相容",
       "周期扰动",
       "有界性"
+    ],
+    "corroborating_bank_records": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341758374_3077",
+        "source": "2015 Taiwan TST Round 2 | AoPS Yearly Contest Collections | 2015 Contests",
+        "question_sha256": "23061567fae19b755f6f8dd314d0e2ef469c7dbd124ef1132824a53ffe40a692"
+      }
+    ],
+    "verified_contest_label": "IMO Shortlist 2014 A4",
+    "source_evidence": [
+      {
+        "occurrence_id": "lecture24.functional.036",
+        "source_label": "IMO Shortlist 2014 A4",
+        "evidence_kind": "official_document",
+        "match_scope": "same_statement",
+        "url": "https://www.imo-official.org/assets/documents/problems/2014/IMO2014SL.pdf#page=5",
+        "locator": "PDF第5页，A4",
+        "comparison": "已目视核对官方题页的完整条件与目标，与原题库一致。",
+        "bank_id": "加试:1332",
+        "checked_on": "2026-12-24",
+        "source_aliases": [],
+        "reverified_v210": true
+      }
     ]
   },
   {
@@ -5472,6 +5678,14 @@
     "canonical_candidate_id": "shuzhimi:加试:2151",
     "collection_tags": [
       "函数方程专题讲义"
+    ],
+    "corroborating_bank_records": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341835016_10282",
+        "source": "Romanian Masters of Mathematics Collection | International Contests | 2023 Romanian Master of Mathematics Shortlist",
+        "question_sha256": "912285ffa41e3048b4db280ea30062a99cc6a157789d6401d631892f2f391a78"
+      }
     ]
   },
   {
@@ -5535,7 +5749,9 @@
         "locator": "PDF第1–2页 P2",
         "comparison": "凸性、次可加性和两问全部一致",
         "bank_id": null,
-        "checked_on": "2026-12-24"
+        "checked_on": "2026-12-24",
+        "reverified_v210": true,
+        "reverified_on": "2026-12-24"
       }
     ],
     "verified_contest_label": "Romanian National Olympiad 2016 Grade 10 P2",
@@ -5737,6 +5953,22 @@
     "canonical_candidate_id": "shuzhimi:加试:1333",
     "collection_tags": [
       "多项式专题讲义"
+    ],
+    "verified_contest_label": "IMO Shortlist 2014 A5",
+    "source_evidence": [
+      {
+        "occurrence_id": "lecture24.polynomial.046",
+        "source_label": "IMO Shortlist 2014 A5",
+        "evidence_kind": "official_document",
+        "match_scope": "same_statement",
+        "url": "https://www.imo-official.org/assets/documents/problems/2014/IMO2014SL.pdf#page=6",
+        "locator": "PDF第6页，A5",
+        "comparison": "已目视核对官方题页的完整条件与目标，与原题库一致。",
+        "bank_id": "加试:1333",
+        "checked_on": "2026-12-24",
+        "source_aliases": [],
+        "reverified_v210": true
+      }
     ]
   },
   {
@@ -5852,6 +6084,15 @@
     "canonical_candidate_id": "lecture24.polynomial.049",
     "collection_tags": [
       "多项式专题讲义"
+    ],
+    "related_bank_origins": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341901784_17936",
+        "source": "2014 Taiwan TST Round 1 | TST Round 1 | National and Regional Contests",
+        "relation": "related_divisibility_variant",
+        "comparison": "2014 Taiwan TST Round1原题对每个正整数n要求 f(n)|(n!)^k，固定k；讲义仅要求充分大n且k=1，量词不同。"
+      }
     ]
   },
   {
@@ -5994,6 +6235,14 @@
     "canonical_candidate_id": "shuzhimi:加试:2110",
     "collection_tags": [
       "多项式专题讲义"
+    ],
+    "corroborating_bank_records": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341834562_10229",
+        "source": "Romanian Masters of Mathematics Collection | International Contests | 2018 Romanian Master of Mathematics Shortlist",
+        "question_sha256": "5c8a4885c212e6d16660690ade5a56058da0f05a50bfbb2c7950d9ad562b2c57"
+      }
     ]
   },
   {
@@ -6087,7 +6336,8 @@
     "original_source_status": "bank_statement_matched",
     "canonical_candidate_id": "shuzhimi:加试:174",
     "collection_tags": [
-      "多项式专题讲义"
+      "多项式专题讲义",
+      "第61–80题讲义"
     ],
     "bank_links": [
       {
@@ -6172,6 +6422,14 @@
     "canonical_candidate_id": "shuzhimi:加试:1085",
     "collection_tags": [
       "多项式专题讲义"
+    ],
+    "corroborating_bank_records": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341794811_7217",
+        "source": "IMO | International Contests | 2023 IMO",
+        "question_sha256": "fbc01e98a205747446e479cee0ec684558288f4c65257e3a981196eee4c2dff7"
+      }
     ]
   },
   {
@@ -6320,10 +6578,31 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "bank_statement_matched_not_official_scan",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.inequality_training.132.proof.01",
+        "statement": "正实数 a,b,c,d，cd=1。证明存在整数 n 使 ab≤n²≤(a+c)(b+d)。",
+        "proof": "由 ad+bc≥2√(abcd)=2√ab，得 (a+c)(b+d)≥(√ab+1)²。取正整数 n=⌈√ab⌉，则 √ab≤n≤√ab+1，平方即证。",
+        "variant": "as_stated",
+        "knowledge": [
+          "平方根区间",
+          "取整",
+          "AM–GM"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.10 AI re-derivation",
+        "source_ids": [
+          "lecture-8a2723d687b34f16"
+        ]
+      }
+    ],
     "original_source": "2012 Junior Balkan Team Selection Tests - Moldova | 2012 Contests | AoPS Yearly Contest Collections",
     "original_bank_id": "aops:20260823205341749741_2057",
     "original_source_status": "bank_statement_matched",
@@ -6338,6 +6617,11 @@
     "canonical_candidate_id": "aops:20260823205341749741_2057",
     "collection_tags": [
       "不等式基础真题训练"
+    ],
+    "tags": [
+      "平方根区间",
+      "取整",
+      "AM–GM"
     ]
   },
   {
@@ -6508,7 +6792,25 @@
     "collection_tags": [
       "不等式基础真题训练"
     ],
-    "primary_reference": "ineq.v12.imo2008p2"
+    "primary_reference": "ineq.v12.imo2008p2",
+    "verified_contest_label": "IMO Shortlist 2008 A2",
+    "source_evidence": [
+      {
+        "occurrence_id": "lecture24.inequality_training.136",
+        "source_label": "IMO Shortlist 2008 A2",
+        "evidence_kind": "official_document",
+        "match_scope": "same_statement",
+        "url": "https://www.imo-official.org/assets/documents/problems/2008/IMO2008SL.pdf#page=10",
+        "locator": "PDF第10页，A2",
+        "comparison": "已目视核对官方题页的完整条件与目标，与原题库一致。",
+        "bank_id": "加试:1001",
+        "checked_on": "2026-12-24",
+        "source_aliases": [
+          "IMO 2008 P2"
+        ],
+        "reverified_v210": true
+      }
+    ]
   },
   {
     "id": "lecture24.inequality_training.137",
@@ -6547,7 +6849,13 @@
     "canonical_candidate_id": "lecture24.inequality_training.137",
     "collection_tags": [
       "不等式基础真题训练"
-    ]
+    ],
+    "official_variant_evidence": {
+      "source_label": "IMO Shortlist 2008 A5",
+      "url": "https://www.imo-official.org/assets/documents/problems/2008/IMO2008SL.pdf#page=15",
+      "locator": "PDF第15页 A5",
+      "note": "官方结论为严格小于，讲义为严格大于。已目视核对；只登记校勘线索，不复用证明。"
+    }
   },
   {
     "id": "lecture24.inequality_training.138",
@@ -6585,6 +6893,30 @@
     "canonical_candidate_id": "shuzhimi:加试:1293",
     "collection_tags": [
       "不等式基础真题训练"
+    ],
+    "corroborating_bank_records": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341740549_989",
+        "source": "2009 Germany Team Selection Test | 2009 Contests | AoPS Yearly Contest Collections",
+        "question_sha256": "64bc15e1b82b76e64efbfaaf90a2d212d45e6c990b251901fa8cf4085e8d5617"
+      }
+    ],
+    "verified_contest_label": "IMO Shortlist 2008 A7",
+    "source_evidence": [
+      {
+        "occurrence_id": "lecture24.inequality_training.138",
+        "source_label": "IMO Shortlist 2008 A7",
+        "evidence_kind": "official_document",
+        "match_scope": "same_statement",
+        "url": "https://www.imo-official.org/assets/documents/problems/2008/IMO2008SL.pdf#page=18",
+        "locator": "PDF第18页，A7",
+        "comparison": "已目视核对官方题页的完整条件与目标，与原题库一致。",
+        "bank_id": "加试:1293",
+        "checked_on": "2026-12-24",
+        "source_aliases": [],
+        "reverified_v210": true
+      }
     ]
   },
   {
@@ -6605,10 +6937,31 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "bank_statement_matched_not_official_scan",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.inequality_training.139.proof.01",
+        "statement": "对正整数 n，(1) ∑_{k=2}^{2^(2n)}1/k>n；(2) 使 ∑_{k=2}^m1/k>n 的最小整数 m>2^n。",
+        "proof": "对每个 j≥1，区间 (2^(j−1),2^j] 有 2^(j−1) 项，倒数和≥1/2 且<1；当 j≥2 时前者严格。取 j=1,…,2n 相加得第一问；取 j=1,…,n 相加得 ∑_{k=2}^{2^n}1/k<n，且此前部分和更小，结合第一问保证最小 m 存在并>2^n。",
+        "variant": "as_stated",
+        "knowledge": [
+          "调和级数",
+          "几何分组",
+          "严格界"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.10 AI re-derivation",
+        "source_ids": [
+          "lecture-8a2723d687b34f16"
+        ]
+      }
+    ],
     "original_source": "Romania National Olympiad | 2008 Romania National Olympiad | National and Regional Contests",
     "original_bank_id": "aops:20260823205341890658_16665",
     "original_source_status": "bank_statement_matched",
@@ -6623,6 +6976,11 @@
     "canonical_candidate_id": "aops:20260823205341890658_16665",
     "collection_tags": [
       "不等式基础真题训练"
+    ],
+    "tags": [
+      "调和级数",
+      "几何分组",
+      "严格界"
     ]
   },
   {
@@ -6828,16 +7186,40 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.inequality_training.143.proof.01",
+        "statement": "a,b>0，a+b=1，x₁,…,x₅>0，∏xᵢ=1。证明 ∏(axᵢ+b)≥1。",
+        "proof": "加权AM–GM给 axᵢ+b≥xᵢ^a，乘积≥(∏xᵢ)^a=1。由于两权严格正，等号恰所有xᵢ=1。",
+        "variant": "as_stated",
+        "knowledge": [
+          "加权AM–GM",
+          "乘积约束"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.10 AI re-derivation",
+        "source_ids": [
+          "lecture-3476e77224bd4f0e"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.inequality_training.143",
     "collection_tags": [
       "不等式基础真题训练"
+    ],
+    "tags": [
+      "加权AM–GM",
+      "乘积约束"
     ]
   },
   {
@@ -6858,16 +7240,40 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.inequality_training.144.proof.01",
+        "statement": "a,b,c>0，a+b+c=1，x₁,…,x₅>0，∏xᵢ=1。证明 ∏(axᵢ²+bxᵢ+c)≥1。",
+        "proof": "逐项加权AM–GM：axᵢ²+bxᵢ+c≥(xᵢ²)^a xᵢ^b=xᵢ^(2a+b)。相乘为≥1；等号恰所有xᵢ=1。",
+        "variant": "as_stated",
+        "knowledge": [
+          "加权AM–GM",
+          "乘积约束"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.10 AI re-derivation",
+        "source_ids": [
+          "lecture-3476e77224bd4f0e"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.inequality_training.144",
     "collection_tags": [
       "不等式基础真题训练"
+    ],
+    "tags": [
+      "加权AM–GM",
+      "乘积约束"
     ]
   },
   {
@@ -6888,16 +7294,42 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.inequality_training.145.proof.01",
+        "statement": "正实数 x₁,…,x₄ 满足 x₁³+x₃³+3x₁x₃=x₂+x₄=1，求 ∑(xᵢ+1/xᵢ)³ 的最小值。",
+        "proof": "令 s=x₁+x₃,p=x₁x₃，原条件给 (s−1)(s²+s+1−3p)=0，第二因子≥s²/4+s+1>0，故 s=1。两对正数 u,v 的和均为1，因此 (u+1/u)+(v+1/v)=1+1/(uv)≥5。由立方函数凸性，两项立方和≥2(5/2)³=125/4；两对相加得125/2。全取1/2满足原题并取等，故最佳常数125/2。",
+        "variant": "as_stated",
+        "knowledge": [
+          "立方因式分解",
+          "倒数和",
+          "凸性"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.10 AI re-derivation",
+        "source_ids": [
+          "lecture-3476e77224bd4f0e"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.inequality_training.145",
     "collection_tags": [
       "不等式基础真题训练"
+    ],
+    "tags": [
+      "立方因式分解",
+      "倒数和",
+      "凸性"
     ]
   },
   {
@@ -7060,10 +7492,30 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "bank_statement_matched_not_official_scan",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.inequality_training.149.proof.01",
+        "statement": "a,b,c>0，ab+bc+ca=1/3。证明 ∑cyc a/(a²−bc+1)≥1/(a+b+c)。",
+        "proof": "设 s=a+b+c。各分母正（bc≤1/3）。柯西给左端≥s²/∑a(a²−bc+1)。分母为∑a³−3abc+s=s(s²−3(ab+bc+ca))+s=s³，结论成立。取等时三个分母相同，由 a²−bc−(b²−ca)=(a−b)s，得 a=b=c=1/3；反代成立。",
+        "variant": "as_stated",
+        "knowledge": [
+          "分式柯西",
+          "三次恒等式"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.10 AI re-derivation",
+        "source_ids": [
+          "lecture-3476e77224bd4f0e"
+        ]
+      }
+    ],
     "original_source": "2009 Macedonia National Olympiad | 2009 Contests | AoPS Yearly Contest Collections",
     "original_bank_id": "aops:20260823205341741748_1123",
     "original_source_status": "bank_statement_matched",
@@ -7078,6 +7530,10 @@
     "canonical_candidate_id": "aops:20260823205341741748_1123",
     "collection_tags": [
       "不等式基础真题训练"
+    ],
+    "tags": [
+      "分式柯西",
+      "三次恒等式"
     ]
   },
   {
@@ -7301,6 +7757,22 @@
     ],
     "collection_tags": [
       "不等式基础真题训练"
+    ],
+    "verified_contest_label": "IMO Shortlist 2010 A2",
+    "source_evidence": [
+      {
+        "occurrence_id": "lecture24.inequality_training.193",
+        "source_label": "IMO Shortlist 2010 A2",
+        "evidence_kind": "official_document",
+        "match_scope": "same_statement",
+        "url": "https://www.imo-official.org/assets/documents/problems/2010/IMO2010SL.pdf#page=9",
+        "locator": "PDF第9页，A2",
+        "comparison": "已目视核对官方题页的完整条件与目标，与原题库一致。",
+        "bank_id": "加试:1302",
+        "checked_on": "2026-12-24",
+        "source_aliases": [],
+        "reverified_v210": true
+      }
     ]
   },
   {
@@ -7340,7 +7812,23 @@
     "collection_tags": [
       "不等式基础真题训练"
     ],
-    "primary_reference": "ineq.v12.imosl2010a3"
+    "primary_reference": "ineq.v12.imosl2010a3",
+    "verified_contest_label": "IMO Shortlist 2010 A3",
+    "source_evidence": [
+      {
+        "occurrence_id": "lecture24.inequality_training.194",
+        "source_label": "IMO Shortlist 2010 A3",
+        "evidence_kind": "official_document",
+        "match_scope": "same_statement",
+        "url": "https://www.imo-official.org/assets/documents/problems/2010/IMO2010SL.pdf#page=11",
+        "locator": "PDF第11页，A3",
+        "comparison": "已目视核对官方题页的完整条件与目标，与原题库一致。",
+        "bank_id": "加试:1303",
+        "checked_on": "2026-12-24",
+        "source_aliases": [],
+        "reverified_v210": true
+      }
+    ]
   },
   {
     "id": "lecture24.inequality_training.195",
@@ -7379,7 +7867,23 @@
     "collection_tags": [
       "不等式基础真题训练"
     ],
-    "primary_reference": "ineq.v15.imosl2010a8"
+    "primary_reference": "ineq.v15.imosl2010a8",
+    "verified_contest_label": "IMO Shortlist 2010 A8",
+    "source_evidence": [
+      {
+        "occurrence_id": "lecture24.inequality_training.195",
+        "source_label": "IMO Shortlist 2010 A8",
+        "evidence_kind": "official_document",
+        "match_scope": "same_statement",
+        "url": "https://www.imo-official.org/assets/documents/problems/2010/IMO2010SL.pdf#page=20",
+        "locator": "PDF第20页，A8",
+        "comparison": "已目视核对官方题页的完整条件与目标，与原题库一致。",
+        "bank_id": "加试:1308",
+        "checked_on": "2026-12-24",
+        "source_aliases": [],
+        "reverified_v210": true
+      }
+    ]
   },
   {
     "id": "lecture24.inequality_training.196",
@@ -7429,16 +7933,40 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.inequality_training.197.proof.01",
+        "statement": "不同素数 p,q>2，证明 |p/q−q/p|>4/√(pq)。",
+        "proof": "p,q均为奇数且不同，|p−q|≥2，严格AM–GM给 p+q>2√pq。故 |p/q−q/p|=|p−q|(p+q)/(pq)>4/√pq。",
+        "variant": "as_stated",
+        "knowledge": [
+          "奇数间隔",
+          "严格AM–GM"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.10 AI re-derivation",
+        "source_ids": [
+          "lecture-864c3ee5673fce14"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.inequality_training.197",
     "collection_tags": [
       "不等式基础真题训练"
+    ],
+    "tags": [
+      "奇数间隔",
+      "严格AM–GM"
     ]
   },
   {
@@ -7459,16 +7987,42 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.inequality_training.198.proof.01",
+        "statement": "实数 x+y+z=12，x²+y²+z²=54。证明 (1) xy,yz,zx∈[9,25]；(2) 至少一数≤3，至少一数≥5。",
+        "proof": "由 x+y=12−z 及 x²+y²=54−z² 得 xy=(z−6)²+9；又 (x−y)²=3[4−(z−4)²]≥0，故 2≤z≤6，从而9≤xy≤25。对称性给其余两积。若三数均>3，令 u=x−3,v=y−3,w=z−3，三者正且和3、平方和9，违反正数平方和严格小于和的平方。若三数均<5，令 u=5−x,v=5−y,w=5−z，同样矛盾。",
+        "variant": "as_stated",
+        "knowledge": [
+          "消元",
+          "平方差",
+          "平移"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.10 AI re-derivation",
+        "source_ids": [
+          "lecture-864c3ee5673fce14"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.inequality_training.198",
     "collection_tags": [
       "不等式基础真题训练"
+    ],
+    "tags": [
+      "消元",
+      "平方差",
+      "平移"
     ]
   },
   {
@@ -7489,16 +8043,42 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.inequality_training.199.proof.01",
+        "statement": "n≥2，求最大的 cₙ，使任意正实数 aᵢ 满足 (∑aᵢ²)/n≥(∑aᵢ/n)²+cₙ(a₁−aₙ)²。",
+        "proof": "记 μ=(∑aᵢ)/n。左端减均值平方为 (1/n)∑(aᵢ−μ)²，≥[(a₁−μ)²+(aₙ−μ)²]/n≥(a₁−aₙ)²/(2n)。取 a₁≠aₙ 为正数，其余各数为(a₁+aₙ)/2，则 μ为该中点且两步取等，故 cₙ=1/(2n)。",
+        "variant": "as_stated",
+        "knowledge": [
+          "方差分解",
+          "平方和",
+          "最优常数"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.10 AI re-derivation",
+        "source_ids": [
+          "lecture-864c3ee5673fce14"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.inequality_training.199",
     "collection_tags": [
       "不等式基础真题训练"
+    ],
+    "tags": [
+      "方差分解",
+      "平方和",
+      "最优常数"
     ]
   },
   {
@@ -7758,17 +8338,27 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
+    "review_status": "linked_variant",
+    "retrieval_scope": "linked_reference",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
     "approved_proofs": [],
-    "original_source": null,
-    "original_bank_id": null,
-    "original_source_status": "unconfirmed",
-    "canonical_candidate_id": "lecture24.complex61_80.064",
+    "original_source": "西部2015第7题",
+    "original_bank_id": "加试:174",
+    "original_source_status": "bank_statement_matched",
+    "canonical_candidate_id": "shuzhimi:加试:174",
     "collection_tags": [
+      "多项式专题讲义",
       "第61–80题讲义"
-    ]
+    ],
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:174",
+        "source": "西部2015第7题",
+        "question_sha256": "12b04b3057cdd3bd8b91bbb6b2aaa3eccb1d7291d8fdc2a0e6e7ae21ddf6412c"
+      }
+    ],
+    "primary_reference": "lecture24.polynomial.054"
   },
   {
     "id": "lecture24.complex61_80.065",
@@ -7848,6 +8438,15 @@
     "canonical_candidate_id": "lecture24.complex61_80.066",
     "collection_tags": [
       "第61–80题讲义"
+    ],
+    "related_bank_origins": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3214",
+        "source": "中国TST2016第2题",
+        "relation": "coefficient_variant",
+        "comparison": "原库中国TST2016 P2第一项为两两乘积和的模平方；讲义第一项为平方和的模平方，零和条件下相差因子4。"
+      }
     ]
   },
   {
@@ -7918,16 +8517,51 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": [],
-    "original_source": null,
-    "original_bank_id": null,
-    "original_source_status": "unconfirmed",
-    "canonical_candidate_id": "lecture24.complex61_80.068",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [
+      {
+        "id": "lecture24.complex61_80.068.proof.01",
+        "statement": "0<r<1，复数 zₖ 满足 |zₖ−1|≤r，证明 |∑zₖ|·|∑1/zₖ|≥n²(1−r²)。",
+        "proof": "令 t=1−r²>0，A=∑|zₖ|²，B=∑1/|zₖ|²。所有 zₖ 非零。由圆盘条件，2Re zₖ≥|zₖ|²+t，2Re(1/zₖ)≥1+t/|zₖ|²。故目标左端≥(A+nt)(n+tB)/4。柯西给 AB≥n²，AM–GM给 A+t²B≥2t√AB≥2nt。展开分子得 n(A+t²B)+tAB+n²t≥4n²t，结论成立。",
+        "variant": "as_stated",
+        "knowledge": [
+          "复数圆盘",
+          "实部下界",
+          "柯西"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.10 AI re-derivation",
+        "source_ids": [
+          "lecture-35f4139e7665f6f4",
+          "lecture-6711d75772e40b4b"
+        ]
+      }
+    ],
+    "original_source": "CMO2014第1题",
+    "original_bank_id": "加试:908",
+    "original_source_status": "bank_statement_matched",
+    "canonical_candidate_id": "shuzhimi:加试:908",
     "collection_tags": [
       "第61–80题讲义"
+    ],
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:908",
+        "source": "CMO2014第1题",
+        "question_sha256": "1250b1fdca0cce66905d06f791572d993cfea9d134a592c000aa63c218188b0a"
+      }
+    ],
+    "tags": [
+      "复数圆盘",
+      "实部下界",
+      "柯西"
     ]
   },
   {
@@ -8127,16 +8761,59 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": [],
-    "original_source": null,
-    "original_bank_id": null,
-    "original_source_status": "unconfirmed",
-    "canonical_candidate_id": "lecture24.complex61_80.073",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [
+      {
+        "id": "lecture24.complex61_80.073.proof.01",
+        "statement": "n≥2，非零复数 z₁,…,zₙ，zₙ₊₁=z₁。求最大 λ 使 ∑|zₖ|²≥λ minₖ |zₖ₊₁−zₖ|²。",
+        "proof": "令 ω=e^(2πi/n)，以离散傅里叶展开 zₖ=∑_{j=0}^{n−1}cⱼω^(jk)，cⱼ=(1/n)∑ₖzₖω^(−jk)。单位根正交性给 ∑|zₖ|²=n∑|cⱼ|²，且 ∑|zₖ₊₁−zₖ|²=n∑|cⱼ|²|ω^j−1|²≤4 sin²(π⌊n/2⌋/n)∑|zₖ|²。记最小相邻距离为 d，则 nd²≤左侧差平方和。因此 λ=n/[4 sin²(π⌊n/2⌋/n)] 可行。取 zₖ=ω^(k⌊n/2⌋)，全部非零，各相邻距离相等且谱界取等，故最优。偶n为n/4，奇n为n/[4cos²(π/(2n))]。",
+        "variant": "as_stated",
+        "knowledge": [
+          "单位根",
+          "离散傅里叶",
+          "最佳常数"
+        ],
+        "prerequisites": [
+          "单位根正交性、复数模平方"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.10 AI re-derivation",
+        "source_ids": [
+          "lecture-35f4139e7665f6f4",
+          "lecture-6711d75772e40b4b"
+        ]
+      }
+    ],
+    "original_source": "中国TST2014第17题",
+    "original_bank_id": "加试:3181",
+    "original_source_status": "bank_statement_matched",
+    "canonical_candidate_id": "ineq.v16.ctst2014p17",
     "collection_tags": [
       "第61–80题讲义"
+    ],
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3181",
+        "source": "中国TST2014第17题",
+        "question_sha256": "16c3291ef702ad0c57de888b9549f395b099b0cbc3faf3c0d1fba874ad3b7f31"
+      }
+    ],
+    "corroborating_bank_records": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341754013_2567",
+        "source": "2014 Contests | 2014 China Team Selection Test | AoPS Yearly Contest Collections",
+        "question_sha256": "3ece3087d181cfa3372b8c414891ba39cb3260315f86aa0b03746f79b1efce19"
+      }
+    ],
+    "tags": [
+      "单位根",
+      "离散傅里叶",
+      "最佳常数"
     ]
   },
   {
@@ -8167,16 +8844,34 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
+    "review_status": "linked_variant",
+    "retrieval_scope": "linked_reference",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
     "approved_proofs": [],
-    "original_source": null,
-    "original_bank_id": null,
-    "original_source_status": "unconfirmed",
-    "canonical_candidate_id": "lecture24.complex61_80.074",
+    "original_source": "CMO2010第3题",
+    "original_bank_id": "加试:886",
+    "original_source_status": "bank_statement_matched",
+    "canonical_candidate_id": "aops:20260823205341743125_1291",
     "collection_tags": [
+      "复数与多项式2025版·第六讲",
       "第61–80题讲义"
+    ],
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:886",
+        "source": "CMO2010第3题",
+        "question_sha256": "5b31de00f3e3090f70f8f8d8aeedf357a8ea338497469035de38e6e1dccdb2f9"
+      }
+    ],
+    "primary_reference": "complex-poly-l6.012",
+    "corroborating_bank_records": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341743125_1291",
+        "source": "2010 China National Olympiad | 2010 Contests | AoPS Yearly Contest Collections",
+        "question_sha256": "e999f57a18bd24bbc8777a71c6a26b3b7a694ad1bd31108a73289b77474130d7"
+      }
     ]
   },
   {

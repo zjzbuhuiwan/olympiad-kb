@@ -124,6 +124,7 @@ def build_snapshot(path: Path):
         ("lecture_bank_matches", "occurrence_id", _reg["bank_matches"]),
         ("lecture_external_source_evidence", "occurrence_id", _reg.get("external_source_evidence", [])),
         ("lecture_related_bank_origins", "occurrence_id", _reg.get("related_bank_origins", [])),
+        ("lecture_corroborating_bank_records", "occurrence_id", _reg.get("corroborating_bank_records", [])),
         ("lecture_problem_identities", "id", _reg["canonical_problems"]),
         ("lecture_problem_relations", "from_id", _reg["relations"]),
     ):

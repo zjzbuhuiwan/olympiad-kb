@@ -114,3 +114,8 @@ python3 "$S/tools/build_database.py"    # 从 sources/ 两份原始 DB 重建（
 ## v2.9 来源证据查询
 
 `python kb.py lecture provenance [收录ID或赛事关键词]` 分栏返回本地题库匹配、公开出处证据及相关变式。`lecture lookup` 支持经核对的赛事题号与正式赛/Shortlist别名。相关版本不得自动合并；公开出处没有本地ID时保持 `original_bank_id` 为空。证据记录中 `corrected_version` 仅指校勘后题面。
+
+
+## v2.10 跨库复收录
+
+`lecture provenance` 增加 `corroborating_bank_records`；它证明两库有相同题面，不表示最早赛事归属。互证ID可精确反查同一主档，原始出处、相关变式仍分栏。

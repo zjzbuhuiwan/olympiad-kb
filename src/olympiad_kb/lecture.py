@@ -216,6 +216,15 @@ def verify():
                 if (e["occurrence_id"] not in all_cases or not row or
                     hashlib.sha256(row[0].encode()).hexdigest() != e["question_sha256"] or row[1] != e["source"]):
                     errors.append("related bank evidence mismatch "+e["occurrence_id"])
+    for bank in ("aops", "shuzhimi"):
+        with sqlite3.connect((paths.REPO_ROOT / "sources" / "databases" / (bank+".db")).as_uri()+"?mode=ro", uri=True) as con:
+            for e in reg.get("corroborating_bank_records", []):
+                if e["bank"] != bank: continue
+                row = con.execute("select question,source from questions where source_id=?", (e["source_id"],)).fetchone()
+                c = all_cases.get(e["occurrence_id"])
+                if (not c or c.get("canonical_candidate_id") != e["canonical_id"] or not row or
+                    hashlib.sha256(row[0].encode()).hexdigest() != e["question_sha256"] or row[1] != e["source"]):
+                    errors.append("corroborating bank evidence mismatch "+e["occurrence_id"])
     for e in reg.get("external_source_evidence", []):
         c = all_cases.get(e["occurrence_id"])
         if (not c or not e.get("url", "").startswith("https://") or
@@ -259,7 +268,7 @@ def lookup_identity(query, full=False):
     reg = load_identity()
     q = str(query).strip().casefold()
     ids = set()
-    for m in reg["bank_matches"]:
+    for m in [*reg["bank_matches"], *reg.get("corroborating_bank_records", [])]:
         if q in (str(m["source_id"]).casefold(), str(m["source"]).casefold(), str(m["canonical_id"]).casefold()):
             ids.add(m["canonical_id"])
     canonical_by_occ = {m["occurrence_id"]: m["canonical_id"] for m in reg["memberships"]}
@@ -301,6 +310,7 @@ def lookup_identity(query, full=False):
                  "memberships":[m for m in reg["memberships"] if m["canonical_id"] == cid]}
         entry["external_source_evidence"] = [e for e in reg.get("external_source_evidence", []) if e["occurrence_id"] in identity["occurrence_ids"]]
         entry["related_bank_origins"] = [e for e in reg.get("related_bank_origins", []) if e["occurrence_id"] in identity["occurrence_ids"]]
+        entry["corroborating_bank_records"] = [e for e in reg.get("corroborating_bank_records", []) if e["canonical_id"] == cid]
         if full: entry["approved_primary_proofs"] = proofs
         out.append(entry)
     return {"query":query,"total":len(out),"results":out,
@@ -311,7 +321,7 @@ def provenance(query=None):
     reg = load_identity()
     q = str(query or "").strip().casefold()
     return {key: [e for e in reg.get(key, []) if not q or q in json.dumps(e, ensure_ascii=False).casefold()]
-            for key in ("bank_matches", "external_source_evidence", "related_bank_origins")}
+            for key in ("bank_matches", "external_source_evidence", "related_bank_origins", "corroborating_bank_records")}
 
 
 def combined_stats():

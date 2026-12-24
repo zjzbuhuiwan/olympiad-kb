@@ -1,6 +1,6 @@
 {
   "schema": "olympiad-kb/lecture-imports-manifest@2.5",
-  "version": "2.9.0",
+  "version": "2.10.0",
   "updated": "2026-12-24",
   "notice": "题集、原题库身份、公开赛事出处、相关变式证据四层分离；原库未找到可凭赛事证据登记出处但不得虚构题库ID；校勘版证明不适用于错误原文。",
   "batches": {
@@ -9,8 +9,8 @@
       "version": "2.4.0-lecture-import-candidate",
       "cases": 209,
       "sources": 18,
-      "issues": 37,
-      "trusted_proofs": 58,
+      "issues": 41,
+      "trusted_proofs": 72,
       "label": "v2.4 lecture import candidate"
     },
     "lecture25": {
@@ -18,18 +18,18 @@
       "version": "2.5-import-candidate",
       "cases": 133,
       "sources": 20,
-      "issues": 34,
+      "issues": 39,
       "variants": 8,
-      "trusted_proofs": 75,
+      "trusted_proofs": 77,
       "label": "v2.5 lecture import candidate"
     }
   },
   "totals": {
     "cases": 342,
     "sources": 38,
-    "issues": 71,
+    "issues": 80,
     "variants": 8,
-    "trusted_proofs": 133
+    "trusted_proofs": 149
   },
   "proof_policy": {
     "lecture24": "approved_proofs non-empty",
@@ -37,16 +37,19 @@
   },
   "identity_counts": {
     "memberships": 340,
-    "canonical_candidates": 327,
-    "bank_matched_occurrences": 80,
-    "distinct_bank_records": 79,
-    "relations": 20,
+    "canonical_candidates": 325,
+    "bank_matched_occurrences": 85,
+    "distinct_bank_records": 83,
+    "relations": 22,
     "rejected_or_variant_candidates": 8,
     "original_bank_records_screened": 22798,
     "bank_corrected_version_matches": 5,
-    "external_source_evidence": 12,
+    "external_source_evidence": 23,
     "external_only_confirmed_occurrences": 9,
-    "related_bank_origins": 9,
-    "confirmed_source_occurrences": 89
+    "related_bank_origins": 17,
+    "confirmed_source_occurrences": 94,
+    "corroborating_bank_records": 13,
+    "screened_unmatched_occurrences_v210": 253,
+    "reverified_external_v210": 12
   }
 }

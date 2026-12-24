@@ -595,7 +595,31 @@
     ],
     "statement": "正数 a,b,c 满足 ab+bc+ca≤3abc，证明 ∑cyc√[(a²+b²)/(a+b)]+3≤√2∑cyc√(a+b)。",
     "prerequisites": "初等代数",
-    "review": "v2.7 AI 数学复导，非独立专家审稿"
+    "review": "v2.7 AI 数学复导，非独立专家审稿",
+    "corroborating_bank_records": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341743557_1344",
+        "source": "2010 India IMO Training Camp | 2010 Contests | AoPS Yearly Contest Collections",
+        "question_sha256": "6caf240cfb479deeb524ecf8f273a816d0b33dcd4e89c1664b87a6f8dc5a338c"
+      }
+    ],
+    "verified_contest_label": "IMO Shortlist 2009 A4",
+    "source_evidence": [
+      {
+        "occurrence_id": "basic-ineq.161",
+        "source_label": "IMO Shortlist 2009 A4",
+        "evidence_kind": "official_document",
+        "match_scope": "same_statement",
+        "url": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf#page=6",
+        "locator": "PDF第6页，A4",
+        "comparison": "已目视核对官方题页的完整条件与目标，与原题库一致。",
+        "bank_id": "加试:1297",
+        "checked_on": "2026-12-24",
+        "source_aliases": [],
+        "reverified_v210": true
+      }
+    ]
   },
   {
     "id": "basic-ineq.162",
@@ -629,7 +653,16 @@
       "不等式基础真题训练"
     ],
     "canonical_candidate_id": "basic-ineq.162",
-    "document_source": "不等式基础真题训练161-170_深度解析.pdf"
+    "document_source": "不等式基础真题训练161-170_深度解析.pdf",
+    "related_bank_origins": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341746078_1652",
+        "source": "2011 China National Olympiad | 2011 Contests | AoPS Yearly Contest Collections",
+        "relation": "restricted_variant",
+        "comparison": "原库2011 CMO题面没有 n≥3 的限制；讲义限定 n≥3。n=1,2可独立验证，但不擅自更改原讲义。"
+      }
+    ]
   },
   {
     "id": "basic-ineq.163",
@@ -825,7 +858,16 @@
     "document_source": "不等式基础真题训练161-170_深度解析.pdf",
     "statement": "正数 x,y,z，证明 4(x+y+z)³>27(x²y+y²z+z²x)。",
     "prerequisites": "初等代数",
-    "review": "v2.7 AI 数学复导，非独立专家审稿"
+    "review": "v2.7 AI 数学复导，非独立专家审稿",
+    "related_bank_origins": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341856090_12731",
+        "source": "1999 Canada National Olympiad | Canada National Olympiad | National and Regional Contests",
+        "relation": "restricted_homogeneous_variant",
+        "comparison": "1999 Canada National Olympiad原题为非负实数和为1及非严格上界、求等号；讲义为正实数齐次严格版。"
+      }
+    ]
   },
   {
     "id": "basic-ineq.168",
@@ -1039,7 +1081,16 @@
     "document_source": "不等式基础真题训练171-180_深度解析.pdf",
     "statement": "正数 a≥b≥c，证明 (a−b+c)(1/a+1/b+1/c)≥1。",
     "prerequisites": "初等代数",
-    "review": "v2.6 第二批 AI 数学复导，非独立专家审稿"
+    "review": "v2.6 第二批 AI 数学复导，非独立专家审稿",
+    "related_bank_origins": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341897188_17412",
+        "source": "2010 Saudi Arabia Pre-TST | Saudi Arabia Pre-TST + Training Tests | National and Regional Contests",
+        "relation": "sign_variant",
+        "comparison": "原库倒数和中为1/a−1/b+1/c，讲义为1/a+1/b+1/c；不认定同一题面。"
+      }
+    ]
   },
   {
     "id": "basic-ineq.175",
@@ -1522,14 +1573,22 @@
     "statement": "正数 a,b,c 满足 abc≤1，证明 ∑1/a≥1+6/(a+b+c)。",
     "review": "v2.6 第一批逐步数学复导，非专家认证",
     "prerequisites": "初等代数",
-    "original_source": null,
-    "original_source_status": "unconfirmed",
-    "original_bank_id": null,
+    "original_source": "Silk Road | 2009 Silk Road | International Contests",
+    "original_source_status": "bank_statement_matched",
+    "original_bank_id": "aops:20260823205341835384_10324",
     "collection_tags": [
       "不等式基础真题训练"
     ],
-    "canonical_candidate_id": "basic-ineq.188",
-    "document_source": "Inequalities_181-190_Analysis.pdf"
+    "canonical_candidate_id": "aops:20260823205341835384_10324",
+    "document_source": "Inequalities_181-190_Analysis.pdf",
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341835384_10324",
+        "source": "Silk Road | 2009 Silk Road | International Contests",
+        "question_sha256": "52c7b5281ce18bf2fd530ae5aadfa2132b07bc185f2312fa80c603284d10a883"
+      }
+    ]
   },
   {
     "id": "basic-ineq.189",
@@ -2247,7 +2306,16 @@
       "不等式基础真题训练"
     ],
     "canonical_candidate_id": "basic-ineq.219",
-    "document_source": "不等式基础真题训练211-222_深度解析.pdf"
+    "document_source": "不等式基础真题训练211-222_深度解析.pdf",
+    "related_bank_origins": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341758189_3056",
+        "source": "2015 Contests | AoPS Yearly Contest Collections | 2015 Romania National Olympiad",
+        "relation": "equivalent_transform",
+        "comparison": "原库2015 Romania TST为实数集合和集、差集；指数映射把加减变成乘除，有限集基数不变。仅登记数学等价变换，不认定历史来源。"
+      }
+    ]
   },
   {
     "id": "basic-ineq.220",
@@ -2774,7 +2842,8 @@
     "original_source_status": "bank_statement_matched",
     "original_bank_id": "aops:20260823205341743125_1291",
     "collection_tags": [
-      "复数与多项式2025版·第六讲"
+      "复数与多项式2025版·第六讲",
+      "第61–80题讲义"
     ],
     "canonical_candidate_id": "aops:20260823205341743125_1291",
     "document_source": "complex_polynomials_L6_P9-13.pdf",
@@ -2788,7 +2857,15 @@
     ],
     "statement": "复数 a,b,c 满足对 |z|≤1 有 |az²+bz+c|≤1，求 |bc| 最大值。",
     "prerequisites": "复数、AM–GM、单位根求和",
-    "review": "v2.7 AI 数学复导，非独立专家审稿"
+    "review": "v2.7 AI 数学复导，非独立专家审稿",
+    "corroborating_bank_records": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:886",
+        "source": "CMO2010第3题",
+        "question_sha256": "5b31de00f3e3090f70f8f8d8aeedf357a8ea338497469035de38e6e1dccdb2f9"
+      }
+    ]
   },
   {
     "id": "complex-poly-l6.013",
@@ -2839,7 +2916,9 @@
         "source_aliases": [
           "IMO Shortlist 2016 A6"
         ],
-        "additional_url": "https://www.imo-official.org/assets/documents/problems/2016/IMO2016SL.pdf#page=7"
+        "additional_url": "https://www.imo-official.org/assets/documents/problems/2016/IMO2016SL.pdf#page=7",
+        "reverified_v210": true,
+        "reverified_on": "2026-12-24"
       }
     ],
     "verified_contest_label": "IMO 2016 P5"
@@ -3039,7 +3118,15 @@
     ],
     "statement": "0<x₁≤x₂/2≤…≤xₙ/n，0<yₙ≤…≤y₁，x₀=0。证明 (∑x_k y_k)²≤(∑y_k)∑(x_k²−x_k x_{k−1}/4)y_k。",
     "prerequisites": "均值、平方和",
-    "review": "v2.9 AI 复导；PDF原页核对"
+    "review": "v2.9 AI 复导；PDF原页核对",
+    "corroborating_bank_records": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3059",
+        "source": "中国TST2008第15题",
+        "question_sha256": "ffd605873d5cac57ca2f04cc869056abdccdbe37b5fd4480dc04e3ae885613ce"
+      }
+    ]
   },
   {
     "id": "lingyu-ineq.082",
@@ -3280,10 +3367,14 @@
     "line_start": 4,
     "line_end": 3,
     "statement_raw": "题目 设非负实数a1, a2, . . . , a100 满足P100i=1 a2i = 1，证明\n                                  √\n                                                          2\n                      S = a21a2 + a22a3 + · · · + a2100a1 ≤       .                                                         3\n题面说明：原题的平方和上限写为n，而变量与循环和均有100 项，故此处将上限读作100。下标\n按模100 理解。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "记 S=∑aᵢ²aᵢ₊₁。循环移位得 3S=∑aᵢ₊₁(aᵢ²+2aᵢ₊₁aᵢ₊₂)。由柯西及 2aᵢ₊₁aᵢ₊₂≤aᵢ₊₁²+aᵢ₊₂²，9S²≤∑(aᵢ⁴+6aᵢ²aᵢ₊₁²+2aᵢ²aᵢ₊₂²)。在100元循环中，距离1、2的无序对互不重复，因此 ∑(aᵢ⁴+2aᵢ²aᵢ₊₁²+2aᵢ²aᵢ₊₂²)≤(∑aᵢ²)²=1。记 U,V为奇、偶下标平方和，相邻项乘积和≤UV≤1/4。合得9S²≤1+4UV≤2，故 S≤√2/3。该界也见官方2007 A6解答，原正式题面只要求 S<12/25。",
+    "status": "reviewed_ai",
     "source_text_sha256": "0eaece9d50be1b5f2bd9074fb14d135c65392ea9316d05c0bd5734a5467f4c24",
-    "tags": [],
+    "tags": [
+      "循环移位",
+      "柯西",
+      "奇偶分组"
+    ],
     "notes": [
       "原平方和上限 n 与100个变量不一致；讲义采用100，题面版本待确认。"
     ],
@@ -3305,7 +3396,16 @@
         "relation": "strengthened_bound_variant",
         "comparison": "2007 IMO Shortlist候选的上界为严格12/25；讲义上界为√2/3（数值更小），两者不是同一结论，讲义加强版尚未复证。"
       }
-    ]
+    ],
+    "statement": "非负实数 a₁,…,a₁₀₀ 满足 ∑aᵢ²=1，下标循环。证明 ∑aᵢ²aᵢ₊₁≤√2/3。",
+    "prerequisites": "初等代数",
+    "review": "v2.10 对照2007 IMO Shortlist A6官方解答，复核强化版证明；非专家审定",
+    "official_variant_evidence": {
+      "source_label": "IMO Shortlist 2007 A6",
+      "url": "https://www.imo-official.org/assets/documents/problems/2007/IMO2007SL.pdf#page=21",
+      "locator": "PDF第21页，正式题面及解答",
+      "note": "正式题面要求严格小于12/25；讲义强化界√2/3直接出现在官方解答中。"
+    }
   },
   {
     "id": "lingyu-ineq.090",
@@ -3385,10 +3485,14 @@
     "line_start": 4,
     "line_end": 3,
     "statement_raw": "题目\n\n  设O 是三角形ABC 内部的一点。证明存在正整数p, q, r，使\n                       p−→OA + q−−→OB + r−−→OC <  1                                                      2019.",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "取正重心系数 α,β,γ 使 α·OA+β·OB+γ·OC=0。令 u=α/γ,v=β/γ。取正整数 M 使 Mu,Mv>1。将 [0,1)² 分成 N² 个等边长1/N小方格，对 j=0,…,N² 考察 ( {jMu},{jMv} )，由抽屉原理有两点同格，差给 1≤k≤N² 及整数p,q满足 |p−kMu|<1/N、|q−kMv|<1/N。p,q>0（kMu,kMv>1）；取 r=kM。利用 u·OA+v·OB+OC=0，目标向量范数≤(|OA|+|OB|)/N。选择 N>2019(|OA|+|OB|) 即证；事实上任意正误差皆可。",
+    "status": "reviewed_ai",
     "source_text_sha256": "433ad46a649d25dbf45ef9d73e1db2e8a8e9c05ffae545f0be31708d93f36dfe",
-    "tags": [],
+    "tags": [
+      "重心坐标",
+      "抽屉原理",
+      "同时逼近"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
     "source_id": "pdf-f448ef0400d0e015136a",
@@ -3399,7 +3503,19 @@
       "凌禹"
     ],
     "canonical_candidate_id": "lingyu-ineq.092",
-    "document_source": "Lingyu_91-95_XeLaTeX.pdf"
+    "document_source": "Lingyu_91-95_XeLaTeX.pdf",
+    "related_bank_origins": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:108",
+        "source": "西部2007第4题",
+        "relation": "parameter_variant",
+        "comparison": "原库西部2007 P4误差阈值1/2007；讲义1/2019。可统一推广到任意正误差。"
+      }
+    ],
+    "statement": "O为三角形ABC内部一点。证明存在正整数p,q,r，使 |p·OA向量+q·OB向量+r·OC向量|<1/2019。",
+    "prerequisites": "向量、分数部分",
+    "review": "v2.10 AI 复导；非专家审定"
   },
   {
     "id": "lingyu-ineq.093",

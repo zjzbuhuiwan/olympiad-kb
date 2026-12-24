@@ -253,5 +253,31 @@
     "note": "官方及原库值域R，讲义值域正实数。",
     "source_id": "加试:1359",
     "relation": "restricted_variant"
+  },
+  {
+    "case_id": "lecture24.polynomial.049",
+    "kind": "verified_related_origin",
+    "note": "2014 Taiwan TST Round1原题对每个正整数n要求 f(n)|(n!)^k，固定k；讲义仅要求充分大n且k=1，量词不同。",
+    "source_id": "aops:20260823205341901784_17936",
+    "relation": "related_divisibility_variant"
+  },
+  {
+    "case_id": "lecture24.algebra100.056",
+    "kind": "verified_related_origin",
+    "note": "2002 Taiwan National Olympiad为四个正变量且≤1/2；讲义n≥4并允许0导致分母可能为0。正数n=4时交叉相乘等价。",
+    "source_id": "aops:20260823205341901338_17885",
+    "relation": "restricted_equivalence"
+  },
+  {
+    "case_id": "lecture24.complex61_80.066",
+    "kind": "verified_related_origin",
+    "note": "原库中国TST2016 P2第一项为两两乘积和的模平方；讲义第一项为平方和的模平方，零和条件下相差因子4。",
+    "source_id": "加试:3214",
+    "relation": "coefficient_variant"
+  },
+  {
+    "case_id": "lecture24.algebra100.075",
+    "kind": "counterexample_verified",
+    "note": "按原题取 α=0, β=1, m=11, q=x^9, p=x^11+x^9；x²+1无非负实根，(x²+1)q=p，p,q系数非负且属于P_11，但结论要求11≤10。若原意是最小可行m的上界，须重新确认题面，不直接补写。"
   }
 ]

@@ -85,5 +85,20 @@
       "revised_variant_only": 2,
       "proof_error_verified": 1
     }
+  },
+  "review_v210": {
+    "approved_primary_proofs": 72,
+    "issues": 41,
+    "status_counts": {
+      "pending": 112,
+      "AI_rederived_complete": 66,
+      "false_statement": 2,
+      "needs_review": 12,
+      "counterexample_verified": 3,
+      "AI_rederived_bank_version": 4,
+      "linked_variant": 7,
+      "revised_variant_only": 2,
+      "proof_error_verified": 1
+    }
   }
 }

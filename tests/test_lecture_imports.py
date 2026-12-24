@@ -12,12 +12,12 @@ from olympiad_kb import lecture  # noqa: E402
 class LectureImportTests(unittest.TestCase):
     def test_combined_manifest_counts(self):
         st = lecture.combined_stats()
-        self.assertEqual(st["totals"], {"cases": 342, "sources": 38, "issues": 71,
-                                         "variants": 8, "trusted_proofs": 133})
+        self.assertEqual(st["totals"], {"cases": 342, "sources": 38, "issues": 80,
+                                         "variants": 8, "trusted_proofs": 149})
         self.assertEqual(st["batches"]["lecture24"]["cases"], 209)
-        self.assertEqual(st["batches"]["lecture24"]["trusted_proofs"], 58)
+        self.assertEqual(st["batches"]["lecture24"]["trusted_proofs"], 72)
         self.assertEqual(st["batches"]["lecture25"]["cases"], 133)
-        self.assertEqual(st["batches"]["lecture25"]["trusted_proofs"], 75)
+        self.assertEqual(st["batches"]["lecture25"]["trusted_proofs"], 77)
         self.assertEqual(st["batches"]["lecture25"]["variants"], 8)
 
     def test_verify_sources_and_text_hashes(self):
@@ -29,11 +29,11 @@ class LectureImportTests(unittest.TestCase):
     def test_default_gate_and_research_view(self):
         default = lecture.list_cases()
         research = lecture.list_cases(research=True)
-        self.assertEqual(len(default), 133)
+        self.assertEqual(len(default), 149)
         self.assertEqual(len(research), 342)
         self.assertTrue(all(x["default_proof_visible"] for x in default))
-        self.assertEqual(sum(x["batch"] == "lecture24" for x in default), 58)
-        self.assertEqual(sum(x["batch"] == "lecture25" for x in default), 75)
+        self.assertEqual(sum(x["batch"] == "lecture24" for x in default), 72)
+        self.assertEqual(sum(x["batch"] == "lecture25" for x in default), 77)
         ids = {x["id"] for x in default}
         self.assertNotIn("lecture24.algebra100.001", ids)
         self.assertNotIn("basic-ineq.170", ids)
@@ -50,7 +50,7 @@ class LectureImportTests(unittest.TestCase):
 
     def test_review_and_variants(self):
         rv = lecture.review()
-        self.assertEqual(len(rv), 71)
+        self.assertEqual(len(rv), 80)
         self.assertEqual({x["batch"] for x in rv}, {"lecture24", "lecture25"})
         self.assertEqual(len(lecture.variants()), 8)
 
@@ -69,22 +69,23 @@ class LectureImportTests(unittest.TestCase):
             try:
                 self.assertEqual(db.execute("select count(*) from lecture_cases").fetchone()[0], 342)
                 self.assertEqual(db.execute("select count(*) from lecture_sources").fetchone()[0], 38)
-                self.assertEqual(db.execute("select count(*) from lecture_issues").fetchone()[0], 71)
+                self.assertEqual(db.execute("select count(*) from lecture_issues").fetchone()[0], 80)
                 self.assertEqual(db.execute("select count(*) from lecture_variants").fetchone()[0], 8)
                 n = db.execute("select count(*) from lecture_cases where batch='lecture25'").fetchone()[0]
                 self.assertEqual(n, 133)
-                self.assertEqual(db.execute("select count(*) from lecture_bank_matches").fetchone()[0], 80)
-                self.assertEqual(db.execute("select count(*) from lecture_trusted_cases").fetchone()[0], 133)
-                self.assertEqual(db.execute("select count(*) from lecture_external_source_evidence").fetchone()[0], 12)
-                self.assertEqual(db.execute("select count(*) from lecture_related_bank_origins").fetchone()[0], 9)
+                self.assertEqual(db.execute("select count(*) from lecture_bank_matches").fetchone()[0], 85)
+                self.assertEqual(db.execute("select count(*) from lecture_trusted_cases").fetchone()[0], 149)
+                self.assertEqual(db.execute("select count(*) from lecture_external_source_evidence").fetchone()[0], 23)
+                self.assertEqual(db.execute("select count(*) from lecture_related_bank_origins").fetchone()[0], 17)
+                self.assertEqual(db.execute("select count(*) from lecture_corroborating_bank_records").fetchone()[0], 13)
             finally:
                 db.close()
 
     def test_v26_identity_and_links(self):
         r = lecture.load_identity()
         self.assertEqual(len(r["memberships"]), 340)
-        self.assertEqual(len(r["bank_matches"]), 80)
-        self.assertEqual(len(r["canonical_problems"]), 327)
+        self.assertEqual(len(r["bank_matches"]), 85)
+        self.assertEqual(len(r["canonical_problems"]), 325)
         self.assertEqual(lecture.get_case("lingyu-ineq.096")["case"]["resolved_primary"]["id"], "ineq.v18.usamo2009p4")
         self.assertEqual(lecture.get_case("algebra100.038")["case"]["resolved_primary"]["id"], "lecture24.algebra100.038")
         self.assertEqual(lecture.get_case("yipai-algebra.087")["case"]["resolved_primary"]["id"], "lecture24.polynomial.051")
@@ -131,8 +132,20 @@ class LectureImportTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             lecture.get_case("lecture24.inequality_training.147")
         self.assertEqual(lecture.lookup_identity("加试:1305", full=True)["results"][0]["approved_primary_proofs"][0]["variant"], "bank_statement_corrected")
-        self.assertEqual(len(lecture.provenance()["external_source_evidence"]), 12)
-        self.assertEqual(len(lecture.provenance()["related_bank_origins"]), 9)
+        self.assertEqual(len(lecture.provenance()["external_source_evidence"]), 23)
+        self.assertEqual(len(lecture.provenance()["related_bank_origins"]), 17)
+
+    def test_v210_sources_and_reuse(self):
+        r = lecture.lookup_identity("加试:886", full=True)["results"][0]
+        self.assertEqual(len(r["memberships"]), 2)
+        self.assertEqual(len(r["approved_primary_proofs"]), 1)
+        self.assertEqual(lecture.get_case("lecture24.complex61_80.064")["case"]["resolved_primary"]["id"], "lecture24.polynomial.054")
+        self.assertEqual(lecture.lookup_identity("IMO Shortlist 2014 A4")["total"], 1)
+        self.assertEqual(lecture.lookup_identity("aops:20260823205341758374_3077")["total"], 1)
+        self.assertEqual(len(lecture.provenance()["corroborating_bank_records"]), 13)
+        with self.assertRaises(ValueError):
+            lecture.get_case("lecture24.algebra100.075")
+        self.assertEqual(lecture.lookup_identity("lecture24.functional.031", full=True)["results"][0]["approved_primary_proofs"][0]["variant"], "as_stated")
 
     def test_cli_smoke(self):
         for args, check in ((["lecture", "stats"], lambda d: d["totals"]["cases"] == 342),

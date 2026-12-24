@@ -1,5 +1,5 @@
 {
-  "schema": "olympiad-kb/lecture-identity@2.9",
+  "schema": "olympiad-kb/lecture-identity@2.10",
   "scope": "both lecture batches; compared to local raw banks; unmatched identities provisional",
   "memberships": [
     {
@@ -1817,7 +1817,7 @@
     },
     {
       "occurrence_id": "lecture24.complex61_80.064",
-      "canonical_id": "lecture24.complex61_80.064",
+      "canonical_id": "shuzhimi:加试:174",
       "collection": "第61–80题讲义",
       "number": 64,
       "batch": "lecture24",
@@ -1861,7 +1861,7 @@
     },
     {
       "occurrence_id": "lecture24.complex61_80.068",
-      "canonical_id": "lecture24.complex61_80.068",
+      "canonical_id": "shuzhimi:加试:908",
       "collection": "第61–80题讲义",
       "number": 68,
       "batch": "lecture24",
@@ -1916,7 +1916,7 @@
     },
     {
       "occurrence_id": "lecture24.complex61_80.073",
-      "canonical_id": "lecture24.complex61_80.073",
+      "canonical_id": "ineq.v16.ctst2014p17",
       "collection": "第61–80题讲义",
       "number": 73,
       "batch": "lecture24",
@@ -1927,7 +1927,7 @@
     },
     {
       "occurrence_id": "lecture24.complex61_80.074",
-      "canonical_id": "lecture24.complex61_80.074",
+      "canonical_id": "aops:20260823205341743125_1291",
       "collection": "第61–80题讲义",
       "number": 74,
       "batch": "lecture24",
@@ -2574,7 +2574,7 @@
     },
     {
       "occurrence_id": "basic-ineq.188",
-      "canonical_id": "basic-ineq.188",
+      "canonical_id": "aops:20260823205341835384_10324",
       "collection": "不等式基础真题训练",
       "number": 188,
       "batch": "lecture25",
@@ -4383,6 +4383,66 @@
       "comparison": "官方2010 A5右端为 x^3 f(xy)，与讲义所列校勘后的原题一致；上传 x² 版本不是同题面，证明须区分。",
       "match_scope": "corrected_version",
       "candidate_similarity": null
+    },
+    {
+      "occurrence_id": "lecture24.complex61_80.064",
+      "canonical_id": "shuzhimi:加试:174",
+      "bank": "shuzhimi",
+      "source_id": "加试:174",
+      "source": "西部2015第7题",
+      "question_sha256": "12b04b3057cdd3bd8b91bbb6b2aaa3eccb1d7291d8fdc2a0e6e7ae21ddf6412c",
+      "statement_snapshot": "设 $a \\in (0,1)$，$f(z) = z^2 - z + a$，$z \\in \\mathbb{C}$。求证：对任意满足 $|z| \\ge 1$ 的复数 $z$，存在满足 $|z_0| = 1$ 的复数 $z_0$，使得 $|f(z_0)| \\le |f(z)|$。",
+      "comparison": "逐项核对条件与结论；原库题面匹配，非官方扫描件核验",
+      "match_scope": "same_statement",
+      "candidate_similarity": null
+    },
+    {
+      "occurrence_id": "lecture24.complex61_80.074",
+      "canonical_id": "aops:20260823205341743125_1291",
+      "bank": "shuzhimi",
+      "source_id": "加试:886",
+      "source": "CMO2010第3题",
+      "question_sha256": "5b31de00f3e3090f70f8f8d8aeedf357a8ea338497469035de38e6e1dccdb2f9",
+      "statement_snapshot": "设复数 $a,b,c$ 满足，对任意模不超过 $1$ 的复数 $z$，都有 $|az^2 + bz + c| \\le 1$. 求 $|bc|$ 的最大值.",
+      "comparison": "与L6 P12及原题库AoPS记录完整条件、目标一致；保留已有主档ID，追加数之谜来源CMO2010 P3。",
+      "match_scope": "same_statement",
+      "candidate_similarity": null
+    },
+    {
+      "occurrence_id": "lecture24.complex61_80.068",
+      "canonical_id": "shuzhimi:加试:908",
+      "bank": "shuzhimi",
+      "source_id": "加试:908",
+      "source": "CMO2014第1题",
+      "question_sha256": "1250b1fdca0cce66905d06f791572d993cfea9d134a592c000aa63c218188b0a",
+      "statement_snapshot": "设实数 $r \\in (0,1)$，复数 $z_1, z_2, \\cdots, z_n$ 满足 $|z_k - 1| \\le r$，$1 \\le k \\le n$。求证：\n\\[\n|z_1 + z_2 + \\cdots + z_n| \\cdot \\left| \\frac{1}{z_1} + \\frac{1}{z_2} + \\cdots + \\frac{1}{z_n} \\right| \\ge n^2(1 - r^2).\n\\]",
+      "comparison": "逐项核对条件与结论；原库题面匹配，非官方扫描件核验",
+      "match_scope": "same_statement",
+      "candidate_similarity": null
+    },
+    {
+      "occurrence_id": "lecture24.complex61_80.073",
+      "canonical_id": "ineq.v16.ctst2014p17",
+      "bank": "shuzhimi",
+      "source_id": "加试:3181",
+      "source": "中国TST2014第17题",
+      "question_sha256": "16c3291ef702ad0c57de888b9549f395b099b0cbc3faf3c0d1fba874ad3b7f31",
+      "statement_snapshot": "给定整数 $n \\ge 2$. 求最大的实数 $\\lambda$, 使得对任意 $n$ 个非零复数 $z_1, z_2, \\cdots, z_n$, 都有\n$$ \\sum_{k=1}^n |z_k|^2 \\ge \\lambda \\min_{1 \\le k \\le n} |z_{k+1} - z_k|^2, $$\n其中 $z_{n+1} = z_1$.",
+      "comparison": "逐项核对条件与结论；原库题面匹配，非官方扫描件核验",
+      "match_scope": "same_statement",
+      "candidate_similarity": null
+    },
+    {
+      "occurrence_id": "basic-ineq.188",
+      "canonical_id": "aops:20260823205341835384_10324",
+      "bank": "aops",
+      "source_id": "aops:20260823205341835384_10324",
+      "source": "Silk Road | 2009 Silk Road | International Contests",
+      "question_sha256": "52c7b5281ce18bf2fd530ae5aadfa2132b07bc185f2312fa80c603284d10a883",
+      "statement_snapshot": "证明：已知 abc≤1 且 a,b,c>0 \\[\\frac{1}{a}+\\frac{1}{b}+\\frac{1}{c}\\geq 1+ \\frac{6}{a+b+c} \\]",
+      "comparison": "逐项核对条件与结论；原库题面匹配，非官方扫描件核验",
+      "match_scope": "same_statement",
+      "candidate_similarity": null
     }
   ],
   "relations": [
@@ -4505,6 +4565,18 @@
       "to_id": "ineq.v12.vietnam2008",
       "relation": "same_problem",
       "note": "题设、差分目标及黄金比例等号条件一致；复用既有主解。"
+    },
+    {
+      "from_id": "lecture24.complex61_80.064",
+      "to_id": "lecture24.polynomial.054",
+      "relation": "same_problem",
+      "note": "完整题面核对一致，复用已经审核的主解。"
+    },
+    {
+      "from_id": "lecture24.complex61_80.074",
+      "to_id": "complex-poly-l6.012",
+      "relation": "same_problem",
+      "note": "完整题面核对一致，复用已经审核的主解。"
     }
   ],
   "conflicts": [
@@ -4679,9 +4751,11 @@
     {
       "id": "aops:20260823205341743125_1291",
       "collection_tags": [
-        "复数与多项式2025版·第六讲"
+        "复数与多项式2025版·第六讲",
+        "第61–80题讲义"
       ],
       "occurrence_ids": [
+        "lecture24.complex61_80.074",
         "complex-poly-l6.012"
       ]
     },
@@ -4791,6 +4865,15 @@
       ],
       "occurrence_ids": [
         "lecture24.functional.015"
+      ]
+    },
+    {
+      "id": "aops:20260823205341835384_10324",
+      "collection_tags": [
+        "不等式基础真题训练"
+      ],
+      "occurrence_ids": [
+        "basic-ineq.188"
       ]
     },
     {
@@ -5127,15 +5210,6 @@
       ]
     },
     {
-      "id": "basic-ineq.188",
-      "collection_tags": [
-        "不等式基础真题训练"
-      ],
-      "occurrence_ids": [
-        "basic-ineq.188"
-      ]
-    },
-    {
       "id": "basic-ineq.189",
       "collection_tags": [
         "不等式基础真题训练"
@@ -5405,6 +5479,15 @@
       ],
       "occurrence_ids": [
         "lecture24.inequality_training.195"
+      ]
+    },
+    {
+      "id": "ineq.v16.ctst2014p17",
+      "collection_tags": [
+        "第61–80题讲义"
+      ],
+      "occurrence_ids": [
+        "lecture24.complex61_80.073"
       ]
     },
     {
@@ -6275,15 +6358,6 @@
       ]
     },
     {
-      "id": "lecture24.complex61_80.064",
-      "collection_tags": [
-        "第61–80题讲义"
-      ],
-      "occurrence_ids": [
-        "lecture24.complex61_80.064"
-      ]
-    },
-    {
       "id": "lecture24.complex61_80.065",
       "collection_tags": [
         "第61–80题讲义"
@@ -6308,15 +6382,6 @@
       ],
       "occurrence_ids": [
         "lecture24.complex61_80.067"
-      ]
-    },
-    {
-      "id": "lecture24.complex61_80.068",
-      "collection_tags": [
-        "第61–80题讲义"
-      ],
-      "occurrence_ids": [
-        "lecture24.complex61_80.068"
       ]
     },
     {
@@ -6353,24 +6418,6 @@
       ],
       "occurrence_ids": [
         "lecture24.complex61_80.072"
-      ]
-    },
-    {
-      "id": "lecture24.complex61_80.073",
-      "collection_tags": [
-        "第61–80题讲义"
-      ],
-      "occurrence_ids": [
-        "lecture24.complex61_80.073"
-      ]
-    },
-    {
-      "id": "lecture24.complex61_80.074",
-      "collection_tags": [
-        "第61–80题讲义"
-      ],
-      "occurrence_ids": [
-        "lecture24.complex61_80.074"
       ]
     },
     {
@@ -7177,10 +7224,12 @@
     {
       "id": "shuzhimi:加试:174",
       "collection_tags": [
-        "多项式专题讲义"
+        "多项式专题讲义",
+        "第61–80题讲义"
       ],
       "occurrence_ids": [
-        "lecture24.polynomial.054"
+        "lecture24.polynomial.054",
+        "lecture24.complex61_80.064"
       ]
     },
     {
@@ -7384,6 +7433,15 @@
       ]
     },
     {
+      "id": "shuzhimi:加试:908",
+      "collection_tags": [
+        "第61–80题讲义"
+      ],
+      "occurrence_ids": [
+        "lecture24.complex61_80.068"
+      ]
+    },
+    {
       "id": "yipai-algebra.081",
       "collection_tags": [
         "易湃代数一百题"
@@ -7524,7 +7582,9 @@
       "source_aliases": [
         "IMO Shortlist 2015 A4"
       ],
-      "additional_url": "https://www.imo-official.org/assets/documents/problems/2015/IMO2015SL.pdf#page=4"
+      "additional_url": "https://www.imo-official.org/assets/documents/problems/2015/IMO2015SL.pdf#page=4",
+      "reverified_v210": true,
+      "reverified_on": "2026-12-24"
     },
     {
       "occurrence_id": "lecture24.functional.031",
@@ -7535,7 +7595,9 @@
       "locator": "A5",
       "comparison": "非负整数域及三次迭代方程一致",
       "bank_id": null,
-      "checked_on": "2026-12-24"
+      "checked_on": "2026-12-24",
+      "reverified_v210": true,
+      "reverified_on": "2026-12-24"
     },
     {
       "occurrence_id": "lecture24.functional.016",
@@ -7546,7 +7608,9 @@
       "locator": "2018-04-18 P3",
       "comparison": "实函数存在性及参数 c 的方程一致",
       "bank_id": null,
-      "checked_on": "2026-12-24"
+      "checked_on": "2026-12-24",
+      "reverified_v210": true,
+      "reverified_on": "2026-12-24"
     },
     {
       "occurrence_id": "lecture24.functional.041",
@@ -7557,7 +7621,9 @@
       "locator": "PDF第1–2页 P2",
       "comparison": "凸性、次可加性和两问全部一致",
       "bank_id": null,
-      "checked_on": "2026-12-24"
+      "checked_on": "2026-12-24",
+      "reverified_v210": true,
+      "reverified_on": "2026-12-24"
     },
     {
       "occurrence_id": "complex-poly-l6.013",
@@ -7572,7 +7638,9 @@
       "source_aliases": [
         "IMO Shortlist 2016 A6"
       ],
-      "additional_url": "https://www.imo-official.org/assets/documents/problems/2016/IMO2016SL.pdf#page=7"
+      "additional_url": "https://www.imo-official.org/assets/documents/problems/2016/IMO2016SL.pdf#page=7",
+      "reverified_v210": true,
+      "reverified_on": "2026-12-24"
     },
     {
       "occurrence_id": "lecture24.functional.025",
@@ -7583,19 +7651,24 @@
       "locator": "00.5.11.1",
       "comparison": "赛事数据库给出作者、年级和编号；三元函数不等式一致",
       "bank_id": null,
-      "checked_on": "2026-12-24"
+      "checked_on": "2026-12-24",
+      "reverified_v210": true,
+      "reverified_on": "2026-12-24"
     },
     {
       "occurrence_id": "lecture24.functional.032",
       "source_label": "Zhautykov Olympiad 2011 P2",
       "evidence_kind": "contest_archive",
       "match_scope": "same_statement",
-      "url": "https://www.matol.kz/olympiads/256",
-      "locator": "P2",
+      "url": "https://matematickitalent.mk/uploads/books/STdWcQiKZUSB-sK3dLrv2A.pdf#page=1",
+      "locator": "双语赛事试卷，第1页，Day 1 P2",
       "comparison": "赛事题目档案，完整等式一致",
       "bank_id": null,
       "checked_on": "2026-12-24",
-      "additional_url": "https://matematickitalent.mk/uploads/books/STdWcQiKZUSB-sK3dLrv2A.pdf#page=1"
+      "additional_url": "https://matematickitalent.mk/uploads/books/STdWcQiKZUSB-sK3dLrv2A.pdf#page=1",
+      "reverified_v210": true,
+      "reverified_on": "2026-12-24",
+      "previous_url": "https://www.matol.kz/olympiads/256"
     },
     {
       "occurrence_id": "lecture24.functional.002",
@@ -7606,7 +7679,9 @@
       "locator": "P4",
       "comparison": "AoPS赛事转录，立方和与函数乘积一致",
       "bank_id": null,
-      "checked_on": "2026-12-24"
+      "checked_on": "2026-12-24",
+      "reverified_v210": true,
+      "reverified_on": "2026-12-24"
     },
     {
       "occurrence_id": "lecture24.functional.010",
@@ -7617,7 +7692,9 @@
       "locator": "P3",
       "comparison": "AoPS赛事转录，正有理数三元约束和函数和一致",
       "bank_id": null,
-      "checked_on": "2026-12-24"
+      "checked_on": "2026-12-24",
+      "reverified_v210": true,
+      "reverified_on": "2026-12-24"
     },
     {
       "occurrence_id": "lecture24.functional.006",
@@ -7628,7 +7705,9 @@
       "locator": "A5",
       "comparison": "官方值域 R，讲义值域 R>0，属受限版本",
       "bank_id": "加试:1359",
-      "checked_on": "2026-12-24"
+      "checked_on": "2026-12-24",
+      "reverified_v210": true,
+      "reverified_on": "2026-12-24"
     },
     {
       "occurrence_id": "lecture24.functional.026",
@@ -7639,7 +7718,9 @@
       "locator": "A5",
       "comparison": "官方指数为3；讲义明确列出校勘原题，上传指数2不能合并",
       "bank_id": "加试:1305",
-      "checked_on": "2026-12-24"
+      "checked_on": "2026-12-24",
+      "reverified_v210": true,
+      "reverified_on": "2026-12-24"
     },
     {
       "occurrence_id": "lecture24.functional.027",
@@ -7650,7 +7731,156 @@
       "locator": "A1",
       "comparison": "原有加试:1355匹配，新增官方题面证据",
       "bank_id": "加试:1355",
-      "checked_on": "2026-12-24"
+      "checked_on": "2026-12-24",
+      "reverified_v210": true,
+      "reverified_on": "2026-12-24"
+    },
+    {
+      "occurrence_id": "lecture24.functional.001",
+      "source_label": "IMO Shortlist 2019 A1",
+      "evidence_kind": "official_document",
+      "match_scope": "same_statement",
+      "url": "https://www.imo-official.org/assets/documents/problems/2019/IMO2019SL.pdf#page=6",
+      "locator": "PDF第6页，A1",
+      "comparison": "已目视核对官方题页的完整条件与目标，与原题库一致。",
+      "bank_id": "加试:1059",
+      "checked_on": "2026-12-24",
+      "source_aliases": [
+        "IMO 2019 P1"
+      ],
+      "reverified_v210": true
+    },
+    {
+      "occurrence_id": "lecture24.functional.029",
+      "source_label": "IMO Shortlist 2019 A7",
+      "evidence_kind": "official_document",
+      "match_scope": "same_statement",
+      "url": "https://www.imo-official.org/assets/documents/problems/2019/IMO2019SL.pdf#page=7",
+      "locator": "PDF第7页，A7",
+      "comparison": "已目视核对官方题页的完整条件与目标，与原题库一致。",
+      "bank_id": "加试:1367",
+      "checked_on": "2026-12-24",
+      "source_aliases": [],
+      "reverified_v210": true
+    },
+    {
+      "occurrence_id": "lecture24.functional.036",
+      "source_label": "IMO Shortlist 2014 A4",
+      "evidence_kind": "official_document",
+      "match_scope": "same_statement",
+      "url": "https://www.imo-official.org/assets/documents/problems/2014/IMO2014SL.pdf#page=5",
+      "locator": "PDF第5页，A4",
+      "comparison": "已目视核对官方题页的完整条件与目标，与原题库一致。",
+      "bank_id": "加试:1332",
+      "checked_on": "2026-12-24",
+      "source_aliases": [],
+      "reverified_v210": true
+    },
+    {
+      "occurrence_id": "lecture24.polynomial.046",
+      "source_label": "IMO Shortlist 2014 A5",
+      "evidence_kind": "official_document",
+      "match_scope": "same_statement",
+      "url": "https://www.imo-official.org/assets/documents/problems/2014/IMO2014SL.pdf#page=6",
+      "locator": "PDF第6页，A5",
+      "comparison": "已目视核对官方题页的完整条件与目标，与原题库一致。",
+      "bank_id": "加试:1333",
+      "checked_on": "2026-12-24",
+      "source_aliases": [],
+      "reverified_v210": true
+    },
+    {
+      "occurrence_id": "lecture24.functional.030",
+      "source_label": "IMO Shortlist 2012 A6",
+      "evidence_kind": "official_document",
+      "match_scope": "same_statement",
+      "url": "https://www.imo-official.org/assets/documents/problems/2012/IMO2012SL.pdf#page=4",
+      "locator": "PDF第4页，A6",
+      "comparison": "已目视核对官方题页的完整条件与目标，与原题库一致。",
+      "bank_id": "加试:1321",
+      "checked_on": "2026-12-24",
+      "source_aliases": [],
+      "reverified_v210": true
+    },
+    {
+      "occurrence_id": "lecture24.inequality_training.136",
+      "source_label": "IMO Shortlist 2008 A2",
+      "evidence_kind": "official_document",
+      "match_scope": "same_statement",
+      "url": "https://www.imo-official.org/assets/documents/problems/2008/IMO2008SL.pdf#page=10",
+      "locator": "PDF第10页，A2",
+      "comparison": "已目视核对官方题页的完整条件与目标，与原题库一致。",
+      "bank_id": "加试:1001",
+      "checked_on": "2026-12-24",
+      "source_aliases": [
+        "IMO 2008 P2"
+      ],
+      "reverified_v210": true
+    },
+    {
+      "occurrence_id": "lecture24.inequality_training.138",
+      "source_label": "IMO Shortlist 2008 A7",
+      "evidence_kind": "official_document",
+      "match_scope": "same_statement",
+      "url": "https://www.imo-official.org/assets/documents/problems/2008/IMO2008SL.pdf#page=18",
+      "locator": "PDF第18页，A7",
+      "comparison": "已目视核对官方题页的完整条件与目标，与原题库一致。",
+      "bank_id": "加试:1293",
+      "checked_on": "2026-12-24",
+      "source_aliases": [],
+      "reverified_v210": true
+    },
+    {
+      "occurrence_id": "basic-ineq.161",
+      "source_label": "IMO Shortlist 2009 A4",
+      "evidence_kind": "official_document",
+      "match_scope": "same_statement",
+      "url": "https://www.imo-official.org/assets/documents/problems/2009/IMO2009SL.pdf#page=6",
+      "locator": "PDF第6页，A4",
+      "comparison": "已目视核对官方题页的完整条件与目标，与原题库一致。",
+      "bank_id": "加试:1297",
+      "checked_on": "2026-12-24",
+      "source_aliases": [],
+      "reverified_v210": true
+    },
+    {
+      "occurrence_id": "lecture24.inequality_training.193",
+      "source_label": "IMO Shortlist 2010 A2",
+      "evidence_kind": "official_document",
+      "match_scope": "same_statement",
+      "url": "https://www.imo-official.org/assets/documents/problems/2010/IMO2010SL.pdf#page=9",
+      "locator": "PDF第9页，A2",
+      "comparison": "已目视核对官方题页的完整条件与目标，与原题库一致。",
+      "bank_id": "加试:1302",
+      "checked_on": "2026-12-24",
+      "source_aliases": [],
+      "reverified_v210": true
+    },
+    {
+      "occurrence_id": "lecture24.inequality_training.194",
+      "source_label": "IMO Shortlist 2010 A3",
+      "evidence_kind": "official_document",
+      "match_scope": "same_statement",
+      "url": "https://www.imo-official.org/assets/documents/problems/2010/IMO2010SL.pdf#page=11",
+      "locator": "PDF第11页，A3",
+      "comparison": "已目视核对官方题页的完整条件与目标，与原题库一致。",
+      "bank_id": "加试:1303",
+      "checked_on": "2026-12-24",
+      "source_aliases": [],
+      "reverified_v210": true
+    },
+    {
+      "occurrence_id": "lecture24.inequality_training.195",
+      "source_label": "IMO Shortlist 2010 A8",
+      "evidence_kind": "official_document",
+      "match_scope": "same_statement",
+      "url": "https://www.imo-official.org/assets/documents/problems/2010/IMO2010SL.pdf#page=20",
+      "locator": "PDF第20页，A8",
+      "comparison": "已目视核对官方题页的完整条件与目标，与原题库一致。",
+      "bank_id": "加试:1308",
+      "checked_on": "2026-12-24",
+      "source_aliases": [],
+      "reverified_v210": true
     }
   ],
   "related_bank_origins": [
@@ -7743,6 +7973,218 @@
       "comparison": "原库正实数且参数固定为1；讲义非负实数及0≤λ≤n。需核对推广，不强行合并。",
       "question_sha256": "9cb705a6968e1f5b3369290e95c285a5f74d3e99df28395cc487a8e308efb4ac",
       "statement_snapshot": "$x_{1}, x_{2}, \\cdots, x_{n}$ 是正数，且满足 $\\sum_{i=1}^{n}x_{i}= 1$。证明 \\[\\left( \\sum_{i=1}^{n}\\sqrt{x_{i}}\\right) \\left( \\sum_{i=1}^{n}\\frac{1}{\\sqrt{1+x_{i}}}\\right) \\leq \\frac{n^{2}}{\\sqrt{n+1}}\\]"
+    },
+    {
+      "occurrence_id": "basic-ineq.162",
+      "bank": "aops",
+      "source_id": "aops:20260823205341746078_1652",
+      "source": "2011 China National Olympiad | 2011 Contests | AoPS Yearly Contest Collections",
+      "relation": "restricted_variant",
+      "comparison": "原库2011 CMO题面没有 n≥3 的限制；讲义限定 n≥3。n=1,2可独立验证，但不擅自更改原讲义。",
+      "question_sha256": "f65152a4fbbe417428d36a0ebef9a6e55fee2766ed287fcd57c543f06e826143",
+      "statement_snapshot": "设 $a_1,a_2,\\ldots,a_n$ 为实数，证明：\n\\[\\sum_{i=1}^na_i^2-\\sum_{i=1}^n a_i a_{i+1} \\le \\left\\lfloor \\frac{n}{2}\\right\\rfloor(M-m)^2.\\]\n其中 $a_{n+1}=a_1,M=\\max_{1\\le i\\le n} a_i,m=\\min_{1\\le i\\le n} a_i$。"
+    },
+    {
+      "occurrence_id": "basic-ineq.167",
+      "bank": "aops",
+      "source_id": "aops:20260823205341856090_12731",
+      "source": "1999 Canada National Olympiad | Canada National Olympiad | National and Regional Contests",
+      "relation": "restricted_homogeneous_variant",
+      "comparison": "1999 Canada National Olympiad原题为非负实数和为1及非严格上界、求等号；讲义为正实数齐次严格版。",
+      "question_sha256": "dbcf73759b74e582fd2484aca561ee1ebc6dead61a7fad2eca839ff91b8d66dc",
+      "statement_snapshot": "设 $ x$、$ y$ 和 $ z$ 为非负实数，且满足 $ x \\plus{} y \\plus{} z \\equal{} 1$。证明\n\\[ x^2 y \\plus{} y^2 z \\plus{} z^2 x \\leq \\frac {4}{27}\r\n\\]\n并求出等号成立的条件。"
+    },
+    {
+      "occurrence_id": "basic-ineq.219",
+      "bank": "aops",
+      "source_id": "aops:20260823205341758189_3056",
+      "source": "2015 Contests | AoPS Yearly Contest Collections | 2015 Romania National Olympiad",
+      "relation": "equivalent_transform",
+      "comparison": "原库2015 Romania TST为实数集合和集、差集；指数映射把加减变成乘除，有限集基数不变。仅登记数学等价变换，不认定历史来源。",
+      "question_sha256": "8289c4bd481cfd0788bf12ac1d369f2224514e6b6bd97d75ea73e3b95998e421",
+      "statement_snapshot": "设 $ A $ 是一个有限实数集合，并定义集合 $ S_{\\pm }=\\{ x\\pm y| x,y\\in A \\} . $。证明 $ \\left| A \\right|\\cdot\\left| S_{-} \\right| \\le \\left| S_{+} \\right|^2 . $。"
+    },
+    {
+      "occurrence_id": "lingyu-ineq.092",
+      "bank": "shuzhimi",
+      "source_id": "加试:108",
+      "source": "西部2007第4题",
+      "relation": "parameter_variant",
+      "comparison": "原库西部2007 P4误差阈值1/2007；讲义1/2019。可统一推广到任意正误差。",
+      "question_sha256": "d516b272fa0a52b82d7856bf5d4be61ebf7ef65a5d73c3a747ec27c904e3b19b",
+      "statement_snapshot": "设 $O$ 是 $\\triangle ABC$ 内部一点. 求证：存在正整数 $p,q,r$，使得\n$$\n\\left|p\\overrightarrow{OA} + q\\overrightarrow{OB} + r\\overrightarrow{OC}\\right| < \\frac{1}{2007}.\n$$"
+    },
+    {
+      "occurrence_id": "lecture24.polynomial.049",
+      "bank": "aops",
+      "source_id": "aops:20260823205341901784_17936",
+      "source": "2014 Taiwan TST Round 1 | TST Round 1 | National and Regional Contests",
+      "relation": "related_divisibility_variant",
+      "comparison": "2014 Taiwan TST Round1原题对每个正整数n要求 f(n)|(n!)^k，固定k；讲义仅要求充分大n且k=1，量词不同。",
+      "question_sha256": "dde99588c56b6a67e82bffeda504cfc0ab00fba2e5382f5d2c7373235675067b",
+      "statement_snapshot": "对于固定的整数 $k$，确定所有具有整数系数的多项式 $f(x)$，使得对于每个正整数 $n$，$f(n)$ 整除 $(n!)^k$。"
+    },
+    {
+      "occurrence_id": "lecture24.algebra100.056",
+      "bank": "aops",
+      "source_id": "aops:20260823205341901338_17885",
+      "source": "2002 Taiwan National Olympiad | Taiwan National Olympiad | National and Regional Contests",
+      "relation": "restricted_equivalence",
+      "comparison": "2002 Taiwan National Olympiad为四个正变量且≤1/2；讲义n≥4并允许0导致分母可能为0。正数n=4时交叉相乘等价。",
+      "question_sha256": "2cb0c9f3532f06624e5a2d982c058b3afff6520df1ce7360131cf1dfe3284033",
+      "statement_snapshot": "设 $0<x_{1},x_{2},x_{3},x_{4}\\leq\\frac{1}{2}$ 为实数。证明 $\\frac{x_{1}x_{2}x_{3}x_{4}}{(1-x_{1})(1-x_{2})(1-x_{3})(1-x_{4})}\\leq\\frac{x_{1}^{4}+x_{2}^{4}+x_{3}^{4}+x_{4}^{4}}{(1-x_{1})^{4}+(1-x_{2})^{4}+(1-x_{3})^{4}+(1-x_{4})^{4}}$。"
+    },
+    {
+      "occurrence_id": "lecture24.complex61_80.066",
+      "bank": "shuzhimi",
+      "source_id": "加试:3214",
+      "source": "中国TST2016第2题",
+      "relation": "coefficient_variant",
+      "comparison": "原库中国TST2016 P2第一项为两两乘积和的模平方；讲义第一项为平方和的模平方，零和条件下相差因子4。",
+      "question_sha256": "ca4ae0caa8bb346ae5da967b281bce40d0f575db26cf5c58dde59e5b872e48b7",
+      "statement_snapshot": "求最小的实数 $\\lambda$，使得对任意模小于 1 的复数 $z_1, z_2, z_3$，若 $z_1 + z_2 + z_3 = 0$，则\n$|z_1 z_2 + z_2 z_3 + z_3 z_1|^2 + |z_1 z_2 z_3|^2 < \\lambda$."
+    },
+    {
+      "occurrence_id": "basic-ineq.174",
+      "bank": "aops",
+      "source_id": "aops:20260823205341897188_17412",
+      "source": "2010 Saudi Arabia Pre-TST | Saudi Arabia Pre-TST + Training Tests | National and Regional Contests",
+      "relation": "sign_variant",
+      "comparison": "原库倒数和中为1/a−1/b+1/c，讲义为1/a+1/b+1/c；不认定同一题面。",
+      "question_sha256": "c287dbfee8bb03d0e7308ee4c6511c004037b8974445bd18de86f24980b9dbf9",
+      "statement_snapshot": "设 $a \\ge b \\ge c > 0$ 。证明 $$ (a-b+c)\\left(\\frac{1}{a}-\\frac{1}{b}+\\frac{1}{c}\\right) \\ge 1 $$"
+    }
+  ],
+  "corroborating_bank_records": [
+    {
+      "occurrence_id": "lecture24.polynomial.052",
+      "canonical_id": "shuzhimi:加试:2110",
+      "bank": "aops",
+      "source_id": "aops:20260823205341834562_10229",
+      "source": "Romanian Masters of Mathematics Collection | International Contests | 2018 Romanian Master of Mathematics Shortlist",
+      "question_sha256": "5c8a4885c212e6d16660690ade5a56058da0f05a50bfbb2c7950d9ad562b2c57",
+      "statement_snapshot": "确定所有整数系数多项式 $f$，使得对于每个奇素数 $p$，$f(p)$ 都是 $2^p-2$ 的因子。\n\n由意大利提出",
+      "comparison": "两库完整题设与目标一致；仅作复收录证据，非最早赛事归属证明"
+    },
+    {
+      "occurrence_id": "complex-poly-l6.012",
+      "canonical_id": "aops:20260823205341743125_1291",
+      "bank": "shuzhimi",
+      "source_id": "加试:886",
+      "source": "CMO2010第3题",
+      "question_sha256": "5b31de00f3e3090f70f8f8d8aeedf357a8ea338497469035de38e6e1dccdb2f9",
+      "statement_snapshot": "设复数 $a,b,c$ 满足，对任意模不超过 $1$ 的复数 $z$，都有 $|az^2 + bz + c| \\le 1$. 求 $|bc|$ 的最大值.",
+      "comparison": "两库完整题设与目标一致；仅作复收录证据，非最早赛事归属证明"
+    },
+    {
+      "occurrence_id": "lecture24.functional.014",
+      "canonical_id": "shuzhimi:加试:3135",
+      "bank": "aops",
+      "source_id": "aops:20260823205341746179_1664",
+      "source": "2011 Contests | 2011 China Team Selection Test | AoPS Yearly Contest Collections",
+      "question_sha256": "3168a40608a40262886095aeb266b4d86436cace5de0d545005d407aa4cca2e7",
+      "statement_snapshot": "设 $n\\geq 2$ 为给定的整数。求所有满足以下条件的函数 $f:\\mathbb{R}\\rightarrow \\mathbb{R}$：\n\\[f(x-f(y))=f(x+y^n)+f(f(y)+y^n), \\qquad \\forall x,y \\in \\mathbb R.\\]",
+      "comparison": "两库完整题设与目标一致；仅作复收录证据，非最早赛事归属证明"
+    },
+    {
+      "occurrence_id": "lecture24.functional.007",
+      "canonical_id": "shuzhimi:加试:3152",
+      "bank": "aops",
+      "source_id": "aops:20260823205341748625_1969",
+      "source": "2012 Contests | AoPS Yearly Contest Collections | 2012 China Team Selection Test",
+      "question_sha256": "532408af4f1665bb93d3a027a04adcd2c6140de53b99eeb70d961176e4008bfe",
+      "statement_snapshot": "$n$ 为给定整数，求所有函数 $f\\colon \\mathbb{Z} \\to \\mathbb{Z}$ ，使得对所有整数 $x,y$ 都有 $f\\left( {x + y + f(y)} \\right) = f(x) + ny$ 。",
+      "comparison": "两库完整题设与目标一致；仅作复收录证据，非最早赛事归属证明"
+    },
+    {
+      "occurrence_id": "lecture24.polynomial.056",
+      "canonical_id": "shuzhimi:加试:1085",
+      "bank": "aops",
+      "source_id": "aops:20260823205341794811_7217",
+      "source": "IMO | International Contests | 2023 IMO",
+      "question_sha256": "fbc01e98a205747446e479cee0ec684558288f4c65257e3a981196eee4c2dff7",
+      "statement_snapshot": "对于每个整数 $k\\geq 2$，确定所有正整数无穷序列 $a_1$，$a_2$，$\\ldots$，使得存在一个形如 \\[ P(x)=x^k+c_{k-1}x^{k-1}+\\dots + c_1 x+c_0, \\] 的多项式 $P$，其中 $c_0$，$c_1$，\\dots，$c_{k-1}$ 是非负整数，并且对于每个整数 $n\\geq 1$，都有 \\[ P(a_n)=a_{n+1}a_{n+2}\\cdots a_{n+k} \\] 成立。",
+      "comparison": "两库完整题设与目标一致；仅作复收录证据，非最早赛事归属证明"
+    },
+    {
+      "occurrence_id": "basic-ineq.161",
+      "canonical_id": "shuzhimi:加试:1297",
+      "bank": "aops",
+      "source_id": "aops:20260823205341743557_1344",
+      "source": "2010 India IMO Training Camp | 2010 Contests | AoPS Yearly Contest Collections",
+      "question_sha256": "6caf240cfb479deeb524ecf8f273a816d0b33dcd4e89c1664b87a6f8dc5a338c",
+      "statement_snapshot": "设 $a,b,c$ 为正实数，且满足 $ab+bc+ca\\le 3abc$。证明：\n\\[\\sqrt{\\frac{a^2+b^2}{a+b}}+\\sqrt{\\frac{b^2+c^2}{b+c}}+\\sqrt{\\frac{c^2+a^2}{c+a}}+3\\le \\sqrt{2} (\\sqrt{a+b}+\\sqrt{b+c}+\\sqrt{c+a})\\]",
+      "comparison": "两库完整题设与目标一致；仅作复收录证据，非最早赛事归属证明"
+    },
+    {
+      "occurrence_id": "lecture24.functional.036",
+      "canonical_id": "shuzhimi:加试:1332",
+      "bank": "aops",
+      "source_id": "aops:20260823205341758374_3077",
+      "source": "2015 Taiwan TST Round 2 | AoPS Yearly Contest Collections | 2015 Contests",
+      "question_sha256": "23061567fae19b755f6f8dd314d0e2ef469c7dbd124ef1132824a53ffe40a692",
+      "statement_snapshot": "确定所有满足以下条件的函数 $f: \\mathbb{Z}\\to\\mathbb{Z}$：对于所有整数 $m$ 和 $n$，有 \\[f\\big(f(m)+n\\big)+f(m)=f(n)+f(3m)+2014\\]。\n\n由荷兰提出",
+      "comparison": "两库完整题设与目标一致；仅作复收录证据，非最早赛事归属证明"
+    },
+    {
+      "occurrence_id": "lecture24.inequality_training.138",
+      "canonical_id": "shuzhimi:加试:1293",
+      "bank": "aops",
+      "source_id": "aops:20260823205341740549_989",
+      "source": "2009 Germany Team Selection Test | 2009 Contests | AoPS Yearly Contest Collections",
+      "question_sha256": "64bc15e1b82b76e64efbfaaf90a2d212d45e6c990b251901fa8cf4085e8d5617",
+      "statement_snapshot": "证明：对于任意四个正实数 $ a$ 、 $ b$ 、 $ c$ 、 $ d$ ，不等式\n\\[ \\frac {(a \\minus{} b)(a \\minus{} c)}{a \\plus{} b \\plus{} c} \\plus{} \\frac {(b \\minus{} c)(b \\minus{} d)}{b \\plus{} c \\plus{} d} \\plus{} \\frac {(c \\minus{} d)(c \\minus{} a)}{c \\plus{} d \\plus{} a} \\plus{} \\frac {(d \\minus{} a)(d \\minus{} b)}{d \\plus{} a \\plus{} b}\\ge 0\\]\n成立。确定所有等号成立的情形。\n\n*作者：达里吉·格林伯格（问题提出者），克里斯蒂安·赖赫尔（解答者），德国*",
+      "comparison": "两库完整题设与目标一致；仅作复收录证据，非最早赛事归属证明"
+    },
+    {
+      "occurrence_id": "lecture24.functional.040",
+      "canonical_id": "shuzhimi:加试:2151",
+      "bank": "aops",
+      "source_id": "aops:20260823205341835016_10282",
+      "source": "Romanian Masters of Mathematics Collection | International Contests | 2023 Romanian Master of Mathematics Shortlist",
+      "question_sha256": "912285ffa41e3048b4db280ea30062a99cc6a157789d6401d631892f2f391a78",
+      "statement_snapshot": "对于每一个非负整数 $k$ ，设 $S(k)$ 表示 $k$ 的十进制各位数字之和。设 $P(x)$ 和 $Q(x)$ 是具有非负整数系数的多项式，使得对于所有非负整数 $n$ ，有 $S(P(n)) = S(Q(n))$ 成立。证明：存在一个整数 $t$ ，使得 $P(x) - 10^tQ(x)$ 是一个常数多项式。",
+      "comparison": "两库完整题设与目标一致；仅作复收录证据，非最早赛事归属证明"
+    },
+    {
+      "occurrence_id": "lecture24.functional.029",
+      "canonical_id": "shuzhimi:加试:1367",
+      "bank": "aops",
+      "source_id": "aops:20260823205341770102_4413",
+      "source": "2020 Contests | 2020 Taiwan TST Round 3 | AoPS Yearly Contest Collections",
+      "question_sha256": "2a82d80e96425909d026524e180f2c72fdb76971cc6b432fb8b9f5c963a91cfb",
+      "statement_snapshot": "设 $\\mathbb Z$ 为整数集。我们考虑满足\n\\[f\\left(f(x+y)+y\\right)=f\\left(f(x)+y\\right)\\]\n的函数 $f :\\mathbb Z\\to\\mathbb Z$，其中 $x$ 和 $y$ 为任意整数。对于这样的函数，若集合\n\\[X_v=\\{x\\in\\mathbb Z:f(x)=v\\}\\]\n是有限且非空的，则称整数 $v$ 是 f-罕见 的。\n(a) 证明：存在这样的函数 $f$，使得存在一个 $f$-罕见整数。\n(b) 证明：不存在这样的函数 $f$，使得其拥有多于一个 $f$-罕见整数。\n\n荷兰",
+      "comparison": "两库完整题设与目标一致；仅作复收录证据，非最早赛事归属证明"
+    },
+    {
+      "occurrence_id": "lingyu-ineq.081",
+      "canonical_id": "aops:20260823205341860704_13281",
+      "bank": "shuzhimi",
+      "source_id": "加试:3059",
+      "source": "中国TST2008第15题",
+      "question_sha256": "ffd605873d5cac57ca2f04cc869056abdccdbe37b5fd4480dc04e3ae885613ce",
+      "statement_snapshot": "设正实数 $x_1, x_2, \\cdots, x_n, y_1, y_2, \\cdots, y_n$ 满足\n$x_1 \\le \\frac{x_2}{2} \\le \\cdots \\le \\frac{x_n}{n}, \\quad y_1 \\ge y_2 \\ge \\cdots \\ge y_n.$\n求证：\n$\\left(\\sum_{k=1}^n x_k y_k\\right)^2 \\le \\left(\\sum_{k=1}^n y_k\\right) \\left(\\sum_{k=1}^n (x_k^2 - \\frac{1}{4}x_k x_{k-1})y_k\\right),$ \n其中 $x_0 = 0.$",
+      "comparison": "两库完整题设与目标一致；仅作复收录证据，非最早赛事归属证明"
+    },
+    {
+      "occurrence_id": "lecture24.complex61_80.074",
+      "canonical_id": "aops:20260823205341743125_1291",
+      "bank": "aops",
+      "source_id": "aops:20260823205341743125_1291",
+      "source": "2010 China National Olympiad | 2010 Contests | AoPS Yearly Contest Collections",
+      "question_sha256": "e999f57a18bd24bbc8777a71c6a26b3b7a694ad1bd31108a73289b77474130d7",
+      "statement_snapshot": "已知复数 $a,b,c$ ，对于任意复数 $z, |z| \\leq 1$ ，有 $|az^2 + bz +c| \\leq 1$ 成立。求 $|bc|$ 的最大值。",
+      "comparison": "两库完整题设与目标一致；仅作复收录证据，非最早赛事归属证明"
+    },
+    {
+      "occurrence_id": "lecture24.complex61_80.073",
+      "canonical_id": "ineq.v16.ctst2014p17",
+      "bank": "aops",
+      "source_id": "aops:20260823205341754013_2567",
+      "source": "2014 Contests | 2014 China Team Selection Test | AoPS Yearly Contest Collections",
+      "question_sha256": "3ece3087d181cfa3372b8c414891ba39cb3260315f86aa0b03746f79b1efce19",
+      "statement_snapshot": "设 $n$ 为大于 $1$ 的给定整数。求最大的常数 $\\lambda(n)$，使得对于任意非零复数 $z_1,z_2,\\cdots,z_n$，都有 \\[\\sum_{k\\equal{}1}^n |z_k|^2\\geq \\lambda(n)\\min\\limits_{1\\le k\\le n}\\{|z_{k+1}-z_k|^2\\},\\]，其中 $z_{n+1}=z_1$。",
+      "comparison": "两库完整题设与目标一致；仅作复收录证据，非最早赛事归属证明"
     }
   ]
 }
