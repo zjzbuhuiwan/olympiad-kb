@@ -7,7 +7,9 @@
   "application_level": "strategic",
   "application_level_scope": "focal task, not learner measurement",
   "sections": [
-    "6.4"
+    "6.4",
+    "3.12",
+    "4.6"
   ],
   "source": {
     "document": "代数不等式校对用稿",
@@ -59,6 +61,59 @@
         "closure": "新数组乘积1且正",
         "termination": "n减1至2"
       }
+    },
+    {
+      "id": "ineq.v13.cwmi2018p2.v23.s1",
+      "method": "最大元与广义 Bernoulli",
+      "proof": "设 x_1=max x_i≥1，r_i={x_i}∈[0,1)。对 i≥2，∏r_i≥Σr_i−(n−2)：由 uv≥u+v−1（u,v∈[0,1]）归纳得。又 ∏_{i≥2}r_i≤∏_{i≥2}x_i=1/x_1，故 Σr_i≤n−2+{x_1}+1/x_1。令 m=⌊x_1⌋≥1，函数 t+1/t 在[1,∞)严格递增（差为 (v−u)(1−1/(uv))），于是 {x_1}+1/x_1<1+1/(m+1)≤3/2。结论严格。",
+      "mechanism": "保留最大元以便控制其余变量的乘积。",
+      "strategy_group": "ineq.v13.cwmi2018p2.v23.strategy",
+      "strategy_status": "alternative_solution",
+      "prerequisites": [
+        "小数部分",
+        "Bernoulli 乘积界"
+      ],
+      "teaching_comparison": "零小数部分仍可用乘积界；半开整数区间保证严格。",
+      "origin": "source-informed AI re-derivation, v2.3",
+      "operation_ids": [
+        "ineq.v13.cwmi2018p2.v23.s1.op1"
+      ],
+      "mathematical_review": "AI re-derived; not independently reviewed",
+      "sections": [
+        "3.12",
+        "4.6"
+      ],
+      "source_pdf_pages": [
+        158,
+        195
+      ],
+      "source_occurrences": [
+        {
+          "section": "3.12",
+          "pdf_pages": [
+            158
+          ],
+          "relationship": "alternative_solution",
+          "document": "代数不等式校对用稿",
+          "review": "AI compared source proof; not independent or official"
+        },
+        {
+          "section": "4.6",
+          "pdf_pages": [
+            195
+          ],
+          "relationship": "same_proof",
+          "document": "代数不等式校对用稿",
+          "review": "AI compared source proof; not independent or official"
+        }
+      ],
+      "method_links": [
+        {
+          "section": "3.12",
+          "relationship": "alternative_solution",
+          "reason": "最大元之外的余数乘积下界。"
+        }
+      ]
     }
   ],
   "operations": [
@@ -113,6 +168,24 @@
         "operation": "{u}+{v}<1+{uv}",
         "discovery": "小数部分均<1，利用(1−{u})(1−{v})>0",
         "understanding": "严格性与归纳同时保留"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.cwmi2018p2.v23.s1.op1",
+      "name": "最大元与广义 Bernoulli",
+      "solution_id": "ineq.v13.cwmi2018p2.v23.s1",
+      "role": "breakthrough",
+      "mathematical_content": "∏_{i≥2}r_i≥Σ_{i≥2}r_i−(n−2)",
+      "prerequisites": [
+        "小数部分",
+        "Bernoulli 乘积界"
+      ],
+      "four_dimensions": {
+        "knowledge": "小数部分；Bernoulli 乘积界",
+        "operation": "∏_{i≥2}r_i≥Σ_{i≥2}r_i−(n−2)",
+        "discovery": "保留最大元以便控制其余变量的乘积。",
+        "understanding": "零小数部分仍可用乘积界；半开整数区间保证严格。"
       },
       "teaching_status": "research hypothesis; no student evidence"
     }

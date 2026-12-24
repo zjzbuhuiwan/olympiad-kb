@@ -206,3 +206,19 @@ python3 kb.py research --help
 - 28 条 cross-section 同名候选：v1.9 已将 3 条（1.3、3.5 高联2005P2；2.6 USAMO2017P6）列入主档；其余 25 条在 `audit/content-review-v21-followup.json` 中记为 `pending`，**不自动当作同题**。
 - 6 条 `section_cases_without_same_local_heading` 原样记录在 followup。
 - `audit-v19.json` 的 `not_done` 仍然保留：独立数学审核 0、学生实证 0、72 个旧简略操作缺四维；本次不对证明作独立认证。
+
+
+## 11. v2.5.0 增量（v2.3 审校 + v2.4/v2.5 讲义导入）
+
+### v2.3.0 内容审校
+- 25 处跨节同名（24 案）由 AI 复导；推导 275→289、操作 709→723；723 条操作均有 four_dimensions（其中 468 条四维全非空，255 条 discovery 为 null）；方法档案 8→12，新增 `method-relations.json` 25 条关系；`audit/audit-v23.json`、`audit/body-headings-v23.json`（824 条：299 同节主档 / 25 跨节已处理 / 13 增补 / 511 未匹配）；`docs/content-review-v23.md`。
+- `tools/build_release.py` 的 SQLite 快照导出 `inequality_methods`、`inequality_method_relations`、`body_headings`、`inequality_crosswalk`、`inequality_audit`；新增 `scripts/kb.py` 离线兼容入口；`tests/test_v23.py`。
+
+### 讲义导入候选（research/lecture-imports）
+- 两批独立导入：`lecture24`（209 案 / 18 来源 / 25 问题 / 12 `approved_proofs` 可见）与 `lecture25`（133 题号位置 / 20 来源 / 21 问题 / 8 variants / 9 `reviewed_ai` 可见）；合计 342 题号位置 / 38 来源 / 46 问题 / 8 变式 / 21 默认可见 AI 复导证明。
+- 数据布局：`lecture24|lecture25/{data,sources,text,manifest.json,audit.md}`；`IMPORT_POLICY.md`、合并 `manifest.json`、`README.md`；原包派生 SQLite 与旧 kb.py 不入库。
+- 统一 CLI：`kb.py lecture stats|verify|list|search|case|review|variants`；默认门控 lecture24=`approved_proofs` 非空、lecture25=`reviewed_ai`，`--research` 才显示 pending/false_original/missing_statement/replacement_candidate；`kb.py search` 新增 `lecture_imports` 组。
+- SQLite 快照新增 `lecture_cases`、`lecture_sources`、`lecture_issues`、`lecture_variants` 四表，并保留原始 JSON 记录。
+- Release 工作流在每个 `v*` tag 的 Release 同时上传带版本号和固定名称 `Olympiad-KB-latest-offline.zip` / `Olympiad-KB-latest.sqlite` / `SHA256SUMS-latest.txt` 的最新完整离线包别名。
+- `validate.collect_counts()` 新增 `lecture_import_cases` 342、`lecture_import_sources` 38、`lecture_import_issues` 46、`lecture_import_variants` 8、`lecture_import_trusted_proofs` 21；`lecture.verify()` 校验来源 SHA-256、id 唯一、v2.5 页/行文本指纹。
+- 边界：342 是导入题号位置，不是跨库去重后的净新增题数；不按编号/关键词合并；`reviewed_ai`/`approved_proofs` 非独立专家认证；旧主档不被 candidate 覆盖。

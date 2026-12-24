@@ -19,15 +19,55 @@
   "operations": [
     {
       "id": "ineq.v1.apmo2005.op1",
-      "name": "立方和因式分解"
+      "name": "立方和因式分解",
+      "mathematical_content": "1+a³=(1+a)(a²−a+1)",
+      "prerequisites": [
+        "因式分解"
+      ],
+      "solution_id": "ineq.v1.apmo2005.s1",
+      "role": "breakthrough",
+      "four_dimensions": {
+        "knowledge": "因式分解",
+        "operation": "1+a³=(1+a)(a²−a+1)",
+        "discovery": "根号内是立方和，拆成两正因子。",
+        "understanding": "a²−a+1=(a−1/2)²+3/4>0。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.apmo2005.op2",
-      "name": "根式分母上界"
+      "name": "根式分母上界",
+      "mathematical_content": "√(1+a³)≤(a²+2)/2",
+      "prerequisites": [
+        "AM–GM"
+      ],
+      "solution_id": "ineq.v1.apmo2005.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "AM–GM",
+        "operation": "√(1+a³)≤(a²+2)/2",
+        "discovery": "两个因子和恰为 a²+2，消去一次项。",
+        "understanding": "分母上界产生原分式下界。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.apmo2005.op3",
-      "name": "对称量估计"
+      "name": "对称量估计",
+      "mathematical_content": "X=a²,Y=b²,Z=c²；Σ X/[(X+2)(Y+2)]=(q+2s)/(72+2q+4s)≥1/3",
+      "prerequisites": [
+        "通分",
+        "AM–GM"
+      ],
+      "solution_id": "ineq.v1.apmo2005.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "通分、AM–GM",
+        "operation": "X=a²,Y=b²,Z=c²；Σ X/[(X+2)(Y+2)]=(q+2s)/(72+2q+4s)≥1/3",
+        "discovery": "XYZ=64使通分常数固定。",
+        "understanding": "s≥12,q≥48；原式还有因子4。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     }
   ],
   "discovery": "立方和分解后两个因子的和只有二次项与常数；进一步用乘积固定对称量。",
@@ -42,11 +82,16 @@
       "proof": "分解 1+a³=(1+a)(a²−a+1)，AM–GM 得 √(1+a³)≤(a²+2)/2。置 X=a²,Y=b²,Z=c²，则 XYZ=64。原和≥4Σ X/[(X+2)(Y+2)]。记 s=X+Y+Z,q=XY+YZ+ZX，通分得该分式和=(q+2s)/(72+2q+4s)≥1/3，因为 q≥48,s≥12。",
       "origin": "source-informed re-derivation",
       "section_status": "case-level only; proof-level mapping pending",
-      "strategy_group": null
+      "strategy_group": null,
+      "operation_ids": [
+        "ineq.v1.apmo2005.op1",
+        "ineq.v1.apmo2005.op2",
+        "ineq.v1.apmo2005.op3"
+      ]
     }
   ],
   "database_links": [],
   "teaching_evidence_status": "problem-based hypothesis; no student observations",
   "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
-  "annotation_status": "v1.0 original; detailed annotation pending"
+  "annotation_status": "v2.3 individual legacy card annotation; no student evidence"
 }

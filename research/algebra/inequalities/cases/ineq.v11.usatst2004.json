@@ -43,6 +43,11 @@
         {
           "section": "3.11",
           "relationship": "source-informed research association"
+        },
+        {
+          "section": "3.11",
+          "relationship": "direct_application",
+          "reason": "归一化正锥内的 Aczel 型不等式用于反证。"
         }
       ]
     }

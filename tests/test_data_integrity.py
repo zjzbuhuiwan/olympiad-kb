@@ -11,8 +11,8 @@ from olympiad_kb import paths, store, validate, version  # noqa: E402
 
 class DataIntegrityTests(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(version.__version__, "2.2.0")
-        self.assertEqual(store.load_manifest()["version"], "2.2.0")
+        self.assertEqual(version.__version__, "2.5.0")
+        self.assertEqual(store.load_manifest()["version"], "2.5.0")
 
     def test_validate_ok(self):
         result = validate.run("release")
@@ -43,7 +43,7 @@ class DataIntegrityTests(unittest.TestCase):
         self.assertEqual(sum(len(s["flagged_problem_refs"]) for s in sec), 42)
         self.assertTrue(any("summary_v06" in s for s in sec))
         self.assertEqual(sum(bool(s["research_case_ids"]) for s in sec), 115)
-        self.assertEqual(sum(bool(s.get("supplement_ids")) for s in sec), 13)
+        self.assertEqual(sum(bool(s.get("supplement_ids")) for s in sec), 14)
         self.assertTrue(all(s["status"] == "representative_case_researched" for s in sec))
         self.assertEqual(sum(bool(s.get("tool_ids")) for s in sec), 11)
 
@@ -58,13 +58,13 @@ class DataIntegrityTests(unittest.TestCase):
 
     def test_research_counts(self):
         cases = store.load_cases()
-        self.assertEqual(sum(len(c["solutions"]) for c in cases), 275)
-        self.assertEqual(sum(len(c["operations"]) for c in cases), 709)
-        self.assertEqual(sum(1 for c in cases for o in c["operations"] if "mathematical_content" in o), 637)
+        self.assertEqual(sum(len(c["solutions"]) for c in cases), 289)
+        self.assertEqual(sum(len(c["operations"]) for c in cases), 723)
+        self.assertEqual(sum(1 for c in cases for o in c["operations"] if "mathematical_content" in o), 723)
         self.assertEqual(len(store.load_profiles()), 87)
         self.assertEqual(len(store.load_supplements()), 15)
         self.assertEqual(len(store.read_json(paths.INEQUALITIES / "tools.json")), 9)
-        self.assertEqual(len(store.read_json(paths.INEQUALITIES / "method-research.json")), 8)
+        self.assertEqual(len(store.read_json(paths.INEQUALITIES / "method-research.json")), 12)
         self.assertEqual(len(store.read_json(paths.INEQUALITIES / "audit" / "body-headings-v19.json")), 824)
 
     def test_v21_content_review_applied(self):

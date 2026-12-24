@@ -1,0 +1,74 @@
+[
+  {
+    "id": "basic-ineq.170.variant01",
+    "parent_id": "basic-ineq.170",
+    "source_id": "pdf-d2797797a4164f7f77bb",
+    "status": "pending_review",
+    "statement": null,
+    "proof": null,
+    "note": "原式第二项非齐次；取 (a,b,c)=(1/10,1/5,3/10)，原式左端为 63/20<5。讲义另有齐次修正版，不能当作原题。"
+  },
+  {
+    "id": "basic-ineq.178.variant01",
+    "parent_id": "basic-ineq.178",
+    "source_id": "pdf-4bb12ef9e9aeeb43081b",
+    "status": "pending_review",
+    "statement": null,
+    "proof": null,
+    "note": "原式含 a^4−4b²c²；取 a=b=c=1，循环和为 −9/2<0。修正版改为 a^4−b²c²，另待复证。"
+  },
+  {
+    "id": "basic-ineq.214.variant01",
+    "parent_id": "basic-ineq.214",
+    "source_id": "pdf-fbe6d9388434d8ac833c",
+    "status": "pending_review",
+    "statement": null,
+    "proof": null,
+    "note": "讲义记录原式右方括号外漏平方；n=1、a1=2013 时原式不成立。修订版独立待核。"
+  },
+  {
+    "id": "lingyu-ineq.086.variant01",
+    "parent_id": "lingyu-ineq.086",
+    "source_id": "pdf-2af0233a037fe5758457",
+    "status": "pending_review",
+    "statement": null,
+    "proof": null,
+    "note": "严格不等式在所有 a_i=0 时失败（0<0）。补充不全为零的版本另待复证。"
+  },
+  {
+    "id": "lingyu-ineq.095.variant01",
+    "parent_id": "lingyu-ineq.095",
+    "source_id": "pdf-f448ef0400d0e015136a",
+    "status": "pending_review",
+    "statement": null,
+    "proof": null,
+    "note": "n=2、a=(1,2)、b=(2,1)，原式左端1、右端4。对称化修订属于研究建议。"
+  },
+  {
+    "id": "lingyu-ineq.097.variant01",
+    "parent_id": "lingyu-ineq.097",
+    "source_id": "pdf-86f91a41f7894d8f8af3",
+    "status": "pending_review",
+    "statement": null,
+    "proof": null,
+    "note": "N=3、n=m=1、a_i=1 时原式左端1/2、右端3/2；n>N 还会出现未定义下标。修订求和上限为 N，另待复证。"
+  },
+  {
+    "id": "lingyu-ineq.100.variant01",
+    "parent_id": "lingyu-ineq.100",
+    "source_id": "pdf-86f91a41f7894d8f8af3",
+    "status": "pending_review",
+    "statement": null,
+    "proof": null,
+    "note": "n=2、a=(2,1)、b=(1,1) 时原式左端2/3、右端1。将固定 a1 改为 ai 是待核修订。"
+  },
+  {
+    "id": "algebra100.042.variant01",
+    "parent_id": "algebra100.042",
+    "source_id": "pdf-ddfdb1d409c34a537f10",
+    "status": "pending_review",
+    "statement": null,
+    "proof": null,
+    "note": "单位圆上的根不必是单位根。取 α=√2，P(z)=z²−2cos(2πα)z+1，f(x)=cos(2παx)+cos(2π(α+1)x)。有界且满足 P 所对应平移方程；若 T>0 为周期，f(T)=2 迫使 αT 与 (α+1)T 都为整数，进而 T 与 √2T 同为整数，矛盾。"
+  }
+]

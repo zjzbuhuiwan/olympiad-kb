@@ -20,15 +20,57 @@
   "operations": [
     {
       "id": "ineq.v1.imo2005p3.op1",
-      "name": "补项转换不等式方向"
+      "name": "补项转换不等式方向",
+      "mathematical_content": "Σ(x⁵−x²)/(x⁵+y²+z²)=3−Σ S/(x⁵+y²+z²)",
+      "prerequisites": [
+        "补余项"
+      ],
+      "solution_id": "ineq.v1.imo2005p3.s1",
+      "role": "breakthrough",
+      "four_dimensions": {
+        "knowledge": "补余项",
+        "operation": "Σ(x⁵−x²)/(x⁵+y²+z²)=3−Σ S/(x⁵+y²+z²)",
+        "discovery": "分子等于分母减共同 S。",
+        "understanding": "原下界转为分式和上界。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "annotation_scope": "legacy operation identity retained; may overlap later annotated cards; not an independent step count"
     },
     {
       "id": "ineq.v1.imo2005p3.op2",
-      "name": "选择配对构造整体下界"
+      "name": "选择配对构造整体下界",
+      "mathematical_content": "(x⁵+y²+z²)(yz+y²+z²)≥(x²√xyz+y²+z²)²≥S²",
+      "prerequisites": [
+        "柯西"
+      ],
+      "solution_id": "ineq.v1.imo2005p3.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "柯西",
+        "operation": "(x⁵+y²+z²)(yz+y²+z²)≥(x²√xyz+y²+z²)²≥S²",
+        "discovery": "为 x⁵ 配 yz 使乘积平方根含 x²√xyz。",
+        "understanding": "xyz≥1且正数，第二步才成立。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "annotation_scope": "legacy operation identity retained; may overlap later annotated cards; not an independent step count"
     },
     {
       "id": "ineq.v1.imo2005p3.op3",
-      "name": "循环估计"
+      "name": "循环估计",
+      "mathematical_content": "Σ S/(x⁵+y²+z²)≤Σ(yz+y²+z²)/S≤3",
+      "prerequisites": [
+        "循环求和"
+      ],
+      "solution_id": "ineq.v1.imo2005p3.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "循环求和",
+        "operation": "Σ S/(x⁵+y²+z²)≤Σ(yz+y²+z²)/S≤3",
+        "discovery": "配对后的分母统一为 S。",
+        "understanding": "Σyz≤S 来自差平方。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "annotation_scope": "legacy operation identity retained; may overlap later annotated cards; not an independent step count"
     },
     {
       "name": "构造目标分母",
@@ -179,7 +221,10 @@
       "operation_ids": [
         "ineq.v1.imo2005p3.annotated1",
         "ineq.v1.imo2005p3.annotated2",
-        "ineq.v1.imo2005p3.annotated3"
+        "ineq.v1.imo2005p3.annotated3",
+        "ineq.v1.imo2005p3.op1",
+        "ineq.v1.imo2005p3.op2",
+        "ineq.v1.imo2005p3.op3"
       ],
       "method_links": [
         {
@@ -246,5 +291,5 @@
   ],
   "teaching_evidence_status": "problem-based hypothesis; no student observations",
   "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
-  "annotation_status": "v1.1 focal proof decomposed; original operations preserved"
+  "annotation_status": "v2.3 individual legacy card annotation; no student evidence"
 }

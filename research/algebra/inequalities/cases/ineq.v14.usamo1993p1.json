@@ -49,6 +49,11 @@
         {
           "section": "7.2",
           "relationship": "research association"
+        },
+        {
+          "section": "7.2",
+          "relationship": "direct_application",
+          "reason": "利用共同单调函数比较根位置。"
         }
       ],
       "transformation_certificate": {

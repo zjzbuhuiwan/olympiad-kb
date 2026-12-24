@@ -7,7 +7,7 @@ ROOT=paths.REPO_ROOT; D=paths.INEQUALITIES; SOURCES=paths.SOURCES/'databases'
 def load(n):
  if n=='cases':return store.load_cases()
  if n=='catalog':return store.load_sections()
- return json.loads((D/({'profiles':'profiles.json','proof-research-pilot-v14':'reviews/proof-research-pilot.json','research-supplements-v15':'supplements.json','supplements':'supplements.json','history-index-candidates':'history/index-candidates.json','history-pages':'history/pages.json','tools':'tools.json','crosswalk':'crosswalk/source-labels.json','methods':'method-research.json','audit':'audit/audit-v19.json','body-headings':'audit/body-headings-v19.json'}[n])).read_text(encoding='utf-8'))
+ return json.loads((D/({'profiles':'profiles.json','proof-research-pilot-v14':'reviews/proof-research-pilot.json','research-supplements-v15':'supplements.json','supplements':'supplements.json','history-index-candidates':'history/index-candidates.json','history-pages':'history/pages.json','tools':'tools.json','crosswalk':'crosswalk/source-labels.json','methods':'method-research.json','audit':'audit/audit-v23.json','body-headings':'audit/body-headings-v23.json','method-relations':'method-relations.json'}[n])).read_text(encoding='utf-8'))
 def output(v):print(json.dumps(v,ensure_ascii=False,indent=2))
 def norm(s):return re.sub(r'\s+','',s.casefold().replace('–','-').replace('—','-'))
 def hit(q,s):return norm(q) in norm(s if isinstance(s,str) else json.dumps(s,ensure_ascii=False))
@@ -79,6 +79,7 @@ def main(argv=None):
  a=sp.add_parser('tool');a.add_argument('id')
  a=sp.add_parser('methods');a.add_argument('--section');a.add_argument('--limit',type=int,default=100)
  a=sp.add_parser('method');a.add_argument('id')
+ a=sp.add_parser('method-cases');a.add_argument('--section',required=True);a.add_argument('--relation',choices=['direct_application','auxiliary_application','alternative_solution','related_mechanism','source_section_only','all'],default='direct_application')
  a=sp.add_parser('audit')
  a=sp.add_parser('discover');a.add_argument('query',nargs='?',default='');a.add_argument('--section');a.add_argument('--limit',type=int,default=10)
  a=sp.add_parser('search');a.add_argument('query',nargs='?',default='');a.add_argument('--section');a.add_argument('--level',choices=['basic','fluent','strategic','constructive']);a.add_argument('--bank',choices=['aops','shuzhimi']);a.add_argument('--min-score',type=float);a.add_argument('--max-score',type=float);a.add_argument('--limit',type=int,default=100)
@@ -119,6 +120,9 @@ def main(argv=None):
   ms=load('methods');output([r for r in ms if not a.section or r['section']==a.section][:max(0,a.limit)])
  elif a.cmd=='method':
   output([r for r in load('methods') if r['id']==a.id])
+ elif a.cmd=='method-cases':
+  rows=[r for r in load('method-relations') if r['section']==a.section and (a.relation=='all' or r['relationship']==a.relation)]
+  output({'section':a.section,'relation':a.relation,'items':rows,'note':'Only explicitly reviewed proof-level relations; absence is not proof of non-use. For broad discovery use search.'})
  elif a.cmd=='audit':
   output(load('audit'))
  elif a.cmd=='discover':

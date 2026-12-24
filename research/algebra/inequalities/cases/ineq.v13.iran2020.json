@@ -7,7 +7,8 @@
   "application_level": "fluent",
   "application_level_scope": "focal task, not learner measurement",
   "sections": [
-    "7.6"
+    "7.6",
+    "3.10"
   ],
   "source": {
     "document": "代数不等式校对用稿",
@@ -54,6 +55,47 @@
         "closure": "反解为凸组合",
         "termination": "一次反解"
       }
+    },
+    {
+      "id": "ineq.v13.iran2020.v23.s1",
+      "method": "直接向量拆分与循环相消",
+      "proof": "令 X=3a−b−c，Y=3b−c−a，Z=3c−a−b。三角不等式给 3‖a‖=‖X+b+c‖≤‖X‖+‖b‖+‖c‖。循环相加后消去2Σ‖a‖，得到目标。等号当且仅当三次三角不等式均取等，即各自的非零加数同向；此处保留等价条件，不另分类。",
+      "mechanism": "目标中的向量恰可补回 b,c 形成3a。",
+      "strategy_group": "向量双随机均化",
+      "strategy_status": "proof_variant",
+      "prerequisites": [
+        "向量三角不等式"
+      ],
+      "teaching_comparison": "无需反解线性系统；三次不等式的非负余量同时为零才取等。",
+      "origin": "source-informed AI re-derivation, v2.3",
+      "operation_ids": [
+        "ineq.v13.iran2020.v23.s1.op1"
+      ],
+      "mathematical_review": "AI re-derived; not independently reviewed",
+      "sections": [
+        "3.10"
+      ],
+      "source_pdf_pages": [
+        146
+      ],
+      "source_occurrences": [
+        {
+          "section": "3.10",
+          "pdf_pages": [
+            146
+          ],
+          "relationship": "proof_variant",
+          "document": "代数不等式校对用稿",
+          "review": "AI compared source proof; not independent or official"
+        }
+      ],
+      "method_links": [
+        {
+          "section": "3.10",
+          "relationship": "alternative_solution",
+          "reason": "直接向量拆分、循环相消。"
+        }
+      ]
     }
   ],
   "operations": [
@@ -88,6 +130,23 @@
         "operation": "三组加权界的列权相消",
         "discovery": null,
         "understanding": "适用于任意范数，但等号刻画依赖严格凸性"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.iran2020.v23.s1.op1",
+      "name": "直接向量拆分与循环相消",
+      "solution_id": "ineq.v13.iran2020.v23.s1",
+      "role": "breakthrough",
+      "mathematical_content": "3‖a‖≤‖3a−b−c‖+‖b‖+‖c‖",
+      "prerequisites": [
+        "向量三角不等式"
+      ],
+      "four_dimensions": {
+        "knowledge": "向量三角不等式",
+        "operation": "3‖a‖≤‖3a−b−c‖+‖b‖+‖c‖",
+        "discovery": "目标中的向量恰可补回 b,c 形成3a。",
+        "understanding": "无需反解线性系统；三次不等式的非负余量同时为零才取等。"
       },
       "teaching_status": "research hypothesis; no student evidence"
     }

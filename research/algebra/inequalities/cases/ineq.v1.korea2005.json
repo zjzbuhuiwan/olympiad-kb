@@ -114,8 +114,10 @@
   "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
   "annotation_status": "v1.9 targeted detailed annotation; no student evidence",
   "sharpness_research": {
-    "proof": "取 a_k=1/√k。由递减函数的积分比较，Σ_{i≤k}i^{-1/2}≥∫_1^{k+1}t^{-1/2}dt=2(√(k+1)−1)，故 √k α_k≥2(√(1+1/k)−1/√k)→2；反向由 Σ_{i≤k}i^{-1/2}≤1+∫_1^k t^{-1/2}dt=2√k−1 得 √k α_k≤2。对任意 ε>0，充分大 k 有 α_k²≥(2−ε)²/k。因调和和发散，liminf_N Σα_k²/Σa_k²≥(2−ε)²；原界给 limsup≤4，令 ε→0 得极限4。",
+    "proof": "取 a_k=1/√k。由递减函数的积分比较，Σ_{i≤k}i^{-1/2}≥∫_1^{k+1}t^{-1/2}dt=2(√(k+1)−1)，故 √k α_k≥2(√(1+1/k)−1/√k)→2；反向由 Σ_{i≤k}i^{-1/2}≤1+∫_1^k t^{-1/2}dt=2√k−1 得 √k α_k≤2。对任意 0<ε<2，充分大 k 有 α_k²≥(2−ε)²/k。因调和和发散，liminf_N Σα_k²/Σa_k²≥(2−ε)²；原界给 limsup≤4，令 ε→0 得极限4。",
     "origin": "v1.9 new sharpness research; AI re-derived",
-    "status": "not independently reviewed"
+    "status": "not independently reviewed",
+    "elementary_proof": "取 a_i=1/√i，α_k=(Σ_{i≤k}a_i)/k。因 1/√i≥2(√(i+1)−√i)，求和得 kα_k≥2(√(k+1)−1)≥2(√k−1)≥0，故 α_k²≥4/k−8/k^{3/2}。k≥2 时 k^{−3/2}≤2(1/√(k−1)−1/√k)，所以 Σ_{k≤N}k^{−3/2}≤3。设 H_N=Σ1/k，原不等式及上述下界给 4−24/H_N≤Σα_k²/H_N≤4。按二的幂分组，H_N→∞，故统一常数4最佳；有限正数列仍严格。",
+    "elementary_origin": "v2.2 audit; AI re-derived in v2.3; no independent review"
   }
 }

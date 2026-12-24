@@ -7,7 +7,8 @@
   "application_level": "strategic",
   "application_level_scope": "focal task, not learner measurement",
   "sections": [
-    "12.1"
+    "12.1",
+    "2.2"
   ],
   "source": {
     "document": "代数不等式校对用稿",
@@ -22,7 +23,8 @@
       "id": "ineq.v18.usamo2009p4.s1",
       "method": "交换两极元的柯西配对",
       "sections": [
-        "12.1"
+        "12.1",
+        "2.2"
       ],
       "proof": "取最大a1和最小a2，M=a1/a2≥1。将第一个和的a1,a2互换后与倒数和配对，柯西给(Σai)(Σ1/ai)≥(√M+1/√M+n−2)²。故√M+1/√M≤5/2，令u=√M≥1，有(2u−1)(u−2)≤0，得u≤2。取等时交换配对的两向量成比例，得其余ai=√(a1a2)=2t，直接验证。",
       "mechanism": "交换两极元的柯西配对",
@@ -35,7 +37,9 @@
       "teaching_comparison": "数学研究记录；先修与发现难度是研究假设，不是学生实测。",
       "source_pdf_pages": [
         579,
-        580
+        580,
+        60,
+        61
       ],
       "origin": "source-informed re-derivation",
       "operation_ids": [
@@ -54,7 +58,19 @@
         "progress": "u+1/u≤5/2⇒u≤2",
         "closure": "比值4可达：最小t、最大4t、其余2t（n=2无其余项）。",
         "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
-      }
+      },
+      "source_occurrences": [
+        {
+          "section": "2.2",
+          "pdf_pages": [
+            60,
+            61
+          ],
+          "relationship": "same_core_proof",
+          "document": "代数不等式校对用稿",
+          "review": "AI compared source proof; not independent or official"
+        }
+      ]
     }
   ],
   "operations": [

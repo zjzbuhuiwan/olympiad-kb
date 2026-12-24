@@ -19,15 +19,58 @@
   "operations": [
     {
       "id": "ineq.v1.imo1995p2.op1",
-      "name": "主动选择平方分子"
+      "name": "主动选择平方分子",
+      "mathematical_content": "1/[a³(b+c)]=(bc)²/[a(b+c)]",
+      "prerequisites": [
+        "分式柯西"
+      ],
+      "solution_id": "ineq.v1.imo1995p2.s1",
+      "role": "breakthrough",
+      "four_dimensions": {
+        "knowledge": "分式柯西",
+        "operation": "1/[a³(b+c)]=(bc)²/[a(b+c)]",
+        "discovery": "希望平方分子求和得到 q=ab+bc+ca。",
+        "understanding": "这是等价改写，不是放缩。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "annotation_scope": "legacy operation identity retained; may overlap later annotated cards; not an independent step count"
     },
     {
       "id": "ineq.v1.imo1995p2.op2",
-      "name": "利用乘积条件改写"
+      "name": "利用乘积条件改写",
+      "mathematical_content": "1/a=bc，Σ a(b+c)=2q",
+      "prerequisites": [
+        "乘积条件"
+      ],
+      "solution_id": "ineq.v1.imo1995p2.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "乘积条件",
+        "operation": "1/a=bc，Σ a(b+c)=2q",
+        "discovery": "用 abc=1 将负指数变成正交叉项。",
+        "understanding": "变量均正，不能用于零变量。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "annotation_scope": "legacy operation identity retained; may overlap later annotated cards; not an independent step count"
     },
     {
       "id": "ineq.v1.imo1995p2.op3",
-      "name": "柯西后约分"
+      "name": "柯西后约分",
+      "mathematical_content": "Σ (bc)²/[a(b+c)]≥q²/(2q)=q/2≥3/2",
+      "prerequisites": [
+        "柯西",
+        "AM–GM"
+      ],
+      "solution_id": "ineq.v1.imo1995p2.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "柯西、AM–GM",
+        "operation": "Σ (bc)²/[a(b+c)]≥q²/(2q)=q/2≥3/2",
+        "discovery": "分子和与分母和共享 q，可约去。",
+        "understanding": "q>0；ab·bc·ca=1。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "annotation_scope": "legacy operation identity retained; may overlap later annotated cards; not an independent step count"
     },
     {
       "name": "乘积条件代入",
@@ -147,7 +190,10 @@
         "ineq.v1.imo1995p2.annotated1",
         "ineq.v1.imo1995p2.annotated2",
         "ineq.v1.imo1995p2.annotated3",
-        "ineq.v1.imo1995p2.annotated4"
+        "ineq.v1.imo1995p2.annotated4",
+        "ineq.v1.imo1995p2.op1",
+        "ineq.v1.imo1995p2.op2",
+        "ineq.v1.imo1995p2.op3"
       ],
       "method_links": [
         {
@@ -172,5 +218,5 @@
   ],
   "teaching_evidence_status": "problem-based hypothesis; no student observations",
   "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
-  "annotation_status": "v1.1 focal proof decomposed; original operations preserved"
+  "annotation_status": "v2.3 individual legacy card annotation; no student evidence"
 }

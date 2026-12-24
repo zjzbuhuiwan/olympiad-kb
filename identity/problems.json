@@ -1,6 +1,6 @@
 {
  "schema": "olympiad-kb/problem-identity@2.1",
- "version": "2.2.0",
+ "version": "2.3.0",
  "generated": "2026-12-24",
  "counts": {
   "identities": 283,
@@ -2683,7 +2683,8 @@
     "ineq.v12.gaolian2019",
     "高联2019 P2",
     "加试:785",
-    "高联二试2019A第2题"
+    "高联二试2019A第2题",
+    "高联2019AP2"
    ],
    "teaching_problem_ids": [],
    "research_case_ids": [
@@ -3505,7 +3506,8 @@
     "ineq.v13.gaolian2018",
     "高联2018 P1",
     "加试:776",
-    "高联二试2018A第1题"
+    "高联二试2018A第1题",
+    "高联2018AP1"
    ],
    "teaching_problem_ids": [],
    "research_case_ids": [
@@ -6255,7 +6257,8 @@
     "ineq.v18.gaolian2025p2",
     "高联2025 P2",
     "加试:843",
-    "高联二试2025A第2题"
+    "高联二试2025A第2题",
+    "高联2025AP2"
    ],
    "teaching_problem_ids": [],
    "research_case_ids": [

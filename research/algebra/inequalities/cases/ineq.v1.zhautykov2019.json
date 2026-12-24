@@ -21,19 +21,72 @@
   "operations": [
     {
       "id": "ineq.v1.zhautykov2019.op1",
-      "name": "构造有向图"
+      "name": "构造有向图",
+      "mathematical_content": "i→argmax(a_{i+1},a_{i+2})",
+      "prerequisites": [
+        "有向图"
+      ],
+      "solution_id": "ineq.v1.zhautykov2019.s1",
+      "role": "breakthrough",
+      "four_dimensions": {
+        "knowledge": "有向图",
+        "operation": "i→argmax(a_{i+1},a_{i+2})",
+        "discovery": "分母差小于较大项，选取可形成比值的后继。",
+        "understanding": "两两不同保证差非零，出度恰1。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.zhautykov2019.op2",
-      "name": "抽取有向圈"
+      "name": "抽取有向圈",
+      "mathematical_content": "有限出度1图存在圈；圈步长1或2，和为2019的正倍数，长度≥1010",
+      "prerequisites": [
+        "有限图",
+        "模运算"
+      ],
+      "solution_id": "ineq.v1.zhautykov2019.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "有限图、模运算",
+        "operation": "有限出度1图存在圈；圈步长1或2，和为2019的正倍数，长度≥1010",
+        "discovery": "反复走后继必重复，截取首次闭环。",
+        "understanding": "不是任意圈都长2019；利用最大步长2。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.zhautykov2019.op3",
-      "name": "AM–GM 乘积相消"
+      "name": "AM–GM 乘积相消",
+      "mathematical_content": "沿圈 Σ a_i/|a_{i+1}−a_{i+2}|>Σ a_i/a_next≥k",
+      "prerequisites": [
+        "AM–GM"
+      ],
+      "solution_id": "ineq.v1.zhautykov2019.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "AM–GM",
+        "operation": "沿圈 Σ a_i/|a_{i+1}−a_{i+2}|>Σ a_i/a_next≥k",
+        "discovery": "比值沿圈连乘为1。",
+        "understanding": "圈外项正，严格性来自差小于最大项。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.zhautykov2019.op4",
-      "name": "极限逼近"
+      "name": "极限逼近",
+      "mathematical_content": "a_{2i−1}=1+iε,a_{2i}=iε,a_{2019}=1+√ε，ε→0⁺",
+      "prerequisites": [
+        "极限构造"
+      ],
+      "solution_id": "ineq.v1.zhautykov2019.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "极限构造",
+        "operation": "a_{2i−1}=1+iε,a_{2i}=iε,a_{2019}=1+√ε，ε→0⁺",
+        "discovery": "让1010个大项的后继差趋1，小项贡献趋0。",
+        "understanding": "ε充分小时两两不同；最后两项的循环分母也趋1。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     }
   ],
   "discovery": "分母差绝对值被较大邻项控制；选择邻项形成比值链，闭环保证乘积为1。",
@@ -48,11 +101,17 @@
       "proof": "从 i 连向 i+1、i+2 中较大数所在指标。出度1产生有向圈，圈长 k≥ceil(2019/2)=1010。沿圈每项严格大于 a_i/a_next，乘积为1，故原和>k≥1010。最优性：令 m=1009，a_{2i−1}=1+iε,a_{2i}=iε (1≤i≤m)，a_{2019}=1+√ε。ε充分小时两两不同；ε→0⁺ 时奇数项（含末项）趋1，偶数项趋0，故和趋1010。",
       "origin": "source-informed re-derivation",
       "section_status": "case-level only; proof-level mapping pending",
-      "strategy_group": null
+      "strategy_group": null,
+      "operation_ids": [
+        "ineq.v1.zhautykov2019.op1",
+        "ineq.v1.zhautykov2019.op2",
+        "ineq.v1.zhautykov2019.op3",
+        "ineq.v1.zhautykov2019.op4"
+      ]
     }
   ],
   "database_links": [],
   "teaching_evidence_status": "problem-based hypothesis; no student observations",
   "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
-  "annotation_status": "v1.0 original; detailed annotation pending"
+  "annotation_status": "v2.3 individual legacy card annotation; no student evidence"
 }

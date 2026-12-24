@@ -7,7 +7,8 @@
   "application_level": "constructive",
   "application_level_scope": "focal task, not learner measurement",
   "sections": [
-    "5.8"
+    "5.8",
+    "7.1"
   ],
   "source": {
     "document": "代数不等式校对用稿",
@@ -47,6 +48,41 @@
         {
           "section": "5.8",
           "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    },
+    {
+      "id": "ineq.v12.iran2016.v23.s1",
+      "method": "固定两端与单变量极小",
+      "proof": "固定 a,c，令 f(b)=(a+b+c)/3−3acb/[(a+c)b+ac]。导数 f′(b)=1/3−3a²c²/[(a+c)b+ac]²，在 b*=2ac/(a+c) 左负右正，且 a≤b*≤c。故 f(b)≥f(b*)=(c−a)²/[3(a+c)]≥(c−a)²/(6c)。若 c>a，末步严格；a=c 时由排序 b=a，取等。",
+      "mechanism": "只固定两端，剩余主元进入一次分式，尝试求极小。",
+      "strategy_group": "ineq.v12.iran2016.v23.strategy",
+      "strategy_status": "alternative_solution",
+      "prerequisites": [
+        "导数",
+        "调和平均"
+      ],
+      "teaching_comparison": "先核对驻点可行性；导数为高先修替代，已有加权平方法更初等。",
+      "origin": "source-informed AI re-derivation, v2.3",
+      "operation_ids": [
+        "ineq.v12.iran2016.v23.s1.op1"
+      ],
+      "mathematical_review": "AI re-derived; not independently reviewed",
+      "sections": [
+        "7.1"
+      ],
+      "source_pdf_pages": [
+        319
+      ],
+      "source_occurrences": [
+        {
+          "section": "7.1",
+          "pdf_pages": [
+            319
+          ],
+          "relationship": "alternative_solution",
+          "document": "代数不等式校对用稿",
+          "review": "AI compared source proof; not independent or official"
         }
       ]
     }
@@ -102,6 +138,24 @@
         "operation": "C+2B=b(c−a)/(3cq)≥0",
         "discovery": null,
         "understanding": "不全等时严格"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.iran2016.v23.s1.op1",
+      "name": "固定两端与单变量极小",
+      "solution_id": "ineq.v12.iran2016.v23.s1",
+      "role": "breakthrough",
+      "mathematical_content": "b*=2ac/(a+c)∈[a,c]",
+      "prerequisites": [
+        "导数",
+        "调和平均"
+      ],
+      "four_dimensions": {
+        "knowledge": "导数；调和平均",
+        "operation": "b*=2ac/(a+c)∈[a,c]",
+        "discovery": "只固定两端，剩余主元进入一次分式，尝试求极小。",
+        "understanding": "先核对驻点可行性；导数为高先修替代，已有加权平方法更初等。"
       },
       "teaching_status": "research hypothesis; no student evidence"
     }

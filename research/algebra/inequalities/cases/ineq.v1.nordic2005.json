@@ -19,7 +19,20 @@
   "operations": [
     {
       "id": "ineq.v1.nordic2005.op1",
-      "name": "分式柯西直接合并"
+      "name": "分式柯西直接合并",
+      "mathematical_content": "Σ a²/[(b+c)/2]≥(Σa)²/Σ[(b+c)/2]=Σa",
+      "prerequisites": [
+        "分式柯西"
+      ],
+      "solution_id": "ineq.v1.nordic2005.s1",
+      "role": "breakthrough",
+      "four_dimensions": {
+        "knowledge": "分式柯西",
+        "operation": "Σ a²/[(b+c)/2]≥(Σa)²/Σ[(b+c)/2]=Σa",
+        "discovery": "分母和与目标完全相同。",
+        "understanding": "正分母，等号要求 a/(b+c)恒定，故全等。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     }
   ],
   "discovery": "分子已有平方，分母和恰为目标。",
@@ -34,7 +47,10 @@
       "proof": "设 S=a+b+c。将分母写成(b+c)/2，分式柯西得原和≥S²/S=S。",
       "origin": "source-informed re-derivation",
       "section_status": "case-level only; proof-level mapping pending",
-      "strategy_group": null
+      "strategy_group": null,
+      "operation_ids": [
+        "ineq.v1.nordic2005.op1"
+      ]
     }
   ],
   "database_links": [
@@ -52,5 +68,5 @@
   ],
   "teaching_evidence_status": "problem-based hypothesis; no student observations",
   "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
-  "annotation_status": "v1.0 original; detailed annotation pending"
+  "annotation_status": "v2.3 individual legacy card annotation; no student evidence"
 }

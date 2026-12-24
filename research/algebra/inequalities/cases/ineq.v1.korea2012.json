@@ -23,15 +23,54 @@
   "operations": [
     {
       "id": "ineq.v1.korea2012.op1",
-      "name": "根式分母整体替换"
+      "name": "根式分母整体替换",
+      "mathematical_content": "(y+√(zx)+z)²≤(y+2z)(x+y+z)",
+      "prerequisites": [
+        "柯西"
+      ],
+      "solution_id": "ineq.v1.korea2012.s1",
+      "role": "breakthrough",
+      "four_dimensions": {
+        "knowledge": "柯西",
+        "operation": "(y+√(zx)+z)²≤(y+2z)(x+y+z)",
+        "discovery": "将三项写为 √y√y+√z√x+√z√z。",
+        "understanding": "两个平方和都正，替换分母给下界。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.korea2012.op2",
-      "name": "补项重组"
+      "name": "补项重组",
+      "mathematical_content": "x(2x+y)/(y+2z)+x=2Sx/(y+2z)",
+      "prerequisites": [
+        "通分"
+      ],
+      "solution_id": "ineq.v1.korea2012.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "通分",
+        "operation": "x(2x+y)/(y+2z)+x=2Sx/(y+2z)",
+        "discovery": "分子加上 x(y+2z) 后出现 2S。",
+        "understanding": "补入的 Σx=S 必须在总式中扣回。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.korea2012.op3",
-      "name": "平方分子选择"
+      "name": "平方分子选择",
+      "mathematical_content": "Σ x/(y+2z)≥S²/Σ x(y+2z)=S²/(3q)≥1",
+      "prerequisites": [
+        "分式柯西"
+      ],
+      "solution_id": "ineq.v1.korea2012.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "分式柯西",
+        "operation": "Σ x/(y+2z)≥S²/Σ x(y+2z)=S²/(3q)≥1",
+        "discovery": "用 x² 作平方分子使分母合并为交叉和。",
+        "understanding": "q=xy+yz+zx，S²−3q为差平方和的一半。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     }
   ],
   "discovery": "识别 y+√(zx)+z 为点积，分母应被替换为可循环求和的形式。",
@@ -46,7 +85,12 @@
       "proof": "由柯西 (y+√(zx)+z)²≤(y+2z)(x+y+z)。记 S=x+y+z，原和≥(1/S)Σ x(2x+y)/(y+2z)。利用 x(2x+y)/(y+2z)+x=2Sx/(y+2z)，只需 Σ x/(y+2z)≥1。分式柯西给下界 S²/[3(xy+yz+zx)]≥1。",
       "origin": "source-informed re-derivation",
       "section_status": "case-level only; proof-level mapping pending",
-      "strategy_group": null
+      "strategy_group": null,
+      "operation_ids": [
+        "ineq.v1.korea2012.op1",
+        "ineq.v1.korea2012.op2",
+        "ineq.v1.korea2012.op3"
+      ]
     },
     {
       "id": "ineq.v1.korea2012.s2",
@@ -60,5 +104,5 @@
   "database_links": [],
   "teaching_evidence_status": "problem-based hypothesis; no student observations",
   "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
-  "annotation_status": "v1.0 original; detailed annotation pending"
+  "annotation_status": "v2.3 individual legacy card annotation; no student evidence"
 }

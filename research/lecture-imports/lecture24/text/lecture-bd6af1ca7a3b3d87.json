@@ -1,0 +1,22 @@
+{
+  "source_id": "lecture-bd6af1ca7a3b3d87",
+  "pages": [
+    {
+      "page": 1,
+      "text": "代数专题测试20261031\n参考答案\n第1 题\n令S = P2022\ni=1 ai，并记ui = ai + 2ai+1，其中下标按模2022 理解。由题设，\n2022\nX\ni=1\nui = 3S,\n2022\nX\ni=1\nu2\ni + S ≥38 · 2022.\n由柯西不等式，\n2022\nX\ni=1\nu2\ni ≥(u1 + · · · + u2022)2\n2022\n= 9S2\n2022.\n因此\n9S2\n2022 + S ≥38 · 2022.\n令t = S/2022，得到9t2 + t ≥38，即\n(t −2)(9t + 19) ≥0.\n因t ≥0，故t ≥2，从而S ≥4044。取a1 = · · · = a2022 = 2 时题设等号成立，且S = 4044。所以最\n小值为\n4044 .\n第2 题\n记y+ = max{y, 0}。对每个i，有\nmin{xi−1, xi} max{xi, xi+1}\nxi\n= min{xi−1, xi}\n+ min{xi−1, xi}\nxi\n(xi+1 −xi)+\n≤min{xi−1, xi} + (xi+1 −xi)+,\n因为0 < min{xi−1, xi}/xi ≤1。又\nmin{xi−1, xi} = xi −(xi −xi−1)+.\n求和并利用下标的循环性，得\nn\nX\ni=1\nmin{xi−1, xi} max{xi, xi+1}\nxi\n≤\nn\nX\ni=1\nxi −\nn\nX\ni=1\n(xi −xi−1)+ +\nn\nX\ni=1\n(xi+1 −xi)+\n=\nn\nX\ni=1\nxi = 1.\n证毕。\n第3 题\n令\nwj = j\nj\nX\nk=1\n1\nj2 + k2 = 1\nj\nj\nX\nk=1\n1\n1 + (k/j)2 .\n则题目左端为\n\f\f\fPn\nj=1 wjzj\n\f\f\f。函数f(x) = 1/(1 + x2) 在[0, 1] 上严格递减，因此\n1\n2 ≤wj <\nZ 1\n0\ndx\n1 + x2 = π\n4 .\n"
+    },
+    {
+      "page": 2,
+      "text": "其中w1 = 1/2，且当j ≥2 时wj > 1/2；另外由黎曼和收敛性，\nlim\nj→∞wj = π\n4 .\n令\nm = 1\n2\n\u00121\n2 + π\n4\n\u0013\n= π + 2\n8\n.\n利用Pn\nj=1 zj = 0，有\n\f\f\f\f\f\f\nn\nX\nj=1\nwjzj\n\f\f\f\f\f\f\n=\n\f\f\f\f\f\f\nn\nX\nj=1\n(wj −m)zj\n\f\f\f\f\f\f\n≤\nn\nX\nj=1\n|wj −m| |zj|.\n记c = (π −2)/8。由wj ∈[1/2, π/4) 可知|wj −m| ≤c；且对每个j ≥2，有|wj −m| < c。由于zj\n不全为零且总和为零，至少有一个j ≥2 满足zj ̸= 0。故上式实际上严格小于c Pn\nj=1 |zj|。\n最后证明常数不能再小。取\nz1 = 1,\nzn = −1,\nz2 = · · · = zn−1 = 0.\n则\n\f\f\fPn\nj=1 wjzj\n\f\f\f\nPn\nj=1 |zj|\n= wn −w1\n2\n−→1\n2\n\u0012π\n4 −1\n2\n\u0013\n= π −2\n8\n.\n因此所求最小常数为\nc = π −2\n8\n.\n第4 题\n先注意到数列\ncn = n\n2 + 3\n4\n满足\nc2\nn = c2\nn−1 + 2cn−1 −n\n2 .\n所以取a = 3/4、xn = cn，即可得到一列正实数解。\n下面证明任何0 < a < 3/4 都不可能。反设存在一列全为正数的解，令\nqn = cn −xn.\n由q0 = 3/4 −a > 0 以及\nc2\nn −x2\nn = c2\nn−1 −x2\nn−1 + 2(cn−1 −xn−1),\n归纳可知qn > 0 对所有n 成立。将xn = cn −qn 代入上式，整理得\nqn\n\u0012\nn + 3\n2 −qn\n\u0013\n= qn−1\n\u0012\nn + 5\n2 −qn−1\n\u0013\n.\n于是\n(qn −qn−1)\n\u0012\nn + 3\n2 −qn −qn−1\n\u0013\n= qn−1.\n(1)\n由于\nqn < cn = n\n2 + 3\n4,\nqn−1 < cn−1 = n\n2 + 1\n4,\n故式(1) 中第二个因子大于1/2，从而qn > qn−1 > 0。又该因子不超过n + 3/2，所以\nqn ≥qn−1\n\u0012\n1 +\n1\nn + 3/2\n\u0013\n.\n"
+    },
+    {
+      "page": 3,
+      "text": "连乘可得\nqn ≥q0\nn\nY\nk=1\n\u0012\n1 +\n1\nk + 3/2\n\u0013\n= q0\nn + 5/2\n5/2\n.\n令α = 2q0/5 > 0，则qn ≥αn。\n另一方面，由式(1)，对充分大的n，\nn + 3\n2 −qn −qn−1 ≤(1 −2α)n + α + 3\n2\n≤(1 −α)n.\n因此\nqn ≥qn−1\n\u0012\n1 +\n1\n(1 −α)n\n\u0013\n对所有充分大的n 成立。连乘可知存在常数C > 0，使\nqn ≥Cn 1/(1−α).\n因为1/(1 −α) > 1，这与qn < cn = n/2 + 3/4 矛盾。所以a < 3/4 不可能，所求最小值为\na = 3\n4 .\n第5 题\n记N = 2n。首先，由ak ≥1 及\nln ak = 2 ln ak−1 + ln\n \n1 +\nr\na2\nk−1\n!\n≤2 ln ak−1 + r\n（这里用了ln(1 + t) ≤t），迭代得\nln an ≤r(2n −1) = N −1\nN\n< 1.\n故an < e。\n下面证明bn > e。先由归纳法证明\nbk ≤(1 + s)2k−1.\n(2)\n当k = 0 时显然成立。若对k −1 成立，则\nbk = b2\nk−1 + s ≤(1 + s)2k−2 + s ≤(1 + s)2k−1,\n故(2) 成立。\n由递推式，\nln bn =\nn\nX\nk=1\n2n−k ln\n \n1 +\ns\nb2\nk−1\n!\n≥s\nn\nX\nk=1\n2n−k\nbk\n≥s\nn\nX\nk=1\n2n−k(1 + s)−(2k−1).\n(3)\n其中用了ln(1 + t) ≥t/(1 + t)，以及(2)。\n"
+    },
+    {
+      "page": 4,
+      "text": "对1 ≤k ≤n −1，利用(1 + s)−m ≥1 −ms（m ≥0），并保留(3) 中k = n 的一项，得到\nln bn ≥s\nn−1\nX\nk=1\n2n−k\u00001 −(2k −1)s\n\u0001\n+ s(1 + s)−(N−1)\n= 1 −n2 −2n + 2\n(N −n)2\n+ s(1 + s)−(N−1).\n又因为ln(1 + s) ≤s，且s(N −1) < 2，故\n(1 + s)−(N−1) ≥e−s(N−1) > e−2.\n因此\nln bn > 1 −n2 −2n + 2\n(N −n)2\n+\ne−2\nN −n > 1.\n最后一个不等式等价于N −n > e2(n2 −2n + 2)；当n ≥1000 时，N = 2n > 9n2 + n，而e2 < 9，故\n该不等式成立。于是ln bn > 1，即bn > e。\n综上，\nan < e < bn .\n"
+    }
+  ],
+  "warning": "PDF文本层不是公式权威转录；公式须对照原页。"
+}

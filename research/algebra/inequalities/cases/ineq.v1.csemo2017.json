@@ -19,15 +19,54 @@
   "operations": [
     {
       "id": "ineq.v1.csemo2017.op1",
-      "name": "补项换向"
+      "name": "补项换向",
+      "mathematical_content": "a_i a_{i+1}/(a_i+a_{i+1})=a_i−a_i²/(a_i+a_{i+1})",
+      "prerequisites": [
+        "补余项"
+      ],
+      "solution_id": "ineq.v1.csemo2017.s1",
+      "role": "breakthrough",
+      "four_dimensions": {
+        "knowledge": "补余项",
+        "operation": "a_i a_{i+1}/(a_i+a_{i+1})=a_i−a_i²/(a_i+a_{i+1})",
+        "discovery": "原上界改为减项下界。",
+        "understanding": "a_i+a_{i+1}>0。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.csemo2017.op2",
-      "name": "分式柯西下界"
+      "name": "分式柯西下界",
+      "mathematical_content": "Σ a_i²/(a_i+a_{i+1})≥A²/(A+B)",
+      "prerequisites": [
+        "分式柯西"
+      ],
+      "solution_id": "ineq.v1.csemo2017.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "分式柯西",
+        "operation": "Σ a_i²/(a_i+a_{i+1})≥A²/(A+B)",
+        "discovery": "分母和恰是两个重叠区间和。",
+        "understanding": "A=Σ_{i=1}^n a_i，B=Σ_{i=1}^n a_{i+1}。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.csemo2017.op3",
-      "name": "调和型和式"
+      "name": "调和型和式",
+      "mathematical_content": "Σ原分式≤A−A²/(A+B)=AB/(A+B)",
+      "prerequisites": [
+        "通分"
+      ],
+      "solution_id": "ineq.v1.csemo2017.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "通分",
+        "operation": "Σ原分式≤A−A²/(A+B)=AB/(A+B)",
+        "discovery": "得到目标中的调和型表达。",
+        "understanding": "乘 A+B>0 即原题。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     }
   ],
   "discovery": "柯西通常给平方分式下界；欲取上界，可将目标写为固定总量减去这种分式。",
@@ -42,11 +81,16 @@
       "proof": "令 A=Σa_i,B=Σa_{i+1}。将每项改写 a_i−a_i²/(a_i+a_{i+1})。柯西给平方分式和≥A²/(A+B)，因此目标分式和≤A−A²/(A+B)=AB/(A+B)。",
       "origin": "source-informed re-derivation",
       "section_status": "case-level only; proof-level mapping pending",
-      "strategy_group": null
+      "strategy_group": null,
+      "operation_ids": [
+        "ineq.v1.csemo2017.op1",
+        "ineq.v1.csemo2017.op2",
+        "ineq.v1.csemo2017.op3"
+      ]
     }
   ],
   "database_links": [],
   "teaching_evidence_status": "problem-based hypothesis; no student observations",
   "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
-  "annotation_status": "v1.0 original; detailed annotation pending"
+  "annotation_status": "v2.3 individual legacy card annotation; no student evidence"
 }

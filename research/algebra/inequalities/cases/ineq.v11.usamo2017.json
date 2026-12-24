@@ -2,7 +2,7 @@
   "id": "ineq.v11.usamo2017",
   "title": "USAMO 2017 P6",
   "statement": "a,b,c,d≥0，Σa=4。求 Σ_cyc a/(b³+4) 的最小值。",
-  "equality": "2/3；(2,2,0,0)及循环移位为取等见证；本档不穷尽全部取等点。",
+  "equality": "全部取等为 (2,2,0,0) 的四个循环移位。",
   "boundary": "局部界右侧在b>3可负，但乘a≥0仍合法；不能误要求右侧始终正。",
   "application_level": "constructive",
   "application_level_scope": "focal task, not learner measurement",
@@ -64,8 +64,10 @@
         "分式拆项"
       ],
       "teaching_comparison": "与原截线证书同一局部估计，区别在于如何发现；先拆成常数减非负分式，再用均值降幂。",
-      "source_pdf_pages": [],
-      "origin": "verified bank solution, shuzhimi 加试:2648; AI re-derived; original §2.6 proof association pending",
+      "source_pdf_pages": [
+        77
+      ],
+      "origin": "数之谜 加试:2648 的 AM–GM 证法；PDF p77 为同一局部补余证书的因式分解平行出处，非 AM–GM 原文。",
       "operation_ids": [
         "ineq.v11.usamo2017.v19.op1"
       ],
@@ -82,7 +84,8 @@
         "closure": "t=0另验；(2,2,0,0)取等",
         "termination": "不涉及迭代；有限代数或求和推导。"
       },
-      "mathematical_review": "AI re-derived from audit; not independently reviewed"
+      "mathematical_review": "AI re-derived from audit; not independently reviewed",
+      "parallel_source_note": "PDF p77 使用常数减分式及因式分解；数之谜使用 AM–GM；同一策略。"
     }
   ],
   "operations": [
@@ -173,5 +176,9 @@
       "question_sha256": "0d30929a282ccff9d18991dcf4701bca900db249ed9f2dfb82798169aa34e568"
     }
   ],
-  "annotation_status": "v1.1 detailed"
+  "annotation_status": "v1.1 detailed",
+  "equality_research": {
+    "proof": "局部余量 t(t+1)(t−2)²/[12(t³+4)]≥0，且总余量含 [4−(a+c)(b+d)]/12。取等当且仅当 a+c=b+d=2，且每个正数的后一项属于{0,2}。若某项在(0,2)，其对项也在(0,2)，两者均正，故另两项分别为0、2。那个2的后一项却在(0,2)，矛盾。于是各项仅0或2，每对对项恰一个2，得到四个循环移位。反向代入即验。",
+    "status": "AI re-derived; not independently reviewed"
+  }
 }

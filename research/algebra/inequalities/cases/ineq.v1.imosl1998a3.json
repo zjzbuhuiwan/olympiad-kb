@@ -19,15 +19,57 @@
   "operations": [
     {
       "id": "ineq.v1.imosl1998a3.op1",
-      "name": "分母因子反向补项"
+      "name": "分母因子反向补项",
+      "mathematical_content": "x³/[(1+y)(1+z)]+(1+y)/8+(1+z)/8≥3x/4",
+      "prerequisites": [
+        "AM–GM"
+      ],
+      "solution_id": "ineq.v1.imosl1998a3.s1",
+      "role": "breakthrough",
+      "four_dimensions": {
+        "knowledge": "AM–GM",
+        "operation": "x³/[(1+y)(1+z)]+(1+y)/8+(1+z)/8≥3x/4",
+        "discovery": "用分母两个因子作补项，乘积仅含 x³。",
+        "understanding": "系数1/8使补项总和可控。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "annotation_scope": "legacy operation identity retained; may overlap later annotated cards; not an independent step count"
     },
     {
       "id": "ineq.v1.imosl1998a3.op2",
-      "name": "循环消项"
+      "name": "循环消项",
+      "mathematical_content": "Σ补项=(3+x+y+z)/4",
+      "prerequisites": [
+        "循环计数"
+      ],
+      "solution_id": "ineq.v1.imosl1998a3.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "循环计数",
+        "operation": "Σ补项=(3+x+y+z)/4",
+        "discovery": "每个 1+x 出现两次。",
+        "understanding": "移项得到 Σ原项≥(x+y+z)/2−3/4。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "annotation_scope": "legacy operation identity retained; may overlap later annotated cards; not an independent step count"
     },
     {
       "id": "ineq.v1.imosl1998a3.op3",
-      "name": "乘积约束转和"
+      "name": "乘积约束转和",
+      "mathematical_content": "x+y+z≥3",
+      "prerequisites": [
+        "AM–GM"
+      ],
+      "solution_id": "ineq.v1.imosl1998a3.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "AM–GM",
+        "operation": "x+y+z≥3",
+        "discovery": "乘积1转换为和下界。",
+        "understanding": "全1使所有均值同时取等。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "annotation_scope": "legacy operation identity retained; may overlap later annotated cards; not an independent step count"
     },
     {
       "name": "三列整体合并",
@@ -159,7 +201,10 @@
       "operation_ids": [
         "ineq.v1.imosl1998a3.annotated1",
         "ineq.v1.imosl1998a3.annotated2",
-        "ineq.v1.imosl1998a3.annotated3"
+        "ineq.v1.imosl1998a3.annotated3",
+        "ineq.v1.imosl1998a3.op1",
+        "ineq.v1.imosl1998a3.op2",
+        "ineq.v1.imosl1998a3.op3"
       ],
       "method_links": [
         {
@@ -213,5 +258,5 @@
   ],
   "teaching_evidence_status": "problem-based hypothesis; no student observations",
   "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
-  "annotation_status": "v1.1 focal proof decomposed; original operations preserved"
+  "annotation_status": "v2.3 individual legacy card annotation; no student evidence"
 }

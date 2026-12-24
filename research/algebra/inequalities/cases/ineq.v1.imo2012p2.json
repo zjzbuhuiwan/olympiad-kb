@@ -21,15 +21,57 @@
   "operations": [
     {
       "id": "ineq.v1.imo2012p2.op1",
-      "name": "AM–GM 拆项配权"
+      "name": "AM–GM 拆项配权",
+      "mathematical_content": "(1+a_k)^k≥k^k a_k/(k−1)^{k−1}",
+      "prerequisites": [
+        "AM–GM"
+      ],
+      "solution_id": "ineq.v1.imo2012p2.s1",
+      "role": "breakthrough",
+      "four_dimensions": {
+        "knowledge": "AM–GM",
+        "operation": "(1+a_k)^k≥k^k a_k/(k−1)^{k−1}",
+        "discovery": "将1拆成 k−1 个相同小项。",
+        "understanding": "k≥2；等号 a_k=1/(k−1)。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "annotation_scope": "legacy operation identity retained; may overlap later annotated cards; not an independent step count"
     },
     {
       "id": "ineq.v1.imo2012p2.op2",
-      "name": "望远镜乘积"
+      "name": "望远镜乘积",
+      "mathematical_content": "∏_{k=2}^n k^k/(k−1)^{k−1}=n^n",
+      "prerequisites": [
+        "望远镜乘积"
+      ],
+      "solution_id": "ineq.v1.imo2012p2.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "望远镜乘积",
+        "operation": "∏_{k=2}^n k^k/(k−1)^{k−1}=n^n",
+        "discovery": "相邻指数完全相同可抵消。",
+        "understanding": "∏a_k=1 保持。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "annotation_scope": "legacy operation identity retained; may overlap later annotated cards; not an independent step count"
     },
     {
       "id": "ineq.v1.imo2012p2.op3",
-      "name": "排除共同等号"
+      "name": "排除共同等号",
+      "mathematical_content": "共同取等要求 ∏a_k=1/(n−1)!<1",
+      "prerequisites": [
+        "等号追踪"
+      ],
+      "solution_id": "ineq.v1.imo2012p2.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "等号追踪",
+        "operation": "共同取等要求 ∏a_k=1/(n−1)!<1",
+        "discovery": "检查各局部等号是否兼容。",
+        "understanding": "n≥3才严格；n=2是边界。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "annotation_scope": "legacy operation identity retained; may overlap later annotated cards; not an independent step count"
     },
     {
       "name": "拆分常数",
@@ -128,7 +170,10 @@
       "operation_ids": [
         "ineq.v1.imo2012p2.annotated1",
         "ineq.v1.imo2012p2.annotated2",
-        "ineq.v1.imo2012p2.annotated3"
+        "ineq.v1.imo2012p2.annotated3",
+        "ineq.v1.imo2012p2.op1",
+        "ineq.v1.imo2012p2.op2",
+        "ineq.v1.imo2012p2.op3"
       ],
       "method_links": [
         {
@@ -170,5 +215,5 @@
   ],
   "teaching_evidence_status": "problem-based hypothesis; no student observations",
   "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
-  "annotation_status": "v1.1 focal proof decomposed; original operations preserved"
+  "annotation_status": "v2.3 individual legacy card annotation; no student evidence"
 }

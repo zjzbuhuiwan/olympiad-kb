@@ -19,11 +19,37 @@
   "operations": [
     {
       "id": "ineq.v1.pol2024.op1",
-      "name": "幂次配权"
+      "name": "幂次配权",
+      "mathematical_content": "a⁵/x⁴+4x≥5a；b⁴/y³+3y≥4b；c³/z²+2z≥3c",
+      "prerequisites": [
+        "AM–GM"
+      ],
+      "solution_id": "ineq.v1.pol2024.s1",
+      "role": "breakthrough",
+      "four_dimensions": {
+        "knowledge": "AM–GM",
+        "operation": "a⁵/x⁴+4x≥5a；b⁴/y³+3y≥4b；c³/z²+2z≥3c",
+        "discovery": "指数5,4,3提示复制相应数量的分母变量。",
+        "understanding": "正数保证均值合法；取等分别 a=x,b=y,c=z。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.pol2024.op2",
-      "name": "线性约束消项"
+      "name": "线性约束消项",
+      "mathematical_content": "a⁵/x⁴+b⁴/y³+c³/z²≥5a+4b+3c−4x−3y−2z=x+y+z",
+      "prerequisites": [
+        "线性约束"
+      ],
+      "solution_id": "ineq.v1.pol2024.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "线性约束",
+        "operation": "a⁵/x⁴+b⁴/y³+c³/z²≥5a+4b+3c−4x−3y−2z=x+y+z",
+        "discovery": "权重正好与题设相同。",
+        "understanding": "不能将三个指数都误写为5。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     }
   ],
   "discovery": "题设系数5、4、3正好与三个幂次一致，局部界可按目标逆向设计。",
@@ -38,11 +64,15 @@
       "proof": "AM–GM 对 a⁵/x⁴ 与4个x得 a⁵/x⁴≥5a−4x；同理 b⁴/y³≥4b−3y，c³/z²≥3c−2z。相加，代入线性条件。",
       "origin": "source-informed re-derivation",
       "section_status": "case-level only; proof-level mapping pending",
-      "strategy_group": null
+      "strategy_group": null,
+      "operation_ids": [
+        "ineq.v1.pol2024.op1",
+        "ineq.v1.pol2024.op2"
+      ]
     }
   ],
   "database_links": [],
   "teaching_evidence_status": "problem-based hypothesis; no student observations",
   "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
-  "annotation_status": "v1.0 original; detailed annotation pending"
+  "annotation_status": "v2.3 individual legacy card annotation; no student evidence"
 }

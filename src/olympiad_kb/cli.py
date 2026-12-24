@@ -24,6 +24,7 @@ GROUPS = {
     "teaching": "olympiad_kb.teaching",
     "inequality": "olympiad_kb.inequality",
     "research": "olympiad_kb.research",
+    "lecture": "olympiad_kb.lecture",
 }
 
 HELP = """Olympiad-KB {version} — unified read-only CLI
@@ -37,7 +38,8 @@ Groups:
   inequality 115 节方法目录与出处映射：catalog / section / crosswalk / search / problem / stats
   research   不等式研究档案：stats / catalog / section / case / discover / search / profile /
              compare / transformation / supplements / proof-research / history / crosswalk /
-             bank-read / bank-search / verify-db
+             bank-read / bank-search / verify-db / methods / method-cases / audit
+  lecture    讲义导入候选（v2.4/v2.5）：stats / verify / list / search / case / review / variants
   search     跨板块统一检索：python3 kb.py search "柯西" [--limit N]
   lookup     跨模块题目身份联查：python3 kb.py lookup 加试:1025 [--full]
   coverage   知识覆盖率统计：python3 kb.py coverage [--section ID]

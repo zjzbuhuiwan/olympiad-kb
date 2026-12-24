@@ -22,15 +22,54 @@
   "operations": [
     {
       "id": "ineq.v1.romania2018.op1",
-      "name": "条件因式分解"
+      "name": "条件因式分解",
+      "mathematical_content": "a²+7=(a+b)(a+c)+4",
+      "prerequisites": [
+        "条件代入"
+      ],
+      "solution_id": "ineq.v1.romania2018.s1",
+      "role": "breakthrough",
+      "four_dimensions": {
+        "knowledge": "条件代入",
+        "operation": "a²+7=(a+b)(a+c)+4",
+        "discovery": "用 ab+bc+ca=3 构造两个相邻和。",
+        "understanding": "即使某变量0，(a+b)(a+c)>0 因 q=3。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.romania2018.op2",
-      "name": "二次 AM–GM"
+      "name": "二次 AM–GM",
+      "mathematical_content": "a²+7≥4√[(a+b)(a+c)]；a/√(UV)≤(a/U+a/V)/2",
+      "prerequisites": [
+        "AM–GM"
+      ],
+      "solution_id": "ineq.v1.romania2018.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "AM–GM",
+        "operation": "a²+7≥4√[(a+b)(a+c)]；a/√(UV)≤(a/U+a/V)/2",
+        "discovery": "先把和变成几何平均，再用倒数均值。",
+        "understanding": "a≥0，乘 a 不改变方向。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.romania2018.op3",
-      "name": "相同分母配对"
+      "name": "相同分母配对",
+      "mathematical_content": "Σ_cyc[a/(a+b)+a/(a+c)]=3",
+      "prerequisites": [
+        "配对"
+      ],
+      "solution_id": "ineq.v1.romania2018.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "配对",
+        "operation": "Σ_cyc[a/(a+b)+a/(a+c)]=3",
+        "discovery": "每对相反分子共享同一分母。",
+        "understanding": "分母正，得到3/8。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     }
   ],
   "discovery": "常数7=3+4；3来自条件，4用于构造平方根及最终成对求和。",
@@ -45,7 +84,12 @@
       "proof": "由条件 a²+7=(a+b)(a+c)+4≥4√[(a+b)(a+c)]。再由倒数 AM–GM 得 a/[4√((a+b)(a+c))]≤(a/(a+b)+a/(a+c))/8。循环配对，每对和1，共3对。",
       "origin": "source-informed re-derivation",
       "section_status": "case-level only; proof-level mapping pending",
-      "strategy_group": null
+      "strategy_group": null,
+      "operation_ids": [
+        "ineq.v1.romania2018.op1",
+        "ineq.v1.romania2018.op2",
+        "ineq.v1.romania2018.op3"
+      ]
     }
   ],
   "database_links": [
@@ -63,5 +107,5 @@
   ],
   "teaching_evidence_status": "problem-based hypothesis; no student observations",
   "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
-  "annotation_status": "v1.0 original; detailed annotation pending"
+  "annotation_status": "v2.3 individual legacy card annotation; no student evidence"
 }

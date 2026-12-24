@@ -1,0 +1,38 @@
+{
+ "schema": "olympiad-kb/lecture-imports-manifest@2.5",
+ "version": "2.5.0",
+ "updated": "2026-12-24",
+ "notice": "两批讲义导入候选（lecture24 / lecture25）各自独立，未做跨库去重；不能仅按编号判断同题。默认证明检索只限 reviewed_ai / approved_proofs；pending_review、false_original、missing_statement 仅研究可见。",
+ "batches": {
+  "lecture24": {
+   "path": "lecture24",
+   "version": "2.4.0-lecture-import-candidate",
+   "cases": 209,
+   "sources": 18,
+   "issues": 25,
+   "trusted_proofs": 12,
+   "label": "v2.4 lecture import candidate"
+  },
+  "lecture25": {
+   "path": "lecture25",
+   "version": "2.5-import-candidate",
+   "cases": 133,
+   "sources": 20,
+   "issues": 21,
+   "variants": 8,
+   "trusted_proofs": 9,
+   "label": "v2.5 lecture import candidate"
+  }
+ },
+ "totals": {
+  "cases": 342,
+  "sources": 38,
+  "issues": 46,
+  "variants": 8,
+  "trusted_proofs": 21
+ },
+ "proof_policy": {
+  "lecture24": "approved_proofs non-empty",
+  "lecture25": "status == reviewed_ai"
+ }
+}

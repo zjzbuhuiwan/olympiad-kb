@@ -21,15 +21,54 @@
   "operations": [
     {
       "id": "ineq.v1.cwmi2010.op1",
-      "name": "冻结主元"
+      "name": "冻结主元",
+      "mathematical_content": "t=b_k，Σa_i≤1−t，Σi²a_i≤10−k²t",
+      "prerequisites": [
+        "非负和"
+      ],
+      "solution_id": "ineq.v1.cwmi2010.s1",
+      "role": "breakthrough",
+      "four_dimensions": {
+        "knowledge": "非负和",
+        "operation": "t=b_k，Σa_i≤1−t，Σi²a_i≤10−k²t",
+        "discovery": "固定待估单项，扣除其占用的零阶与二阶矩。",
+        "understanding": "右端非负，因为是剩余容量上界。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.cwmi2010.op2",
-      "name": "剩余质量与矩估计"
+      "name": "剩余质量与矩估计",
+      "mathematical_content": "Σia_i=Σib_i≥kt",
+      "prerequisites": [
+        "一阶矩"
+      ],
+      "solution_id": "ineq.v1.cwmi2010.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "一阶矩",
+        "operation": "Σia_i=Σib_i≥kt",
+        "discovery": "两组一阶矩相等，单项给另一组下界。",
+        "understanding": "指标正、权重非负。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.cwmi2010.op3",
-      "name": "柯西消二次项"
+      "name": "柯西消二次项",
+      "mathematical_content": "(1−t)(10−k²t)≥(Σia_i)²≥k²t² ⇒ t≤10/(10+k²)",
+      "prerequisites": [
+        "柯西"
+      ],
+      "solution_id": "ineq.v1.cwmi2010.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "柯西",
+        "operation": "(1−t)(10−k²t)≥(Σia_i)²≥k²t² ⇒ t≤10/(10+k²)",
+        "discovery": "用 √a_i 和 i√a_i 连接三个矩。",
+        "understanding": "二次项恰好抵消；交换两组得 a_k 界。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     }
   ],
   "discovery": "先固定待估系数，再用其他变量满足的质量、一阶矩和二阶矩约束。",
@@ -44,11 +83,16 @@
       "proof": "固定 t=b_k。由柯西 (Σa_i)(Σi²a_i)≥(Σia_i)²。三个矩分别满足 Σa_i≤1−t，Σi²a_i≤10−k²t，Σia_i=Σib_i≥kt。故 (1−t)(10−k²t)≥k²t²，化简即 t≤10/(10+k²)。交换 a,b 得另一界。",
       "origin": "source-informed re-derivation",
       "section_status": "case-level only; proof-level mapping pending",
-      "strategy_group": null
+      "strategy_group": null,
+      "operation_ids": [
+        "ineq.v1.cwmi2010.op1",
+        "ineq.v1.cwmi2010.op2",
+        "ineq.v1.cwmi2010.op3"
+      ]
     }
   ],
   "database_links": [],
   "teaching_evidence_status": "problem-based hypothesis; no student observations",
   "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
-  "annotation_status": "v1.0 original; detailed annotation pending"
+  "annotation_status": "v2.3 individual legacy card annotation; no student evidence"
 }

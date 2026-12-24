@@ -7,7 +7,8 @@
   "application_level": "strategic",
   "application_level_scope": "focal task, not learner measurement",
   "sections": [
-    "5.9"
+    "5.9",
+    "4.3"
   ],
   "source": {
     "document": "代数不等式校对用稿",
@@ -21,7 +22,8 @@
       "id": "ineq.v12.cwmi2018.s1",
       "method": "把反向边分摊",
       "sections": [
-        "5.9"
+        "5.9",
+        "4.3"
       ],
       "proof": "令dᵢ=aᵢ−aᵢ₊₁≥0(i<n)。左端=Σ_{i<n}dᵢ(1/aᵢ₊₁−1/a₁)≤[1/(a₁aₙ)]Σdᵢ(a₁−aᵢ₊₁)。后和=Σaᵢ²−Σaᵢaᵢ₊₁=1/2Σ循环差平方。",
       "mechanism": "分式差与循环平方",
@@ -34,7 +36,8 @@
       ],
       "teaching_comparison": "按本解法的具体操作判断先修成本；不代表实际学生表现。",
       "source_pdf_pages": [
-        275
+        275,
+        180
       ],
       "origin": "source-informed re-derivation",
       "operation_ids": [
@@ -46,6 +49,17 @@
         {
           "section": "5.9",
           "relationship": "research association; not necessarily independent method"
+        }
+      ],
+      "source_occurrences": [
+        {
+          "section": "4.3",
+          "pdf_pages": [
+            180
+          ],
+          "relationship": "same_core_proof",
+          "document": "代数不等式校对用稿",
+          "review": "AI compared source proof; not independent or official"
         }
       ]
     }

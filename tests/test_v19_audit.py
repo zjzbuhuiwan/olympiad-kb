@@ -14,16 +14,16 @@ C=load('cases'); B={x['id']:x for x in C}; A=load('catalog'); X=load('crosswalk'
 class Revision(unittest.TestCase):
  def test_counts(self):
   self.assertEqual(len(C),246); self.assertEqual(len(A),115)
-  self.assertEqual(sum(len(c['solutions']) for c in C),275)
-  self.assertEqual(sum(len(c['operations']) for c in C),709)
-  self.assertEqual(sum('four_dimensions'in o for c in C for o in c['operations']),637)
+  self.assertEqual(sum(len(c['solutions']) for c in C),289)
+  self.assertEqual(sum(len(c['operations']) for c in C),723)
+  self.assertEqual(sum('four_dimensions'in o for c in C for o in c['operations']),723)
  def test_links(self):
   for c in C:
    for sec in c['sections']:
     self.assertIn(c['id'],next(s for s in A if s['id']==sec)['research_case_ids'])
    for s in c['solutions']:
     self.assertTrue(set(s.get('operation_ids',[])) <= {o['id'] for o in c['operations']})
-  self.assertEqual(len({s['id'] for c in C for s in c['solutions']}),275)
+  self.assertEqual(len({s['id'] for c in C for s in c['solutions']}),289)
  def test_indicator(self):
   for u,v in itertools.product(range(-5,6),repeat=2):
    self.assertEqual(abs(u-v),sum(abs(int(u>t)-int(v>t)) for t in range(-5,5)))
@@ -72,7 +72,7 @@ class Revision(unittest.TestCase):
    self.assertEqual(sum(min(i+1,j+1)*x[i]*x[j] for i in range(4) for j in range(4)),sum(sum(x[k:])**2 for k in range(4)))
   for a,b in itertools.product([F(1,3),F(1),F(2),F(5)],repeat=2):
    c=1/(a*b);self.assertEqual(1/(1+a+a*b)+1/(1+b+b*c)+1/(1+c+c*a),1)
-  self.assertEqual(len(load('method-research-v19')),8)
+  self.assertEqual(len(load('method-research-v19')),12)
  def test_db(self):
   with sqlite3.connect(paths.SOURCES/'databases'/'shuzhimi.db') as db:
    for cid,sid in [('ineq.v18.gaolian2025p2','加试:843'),('ineq.v11.usamo2017','加试:2648')]:

@@ -1,0 +1,19 @@
+{
+  "release": "2.5-import-candidate",
+  "scope": "本批20份PDF的独立导入增量，未合并历史仓库",
+  "source_count": 20,
+  "page_count": 289,
+  "case_slots": 133,
+  "present_statement_count": 131,
+  "status_counts": {
+    "pending_review": 113,
+    "replacement_candidate": 1,
+    "false_original": 8,
+    "reviewed_ai": 9,
+    "missing_statement": 2
+  },
+  "issues": 21,
+  "unique_source_hashes": 20,
+  "default_proof_status": "reviewed_ai",
+  "historical_merge": "pending"
+}

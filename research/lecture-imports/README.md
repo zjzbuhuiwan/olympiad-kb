@@ -1,0 +1,85 @@
+# 讲义导入候选（research/lecture-imports）
+
+本目录收录两批**讲义导入候选**：
+
+- `lecture24/` — v2.4 讲义导入候选（原 `Olympiad-KB-v2.4-lecture-import`）
+- `lecture25/` — v2.5 讲义导入候选（原 `Olympiad-KB-v2.5-lecture-import`）
+
+> 这是**导入身份**，不是全库 canonical 题号；两批之间、与 `research/algebra/inequalities/` 之间都**尚未**做跨库去重。
+> 不能仅按编号或关键词合并。`IMPORT_POLICY.md` 是持续导入规则（来自 v2.5）。
+
+## 数据规模
+
+| 批次 | 案例/题号位置 | 来源文件 | 纠错/问题记录 | 默认可见证明 |
+|---|---:|---:|---:|---:|
+| lecture24 | 209 | 18（含 2 个 .tex） | 25 | 12（`approved_proofs` 非空） |
+| lecture25 | 133（131 有题面，2 缺失） | 20 PDF | 21 | 9（`status == reviewed_ai`） |
+| **合计** | **342** | **38** | **46** | **21** |
+
+另：lecture25 有 **8 条修订线索**（`data/variants.json`，仅候选）；lecture24 的 `review_status` 分布：
+`pending` 174、`needs_review` 20、`AI_rederived_complete` 10、`counterexample_verified` 2、`revised_variant_only` 2、`proof_error_verified` 1。
+lecture25 的 `status` 分布：`pending_review` 113、`reviewed_ai` 9、`false_original` 8、`missing_statement` 2、`replacement_candidate` 1。
+
+## 系列
+
+- lecture24：algebra100（89）、functional（41）、inequality_training（30）、complex61_80（20）、polynomial（18）、inequality_test_20261031（6）、algebra_test_20261031（5）
+- lecture25：basic-ineq（52）、lingyu-ineq（25）、yipai-algebra（20）、algebra100（15）、complex-poly-l6（13）、algebra-four-202611（4）、mock-20261107（4）
+
+**同系列不同批次的编号不是同一题**（例如 lecture24 的 algebra100 与 lecture25 的 algebra100；同名系列也可能版本不同）。
+
+## 状态门控（务必遵守）
+
+- lecture24 默认视图：仅 `approved_proofs` 非空的记录（本轮 12 条）。`pending` / `needs_review` / 已确认错误原文等只供研究检索（`--research`）。
+- lecture25 默认视图：仅 `status == reviewed_ai`（9 条）。`replacement_candidate` 只是替换候选，不与历史主档合并；`pending_review`（113）证明为空；`false_original`（8）是原题错误，正式证明为空；`missing_statement`（2）无题面。
+- `reviewed_ai` / `approved_proofs` **只是本轮 AI 复导**，不是独立专家认证；没有学生实证。
+
+## 目录
+
+```
+research/lecture-imports/
+  README.md                 本文件
+  IMPORT_POLICY.md          持续导入规则（v2.5）
+  manifest.json             两批合并统计（cases/sources/issues/variants/trusted_proofs）
+  lecture24/
+    data/cases.json          209 条（JSON 列表；导入身份）
+    data/sources.json        18 个来源（sha256）
+    data/issues.json         25 条
+    sources/                 18 份原始文件（PDF/TeX）
+    text/                    按来源 id 的页级文本/原 TeX
+    manifest.json, audit.md, origin-README.md
+  lecture25/
+    data/cases.json          133 条
+    data/sources.json        20 个来源
+    data/issues.json         21 条
+    data/variants.json       8 条修订线索（候选）
+    sources/                 20 份 PDF
+    text/                    20 个页级文本 JSON
+    manifest.json, audit.md, origin-README.md, origin-SKILL.md
+```
+
+原包的 `lecture_kb.sqlite` 是派生快照，未入库（JSON 与 text 才是源数据）；原 `kb.py` 已由统一入口 `kb.py lecture` 取代。
+
+## 查询
+
+```bash
+python3 kb.py lecture stats
+python3 kb.py lecture verify
+python3 kb.py lecture list                          # 默认仅默认可见（reviewed_ai/approved）
+python3 kb.py lecture list --research --series functional
+python3 kb.py lecture list --batch lecture25 --research --series basic-ineq --limit 5
+python3 kb.py lecture search "抽屉原理"
+python3 kb.py lecture search "柯西" --research
+python3 kb.py lecture case lecture24.algebra100.038
+python3 kb.py lecture case lecture24.algebra100.001 --research   # 默认视图会拒绝 pending
+python3 kb.py lecture review --batch lecture25
+python3 kb.py lecture variants
+```
+
+`kb.py lecture verify` 会校验来源 SHA-256、唯一 id、页/行文本指纹（lecture25）等。
+
+## 边界与待办
+
+- 未做跨库去重；342 是题号位置，不是净新增题数。
+- 原讲义中的错误仅用于追溯，不进入可信证明表；`false_original` / `counterexample_verified` / `proof_error_verified` 等必须保留原状态。
+- 未取到历史主档的修订题（如 `algebra100.038` 的 replacement_candidate）只作候选，不覆盖旧主档。
+- 继续推进需按 `IMPORT_POLICY.md` 逐条数学复核；AI 复导/自动检查不等于独立审校。

@@ -8,7 +8,8 @@
   "application_level_scope": "focal task, not learner measurement",
   "sections": [
     "5.5",
-    "5.9"
+    "5.9",
+    "7.4"
   ],
   "source": {
     "document": "代数不等式校对用稿",
@@ -89,6 +90,41 @@
         {
           "section": "5.9",
           "relationship": "research association; not necessarily independent method"
+        }
+      ]
+    },
+    {
+      "id": "ineq.v12.vietnam2008.v23.s1",
+      "method": "平移最小元与完全平方",
+      "proof": "不妨 x=min。平移到(0,y−x,z−x) 不改变左端；原 Q=xy+yz+zx 与新 Q′=(y−x)(z−x) 之差=x(2y+2z−x)≥0，故只需证更强的平移后界。重记 y,z>0 且 y≠z，乘正分母 y²z²(y−z)² 后，左减右的分子为 (y²−3yz+z²)²≥0。取等要求原 x=0，且 y/z=(3±√5)/2；及所有排列。",
+      "mechanism": "差分目标具有平移不变性，先把最小元移到边界。",
+      "strategy_group": "差平方重组",
+      "strategy_status": "proof_variant",
+      "prerequisites": [
+        "平移",
+        "通分配方"
+      ],
+      "teaching_comparison": "平移后右端变强；与差积配方同一边界化机制。",
+      "origin": "source-informed AI re-derivation, v2.3",
+      "operation_ids": [
+        "ineq.v12.vietnam2008.v23.s1.op1"
+      ],
+      "mathematical_review": "AI re-derived; not independently reviewed",
+      "sections": [
+        "7.4"
+      ],
+      "source_pdf_pages": [
+        331
+      ],
+      "source_occurrences": [
+        {
+          "section": "7.4",
+          "pdf_pages": [
+            331
+          ],
+          "relationship": "proof_variant",
+          "document": "代数不等式校对用稿",
+          "review": "AI compared source proof; not independent or official"
         }
       ]
     }
@@ -177,6 +213,24 @@
         "operation": "(A+B+C)²≥4A(B+C)=4/P",
         "discovery": null,
         "understanding": "与主解均利用同一差积"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v12.vietnam2008.v23.s1.op1",
+      "name": "平移最小元与完全平方",
+      "solution_id": "ineq.v12.vietnam2008.v23.s1",
+      "role": "breakthrough",
+      "mathematical_content": "(y²−3yz+z²)²≥0",
+      "prerequisites": [
+        "平移",
+        "通分配方"
+      ],
+      "four_dimensions": {
+        "knowledge": "平移；通分配方",
+        "operation": "(y²−3yz+z²)²≥0",
+        "discovery": "差分目标具有平移不变性，先把最小元移到边界。",
+        "understanding": "平移后右端变强；与差积配方同一边界化机制。"
       },
       "teaching_status": "research hypothesis; no student evidence"
     }

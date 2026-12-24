@@ -38,9 +38,16 @@ def collect_counts():
     supp = store.load_supplements()
     tools = store.read_json(paths.INEQUALITIES / "tools.json")
     methods = store.read_json(paths.INEQUALITIES / "method-research.json")
-    headings = store.read_json(paths.INEQUALITIES / "audit" / "body-headings-v19.json")
+    headings = store.read_json(paths.INEQUALITIES / "audit" / "body-headings-v23.json")
     hp = store.read_json(paths.INEQUALITIES / "history" / "pages.json")
     hi = store.read_json(paths.INEQUALITIES / "history" / "index-candidates.json")
+    from . import lecture as _lecture
+    _lb = _lecture.load_all()
+    lec_counts = {"cases": sum(len(b["cases"]) for b in _lb.values()),
+                  "sources": sum(len(b["sources"]) for b in _lb.values()),
+                  "issues": sum(len(b["issues"]) for b in _lb.values()),
+                  "variants": sum(len(b["variants"]) for b in _lb.values()),
+                  "trusted_proofs": sum(_lecture.visible(c, bid) for bid, b in _lb.items() for c in b["cases"])}
     return {
         "knowledge_nodes": len(k),
         "pedagogy_problems": len(p),
@@ -58,6 +65,11 @@ def collect_counts():
         "research_supplements": len(supp),
         "history_pages": len(hp),
         "history_index_entries": len(hi),
+        "lecture_import_cases": lec_counts["cases"],
+        "lecture_import_sources": lec_counts["sources"],
+        "lecture_import_issues": lec_counts["issues"],
+        "lecture_import_variants": lec_counts["variants"],
+        "lecture_import_trusted_proofs": lec_counts["trusted_proofs"],
     }
 
 
@@ -90,7 +102,7 @@ def run(mode: str = "dev"):
     prof = store.load_profiles()
     tools = store.read_json(paths.INEQUALITIES / "tools.json")
     methods = store.read_json(paths.INEQUALITIES / "method-research.json")
-    headings = store.read_json(paths.INEQUALITIES / "audit" / "body-headings-v19.json")
+    headings = store.read_json(paths.INEQUALITIES / "audit" / "body-headings-v23.json")
     for name, rows in (("knowledge", k), ("pedagogy_operations", op),
                        ("pedagogy_problems", p), ("pedagogy_solutions", s),
                        ("research_profiles", prof), ("research_tools", tools),
@@ -146,10 +158,10 @@ def run(mode: str = "dev"):
         check(m.get("section") in secids, "method -> unknown section id: " + m["id"])
         check(all(x in cid for x in m.get("case_ids", [])), "method -> unknown case id: " + m["id"])
         check(bool(m.get("principle")) and bool(m.get("proof")), "method missing principle/proof: " + m["id"])
-    check(len(headings) == 824, "body-headings-v19.json count != 824")
+    check(len(headings) == 824, "body-headings-v23.json count != 824")
     check(all(h.get("section") in secids for h in headings), "body heading -> unknown section")
     check(all(x in cid for h in headings for x in h.get("case_ids", [])), "body heading -> unknown case id")
-    audit = store.read_json(paths.INEQUALITIES / "audit" / "audit-v19.json")
+    audit = store.read_json(paths.INEQUALITIES / "audit" / "audit-v23.json")
     check(audit.get("body_heading_count") == len(headings), "audit body_heading_count mismatch")
     check(sum(audit.get("heading_status_counts", {}).values()) == len(headings), "audit heading status counts mismatch")
     for t in tools:
@@ -171,6 +183,27 @@ def run(mode: str = "dev"):
     xwalk = store.load_json_relative("crosswalk/source-labels.json")
     check(all(c in cid for x in xwalk for c in x.get("case_ids", [])), "crosswalk -> unknown case id")
 
+    # v2.3: compare exact bank-link identities, not totals.
+    case_links = {(c["id"], l["bank"], l["source_id"]) for c in cases for l in c.get("database_links", [])}
+    cross_links = {(i, l["bank"], l["source_id"]) for r in xwalk for i in r.get("case_ids", [])
+                   for l in r.get("checked_links", [])}
+    check(case_links == cross_links, "case/crosswalk checked link identity mismatch")
+    check(all(bool(r.get("checked_links")) == (r.get("status") == "case_statement_links_checked") for r in xwalk),
+          "crosswalk checked status mismatch")
+    from collections import Counter
+    check(dict(Counter(h["status"] for h in headings)) == audit["heading_status_counts"], "current heading status mismatch")
+    relations = store.read_json(paths.INEQUALITIES / "method-relations.json")
+    types = {"direct_application", "auxiliary_application", "alternative_solution", "related_mechanism", "source_section_only"}
+    solmap = {s["id"]: c["id"] for c in cases for s in c["solutions"]}
+    check(all(r["case_id"] in cid and r["section"] in secids and r["relationship"] in types
+              and (not r.get("solution_id") or solmap.get(r["solution_id"]) == r["case_id"])
+              for r in relations), "typed method relation invalid")
+    check(all(r.get("solution_id") for r in relations if r["relationship"] in
+              {"direct_application","auxiliary_application","alternative_solution"}), "method application missing proof")
+    check(all(m.get("case_relations") == [r for r in relations if r["section"] == m["section"]]
+              for m in methods), "method relation projection stale")
+    check(all(all(k in o.get("four_dimensions", {}) for k in ("knowledge","operation","discovery","understanding"))
+              for c in cases for o in c["operations"]), "incomplete four-dimensional operation")
     # ---- identity index ---------------------------------------------------
     if paths.IDENTITY_INDEX.exists():
         ident = store.read_json(paths.IDENTITY_INDEX)
@@ -215,6 +248,12 @@ def run(mode: str = "dev"):
             check(f.exists(), "fingerprinted file missing: " + rel)
             if f.exists():
                 check(_sha256(f) == digest, "fingerprint mismatch: " + rel)
+
+    # ---- lecture imports (v2.4/v2.5) ------------------------------------
+    from . import lecture as _lecture
+    _lv = _lecture.verify()
+    if not _lv["ok"]:
+        errors.extend("lecture import: " + e for e in _lv["errors"][:20])
 
     # ---- main tree cleanliness (both modes, cheap) ----------------------
     legacy_like = []

@@ -7,7 +7,8 @@
   "application_level": "strategic",
   "application_level_scope": "focal task, not learner measurement",
   "sections": [
-    "4.5"
+    "4.5",
+    "1.6"
   ],
   "source": {
     "document": "代数不等式校对用稿",
@@ -20,7 +21,8 @@
     {
       "method": "依符号统一分母",
       "sections": [
-        "4.5"
+        "4.5",
+        "1.6"
       ],
       "proof": "对a,b,c>0，令D=ac+2bc+b²,E=(a+b)(b+c)，E−D=b(a−c)。故 (a−c)/D−(a−c)/E=b(a−c)²/(DE)≥0。后者的基准分式=(1/(b+c)−1/(a+b))，循环相加为0。等号要求x_i=x_{i+2}。",
       "mechanism": "符号配权与望远镜",
@@ -30,7 +32,8 @@
       ],
       "teaching_comparison": "与IMO2005 P3的符号配权共享机制，但这里局部基准为循环差。",
       "source_pdf_pages": [
-        187
+        187,
+        41
       ],
       "origin": "source-informed independent re-derivation",
       "id": "ineq.v11.russian2020.s1",
@@ -44,6 +47,17 @@
         {
           "section": "4.5",
           "relationship": "source-informed research association"
+        }
+      ],
+      "source_occurrences": [
+        {
+          "section": "1.6",
+          "pdf_pages": [
+            41
+          ],
+          "relationship": "same_core_proof",
+          "document": "代数不等式校对用稿",
+          "review": "AI compared source proof; not independent or official"
         }
       ]
     }

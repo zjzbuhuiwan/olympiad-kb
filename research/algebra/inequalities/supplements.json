@@ -13,7 +13,16 @@
     "mechanism": "固定积的两项柯西下界及互逆配组",
     "proof": "对x,y>0，(1+x)²≤(1+xy)(1+x/y)，由柯西得到1/(1+x)²≥y/[(1+xy)(x+y)]。交换x,y再相加，得1/(1+x)²+1/(1+y)²≥1/(1+xy)。用于(a,b),(c,d)，因(ab)(cd)=1，右端相加恒1。等号要求两对各自x=y=1，故全1。",
     "comparison": "比v1.4固定积的二次函数法显著简洁，但得到的局部界通常不是固定积的最优界；旧证明仍有研究局部最小值及可行顶点的用途。",
-    "review": "AI re-derived from source; no independent review"
+    "review": "AI re-derived from source; no independent review",
+    "source_occurrences": [
+      {
+        "section": "2.3",
+        "pdf_pages": [
+          66
+        ],
+        "relationship": "same_proof"
+      }
+    ]
   },
   {
     "id": "ineq.v15.supp.imo2008p2",

@@ -19,19 +19,71 @@
   "operations": [
     {
       "id": "ineq.v1.imosl2018.op1",
-      "name": "Hölder 三因子分解"
+      "name": "Hölder 三因子分解",
+      "mathematical_content": "S³≤[Σ(a+7)]·[Σ a/(a+7)]·[Σ1/(b+7)]",
+      "prerequisites": [
+        "Hölder"
+      ],
+      "solution_id": "ineq.v1.imosl2018.s1",
+      "role": "breakthrough",
+      "four_dimensions": {
+        "knowledge": "Hölder",
+        "operation": "S³≤[Σ(a+7)]·[Σ a/(a+7)]·[Σ1/(b+7)]",
+        "discovery": "在根号内乘除 a+7，得到可求和的三个因子。",
+        "understanding": "Σ(a+7)=128，循环倒数和不变。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.imosl2018.op2",
-      "name": "互补和式"
+      "name": "互补和式",
+      "mathematical_content": "T=Σ1/(a+7)，Σ a/(a+7)=4−7T",
+      "prerequisites": [
+        "补余项"
+      ],
+      "solution_id": "ineq.v1.imosl2018.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "补余项",
+        "operation": "T=Σ1/(a+7)，Σ a/(a+7)=4−7T",
+        "discovery": "分子 a=(a+7)−7。",
+        "understanding": "T>0，且4−7T≥0。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.imosl2018.op3",
-      "name": "二次配方"
+      "name": "二次配方",
+      "mathematical_content": "(4−7T)T=4/7−7(T−2/7)²≤4/7",
+      "prerequisites": [
+        "配方"
+      ],
+      "solution_id": "ineq.v1.imosl2018.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "配方",
+        "operation": "(4−7T)T=4/7−7(T−2/7)²≤4/7",
+        "discovery": "两个互补因子变为单变量二次式。",
+        "understanding": "S³≤512/7，开立方得8/∛7。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.imosl2018.op4",
-      "name": "共同等号验证"
+      "name": "共同等号验证",
+      "mathematical_content": "(a,b,c,d)=(1,49,1,49)，T=2/7",
+      "prerequisites": [
+        "等号构造"
+      ],
+      "solution_id": "ineq.v1.imosl2018.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "等号构造",
+        "operation": "(a,b,c,d)=(1,49,1,49)，T=2/7",
+        "discovery": "令相邻两值交替，使三组 Hölder 因子比例一致。",
+        "understanding": "和100且三列比例可直接核验，不能仅验证T。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     }
   ],
   "discovery": "将分式拆出 a/(a+7) 以与逆数和建立线性关系。",
@@ -46,11 +98,17 @@
       "proof": "Hölder 对三因子 a+7,a/(a+7),1/(b+7)（循环）给 S³≤128(4−7T)T，其中 T=Σ1/(a+7)。二次配方得 (4−7T)T≤4/7，故 S≤8/∛7。取 (1,49,1,49)，三列因子成比例且 T=2/7。",
       "origin": "source-informed re-derivation",
       "section_status": "case-level only; proof-level mapping pending",
-      "strategy_group": null
+      "strategy_group": null,
+      "operation_ids": [
+        "ineq.v1.imosl2018.op1",
+        "ineq.v1.imosl2018.op2",
+        "ineq.v1.imosl2018.op3",
+        "ineq.v1.imosl2018.op4"
+      ]
     }
   ],
   "database_links": [],
   "teaching_evidence_status": "problem-based hypothesis; no student observations",
   "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
-  "annotation_status": "v1.0 original; detailed annotation pending"
+  "annotation_status": "v2.3 individual legacy card annotation; no student evidence"
 }

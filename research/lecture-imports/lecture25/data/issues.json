@@ -1,0 +1,170 @@
+[
+  {
+    "case_id": "basic-ineq.216",
+    "kind": "missing_statement",
+    "note": "讲义明确记载原题集跳过此题号；不生成题面、答案或证明。",
+    "source": "不等式基础真题训练211-222_深度解析.pdf",
+    "page_start": 8,
+    "page_end": 8
+  },
+  {
+    "case_id": "basic-ineq.217",
+    "kind": "missing_statement",
+    "note": "讲义明确记载原题集跳过此题号；不生成题面、答案或证明。",
+    "source": "不等式基础真题训练211-222_深度解析.pdf",
+    "page_start": 8,
+    "page_end": 9
+  },
+  {
+    "case_id": "basic-ineq.170",
+    "kind": "false_original_statement",
+    "note": "原式第二项非齐次；取 (a,b,c)=(1/10,1/5,3/10)，原式左端为 63/20<5。讲义另有齐次修正版，不能当作原题。",
+    "source": "不等式基础真题训练161-170_深度解析.pdf",
+    "page_start": 16,
+    "page_end": 17
+  },
+  {
+    "case_id": "basic-ineq.178",
+    "kind": "false_original_statement",
+    "note": "原式含 a^4−4b²c²；取 a=b=c=1，循环和为 −9/2<0。修正版改为 a^4−b²c²，另待复证。",
+    "source": "不等式基础真题训练171-180_深度解析.pdf",
+    "page_start": 10,
+    "page_end": 12
+  },
+  {
+    "case_id": "basic-ineq.214",
+    "kind": "false_original_statement",
+    "note": "讲义记录原式右方括号外漏平方；n=1、a1=2013 时原式不成立。修订版独立待核。",
+    "source": "不等式基础真题训练211-222_深度解析.pdf",
+    "page_start": 5,
+    "page_end": 7
+  },
+  {
+    "case_id": "lingyu-ineq.086",
+    "kind": "false_original_statement",
+    "note": "严格不等式在所有 a_i=0 时失败（0<0）。补充不全为零的版本另待复证。",
+    "source": "Lingyu_86-90.pdf",
+    "page_start": 1,
+    "page_end": 3
+  },
+  {
+    "case_id": "lingyu-ineq.095",
+    "kind": "false_original_statement",
+    "note": "n=2、a=(1,2)、b=(2,1)，原式左端1、右端4。对称化修订属于研究建议。",
+    "source": "Lingyu_91-95_XeLaTeX.pdf",
+    "page_start": 6,
+    "page_end": 7
+  },
+  {
+    "case_id": "lingyu-ineq.097",
+    "kind": "false_original_statement",
+    "note": "N=3、n=m=1、a_i=1 时原式左端1/2、右端3/2；n>N 还会出现未定义下标。修订求和上限为 N，另待复证。",
+    "source": "凌禹不等式_96-100题解析_修订版.pdf",
+    "page_start": 4,
+    "page_end": 6
+  },
+  {
+    "case_id": "lingyu-ineq.100",
+    "kind": "false_original_statement",
+    "note": "n=2、a=(2,1)、b=(1,1) 时原式左端2/3、右端1。将固定 a1 改为 ai 是待核修订。",
+    "source": "凌禹不等式_96-100题解析_修订版.pdf",
+    "page_start": 12,
+    "page_end": 15
+  },
+  {
+    "case_id": "algebra100.042",
+    "kind": "false_original_statement",
+    "note": "单位圆上的根不必是单位根。取 α=√2，P(z)=z²−2cos(2πα)z+1，f(x)=cos(2παx)+cos(2π(α+1)x)。有界且满足 P 所对应平移方程；若 T>0 为周期，f(T)=2 迫使 αT 与 (α+1)T 都为整数，进而 T 与 √2T 同为整数，矛盾。",
+    "source": "Algebra100Problems_41-45题解析_教学修订版.pdf",
+    "page_start": 7,
+    "page_end": 12
+  },
+  {
+    "case_id": "basic-ineq.172",
+    "kind": "review_required",
+    "note": "讲义说明题号后含上一题孤立推导式；本档仅索引后续 a,b,c 命题。",
+    "source": "不等式基础真题训练171-180_深度解析.pdf",
+    "page_start": 3,
+    "page_end": 4
+  },
+  {
+    "case_id": "basic-ineq.189",
+    "kind": "review_required",
+    "note": "实数根式要求 0<d≤1；须核对原题定义域。",
+    "source": "Inequalities_181-190_Analysis.pdf",
+    "page_start": 11,
+    "page_end": 13
+  },
+  {
+    "case_id": "basic-ineq.215",
+    "kind": "review_required",
+    "note": "讲义指出参考证明串题；拒绝旧参考证明，现有重写解答待复证。",
+    "source": "不等式基础真题训练211-222_深度解析.pdf",
+    "page_start": 7,
+    "page_end": 8
+  },
+  {
+    "case_id": "lingyu-ineq.089",
+    "kind": "review_required",
+    "note": "原平方和上限 n 与100个变量不一致；讲义采用100，题面版本待确认。",
+    "source": "Lingyu_86-90.pdf",
+    "page_start": 7,
+    "page_end": 10
+  },
+  {
+    "case_id": "lingyu-ineq.090",
+    "kind": "review_required",
+    "note": "循环下标 x_{n+1}=x_1 是讲义解释，待核原件。",
+    "source": "Lingyu_86-90.pdf",
+    "page_start": 10,
+    "page_end": 11
+  },
+  {
+    "case_id": "yipai-algebra.084",
+    "kind": "review_required",
+    "note": "原式有负幂，为 Laurent 多项式；零点讨论须限定 z≠0。",
+    "source": "易湃代数第81-90题_深度解析.pdf",
+    "page_start": 10,
+    "page_end": 13
+  },
+  {
+    "case_id": "mock-20261107.001",
+    "kind": "review_required",
+    "note": "讲义补充 G≠D；另使用外公切线交点有限等非退化条件。未完成几何复证。",
+    "source": "全国高中数学联赛模拟20261107_加试部分参考解答及评分标准.pdf",
+    "page_start": 1,
+    "page_end": 3
+  },
+  {
+    "case_id": "mock-20261107.003",
+    "kind": "review_required",
+    "note": "讲义依赖 Tao 对数平均 Elliott 定理，并将奇素因子解释为不同奇素因子；定理适用性及题意待核，不作联赛标准解。",
+    "source": "全国高中数学联赛模拟20261107_加试部分参考解答及评分标准.pdf",
+    "page_start": 6,
+    "page_end": 7
+  },
+  {
+    "case_id": "algebra-four-202611.001",
+    "kind": "review_required",
+    "note": "讲义标为修订旧题；旧题版本未提供，暂不替换旧档。",
+    "source": "代数竞赛四题_修订与新题_完整解析.pdf",
+    "page_start": 2,
+    "page_end": 5
+  },
+  {
+    "case_id": "basic-ineq.209",
+    "kind": "review_required",
+    "note": "讲义称补全原参考解的关键分式步骤；目前未独立复证。",
+    "source": "不等式基础真题训练201-210_深度解析.pdf",
+    "page_start": 10,
+    "page_end": 12
+  },
+  {
+    "case_id": "basic-ineq.201",
+    "kind": "source_answer_correction",
+    "note": "讲义将参考答案4修正为−4；本轮通过展开及取等复核。",
+    "source": "不等式基础真题训练201-210_深度解析.pdf",
+    "page_start": 2,
+    "page_end": 3
+  }
+]

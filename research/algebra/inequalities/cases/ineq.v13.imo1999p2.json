@@ -7,7 +7,8 @@
   "application_level": "constructive",
   "application_level_scope": "focal task, not learner measurement",
   "sections": [
-    "7.5"
+    "7.5",
+    "7.6"
   ],
   "source": {
     "document": "代数不等式校对用稿",
@@ -58,6 +59,49 @@
         "closure": "合并仍非负",
         "termination": "正项数减1至2"
       }
+    },
+    {
+      "id": "ineq.v13.imo1999p2.v23.s1",
+      "method": "半区间凸性与优超",
+      "proof": "全零显然，否则归一 Σx_i=1，F=Σφ(x_i)，φ(t)=t³(1−t)，φ″(t)=6t(1−2t)，在[0,1/2]严格凸。若所有 x_i≤1/2，则 (1/2,1/2,0,…) 优超 x，Karamata 给 F≤2φ(1/2)=1/8，严格凸性保证等号仅两项1/2。若某 a>1/2，余项和 t=1−a<1/2，(t,0,…) 优超余项，故 F≤φ(a)+φ(t)=at(a²+t²)=[1−(a−t)^4]/8<1/8。恢复齐次性得 C=1/8，等号全零或恰两相等正项。",
+      "mechanism": "目标可写为单变量函数和；先识别凸性有效区间。",
+      "strategy_group": "ineq.v13.imo1999p2.v23.strategy",
+      "strategy_status": "alternative_solution",
+      "prerequisites": [
+        "凸性",
+        "优超",
+        "齐次归一"
+      ],
+      "teaching_comparison": "不能全域套 Karamata；大于1/2的项必须单独保留。",
+      "origin": "source-informed AI re-derivation, v2.3",
+      "operation_ids": [
+        "ineq.v13.imo1999p2.v23.s1.op1"
+      ],
+      "mathematical_review": "AI re-derived; not independently reviewed",
+      "sections": [
+        "7.6"
+      ],
+      "source_pdf_pages": [
+        347
+      ],
+      "source_occurrences": [
+        {
+          "section": "7.6",
+          "pdf_pages": [
+            347
+          ],
+          "relationship": "alternative_solution",
+          "document": "代数不等式校对用稿",
+          "review": "AI compared source proof; not independent or official"
+        }
+      ],
+      "method_links": [
+        {
+          "section": "7.6",
+          "relationship": "alternative_solution",
+          "reason": "半区间凸性，按最大项是否超过1/2分类。"
+        }
+      ]
     }
   ],
   "operations": [
@@ -111,6 +155,25 @@
         "operation": "p(S²−2p)≤S⁴/8",
         "discovery": null,
         "understanding": "严格调整确定等号"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v13.imo1999p2.v23.s1.op1",
+      "name": "半区间凸性与优超",
+      "solution_id": "ineq.v13.imo1999p2.v23.s1",
+      "role": "breakthrough",
+      "mathematical_content": "φ″(t)=6t(1−2t)≥0 on [0,1/2]",
+      "prerequisites": [
+        "凸性",
+        "优超",
+        "齐次归一"
+      ],
+      "four_dimensions": {
+        "knowledge": "凸性；优超；齐次归一",
+        "operation": "φ″(t)=6t(1−2t)≥0 on [0,1/2]",
+        "discovery": "目标可写为单变量函数和；先识别凸性有效区间。",
+        "understanding": "不能全域套 Karamata；大于1/2的项必须单独保留。"
       },
       "teaching_status": "research hypothesis; no student evidence"
     }

@@ -7,7 +7,8 @@
   "application_level": "constructive",
   "application_level_scope": "focal task, not learner measurement",
   "sections": [
-    "3.9"
+    "3.9",
+    "4.4"
   ],
   "source": {
     "document": "代数不等式校对用稿",
@@ -46,6 +47,55 @@
         {
           "section": "3.9",
           "relationship": "source-informed research association"
+        },
+        {
+          "section": "3.9",
+          "relationship": "direct_application",
+          "reason": "平移后四次幂和与二次幂和比较。"
+        }
+      ]
+    },
+    {
+      "id": "ineq.v11.imosl2010.v23.s1",
+      "method": "可行区间与局部多项式证书",
+      "proof": "由 3(12−a²)≥(6−a)² 得 4a(3−a)≥0，故所有变量在[0,3]。对 x∈[0,3]，4x³−x⁴−(2x²+4x−3)=(x+1)(3−x)(x−1)²≥0；4x²−(4x³−x⁴)=x²(x−2)²≥0。逐项求和得 36≤4Σa³−Σa⁴≤48。下界要求各项为1或3且和6，故(3,1,1,1)排列；上界要求各项为0或2且和6，故(0,2,2,2)排列；均满足平方和。",
+      "mechanism": "题设给一二次矩，尝试用二次多项式夹住四次目标。",
+      "strategy_group": "ineq.v11.imosl2010.v23.strategy",
+      "strategy_status": "alternative_solution",
+      "prerequisites": [
+        "柯西",
+        "多项式因式分解"
+      ],
+      "teaching_comparison": "先从题设推出[0,3]，不能假设原变量非负；共同取等点还需满足两矩。",
+      "origin": "source-informed AI re-derivation, v2.3",
+      "operation_ids": [
+        "ineq.v11.imosl2010.v23.s1.op1"
+      ],
+      "mathematical_review": "AI re-derived; not independently reviewed",
+      "sections": [
+        "4.4"
+      ],
+      "source_pdf_pages": [
+        183,
+        184
+      ],
+      "source_occurrences": [
+        {
+          "section": "4.4",
+          "pdf_pages": [
+            183,
+            184
+          ],
+          "relationship": "alternative_solution",
+          "document": "代数不等式校对用稿",
+          "review": "AI compared source proof; not independent or official"
+        }
+      ],
+      "method_links": [
+        {
+          "section": "4.4",
+          "relationship": "alternative_solution",
+          "reason": "两个局部因式证书，低次矩求和。"
         }
       ]
     }
@@ -104,6 +154,24 @@
       "teaching_status": "research hypothesis; no student evidence",
       "id": "ineq.v11.imosl2010.op3",
       "solution_id": "ineq.v11.imosl2010.s1"
+    },
+    {
+      "id": "ineq.v11.imosl2010.v23.s1.op1",
+      "name": "可行区间与局部多项式证书",
+      "solution_id": "ineq.v11.imosl2010.v23.s1",
+      "role": "breakthrough",
+      "mathematical_content": "4x³−x⁴≥2x²+4x−3；4x³−x⁴≤4x²",
+      "prerequisites": [
+        "柯西",
+        "多项式因式分解"
+      ],
+      "four_dimensions": {
+        "knowledge": "柯西；多项式因式分解",
+        "operation": "4x³−x⁴≥2x²+4x−3；4x³−x⁴≤4x²",
+        "discovery": "题设给一二次矩，尝试用二次多项式夹住四次目标。",
+        "understanding": "先从题设推出[0,3]，不能假设原变量非负；共同取等点还需满足两矩。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     }
   ],
   "discovery": "最高次项的平移可调下一次项系数；题设恰给一二次和。",

@@ -7,7 +7,8 @@
   "application_level": "basic",
   "application_level_scope": "focal task, not learner measurement",
   "sections": [
-    "8.2"
+    "8.2",
+    "4.6"
   ],
   "source": {
     "document": "代数不等式校对用稿",
@@ -21,7 +22,8 @@
       "id": "ineq.v15.russian2023.s1",
       "method": "补出共同缺元",
       "sections": [
-        "8.2"
+        "8.2",
+        "4.6"
       ],
       "proof": "设d=1/a−1/b−1/c。前两项分别为|bd+1|、|cd+1|。若d=0，两项和为2。若d≠0，b,c,d三个非零实数必有两项同号，三对积中至少一个正；对应|积+1|>1，其余项非负。",
       "mechanism": "补全对称的符号配对",
@@ -33,7 +35,8 @@
       ],
       "teaching_comparison": "先核验数学事实，再依专业任务选择说明方式；不预设评分或学习表现。",
       "source_pdf_pages": [
-        378
+        378,
+        193
       ],
       "origin": "source-informed re-derivation",
       "operation_ids": [
@@ -52,7 +55,18 @@
         "progress": "至少一项>1",
         "closure": "不需对d逆解",
         "termination": "一次分类"
-      }
+      },
+      "source_occurrences": [
+        {
+          "section": "4.6",
+          "pdf_pages": [
+            193
+          ],
+          "relationship": "same_core_proof",
+          "document": "代数不等式校对用稿",
+          "review": "AI compared source proof; not independent or official"
+        }
+      ]
     }
   ],
   "operations": [

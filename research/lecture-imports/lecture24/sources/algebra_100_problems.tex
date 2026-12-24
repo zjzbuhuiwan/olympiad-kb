@@ -1,0 +1,751 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[a4paper,margin=20mm]{geometry}
+\usepackage{fontspec}
+\usepackage{babel}
+\babelprovide[import, main]{chinese}
+\babelfont{rm}{Noto Serif CJK SC}
+\babelfont{sf}{Noto Sans CJK SC}
+
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{xcolor}
+\usepackage{hyperref}
+
+\definecolor{primary}{RGB}{25,55,109}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=primary,
+    citecolor=primary,
+    urlcolor=primary,
+    pdftitle={代数100题},
+    pdfauthor={山大附中:王永喜}
+}
+
+\setlength{\parskip}{6pt plus 2pt minus 1pt}
+\setlength{\parindent}{0pt}
+
+\DeclareMathOperator{\ord}{ord}
+
+\begin{document}
+
+\begin{center}
+    {\LARGE \textbf{代数100题}}\\[8pt]
+    {\large \textbf{山大附中:王永喜}}\\[10pt]
+\end{center}
+
+\begin{center}
+\parbox{0.95\textwidth}{\centering
+这个代数100题是本人近年来给一些机构讲的试题一个汇集(注:当然是讲义挑出一些不太常见的题汇集在此),题源来源比较广,这里就不一一例举了,这些题一般都比较难,不太适合联赛训练,感兴趣的同学可以挑着做做玩玩.
+}
+\end{center}
+
+\vspace{6pt}
+
+\begin{enumerate}
+\setlength{\itemsep}{10pt}
+\setlength{\parskip}{4pt}
+
+% 1
+\item 设 $a,b,c > 0$, 求证
+\[
+\sqrt{\frac{a}{a+2b+c}} + \sqrt{\frac{b}{a+b+2c}} + \sqrt{\frac{c}{2a+b+c}} \le \frac{3}{2}
+\]
+
+% 2
+\item 设 $a,b,c,d,e,f$ 是实数, 且
+\[
+ad - bc = 1, \text{ 且 } e, f \ge \frac{1}{2}
+\]
+证明
+\[
+\sqrt{e^2(a^2+b^2+c^2+d^2) + e(ac+bd)} + \sqrt{f^2(a^2+b^2+c^2+d^2) - f(ac+bd)} \ge (e+f)\sqrt{2}
+\]
+
+% 3
+\item 求证:
+\[
+\begin{gathered}
+(a_1^2+b_2^2+b_3^2)(a_2^2+b_3^2+b_1^2)(a_3^2+b_1^2+b_2^2) \ge (b_1^2+b_2^2+b_3^2)(a_1b_1+a_2b_2+a_3b_3)^2 \\
++ \frac{1}{2}(b_1a_2b_3 - b_1b_2a_3)^2 + \frac{1}{2}(b_1b_2a_3 - a_1b_2b_3)^2 + \frac{1}{2}(a_1b_2b_3 - b_1a_2b_3)^2
+\end{gathered}
+\]
+其中 $a_i, b_i \in R, i = 1,2,3$
+
+% 4
+\item 设 $a,b,c > 0$, 且满足 $a+b+c = 3$, 求证
+\[
+\sqrt{3a+\frac{1}{b}} + \sqrt{3b+\frac{1}{c}} + \sqrt{3c+\frac{1}{a}} \ge 6
+\]
+
+% 5
+\item 设正整数 $m,n$ 是给定的, 假设 $a_1,a_2,\cdots,a_m$ 是任意的 $m$ 个实数, 且 $v_1,v_2,\cdots,v_m$ 是 $m$ 个不同的 $n$ 维向量, 若
+\[
+\sum_{j \ne i} a_j \frac{v_j - v_i}{\|v_j - v_i\|^3} = 0, \quad i = 1,2,\cdots,m
+\]
+则
+\[
+\sum_{1 \le i < j \le m} \frac{a_i a_j}{\|v_j - v_i\|}
+\]
+是否能大于 $0$? 说明理由.
+
+其中
+\[
+\|x\| = \sqrt{x_1^2 + x_2^2 + \cdots + x_n^2}, \qquad x = (x_1,x_2,\cdots,x_n)
+\]
+
+% 6
+\item :设 $a_1,a_2,\cdots,a_n$ 是任意实数, 求证
+\[
+\sum_{i=1}^n \sum_{j=1}^n \frac{a_i a_j}{1 + |i-j|} \ge 0
+\]
+
+% 7
+\item 复系数多项式 $f(z) = z^n + a_1 z^{n-1} + \cdots + a_{n-1}z + a_n$ 的 $n$ 个根为 $z_1,z_2,\cdots,z_n$, 且满足 $\sum_{k=1}^n |a_k|^2 \le 1$, 求证: $\sum_{k=1}^n |z_k|^2 \le n$
+
+% 8
+\item 设 $p$ 是奇素数. 对任意正整数 $m < n$, 证明:
+\[
+\left| \left(\frac{m}{p}\right) + \left(\frac{m+1}{p}\right) + \cdots + \left(\frac{n}{p}\right) \right| < \sqrt{p}\ln p
+\]
+这里 $\left(\frac{\cdot}{\cdot}\right)$ 表示勒让德符号
+
+% 9
+\item 设 $a,b,c,x,y,z \in \mathbb{R}$ 满足
+\[
+\begin{cases}
+\{a,b,c,x,y,z\} \subset [-1,1] \\
+1 + 2abc \ge a^2 + b^2 + c^2 \\
+1 + 2xyz \ge x^2 + y^2 + z^2
+\end{cases}
+\]
+求证:
+\[
+1 + 2abcxyz \ge a^2x^2 + b^2y^2 + c^2z^2
+\]
+
+% 10
+\item 设 $x_1,x_2,\cdots,x_n \ge 0$, 证明
+\[
+\frac{x_1 + \sqrt{x_1x_2} + \sqrt[3]{x_1x_2x_3} + \cdots + \sqrt[n]{x_1x_2\cdots x_n}}{n} \le \sqrt[n]{x_1 \cdot \frac{x_1+x_2}{2} \cdots \frac{x_1+x_2+\cdots+x_n}{n}}
+\]
+
+% 11
+\item 设数列 $\{x_n\}$ 满足 $x_0 = 0, x_1 = x$, 且满足递推
+\[
+x_{n+1}(x_{n+2} + x_{n+1} + x_n) = 3, \quad n \in N
+\]
+求所有实数 $x$ 的取值可能值, 使得 $x_n > 0, \forall n \in N^+$
+
+% 12
+\item 设 $x_1,x_2,\cdots,x_n$ 是实数, 且满足 $\prod_{k=1}^n x_k = 1$, 求证
+\[
+\sum_{k=1}^n \frac{x_k^2}{x_k^2 - 2x_k\cos\frac{2\pi}{n} + 1} \ge 1
+\]
+
+% 13
+\item 设 $a_1,a_2,\cdots,a_n > 0, n \ge 3$, 求证
+\[
+\frac{a_1}{a_2+a_3} + \frac{a_2}{a_3+a_4} + \cdots + \frac{a_n}{a_1+a_2} > 0.45n
+\]
+
+% 14
+\item 设 $k$ 是一个正整数, $p(x)$ 是 $n$ 次多项式, 其各项系数分别为 $-1, 1$ 或 $0$, 满足 $(x-1)^k \mid p(x)$, 且
+\[
+\frac{q}{\ln q} < \frac{k}{\ln(n+1)}
+\]
+证明: $q$ 次单位根是多项式 $p(x)$ 的根 ($q$ 为奇素数)
+
+% 15
+\item 设 $a_1,a_2,\cdots,a_n$ 是正实数, 且 $S = a_1 + a_2 + \cdots + a_n$, 求证
+\[
+\frac{1}{n} \sum_{i=1}^n \frac{1}{a_i} + \frac{n(n-2)}{S} \ge \sum_{i \ne j} \frac{1}{S + a_i - a_j}
+\]
+
+% 16
+\item 假设 $a_0,a_1,\cdots,a_{n-1}$ 是 $n$ 个模都不超过 $1$ 的 $n$ 个复数, 证明: 多项式
+\[
+P(x) = a_0 + a_1x + a_2x^2 + \cdots + a_nx^n, \quad a_n = 1
+\]
+以 $1$ 为零点的重数至多为 $5\sqrt{n}$
+
+% 17
+\item 设 $f$ 是次数不超过 $N$ 的复系数多项式, 满足 $f(1) = 0$, 且
+\[
+\left| f\left(e^{\frac{i(2k+1)\pi}{N}}\right) \right| \le 1, \quad \forall k = 0,1,2,\cdots,N-1
+\]
+求证: 对任意复数 $|z| = 1$, 恒有
+\[
+\left| \frac{f(z)}{z-1} \right| \le \frac{N}{2}, \quad z \ne 1
+\]
+并说明 $\frac{N}{2}$ 是最佳的
+
+% 18
+\item 设 $n \ge 2$ 的正整数, 求证:
+\[
+\sum_{i=0}^n \binom{n}{i} i^{n-i} (n-i)^i \le \frac{1}{2} n^n
+\]
+
+% 19
+\item 设正整数 $k, n \ge 2$ 均为给定的, 且 $0 \le a_1 \le a_2 \le \cdots \le a_{2017n}$, 若有
+\[
+\left( \sum_{i=1}^{2017n} a_i \right)^{2017} \ge k_n \sum_{i=1}^n \left( \prod_{j=0}^{2016} a_{nj+i} \right)
+\]
+恒成立, 求 $k_n$ 的最大值
+
+% 20
+\item 设 $z_1,z_2,z_3$ 是三个复数, 且满足 $|z_i| < 1, i = 1,2,3$, 求下列式子最大可能值
+\[
+f(z_1,z_2,z_3) = \sum_{1 \le j < k \le 3} \ln|z_j - z_k| + \sum_{j,k=1}^3 \ln\left(\sqrt{|1 - z_j\overline{z_k}|}\right)
+\]
+
+% 21
+\item 设 $\{y_n\}$ 是实数列, 且满足
+\[
+\sum_{i=1}^n y_i^3 = 0
+\]
+证明: 必存在正整数 $k \in \{1,2,3,\cdots,n\}$ 使得
+\[
+|y_k| \ge \sqrt[4]{\frac{27}{4}} \cdot \frac{|y_1 + y_2 + \cdots + y_n|}{n}
+\]
+
+% 22
+\item 设 $a_i, b_i \in R, n \ge 2$, 求证
+\[
+\left(\sum_{i=1}^n a_i^2\right)\left(\sum_{i=1}^n b_i^2\right) + \left(\sum_{i=1}^n a_i b_i\right)^2 \ge \sqrt{\left(\sum_{i=1}^n a_i^4\right)\left(\sum_{i=1}^n b_i^4\right)} + \sum_{i=1}^n a_i^2 b_i^2
+\]
+
+% 23
+\item 对于任意非负整数 $n, N, k_i$, 证明:
+\[
+\sum_{k_1+k_2+\cdots+k_N=n} \left( \frac{1}{\prod_{j=1}^N [(N-1)k_j + 1]} \right) \le 1
+\]
+
+% 24
+\item 设 $x_i \ge 0$, 且
+\[
+\sum_{k=1}^{n-1} \sqrt[5]{x_k^6} = \frac{2}{n(n-1)}, \qquad S = \sum_{k=1}^{n-1} x_k, \quad , x_0 = 0, \ (n \ge 3)
+\]
+求证
+\[
+\sum_{k=1}^{n-1} \left( \prod_{l=1}^k \left( S - \sum_{i=0}^{l-1} x_i \right) \right)^{\frac{2}{k}} < e \left( \binom{n}{2} \right)^{-1}
+\]
+
+% 25
+\item 设 $n \ge 3$ 的正整数, 求证
+\[
+\sum_{1 \le i < j \le n} \left| \cos\left(\frac{(i-j)\pi}{n}\right) \right| \le \frac{1}{2} n(n-2)
+\]
+
+% 26
+\item 设 $a,b,c,d$ 都不为 $0$, 设 $f : R \to R$. 且 $f(x) = a + b\cos(2x) + c\sin(5x) + d\cos(8x)$, 假设存在实数 $t$, 使得 $f(t) = 4a$, 证明: 存在实数 $s$, 使得 $f(s) < 0$
+
+% 27
+\item :设 $P(x)$ 是多项式且次数不到 $2n$, 求证:
+\[
+|P(n)| \le (2\sqrt{n} - 1)\max\big(|P(0)|, |P(1)|, |P(2)|, \cdots, |P(n-1)|, |P(n+1)|, |P(n+2)|, \cdots, |P(2n)|\big)
+\]
+
+% 28
+\item 设 $n$ 是正整数, 且
+\[
+A_r = \sum_{k=0}^r \binom{r}{k} p_k, \quad B_r = \sum_{k=0}^r \binom{r}{k} w_k, \quad C_r = \sum_{k=0}^r \binom{r}{k} q_k, \quad p_k, w_k, q_k \ge 0
+\]
+求证:
+\[
+T(A,B,C) = \frac{1}{n} \sum_{r=0}^{n-1} A_r B_r C_r - \frac{1}{n^3} \sum_{r=0}^n A_r \sum_{r=0}^n B_r \sum_{r=0}^n C_r \le \frac{1}{8} A_n B_n C_n
+\]
+
+% 29
+\item 设 $x_1,x_2,\cdots,x_n \ge 0, x_1 + x_2 + \cdots + x_n = 1, n \ge 5$, 求
+\[
+x_1x_2x_3x_4 + x_2x_3x_4x_5 + x_3x_4x_5x_6 + \cdots + x_nx_1x_2x_3
+\]
+的最大值?
+
+% 30
+\item 设多项式 $f(x) = \sum_{i=1}^n a_i x^i (a_i \in R) = 0$ 只有实数根, 求证:
+\[
+g(x) = \sum_{i=1}^n \binom{n}{i} a_i x^i = 0
+\]
+只有实数根.
+
+% 31
+\item 设 $\langle x \rangle$ 表示最接近实数 $x$ 的整数, 求证: $\langle f(n) \rangle$ 能整除 $n-1$, 但不能整除 $n$
+
+其中
+\[
+f(n) = \left( \frac{n!}{e} \left( \tan\frac{\pi}{16} \cdot \frac{\displaystyle\sum_{k=1}^{n^2+2n} \sqrt{\sqrt{2n+2} + \sqrt{n+1+\sqrt{k}}}}{\displaystyle\sum_{k=1}^{n^2+2n} \sqrt{\sqrt{2n+2} - \sqrt{n+1+\sqrt{k}}}} \right) \right)
+\]
+
+% 32
+\item 设 $m,n$ 是两个自然数, 且 $S_{m,n}$ 表示不定方程
+\[
+\frac{1}{x_1} + \frac{1}{x_2} + \cdots + \frac{1}{x_m} = \frac{1}{n}
+\]
+正整数解 $x = (x_1,x_2,\cdots,x_m)$ 解的个数, 定义
+\[
+k_{m,n} = \max_{x \in S_{m,n}} \left( \max_{1 \le j \le m} x_j \right)
+\]
+对于所有 $m \ge 2, n \in N^+$, 求证: $\dfrac{k_{m,n}}{k_{m-1,n}(k_{m-1,n}+1)}$ 恒是定值.
+
+% 33
+\item 对给定的正整数 $a_1,a_2,a_3, a_1 \ge a_2 \ge a_3$, 若不定方程
+\[
+\frac{a_1}{x_1} + \frac{a_2}{x_2} + \frac{a_3}{x_3} = 1
+\]
+的正整数解 $(x_1,x_2,x_3)$ 的组数为 $N(a_1,a_2,a_3)$. 证明
+\[
+N(a_1,a_2,a_3) \le 6a_1a_2a_3(3 + \ln(2a_1))
+\]
+
+% 34
+\item 设 $a,b,c,n$ 是正整数, 且 $b,n \ge 2$ 求证: 对于 $n \equiv 4 \pmod 8$, 不定方程
+\[
+\left( \sum_{k=1}^n k^a \right)^b = \sum_{k=1}^n k^c
+\]
+的解是有限的, 并求出其所有解?
+
+% 35
+\item 设 $\pi_n(x)$ 是次数不超过 $n$ 的实系数多项式, 且满足
+\[
+|\pi_n(x)| \le \sqrt{1-x^2}, \quad -1 \le x \le 1
+\]
+求证:
+\[
+|\pi_n'(x)| \le 2(n-1)
+\]
+
+% 36
+\item 给定正整数 $m,n,p$, 满足 $m \le n \le p$, 和正实数 $a, x_1,x_2,\cdots,x_p$, 求证
+\[
+n^{ma} \binom{p}{m} \sum_{I \subseteq \{1,2,\cdots,p\}, |I|=n} \left( \sum_{i \in I} x_i \right)^{-ma} \le \binom{p}{n} \sum_{I \subseteq \{1,2,\cdots,p\}, |I|=m} \left( \prod_{i \in I} (x_i)^{-a} \right)
+\]
+
+% 37
+\item :设 $\varphi(z) = \sum_{n=1}^\infty a_n z^n$ 是在 $z = 0$ 附近具有导数的, 令 $\psi(z) = e^{\varphi(z)} = \sum_{n=0}^\infty \beta_n z^n$
+
+则对 $n \ge 1$, 有
+\[
+\sum_{k=0}^n |\beta_k|^2 < (n+1) \exp\left[ \frac{1}{n+1} \sum_{k=1}^n (n+1-k)\left( k|a_k|^2 - \frac{1}{k} \right) \right]
+\]
+
+% 38
+\item :设 $x,y,z$ 是三个复数, 定义
+\[
+d(x,y) = \frac{|x-y|}{\sqrt{(1+|x|^2)(1+|y|^2)}}
+\]
+求证
+\[
+d(x,y) \le d(x,z) + d(z,y)
+\]
+
+% 39
+\item 如果非实数 $z$ 满足 $\operatorname{Re}(z) \ge 1$, 那么对任意正整数 $n$, 有
+\[
+|z^{n+1} - 1| > |z^n| \cdot |z - 1|
+\]
+
+% 40
+\item 设 $a,b,c > 0$, 且一元二次方程 $ax^2 + bx + c = 0$ 有两个不相等的实数根. 数列 $\{a_n\}, \{b_n\}$ 满足
+\[
+b_0 = ca_0 > 0, \quad b_1 = ca_1 - ba_0 > 0, \quad b_n = aa_{n-2} - ba_{n-1} + ca_n, \quad n \ge 2
+\]
+若 $b_n > 0$, 是否有 $a_n > 0$, 并证明你的结论.
+
+% 41
+\item 设 $a_i > 0, b_i > 0$, 其中 $i = 1,\cdots,n$, 记 $A = \frac{\max a_k}{\min a_k}, B = \frac{\max b_k}{\min b_k}$ 和 $\frac{1}{p} + \frac{1}{q} = 1, p > 1$. 求证:
+\[
+\left( \sum_{i=1}^n a_i^p \right)^{1/p} \left( \sum_{i=1}^n b_i^q \right)^{1/q} \le \frac{1}{p^{1/p}} \frac{1}{q^{1/q}} \frac{A^p B^q - 1}{(BA^p - A)^{1/q}(AB^q - B)^{1/p}} \sum_{i=1}^n a_i b_i
+\]
+
+% 42
+\item 设 $0 < a_1 < a_2 < \cdots < a_k$ 是整数, 且 $b_0,b_1,\cdots,b_k$ 是实数满足 $b_k = \pm 1$, 且 $b_0 + b_1 x^{a_1} + \cdots + b_k x^{a_k}$ 的所有根的模为 $1$, 设函数 $f$ 是有界的且满足
+\[
+b_0 f(x) + b_1 f(x+a_1) + \cdots + b_k f(x+a_k) = 0
+\]
+求证: $f$ 是周期函数
+
+% 43
+\item 设 $p \ge 3$ 的素数且 $p \equiv 1 \pmod 4$, 若 $F_n$ 是第 $n$ 个斐波那契数列, 即 $F_0 = 0, F_1 = 1, F_2 = 1, F_{n+1} = F_n + F_{n-1}$ 求证:
+\[
+\sum_{k=0}^{p-1} \left( \binom{2k}{k} \right)^2 \frac{F_k}{16^k} \equiv 0 \pmod{p^2}
+\]
+
+% 44
+\item 设 $n$ 是给定的正整数, 定义一种运算: 设 $x,y$ 满足 $x^2 = y^2 = 1, \ xy \ne yx$, 求
+\[
+((1+x)(1+y))^n
+\]
+的常数项,
+
+注: $(x+y)(x+y) = x^2 + xy + yx + y^2 = 1 + xy + yx + 1 = 2 + xy + yx$ 的常数项为 $2$
+\[
+(1+x)(1+y) = 1 + x + y + xy
+\]
+的常数项为 $1$
+\[
+\begin{aligned}
+((1+x)(1+y))^2 &= (1+x+y+xy)(1+x+y+xy) \\
+&= 1+x+y+xy+x+1+xy+y+y+yx+1+yxy+xy+xyx+x+xyxy
+\end{aligned}
+\]
+的常数项为 $3$
+
+% 45
+\item 设 $a_i > 0 (i = 1,2,\cdots,n)$, 记 $A = \displaystyle\sum_{i=1}^n a_i, x_i = \frac{a_i}{A - a_i}, i = 1,2,\cdots,n$ 证明: 序列 $\left\{ \dfrac{(n-1)^k \sigma_k}{\binom{n}{k}} \right\}$ 单调不增, 其中 $\sigma_k = \displaystyle\sum_{1 \le i_1 < i_2 < \cdots < i_k \le n} x_{i_1}x_{i_2}\cdots x_{i_k}$
+
+% 46
+\item 设数列 $\{x_n\}, \{y_n\}$ 满足 $x_0 = 1, y_0 = 2020$, 且有
+\[
+\begin{cases}
+x_{n+1} = x_n - (x_n y_n + x_{n+1}y_{n+1} - 2)(y_n + y_{n+1}) \\
+y_{n+1} = y_n - (x_n y_n + x_{n+1}y_{n+1} - 2)(x_n + x_{n+1})
+\end{cases}
+\]
+求证:
+\[
+x_n^2 \le 2020, \quad \forall n \in N^+
+\]
+
+% 47
+\item 数列 $\{x_n\}$ 满足 $x_1 = 0, x_2 = 1$, 且当 $n \ge 2$ 时, 有
+\[
+x_{n+1} = \left( 1 + \frac{1}{n} \right) x_n - x_{n-1}
+\]
+求证:
+\[
+x_n^2 \le \frac{8n}{3n+1}
+\]
+
+% 48
+\item 设正整数 $q$ 且不是立方, 设 $\|x\|$ 表示与实数 $x$ 的最近整数的距离, 求证: 存在正常数 $C$, 使得
+\[
+\|nq^{\frac{1}{3}}\| + \|nq^{\frac{2}{3}}\| \ge \frac{C}{\sqrt{n}}
+\]
+
+% 49
+\item 设 $n \ge 2$, 且实系数多项式 $p(x) = x^n + a_{n-1}x^{n-1} + \cdots + a_1x + a_0$ 是实系数多项式, 若正整数 $k$ 满足 $(x-1)^{k+1} \mid p(x)$, 求证
+\[
+\sum_{l=0}^{n-1} |a_l| > 1 + \frac{2k^2}{n}
+\]
+
+% 50
+\item 设 $n$ 次复系数多项式 $p(z)$ 的所有根都在复平面的单位圆周上, 证明: 对每个实数 $c \ge 0$, 多项式 $2z(z-1)p'(z) + ((c-n)z + (c+n))p(z)$ 的所有根也在单位圆周上.
+
+% 51
+\item 设 $n$ 是大于 $2$ 的正整数, 且 $x_i (i = 1,2,\cdots,n)$ 是 $n$ 个互不相等的实数, 求证:
+\[
+\sum_{1 \le i < j \le n} \left( \frac{1}{(x_i - x_j)^2} + (x_i - x_j)^2 \right) \ge \frac{n(n-1)}{2}\sqrt{2n}
+\]
+
+% 52
+\item 设 $a_i > 0, i = 1,2,\cdots,n$, 记 $s_1,s_2,\cdots,s_n$ 表示 $a_1,a_2,\cdots,a_n$ 的 $n$ 个初等对称式, 求证
+\[
+\sum_{k=1}^n (-1)^{k-1} k^2 (s_1)^{n-k} s_k \ge 0
+\]
+
+% 53
+\item 求所有整系数多项式 $P(x)$, 使得对所有正整数 $n$, 以及素数满足: $p \nmid nP(n)$ 和 $\ord_p(n) \ge \ord_p(P(n))$
+
+% 54
+\item 设 $f(x) = \sum_{k=0}^n \binom{n}{k} a_k x^k (1-x)^{n-k}, 0 \le a_k \le 1, 0 < x < 1$, 求证
+\[
+[f'(x)]^2 \le \frac{nf(x)[1-f(x)]}{x(1-x)}
+\]
+
+% 55
+\item 设 $\{T_n\}$ 满足
+\[
+T_0 = 0, \quad T_1 = T_2 = 1, \quad T_{n+3} = T_{n+2} + T_{n+1} + T_n
+\]
+.求证: 存在无穷多个正整数 $n$, 使得
+\[
+n \mid T_n
+\]
+
+% 56
+\item 设 $x_i \in [0, 0.5], i = 1,2,\cdots,n$, 求证
+\[
+\frac{x_1^4 + x_2^4 + \cdots + x_n^4}{x_1x_2\cdots x_n} \ge \frac{(1-x_1)^4 + (1-x_2)^4 + \cdots + (1-x_n)^4}{(1-x_1)(1-x_2)\cdots(1-x_n)}, \quad n \ge 4
+\]
+
+% 57
+\item 求所有函数 $f : R \to R$, 且对任意实数 $x,y$, 有
+\[
+f(2xy + f(x+y)) = xf(y) + yf(x)
+\]
+
+% 58
+\item 设 $n$ 是大于 $2$ 的正整数, $x_i (i = 1,2,\cdots,n)$ 是非负实数, 满足任意两个个数不能同时为 $0$, 求证
+\[
+(n-2) \sum_{1 \le i < j \le n} \frac{1}{x_i^2 + x_j^2} + 8 \sum_{1 \le i < j < k \le n} \frac{1}{x_i^2 + x_j^2 + x_k^2} \ge 6 \sum_{1 \le i < j < k \le n} \frac{1}{x_ix_j + x_jx_k + x_ix_k}
+\]
+
+% 59
+\item 设 $K$ 是给定的正整数, 设 $(a_0,a_1,\cdots)$ 是实数列, 满足 $a_0 = -1$ 且
+\[
+\sum_{i_0,i_1,\cdots,i_K \ge 0, i_0+i_1+\cdots+i_K=n} \frac{a_{i_1}a_{i_2}\cdots a_{i_K}}{i_0 + 1} = 0, \quad \forall n \in N^+
+\]
+求证 $a_n > 0 \ n \ge 1$
+
+% 60
+\item 设 $n \ge 3$ 是给定的正整数, 且 $x_i \ge 0 (i = 1,2,\cdots,n)$, 且 $x_1 + x_2 + \cdots + x_n = 1$, 试求
+\[
+F = x_1^3x_2^2 + x_2^3x_3^2 + \cdots + x_n^3x_1^2 + n^{2(n-1)} x_1^3x_2^3\cdots x_n^3
+\]
+的最大可能值
+
+% 61
+\item 设 $x_i, y_i > 0, i = 1,2,\cdots,n$, 满足 $\sum_{i=1}^n x_i^2 = \sum_{i=1}^n y_i^2 = 1$, 记 $a = \sum_{i=1}^n x_iy_i$, 证明
+\[
+\sum_{i=1}^n x_i^2 \ln x_i + \sum_{i=1}^n y_i^2 \ln y_i \le a^2 \sum_{i=1}^n \frac{x_iy_i}{a} \ln\frac{x_iy_i}{a}
+\]
+
+% 62
+\item 设 $\{u_n\}$ 是一个单调递增的数列, 满足 $u_0 = 0, p$ 是一个正整数, 求证
+\[
+\sum_{n=1}^N \frac{(u_n - u_{n-1})^{p-1}(n-1)! A_n}{(n+p)!} \ge 0
+\]
+其中 $A_n = \left(np - n + 1 + \dfrac{n}{p}\right)u_n - \left(np - n + 1 + \dfrac{n}{p} + p\right)u_{n-1}$.
+
+% 63
+\item 设 $n,m$ 是正整数, 且 $n \ge 2m$, 设 $a_1 \le a_2 \le \cdots \le a_n$ 是正整数, 满足
+\[
+a_n < m + \frac{1}{2m} \left( \sum_{i=1}^m \binom{n}{2i}\binom{2i}{i} \right)
+\]
+求证: 存在两组不同的数组 $(\xi_1,\xi_2,\cdots,\xi_n), (\mu_1,\mu_2,\cdots,\mu_n)$ 其元素均为 $0,1,2$ 且满足
+\[
+\sum_{i=1}^n \xi_i = \sum_{i=1}^n \mu_i \le 2m, \qquad \sum_{i=1}^n \xi_i a_i = \sum_{i=1}^n \xi_i a_i
+\]
+
+% 64
+\item 设 $m,n,r$ 是整数, 且满足 $0 \le r \le n \le m - 2$, 求证
+\[
+\sum_{k=0}^r (-1)^k \binom{m + n - 2(k+1)}{n} \binom{r}{k} > 0
+\]
+
+% 65
+\item 设 $z_1,z_2,\cdots,z_n$ 是 $n$ 个复数, 且满足
+\[
+\sum_{i=1}^n z_i = 0, \qquad \sum_{i=1}^n |z_i|^2 = 1
+\]
+设 $r_{ij} (i < j)$ 是非负实数, 求证
+\[
+\sum_{i < j} |z_i - z_j|^2 r_{ij} \le \sum_{i < j} r_{ij} + \max_{i < j}(r_{ij})
+\]
+
+% 66
+\item 设 $\{a_n\}$ 整数列, 且满足
+\[
+0 \le a_{n-1} + \frac{1-\sqrt{5}}{2} a_n + a_{n+1} < 1, \quad \forall n \ge 2
+\]
+证明: $\{a_n\}$ 是周期列
+
+% 67
+\item 设 $a_i > 0$, 则有
+\[
+\frac{a_1}{a_1+a_2} + \frac{a_2}{a_2+a_3} + \dots + \frac{a_n}{a_n+a_1} \ge \frac{a_1 + a_2 + \dots + a_n}{a_1 + a_2 + \dots + a_n - (n-2)\sqrt[n]{a_1a_2\dots a_n}}
+\]
+
+% 68
+\item 若 $n,k$ 是任意给定的正整数, 假设 $P$ 是以首一系数的且次数为 $n$ 的复系数多项式构成的集合, 求
+\[
+\min_{F \in P} \left( |F(1)|^2 + |F(2)|^2 + \cdots + |F(n+k+1)|^2 \right)
+\]
+的可能值.
+
+% 69
+\item 设 $a_1,a_2,\cdots,a_n \ne 0$ 的实数, 且满足
+\[
+a_1,a_2,\cdots,a_n \ge n - 1 - \sqrt{n^2 - n + 1}, \qquad a_1 + a_2 + \cdots + a_n = n
+\]
+求证
+\[
+\frac{1}{a_1^2} + \frac{1}{a_2^2} + \cdots + \frac{1}{a_n^2} \ge n
+\]
+
+% 70
+\item 设 $a_i > 0 (i = 1,2,\cdots,n)$, 设 $S_n = a_1 + a_2 + \cdots + a_n$, 求证
+\[
+\sum_{k=1}^n \left( \frac{ka_k}{S_k} \right)^\alpha \cdot \frac{1}{a_k} \le 2^\alpha \sum_{k=1}^n \frac{1}{a_k}
+\]
+其中 $0 \le \alpha \le 2$
+
+% 71
+\item 设
+\[
+a_1 = 1; \quad a_n = \frac{a_{[\frac{n}{2}]}}{2} + \frac{a_{[\frac{n}{3}]}}{3} + \dots + \frac{a_{[\frac{n}{n}]}}{n}
+\]
+.求证
+\[
+a_{2n} < 2a_n \ (\forall n \in \mathbb{N})
+\]
+
+% 72
+\item 设 $n$ 是正整数, 求证
+\[
+(1+2n)^n \ge 1^n + 2^n + 4^n + 6^n + \cdots + (2n)^n
+\]
+
+% 73
+\item 设实系数多项式
+\[
+p(x) = \sum_{i=0}^n \binom{n}{i} a_i x^i (1-x)^{n-i}
+\]
+满足
+\[
+a_0 + \sum_{a_i < 0} \left(1 - \frac{i}{n}\right)\binom{n}{i} a_i > 0, \qquad a_n + \sum_{a_i < 0} \frac{i}{n}\binom{n}{i} a_i > 0
+\]
+求证:
+\[
+p(x) > 0, \quad \forall x \in [0,1]
+\]
+
+% 74
+\item 设 $k,n$ 是正整数, 且 $v_1,v_2,\cdots,v_n$ 是 $n$ 个单位向量, 满足对任意 $k$ 个中都存在两个是正交的, 求证
+\[
+\left| \sum_{i=1}^n v_i \right| \le e n^{1 - \frac{1}{k}}
+\]
+这里的 $e = 2.718\cdots$, 正交的定义: 若向量 $a,b$ 满足 $a \cdot b = 0$, 则称 $a,b$ 为正交的
+
+% 75
+\item 定义
+\[
+P_n = \left\{ p : p(x) = \sum_{k=0}^n a_k x^k, a_k \in R \right\}, \quad \alpha, \beta \in R
+\]
+假设 $x^2 - \alpha x + \beta$ 没有非负实数根, 若存在两个多项式 $p(x), q(x)$, 满足
+\[
+(x^2 - \alpha x + \beta)q(x) = p(x)
+\]
+其中 $p,q \in P_m$ 且系数都是非负系数. 求证:
+\[
+m \le 10 \left( 1 - \frac{\alpha^2}{\beta} \right)^{-\frac{1}{2}}
+\]
+
+% 76
+\item 设数列 $\{a_n\}$, 满足 $a_n \ge 0$, 且
+\[
+\frac{a_{i-1} + a_{i+1}}{2} \le a_i, \quad i = 1,2,\cdots,n-1
+\]
+其中 $a_0 = 0$ 求证: 存在一个大于 $0$ 的正常数 $c$, 使得对任意正正整数 $n$ 有
+\[
+\left( \sum_{k=1}^n a_k \right)^2 \ge \frac{3n-c}{4} \sum_{k=1}^n a_k^2
+\]
+
+% 77
+\item 设 $a_1,a_2,\cdots,a_n$ 是正整数, 求证
+\[
+\sum_{k=1}^n \frac{\sqrt{a_k}}{1 + a_1 + a_2 + \cdots + a_k} \le \sum_{k=1}^n \frac{1}{k}
+\]
+
+% 78
+\item 设 $A_1,A_2,\dots,A_n$ 是任意 $n$ 个有限非空集合. 求证:
+\[
+\sum_{i=1}^n \frac{1}{|A_i|} - \sum_{1 \le i < j \le n} \frac{1}{|A_i \cup A_j|} + \sum_{1 \le i < j < k \le n} \frac{1}{|A_i \cup A_j \cup A_k|} - \cdots + \frac{(-1)^{n-1}}{|A_1 \cup \cdots \cup A_n|} > 0
+\]
+
+% 79
+\item 设 $x_i \in R, i = 1,2,\cdots,n$, 且 $p_i \ge 0, i = 1,2,\cdots,n$, 满足
+\[
+p_1 + p_2 + \cdots + p_n = 1
+\]
+定义
+\[
+S_k = \sum_{i=1}^n p_i x_i^k - \left( \sum_{i=1}^n p_i x_i \right)^k
+\]
+证明:
+\[
+S_{2m} S_{2m+2} \ge \left( 1 - \frac{1}{m(2m+1)} \right) S_{2m+1}^2, \quad m \in N^+
+\]
+
+% 80
+\item 设 $x_i, y_i \in R$, 且
+\[
+\sum_{i=1}^n x_i^2 = \sum_{i=1}^n y_i^2 = 1, \quad \sum_{i=1}^n x_i = \sum_{i=1}^n y_i = 0
+\]
+求
+\[
+\sum_{1 \le i < j \le n} |x_i - x_j||y_i - y_j|
+\]
+的最小值
+
+% 81
+\item 设 $y_1,y_2,y_3,a_1,a_2,a_3$ 均是正实数, 且满足 $y_1y_2y_3 = a_1a_2a_3$ 和
+\[
+y_1 + y_2 + y_3 \ge a_1 + a_2 + a_3, \qquad y_1y_2 + y_2y_3 + y_1y_3 \ge a_1a_2 + a_2a_3 + a_1a_3
+\]
+求证
+\[
+(\ln y_1)^2 + (\ln y_2)^2 + (\ln y_3)^2 \ge (\ln a_1)^2 + (\ln a_2)^2 + (\ln a_3)^2
+\]
+
+% 82
+\item 设 $a_k,b_k,c_k, k = 1,2,\cdots,n$ 是三个实数列, 求证
+\[
+\begin{aligned}
+&\left(\sum_{i=1}^n a_i^2\right)\left(\sum_{i=1}^n b_ic_i\right)^2 + \left(\sum_{i=1}^n b_i^2\right)\left(\sum_{i=1}^n a_ic_i\right)^2 \\
+&\quad \le \left(\sum_{i=1}^n a_i^2\right)\left(\sum_{i=1}^n b_i^2\right)\left(\sum_{i=1}^n c_i^2\right) + \left|\sum_{i=1}^n a_ib_i\right| \sqrt{\sum_{i=1}^n a_i^2 \sum_{i=1}^n b_i^2} \sum_{i=1}^n c_i^2
+\end{aligned}
+\]
+
+% 83
+\item 设 $z_i (i = 1,2,\cdots,2m)$ 为不全为实数的复数, 且满足 $|z_k| \le n (k = 1,2,\cdots,2m)$ 和 $\sum_{k=0}^{2m} z_k = 0$, 我们记
+\[
+t_k = \sum_{j=k}^{k+m-1} z_j \ (k = 1,2,\cdots,2m), \quad z_{2m+l} = z_l \ (l = 1,2,\cdots,m-1)
+\]
+求证
+\[
+\sum_{k=1}^m |t_k|^2 \le m \left( n \csc\frac{\pi}{2m} \right)^2
+\]
+
+% 84
+\item 设 $x_i > 0, i = 1,2,\cdots,n, n \ge 3, x_{n+1} = x_1, s, m \in R$, 满足 $s \ge 1, m \ge s + 1$, 求证
+\[
+\sum_{i=1}^n \frac{x_i^m}{x_{i+1}^s} \ge \sum_{i=1}^n x_i^{m-s} + \frac{4(x_1 - x_2)^2}{(m-s)\sum_{i=1}^n x_i^{s+2-m}}
+\]
+
+% 85
+\item 对任意实数 $x_1,x_2,\cdots,x_n$, 则一定存在正整数 $k \in \{1,2,\cdots,n\}$ 满足
+\[
+\sum_{i=1}^n \{kx_i\}\big(1 - \{kx_i\}\big) < \frac{n+1}{6}
+\]
+其中 $\{x\} = x - \lfloor x \rfloor$.
+
+% 86
+\item 给定整数 $n \ge 2$, 求最大的实数 $\lambda$, 使得对任意模不大于 $1$ 的复数 $z_i$, 都有
+\[
+1 + |\sigma_1| + |\sigma_2| + \cdots + |\sigma_n| \ge \lambda(|z_1| + |z_2| + \cdots + |z_n|)
+\]
+其中对 $1 \le k \le n, \sigma_k = \sum_{1 \le i_1 < i_2 < \cdots < i_k \le n} z_{i_1}z_{i_2}\cdots z_{i_k}$
+
+% 87
+\item 设 $m,n$ 为整数, $1 \le m < n$, 令 $a_{ij}, i = 1,2,\cdots,m; j = 1,2,\cdots,n$. 为 $mn$ 个不全为零的整数, 并记 $a = \max_{1 \le i \le m, 1 \le j \le n} |a_{ij}|$. 求证: 方程组
+\[
+\begin{cases}
+a_{11}x_1 + a_{12}x_2 + \cdots + a_{1n}x_n = 0 \\
+a_{21}x_1 + a_{22}x_2 + \cdots + a_{2n}x_n = 0 \\
+\vdots \\
+a_{m1}x_1 + a_{m2}x_2 + \cdots + a_{mn}x_n = 0
+\end{cases}
+\]
+满足条件: $|x_j| \le [(2na)^{\frac{m}{n-m}}], 1 \le j \le n$
+
+% 88
+\item 数列 $\{c_n\}, \{d_n\}$ 满足 $c_0 = 0, d_0 = 1$, 且满足递推关系
+\[
+\begin{cases}
+(n+1)c_n = nc_{n-1} + 2nd_{n-1} \\
+d_n = 2c_{n-1} + d_{n-1}
+\end{cases}
+\]
+.求证: $c_n, d_n$ 均是整数
+
+% 89
+\item 设斐波那契数列 $F_1 = 1, F_2 = 1, F_n = F_{n-1} + F_{n-2}$, 求证
+\[
+\sqrt{\frac{F_{n+3}}{F_n}} + \sqrt{\frac{F_n + F_{n+2}}{F_{n+1}}} > 1 + 2\left( \sqrt{\frac{F_n}{F_{n+3}}} + \sqrt{\frac{F_{n+1}}{F_n + F_{n+2}}} \right)
+\]
+
+\end{enumerate}
+
+\end{document}

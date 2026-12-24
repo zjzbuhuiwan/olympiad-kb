@@ -7,7 +7,8 @@
   "application_level": "constructive",
   "application_level_scope": "focal task, not learner measurement",
   "sections": [
-    "12.9"
+    "12.9",
+    "3.12"
   ],
   "source": {
     "document": "代数不等式校对用稿",
@@ -59,6 +60,48 @@
         "closure": "C_n=(n−1)/(2n)；取fi(x)=x/n−(n−1)/(2n²)给上界。",
         "termination": "有限推导；构造、极限或迭代的合法性见完整证明"
       }
+    },
+    {
+      "id": "ineq.v18.rmm2010p2.v23.s1",
+      "method": "端点消元与乘积补余",
+      "proof": "n=1时 C_1=0（取 f_1(x)=x）；n≥2 令 A=Σf_i(1)−1，B_i=f_i(0)+Σ_{j≠i}f_j(1)，C=Σf_i(0)，则 ΣB_i−(n−1)A−C=n−1，故至少一项绝对值≥(n−1)/(2n)。锐性取 f_i(x)=x/n−(n−1)/(2n²)。设 P=∏x_i，G=Σx_i/n−P≥0，因为 x_i≥P。另一方面 1−P≤Σ(1−x_i)（由 1−uv=(1−u)+u(1−v) 归纳），故 Σx_i≤n−1+P，进而 Σx_i−nP≤n−1。故 G≤(n−1)/n，所取函数误差≤(n−1)/(2n)。",
+      "mechanism": "锐性函数已确定，剩余任务是控制乘积与算术平均的差。",
+      "strategy_group": "多点消元与多仿射极值",
+      "strategy_status": "proof_variant",
+      "prerequisites": [
+        "特殊值消元",
+        "乘积补余"
+      ],
+      "teaching_comparison": "与多仿射顶点法同一消元与构造；乘积补余不需要极值理论。",
+      "origin": "source-informed AI re-derivation, v2.3",
+      "operation_ids": [
+        "ineq.v18.rmm2010p2.v23.s1.op1"
+      ],
+      "mathematical_review": "AI re-derived; not independently reviewed",
+      "sections": [
+        "3.12"
+      ],
+      "source_pdf_pages": [
+        161
+      ],
+      "source_occurrences": [
+        {
+          "section": "3.12",
+          "pdf_pages": [
+            161
+          ],
+          "relationship": "proof_variant",
+          "document": "代数不等式校对用稿",
+          "review": "AI compared source proof; not independent or official"
+        }
+      ],
+      "method_links": [
+        {
+          "section": "3.12",
+          "relationship": "auxiliary_application",
+          "reason": "锐性构造中控制平均与乘积差。"
+        }
+      ]
     }
   ],
   "operations": [
@@ -113,6 +156,24 @@
         "operation": "G为多仿射且0≤G≤(n−1)/n",
         "discovery": "中心平移把误差区间对称化",
         "understanding": "只对所构造函数使用顶点极值"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.rmm2010p2.v23.s1.op1",
+      "name": "端点消元与乘积补余",
+      "solution_id": "ineq.v18.rmm2010p2.v23.s1",
+      "role": "breakthrough",
+      "mathematical_content": "1−∏x_i≤Σ(1−x_i)",
+      "prerequisites": [
+        "特殊值消元",
+        "乘积补余"
+      ],
+      "four_dimensions": {
+        "knowledge": "特殊值消元；乘积补余",
+        "operation": "1−∏x_i≤Σ(1−x_i)",
+        "discovery": "锐性函数已确定，剩余任务是控制乘积与算术平均的差。",
+        "understanding": "与多仿射顶点法同一消元与构造；乘积补余不需要极值理论。"
       },
       "teaching_status": "research hypothesis; no student evidence"
     }

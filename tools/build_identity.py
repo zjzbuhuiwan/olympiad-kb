@@ -121,6 +121,10 @@ def build(db_path=None):
             aliases.append(c.get("source", {}).get("source_label", ""))
         for b in bank_records:
             aliases += [b["source_id"], b.get("source") or ""]
+            # Explicit A/B paper alias derived from the verified bank source title.
+            match = re.fullmatch(r"高联二试(\d{4})([AB])第(\d+)题", b.get("source") or "")
+            if match:
+                aliases.append(f"高联{match[1]}{match[2]}P{match[3]}")
         aliases = [a for i, a in enumerate(aliases) if a and a not in aliases[:i]]
 
         if tids:

@@ -19,19 +19,72 @@
   "operations": [
     {
       "id": "ineq.v1.apmo2012.op1",
-      "name": "绝对值化及边界处理"
+      "name": "绝对值化及边界处理",
+      "mathematical_content": "a_i a_j≤(a_i²+a_j²)/2≤n/2；换为 |a_i|；若 a_i²=n 其余全零",
+      "prerequisites": [
+        "平方和"
+      ],
+      "solution_id": "ineq.v1.apmo2012.s1",
+      "role": "breakthrough",
+      "four_dimensions": {
+        "knowledge": "平方和",
+        "operation": "a_i a_j≤(a_i²+a_j²)/2≤n/2；换为 |a_i|；若 a_i²=n 其余全零",
+        "discovery": "先保证分母合法，再处理可能为零的辅助分母。",
+        "understanding": "边界原和=(n−1)/2。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.apmo2012.op2",
-      "name": "分母微调"
+      "name": "分母微调",
+      "mathematical_content": "b_i=n−a_i²>0；2a_i a_j/(n−a_i a_j)≤4a_i a_j/(b_i+b_j)",
+      "prerequisites": [
+        "分母比较"
+      ],
+      "solution_id": "ineq.v1.apmo2012.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "分母比较",
+        "operation": "b_i=n−a_i²>0；2a_i a_j/(n−a_i a_j)≤4a_i a_j/(b_i+b_j)",
+        "discovery": "b_i+b_j≤2(n−a_i a_j)。",
+        "understanding": "已化非负，方向正确；目标化为 Σ_{i<j}2a_i a_j/(n−a_i a_j)≤n。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.apmo2012.op3",
-      "name": "交叉柯西配对"
+      "name": "交叉柯西配对",
+      "mathematical_content": "4a_i a_j/(b_i+b_j)≤(a_i+a_j)²/(b_i+b_j)≤a_i²/b_j+a_j²/b_i",
+      "prerequisites": [
+        "AM–GM",
+        "柯西"
+      ],
+      "solution_id": "ineq.v1.apmo2012.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "AM–GM、柯西",
+        "operation": "4a_i a_j/(b_i+b_j)≤(a_i+a_j)²/(b_i+b_j)≤a_i²/b_j+a_j²/b_i",
+        "discovery": "交换分母下标使最后按固定 j 求和。",
+        "understanding": "b_i,b_j正，平方分子配对。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.apmo2012.op4",
-      "name": "按指标重排求和"
+      "name": "按指标重排求和",
+      "mathematical_content": "Σ_{i<j}(a_i²/b_j+a_j²/b_i)=Σ_j(n−a_j²)/b_j=n",
+      "prerequisites": [
+        "有限换序"
+      ],
+      "solution_id": "ineq.v1.apmo2012.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "有限换序",
+        "operation": "Σ_{i<j}(a_i²/b_j+a_j²/b_i)=Σ_j(n−a_j²)/b_j=n",
+        "discovery": "每个分母收到除自身外的平方和。",
+        "understanding": "只计无序对一次，避免因子2错误。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     }
   ],
   "discovery": "n−a_i² 恰好等于其他平方和；希望得到可整体求和的分母。",
@@ -46,11 +99,17 @@
       "proof": "n−a_i a_j≥n/2>0。换 a_i 为|a_i|使左端不减；若某 a_i²=n 则原和=(n−1)/2。否则令 b_i=n−a_i²>0，目标等价于 Σ2a_i a_j/(n−a_i a_j)≤n。对非负 a_i，有 2a_i a_j/(n−a_i a_j)≤4a_i a_j/(b_i+b_j)≤(a_i+a_j)²/(b_i+b_j)≤a_i²/b_j+a_j²/b_i（柯西）。求和右端=Σ_i (n−a_i²)/b_i=n。",
       "origin": "source-informed re-derivation",
       "section_status": "case-level only; proof-level mapping pending",
-      "strategy_group": null
+      "strategy_group": null,
+      "operation_ids": [
+        "ineq.v1.apmo2012.op1",
+        "ineq.v1.apmo2012.op2",
+        "ineq.v1.apmo2012.op3",
+        "ineq.v1.apmo2012.op4"
+      ]
     }
   ],
   "database_links": [],
   "teaching_evidence_status": "problem-based hypothesis; no student observations",
   "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
-  "annotation_status": "v1.0 original; detailed annotation pending"
+  "annotation_status": "v2.3 individual legacy card annotation; no student evidence"
 }

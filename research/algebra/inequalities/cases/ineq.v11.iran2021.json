@@ -7,7 +7,8 @@
   "application_level": "strategic",
   "application_level_scope": "focal task, not learner measurement",
   "sections": [
-    "4.1"
+    "4.1",
+    "2.6"
   ],
   "source": {
     "document": "代数不等式校对用稿",
@@ -44,6 +45,41 @@
         {
           "section": "4.1",
           "relationship": "source-informed research association"
+        }
+      ]
+    },
+    {
+      "id": "ineq.v11.iran2021.v23.s1",
+      "method": "补余项与分式柯西",
+      "proof": "3a²−4a+4=2a+1+3(a−1)²≥2a+1。故 Σ3ab/(3a²−4a+4)≤Σ3ab/(2a+1)=6−(3/2)Σ b/(2a+1)。柯西给 Σ b/(2a+1)≥16/[2Σab+4]≥4/3，因为循环 Σab=(a+c)(b+d)≤4。于是原式≤4。第一步因 b>0 取等要求各 a=1，代入成立。",
+      "mechanism": "把分母中的非负平方删去，余下分式可拆成常数减项。",
+      "strategy_group": "ineq.v11.iran2021.v23.strategy",
+      "strategy_status": "alternative_solution",
+      "prerequisites": [
+        "配方",
+        "分式柯西"
+      ],
+      "teaching_comparison": "减项要找下界而不是上界；正性确保分母合法。",
+      "origin": "source-informed AI re-derivation, v2.3",
+      "operation_ids": [
+        "ineq.v11.iran2021.v23.s1.op1"
+      ],
+      "mathematical_review": "AI re-derived; not independently reviewed",
+      "sections": [
+        "2.6"
+      ],
+      "source_pdf_pages": [
+        76
+      ],
+      "source_occurrences": [
+        {
+          "section": "2.6",
+          "pdf_pages": [
+            76
+          ],
+          "relationship": "alternative_solution",
+          "document": "代数不等式校对用稿",
+          "review": "AI compared source proof; not independent or official"
         }
       ]
     }
@@ -101,6 +137,24 @@
       "teaching_status": "research hypothesis; no student evidence",
       "id": "ineq.v11.iran2021.op3",
       "solution_id": "ineq.v11.iran2021.s1"
+    },
+    {
+      "id": "ineq.v11.iran2021.v23.s1.op1",
+      "name": "补余项与分式柯西",
+      "solution_id": "ineq.v11.iran2021.v23.s1",
+      "role": "breakthrough",
+      "mathematical_content": "Σ b/(2a+1)≥16/(2Σab+4)",
+      "prerequisites": [
+        "配方",
+        "分式柯西"
+      ],
+      "four_dimensions": {
+        "knowledge": "配方；分式柯西",
+        "operation": "Σ b/(2a+1)≥16/(2Σab+4)",
+        "discovery": "把分母中的非负平方删去，余下分式可拆成常数减项。",
+        "understanding": "减项要找下界而不是上界；正性确保分母合法。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     }
   ],
   "discovery": "希望乘相邻变量后只保留二次交叉项及一次总和；全等点决定线。",

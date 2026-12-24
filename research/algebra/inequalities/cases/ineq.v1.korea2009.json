@@ -19,15 +19,54 @@
   "operations": [
     {
       "id": "ineq.v1.korea2009.op1",
-      "name": "比值换元"
+      "name": "比值换元",
+      "mathematical_content": "x=a/c,y=b/a,z=c/b；xyz=1",
+      "prerequisites": [
+        "比值换元"
+      ],
+      "solution_id": "ineq.v1.korea2009.s1",
+      "role": "breakthrough",
+      "four_dimensions": {
+        "knowledge": "比值换元",
+        "operation": "x=a/c,y=b/a,z=c/b；xyz=1",
+        "discovery": "分母含 a² 与 bc，寻找循环比值。",
+        "understanding": "原项 a³/[c(a²+bc)]=x²/(x+y)。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.korea2009.op2",
-      "name": "主动选择平方分子"
+      "name": "主动选择平方分子",
+      "mathematical_content": "Σ x²/(x+y)≥(x+y+z)²/[2(x+y+z)]",
+      "prerequisites": [
+        "分式柯西"
+      ],
+      "solution_id": "ineq.v1.korea2009.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "分式柯西",
+        "operation": "Σ x²/(x+y)≥(x+y+z)²/[2(x+y+z)]",
+        "discovery": "分子是平方，分母和为两倍变量和。",
+        "understanding": "正分母；分子平方不需额外构造。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.korea2009.op3",
-      "name": "柯西后约分"
+      "name": "柯西后约分",
+      "mathematical_content": "(x+y+z)/2≥3/2",
+      "prerequisites": [
+        "AM–GM"
+      ],
+      "solution_id": "ineq.v1.korea2009.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "AM–GM",
+        "operation": "(x+y+z)/2≥3/2",
+        "discovery": "剩余约束 xyz=1 直接控制和。",
+        "understanding": "全比值1取等，对应 a=b=c。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     }
   ],
   "discovery": "分母除以 ac 后出现 a/c+b/a，正是循环比值和。",
@@ -42,7 +81,12 @@
       "proof": "置 x=a/c,y=b/a,z=c/b，则 xyz=1，原和为 Σ_cyc x²/(x+y)≥(x+y+z)/2≥3/2。",
       "origin": "source-informed re-derivation",
       "section_status": "case-level only; proof-level mapping pending",
-      "strategy_group": null
+      "strategy_group": null,
+      "operation_ids": [
+        "ineq.v1.korea2009.op1",
+        "ineq.v1.korea2009.op2",
+        "ineq.v1.korea2009.op3"
+      ]
     }
   ],
   "database_links": [
@@ -60,5 +104,5 @@
   ],
   "teaching_evidence_status": "problem-based hypothesis; no student observations",
   "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
-  "annotation_status": "v1.0 original; detailed annotation pending"
+  "annotation_status": "v2.3 individual legacy card annotation; no student evidence"
 }

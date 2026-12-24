@@ -19,11 +19,37 @@
   "operations": [
     {
       "id": "ineq.v1.cmo2003.op1",
-      "name": "按条件配权分组"
+      "name": "按条件配权分组",
+      "mathematical_content": "用 ab,cd 作权，将两个目标平方分为 G₁/(ab)+G₂/(cd)（G₁,G₂见证明）",
+      "prerequisites": [
+        "配权柯西"
+      ],
+      "solution_id": "ineq.v1.cmo2003.s1",
+      "role": "breakthrough",
+      "four_dimensions": {
+        "knowledge": "配权柯西",
+        "operation": "用 ab,cd 作权，将两个目标平方分为 G₁/(ab)+G₂/(cd)（G₁,G₂见证明）",
+        "discovery": "题设 ab+cd=1 可作为权重和。",
+        "understanding": "每个权正；两次拆分须使用同一权。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.cmo2003.op2",
-      "name": "平方补项与交叉消除"
+      "name": "平方补项与交叉消除",
+      "mathematical_content": "G₁+E₁=2(a²+b²)+2abR，G₂+E₂=2(c²+d²)−2cdR",
+      "prerequisites": [
+        "平方展开"
+      ],
+      "solution_id": "ineq.v1.cmo2003.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "平方展开",
+        "operation": "G₁+E₁=2(a²+b²)+2abR，G₂+E₂=2(c²+d²)−2cdR",
+        "discovery": "构造互补平方以利用四个单位圆约束。",
+        "understanding": "除以各自权后 R 消去；E₁,E₂≥0。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     }
   ],
   "discovery": "ab+cd=1提示柯西权重；单位圆条件提示将 x_i²+y_i² 配回常数。",
@@ -38,7 +64,11 @@
       "proof": "由配权柯西，将两个平方各拆成前两项和后两项，用权 ab,cd。得上界 G₁/(ab)+G₂/(cd)，其中 G₁=(ay₁+by₂)²+(ax₄+bx₃)²，G₂=(cy₃+dy₄)²+(cx₂+dx₁)²。令 E₁=(ax₁−bx₂)²+(by₃−ay₄)²，E₂=(dy₁−cy₂)²+(cx₃−dx₄)²，R=y₁y₂+x₃x₄−x₁x₂−y₃y₄。展开并用单位圆条件得 G₁+E₁=2(a²+b²)+2abR，G₂+E₂=2(c²+d²)−2cdR。除以各自的权再相加，交叉项相消；去掉非负的 E₁/(ab)+E₂/(cd) 即得结论。",
       "origin": "source-informed re-derivation",
       "section_status": "case-level only; proof-level mapping pending",
-      "strategy_group": null
+      "strategy_group": null,
+      "operation_ids": [
+        "ineq.v1.cmo2003.op1",
+        "ineq.v1.cmo2003.op2"
+      ]
     }
   ],
   "database_links": [
@@ -56,5 +86,5 @@
   ],
   "teaching_evidence_status": "problem-based hypothesis; no student observations",
   "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
-  "annotation_status": "v1.0 original; detailed annotation pending"
+  "annotation_status": "v2.3 individual legacy card annotation; no student evidence"
 }

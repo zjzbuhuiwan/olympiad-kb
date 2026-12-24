@@ -1,14 +1,18 @@
-# Olympiad-KB v2.2
+# Olympiad-KB v2.5
 
 > 中学奥林匹克数学知识库 · 单一当前版本 · 由 Git 管理历史
 
 Olympiad-KB 是面向数学研究者与 AI Agent 的共同基础：它把**原始资料**、**数学知识**、**专题研究**、**教学研究**与**调用程序**分开维护，所有检索只读。
 
-当前主线版本：**2.2.0**（2026-12-24）。
+当前主线版本：**2.5.0**（2026-12-24）。
 
 > v2.1 并入不等式研究 v1.6–v1.8（第 9–12 章）：研究案例 152 → **246**，方法小节覆盖 72 → **115 / 115**；并新增题目身份联查（`kb.py lookup`）、统一检索增强、覆盖率统计（`kb.py coverage`）与自动 Release 产物。
 >
 > **v2.2** 并入 v1.9 内容审校（第一批）：修订 12 宗案例、11 条目录、89 条出处映射；推导 271 → **275**、操作 702 → **709**、详细标注 624 → **637**；新增 **8 份方法档案**、824 行题头索引与审计清单（`method-research.json`、`audit/`）。
+>
+> **v2.3** 完成 v2.2 审核的 P0/P1：25 处跨节研究（24 案）、14 条新推导、72 条旧操作补全、12 份方法档案、25 条类型化方法关系；推导 275 → **289**、操作 709 → **723**。
+>
+> **v2.4 / v2.5** 并入两批讲义导入候选（`research/lecture-imports/`）：**342 个题号位置**（209 + 133）、38 个来源文件、46 条问题/纠错记录、8 条修订线索；默认可见的 AI 复导证明 **21 条**（12 + 9）。**导入身份未跨库去重，不是 canonical 题号，也不是 342 道净新增真题。**
 
 ## 这个仓库回答什么问题
 
@@ -16,6 +20,7 @@ Olympiad-KB 是面向数学研究者与 AI Agent 的共同基础：它把**原�
 - 某个数学知识（如 AM–GM、柯西不等式）有哪些已标注的教学操作、先修与证据？
 - 《数竞史学》代数不等式方法目录的 115 节分别讲了什么、对应哪些原始题目？
 - 不等式专题的 246 道研究案例里，有没有可复用的机制、适用边界、换元证书或增补证明？
+- 两批讲义导入的 342 个题号位置里，哪些有默认可见的 AI 复导证明（21 条），哪些只是待核候选或已确认原题错误？
 
 ## 目录结构
 
@@ -28,7 +33,7 @@ Olympiad-KB 是面向数学研究者与 AI Agent 的共同基础：它把**原�
 | `sources/` | 原始数据库、文献与出处清单（**只读、仅保留一份**） |
 | `knowledge/` | 通用数学知识节点（35 个） |
 | `pedagogy/` | 教学层：教学题目、解法、操作、证据（v0.6 继承） |
-| `research/` | 各数学板块的专题研究（当前：`algebra/inequalities/`） |
+| `research/` | 各数学板块的专题研究（`algebra/inequalities/`）与讲义导入候选（`lecture-imports/`） |
 | `skills/` | 轻量 Agent Skill 入口 |
 | `src/` | 统一查询与数据处理程序（`olympiad_kb` 包） |
 | `schemas/` | 各类数据的格式规范（JSON Schema） |
@@ -53,7 +58,10 @@ python3 kb.py search "柯西"         # 跨板块统一检索
 python3 kb.py lookup "加试:1025"     # 跨模块题目身份联查（教学/研究/题库）
 python3 kb.py coverage             # 方法覆盖率统计
 python3 kb.py research methods --section 8.7   # v1.9 方法档案
-python3 kb.py research audit          # v1.9 审计清单
+python3 kb.py research audit          # 当前审计清单
+python3 kb.py lecture stats           # 讲义导入候选统计（v2.4 + v2.5）
+python3 kb.py lecture list            # 默认仅 reviewed_ai / approved_proofs
+python3 kb.py lecture verify          # 校验导入来源指纹与文本指纹
 ```
 
 常用查询：
@@ -75,7 +83,18 @@ python3 kb.py research stats
 
 `build/problems.sqlite` 是派生数据（**不入库**）：任何时候都可以用 `tools/build_database.py` 从 `sources/databases/` 重建；`build/ratings.jsonl` 同理。评测（`validate`）不依赖构建产物。
 
-## v2.0 数据规模
+
+## 最新完整离线包
+
+每个 `v*` tag 的 Release 都会自动生成并上传**完整离线包**（全部仓库数据 + 根 `SKILL.md`，解压即可独立使用，不依赖联网）：
+
+- 最新固定入口：<https://github.com/zjzbuhuiwan/olympiad-kb/releases/latest/download/Olympiad-KB-latest-offline.zip>
+- 最新 SQLite 快照：<https://github.com/zjzbuhuiwan/olympiad-kb/releases/latest/download/Olympiad-KB-latest.sqlite>
+- 校验值：<https://github.com/zjzbuhuiwan/olympiad-kb/releases/latest/download/SHA256SUMS-latest.txt>
+
+同时保留带版本号的资产（如 `Olympiad-KB-v2.5.0-offline.zip`）；最新版页面见 <https://github.com/zjzbuhuiwan/olympiad-kb/releases/latest>。
+
+## v2.5 数据规模
 
 | 内容 | 数量 | 位置 |
 |---|---:|---|
@@ -85,10 +104,12 @@ python3 kb.py research stats
 | 教学题目 / 解法 / 操作 | 39 / 48 / 82 | `pedagogy/*.json` |
 | 代数不等式方法目录 | 12 章 115 节 | `research/algebra/inequalities/catalog/sections.json` |
 | 不等式研究案例 | **246**（v1.6 +28 / v1.7 +22 / v1.8 +44） | `research/algebra/inequalities/cases/<id>.json` |
-| 研究推导 / 操作 / 详细标注 | 275 / 709 / 637 | 同上（每题的 `solutions`、`operations`） |
+| 研究推导 / 操作 / 详细标注 | 289 / 723 / 723 | 同上（每题的 `solutions`、`operations`） |
 | 跨题研究专题 | 87 | `.../profiles.json` |
-| 增补记录 / 数学工具 / 方法档案 / 证明依赖试点 | 15 / 9 / 8 / 3 | `.../supplements.json`、`.../tools.json`、`.../method-research.json`、`.../reviews/proof-research-pilot.json` |
+| 增补记录 / 数学工具 / 方法档案 / 证明依赖试点 | 15 / 9 / 12 / 3 | `.../supplements.json`、`.../tools.json`、`.../method-research.json`、`.../reviews/proof-research-pilot.json` |
 | 已覆盖方法小节 | 115 / 115 | `.../catalog/sections.json` 的 `research_case_ids` |
+| 讲义导入候选（lecture24 + lecture25） | **342** 题号位置（209 + 133） / 38 来源 / 46 问题 / 8 修订线索 | `research/lecture-imports/` |
+| 其中默认可见 AI 复导证明 | 21（12 + 9；`approved_proofs` / `reviewed_ai`） | `.../lecture-imports/lecture*/data/cases.json` |
 | 题目身份簇（identity） | 283（2 个教学↔研究已关联） | `identity/problems.json` |
 | 文献 | 7 份 PDF | `sources/literature/` |
 | 原始数据库 | 2 份（只读） | `sources/databases/` |
@@ -103,7 +124,7 @@ python3 kb.py research stats
 4. **一题一文件。** 246 道研究题各占 `cases/<稳定 ID>.json`，多人/多 Agent 可以并行修改而不冲突；统一索引由程序自动构建（`cases/index.json` 只记录顺序与 ID）。
 5. **目录合并维护。** 115 节方法目录把 v0.6 的来源字段与 v1.5 的研究字段合并成一份 `sections.json`，不再各自维护两套。
 6. **证据分层。** 数学证明、教学假设、学生实证与审核状态分开存放，不互相替代。
-7. **版本由 Git 管理。** 重要节点用 tag / GitHub Release 标记；历史需要时用 `git checkout <tag>` 查看。v2.2.0 的变更见 [CHANGELOG.md](CHANGELOG.md) 与 [docs/migration-v2.md](docs/migration-v2.md)。
+7. **版本由 Git 管理。** 重要节点用 tag / GitHub Release 标记；历史需要时用 `git checkout <tag>` 查看。v2.5.0 的变更见 [CHANGELOG.md](CHANGELOG.md) 与 [docs/migration-v2.md](docs/migration-v2.md)。
 8. **跨模块身份索引。** `identity/problems.json` 把教学题 ID、研究案例 ID 与题库 source_id 聚成同题簇，用户可用任意一种 ID 或规范化标题 `kb.py lookup` 一次联查。
 9. **自动发行。** 打 tag 后 GitHub Actions 生成并上传 `Olympiad-KB-v<version>-offline.zip`、`.sqlite` 快照与 `SHA256SUMS.txt` 到 Release。
 10. **Skill 按需读取。** `skills/olympiad-kb/SKILL.md` 只是轻量入口，不内嵌数据。
@@ -137,6 +158,9 @@ manifest.json  →  kb.py validate  (CI 中执行)
 
 ## 版本历史
 
+- **v2.5.0** (2026-12-24) — 并入 v2.3.0 内容审校（289 推导 / 723 操作 / 12 方法档案 / 25 方法关系）与 v2.4+v2.5 讲义导入候选（342 题号位置 / 38 来源 / 46 问题 / 8 变式；默认可见 21 条 AI 复导证明）。
+- **v2.3.0** (2026-12-24) — v2.2 审核 P0：25 处跨节研究、14 条新推导、72 条旧操作补全、12 份方法档案与类型化方法关系。
+
 - **v2.2.0** (2026-12-24) — 并入 v1.9 内容审校（第一批）：12 案/11 目录/89 出处映射修订；275 推导、709 操作、637 详细标注；8 份方法档案 + 824 题头索引 + audit 清单。
 - **v2.1.0** (2026-12-24) — 并入 v1.6–v1.8 研究增量；新增身份索引+lookup、统一检索增强、覆盖统计、dev/release 校验、自动发行产物。详见 [CHANGELOG.md](CHANGELOG.md)。
 - **v2.0.0** (2026-12-24) — 仓库重构：单仓库分模块、数据去重、一题一文件、统一 CLI/Skill、Git 版本管理。四阶段记录见 [docs/migration-v2.md](docs/migration-v2.md)。
@@ -149,3 +173,8 @@ manifest.json  →  kb.py validate  (CI 中执行)
 - [docs/migration-v2.md](docs/migration-v2.md) — 四阶段重构记录与验收
 - [docs/research-principles.md](docs/research-principles.md)、[docs/research-paradigm.md](docs/research-paradigm.md) — 研究原则与范式
 - [docs/security-note.md](docs/security-note.md) — 关于旧 v0.6 归档的说明
+- [research/lecture-imports/README.md](research/lecture-imports/README.md) — v2.4/v2.5 讲义导入候选、状态门控与证据边界
+
+
+## v2.3 不等式研究
+`python3 kb.py research methods --section 8.7` 查询方法；`python3 kb.py research method-cases --section 8.9 --relation direct_application` 仅返回已核直接应用，`--relation all` 查看全部已分类关系。普通 search 仍是候选检索。`python3 kb.py research audit` 返回当前审校；旧 v19 索引保留历史。离线首次使用题库前运行 `python3 tools/build_database.py`。所有教学标注为研究假设。

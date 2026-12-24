@@ -1,0 +1,781 @@
+\documentclass[UTF8,12pt,a4paper]{ctexart}
+\usepackage{amsmath,amssymb,amsthm,mathtools,geometry}
+\usepackage[hidelinks]{hyperref}
+\geometry{margin=2.5cm}
+\allowdisplaybreaks[2]
+\newtheorem*{lemma}{引理}
+\newcommand{\abs}[1]{\left|#1\right|}
+\newcommand{\C}{\mathbb C}
+\title{第61—80题完整解答}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\tableofcontents
+\noindent\textbf{编校说明：}第61题原题在$n=1$时不成立，并且之前给出的比例构造有符号错误。本稿修正该证明，明确给出$n\ge2$时的正确解法。第71题按集合（不计重复元素）的字面含义处理。
+
+\section{第61题}
+\textbf{题目：}给定实数$x_0,x_1,\ldots,x_n$，讨论何时存在实数$y_0,\ldots,y_n$，使得$z_k=x_k+iy_k$满足$z_0^2=\sum_{k=1}^nz_k^2$。
+
+\textbf{结论：}当$n\ge2$时，充要条件为
+\[
+\boxed{x_0^2\le\sum_{k=1}^n x_k^2}.
+\]
+当$n=1$时，充要条件为$x_0^2=x_1^2$，故原命题若未要求$n\ge2$，则不成立。
+\begin{proof}
+比较复数等式实部、虚部，得到
+\[
+x_0^2-y_0^2=\sum_{k=1}^n(x_k^2-y_k^2),\qquad
+x_0y_0=\sum_{k=1}^nx_ky_k.
+\]
+记$S=\sum x_k^2$，$Y=\sum y_k^2$，则$S-x_0^2=Y-y_0^2$。
+若$S=0$且$x_0\ne0$，第二式给出$y_0=0$，第一式变为$-x_0^2=Y\ge0$，矛盾。
+若$S>0$，由柯西不等式
+\[
+x_0^2y_0^2=\left(\sum x_ky_k\right)^2\le SY.
+\]
+代入$y_0^2=Y-(S-x_0^2)$并整理，
+\[
+(S-x_0^2)(Y+x_0^2)\ge0.
+\]
+若第二因子正，则$S\ge x_0^2$；若为零，则$x_0=0$，结论仍成立。
+
+反过来，设$n\ge2$且$S\ge x_0^2$。若$S=0$，取全部$y_k=0$。
+若$S>0$，选择不同下标$p,q$，使得$x_p^2+x_q^2>0$
+（先选$x_p\ne0$，再任选$q\ne p$）。记$D=S-x_0^2\ge0$，取
+\[
+y_0=0,\qquad
+y_p=-\frac{x_q\sqrt D}{\sqrt{x_p^2+x_q^2}},\qquad
+y_q=\frac{x_p\sqrt D}{\sqrt{x_p^2+x_q^2}},
+\]
+其余$y_k=0$。则$\sum x_ky_k=0=x_0y_0$，且
+$\sum y_k^2=D=S-x_0^2$，所以两条实数等式都成立。
+
+$n=1$时，$z_0^2=z_1^2$等价于$z_0=\pm z_1$，所以
+$x_0=\pm x_1$。若$x_0=\pm x_1$，取$y_0=y_1=0$即可。
+\end{proof}
+
+\section{第62题}
+\textbf{题目：}设$\abs{x_i}=\abs{y_i}=1$，
+$\bar x=\frac1n\sum x_i$，$\bar y=\frac1n\sum y_i$（均表示均值），
+$z_i=\bar x y_i+\bar y x_i-x_iy_i$。证明$\sum\abs{z_i}\le n$。
+\begin{proof}
+由
+\[
+z_i=\bar x\bar y-(x_i-\bar x)(y_i-\bar y)
+\]
+及三角不等式、柯西不等式，
+\[
+\sum_i\abs{z_i}\le n\abs{\bar x}\abs{\bar y}
++\sqrt{\sum_i\abs{x_i-\bar x}^2}
+\sqrt{\sum_i\abs{y_i-\bar y}^2}.
+\]
+展开平方和可得
+\[
+\sum_i\abs{x_i-\bar x}^2=n(1-\abs{\bar x}^2),
+\quad
+\sum_i\abs{y_i-\bar y}^2=n(1-\abs{\bar y}^2).
+\]
+故
+\[
+\sum_i\abs{z_i}\le n\left(
+\abs{\bar x}\abs{\bar y}+
+\sqrt{1-\abs{\bar x}^2}\sqrt{1-\abs{\bar y}^2}
+\right)\le n,
+\]
+最后一步是二维柯西不等式。取所有$x_i=y_i=1$时等号成立。
+\end{proof}
+
+\section{第63题}
+\textbf{题目：}设$n\ge2$，$\abs{\alpha_i}\le1$，求
+$\sum_i\abs{1+\alpha_i}+\abs{1+\prod_i\alpha_i}$的最小值。
+
+\textbf{答案：}
+\[
+\boxed{\min=
+\begin{cases}0,&n\text{为奇数},\\2,&n\text{为偶数}.\end{cases}}
+\]
+\begin{proof}
+若$n$为奇数，表达式非负；取所有$\alpha_i=-1$即得零。
+若$n$为偶数，置$\beta_i=-\alpha_i$。
+由于$\abs{u},\abs{v}\le1$时
+\[
+\abs{1-uv}=\abs{(1-u)+u(1-v)}
+\le\abs{1-u}+\abs{1-v},
+\]
+归纳得
+\[
+\sum_i\abs{1+\alpha_i}=\sum_i\abs{1-\beta_i}
+\ge\abs{1-\prod_i\beta_i}=\abs{1-\prod_i\alpha_i}.
+\]
+因此原式不小于
+$\abs{1-\prod_i\alpha_i}+\abs{1+\prod_i\alpha_i}\ge2$。
+全部$\alpha_i=-1$时取等号。
+\end{proof}
+
+\section{第64题}
+\textbf{题目：}设$0<a<1$，$f(z)=z^2-z+a$。
+证明对任意$\abs z\ge1$，存在$\abs{z_0}=1$，使
+$\abs{f(z_0)}\le\abs{f(z)}$。
+\begin{proof}
+若$1-4a\ge0$，$f$的两根
+$(1\pm\sqrt{1-4a})/2$均属于$(0,1)$；
+若$1-4a<0$，两根为共轭复数，模均为$\sqrt a<1$。
+故$g(z)=1/f(z)$在单位圆外及其邻域解析，且
+$g(z)\to0$（$\abs z\to\infty$）。
+在闭环域$1\le\abs z\le R$上应用最大模原理，再令
+$R\to\infty$，得到
+\[
+\abs{g(z)}\le\max_{\abs u=1}\abs{g(u)}
+\qquad(\abs z\ge1).
+\]
+单位圆紧致，右端在某个$\abs{z_0}=1$处取得。
+取倒数即得$\abs{f(z_0)}\le\abs{f(z)}$。
+\end{proof}
+
+\section{第65题}
+\textbf{题目：}求所有$a,b\in\C$，$a\ne0$，使得
+$z^4-az^3-bz-1=0$的任意复根$w$均满足$\abs{a-w}\ge\abs w$。
+
+\textbf{答案：}
+\[
+\boxed{(a,b)=(2,-2),\,(-2,2),\,(2i,2i),\,(-2i,-2i).}
+\]
+\begin{proof}
+设四根（计重数）为$w_1,\ldots,w_4$。韦达定理给出
+$\sum w_j=a$、$\sum_{j<k}w_jw_k=0$，故$\sum w_j^2=a^2$。
+令$t_j=w_j/a=u_j+iv_j$。则
+\[
+\sum t_j=1,\qquad \sum t_j^2=1.
+\]
+题设等价于$\abs{1-t_j}\ge\abs{t_j}$，即$u_j\le1/2$。
+置$s_j=\frac12-u_j\ge0$，于是$\sum s_j=1$。比较平方和实部：
+\[
+1=\sum(u_j^2-v_j^2)\le\sum u_j^2
+=\sum(\tfrac12-s_j)^2
+=\sum s_j^2\le(\sum s_j)^2=1.
+\]
+故所有$v_j=0$，且恰有一个$s_j=1$、其余为零。
+因此四个$t_j$为$-1/2,1/2,1/2,1/2$，原方程的四根为
+$-a/2,a/2,a/2,a/2$。
+所以
+\[
+z^4-az^3-bz-1=(z+\tfrac a2)(z-\tfrac a2)^3
+=z^4-az^3+\frac{a^3}{4}z-\frac{a^4}{16}.
+\]
+比较系数得$a^4=16$，$b=-a^3/4$，即上述四组参数。
+反之，四组参数对应的根都是$\pm a/2$，直接验证
+$\abs{a-w}\ge\abs w$成立。
+\end{proof}
+
+\section{第66题}
+\textbf{题目：}对$\abs{z_j}<1$及$z_1+z_2+z_3=0$，
+求使
+$\abs{z_1^2+z_2^2+z_3^2}^2+\abs{z_1z_2z_3}^2<\lambda$
+恒成立的最小正实数$\lambda$。
+
+\textbf{答案：}$\boxed{\lambda_{\min}=4}$。
+\begin{proof}
+令$r_j=\abs{z_j}^2\in[0,1)$。由$z_i+z_j=-z_k$，
+\[
+2\operatorname{Re}(z_i\overline{z_j})=r_k-r_i-r_j.
+\]
+展开平方，并用
+$2\operatorname{Re}(u^2)=4(\operatorname{Re}u)^2-2\abs u^2$，
+得到
+\[
+\abs{z_1^2+z_2^2+z_3^2}^2
+=2\bigl[(r_1-r_2)^2+(r_2-r_3)^2+(r_3-r_1)^2\bigr].
+\]
+故题目表达式为
+\[
+F=4(r_1^2+r_2^2+r_3^2)
+-4(r_1r_2+r_2r_3+r_3r_1)+r_1r_2r_3.
+\]
+固定其他两变量，$F$对余下变量是严格凸二次函数。
+故在闭立方体$[0,1]^3$上的最大值出现在顶点。由对称性
+只需检查
+\[
+F(0,0,0)=0,\quad F(1,0,0)=4,\quad
+F(1,1,0)=4,\quad F(1,1,1)=1.
+\]
+所以$F\le4$；由于严格凸性且$r_j<1$，实际有$F<4$。
+取$z_1=t,z_2=-t,z_3=0$（$0<t<1$），原式为$4t^4\to4$
+（$t\to1^-$），所以常数$4$不能减小。
+\end{proof}
+
+\section{第67题}
+\textbf{题目：}给定$\abs{z_k}\le1$，求
+$\abs{\sum_{k=1}^nz_k^2}^2-\sum_{k=1}^n\abs{z_k}^4$
+的最大值。
+
+\textbf{答案：}$\boxed{n(n-1)}$。
+\begin{proof}
+由三角不等式，
+\[
+\begin{aligned}
+\abs{\sum_{k=1}^nz_k^2}^2-\sum_k\abs{z_k}^4
+&\le\left(\sum_k\abs{z_k}^2\right)^2-\sum_k\abs{z_k}^4\\
+&=2\sum_{i<j}\abs{z_i}^2\abs{z_j}^2
+\le2\binom n2=n(n-1).
+\end{aligned}
+\]
+取全部$z_k=1$即取等。
+\end{proof}
+
+\section{第68题}
+\textbf{题目：}给定$0<r<1$及$\abs{z_k-1}\le r$，证明
+\[
+\abs{\sum_{k=1}^nz_k}\cdot
+\abs{\sum_{k=1}^n\frac1{z_k}}\ge n^2(1-r^2).
+\]
+\begin{proof}
+记$t=1-r^2>0$，
+$A=\sum_k\abs{z_k}^2$，$B=\sum_k\abs{z_k}^{-2}$。
+因$r<1$，所有$z_k\ne0$。展开$\abs{z_k-1}^2\le r^2$，
+可得
+\[
+2\operatorname{Re}z_k\ge\abs{z_k}^2+t,\qquad
+2\operatorname{Re}\frac1{z_k}\ge1+\frac t{\abs{z_k}^2}.
+\]
+对$k$求和，利用模不小于实部，得
+\[
+\abs{\sum_k z_k}\ge\frac{A+nt}{2},\qquad
+\abs{\sum_k z_k^{-1}}\ge\frac{n+tB}{2}.
+\]
+由柯西不等式$AB\ge n^2$，故
+\[
+\begin{aligned}
+(A+nt)(n+tB)
+&=nA+tAB+n^2t+nt^2B\\
+&\ge nA+2n^2t+nt^2B\\
+&\ge2nt\sqrt{AB}+2n^2t\ge4n^2t.
+\end{aligned}
+\]
+将两个模长估计相乘即得结论。
+\end{proof}
+
+\section{第69题}
+\textbf{题目：}令
+$M=\{z\in\C:\sum_{k=1}^n1/\abs{z-k}\ge1\}$，
+其平面图形面积为$S$。证明
+$S\ge(11n^2+1)\pi/12$。
+\begin{proof}
+记$c=(n+1)/2$，$R^2=(11n^2+1)/12$。
+对于$z\ne1,\ldots,n$，由Jensen不等式，
+\[
+\frac1n\sum_{k=1}^n\frac1{\abs{z-k}}
+\ge\frac1{\sqrt{\frac1n\sum_{k=1}^n\abs{z-k}^2}}.
+\]
+利用
+$\sum_{k=1}^n(k-c)=0$，
+$\sum_{k=1}^n(k-c)^2=n(n^2-1)/12$，可得
+\[
+\frac1n\sum_{k=1}^n\abs{z-k}^2
+=\abs{z-c}^2+\frac{n^2-1}{12}.
+\]
+当$\abs{z-c}\le R$时，上式不超过
+$R^2+(n^2-1)/12=n^2$，故
+$\sum_{k=1}^n1/\abs{z-k}\ge1$。
+因此半径为$R$、圆心为$c$的圆盘，除有限个奇点外都属于$M$。
+有限个点不影响面积，于是
+\[
+S\ge\pi R^2=\boxed{\frac{(11n^2+1)\pi}{12}}.
+\]
+\end{proof}
+
+\section{第70题}
+\textbf{题目：}对任意非空$I\subseteq\{1,\ldots,n\}$，
+若$\abs{\prod_{i\in I}(1+a_i)-1}\le1/2$，证明
+$\sum_i\abs{a_i}\le\frac12+\ln2+\frac\pi3$。
+\begin{proof}
+令$w_i=1+a_i=r_ie^{i\theta_i}$，$r_i>0$。
+由单点子集条件$\abs{w_i-1}\le1/2$可知
+$-\pi/6\le\theta_i\le\pi/6$。且
+\[
+\abs{a_i}
+=\abs{(r_i-1)e^{i\theta_i}+(e^{i\theta_i}-1)}
+\le\abs{r_i-1}+\abs{\theta_i}.
+\]
+将下标分为$I_+=\{i:r_i>1\}$、$I_-=\{i:r_i<1\}$。
+由对这两组下标应用题设及反三角不等式，
+\[
+\prod_{i\in I_+}r_i\le\frac32,\qquad
+\prod_{i\in I_-}r_i\ge\frac12.
+\]
+用$\prod(1+u_i)\ge1+\sum u_i$（$u_i\ge0$）及
+$1-t\le-\ln t$，有
+\[
+\sum_{i\in I_+}(r_i-1)\le\frac12,\qquad
+\sum_{i\in I_-}(1-r_i)\le\ln2,
+\]
+故$\sum_i\abs{r_i-1}\le1/2+\ln2$。
+
+题设还意味着任何非空子集之乘积都位于圆盘
+$\abs{w-1}\le1/2$中，主辐角必位于$[-\pi/6,\pi/6]$。
+若所有正的$\theta_i$之和超过$\pi/6$，按任意顺序累加，
+首次超过$\pi/6$时，部分和属于$(\pi/6,\pi/3]$；
+这就是对应子集乘积的主辐角，矛盾。
+故所有正辐角的和不超过$\pi/6$；
+对负辐角同理，其绝对值之和也不超过$\pi/6$。
+因此$\sum_i\abs{\theta_i}\le\pi/3$。
+最终
+\[
+\sum_i\abs{a_i}\le
+\sum_i\abs{r_i-1}+\sum_i\abs{\theta_i}
+\le\boxed{\frac12+\ln2+\frac\pi3}.
+\]
+若$I_+$或$I_-$为空，相应乘积按$1$处理。
+\end{proof}
+
+\section{第71题}
+\textbf{题目：}给定$n\ge3$，$\mathcal A$为由$n$个单位模
+复数写成的集合。求
+\[
+\min_{A\in\mathcal A}\ \max_{\abs u=1}\prod_{z\in A}\abs{u-z},
+\]
+并确定全部取等的集合。
+
+\textbf{答案：}最小值为$\boxed{2}$。
+按照集合（不计重复元素）的字面含义，设$A$有$m$个互异元素，
+$1\le m\le n$，取等当且仅当$A$为单位圆上一个正$m$边形的顶点集合；
+若题意要求$n$个点互异，则$m=n$。
+\begin{proof}
+令$A=\{z_1,\ldots,z_m\}$且$\abs{z_j}=1$，构造
+\[
+P(z)=\prod_{j=1}^m(z-z_j)
+=z^m+c_{m-1}z^{m-1}+\cdots+c_0,
+\quad \abs{c_0}=1.
+\]
+取$u_1,\ldots,u_m$为$u^m=c_0$的全部根。
+单位根正交性给出$\sum_j u_j^k=0$（$1\le k<m$），因此
+\[
+\sum_{j=1}^mP(u_j)=mc_0+mc_0=2mc_0.
+\]
+由三角不等式，
+\[
+2m\le\sum_j\abs{P(u_j)}
+\le m\max_{\abs u=1}\abs{P(u)}.
+\]
+故内层最大值至少为$2$。
+取$P(z)=z^m-\omega^m$（$\abs\omega=1$），其根为正$m$边形
+顶点，而且$\max_{\abs u=1}\abs{P(u)}=2$，故下界可达。
+
+若某$A$取等，则上式每步都取等，且
+$\sum_jP(u_j)=2mc_0$。故$P(u_j)=2c_0$对每个$j$成立。
+多项式$Q(z)=P(z)-(z^m+c_0)$的次数小于$m$，却有
+$m$个互异零点$u_j$，所以$Q\equiv0$。
+因此$P(z)=z^m+c_0$，其零点恰构成正$m$边形。
+\end{proof}
+
+\section{第72题}
+\textbf{题目：}给定$n\ge2$，若$\sum_{k=1}^nz_k=0$，
+$z_{n+1}=z_1$，求最大的$\lambda(n)$，使
+\[
+\lambda(n)\max_k\abs{z_k}^2
+\le\sum_{k=1}^n\abs{z_{k+1}-z_k}^2.
+\]
+
+\textbf{答案：}$\boxed{\lambda(n)=\dfrac{12n}{n^2-1}}$。
+\begin{proof}
+令$d_k=z_{k+1}-z_k$，则$\sum_kd_k=0$。
+由$z_j=z_1+\sum_{k<j}d_k$及$\sum_jz_j=0$，
+\[
+z_1=-\frac1n\sum_{k=1}^n(n-k)d_k
+=-\frac1n\sum_{k=1}^n\left(\frac{n+1}{2}-k\right)d_k.
+\]
+应用柯西不等式及平方和公式，
+\[
+\abs{z_1}^2\le\frac1{n^2}
+\sum_{k=1}^n\left(k-\frac{n+1}{2}\right)^2
+\sum_{k=1}^n\abs{d_k}^2
+=\frac{n^2-1}{12n}\sum_{k=1}^n\abs{d_k}^2.
+\]
+对每个坐标循环置换，得到
+\[
+\sum_{k=1}^n\abs{d_k}^2
+\ge\frac{12n}{n^2-1}\max_j\abs{z_j}^2.
+\]
+
+为验证最优性，取实数列
+\[
+z_j=1-\frac{6(j-1)(n-j+1)}{n^2-1}\quad(1\le j\le n).
+\]
+由$\sum_{m=0}^{n-1}m(n-m)=n(n^2-1)/6$知$\sum_jz_j=0$。
+同时
+\[
+d_k=-\frac{6(n+1-2k)}{n^2-1}\quad(1\le k\le n)
+\]
+（包含$k=n$的循环差）。故
+\[
+\sum_k\abs{d_k}^2
+=\frac{36}{(n^2-1)^2}\frac{n(n^2-1)}3
+=\frac{12n}{n^2-1}.
+\]
+因为$z_1=1$，而已证的不等式给出
+$\max_j\abs{z_j}^2\le1$，所以$\max_j\abs{z_j}^2=1$，
+取到等号。故常数最优。
+\end{proof}
+
+\section{第73题}
+\textbf{题目：}给定$n>1$，求最大的$\lambda(n)$，使对任意
+非零复数$z_1,\ldots,z_n$（$z_{n+1}=z_1$）都有
+\[
+\sum_{k=1}^n\abs{z_k}^2\ge
+\lambda(n)\min_k\abs{z_{k+1}-z_k}^2.
+\]
+
+\textbf{答案：}
+\[
+\boxed{\lambda(n)=
+\begin{cases}
+\dfrac n4,&n\text{为偶数},\\[4pt]
+\dfrac n{4\cos^2(\pi/(2n))},&n\text{为奇数}.
+\end{cases}}
+\]
+\begin{proof}
+置$m=\lfloor n/2\rfloor$，$\omega=e^{2\pi i/n}$。
+由离散傅里叶展开，存在$c_0,\ldots,c_{n-1}$使
+$z_k=\sum_{j=0}^{n-1}c_j\omega^{j(k-1)}$。
+利用单位根正交关系，
+\[
+\sum_k\abs{z_k}^2=n\sum_j\abs{c_j}^2,
+\]
+\[
+\begin{aligned}
+\sum_k\abs{z_{k+1}-z_k}^2
+&=n\sum_j\abs{\omega^j-1}^2\abs{c_j}^2\\
+&=4n\sum_j\sin^2(\pi j/n)\abs{c_j}^2\\
+&\le4\sin^2(m\pi/n)\sum_k\abs{z_k}^2.
+\end{aligned}
+\]
+于是
+\[
+\min_k\abs{z_{k+1}-z_k}^2
+\le\frac1n\sum_k\abs{z_{k+1}-z_k}^2
+\le\frac4n\sin^2(m\pi/n)\sum_k\abs{z_k}^2.
+\]
+所以$\lambda(n)\ge n/[4\sin^2(m\pi/n)]$。
+取$z_k=\omega^{m(k-1)}$，其模均为$1$，
+相邻差模的平方恒为$4\sin^2(m\pi/n)$，
+从而上式取等号，常数最优。
+$n$为偶数时$\sin(m\pi/n)=1$；
+$n$为奇数时$\sin(m\pi/n)=\cos(\pi/(2n))$，结论即得。
+\end{proof}
+
+\section{第74题}
+\textbf{题目：}若$|az^2+bz+c|\le1$对所有$\abs z\le1$成立，
+求$\abs{bc}$的最大值。
+
+\textbf{答案：}$\boxed{\dfrac{3\sqrt3}{16}}$。
+\begin{proof}
+通过对自变量和函数值分别乘单位复数，
+可设$b,c\ge0$而不改变模长约束和$\abs{bc}$。
+对$u=e^{i\theta}$，由$\abs{f(u)},\abs{f(u^{-1})}\le1$，
+\[
+\abs{u^{-2}f(u)-u^2f(u^{-1})}\le2.
+\]
+左边的差为$-2i\sin\theta\,(b+2c\cos\theta)$，
+故
+\[
+\abs{\sin\theta}\,\abs{b+2c\cos\theta}\le1.
+\]
+取$\cos\theta=1/\sqrt3$、$\sin\theta=\sqrt{2/3}$，
+得到
+\[
+b+\frac{2c}{\sqrt3}\le\sqrt{\frac32}.
+\]
+由AM--GM，
+\[
+2\sqrt{\frac{2bc}{\sqrt3}}\le
+b+\frac{2c}{\sqrt3}\le\sqrt{\frac32},
+\]
+故$bc\le3\sqrt3/16$。
+
+取
+\[
+a=-\frac{\sqrt2}{8},\qquad
+b=\frac{\sqrt6}{4},\qquad
+c=\frac{3\sqrt2}{8}.
+\]
+此时$bc=3\sqrt3/16$。令$z=e^{i\theta}$、$x=\cos\theta$，
+则直接计算得
+\[
+\abs{az^2+bz+c}^2
+=\frac78+\frac{\sqrt3}{4}x-\frac38x^2
+=1-\frac38\left(x-\frac1{\sqrt3}\right)^2\le1.
+\]
+由最大模原理，闭单位圆盘内亦满足模长约束，故可取等号。
+\end{proof}
+
+\section{第75题}
+\textbf{题目：}设$\abs{z_i}\le1$，$w_1,w_2$为
+\[
+(w-z_2)(w-z_3)+(w-z_3)(w-z_1)+(w-z_1)(w-z_2)=0
+\]
+的两个根。证明对每个$i=1,2,3$，
+$\min\{\abs{w_1-z_i},\abs{w_2-z_i}\}\le1$。
+\begin{proof}
+令$P(w)=\prod_{i=1}^3(w-z_i)$，则题设方程为$P'(w)=0$。
+由对称性只需证明对$z_1$成立。旋转坐标后，可设
+$z_1=a\in[0,1]$，并写$z_2=b,z_3=c$。
+令$B=a-b,C=a-c$，$t_j=w_j-a$，则
+\[
+P(a+t)=t(t+B)(t+C),\quad
+3t^2+2(B+C)t+BC=0.
+\]
+因此
+\[
+t_1+t_2=-\frac23(B+C),\qquad t_1t_2=\frac{BC}{3}.
+\]
+反设$\abs{t_1}>1,\abs{t_2}>1$。记$p=\abs{BC}$，
+则$p=3\abs{t_1t_2}>3$。又由$\abs{1/t_j}<1$，
+\[
+\frac{2\abs{B+C}}p
+=\abs{\frac1{t_1}+\frac1{t_2}}<2,
+\]
+故$\abs{B+C}<p$。
+
+若$a=0$，则$p=\abs{bc}\le1$，矛盾。
+若$0<a\le1$，由$\abs{a-B}=\abs b\le1$及
+$\abs{a-C}=\abs c\le1$，
+\[
+2a\operatorname{Re}B\ge a^2+\abs B^2-1,\quad
+2a\operatorname{Re}C\ge a^2+\abs C^2-1.
+\]
+相加并利用$\abs B^2+\abs C^2\ge2p$，
+\[
+\operatorname{Re}(B+C)\ge\frac{a^2+p-1}{a}.
+\]
+但$p>3$、$0<a\le1$，所以
+\[
+\frac{a^2+p-1}{a}-p
+=\frac{(1-a)(p-1-a)}a\ge0,
+\]
+进而$\abs{B+C}\ge\operatorname{Re}(B+C)\ge p$，
+矛盾。故至少一个$\abs{t_j}\le1$，即对$z_1$结论成立。
+由对称性，对$z_2,z_3$亦然。
+\end{proof}
+
+\section{第76题}
+\textbf{题目：}设$n\ge2$，$\abs{z_j}\le1$，
+$\sigma_k$为$z_1,\ldots,z_n$的$k$次初等对称多项式。
+求最大的实数$\lambda$，使
+\[
+1+\sum_{k=1}^n\abs{\sigma_k}\ge
+\lambda\sum_{j=1}^n\abs{z_j}.
+\]
+
+\textbf{答案：}$\boxed{\lambda=(n-1)^{-(n-1)/n}}$。
+\begin{proof}
+记$T=\sum_{k=1}^n\abs{\sigma_k}$，
+$r=\max_j\abs{z_j}\le1$。若$r=0$，显然成立。
+否则不妨设$\abs{z_1}=r$，令
+\[
+F(t)=\prod_{j=1}^n(1+z_jt)
+=1+\sum_{k=1}^n\sigma_kt^k.
+\]
+在$t=-1/z_1$处，$F(t)=0$，因此
+\[
+1=\abs{\sum_{k=1}^n\sigma_k(-1/z_1)^k}
+\le\sum_{k=1}^n\frac{\abs{\sigma_k}}{r^k}
+\le\frac T{r^n}.
+\]
+故$r^n\le T$，并且
+\[
+\sum_{j=1}^n\abs{z_j}\le nr
+\le n\min\{1,T^{1/n}\}.
+\]
+当$0\le T\le1$，由算术—几何平均不等式，
+\[
+1+T=
+\underbrace{\frac1{n-1}+\cdots+\frac1{n-1}}_{n-1\text{ 项}}+T
+\ge n(n-1)^{-(n-1)/n}T^{1/n}.
+\]
+当$T\ge1$，
+$1+T\ge2\ge n(n-1)^{-(n-1)/n}$
+（最后一式由前面的AM--GM在$T=1$时可知）。
+所以
+\[
+1+T\ge(n-1)^{-(n-1)/n}\sum_{j=1}^n\abs{z_j}.
+\]
+
+为证常数最优，取
+$\rho=(n-1)^{-1/n}$，$\omega=e^{2\pi i/n}$，
+$z_j=\rho\omega^{j-1}$。有
+\[
+\prod_{j=1}^n(1+z_jt)=1-(-\rho t)^n.
+\]
+所以$\sigma_1=\cdots=\sigma_{n-1}=0$且
+$\abs{\sigma_n}=\rho^n=1/(n-1)$。于是
+\[
+\frac{1+\sum_{k=1}^n\abs{\sigma_k}}
+{\sum_{j=1}^n\abs{z_j}}
+=\frac{n/(n-1)}{n\rho}
+=(n-1)^{-(n-1)/n}.
+\]
+该常数确实最优。
+\end{proof}
+
+\section{第77题}
+\textbf{题目：}设
+$f(z)=\prod_{i=1}^n(z-\alpha_i)$，证明存在$\abs{z_0}=1$，
+使
+\[
+\abs{f(z_0)}\ge\frac{\prod_{i=1}^n(1+\abs{\alpha_i})}{2^{n-1}}.
+\]
+\begin{proof}
+对每个$\alpha_i$定义
+\[
+\beta_i=
+\begin{cases}
+\alpha_i,&\abs{\alpha_i}\le1,\\[2pt]
+1/\overline{\alpha_i},&\abs{\alpha_i}>1,
+\end{cases}
+\qquad
+C=\prod_{i=1}^n\max\{1,\abs{\alpha_i}\}.
+\]
+于是$\abs{\beta_i}\le1$；当$\abs z=1$时，
+\[
+\abs{z-\alpha_i}
+=\max\{1,\abs{\alpha_i}\}\abs{z-\beta_i},
+\qquad
+1+\abs{\alpha_i}
+=\max\{1,\abs{\alpha_i}\}(1+\abs{\beta_i}).
+\]
+因此只需证明零点在闭单位圆内的情形。
+
+令
+\[
+g(z)=\prod_{i=1}^n(z-\beta_i)
+=z^n+c_{n-1}z^{n-1}+\cdots+c_0,\quad
+\abs{c_0}=\prod_i\abs{\beta_i}.
+\]
+对任意$\abs\eta=1$，取$u^n=\eta$的$n$个根
+$u_1,\ldots,u_n$。单位根正交性给出
+\[
+\frac1n\sum_{j=1}^ng(u_j)=\eta+c_0.
+\]
+选取$\eta$使$\abs{\eta+c_0}=1+\abs{c_0}$，
+可得
+\[
+\max_{\abs z=1}\abs{g(z)}\ge1+\prod_i\abs{\beta_i}.
+\]
+又对$0\le s,t\le1$，
+$(1+s)(1+t)\le2(1+st)$，因为两边的差为
+$(1-s)(1-t)\ge0$。将因子逐次合并，
+\[
+\prod_{i=1}^n(1+\abs{\beta_i})
+\le2^{n-1}\left(1+\prod_i\abs{\beta_i}\right).
+\]
+所以
+\[
+\max_{\abs z=1}\abs{g(z)}
+\ge\frac{\prod_i(1+\abs{\beta_i})}{2^{n-1}}.
+\]
+乘回$C$并利用前述两个恒等式，得到
+\[
+\max_{\abs z=1}\abs{f(z)}
+\ge\frac{\prod_i(1+\abs{\alpha_i})}{2^{n-1}}.
+\]
+最大值在紧致的单位圆上必能取到，故所需$z_0$存在。
+\end{proof}
+
+\section{第78题}
+\textbf{题目：}若$f(z)=\sum_{k=0}^na_kz^k$，
+$\abs{a_k}=1$，证明存在$\abs{z_0}=1$，
+使$\abs{f(z_0)}\ge\sqrt{n+3}$。
+\begin{proof}
+令$\eta=\overline{a_n}a_0$，$\abs\eta=1$。
+取方程$u^n=\eta$的$n$个单位模根$u_1,\ldots,u_n$。
+对$1\le\abs m\le n-1$，
+\[
+\sum_{\ell=1}^nu_\ell^m=0.
+\]
+在单位圆上展开
+\[
+\abs{f(u)}^2
+=\sum_{j,k=0}^na_j\overline{a_k}u^{j-k}.
+\]
+对$u=u_\ell$求平均，所有满足$0<\abs{j-k}<n$的项均消失；
+只剩对角项以及$(j,k)=(n,0),(0,n)$两项。于是
+\[
+\begin{aligned}
+\frac1n\sum_{\ell=1}^n\abs{f(u_\ell)}^2
+&=\sum_{k=0}^n\abs{a_k}^2
++a_n\overline{a_0}\eta
++a_0\overline{a_n}\eta^{-1}\\
+&=(n+1)+1+1=n+3.
+\end{aligned}
+\]
+至少有一个$u_\ell$满足$\abs{f(u_\ell)}^2\ge n+3$。
+令$z_0=u_\ell$即得所证。
+\end{proof}
+
+\section{第79题}
+\textbf{题目：}三个非零实系数多项式$P,Q,R$满足
+\[
+P(x)+Q(x)+R(x)=0,
+\qquad
+P(Q(x))+Q(R(x))+R(P(x))=0.
+\]
+证明三者的次数均为偶数。
+\begin{proof}
+令$p=\deg P$，$q=\deg Q$，$r=\deg R$。
+若全是非零常数，三者次数为$0$，结论成立。
+否则由$P+Q+R=0$，最高次数至少出现两次。
+若恰有两个最高次数，由循环对称性可设$p=q=d>r=e$。
+但三个复合多项式的次数分别为$d^2,de,ed$，
+其唯一的最高次数$d^2$无法被抵消，矛盾。
+因此$p=q=r=d\ge1$。
+
+设$P,Q,R$的首项系数依次为非零实数$a,b,c$。
+比较两个恒等式的最高次项得
+\[
+a+b+c=0,\qquad ab^d+bc^d+ca^d=0.
+\]
+反设$d$为奇数。因$a,b,c$非零且和为零，
+其中两个同号。作循环置换，并在需要时
+同时将$a,b,c$变号（$d$奇数保证第二个等式不变），
+不妨设$a>0,b>0,c=-(a+b)<0$。
+于是
+\[
+ab^d-b(a+b)^d-(a+b)a^d=0.
+\]
+但$a,b>0$且$d\ge1$，所以
+$(a+b)^d>a\,b^{d-1}$，从而
+$b(a+b)^d>ab^d$。因此上式左边严格小于零，矛盾。
+所以$d$为偶数。
+\end{proof}
+
+\section{第80题}
+\textbf{题目：}设$a_1,\ldots,a_n,k,M$均为正整数，满足
+\[
+\sum_{i=1}^n\frac1{a_i}=k,\qquad
+\prod_{i=1}^na_i=M>1.
+\]
+证明
+$P(x)=M(x+1)^k-\prod_{i=1}^n(x+a_i)$无正实数根。
+\begin{proof}
+对于$x>0$及正整数$m$，由二项式定理，
+\[
+\left(1+\frac xm\right)^m\ge1+x,
+\]
+且$m>1$时严格成立。因此
+\[
+1+\frac xm\ge(1+x)^{1/m},
+\]
+并且$m>1$时为严格不等式。
+由于$M=\prod_i a_i>1$，至少有一个$a_i>1$。
+故对任意$x>0$，
+\[
+\begin{aligned}
+\prod_{i=1}^n(x+a_i)
+&=M\prod_{i=1}^n\left(1+\frac{x}{a_i}\right)\\
+&>M\prod_{i=1}^n(1+x)^{1/a_i}
+=M(1+x)^k.
+\end{aligned}
+\]
+从而$P(x)<0$对一切$x>0$成立，故无正实数根。
+\end{proof}
+\end{document}

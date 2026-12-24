@@ -7,7 +7,8 @@
   "application_level": "fluent",
   "application_level_scope": "focal task, not learner measurement",
   "sections": [
-    "5.2"
+    "5.2",
+    "4.3"
   ],
   "source": {
     "document": "代数不等式校对用稿",
@@ -21,7 +22,8 @@
       "id": "ineq.v12.korea2016.s1",
       "method": "阶梯权重分解",
       "sections": [
-        "5.2"
+        "5.2",
+        "4.3"
       ],
       "proof": "令aₙ₊₁=0、Bⱼ=Σ_{i≤j}bᵢ、M=max Bⱼ/j。Σaᵢbᵢ=Σ(aⱼ−aⱼ₊₁)Bⱼ≤MΣj(aⱼ−aⱼ₊₁)=MΣaⱼ。",
       "mechanism": "单调权重分解",
@@ -33,7 +35,8 @@
       ],
       "teaching_comparison": "按本解法的具体操作判断先修成本；不代表实际学生表现。",
       "source_pdf_pages": [
-        240
+        240,
+        174
       ],
       "origin": "source-informed re-derivation",
       "operation_ids": [
@@ -45,6 +48,17 @@
         {
           "section": "5.2",
           "relationship": "research association; not necessarily independent method"
+        }
+      ],
+      "source_occurrences": [
+        {
+          "section": "4.3",
+          "pdf_pages": [
+            174
+          ],
+          "relationship": "same_core_proof",
+          "document": "代数不等式校对用稿",
+          "review": "AI compared source proof; not independent or official"
         }
       ]
     }

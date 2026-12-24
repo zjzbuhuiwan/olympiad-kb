@@ -1,0 +1,30 @@
+{
+  "version": "2.4.0-lecture-import-candidate",
+  "kind": "standalone_additive_import_not_full_upstream_release",
+  "uploaded_files": 20,
+  "unique_sources": 18,
+  "unique_pdf_pages": 322,
+  "case_records": 209,
+  "source_records": 229,
+  "series_counts": {
+    "algebra100": 89,
+    "functional": 41,
+    "polynomial": 18,
+    "inequality_training": 30,
+    "complex61_80": 20,
+    "algebra_test_20261031": 5,
+    "inequality_test_20261031": 6
+  },
+  "status_counts": {
+    "pending": 174,
+    "AI_rederived_complete": 10,
+    "needs_review": 20,
+    "counterexample_verified": 2,
+    "revised_variant_only": 2,
+    "proof_error_verified": 1
+  },
+  "reviewed_proofs": 12,
+  "issues": 25,
+  "cross_repository_deduplication": "not_run_upstream_v2.3_absent",
+  "policy": "数学正确性为准入门槛；优先不同题型；多解按价值收录；未经复证只用于研究检索。"
+}

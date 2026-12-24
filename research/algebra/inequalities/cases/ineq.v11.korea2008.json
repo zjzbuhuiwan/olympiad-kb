@@ -7,7 +7,8 @@
   "application_level": "strategic",
   "application_level_scope": "focal task, not learner measurement",
   "sections": [
-    "3.10"
+    "3.10",
+    "3.11"
   ],
   "source": {
     "document": "代数不等式校对用稿",
@@ -43,6 +44,53 @@
         {
           "section": "3.10",
           "relationship": "source-informed research association"
+        },
+        {
+          "section": "3.10",
+          "relationship": "direct_application",
+          "reason": "现有证明的核心证书与该方法档案原理一致。"
+        }
+      ]
+    },
+    {
+      "id": "ineq.v11.korea2008.v23.s1",
+      "method": "奥采尔逐对开方",
+      "proof": "令 u_i=√(x_i²−i²)，S=Σu_i，X=Σx_i，T=Σi。恒等式 (x_ix_j−ij)²−u_i²u_j²=(jx_i−ix_j)²≥0；因 x_i>i，x_ix_j−ij>0，可开方得 u_iu_j≤x_ix_j−ij。对所有 i,j 求和得 X²≥S²+T²。故 X²/S≥S+T²/S≥2T=n(n+1)。等号要求所有 x_i/i 相同且 S=T，故 x_i=√2 i，反向成立。",
+      "mechanism": "先比较两个根式乘积，再把逐对界汇成总平方。",
+      "strategy_group": "向量三角闭合",
+      "strategy_status": "proof_variant",
+      "prerequisites": [
+        "奥采尔",
+        "AM–GM"
+      ],
+      "teaching_comparison": "开方必须检查右端正；与 Minkowski 共享 X²≥S²+T²。",
+      "origin": "source-informed AI re-derivation, v2.3",
+      "operation_ids": [
+        "ineq.v11.korea2008.v23.s1.op1"
+      ],
+      "mathematical_review": "AI re-derived; not independently reviewed",
+      "sections": [
+        "3.11"
+      ],
+      "source_pdf_pages": [
+        150
+      ],
+      "source_occurrences": [
+        {
+          "section": "3.11",
+          "pdf_pages": [
+            150
+          ],
+          "relationship": "proof_variant",
+          "document": "代数不等式校对用稿",
+          "review": "AI compared source proof; not independent or official"
+        }
+      ],
+      "method_links": [
+        {
+          "section": "3.11",
+          "relationship": "alternative_solution",
+          "reason": "逐对奥采尔开方，汇总为与 Minkowski 相同的总平方界。"
         }
       ]
     }
@@ -83,6 +131,24 @@
       "teaching_status": "research hypothesis; no student evidence",
       "id": "ineq.v11.korea2008.op2",
       "solution_id": "ineq.v11.korea2008.s1"
+    },
+    {
+      "id": "ineq.v11.korea2008.v23.s1.op1",
+      "name": "奥采尔逐对开方",
+      "solution_id": "ineq.v11.korea2008.v23.s1",
+      "role": "breakthrough",
+      "mathematical_content": "(x_ix_j−ij)²−u_i²u_j²=(jx_i−ix_j)²",
+      "prerequisites": [
+        "奥采尔",
+        "AM–GM"
+      ],
+      "four_dimensions": {
+        "knowledge": "奥采尔；AM–GM",
+        "operation": "(x_ix_j−ij)²−u_i²u_j²=(jx_i−ix_j)²",
+        "discovery": "先比较两个根式乘积，再把逐对界汇成总平方。",
+        "understanding": "开方必须检查右端正；与 Minkowski 共享 X²≥S²+T²。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     }
   ],
   "discovery": "分母中的根式提示把每个x_i当作向量长度。",

@@ -48,6 +48,11 @@
         {
           "section": "5.10",
           "relationship": "research association; not necessarily independent method"
+        },
+        {
+          "section": "5.10",
+          "relationship": "direct_application",
+          "reason": "尾和展开为 min 核后与另一核逐项比较。"
         }
       ]
     },

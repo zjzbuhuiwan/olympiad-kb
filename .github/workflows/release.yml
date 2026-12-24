@@ -32,6 +32,14 @@ jobs:
       - name: Build release artefacts
         run: python tools/build_release.py --out dist
 
+      - name: Create stable latest-offline aliases
+        run: |
+          cd dist
+          cp Olympiad-KB-v*-offline.zip Olympiad-KB-latest-offline.zip
+          cp Olympiad-KB-v*.sqlite Olympiad-KB-latest.sqlite
+          cp SHA256SUMS.txt SHA256SUMS-latest.txt
+          sha256sum Olympiad-KB-latest-offline.zip Olympiad-KB-latest.sqlite >> SHA256SUMS-latest.txt
+
       - name: Upload artefacts to the GitHub Release
         env:
           GH_TOKEN: ${{ github.token }}
@@ -40,5 +48,5 @@ jobs:
           if ! gh release view "$TAG" >/dev/null 2>&1; then
             gh release create "$TAG" --title "Olympiad-KB $TAG" --generate-notes
           fi
-          gh release upload "$TAG" dist/Olympiad-KB-v*-offline.zip dist/Olympiad-KB-v*.sqlite dist/SHA256SUMS.txt --clobber
+          gh release upload "$TAG" dist/Olympiad-KB-v*-offline.zip dist/Olympiad-KB-v*.sqlite dist/SHA256SUMS.txt dist/Olympiad-KB-latest-offline.zip dist/Olympiad-KB-latest.sqlite dist/SHA256SUMS-latest.txt --clobber
           gh release view "$TAG" --json assets --jq '.assets[].name'

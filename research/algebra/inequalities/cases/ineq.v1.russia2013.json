@@ -19,11 +19,38 @@
   "operations": [
     {
       "id": "ineq.v1.russia2013.op1",
-      "name": "同一量的多重下界"
+      "name": "同一量的多重下界",
+      "mathematical_content": "P=abcd,T=Σa²；T≥(Σa)²/4≥P²/16，T≥4√P",
+      "prerequisites": [
+        "柯西",
+        "AM–GM"
+      ],
+      "solution_id": "ineq.v1.russia2013.s1",
+      "role": "breakthrough",
+      "four_dimensions": {
+        "knowledge": "柯西、AM–GM",
+        "operation": "P=abcd,T=Σa²；T≥(Σa)²/4≥P²/16，T≥4√P",
+        "discovery": "同一 T 的两个界含不同 P 幂次。",
+        "understanding": "题设2Σa≥P，平方合法。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.russia2013.op2",
-      "name": "指数配比消去乘积"
+      "name": "指数配比消去乘积",
+      "mathematical_content": "T³≥(P²/16)(4√P)²=P³",
+      "prerequisites": [
+        "指数配比"
+      ],
+      "solution_id": "ineq.v1.russia2013.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "指数配比",
+        "operation": "T³≥(P²/16)(4√P)²=P³",
+        "discovery": "选一次第一界、两次第二界，使指数和为3且常数抵消。",
+        "understanding": "T,P>0，开立方保持方向。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     }
   ],
   "discovery": "目标 P 的指数1位于2和1/2之间；按1:2配比使指数与系数同时抵消。",
@@ -38,11 +65,15 @@
       "proof": "记 P=abcd,T=a²+b²+c²+d²。由平方和与条件 T≥(Σa)²/4≥P²/16；AM–GM 又给 T≥4√P。将前一界乘后一界的平方：T³≥P³。",
       "origin": "source-informed re-derivation",
       "section_status": "case-level only; proof-level mapping pending",
-      "strategy_group": null
+      "strategy_group": null,
+      "operation_ids": [
+        "ineq.v1.russia2013.op1",
+        "ineq.v1.russia2013.op2"
+      ]
     }
   ],
   "database_links": [],
   "teaching_evidence_status": "problem-based hypothesis; no student observations",
   "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
-  "annotation_status": "v1.0 original; detailed annotation pending"
+  "annotation_status": "v2.3 individual legacy card annotation; no student evidence"
 }

@@ -19,11 +19,37 @@
   "operations": [
     {
       "id": "ineq.v1.russia1995.op1",
-      "name": "幂次中和"
+      "name": "幂次中和",
+      "mathematical_content": "x⁴+y²≥2x²y；y⁴+x²≥2y²x",
+      "prerequisites": [
+        "AM–GM"
+      ],
+      "solution_id": "ineq.v1.russia1995.s1",
+      "role": "breakthrough",
+      "four_dimensions": {
+        "knowledge": "AM–GM",
+        "operation": "x⁴+y²≥2x²y；y⁴+x²≥2y²x",
+        "discovery": "希望分母含 xy 以抵消分子。",
+        "understanding": "两个平方项的几何平均分别是 x²y,y²x。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.russia1995.op2",
-      "name": "分式上界"
+      "name": "分式上界",
+      "mathematical_content": "x/(x⁴+y²)≤1/(2xy)，另一项同理",
+      "prerequisites": [
+        "倒数放缩"
+      ],
+      "solution_id": "ineq.v1.russia1995.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "倒数放缩",
+        "operation": "x/(x⁴+y²)≤1/(2xy)，另一项同理",
+        "discovery": "局部界具有相同目标分母。",
+        "understanding": "正性使取倒数反向；同时取等需 x²=y,y²=x。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     }
   ],
   "discovery": "从目标 xy 倒推分母应至少有 x²y 或 y²x。",
@@ -38,11 +64,15 @@
       "proof": "x⁴+y²≥2x²y，y⁴+x²≥2y²x；两个分式分别≤1/(2xy)，相加。",
       "origin": "source-informed re-derivation",
       "section_status": "case-level only; proof-level mapping pending",
-      "strategy_group": null
+      "strategy_group": null,
+      "operation_ids": [
+        "ineq.v1.russia1995.op1",
+        "ineq.v1.russia1995.op2"
+      ]
     }
   ],
   "database_links": [],
   "teaching_evidence_status": "problem-based hypothesis; no student observations",
   "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
-  "annotation_status": "v1.0 original; detailed annotation pending"
+  "annotation_status": "v2.3 individual legacy card annotation; no student evidence"
 }

@@ -78,24 +78,24 @@ class CLITests(unittest.TestCase):
     def test_research_stats(self):
         st = self.jcli("research", "stats")
         self.assertEqual(st["cases"], 246)
-        self.assertEqual(st["solutions"], 275)
-        self.assertEqual(st["operations"], 709)
+        self.assertEqual(st["solutions"], 289)
+        self.assertEqual(st["operations"], 723)
         self.assertEqual(st["profiles"], 87)
         self.assertEqual(st["tools"], 9)
-        self.assertEqual(st["methods"], 8)
+        self.assertEqual(st["methods"], 12)
         self.assertEqual(st["body_headings"], 824)
-        self.assertEqual(st["pending_cross_section"], 31)
+        self.assertEqual(st["pending_cross_section"], 0)
         self.assertEqual(st["supplementary_records"], 15)
         self.assertEqual(st["sections"], 115)
         self.assertEqual(st["researched_sections"], 115)
         self.assertEqual(st["sections_with_tools"], 11)
-        self.assertEqual(st["checked_links_total"], 89)
+        self.assertEqual(st["checked_links_total"], 91)
 
     def test_research_tools_and_rich_section(self):
         tools = self.jcli("research", "tools", "--section", "10.7")
         self.assertTrue(any(x["id"] == "ineq.v17.tool.radius_discriminant" for x in tools))
         sec = self.jcli("research", "section", "8.7")
-        self.assertEqual(len(sec["cases"]), 2)
+        self.assertEqual(len(sec["cases"]), 3)
         self.assertEqual(len(sec["supplements"]), 1)
         self.assertIn("supplements", sec)
         self.assertEqual(len(sec["methods"]), 1)
@@ -108,7 +108,7 @@ class CLITests(unittest.TestCase):
         self.assertTrue(m and m[0]["principle"])
         audit = self.jcli("research", "audit")
         self.assertEqual(audit["body_heading_count"], 824)
-        self.assertEqual(len(audit["pending_cross_section"]), 31)
+        self.assertEqual(len(audit["pending_cross_section"]), 0)
         sec = self.jcli("research", "section", "8.7")
         self.assertEqual(sec["methods"][0]["name"], "循环分式恒等式")
 
@@ -152,7 +152,7 @@ class CLITests(unittest.TestCase):
         # 4) section id 8.7 lists main cases + supplement
         res = self.jcli("search", "8.7")
         sec = next(x for x in res["sections"]["items"] if x["id"] == "8.7")
-        self.assertEqual(len(sec["research_case_ids"]), 2)
+        self.assertEqual(len(sec["research_case_ids"]), 3)
         self.assertIn("ineq.v15.supp.ctst2005p6", sec["supplement_ids"])
         # 5) limit 40 must page past the 30-per-call bank cap
         res = self.jcli("search", "正数", "--limit", "40")
@@ -174,7 +174,7 @@ class CLITests(unittest.TestCase):
         res = self.jcli("coverage")
         self.assertEqual(res["totals"]["sections_with_research_case"], 115)
         sec = self.jcli("coverage", "--section", "8.7")
-        self.assertEqual(sec["section"]["research_case_count"], 2)
+        self.assertEqual(sec["section"]["research_case_count"], 3)
         self.assertEqual(sec["section"]["student_evidence_records"], 0)
 
     def test_validate_command(self):
@@ -187,7 +187,7 @@ class CLITests(unittest.TestCase):
 
     def test_stats_command(self):
         st = self.jcli("stats")
-        self.assertEqual(st["version"], "2.2.0")
+        self.assertEqual(st["version"], "2.5.0")
 
 
 if __name__ == "__main__":

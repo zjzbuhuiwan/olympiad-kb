@@ -7,7 +7,8 @@
   "application_level": "fluent",
   "application_level_scope": "focal task, not learner measurement",
   "sections": [
-    "8.3"
+    "8.3",
+    "1.8"
   ],
   "source": {
     "document": "代数不等式校对用稿",
@@ -53,6 +54,50 @@
         "closure": "等号原域验证",
         "termination": "一次配组"
       }
+    },
+    {
+      "id": "ineq.v15.imosl2020a3.v23.s1",
+      "method": "平方回收与辅助量",
+      "proof": "令 S=Σ_cyc a/b，U=a/c+c/a，V=b/d+d/b，Q=ac/(bd)+bd/(ac)。题设平方除以 abcd 得 Q+2=(U+2)(V+2)≥16，故 Q≥14。展开 S²=Σ_cyc a²/b²+2U+2V+2Q；相隔平方配对给 Σ a²/b²≥2Q，故 S²≥4Q+2U+2V≥64。S>0。等号要求 U=V=2，即 a=c,b=d，题设化为 a²+b²=4ab，故 a/b=2±√3；反向代入均成立。",
+      "mechanism": "题设与目标均含隔项乘积；平方后寻找相同的三个无量纲量。",
+      "strategy_group": "ineq.v15.imosl2020a3.v23.strategy",
+      "strategy_status": "alternative_solution",
+      "prerequisites": [
+        "AM–GM",
+        "平方展开"
+      ],
+      "teaching_comparison": "必须从题设平方得到 Q≥14；平方回收与直接隔项配对共享局部均值但展开路径不同。",
+      "origin": "source-informed AI re-derivation, v2.3",
+      "operation_ids": [
+        "ineq.v15.imosl2020a3.v23.s1.op1"
+      ],
+      "mathematical_review": "AI re-derived; not independently reviewed",
+      "sections": [
+        "1.8"
+      ],
+      "source_pdf_pages": [
+        49,
+        50
+      ],
+      "source_occurrences": [
+        {
+          "section": "1.8",
+          "pdf_pages": [
+            49,
+            50
+          ],
+          "relationship": "alternative_solution",
+          "document": "代数不等式校对用稿",
+          "review": "AI compared source proof; not independent or official"
+        }
+      ],
+      "method_links": [
+        {
+          "section": "1.8",
+          "relationship": "alternative_solution",
+          "reason": "平方后引入 U,V,Q 得下界64。"
+        }
+      ]
     }
   ],
   "operations": [
@@ -89,6 +134,24 @@
         "operation": "a=c,b=d，4ab=a²+b²",
         "discovery": null,
         "understanding": "约束下取等可行"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v15.imosl2020a3.v23.s1.op1",
+      "name": "平方回收与辅助量",
+      "solution_id": "ineq.v15.imosl2020a3.v23.s1",
+      "role": "breakthrough",
+      "mathematical_content": "Q+2=(U+2)(V+2)，S²≥4Q+2U+2V",
+      "prerequisites": [
+        "AM–GM",
+        "平方展开"
+      ],
+      "four_dimensions": {
+        "knowledge": "AM–GM；平方展开",
+        "operation": "Q+2=(U+2)(V+2)，S²≥4Q+2U+2V",
+        "discovery": "题设与目标均含隔项乘积；平方后寻找相同的三个无量纲量。",
+        "understanding": "必须从题设平方得到 Q≥14；平方回收与直接隔项配对共享局部均值但展开路径不同。"
       },
       "teaching_status": "research hypothesis; no student evidence"
     }

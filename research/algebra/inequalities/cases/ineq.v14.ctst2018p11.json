@@ -7,7 +7,8 @@
   "application_level": "constructive",
   "application_level_scope": "focal task, not learner measurement",
   "sections": [
-    "6.1"
+    "6.1",
+    "3.11"
   ],
   "source": {
     "document": "代数不等式校对用稿",
@@ -22,7 +23,8 @@
       "id": "ineq.v14.ctst2018p11.s1",
       "method": "寻找最低规模四元环",
       "sections": [
-        "6.1"
+        "6.1",
+        "3.11"
       ],
       "proof": "先证四元环引理：令uᵢ=cᵢ/√(cᵢ²+cᵢ₊₁²)，则∏uᵢ=∏√(1−uᵢ²)。由√[(1−u²)(1−v²)]≤1−uv，配对得u₁u₂u₃u₄≤(1−u₁u₂)(1−u₃u₄)，故u₁u₂+u₃u₄≤1。再由u+v≤1+uv得Σu≤3。n=4k时仅保留每个分母首尾两项，按模k分为k个四元环，得≤3k。n>4k时循环移位使aₙ最大，删除它。每个剩余窗口若原含aₙ，则用原窗口后第一项补入，平方和不增；否则不变。被删项的原贡献<1，归纳得<1+(n−1−k)=n−k。基例也严格，因为u,v∈(0,1)使u+v<1+uv。取aᵢ=q^{n−i},q→∞，前n−k项趋1，其余窗口含a₁，贡献趋0。",
       "mechanism": "四元基例与滑动窗口删极大元",
@@ -38,7 +40,9 @@
       "teaching_comparison": "数学研究记录；按实际任务选择证明与解释方式，不预设评分或学生能力。",
       "source_pdf_pages": [
         293,
-        294
+        294,
+        150,
+        151
       ],
       "origin": "source-informed re-derivation",
       "operation_ids": [
@@ -50,6 +54,11 @@
         {
           "section": "6.1",
           "relationship": "research association"
+        },
+        {
+          "section": "3.11",
+          "relationship": "auxiliary_application",
+          "reason": "仅四元环引理使用 √((1−u²)(1−v²))≤1−uv；主体为删点归纳。"
         }
       ],
       "transformation_certificate": {
@@ -58,7 +67,19 @@
         "progress": "剩余项在缩短环中不减，被删项<1",
         "closure": "n−1≥4k时同型",
         "termination": "递归至4k，另作极限构造"
-      }
+      },
+      "source_occurrences": [
+        {
+          "section": "3.11",
+          "pdf_pages": [
+            150,
+            151
+          ],
+          "relationship": "same_core_proof",
+          "document": "代数不等式校对用稿",
+          "review": "AI compared source proof; not independent or official"
+        }
+      ]
     }
   ],
   "operations": [

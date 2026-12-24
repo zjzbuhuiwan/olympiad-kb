@@ -19,11 +19,37 @@
   "operations": [
     {
       "id": "ineq.v1.pol1995.op1",
-      "name": "AM–GM 补逆数"
+      "name": "AM–GM 补逆数",
+      "mathematical_content": "x_i^i+i/x_i≥i+1",
+      "prerequisites": [
+        "AM–GM"
+      ],
+      "solution_id": "ineq.v1.pol1995.s1",
+      "role": "breakthrough",
+      "four_dimensions": {
+        "knowledge": "AM–GM",
+        "operation": "x_i^i+i/x_i≥i+1",
+        "discovery": "复制 i 个倒数使乘积为1。",
+        "understanding": "i≥1且 x_i>0。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.pol1995.op2",
-      "name": "利用约束消项"
+      "name": "利用约束消项",
+      "mathematical_content": "Σ x_i^i/i≥Σ(1+1/i−1/x_i)=Σ1/i",
+      "prerequisites": [
+        "约束求和"
+      ],
+      "solution_id": "ineq.v1.pol1995.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "约束求和",
+        "operation": "Σ x_i^i/i≥Σ(1+1/i−1/x_i)=Σ1/i",
+        "discovery": "除以 i 后倒数系数一致。",
+        "understanding": "取等 x_i=1 满足原约束。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     }
   ],
   "discovery": "已知的是逆数和，补项应选择 1/x_i，而非固定常数。",
@@ -38,11 +64,15 @@
       "proof": "对 x_i^i 与 i 个 1/x_i 作 AM–GM，乘积为1，故 x_i^i+i/x_i≥i+1。除以 i 求和，利用 Σ1/x_i=n，得下界 Σ1/i。",
       "origin": "source-informed re-derivation",
       "section_status": "case-level only; proof-level mapping pending",
-      "strategy_group": null
+      "strategy_group": null,
+      "operation_ids": [
+        "ineq.v1.pol1995.op1",
+        "ineq.v1.pol1995.op2"
+      ]
     }
   ],
   "database_links": [],
   "teaching_evidence_status": "problem-based hypothesis; no student observations",
   "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
-  "annotation_status": "v1.0 original; detailed annotation pending"
+  "annotation_status": "v2.3 individual legacy card annotation; no student evidence"
 }

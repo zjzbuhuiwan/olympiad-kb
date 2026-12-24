@@ -7,7 +7,8 @@
   "application_level": "strategic",
   "application_level_scope": "focal task, not learner measurement",
   "sections": [
-    "6.3"
+    "6.3",
+    "4.3"
   ],
   "source": {
     "document": "代数不等式校对用稿",
@@ -95,6 +96,43 @@
         "closure": "分母始终≥1",
         "termination": "一次变形"
       }
+    },
+    {
+      "id": "ineq.v14.cmo1992p2.v23.s1",
+      "method": "反序配对与差平方",
+      "proof": "令 y_1≥…≥y_n=a 为 x 的重排。分子 1+y_j 递减、倒数 1/(1+y_j) 递增；重排不等式给 Σ(1+x_i)/(1+x_{i+1})≤Σ(1+y_j)/(1+y_{n+1−j})。减n后对称平均得 (1/2)Σ (y_j−y_{n+1−j})²/[(1+y_j)(1+y_{n+1−j})]。因 u,v≥a，(u−v)²≤(u−a)²+(v−a)²，分母≥(1+a)²，故≤Σ(x_i−a)²/(1+a)²。若非全等，最大最小配对的平方差正且分母严格大于(1+a)²，故严格；全等取等。",
+      "mechanism": "循环配对是某个排列；先放宽到最坏的排列。",
+      "strategy_group": "ineq.v14.cmo1992p2.v23.strategy",
+      "strategy_status": "alternative_solution",
+      "prerequisites": [
+        "重排不等式",
+        "平方差"
+      ],
+      "teaching_comparison": "反序配对是上界构造，不要求原循环能实现该排列；严格性来自后续估计。",
+      "origin": "source-informed AI re-derivation, v2.3",
+      "operation_ids": [
+        "ineq.v14.cmo1992p2.v23.s1.op1"
+      ],
+      "mathematical_review": "AI re-derived; not independently reviewed",
+      "sections": [
+        "4.3"
+      ],
+      "source_pdf_pages": [
+        175,
+        176
+      ],
+      "source_occurrences": [
+        {
+          "section": "4.3",
+          "pdf_pages": [
+            175,
+            176
+          ],
+          "relationship": "alternative_solution",
+          "document": "代数不等式校对用稿",
+          "review": "AI compared source proof; not independent or official"
+        }
+      ]
     }
   ],
   "operations": [
@@ -200,6 +238,24 @@
         "operation": "t²/(1+t)≤t²",
         "discovery": null,
         "understanding": "非零t严格"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v14.cmo1992p2.v23.s1.op1",
+      "name": "反序配对与差平方",
+      "solution_id": "ineq.v14.cmo1992p2.v23.s1",
+      "role": "breakthrough",
+      "mathematical_content": "反序配对后 (u/v+v/u−2)=(u−v)²/(uv)",
+      "prerequisites": [
+        "重排不等式",
+        "平方差"
+      ],
+      "four_dimensions": {
+        "knowledge": "重排不等式；平方差",
+        "operation": "反序配对后 (u/v+v/u−2)=(u−v)²/(uv)",
+        "discovery": "循环配对是某个排列；先放宽到最坏的排列。",
+        "understanding": "反序配对是上界构造，不要求原循环能实现该排列；严格性来自后续估计。"
       },
       "teaching_status": "research hypothesis; no student evidence"
     }

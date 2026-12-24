@@ -1,0 +1,177 @@
+[
+  {
+    "case_id": "lecture24.inequality_training.137",
+    "kind": "false_statement",
+    "note": "原命题为假。",
+    "evidence_or_diagnosis": "a=2,b=c=1/10,d=50，乘积1，变量和52.2，正向循环比值和46.002，反向501.09。",
+    "status": "counterexample_verified"
+  },
+  {
+    "case_id": "lecture24.inequality_training.147",
+    "kind": "false_statement",
+    "note": "右端误用了 a-a 二次型；混合项修订不是原题。",
+    "evidence_or_diagnosis": "n=1,a_1=1,b_1=0,c_1=1，左端0，右端1/4。",
+    "status": "counterexample_verified"
+  },
+  {
+    "case_id": "lecture24.inequality_training.191",
+    "kind": "empty_domain",
+    "note": "正整数原题无可行解；正实数变式已证明。",
+    "evidence_or_diagnosis": "平方和至少3>1/2。",
+    "status": "empty_domain_verified"
+  },
+  {
+    "case_id": "lecture24.complex61_80.061",
+    "kind": "invalid_original_version",
+    "note": "原对话稿的 n=1 结论及充分性构造错误。",
+    "evidence_or_diagnosis": "n=1,x_0=0,x_1=1，平方相等要求 z_0=±z_1，实部无法匹配。",
+    "status": "counterexample_verified"
+  },
+  {
+    "case_id": "lecture24.complex61_80.071",
+    "kind": "semantic_variant",
+    "note": "修订稿按集合不计重复元素；须核对原题语义。",
+    "evidence_or_diagnosis": null,
+    "status": "needs_review"
+  },
+  {
+    "case_id": "lecture24.functional.006",
+    "kind": "source_reported_variant",
+    "note": "值域更强；属讲义校勘声明，未独立核对官方题面。",
+    "evidence_or_diagnosis": null,
+    "status": "needs_review"
+  },
+  {
+    "case_id": "lecture24.functional.013",
+    "kind": "source_reported_variant",
+    "note": "迭代次数记号差异；属讲义校勘声明，未独立核对官方题面。",
+    "evidence_or_diagnosis": null,
+    "status": "needs_review"
+  },
+  {
+    "case_id": "lecture24.functional.015",
+    "kind": "source_reported_variant",
+    "note": "竞赛年份题号更正；属讲义校勘声明，未独立核对官方题面。",
+    "evidence_or_diagnosis": null,
+    "status": "needs_review"
+  },
+  {
+    "case_id": "lecture24.functional.019",
+    "kind": "source_reported_variant",
+    "note": "欧拉函数记号；属讲义校勘声明，未独立核对官方题面。",
+    "evidence_or_diagnosis": null,
+    "status": "needs_review"
+  },
+  {
+    "case_id": "lecture24.functional.020",
+    "kind": "source_reported_variant",
+    "note": "有界条件缺失；无界版本未完整分类；属讲义校勘声明，未独立核对官方题面。",
+    "evidence_or_diagnosis": null,
+    "status": "needs_review"
+  },
+  {
+    "case_id": "lecture24.functional.021",
+    "kind": "source_reported_variant",
+    "note": "幂记号与正变量；属讲义校勘声明，未独立核对官方题面。",
+    "evidence_or_diagnosis": null,
+    "status": "needs_review"
+  },
+  {
+    "case_id": "lecture24.functional.023",
+    "kind": "source_reported_variant",
+    "note": "公式差异改变结论；属讲义校勘声明，未独立核对官方题面。",
+    "evidence_or_diagnosis": null,
+    "status": "needs_review"
+  },
+  {
+    "case_id": "lecture24.functional.024",
+    "kind": "source_reported_variant",
+    "note": "加强结论待复证；属讲义校勘声明，未独立核对官方题面。",
+    "evidence_or_diagnosis": null,
+    "status": "needs_review"
+  },
+  {
+    "case_id": "lecture24.functional.026",
+    "kind": "source_reported_variant",
+    "note": "指数2与3版本答案不同；属讲义校勘声明，未独立核对官方题面。",
+    "evidence_or_diagnosis": null,
+    "status": "needs_review"
+  },
+  {
+    "case_id": "lecture24.functional.031",
+    "kind": "source_reported_variant",
+    "note": "自然数是否含0；属讲义校勘声明，未独立核对官方题面。",
+    "evidence_or_diagnosis": null,
+    "status": "needs_review"
+  },
+  {
+    "case_id": "lecture24.functional.037",
+    "kind": "source_reported_variant",
+    "note": "迭代次数 n 与 f(n) 不同；属讲义校勘声明，未独立核对官方题面。",
+    "evidence_or_diagnosis": null,
+    "status": "needs_review"
+  },
+  {
+    "case_id": "lecture24.functional.040",
+    "kind": "source_reported_variant",
+    "note": "赛事编号更正；属讲义校勘声明，未独立核对官方题面。",
+    "evidence_or_diagnosis": null,
+    "status": "needs_review"
+  },
+  {
+    "case_id": "lecture24.polynomial.046",
+    "kind": "source_reported_typography",
+    "note": "讲义报告原 TeX 多余公式结束符。",
+    "evidence_or_diagnosis": null,
+    "status": "needs_review"
+  },
+  {
+    "case_id": "lecture24.polynomial.052",
+    "kind": "advanced_prerequisite",
+    "note": "讲义明确使用狄利克雷定理，需标注先修门槛。",
+    "evidence_or_diagnosis": null,
+    "status": "needs_review"
+  },
+  {
+    "case_id": "lecture24.polynomial.053",
+    "kind": "source_reported_variant",
+    "note": "讲义提醒括号位置影响题义。",
+    "evidence_or_diagnosis": null,
+    "status": "needs_review"
+  },
+  {
+    "case_id": "lecture24.inequality_training.200",
+    "kind": "undefined_symbol",
+    "note": "首项有未定义 x；讲义提出替换为1，未独立核对原题。",
+    "evidence_or_diagnosis": null,
+    "status": "needs_review"
+  },
+  {
+    "case_id": "lecture24.algebra_test_20261031.001",
+    "kind": "invalid_inference",
+    "note": "由 Q+S≥38·2022 与 Q≥9S²/2022 推出 9S²/2022+S≥38·2022 的推理无效。原试题题面未上传，不判定原题真假。",
+    "evidence_or_diagnosis": "Q≥L 且 Q+S≥C 不蕴含 L+S≥C。",
+    "status": "proof_error_verified"
+  },
+  {
+    "case_id": "lecture24.algebra100.056",
+    "kind": "domain_warning",
+    "note": "允许 x_i=0 但分母含乘积，需校勘定义域。",
+    "evidence_or_diagnosis": null,
+    "status": "needs_review"
+  },
+  {
+    "case_id": "lecture24.algebra100.083",
+    "kind": "undefined_index",
+    "note": "定义 z_1 至 z_{2m}，求和却从0开始。",
+    "evidence_or_diagnosis": null,
+    "status": "needs_review"
+  },
+  {
+    "case_id": "lecture24.algebra100.087",
+    "kind": "statement_gap",
+    "note": "原文缺少明确的非零整数解存在性陈述，待校勘。",
+    "evidence_or_diagnosis": null,
+    "status": "needs_review"
+  }
+]

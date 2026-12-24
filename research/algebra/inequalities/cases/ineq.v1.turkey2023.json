@@ -19,19 +19,75 @@
   "operations": [
     {
       "id": "ineq.v1.turkey2023.op1",
-      "name": "寻找共享分组"
+      "name": "寻找共享分组",
+      "mathematical_content": "A=a²+3d²,B=b²+2c²,U=A+B,V=2A+3B",
+      "prerequisites": [
+        "配权分组"
+      ],
+      "solution_id": "ineq.v1.turkey2023.s1",
+      "role": "breakthrough",
+      "four_dimensions": {
+        "knowledge": "配权分组",
+        "operation": "A=a²+3d²,B=b²+2c²,U=A+B,V=2A+3B",
+        "discovery": "两组二次型系数存在共同 A,B。",
+        "understanding": "A,B>0。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "annotation_scope": "legacy operation identity retained; may overlap later annotated cards; not an independent step count"
     },
     {
       "id": "ineq.v1.turkey2023.op2",
-      "name": "配权柯西"
+      "name": "配权柯西",
+      "mathematical_content": "(a+b)²/U≤a²/A+b²/B；6(c+d)²/V≤3d²/A+2c²/B",
+      "prerequisites": [
+        "配权柯西"
+      ],
+      "solution_id": "ineq.v1.turkey2023.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "配权柯西",
+        "operation": "(a+b)²/U≤a²/A+b²/B；6(c+d)²/V≤3d²/A+2c²/B",
+        "discovery": "第二组分母 2A,3B 对应 d,c。",
+        "understanding": "两条右端和为2。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "annotation_scope": "legacy operation identity retained; may overlap later annotated cards; not an independent step count"
     },
     {
       "id": "ineq.v1.turkey2023.op3",
-      "name": "和约束转乘积"
+      "name": "和约束转乘积",
+      "mathematical_content": "P=(a+b)²/U,Q=6(c+d)²/V，P+Q≤2 ⇒ PQ≤1",
+      "prerequisites": [
+        "AM–GM"
+      ],
+      "solution_id": "ineq.v1.turkey2023.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "AM–GM",
+        "operation": "P=(a+b)²/U,Q=6(c+d)²/V，P+Q≤2 ⇒ PQ≤1",
+        "discovery": "把乘积目标转成两非负量的和约束。",
+        "understanding": "原目标=6/(PQ)≥6。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "annotation_scope": "legacy operation identity retained; may overlap later annotated cards; not an independent step count"
     },
     {
       "id": "ineq.v1.turkey2023.op4",
-      "name": "等号联立"
+      "name": "等号联立",
+      "mathematical_content": "d=1,c=√(3/2),a=(27/2)^{1/4},b=6^{1/4}",
+      "prerequisites": [
+        "等号联立"
+      ],
+      "solution_id": "ineq.v1.turkey2023.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "等号联立",
+        "operation": "d=1,c=√(3/2),a=(27/2)^{1/4},b=6^{1/4}",
+        "discovery": "同时令两次柯西比例成立且 P=Q=1。",
+        "understanding": "应代回两组比例与原目标，不只验和。"
+      },
+      "teaching_status": "research hypothesis; no student evidence",
+      "annotation_scope": "legacy operation identity retained; may overlap later annotated cards; not an independent step count"
     },
     {
       "name": "比较两个二次式系数比",
@@ -156,7 +212,11 @@
         "ineq.v1.turkey2023.annotated1",
         "ineq.v1.turkey2023.annotated2",
         "ineq.v1.turkey2023.annotated3",
-        "ineq.v1.turkey2023.annotated4"
+        "ineq.v1.turkey2023.annotated4",
+        "ineq.v1.turkey2023.op1",
+        "ineq.v1.turkey2023.op2",
+        "ineq.v1.turkey2023.op3",
+        "ineq.v1.turkey2023.op4"
       ],
       "method_links": [
         {
@@ -181,5 +241,5 @@
   ],
   "teaching_evidence_status": "problem-based hypothesis; no student observations",
   "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
-  "annotation_status": "v1.1 focal proof decomposed; original operations preserved"
+  "annotation_status": "v2.3 individual legacy card annotation; no student evidence"
 }

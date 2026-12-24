@@ -2,7 +2,8 @@
   "id": "ineq.v1.usamo1997",
   "title": "USAMO 1997 P5",
   "sections": [
-    "1.4"
+    "1.4",
+    "8.7"
   ],
   "source": {
     "document": "代数不等式校对用稿",
@@ -19,15 +20,54 @@
   "operations": [
     {
       "id": "ineq.v1.usamo1997.op1",
-      "name": "幂次中和"
+      "name": "幂次中和",
+      "mathematical_content": "a³+b³−ab(a+b)=(a+b)(a−b)²≥0",
+      "prerequisites": [
+        "因式分解"
+      ],
+      "solution_id": "ineq.v1.usamo1997.s1",
+      "role": "breakthrough",
+      "four_dimensions": {
+        "knowledge": "因式分解",
+        "operation": "a³+b³−ab(a+b)=(a+b)(a−b)²≥0",
+        "discovery": "乘 abc 后猜目标项 c/(a+b+c)，倒推分母。",
+        "understanding": "仅 a³+b³≥2(ab)^{3/2} 不能凑共同分母。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.usamo1997.op2",
-      "name": "公共因子提取"
+      "name": "公共因子提取",
+      "mathematical_content": "a³+b³+abc≥ab(a+b+c)>0",
+      "prerequisites": [
+        "正分母倒数"
+      ],
+      "solution_id": "ineq.v1.usamo1997.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "正分母倒数",
+        "operation": "a³+b³+abc≥ab(a+b+c)>0",
+        "discovery": "把 abc 与 ab(a+b) 合并。",
+        "understanding": "取倒数反向，且 abc>0。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.usamo1997.op3",
-      "name": "循环求和"
+      "name": "循环求和",
+      "mathematical_content": "Σ_cyc c/[abc(a+b+c)]=1/(abc)",
+      "prerequisites": [
+        "循环求和"
+      ],
+      "solution_id": "ineq.v1.usamo1997.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "循环求和",
+        "operation": "Σ_cyc c/[abc(a+b+c)]=1/(abc)",
+        "discovery": "三个分子恰好覆盖 a+b+c。",
+        "understanding": "全体局部余量同时为零才取等。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     }
   ],
   "discovery": "不要只估计 a³+b³≥2(ab)^(3/2)；目标需要保留线性和 a+b+c。",
@@ -42,11 +82,34 @@
       "proof": "a³+b³−ab(a+b)=(a+b)(a−b)²≥0，故分母≥ab(a+b+c)。原和≤Σ c/[abc(a+b+c)]=1/(abc)。",
       "origin": "source-informed re-derivation",
       "section_status": "case-level only; proof-level mapping pending",
-      "strategy_group": null
+      "strategy_group": null,
+      "sections": [
+        "1.4",
+        "8.7"
+      ],
+      "source_pdf_pages": [
+        394
+      ],
+      "source_occurrences": [
+        {
+          "section": "8.7",
+          "pdf_pages": [
+            394
+          ],
+          "relationship": "same_core_proof",
+          "document": "代数不等式校对用稿",
+          "review": "AI compared source proof; not independent or official"
+        }
+      ],
+      "operation_ids": [
+        "ineq.v1.usamo1997.op1",
+        "ineq.v1.usamo1997.op2",
+        "ineq.v1.usamo1997.op3"
+      ]
     }
   ],
   "database_links": [],
   "teaching_evidence_status": "problem-based hypothesis; no student observations",
   "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
-  "annotation_status": "v1.0 original; detailed annotation pending"
+  "annotation_status": "v2.3 individual legacy card annotation; no student evidence"
 }

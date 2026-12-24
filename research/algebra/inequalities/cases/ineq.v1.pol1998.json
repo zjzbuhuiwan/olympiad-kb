@@ -19,11 +19,37 @@
   "operations": [
     {
       "id": "ineq.v1.pol1998.op1",
-      "name": "识别交叉项"
+      "name": "识别交叉项",
+      "mathematical_content": "3Σa²+6ab=3[(a+b)²+c²+d²]",
+      "prerequisites": [
+        "平方识别"
+      ],
+      "solution_id": "ineq.v1.pol1998.s1",
+      "role": "breakthrough",
+      "four_dimensions": {
+        "knowledge": "平方识别",
+        "operation": "3Σa²+6ab=3[(a+b)²+c²+d²]",
+        "discovery": "交叉项6ab提示把 a,b 合并。",
+        "understanding": "实数允许负值，平方仍非负。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.pol1998.op2",
-      "name": "重排分组柯西"
+      "name": "重排分组柯西",
+      "mathematical_content": "[(a+b)+c+d]²≤3[(a+b)²+c²+d²]",
+      "prerequisites": [
+        "柯西"
+      ],
+      "solution_id": "ineq.v1.pol1998.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "柯西",
+        "operation": "[(a+b)+c+d]²≤3[(a+b)²+c²+d²]",
+        "discovery": "将四元问题变成三个组。",
+        "understanding": "等号 a+b=c=d，不要求 a=b。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     }
   ],
   "discovery": "6ab 恰是 3(a+b)² 中的交叉项；不应机械地对4个变量作柯西。",
@@ -38,11 +64,15 @@
       "proof": "将右边写作3[(a+b)²+c²+d²]，对 a+b,c,d 作三项柯西。",
       "origin": "source-informed re-derivation",
       "section_status": "case-level only; proof-level mapping pending",
-      "strategy_group": null
+      "strategy_group": null,
+      "operation_ids": [
+        "ineq.v1.pol1998.op1",
+        "ineq.v1.pol1998.op2"
+      ]
     }
   ],
   "database_links": [],
   "teaching_evidence_status": "problem-based hypothesis; no student observations",
   "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
-  "annotation_status": "v1.0 original; detailed annotation pending"
+  "annotation_status": "v2.3 individual legacy card annotation; no student evidence"
 }

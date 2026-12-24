@@ -113,6 +113,11 @@ def search(query: str, limit: int = 10) -> dict:
                               "items": [{"id": t["id"], "title": t.get("title"), "kind": t.get("kind"),
                                          "sections": t.get("sections", [])} for t in tools[:limit]]}
 
+    # Independent method research, with typed evidence rather than section membership alone.
+    methods = [m for m in store.read_json(paths.INEQUALITIES / "method-research.json")
+               if any(research.hit(v, m) for v in research.variants(query))]
+    out["research_methods"] = {"total": len(methods), "items": methods[:limit],
+                               "note": "case_relations distinguish proof use from source-section membership"}
     # --- supplements -------------------------------------------------------
     supps = [s for s in store.load_supplements() if q in _hay(s)]
     out["supplements"] = {"total": len(supps),
@@ -155,4 +160,10 @@ def search(query: str, limit: int = 10) -> dict:
     else:
         out["problem_bank"] = {"totals": None,
                                "note": "build/problems.sqlite 不存在；先运行 python3 tools/build_database.py"}
+    # --- lecture-import candidates (default view only) -------------------
+    from . import lecture as _lecture
+    _lhits = _lecture.search_cases(query, research=False, limit=limit)
+    out["lecture_imports"] = {"total": len(_lhits), "items": _lhits[:limit],
+                              "note": "讲义导入候选，默认仅 approved_proofs / reviewed_ai；未跨库去重。research 用 kb.py lecture search --research"}
+
     return out

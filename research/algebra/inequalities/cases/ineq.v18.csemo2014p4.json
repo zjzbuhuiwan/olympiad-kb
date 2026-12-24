@@ -8,7 +8,8 @@
   "application_level_scope": "focal task, not learner measurement",
   "sections": [
     "11.4",
-    "11.7"
+    "11.7",
+    "7.6"
   ],
   "source": {
     "document": "代数不等式校对用稿",
@@ -110,6 +111,51 @@
         "closure": "M的两类覆盖[0,1]；有限级数严格",
         "termination": "归纳长度递减"
       }
+    },
+    {
+      "id": "ineq.v18.csemo2014p4.v23.s1",
+      "method": "对数弱主序与凸函数",
+      "proof": "删去零项并保持顺序重新编号，距离不增，约束仍成立；全零显然。令 a_i=log_4 x_i≤0，降序为 b_i。任取 m 个原下标 t_1<…<t_m，配对 a_{t_j}+a_{t_{m+1−j}}≤−(t_{m+1−j}−t_j)≤−(m+1−2j)。奇数时中项≤0。取最大 m 项得前缀界 Σ_{i≤2k}b_i≤−k²，Σ_{i≤2k−1}b_i≤−k(k−1)。令 c=(0,−1,−1,−2,−2,…) 截前 n 项，则所有 b 前缀和≤c。对任意 t，Σ(b_i−t)_+=max_{0≤m≤n}(Σ_{i≤m}b_i−mt)≤Σ(c_i−t)_+。取 L≤所有 b_i,c_i；利用 4^u=4^L+(ln4)4^L(u−L)+(ln4)²∫_L^∞4^t(u−t)_+dt（两次积分或直接计算），逐项相加得 Σ4^{b_i}≤Σ4^{c_i}<1+2Σ_{k≥1}4^{−k}=5/3。有限截断严格；原主档中心几何列仍给锐性。",
+      "mechanism": "乘积距离约束取对数后成为线性配对约束，最强前缀来自首尾配对。",
+      "strategy_group": "ineq.v18.csemo2014p4.v23.strategy",
+      "strategy_status": "alternative_solution",
+      "prerequisites": [
+        "对数",
+        "弱主序",
+        "凸函数积分表示"
+      ],
+      "teaching_comparison": "弱主序只控制递增凸函数；必须说明删零、前缀比较及有限截断严格。",
+      "origin": "source-informed AI re-derivation, v2.3",
+      "operation_ids": [
+        "ineq.v18.csemo2014p4.v23.s1.op1"
+      ],
+      "mathematical_review": "AI re-derived; not independently reviewed",
+      "sections": [
+        "7.6"
+      ],
+      "source_pdf_pages": [
+        348,
+        349
+      ],
+      "source_occurrences": [
+        {
+          "section": "7.6",
+          "pdf_pages": [
+            348,
+            349
+          ],
+          "relationship": "alternative_solution",
+          "document": "代数不等式校对用稿",
+          "review": "AI compared source proof; not independent or official"
+        }
+      ],
+      "method_links": [
+        {
+          "section": "7.6",
+          "relationship": "alternative_solution",
+          "reason": "对数前缀比较与递增凸指数函数。"
+        }
+      ]
     }
   ],
   "operations": [
@@ -200,6 +246,25 @@
         "operation": "Σxi<M+2/(3M)≤5/3",
         "discovery": "固定最大元控制全局",
         "understanding": "有限和保证严格"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
+    },
+    {
+      "id": "ineq.v18.csemo2014p4.v23.s1.op1",
+      "name": "对数弱主序与凸函数",
+      "solution_id": "ineq.v18.csemo2014p4.v23.s1",
+      "role": "breakthrough",
+      "mathematical_content": "Σ_{i≤2k}b_i≤−k²，Σ_{i≤2k−1}b_i≤−k(k−1)",
+      "prerequisites": [
+        "对数",
+        "弱主序",
+        "凸函数积分表示"
+      ],
+      "four_dimensions": {
+        "knowledge": "对数；弱主序；凸函数积分表示",
+        "operation": "Σ_{i≤2k}b_i≤−k²，Σ_{i≤2k−1}b_i≤−k(k−1)",
+        "discovery": "乘积距离约束取对数后成为线性配对约束，最强前缀来自首尾配对。",
+        "understanding": "弱主序只控制递增凸函数；必须说明删零、前缀比较及有限截断严格。"
       },
       "teaching_status": "research hypothesis; no student evidence"
     }

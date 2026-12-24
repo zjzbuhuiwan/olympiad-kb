@@ -79,6 +79,7 @@ def build_snapshot(path: Path):
         ("inequality_profiles", store.load_profiles()),
         ("inequality_supplements", store.load_supplements()),
         ("inequality_tools", store.read_json(paths.INEQUALITIES / "tools.json")),
+        ("inequality_methods", store.read_json(paths.INEQUALITIES / "method-research.json")),
     ):
         con.execute(f"create table if not exists {table}(id text primary key, data text not null)")
         con.executemany(f"insert or replace into {table}(id,data) values(?,?)",
@@ -87,10 +88,39 @@ def build_snapshot(path: Path):
     ident = store.read_json(paths.IDENTITY_INDEX)["identities"]
     con.executemany("insert or replace into identity(id,data) values(?,?)",
                     [(x["id"], json.dumps(x, ensure_ascii=False)) for x in ident])
+    con.execute("create view if not exists problems as select * from p")
+    con.execute("create table if not exists inequality_method_relations(section text, case_id text, relationship text, solution_id text, data text)")
+    rels = store.read_json(paths.INEQUALITIES / "method-relations.json")
+    con.executemany("insert into inequality_method_relations values(?,?,?,?,?)",
+                    [(r["section"],r["case_id"],r["relationship"],r.get("solution_id"),json.dumps(r,ensure_ascii=False)) for r in rels])
+    con.execute("create table if not exists body_headings(row_number integer primary key, section text, pdf_page integer, label text, status text, data text)")
+    headings = store.read_json(paths.INEQUALITIES / "audit/body-headings-v23.json")
+    con.executemany("insert into body_headings values(?,?,?,?,?,?)",
+                    [(i,h["section"],h["pdf_page"],h["label"],h["status"],json.dumps(h,ensure_ascii=False)) for i,h in enumerate(headings,1)])
+    con.execute("create table if not exists inequality_crosswalk(label text primary key, data text not null)")
+    con.executemany("insert into inequality_crosswalk values(?,?)", [(r["label"],json.dumps(r,ensure_ascii=False)) for r in store.read_json(paths.INEQUALITIES / "crosswalk/source-labels.json")])
+    con.execute("create table if not exists inequality_audit(id text primary key, data text not null)")
+    con.execute("insert into inequality_audit values(?,?)", ("v2.3",json.dumps(store.read_json(paths.INEQUALITIES / "audit/audit-v23.json"),ensure_ascii=False)))
+    # ---- lecture-import candidate tables (v2.4 + v2.5, default-gating preserved in JSON)
+    from olympiad_kb import lecture as _lecture
+    _lect = _lecture.load_all()
+    con.execute("create table if not exists lecture_cases(batch text not null, id text not null, series text, data text not null, primary key(batch,id))")
+    con.execute("create table if not exists lecture_sources(batch text not null, id text not null, sha256 text, data text not null, primary key(batch,id))")
+    con.execute("create table if not exists lecture_issues(batch text not null, row_number integer not null, data text not null, primary key(batch,row_number))")
+    con.execute("create table if not exists lecture_variants(id text primary key, data text not null)")
+    for _bid, _b in _lect.items():
+        con.executemany("insert or replace into lecture_cases(batch,id,series,data) values(?,?,?,?)",
+                        [(_bid, c["id"], c.get("series"), json.dumps(c, ensure_ascii=False)) for c in _b["cases"]])
+        con.executemany("insert or replace into lecture_sources(batch,id,sha256,data) values(?,?,?,?)",
+                        [(_bid, s["id"], s.get("sha256"), json.dumps(s, ensure_ascii=False)) for s in _b["sources"]])
+        con.executemany("insert or replace into lecture_issues(batch,row_number,data) values(?,?,?)",
+                        [(_bid, i, json.dumps(x, ensure_ascii=False)) for i, x in enumerate(_b["issues"], 1)])
+    con.executemany("insert or replace into lecture_variants(id,data) values(?,?)",
+                    [(v["id"], json.dumps(v, ensure_ascii=False)) for v in _lect["lecture25"]["variants"]])
     meta = {"version": version.__version__, "generated": "2026-12-24",
             "source": "https://github.com/zjzbuhuiwan/olympiad-kb",
             "counts": json.dumps(store.load_manifest().get("counts", {}), ensure_ascii=False),
-            "notes": "problems table = merged bank; other tables store JSON records in data column. PDFs and scripts are not included."}
+            "notes": "p = merged bank; problems is a compatibility view; research tables store JSON in data column. PDFs and scripts are not included."}
     con.executemany("insert or replace into meta(key,value) values(?,?)", list(meta.items()))
     con.commit()
     con.execute("pragma optimize")

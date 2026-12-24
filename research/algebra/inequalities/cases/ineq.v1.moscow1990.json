@@ -19,15 +19,54 @@
   "operations": [
     {
       "id": "ineq.v1.moscow1990.op1",
-      "name": "点积柯西"
+      "name": "点积柯西",
+      "mathematical_content": "目标²≤(x²+y²)[(1−y²)+(1−x²)]",
+      "prerequisites": [
+        "柯西"
+      ],
+      "solution_id": "ineq.v1.moscow1990.s1",
+      "role": "breakthrough",
+      "four_dimensions": {
+        "knowledge": "柯西",
+        "operation": "目标²≤(x²+y²)[(1−y²)+(1−x²)]",
+        "discovery": "两个根式是第二向量的坐标。",
+        "understanding": "目标可为负，平方界仍推出目标≤1。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.moscow1990.op2",
-      "name": "互补和式"
+      "name": "互补和式",
+      "mathematical_content": "T=x²+y²∈[0,2]，互补平方和=2−T",
+      "prerequisites": [
+        "代数整理"
+      ],
+      "solution_id": "ineq.v1.moscow1990.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "代数整理",
+        "operation": "T=x²+y²∈[0,2]，互补平方和=2−T",
+        "discovery": "根号平方后两组总量互补。",
+        "understanding": "根式实数由 |x|,|y|≤1 保证。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.moscow1990.op3",
-      "name": "二次配方"
+      "name": "二次配方",
+      "mathematical_content": "T(2−T)=1−(T−1)²≤1",
+      "prerequisites": [
+        "配方"
+      ],
+      "solution_id": "ineq.v1.moscow1990.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "配方",
+        "operation": "T(2−T)=1−(T−1)²≤1",
+        "discovery": "固定总量2时乘积最大在中点。",
+        "understanding": "取 x,y≥0 且 T=1 可达；负号构型须检查原目标。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     }
   ],
   "discovery": "两向量的平方模之和恒为2，故乘积只需要一个主元。",
@@ -42,7 +81,12 @@
       "proof": "令 T=x²+y²。柯西给目标平方≤T(2−T)=1−(T−1)²≤1，故目标≤1。取 x,y≥0 且 x²+y²=1，目标等于1。",
       "origin": "source-informed re-derivation",
       "section_status": "case-level only; proof-level mapping pending",
-      "strategy_group": null
+      "strategy_group": null,
+      "operation_ids": [
+        "ineq.v1.moscow1990.op1",
+        "ineq.v1.moscow1990.op2",
+        "ineq.v1.moscow1990.op3"
+      ]
     },
     {
       "id": "ineq.v1.moscow1990.s2",
@@ -56,5 +100,5 @@
   "database_links": [],
   "teaching_evidence_status": "problem-based hypothesis; no student observations",
   "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
-  "annotation_status": "v1.0 original; detailed annotation pending"
+  "annotation_status": "v2.3 individual legacy card annotation; no student evidence"
 }

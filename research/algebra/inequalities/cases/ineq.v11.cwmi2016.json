@@ -7,7 +7,8 @@
   "application_level": "strategic",
   "application_level_scope": "focal task, not learner measurement",
   "sections": [
-    "4.3"
+    "4.3",
+    "5.2"
   ],
   "source": {
     "document": "代数不等式校对用稿",
@@ -43,6 +44,41 @@
         {
           "section": "4.3",
           "relationship": "source-informed research association"
+        }
+      ]
+    },
+    {
+      "id": "ineq.v11.cwmi2016.v23.s1",
+      "method": "Abel 恒等式显式重排",
+      "proof": "置 b_i=a_iS_i，c_i=Σ_{j≥i}a_j²，B_i=Σ_{j≤i}b_j≤S_i²。Abel 恒等式 Σb_ic_i=Σ_{i<n}B_i(c_i−c_{i+1})+B_nc_n。因 c_i−c_{i+1}=a_i²≥0，得≤Σa_i²S_i²。若至少两正项 p<q，则 B_q<S_q² 且 a_q²>0，严格；至多一正项取等。",
+      "mechanism": "尾和差分恰是单项平方，适合把权重移到前缀。",
+      "strategy_group": "系数统一与双重计数",
+      "strategy_status": "proof_variant",
+      "prerequisites": [
+        "Abel",
+        "前缀和"
+      ],
+      "teaching_comparison": "与直接换序是同一恒等式的两种表述，非独立策略。",
+      "origin": "source-informed AI re-derivation, v2.3",
+      "operation_ids": [
+        "ineq.v11.cwmi2016.v23.s1.op1"
+      ],
+      "mathematical_review": "AI re-derived; not independently reviewed",
+      "sections": [
+        "5.2"
+      ],
+      "source_pdf_pages": [
+        241
+      ],
+      "source_occurrences": [
+        {
+          "section": "5.2",
+          "pdf_pages": [
+            241
+          ],
+          "relationship": "proof_variant",
+          "document": "代数不等式校对用稿",
+          "review": "AI compared source proof; not independent or official"
         }
       ]
     }
@@ -82,6 +118,24 @@
       "teaching_status": "research hypothesis; no student evidence",
       "id": "ineq.v11.cwmi2016.op2",
       "solution_id": "ineq.v11.cwmi2016.s1"
+    },
+    {
+      "id": "ineq.v11.cwmi2016.v23.s1.op1",
+      "name": "Abel 恒等式显式重排",
+      "solution_id": "ineq.v11.cwmi2016.v23.s1",
+      "role": "breakthrough",
+      "mathematical_content": "Σb_ic_i=ΣB_i a_i²",
+      "prerequisites": [
+        "Abel",
+        "前缀和"
+      ],
+      "four_dimensions": {
+        "knowledge": "Abel；前缀和",
+        "operation": "Σb_ic_i=ΣB_i a_i²",
+        "discovery": "尾和差分恰是单项平方，适合把权重移到前缀。",
+        "understanding": "与直接换序是同一恒等式的两种表述，非独立策略。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     }
   ],
   "discovery": "右边天然含 a_j²，抽出它后比较剩余系数。",

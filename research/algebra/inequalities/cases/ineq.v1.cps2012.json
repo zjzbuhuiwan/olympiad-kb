@@ -19,15 +19,54 @@
   "operations": [
     {
       "id": "ineq.v1.cps2012.op1",
-      "name": "目标平方"
+      "name": "目标平方",
+      "mathematical_content": "T=(a+c)(b+d)，T²=(a²+c²)(b²+d²)+2(ab+cd)(ad+bc)+16",
+      "prerequisites": [
+        "平方展开"
+      ],
+      "solution_id": "ineq.v1.cps2012.s1",
+      "role": "breakthrough",
+      "four_dimensions": {
+        "knowledge": "平方展开",
+        "operation": "T=(a+c)(b+d)，T²=(a²+c²)(b²+d²)+2(ab+cd)(ad+bc)+16",
+        "discovery": "乘积 abcd=4 可回收常数项。",
+        "understanding": "交叉项合并需完整展开。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.cps2012.op2",
-      "name": "交叉项重组回收"
+      "name": "交叉项重组回收",
+      "mathematical_content": "(a²+c²)(b²+d²)≤25；2(ab+cd)(ad+bc)≤T²/2",
+      "prerequisites": [
+        "AM–GM"
+      ],
+      "solution_id": "ineq.v1.cps2012.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "AM–GM",
+        "operation": "(a²+c²)(b²+d²)≤25；2(ab+cd)(ad+bc)≤T²/2",
+        "discovery": "两个乘积的因子和分别为10,T。",
+        "understanding": "移项 T²/2≤41，T>0。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.cps2012.op3",
-      "name": "构造等号见证"
+      "name": "构造等号见证",
+      "mathematical_content": "a=c=√(5/2)，b+d=√(41/5)，bd=8/5",
+      "prerequisites": [
+        "二次方程"
+      ],
+      "solution_id": "ineq.v1.cps2012.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "二次方程",
+        "operation": "a=c=√(5/2)，b+d=√(41/5)，bd=8/5",
+        "discovery": "两次均值取等要求两组平方和5及 ab+cd=ad+bc。",
+        "understanding": "判别式为9/5>0，正和正积给两正根。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     }
   ],
   "discovery": "平方后不必逐项估计，寻找能重新形成 T² 的交叉项。",
@@ -42,11 +81,23 @@
       "proof": "T=(a+c)(b+d)。展开 T²=(a²+c²)(b²+d²)+2(ab+cd)(ad+bc)+16。两次 AM–GM 得 T²≤25+T²/2+16，故 T≤√82。取 a=c=√(5/2)，b,d 为方程 t²−√(41/5)t+8/5=0 的两正根。此时平方和为10，积为4，两个估计同时取等。",
       "origin": "source-informed re-derivation",
       "section_status": "case-level only; proof-level mapping pending",
-      "strategy_group": null
+      "strategy_group": null,
+      "operation_ids": [
+        "ineq.v1.cps2012.op1",
+        "ineq.v1.cps2012.op2",
+        "ineq.v1.cps2012.op3"
+      ],
+      "method_links": [
+        {
+          "section": "1.8",
+          "relationship": "direct_application",
+          "reason": "展开 T² 后回收 T²/2。"
+        }
+      ]
     }
   ],
   "database_links": [],
   "teaching_evidence_status": "problem-based hypothesis; no student observations",
   "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
-  "annotation_status": "v1.0 original; detailed annotation pending"
+  "annotation_status": "v2.3 individual legacy card annotation; no student evidence"
 }

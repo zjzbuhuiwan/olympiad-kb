@@ -21,11 +21,37 @@
   "operations": [
     {
       "id": "ineq.v1.japan2010.op1",
-      "name": "柯西整体替换"
+      "name": "柯西整体替换",
+      "mathematical_content": "(1+y+z)²≤(1+xy+xz)(1+y/x+z/x)",
+      "prerequisites": [
+        "柯西"
+      ],
+      "solution_id": "ineq.v1.japan2010.s1",
+      "role": "breakthrough",
+      "four_dimensions": {
+        "knowledge": "柯西",
+        "operation": "(1+y+z)²≤(1+xy+xz)(1+y/x+z/x)",
+        "discovery": "把 y 写成 √(xy)√(y/x)，z 同理。",
+        "understanding": "x>0 允许倒数。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.japan2010.op2",
-      "name": "循环分式归一"
+      "name": "循环分式归一",
+      "mathematical_content": "(1+xy+xz)/(1+y+z)²≥x/(x+y+z)",
+      "prerequisites": [
+        "正分母"
+      ],
+      "solution_id": "ineq.v1.japan2010.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "正分母",
+        "operation": "(1+xy+xz)/(1+y+z)²≥x/(x+y+z)",
+        "discovery": "第二个平方和是共同总和除以 x。",
+        "understanding": "循环求和为1。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     }
   ],
   "discovery": "目标1可写成 Σ x/(x+y+z)，倒推每个分式的目标界。",
@@ -45,6 +71,10 @@
       "teaching_comparison": "两条推导共享局部界；差值恒等式更直接揭示余项。",
       "sections": [
         "2.3"
+      ],
+      "operation_ids": [
+        "ineq.v1.japan2010.op1",
+        "ineq.v1.japan2010.op2"
       ]
     },
     {
@@ -64,5 +94,5 @@
   "database_links": [],
   "teaching_evidence_status": "problem-based hypothesis; no student observations",
   "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
-  "annotation_status": "v1.0 original; detailed annotation pending"
+  "annotation_status": "v2.3 individual legacy card annotation; no student evidence"
 }

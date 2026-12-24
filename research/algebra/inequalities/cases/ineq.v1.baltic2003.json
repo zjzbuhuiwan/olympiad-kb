@@ -19,11 +19,38 @@
   "operations": [
     {
       "id": "ineq.v1.baltic2003.op1",
-      "name": "根式展开为几何平均"
+      "name": "根式展开为几何平均",
+      "mathematical_content": "∛(y/x)≤(y+1/x+1)/3",
+      "prerequisites": [
+        "AM–GM"
+      ],
+      "solution_id": "ineq.v1.baltic2003.s1",
+      "role": "breakthrough",
+      "four_dimensions": {
+        "knowledge": "AM–GM",
+        "operation": "∛(y/x)≤(y+1/x+1)/3",
+        "discovery": "根号内是 y·1/x·1，拆为三项。",
+        "understanding": "循环另外两项同理，变量正。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     },
     {
       "id": "ineq.v1.baltic2003.op2",
-      "name": "建立共同辅助量"
+      "name": "建立共同辅助量",
+      "mathematical_content": "T=Σ(x+1/x)，(1+x)(1+y)(1+z)=2+T；右端≤4+2T/3≤2+T",
+      "prerequisites": [
+        "展开",
+        "AM–GM"
+      ],
+      "solution_id": "ineq.v1.baltic2003.s1",
+      "role": "support",
+      "four_dimensions": {
+        "knowledge": "展开、AM–GM",
+        "operation": "T=Σ(x+1/x)，(1+x)(1+y)(1+z)=2+T；右端≤4+2T/3≤2+T",
+        "discovery": "乘积1使二次项等于倒数和。",
+        "understanding": "T≥6 是最后比较的必要条件。"
+      },
+      "teaching_status": "research hypothesis; no student evidence"
     }
   ],
   "discovery": "展开左侧后利用 xyz=1 将二次项变成倒数，根式也配成同样的正数。",
@@ -38,7 +65,11 @@
       "proof": "令 T=x+y+z+1/x+1/y+1/z。左边=2+T。三次 AM–GM：∛(y/x)≤(y+1/x+1)/3，循环和≤T/3+1。又 T≥6，故右边≤4+2T/3≤2+T。",
       "origin": "source-informed re-derivation",
       "section_status": "case-level only; proof-level mapping pending",
-      "strategy_group": null
+      "strategy_group": null,
+      "operation_ids": [
+        "ineq.v1.baltic2003.op1",
+        "ineq.v1.baltic2003.op2"
+      ]
     }
   ],
   "database_links": [
@@ -56,5 +87,5 @@
   ],
   "teaching_evidence_status": "problem-based hypothesis; no student observations",
   "application_level_scope": "application of the focal operation, not difficulty or measured learner ability",
-  "annotation_status": "v1.0 original; detailed annotation pending"
+  "annotation_status": "v2.3 individual legacy card annotation; no student evidence"
 }

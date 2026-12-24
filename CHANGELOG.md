@@ -1,5 +1,28 @@
 # Changelog
 
+## [2.5.0] — 2026-12-24
+
+并入 v2.3.0 内容审校增量，以及 v2.4 / v2.5 两批讲义导入候选。
+
+### v2.3.0 内容审校
+
+- 25 处跨节同名编辑（24 案）：9 处已有解出处、9 条替代解、5 条证明变式、1 处增补链接、1 处同解复用；新增 **14 条推导**，推导 275 → **289**、操作 709 → **723**。
+- 72 条旧简略操作逐条补写；723 条操作均含四维字段（其中 468 条四维均为非空，255 条 discovery 为 null，不编造发现过程）。
+- 方法档案 8 → **12**（新增平方回收、Bernoulli 乘积补余、局部多项式证书、优超/弱主序）；新增 `method-relations.json` **25 条**类型化方法关系。
+- 11 处题头页内位置修订；824 条题头索引：299 同节主档、25 跨节（已处理）、13 增补、511 未匹配。
+- `build_release`/SQLite 快照新增 `inequality_methods`、`inequality_method_relations`、`body_headings`、`inequality_crosswalk`、`inequality_audit` 及 `problems` 兼容视图；新增 `scripts/kb.py` 离线兼容入口。
+- 新增 `tests/test_v23.py` 等；59 项测试（含 Windows 测试清理修复）通过。v2.5 追加 `tests/test_lecture_imports.py` 后合计 **66 项**通过。
+
+### v2.4 / v2.5 讲义导入候选
+
+- 新增 `research/lecture-imports/`：`lecture24`（209 案 / 18 来源 / 25 问题）与 `lecture25`（133 题号位置 / 20 来源 / 21 问题 / 8 修订线索）；合共 **342 个题号位置 / 38 来源 / 46 问题 / 8 变式**。
+- 状态门控：lecture24 默认仅 `approved_proofs` 非空（12 条）；lecture25 默认仅 `status == reviewed_ai`（9 条）；合计 21 条默认可见 AI 复导证明。`pending_review`/`pending` 等只有 `--research` 可见。
+- 保留原包 `data/`、`sources/`、`text/`、`manifest.json`、`audit.md` 与导入规则 `IMPORT_POLICY.md`；派生 `lecture_kb.sqlite` 与旧 `kb.py` 不入库。
+- 新增统一只读入口 `kb.py lecture stats|verify|list|search|case|review|variants`；`kb.py search` 的结果新增 `lecture_imports` 组（默认只含可见证明）。SQLite 快照新增 `lecture_cases` / `lecture_sources` / `lecture_issues` / `lecture_variants`。
+- `release.yml` 追加固定名称的最新完整离线包别名资产：`Olympiad-KB-latest-offline.zip`、`Olympiad-KB-latest.sqlite`、`SHA256SUMS-latest.txt`；每个 tag Release 都刷新。
+- `manifest.counts` 新增 `lecture_import_cases` 342、`lecture_import_sources` 38、`lecture_import_issues` 46、`lecture_import_variants` 8、`lecture_import_trusted_proofs` 21。
+- 边界：342 是导入题号位置，不是跨库去重后的净新增题数；导入身份不是 canonical；`reviewed_ai` / `approved_proofs` 只是 AI 复导，不是独立审校或学生实证；不自动覆盖历史主档。
+
 ## [2.2.0] — 2026-12-24
 
 并入 **v1.9 不等式专题内容审校（第一批）**。

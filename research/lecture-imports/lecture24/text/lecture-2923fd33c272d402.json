@@ -1,0 +1,26 @@
+{
+  "source_id": "lecture-2923fd33c272d402",
+  "pages": [
+    {
+      "page": 1,
+      "text": "不等式专题测试20261031\n参考答案\n第1 题\n记\nSk = x1 + x2 + · · · + xk,\nbk = Sk\nk\n(1 ≤k ≤n).\n题设等价于\n0 ≤bk ≤1,\n并且某个bp = 0，某个bq = 1。\n先求D 的最大值。由\nxk = kbk −(k −1)bk−1,\n对1 ≤k ≤n −1 有\nxk+1 −xk = (k + 1)bk+1 −2kbk + (k −1)bk−1.\n其中\n0 ≤(k + 1)bk+1 + (k −1)bk−1 ≤2k,\n0 ≤2kbk ≤2k,\n故\n|xk+1 −xk| ≤2k ≤2(n −1).\n所以D ≤2(n −1)。\n令bn−2 = bn = 1, bn−1 = 0，其余bk 取0（并由xk = kbk −(k −1)bk−1 定义xk），则题设成立，且\n|xn −xn−1| = 2(n −1).\n因此\nDmax = 2n −2 .\n下面求D 的最小值。设bp = 0, bq = 1。\n若p < q，令m = q −p。由Sp = 0 且Sp−1 ≥0（p = 1 时取S0 = 0），得xp ≤0。于是\nxp+j ≤xp + jD ≤jD\n(1 ≤j ≤m).\n从而\nq = Sq −Sp =\nm\n∑\nj=1\nxp+j ≤Dm(m + 1)\n2\n,\n故\nD ≥\n2q\nm(m + 1) ≥\n2\nn −1.\n若q < p，令m = p −q。由Sq = q 且Sq−1 ≤q −1，得xq ≥1。于是\nxq+j ≥xq −jD ≥1 −jD\n(1 ≤j ≤m).\n而\n−q = Sp −Sq =\nm\n∑\nj=1\nxq+j ≥m −Dm(m + 1)\n2\n,\n故\nD ≥\n2p\nm(m + 1) ≥\n2\nn −1.\n所以总有D ≥2/(n −1)。\n取\nxk = 2(k −1)\nn −1\n(1 ≤k ≤n),\n"
+    },
+    {
+      "page": 2,
+      "text": "则\nSk\nk = k −1\nn −1,\n其最小值为0、最大值为1，且\nD =\n2\nn −1.\n因此\nDmin =\n2\nn −1 .\n第2 题\n若所有xi = 0，不等式显然成立。下面设\nM = max\n1≤i≤n xi > 0.\n除以M 后可设M = 1，并不妨设x1 = 1。令\ns = x2 + · · · + xn.\n由柯西不等式，\nx2\n2 + · · · + x2\nn ≥\ns2\nn −1.\n于是\nmax xi\n∑xi\n∑x2\ni\n≤\n1 + s\n1 +\ns2\nn −1\n.\n记r = √n。有\nr + 1\n2\n(\n1 +\ns2\nn −1\n)\n−(1 + s) = (s −r + 1)2\n2(r −1)\n≥0.\n故\nC ≤\n√n + 1\n2\n.\n另一方面，取\nx1 = 1,\nx2 = · · · = xn =\n1\n√n + 1,\n可直接验证取等号。因此\nCmin =\n√n + 1\n2\n.\n等号条件如下：全体xi = 0 时当然取等号；若不全为0，则在适当排列后必有\nx1 = t,\nx2 = · · · = xn =\nt\n√n + 1\n(t > 0) .\n第3 题\n对任意x, y ∈[a, b]，不妨设x ≤y。则\n|x −y|\nx + y = y −x\nx + y ≤b −a\na + b.\n事实上，上式等价于bx ≥ay，而\nbx ≥ab ≥ay.\n因此\n|xi −xi+1| ≤b −a\na + b(xi + xi+1).\n"
+    },
+    {
+      "page": 3,
+      "text": "对i = 1, 2, . . . , 2022 求和（约定x2023 = x1），得到\n2022\n∑\ni=1\n|xi −xi+1| ≤2(b −a)\na + b\n2022\n∑\ni=1\nxi.\n故所求比值不超过\n2(b −a)\na + b .\n由于2022 为偶数，取\nx1 = a, x2 = b, x3 = a, x4 = b, . . . , x2022 = b,\n每一项均取等号。因此最大值为\n2(b −a)\na + b\n.\n第4 题\n记\nF =\nn\n∑\ni=1\n(ai + ai+1) min{ai, ai+1}.\n对任意非负实数x, y，若x ≤y，则\n(x + y) min{x, y} = x2 + xy ≤2xy.\n所以\nF ≤2\nn\n∑\ni=1\naiai+1.\n(1)\n当n = 2 时，\nF = 2(a1 + a2) min{a1, a2} = 2 min{a1, a2} ≤1,\n等号可由a1 = a2 = 1/2 达到。因此\nFmax = 1\n(n = 2) .\n当n = 3 时，\nF ≤2(a1a2 + a2a3 + a3a1) = 1 −(a2\n1 + a2\n2 + a2\n3) ≤2\n3.\n取a1 = a2 = a3 = 1/3 达到等号，故\nFmax = 2\n3\n(n = 3) .\n下面设n ≥4。我们证明\nn\n∑\ni=1\naiai+1 ≤1\n4.\n(2)\n若正数项的支撑中存在两个不相邻的指标p, q，记\nNp = ap−1 + ap+1,\nNq = aq−1 + aq+1.\n若Np ≥Nq，把aq 全部移到ap；若Nq > Np，则反向移动。由于p, q 不相邻，这一操作保持总和不\n变，并且不会减小∑aiai+1，同时减少一个正数项。反复进行，最终正数项只可能集中在一个顶点或两\n个相邻顶点上。因此\n∑\naiai+1 ≤uv ≤(u + v)2\n4\n≤1\n4,\n"
+    },
+    {
+      "page": 4,
+      "text": "从而(2) 成立。由(1)，F ≤1/2。取某两个相邻项为1/2, 1/2，其余为0，即可达到F = 1/2。故\nFmax = 1\n2\n(n ≥4) .\n综上，\nFmax =\n\n\n\n\n\n\n\n\n\n\n\n1,\nn = 2,\n2\n3,\nn = 3,\n1\n2,\nn ≥4.\n第5 题\n记\nA =\n20\n∑\ni=1\nxi,\nB =\n50\n∑\ni=26\nxi.\n由单调性，\nx20 ≤A\n20,\nx26 ≥B\n25.\n因此\nx20 −x26 ≤A\n20 −B\n25.\n令\nci =\n\n\n\n\n\n\n\n\n\n\n\n1\n20,\n1 ≤i ≤20,\n0,\n21 ≤i ≤25,\n−1\n25,\n26 ≤i ≤50.\n则\nA\n20 −B\n25 =\n50\n∑\ni=1\ncixi.\n由柯西不等式，\n∑\ncixi ≤\n√∑\nc2\ni\n√∑\nx2\ni =\n√\n1\n20 + 1\n25 · 3 = 9\n10.\n故\nx20 −x26 ≤9\n10.\n取\nx1 = · · · = x20 = 1\n2,\nx21 = · · · = x25 = 0,\nx26 = · · · = x50 = −2\n5.\n则数列单调不增，并且\n∑\nxi = 10 −10 = 0,\n∑\nx2\ni = 20 · 1\n4 + 25 · 4\n25 = 9.\n此时\nx20 −x26 = 1\n2 + 2\n5 = 9\n10.\n所以最大值为\n9\n10 .\n第6 题\n"
+    },
+    {
+      "page": 5,
+      "text": "按题意取n ≥2。记\nA =\nn\n∑\ni=1\nai = 1\n2n(n −1),\nB =\nn\n∑\ni=1\niai = 1\n6n(n2 −1),\n以及\nSk =\nk\n∑\ni=1\nai.\n则\nDk = Sk\nk −A −Sk\nn −k = nSk −kA\nk(n −k) .\n又\nn−1\n∑\nk=1\nSk =\nn−1\n∑\ni=1\n(n −i)ai = nA −B = n(n −1)(2n −1)\n6\n.\n因此，以正权\nwk = k(n −k)\n对Dk 作加权平均，有\nn−1\n∑\nk=1\nwkDk =\nn−1\n∑\nk=1\n(nSk −kA)\n= n\nn−1\n∑\nk=1\nSk −A\nn−1\n∑\nk=1\nk\n= n2(n2 −1)\n12\n,\n而\nn−1\n∑\nk=1\nwk =\nn−1\n∑\nk=1\nk(n −k) = n(n2 −1)\n6\n.\n故这些Dk 的加权平均恰为\nn\n2 .\n于是\nmin\n1≤k≤n−1 Dk ≤n\n2 .\n取\nai = n −i\n(1 ≤i ≤n).\n则\n∑\nai = 1\n2n(n −1),\n∑\niai = 1\n6n(n2 −1),\n并且对每个k，\n1\nk\nk\n∑\ni=1\n(n −i) = n −k + 1\n2\n,\n1\nn −k\nn\n∑\ni=k+1\n(n −i) = n −k −1\n2\n.\n所以\nDk = n\n2\n对所有k 都成立。因此所求最大值为\nn\n2 .\n"
+    }
+  ],
+  "warning": "PDF文本层不是公式权威转录；公式须对照原页。"
+}
