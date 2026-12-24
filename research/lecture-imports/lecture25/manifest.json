@@ -37,5 +37,16 @@
       "reviewed_ai": 62,
       "missing_statement": 2
     }
+  },
+  "review_v28": {
+    "approved_primary_proofs": 74,
+    "issues": 30,
+    "status_counts": {
+      "pending_review": 39,
+      "linked_variant": 9,
+      "false_original": 9,
+      "reviewed_ai": 74,
+      "missing_statement": 2
+    }
   }
 }

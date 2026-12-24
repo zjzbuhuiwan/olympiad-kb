@@ -1,6 +1,6 @@
 {
   "schema": "olympiad-kb/lecture-imports-manifest@2.5",
-  "version": "2.7.0",
+  "version": "2.8.0",
   "updated": "2026-12-24",
   "notice": "两批讲义身份统一登记；原题库校勘后版本必须明确区分；默认主解注明 proof_variant，待审原题不共享修订版证明。",
   "batches": {
@@ -9,8 +9,8 @@
       "version": "2.4.0-lecture-import-candidate",
       "cases": 209,
       "sources": 18,
-      "issues": 30,
-      "trusted_proofs": 36,
+      "issues": 32,
+      "trusted_proofs": 50,
       "label": "v2.4 lecture import candidate"
     },
     "lecture25": {
@@ -20,16 +20,16 @@
       "sources": 20,
       "issues": 30,
       "variants": 8,
-      "trusted_proofs": 62,
+      "trusted_proofs": 74,
       "label": "v2.5 lecture import candidate"
     }
   },
   "totals": {
     "cases": 342,
     "sources": 38,
-    "issues": 60,
+    "issues": 62,
     "variants": 8,
-    "trusted_proofs": 98
+    "trusted_proofs": 124
   },
   "proof_policy": {
     "lecture24": "approved_proofs non-empty",
@@ -37,11 +37,11 @@
   },
   "identity_counts": {
     "memberships": 340,
-    "canonical_candidates": 328,
-    "bank_matched_occurrences": 63,
-    "distinct_bank_records": 62,
-    "relations": 17,
-    "rejected_or_variant_candidates": 6,
+    "canonical_candidates": 327,
+    "bank_matched_occurrences": 66,
+    "distinct_bank_records": 65,
+    "relations": 18,
+    "rejected_or_variant_candidates": 8,
     "original_bank_records_screened": 22798,
     "bank_corrected_version_matches": 4
   }

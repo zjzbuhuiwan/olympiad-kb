@@ -207,5 +207,15 @@
     "reason": "题库值域为R，讲义值域为正实数；属于不同版本，待专项核对。",
     "kind": "bank_statement_conflict",
     "note": "题库值域为R，讲义值域为正实数；属于不同版本，待专项核对。"
+  },
+  {
+    "case_id": "lecture24.algebra100.014",
+    "kind": "related_bank_variant",
+    "note": "2001 IMC候选允许任意素数 q，讲义限定奇素数；证明也适用于 q=2，但不把不同量词认作完全同题。"
+  },
+  {
+    "case_id": "lecture24.algebra100.059",
+    "kind": "related_bank_variant",
+    "note": "IMOSL 2006 A2 是 K=1 的特例；讲义是 K 次卷积推广，保留为相关原题线索，不认定同一题面。"
   }
 ]

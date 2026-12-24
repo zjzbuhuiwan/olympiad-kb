@@ -642,21 +642,36 @@
     "line_start": 41,
     "line_end": 3,
     "statement_raw": "题目 求所有长度为2n（n 为正整数）的数列(x1, . . . , x2n) 的个数，其中每个xi ∈{−1, 1}，并且\n对所有1 ≤k ≤m ≤n，都有\n             X2m\n                                                    xi ≤2.\n                                          i=2k−1",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "将相邻两项配成 y_j=(x_{2j−1}+x_{2j})/2∈{−1,0,1}，其中零有2种原始选择，±1 各1种。前缀和 S_0=0,S_j=∑_{r≤j}y_r 满足任意两项距离≤1（原区间绝对值条件恰等价）。故全体 S_j 位于{0,1} 或{−1,0}。第一种从任一状态均有3种合法原始二元组后继，故3^n；第二种同理。交集 S_j 恒0，有2^n 种。容斥得2·3^n−2^n。",
+    "status": "reviewed_ai",
     "source_text_sha256": "46865c2c8f8492cbe69b766e6bc06651989496d682cff7f2b76d004d7b8929d2",
-    "tags": [],
+    "tags": [
+      "前缀和",
+      "状态计数",
+      "容斥"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
     "source_id": "pdf-d2797797a4164f7f77bb",
-    "original_source": null,
-    "original_source_status": "unconfirmed",
-    "original_bank_id": null,
+    "original_source": "2010 Hong kong National Olympiad | 2010 Contests | AoPS Yearly Contest Collections",
+    "original_source_status": "bank_statement_matched",
+    "original_bank_id": "aops:20260823205341743526_1340",
     "collection_tags": [
       "不等式基础真题训练"
     ],
-    "canonical_candidate_id": "basic-ineq.163",
-    "document_source": "不等式基础真题训练161-170_深度解析.pdf"
+    "canonical_candidate_id": "aops:20260823205341743526_1340",
+    "document_source": "不等式基础真题训练161-170_深度解析.pdf",
+    "statement": "正整数 n，求长度2n 的 ±1 数列个数，使任意 1≤k≤m≤n 有 |∑_{i=2k−1}^{2m}x_i|≤2。",
+    "prerequisites": "初等代数",
+    "review": "v2.8 AI 数学复导，非独立专家审稿",
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341743526_1340",
+        "source": "2010 Hong kong National Olympiad | 2010 Contests | AoPS Yearly Contest Collections",
+        "question_sha256": "eb61abaf1157fe8b17aa7f7b52256c65bac721618bd331d09733101e02ac93a4"
+      }
+    ]
   },
   {
     "id": "basic-ineq.164",
@@ -3475,10 +3490,14 @@
     "line_start": 4,
     "line_end": 3,
     "statement_raw": "题目 给定整数𝑛≥2 和正数𝑎< 𝑏。设𝑥1, … , 𝑥𝑛∈[𝑎, 𝑏]，求\n                                   𝑥21   𝑥22       𝑥2𝑛−1   𝑥2𝑛                𝐹=  +  + ⋯+   +\n                                   𝑥2   𝑥3       𝑥𝑛    𝑥1\n\n的最大值。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "连续性保证最大值存在。固定其余变量，含 x_i=t 的项为 x_{i−1}²/t+t²/x_{i+1}，严格凸，故极大点全部在端点。令 r 为 b→a 边数（等于 a→b 边数），s 为 a→a 边数。F=nb+rD−s(b−a)，D=b²/a+a²/b−2b，0≤r≤⌊n/2⌋。所以最大值≤nb+⌊n/2⌋max(0,D)。全 b 或 a,b 交替（奇数时补 b）分别达到候选。D<0 仅全 b；D=0 恰无 a→a 边；D>0 须 r=⌊n/2⌋且 s=0，即偶数全交替、奇数仅一条 b→b 边。",
+    "status": "reviewed_ai",
     "source_text_sha256": "3b59f878c75c41fd2bb0b4c088ce4bf5b2391e130b7c5584a45db3e059a45d44",
-    "tags": [],
+    "tags": [
+      "逐坐标凸性",
+      "循环边计数",
+      "极值"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
     "source_id": "pdf-86f91a41f7894d8f8af3",
@@ -3489,7 +3508,10 @@
       "凌禹"
     ],
     "canonical_candidate_id": "lingyu-ineq.098",
-    "document_source": "凌禹不等式_96-100题解析_修订版.pdf"
+    "document_source": "凌禹不等式_96-100题解析_修订版.pdf",
+    "statement": "n≥2，0<a<b，x_i∈[a,b] 循环编号，求 F=∑x_i²/x_{i+1} 最大值。",
+    "prerequisites": "凸性、循环计数",
+    "review": "v2.8 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "lingyu-ineq.099",
@@ -3502,10 +3524,14 @@
     "line_start": 4,
     "line_end": 3,
     "statement_raw": "题目 设整数𝑛≥3，𝑥1, … , 𝑥𝑛为正实数。求证\n\n                                               1            ( ∑  𝑥𝑖𝑥𝑗) ( ∑      ) ≥𝑛2(𝑛−1)2 .\n                         1≤𝑖<𝑗≤𝑛         1≤𝑖<𝑗≤𝑛 (𝑥𝑖+ 𝑥𝑗)2         16",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "对任意三元子集 I，令 P_I=∑_{i<j∈I}x_ix_j,Q_I=∑_{i<j∈I}1/(x_i+x_j)²。基础不等式164的已复导三元引理给 P_I Q_I≥9/4，等号恰三数相等。为自足，记 a,b,c 为三数，q=ab+bc+ca,D=(a+b)²(b+c)²(c+a)²；D(4q∑cyc1/(a+b)²−9)=∑cyc ab(a−b)²(4a²+7ab+4b²)+2abc∑cyc a(a−b)(a−c)≥0，最后为 Schur 不等式，排序 a≥b≥c 后该和=(a−b)²(a+b−c)+c(a−c)(b−c)≥0。每对指标出现在 n−2 个三元组中，故 ∑P_I=(n−2)P，∑Q_I=(n−2)Q。柯西得 (n−2)√(PQ)≥∑√(P_I Q_I)≥(3/2)C(n,3)，即 √(PQ)≥n(n−1)/4。等号要求所有三元组全等，即全部 x_i 相等，反之取等。",
+    "status": "reviewed_ai",
     "source_text_sha256": "c55bd1b64c97847d29704e54e1daf5b68dd4d0c91c152d7ab207b8b398a63fe1",
-    "tags": [],
+    "tags": [
+      "三元引理",
+      "子集双计数",
+      "柯西"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
     "source_id": "pdf-86f91a41f7894d8f8af3",
@@ -3516,7 +3542,13 @@
       "凌禹"
     ],
     "canonical_candidate_id": "lingyu-ineq.099",
-    "document_source": "凌禹不等式_96-100题解析_修订版.pdf"
+    "document_source": "凌禹不等式_96-100题解析_修订版.pdf",
+    "statement": "n≥3，x_i>0。证明 (∑_{i<j}x_ix_j)(∑_{i<j}1/(x_i+x_j)²)≥n²(n−1)²/16。",
+    "prerequisites": "初等代数",
+    "review": "v2.8 AI 数学复导，非独立专家审稿",
+    "proof_dependencies": [
+      "basic-ineq.164"
+    ]
   },
   {
     "id": "lingyu-ineq.100",
@@ -3587,10 +3619,14 @@
     "line_start": 1,
     "line_end": 32,
     "statement_raw": "题目：给定正整数n（n ≥3），求最大的常数λ(n)，使得对任意a1, . . . , an > 0，均有\n                                  n                      n   !2            Y       X\n                                       (a2i + n −1) ≥λ(n)      ai     .\n                                      i=1                        i=1\n\n答案：\n                                         λ(n) = nn−2 .",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "记 c=n−1，F=(∑a_i)²/∏(a_i²+c)，允许 a_i≥0。F(1,…,1)=n^(2−n)。原点 F=0；非零边界点若 a_j=0，沿该坐标增加的 log F 右导数为2/∑a_i>0，故不能极大。若最大坐标 M→∞，取子列固定最大坐标下标；若次大坐标也趋∞，由 (∑a_i)²≤n²M² 得 F→0。若次大坐标有界（取子列），其余坐标有界且 (∑a_i)²/(M²+c)→1，故 limsup F≤c^(−(n−1))<n^(2−n)，末个严格不等式由 (1−1/n)^(n−1)>1/n（严格 Bernoulli）。因此 F 的全局最大在有界区域内部取得。驻点处令 S=∑a_i，2/S−2a_i/(a_i²+c)=0，即 a_i²−Sa_i+c=0。若有两种不同正根 x,y，则 x+y=S；但 n≥3 且两者各至少出现一次，实际 S>x+y，矛盾。故全等 a_i=t，方程 t²−nt²+c=0 得 t=1。最大 F=n^(2−n)，故 λ=n^(n−2)，唯一等号 a_i=1。",
+    "status": "reviewed_ai",
     "source_text_sha256": "69460762643883d74262f820442a274e0c24ab96d48786237324f901cba776bd",
-    "tags": [],
+    "tags": [
+      "全局极值",
+      "边界排除",
+      "驻点二次式"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
     "source_id": "pdf-cfc08ba9176c6261231b",
@@ -3601,7 +3637,10 @@
       "20261107模拟联赛加试"
     ],
     "canonical_candidate_id": "mock-20261107.002",
-    "document_source": "全国高中数学联赛模拟20261107_加试部分参考解答及评分标准.pdf"
+    "document_source": "全国高中数学联赛模拟20261107_加试部分参考解答及评分标准.pdf",
+    "statement": "n≥3，求最大 λ(n)，使任意正数 a_i 有 ∏(a_i²+n−1)≥λ(n)(∑a_i)²。",
+    "prerequisites": "微积分、Bernoulli不等式",
+    "review": "v2.8 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "mock-20261107.003",
@@ -3707,10 +3746,15 @@
     "line_start": 3,
     "line_end": 2,
     "statement_raw": "题目 求所有实系数多项式P，使得对任意x ∈R 均有\n\n                           P(x)P(x + 1) = P(x2 −x + 3).",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "常数解0,1。非常数时首一。令 R(y)=P(y+1)，则 R(y)R(y+1)=R(y²+y+2)。替换 y→−1−y，令 R~(y)=(−1)^dR(−y) (d=deg R)，得 R~(y)R~(y+1)=R(y)R(y+1)。若 H=R−R~ 非零，deg H=k<d，则 H(y)R(y+1)+R~(y)H(y+1) 的最高次项系数为 H 首项系数的2倍，不可能为零。因此 R 根关于0对称。记根 u_j，比较恒等式两侧所有根的一次和、平方和（右侧每个 u 对应 y²+y+2−u=0 两根，其和−1，平方和2u−3）得 ∑u_j=0,∑u_j²=−2d。取模最大的根 u，M=|u|，由对称及恒等式知 u²±u+2 也是根，故 2|u²+2|²+2M²=|u²+u+2|²+|u²−u+2|²≤2M²，得 M=√2。于是 2d=|∑u_j²|≤∑|u_j|²≤2d，取等迫使 u_j²=−2；一次和为0迫使 ±i√2 重数相同。故 P(x)=(x²−2x+3)^k (k≥1)。直接展开 (y²+2)((y+1)²+2)=(y²+y+2)²+2 验证，全部解为0及上述幂含 k=0。",
+    "status": "reviewed_ai",
     "source_text_sha256": "c9dc7aa6ae9c5f53e86ab0e4e19868473424a1ec6c808a3ccda98ff32bb96695",
-    "tags": [],
+    "tags": [
+      "根集对称",
+      "最大模",
+      "根的矩",
+      "系数唯一性"
+    ],
     "notes": [
       "与上一批代数100题可能有题源交叉；系列名称和题号不足以确认同题，待比对原题。"
     ],
@@ -3723,7 +3767,10 @@
       "易湃代数一百题"
     ],
     "canonical_candidate_id": "yipai-algebra.082",
-    "document_source": "易湃代数第81-90题_深度解析.pdf"
+    "document_source": "易湃代数第81-90题_深度解析.pdf",
+    "statement": "求实系数多项式 P，使 P(x)P(x+1)=P(x²−x+3) 对所有实数 x 成立。",
+    "prerequisites": "复数模、韦达定理",
+    "review": "v2.8 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "yipai-algebra.083",
@@ -3737,7 +3784,7 @@
     "line_end": 2,
     "statement_raw": "题目 设n 次复系数多项式P(z) 的所有根都在单位圆|z| = 1 上。证明：对每个实数c ≥0，多项式\n\n                      T(z) = 2z(z −1)P ′(z) +  (c −n)z + (c + n) P(z)\n\n\n的所有根也在单位圆上。",
     "proof": null,
-    "status": "pending_review",
+    "status": "linked_variant",
     "source_text_sha256": "b2e924039c1f67565607650ce61fdba7d6fe87d2310bfb54ce798ae504cc1168",
     "tags": [],
     "notes": [
@@ -3749,10 +3796,14 @@
     "original_source_status": "unconfirmed",
     "original_bank_id": null,
     "collection_tags": [
+      "Algebra 100 Problems",
       "易湃代数一百题"
     ],
-    "canonical_candidate_id": "yipai-algebra.083",
-    "document_source": "易湃代数第81-90题_深度解析.pdf"
+    "canonical_candidate_id": "lecture24.algebra100.050",
+    "document_source": "易湃代数第81-90题_深度解析.pdf",
+    "primary_reference": "lecture24.algebra100.050",
+    "review": "v2.8 对照原PDF与TeX完整题面相同；复用主解",
+    "variant_transform": "同题，无需换元。"
   },
   {
     "id": "yipai-algebra.084",
@@ -3765,10 +3816,14 @@
     "line_start": 3,
     "line_end": 2,
     "statement_raw": "题目 设\n               Xn\n                                   P(z) =    akzk\n                                              k=0\n\n为n ≥1 次复系数多项式，其n 个根的模均不大于1。给定正整数m，证明：原题所给表达式\n\n                Xn\n                              Q(z) = zmP(z) +    akz−k\n                                                  k=0\n\n的所有根的模均为1。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "设 P(z)=a_n∏(z−ζ_j)，P*(z)=z^n overline(P(1/overline(z)))=overline(a_n)∏(1−overline(ζ_j)z)（多项式延拓）。Q 与 R=z^(n+m)P+P* 在非零点同根，且 R(0)=overline(a_n)≠0。恒等式 |z−ζ|²−|1−overline(ζ)z|²=(|z|²−1)(1−|ζ|²)。若 |z|>1，则 |P|≥|P*|，且 P≠0，所以 |z^(n+m)P|>|P*|；若 |z|<1，则 |P*|≥|P| 且 P*≠0，从而 |z^(n+m)P|<|P*|（P=0 也成立）。故 R 在圆内外均非零，得证。",
+    "status": "reviewed_ai",
     "source_text_sha256": "4c7e7507faca9ee9fe4c92355d26231a40547eee625c40d04a2675f57aa26886",
-    "tags": [],
+    "tags": [
+      "互反共轭",
+      "模平方恒等式",
+      "根位置"
+    ],
     "notes": [
       "原式有负幂，为 Laurent 多项式；零点讨论须限定 z≠0。",
       "与上一批代数100题可能有题源交叉；系列名称和题号不足以确认同题，待比对原题。"
@@ -3782,7 +3837,10 @@
       "易湃代数一百题"
     ],
     "canonical_candidate_id": "yipai-algebra.084",
-    "document_source": "易湃代数第81-90题_深度解析.pdf"
+    "document_source": "易湃代数第81-90题_深度解析.pdf",
+    "statement": "n≥1 次复系数 P(z)=∑_{k=0}^n a_k z^k 的根模均≤1。正整数 m，证明 Laurent 多项式 Q(z)=z^mP(z)+∑_{k=0}^n conjugate(a_k) z^(−k) 在 z≠0 的所有零点均在单位圆。",
+    "prerequisites": "复数共轭、模",
+    "review": "v2.8 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "yipai-algebra.085",
@@ -3795,10 +3853,14 @@
     "line_start": 3,
     "line_end": 2,
     "statement_raw": "题目 已知整数n ≥2，实数\n                                     n + 1\n                                     0 < a <                                     n −1,\n复数z 满足\n                                 zn+1 −azn + az −1 = 0.\n\n证明：|z| = 1。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "令 F 为左式，G(θ)=sin((n+1)θ)−a sin((n−1)θ)，则 F(e^(2iθ))=2i e^((n+1)iθ)G(θ)。F(1)=0。对 θ_j=jπ/n,1≤j≤n−1，有 G(θ_j)=(−1)^j(1+a)sin(jπ/n)，符号交错。又 G(θ)/θ→n+1−a(n−1)>0（θ→0+），G(π−t)/t→(−1)^n[n+1−a(n−1)]（t→0+）。介值定理给 n 个区间 (0,θ_1),(θ_1,θ_2),…,(θ_{n−1},π) 各一个零点，映射 e^(2iθ) 得 n 个互异单位圆根，不含1。加上1共 n+1 个，已达次数。",
+    "status": "reviewed_ai",
     "source_text_sha256": "866605f8c510a0c7bb4e51c490a6959a61435abc8fcb7d95ff483c7fd2e9567b",
-    "tags": [],
+    "tags": [
+      "反自反多项式",
+      "三角交错",
+      "介值定理"
+    ],
     "notes": [
       "与上一批代数100题可能有题源交叉；系列名称和题号不足以确认同题，待比对原题。"
     ],
@@ -3811,7 +3873,10 @@
       "易湃代数一百题"
     ],
     "canonical_candidate_id": "yipai-algebra.085",
-    "document_source": "易湃代数第81-90题_深度解析.pdf"
+    "document_source": "易湃代数第81-90题_深度解析.pdf",
+    "statement": "n≥2，0<a<(n+1)/(n−1)，证明 z^(n+1)−az^n+az−1=0 的所有根模均为1。",
+    "prerequisites": "三角函数、复数辐角、介值定理",
+    "review": "v2.8 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "yipai-algebra.086",
@@ -3824,10 +3889,14 @@
     "line_start": 3,
     "line_end": 2,
     "statement_raw": "题目 设n 为正整数，n 次复系数多项式\n\n             Xn\n                                h(x) =    ckxk,     cn ̸= 0,\n                                        k=0\n\n的所有根的虚部都大于0。令\n\n          Xn       Xn\n                        f(x) =    Re(ck)xk,     g(x) =    Im(ck)xk.\n                                k=0                     k=0\n\n证明：f(x)g(x) 的所有根均为实数。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "令 h#(z)=overline(h(overline(z)))，则 f=(h+h#)/2,g=(h−h#)/(2i)。写 h(z)=c∏(z−α_j)，h#(z)=overline(c)∏(z−overline(α_j))。对 Im z>0，有 |z−α_j|²−|z−overline(α_j)|²=−4 Im z Im α_j<0，故 |h(z)|<|h#(z)|；下半平面反向严格。因此非实 z 不可能满足 h=±h#，即 f,g 均无非实根；严格模比较同时排除 f 或 g 恒为零。",
+    "status": "reviewed_ai",
     "source_text_sha256": "146fab975e3d18c31e7a40dbcdc09385c991f31723534bb200ea49d1ee656bdd",
-    "tags": [],
+    "tags": [
+      "共轭多项式",
+      "半平面模比较",
+      "根位置"
+    ],
     "notes": [
       "与上一批代数100题可能有题源交叉；系列名称和题号不足以确认同题，待比对原题。"
     ],
@@ -3840,7 +3909,10 @@
       "易湃代数一百题"
     ],
     "canonical_candidate_id": "yipai-algebra.086",
-    "document_source": "易湃代数第81-90题_深度解析.pdf"
+    "document_source": "易湃代数第81-90题_深度解析.pdf",
+    "statement": "n≥1，复多项式 h=f+ig 的所有根虚部均>0，其中 f,g 为取系数实部、虚部所得的实多项式。证明 fg 的所有根均为实数。",
+    "prerequisites": "复数共轭、模",
+    "review": "v2.8 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "yipai-algebra.087",
@@ -3892,10 +3964,14 @@
     "line_start": 3,
     "line_end": 2,
     "statement_raw": "题目 称实系数多项式p(x) 为“平方式”，当且仅当存在非常值实系数多项式q(x)，使得p(x) = q(x)2。\n\n 问：是否存在非常值实系数多项式f, g，使得f, g 均不为平方式，而f(g(x)) 与g(f(x)) 均为平方式？",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "不存在。若 f 全部复根偶重，则 f=λH²，H∈R[x] 非常数。λ>0 与 f 非平方矛盾；λ<0 时 f∘g 在某些实点严格负（非零多项式 H∘g 不恒零），也矛盾。故 f 有奇重根。若 α≠β 为两个奇重根，则 g−α 与 g−β 的每个根都偶重（其在 f∘g 的重数为原像重数乘外层奇重数），故在 C[x] 写为 U²,V²。相减 (U−V)(U+V)=β−α≠0，迫使 U,V,g 常数，矛盾。因此 f 恰有一个奇重根，其次数奇数。交换 f,g 同理 deg g 奇数，故 deg(f∘g) 奇数，不可能是平方。",
+    "status": "reviewed_ai",
     "source_text_sha256": "7348648b29792002bd1600a9da04565222c74431de5b524ff1ddbb061ffed0d4",
-    "tags": [],
+    "tags": [
+      "复合重数",
+      "平方差",
+      "次数奇偶"
+    ],
     "notes": [
       "与上一批代数100题可能有题源交叉；系列名称和题号不足以确认同题，待比对原题。"
     ],
@@ -3908,7 +3984,10 @@
       "易湃代数一百题"
     ],
     "canonical_candidate_id": "yipai-algebra.088",
-    "document_source": "易湃代数第81-90题_深度解析.pdf"
+    "document_source": "易湃代数第81-90题_深度解析.pdf",
+    "statement": "称非常数实多项式 q 的平方为平方式。是否存在非常数 f,g，均非平方式而 f∘g,g∘f 均为平方式？",
+    "prerequisites": "代数基本定理、重根",
+    "review": "v2.8 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "yipai-algebra.089",
@@ -4025,10 +4104,14 @@
     "line_start": 3,
     "line_end": 2,
     "statement_raw": "题目 是否存在非恒定实系数多项式P(x), Q(x)，满足\n\n                      P 10(x) + P 9(x) = Q21(x) + Q20(x)?",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "反设存在。次数 p,q 满足10p=21q，故 p=21r,q=10r。令 A(t)=t^9(t+1),B(t)=t^20(t+1)。恒等式 A(P)=B(Q) 求导。任取 P+9/10 的复根 α，重数 m；A(−9/10)<0，而 B 的临界点只有0,−20/21，其临界值分别0和正数。所以 B′(Q(α))≠0。因 A′(P)=P^8(10P+9) 在 α 有 m 重零点，P′ 有 m−1 重零点，导数恒等式迫使 Q′ 在 α 有2m−1重零点。若 P+9/10 有 s 个不同根，累加得 deg Q′≥2p−s≥p>q−1，矛盾。",
+    "status": "reviewed_ai",
     "source_text_sha256": "bfa7d7bb5b922603e06502666ed2c026590c9d03b0de038bc1b10acefec60f3a",
-    "tags": [],
+    "tags": [
+      "临界值",
+      "复合重数",
+      "求导计数"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
     "source_id": "pdf-fc8eedf2ff75eba65adb",
@@ -4047,7 +4130,10 @@
         "source": "罗马尼亚大师杯2018第2题",
         "question_sha256": "3bcdc655d7f32b42ce89f1736a6de98a74b106486ba74b6f7c0ae91b411c5fb6"
       }
-    ]
+    ],
+    "statement": "是否存在非常数实系数多项式 P,Q 满足 P^10+P^9=Q^21+Q^20？",
+    "prerequisites": "复多项式根数、求导",
+    "review": "v2.8 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "yipai-algebra.093",
@@ -4114,21 +4200,36 @@
     "line_start": 3,
     "line_end": 2,
     "statement_raw": "题目 给定次数不小于1 的实系数多项式f(x)。证明：对每个实数c > 0，存在正整数n0，使得对\n每个次数d ≥n0 的首一实系数多项式p(x)，满足|f(p(x))| ≤c 的整数x 的个数不超过d。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "存在 M>0 使 |f(y)|≤c⇒|y|≤M（非常数多项式模趋于无穷）。若有 d+1 个整数 x_0<…<x_d 满足条件，由 Lagrange 插值比较首项系数得 1=∑ p(x_i)/∏_{j≠i}(x_i−x_j)。因整数间距 |x_i−x_j|≥|i−j|，取模得 1≤M∑1/[i!(d−i)!]=M·2^d/d!。右端随 d→∞ 趋0，故充分大 d 时矛盾。",
+    "status": "reviewed_ai",
     "source_text_sha256": "507b54f131b6ea372573b933cffeb703d6869e5eecf5f4cc2aa946201d4d1703",
-    "tags": [],
+    "tags": [
+      "Lagrange插值",
+      "整数间距",
+      "一致上界"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
     "source_id": "pdf-fc8eedf2ff75eba65adb",
-    "original_source": null,
-    "original_source_status": "unconfirmed",
-    "original_bank_id": null,
+    "original_source": "Vietnam Team Selection Test | 1992 Vietnam Team Selection Test | National and Regional Contests",
+    "original_source_status": "bank_statement_matched",
+    "original_bank_id": "aops:20260823205341913955_19323",
     "collection_tags": [
       "易湃代数一百题"
     ],
-    "canonical_candidate_id": "yipai-algebra.095",
-    "document_source": "易湃代数第91-100题_深度解析.pdf"
+    "canonical_candidate_id": "aops:20260823205341913955_19323",
+    "document_source": "易湃代数第91-100题_深度解析.pdf",
+    "statement": "非常数实多项式 f，c>0。证明存在 n0，使任意 d≥n0 的首一实 d 次多项式 p 满足 |f(p(x))|≤c 的整数 x 至多 d 个。",
+    "prerequisites": "插值、阶乘估计",
+    "review": "v2.8 AI 数学复导，非独立专家审稿",
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341913955_19323",
+        "source": "Vietnam Team Selection Test | 1992 Vietnam Team Selection Test | National and Regional Contests",
+        "question_sha256": "1ae246bb5784fe59559f69b186f57b3741c297c1dadd4c039ccc363a0cf90d7b"
+      }
+    ]
   },
   {
     "id": "yipai-algebra.096",
@@ -4175,10 +4276,14 @@
     "line_start": 3,
     "line_end": 2,
     "statement_raw": "题目 给定正整数n，设f(x) 为n 次整系数多项式，且f(x) 无整根。证明：存在正整数m ≤3n，\n\n使得f(m) ∤f(m + 1)。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "若所有这些整除均成立，则对 2≤k≤2n+1，f(k) 整除 f(k),…,f(k+n)。因 n+1 阶差分为零，∑_{j=0}^{n+1}(−1)^j C(n+1,j)f(k−1+j)=0，故 f(k) 也整除 f(k−1)。结合原链及非零条件知 |f(1)|=…=|f(2n+1)|=C>0。于是非零 2n 次多项式 f²−C² 有2n+1个不同根，矛盾。",
+    "status": "reviewed_ai",
     "source_text_sha256": "5361576dee2c197d41d761d7d4e439ee5c5e5f711a0270f6319712e70b3480a4",
-    "tags": [],
+    "tags": [
+      "有限差分",
+      "整除链",
+      "根数"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
     "source_id": "pdf-fc8eedf2ff75eba65adb",
@@ -4189,7 +4294,10 @@
       "易湃代数一百题"
     ],
     "canonical_candidate_id": "yipai-algebra.097",
-    "document_source": "易湃代数第91-100题_深度解析.pdf"
+    "document_source": "易湃代数第91-100题_深度解析.pdf",
+    "statement": "n≥1 次整系数多项式 f 无整数根。证明存在 1≤m≤3n 使 f(m) 不整除 f(m+1)。",
+    "prerequisites": "初等代数",
+    "review": "v2.8 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "yipai-algebra.098",

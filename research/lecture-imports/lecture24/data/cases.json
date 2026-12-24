@@ -242,16 +242,50 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": [],
-    "original_source": null,
-    "original_bank_id": null,
-    "original_source_status": "unconfirmed",
-    "canonical_candidate_id": "lecture24.algebra100.007",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.007.proof.01",
+        "statement": "复系数多项式 $f(z) = z^n + a_1 z^{n-1} + \\cdots + a_{n-1}z + a_n$ 的 $n$ 个根为 $z_1,z_2,\\cdots,z_n$, 且满足 $\\sum_{k=1}^n |a_k|^2 \\le 1$, 求证: $\\sum_{k=1}^n |z_k|^2 \\le n$",
+        "proof": "令 C 为 f 的标准伴随矩阵（第一行 −a_1,…,−a_n，次对角线上为1，其余0），其特征多项式为 f。任意复矩阵可由酉相似变换化为上三角矩阵 T：取单位特征向量作为首基向量并补全正交基，再对剩余主块归纳。故 T 的对角元是全部根 z_i（按重数）。Frobenius 范数在酉相似下不变，因为 ||C||_F²=tr(C* C)。于是 ∑|z_i|²≤||T||_F²=||C||_F²=n−1+∑|a_i|²≤n。",
+        "variant": "as_stated",
+        "knowledge": [
+          "伴随矩阵",
+          "酉三角化",
+          "Frobenius范数"
+        ],
+        "prerequisites": [
+          "复线性代数、特征值、迹"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.8 AI re-derivation",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
+    "original_source": "China Team Selection Test | 2003 China Team Selection Test | National and Regional Contests",
+    "original_bank_id": "aops:20260823205341859752_13164",
+    "original_source_status": "bank_statement_matched",
+    "canonical_candidate_id": "aops:20260823205341859752_13164",
     "collection_tags": [
       "Algebra 100 Problems"
+    ],
+    "tags": [
+      "伴随矩阵",
+      "酉三角化",
+      "Frobenius范数"
+    ],
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341859752_13164",
+        "source": "China Team Selection Test | 2003 China Team Selection Test | National and Regional Contests",
+        "question_sha256": "fc72885dab3de4998dd43ca77a9bfea31d4e8cd99509a5f2c64eab86b549a8fe"
+      }
     ]
   },
   {
@@ -471,16 +505,42 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.014.proof.01",
+        "statement": "设 $k$ 是一个正整数, $p(x)$ 是 $n$ 次多项式, 其各项系数分别为 $-1, 1$ 或 $0$, 满足 $(x-1)^k \\mid p(x)$, 且\n\\[\n\\frac{q}{\\ln q} < \\frac{k}{\\ln(n+1)}\n\\]\n证明: $q$ 次单位根是多项式 $p(x)$ 的根 ($q$ 为奇素数)",
+        "proof": "取原始 q 次单位根 ζ。若 p(ζ)≠0，因 (x−1)^k|p(x) 且除式首一，p=(x−1)^k h，h∈Z[x]。所有 ζ^j (1≤j<q) 为同一不可约多项式 Φ_q 的根，故 h(ζ^j) 均非零。其乘积是非零整数（为整系数首一 Φ_q 与 h 的结式）。又 ∏_{j=1}^{q−1}(1−ζ^j)=Φ_q(1)=q。因此 ∏|p(ζ^j)|≥q^k，而每项≤n+1，故 q^k≤(n+1)^(q−1)。题设却给 k ln q>q ln(n+1)，矛盾。于是 p(ζ)=0，由不可约性所有原始 q 次单位根均为根。注意：若“q次单位根”含1，1 也已由 (x−1)^k|p 给出。",
+        "variant": "as_stated",
+        "knowledge": [
+          "单位根",
+          "结式",
+          "代数整数范数"
+        ],
+        "prerequisites": [
+          "素数圆分多项式不可约性、结式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.8 AI re-derivation",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.014",
     "collection_tags": [
       "Algebra 100 Problems"
+    ],
+    "tags": [
+      "单位根",
+      "结式",
+      "代数整数范数"
     ]
   },
   {
@@ -674,16 +734,42 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.021.proof.01",
+        "statement": "设 $\\{y_n\\}$ 是实数列, 且满足\n\\[\n\\sum_{i=1}^n y_i^3 = 0\n\\]\n证明: 必存在正整数 $k \\in \\{1,2,3,\\cdots,n\\}$ 使得\n\\[\n|y_k| \\ge \\sqrt[4]{\\frac{27}{4}} \\cdot \\frac{|y_1 + y_2 + \\cdots + y_n|}{n}\n\\]",
+        "proof": "令 M=max|y_i|。M=0 显然。令 t_i=y_i/M∈[−1,1]，∑t_i³=0。由 1/3−t+(4/3)t³=(4/3)(t−1/2)²(t+1)≥0 得 ∑t_i≤n/3；对−t_i 同理，故 |∑y_i|≤nM/3。因 (27/4)^(1/4)<3，所求结论成立，事实上常数3可行。原题未要求证明3最优。",
+        "variant": "as_stated",
+        "knowledge": [
+          "局部多项式证书",
+          "三次矩",
+          "归一化"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.8 AI re-derivation",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.021",
     "collection_tags": [
       "Algebra 100 Problems"
+    ],
+    "tags": [
+      "局部多项式证书",
+      "三次矩",
+      "归一化"
     ]
   },
   {
@@ -703,16 +789,42 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.022.proof.01",
+        "statement": "设 $a_i, b_i \\in R, n \\ge 2$, 求证\n\\[\n\\left(\\sum_{i=1}^n a_i^2\\right)\\left(\\sum_{i=1}^n b_i^2\\right) + \\left(\\sum_{i=1}^n a_i b_i\\right)^2 \\ge \\sqrt{\\left(\\sum_{i=1}^n a_i^4\\right)\\left(\\sum_{i=1}^n b_i^4\\right)} + \\sum_{i=1}^n a_i^2 b_i^2\n\\]",
+        "proof": "记 A=∑a_i²,B=∑b_i²,U=∑a_i⁴,V=∑b_i⁴。因 A²=U+2∑_{i<j}a_i²a_j²，B² 类似，二维柯西给 AB≥√(UV)+2√[(∑_{i<j}a_i²a_j²)(∑_{i<j}b_i²b_j²)]≥√(UV)+2∑_{i<j}|a_i a_j b_i b_j|。再用 (∑a_i b_i)²=∑a_i²b_i²+2∑_{i<j}a_i a_j b_i b_j，故 AB+(∑a_i b_i)²−∑a_i²b_i²≥√(UV)。",
+        "variant": "as_stated",
+        "knowledge": [
+          "范数拆分",
+          "两次柯西",
+          "交叉项"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.8 AI re-derivation",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.022",
     "collection_tags": [
       "Algebra 100 Problems"
+    ],
+    "tags": [
+      "范数拆分",
+      "两次柯西",
+      "交叉项"
     ]
   },
   {
@@ -790,16 +902,42 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.025.proof.01",
+        "statement": "设 $n \\ge 3$ 的正整数, 求证\n\\[\n\\sum_{1 \\le i < j \\le n} \\left| \\cos\\left(\\frac{(i-j)\\pi}{n}\\right) \\right| \\le \\frac{1}{2} n(n-2)\n\\]",
+        "proof": "对每个 i，其他 j 对应 i−j 模 n 的非零剩余类，故 ∑_{j≠i}cos²((i−j)π/n)=n/2−1（用 cos²θ=(1+cos2θ)/2 与单位根求和）。柯西给 ∑_{j≠i}|cos((i−j)π/n)|≤√[(n−1)(n−2)/2]≤n−2，最后一步等价于 n≥3。对 i 求和并除以2即得。",
+        "variant": "as_stated",
+        "knowledge": [
+          "单位根求和",
+          "平方和",
+          "柯西"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.8 AI re-derivation",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.025",
     "collection_tags": [
       "Algebra 100 Problems"
+    ],
+    "tags": [
+      "单位根求和",
+      "平方和",
+      "柯西"
     ]
   },
   {
@@ -1529,16 +1667,42 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.046.proof.01",
+        "statement": "设数列 $\\{x_n\\}, \\{y_n\\}$ 满足 $x_0 = 1, y_0 = 2020$, 且有\n\\[\n\\begin{cases}\nx_{n+1} = x_n - (x_n y_n + x_{n+1}y_{n+1} - 2)(y_n + y_{n+1}) \\\\\ny_{n+1} = y_n - (x_n y_n + x_{n+1}y_{n+1} - 2)(x_n + x_{n+1})\n\\end{cases}\n\\]\n求证:\n\\[\nx_n^2 \\le 2020, \\quad \\forall n \\in N^+\n\\]",
+        "proof": "写 x=x_n,y=y_n,X=x_{n+1},Y=y_{n+1},D=xy+XY−2。题设 X−x=−D(y+Y),Y−y=−D(x+X)。分别乘以 X+x 和 Y+y 后比较，得 X²−x²=Y²−y²，故 y_n²−x_n²=2020²−1>0 始终成立。又 2(XY−xy)=(X−x)(Y+y)+(Y−y)(X+x)=−D[(Y+y)²+(X+x)²]。因此 (XY−1)²−(xy−1)²=−D²[(Y+y)²+(X+x)²]/2≤0。归纳得 |x_n y_n−1|≤2019，故 |x_n y_n|≤2020；而 |y_n|≥|x_n|，所以 x_n²≤2020。",
+        "variant": "as_stated",
+        "knowledge": [
+          "递推不变量",
+          "能量单调",
+          "乘积控制"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.8 AI re-derivation",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.046",
     "collection_tags": [
       "Algebra 100 Problems"
+    ],
+    "tags": [
+      "递推不变量",
+      "能量单调",
+      "乘积控制"
     ]
   },
   {
@@ -1645,16 +1809,43 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.050.proof.01",
+        "statement": "设 $n$ 次复系数多项式 $p(z)$ 的所有根都在复平面的单位圆周上, 证明: 对每个实数 $c \\ge 0$, 多项式 $2z(z-1)p'(z) + ((c-n)z + (c+n))p(z)$ 的所有根也在单位圆周上.",
+        "proof": "设 P(z)=a∏(z−ζ_j), |ζ_j|=1。对 |z|≠1，P(z)≠0且 z≠1。令题中多项式为 T，利用对数导数得 T/[(z−1)P]=c(z+1)/(z−1)+∑(z+ζ_j)/(z−ζ_j)。对单位复数 ζ，Re[(z+ζ)/(z−ζ)]=(|z|²−1)/|z−ζ|²。因此该比值实部为 (|z|²−1)[c/|z−1|²+∑1/|z−ζ_j|²]，严格非零（n≥1,c≥0）。所以 T 在单位圆外及圆内无根；其首项为 (n+c)a z^(n+1)，非零，全部根均在单位圆上。",
+        "variant": "as_stated",
+        "knowledge": [
+          "对数导数",
+          "Möbius分式",
+          "根位置保持"
+        ],
+        "prerequisites": [
+          "复数模、实部、求导"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.8 AI re-derivation",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.050",
     "collection_tags": [
-      "Algebra 100 Problems"
+      "Algebra 100 Problems",
+      "易湃代数一百题"
+    ],
+    "tags": [
+      "对数导数",
+      "Möbius分式",
+      "根位置保持"
     ]
   },
   {
@@ -1703,16 +1894,42 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.052.proof.01",
+        "statement": "设 $a_i > 0, i = 1,2,\\cdots,n$, 记 $s_1,s_2,\\cdots,s_n$ 表示 $a_1,a_2,\\cdots,a_n$ 的 $n$ 个初等对称式, 求证\n\\[\n\\sum_{k=1}^n (-1)^{k-1} k^2 (s_1)^{n-k} s_k \\ge 0\n\\]",
+        "proof": "令 S=s_1，F(t)=∏(1−a_i t)=∑(−1)^k s_k t^k，D=t d/dt。目标为 −S^n D²F(1/S)≥0。n=1 时原式显然。n≥2 时在 t=1/S 令 u_i=a_i/S∈(0,1)，∑u_i=1。由对数导数，D²F/F=(∑u_i/(1−u_i))²−∑u_i/(1−u_i)²。加权柯西（权 u_i）给右端≤0；F(1/S)>0，故结论。",
+        "variant": "as_stated",
+        "knowledge": [
+          "生成多项式",
+          "对数导数",
+          "加权柯西"
+        ],
+        "prerequisites": [
+          "多项式求导、基本对称式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.8 AI re-derivation",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.052",
     "collection_tags": [
       "Algebra 100 Problems"
+    ],
+    "tags": [
+      "生成多项式",
+      "对数导数",
+      "加权柯西"
     ]
   },
   {
@@ -1942,16 +2159,42 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.059.proof.01",
+        "statement": "设 $K$ 是给定的正整数, 设 $(a_0,a_1,\\cdots)$ 是实数列, 满足 $a_0 = -1$ 且\n\\[\n\\sum_{i_0,i_1,\\cdots,i_K \\ge 0, i_0+i_1+\\cdots+i_K=n} \\frac{a_{i_1}a_{i_2}\\cdots a_{i_K}}{i_0 + 1} = 0, \\quad \\forall n \\in N^+\n\\]\n求证 $a_n > 0 \\ n \\ge 1$",
+        "proof": "在形式幂级数环令 A(t)=∑a_n t^n，L(t)=∑t^j/(j+1)=−ln(1−t)/t。卷积条件给 L A^K=(−1)^K，故 A=−L^(−1/K)（常数项 −1 唯一确定分支）。令 U=1−L^−1。因 L^−1=∫_0^1 (1−t)^s ds（可在 |t|<1 逐项积分，或按系数定义），且对 0<s<1，(1−t)^s 的每个正次项系数均严格为负，所以 U 每个正次项系数均严格为正。现在 A=−(1−U)^(1/K)。若 K=1，A=−1+U；若 K>1，−(1−u)^(1/K)=−1+∑_{j≥1}c_j u^j，所有 c_j>0。代入 U，任意正次项至少有 c_1 U 对应的严格正贡献，故 a_n>0。",
+        "variant": "as_stated",
+        "knowledge": [
+          "生成函数",
+          "广义二项式",
+          "系数正性"
+        ],
+        "prerequisites": [
+          "形式幂级数、广义二项式、积分"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.8 AI re-derivation",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.059",
     "collection_tags": [
       "Algebra 100 Problems"
+    ],
+    "tags": [
+      "生成函数",
+      "广义二项式",
+      "系数正性"
     ]
   },
   {
@@ -2141,16 +2384,42 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.065.proof.01",
+        "statement": "设 $z_1,z_2,\\cdots,z_n$ 是 $n$ 个复数, 且满足\n\\[\n\\sum_{i=1}^n z_i = 0, \\qquad \\sum_{i=1}^n |z_i|^2 = 1\n\\]\n设 $r_{ij} (i < j)$ 是非负实数, 求证\n\\[\n\\sum_{i < j} |z_i - z_j|^2 r_{ij} \\le \\sum_{i < j} r_{ij} + \\max_{i < j}(r_{ij})\n\\]（因题面含 max_{i<j}，按 n≥2 的有定义情形理解。）",
+        "proof": "令 E 为满足 |z_i−z_j|²>1 的无序点对。因 |z_i−z_j|²≤2(|z_i|²+|z_j|²)，E 中不可能有两条互不相交的边，否则总平方模>1。两两相交的边集若没有公共顶点，就恰为三角形：取两条共点边，再取不含该点的边，必连另外两端，其余边只能在此三角形内。然而三角形的三个距离平方和=3∑三点|z_i|²−|三点和|²≤3，不能每项>1。因此 E 为空或为星形。若有 k 条星边，其端点共 k+1 个，星边距离平方和≤这些点的全部成对距离平方和≤(k+1)∑这些点|z_i|²≤k+1。故 ∑_{E}(|z_i−z_j|²−1)≤1。记 R=max r_ij，丢去非正项并用 r_ij≤R 即得 ∑ r_ij(|z_i−z_j|²−1)≤R。",
+        "variant": "as_stated",
+        "knowledge": [
+          "距离平方",
+          "相交边族",
+          "星形结构"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.8 AI re-derivation",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.065",
     "collection_tags": [
       "Algebra 100 Problems"
+    ],
+    "tags": [
+      "距离平方",
+      "相交边族",
+      "星形结构"
     ]
   },
   {
@@ -2352,16 +2621,40 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.072.proof.01",
+        "statement": "设 $n$ 是正整数, 求证\n\\[\n(1+2n)^n \\ge 1^n + 2^n + 4^n + 6^n + \\cdots + (2n)^n\n\\]",
+        "proof": "对 n≥1，x^n 在非负半轴凸，故 (2i)^n≤(1/2)∫_{2i−1}^{2i+1} x^n dx。相加得 ∑_{i=1}^n(2i)^n≤[(2n+1)^(n+1)−1]/[2(n+1)]。于是 (2n+1)^n−∑(2i)^n≥[(2n+1)^n+1]/[2(n+1)]≥1，最后因为 (2n+1)^n≥2n+1。",
+        "variant": "as_stated",
+        "knowledge": [
+          "凸函数中点",
+          "积分估计"
+        ],
+        "prerequisites": [
+          "凸性、积分"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.8 AI re-derivation",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.072",
     "collection_tags": [
       "Algebra 100 Problems"
+    ],
+    "tags": [
+      "凸函数中点",
+      "积分估计"
     ]
   },
   {
@@ -2381,16 +2674,42 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.073.proof.01",
+        "statement": "设实系数多项式\n\\[\np(x) = \\sum_{i=0}^n \\binom{n}{i} a_i x^i (1-x)^{n-i}\n\\]\n满足\n\\[\na_0 + \\sum_{a_i < 0} \\left(1 - \\frac{i}{n}\\right)\\binom{n}{i} a_i > 0, \\qquad a_n + \\sum_{a_i < 0} \\frac{i}{n}\\binom{n}{i} a_i > 0\n\\]\n求证:\n\\[\np(x) > 0, \\quad \\forall x \\in [0,1]\n\\]",
+        "proof": "对 0≤x≤1 与 0≤i≤n，加权 AM–GM 给 x^i(1−x)^(n−i)≤(1−i/n)(1−x)^n+(i/n)x^n（端点直接成立）。对负系数项乘以负数反向；对正系数的内部项直接舍去。记题设两个正数为 A,B。保留端点项 a_0(1−x)^n+a_n x^n，并仅对内部负系数应用上述估计，所得端点系数至少分别为 A,B：若 a_0<0 或 a_n<0，题设对应和中额外重复计入的负端点系数只会使 A 或 B 更小。因此 p(x)≥A(1−x)^n+B x^n>0。",
+        "variant": "as_stated",
+        "knowledge": [
+          "Bernstein基",
+          "加权AM–GM",
+          "符号放缩"
+        ],
+        "prerequisites": [
+          "均值不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.8 AI re-derivation",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.073",
     "collection_tags": [
       "Algebra 100 Problems"
+    ],
+    "tags": [
+      "Bernstein基",
+      "加权AM–GM",
+      "符号放缩"
     ]
   },
   {
@@ -2526,16 +2845,42 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.078.proof.01",
+        "statement": "设 $A_1,A_2,\\dots,A_n$ 是任意 $n$ 个有限非空集合. 求证:\n\\[\n\\sum_{i=1}^n \\frac{1}{|A_i|} - \\sum_{1 \\le i < j \\le n} \\frac{1}{|A_i \\cup A_j|} + \\sum_{1 \\le i < j < k \\le n} \\frac{1}{|A_i \\cup A_j \\cup A_k|} - \\cdots + \\frac{(-1)^{n-1}}{|A_1 \\cup \\cdots \\cup A_n|} > 0\n\\]",
+        "proof": "令 U=∪A_i。在参数 0<t≤1 下，独立地以概率 t 选取 U 中每个元素，令 E_i 表示 A_i 的所有元素均被选中。对非空指标集 I，有 Pr(∩_{i∈I}E_i)=t^{|∪_{i∈I}A_i|}。容斥给 ∑_{I≠∅}(−1)^{|I|−1}t^{|∪A_i|}=Pr(∪E_i)≥t^{|A_1|}>0。除以 t 后在 (0,1) 积分，利用 ∫_0^1 t^{m−1}dt=1/m（集合非空），恰得原交错和严格为正。",
+        "variant": "as_stated",
+        "knowledge": [
+          "容斥",
+          "概率表示",
+          "积分核"
+        ],
+        "prerequisites": [
+          "有限概率、容斥、积分"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.8 AI re-derivation",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.078",
     "collection_tags": [
       "Algebra 100 Problems"
+    ],
+    "tags": [
+      "容斥",
+      "概率表示",
+      "积分核"
     ]
   },
   {
@@ -2642,16 +2987,42 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.082.proof.01",
+        "statement": "设 $a_k,b_k,c_k, k = 1,2,\\cdots,n$ 是三个实数列, 求证\n\\[\n\\begin{aligned}\n&\\left(\\sum_{i=1}^n a_i^2\\right)\\left(\\sum_{i=1}^n b_ic_i\\right)^2 + \\left(\\sum_{i=1}^n b_i^2\\right)\\left(\\sum_{i=1}^n a_ic_i\\right)^2 \\\\\n&\\quad \\le \\left(\\sum_{i=1}^n a_i^2\\right)\\left(\\sum_{i=1}^n b_i^2\\right)\\left(\\sum_{i=1}^n c_i^2\\right) + \\left|\\sum_{i=1}^n a_ib_i\\right| \\sqrt{\\sum_{i=1}^n a_i^2 \\sum_{i=1}^n b_i^2} \\sum_{i=1}^n c_i^2\n\\end{aligned}\n\\]",
+        "proof": "若 a 或 b 为零向量，原式显然。否则令 u=a/||a||,v=b/||b||,w=c，除以 ||a||²||b||² 后只需 (u·w)²+(v·w)²≤(1+|u·v|)||w||²。令 ρ=u·v。若 |ρ|=1，u=±v，直接柯西。否则 u+v 与 u−v 正交，平方长度分别2(1+ρ),2(1−ρ)。以其归一化向量为 e_+,e_−，左侧=(1+ρ)(e_+·w)²+(1−ρ)(e_−·w)²≤(1+|ρ|)||w||²，末步为正交投影平方和≤总平方模。",
+        "variant": "as_stated",
+        "knowledge": [
+          "正交分解",
+          "Gram矩阵",
+          "Bessel不等式"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.8 AI re-derivation",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.082",
     "collection_tags": [
       "Algebra 100 Problems"
+    ],
+    "tags": [
+      "正交分解",
+      "Gram矩阵",
+      "Bessel不等式"
     ]
   },
   {

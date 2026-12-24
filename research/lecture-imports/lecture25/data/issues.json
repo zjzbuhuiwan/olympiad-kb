@@ -125,7 +125,8 @@
     "note": "原式有负幂，为 Laurent 多项式；零点讨论须限定 z≠0。",
     "source": "易湃代数第81-90题_深度解析.pdf",
     "page_start": 10,
-    "page_end": 13
+    "page_end": 13,
+    "resolution_v28": "已核对PDF共轭横线及负幂，复证 z≠0 的 Laurent 表达式，清分母后常数非零。"
   },
   {
     "case_id": "mock-20261107.001",
