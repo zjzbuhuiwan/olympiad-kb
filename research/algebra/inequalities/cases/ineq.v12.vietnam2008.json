@@ -251,5 +251,11 @@
       "question_snapshot": "设 $ x, y, z$ 为互不相同的非负实数。证明\n\n\\[ \\frac{1}{(x\\minus{}y)^2} \\plus{} \\frac{1}{(y\\minus{}z)^2} \\plus{} \\frac{1}{(z\\minus{}x)^2} \\geq \\frac{4}{xy \\plus{} yz \\plus{} zx}.\\]\n\n等号何时成立？"
     }
   ],
-  "annotation_status": "v1.2 detailed"
+  "annotation_status": "v1.2 detailed",
+  "collection_tags": [
+    "不等式基础真题训练"
+  ],
+  "collection_occurrence_ids": [
+    "lecture24.inequality_training.134"
+  ]
 }

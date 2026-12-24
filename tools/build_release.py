@@ -122,6 +122,8 @@ def build_snapshot(path: Path):
     for _table, _key, _rows in (
         ("lecture_collection_memberships", "occurrence_id", _reg["memberships"]),
         ("lecture_bank_matches", "occurrence_id", _reg["bank_matches"]),
+        ("lecture_external_source_evidence", "occurrence_id", _reg.get("external_source_evidence", [])),
+        ("lecture_related_bank_origins", "occurrence_id", _reg.get("related_bank_origins", [])),
         ("lecture_problem_identities", "id", _reg["canonical_problems"]),
         ("lecture_problem_relations", "from_id", _reg["relations"]),
     ):

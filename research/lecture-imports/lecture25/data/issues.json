@@ -230,5 +230,33 @@
     "case_id": "basic-ineq.186",
     "kind": "bank_statement_conflict",
     "note": "原题库候选 2011 Morocco National Olympiad 要求同一个 C 同时满足两个式子；讲义分别求两个最大值。两题有关联，但本轮不认定为完全相同的题面。"
+  },
+  {
+    "case_id": "basic-ineq.189",
+    "kind": "verified_related_origin",
+    "note": "2010 Silk Road: 原库d≤1，无a≤1限制；讲义额外限制a≤1。",
+    "source_id": "aops:20260823205341835393_10325",
+    "relation": "restricted_variant"
+  },
+  {
+    "case_id": "lingyu-ineq.091",
+    "kind": "verified_related_origin",
+    "note": "原库a_i、b_i为正实数；讲义a_i为整数且未明确排除零；不将原库证法自动授予讲义。",
+    "source_id": "加试:3665",
+    "relation": "statement_variant"
+  },
+  {
+    "case_id": "lingyu-ineq.089",
+    "kind": "verified_related_origin",
+    "note": "2007 IMO Shortlist候选的上界为严格12/25；讲义上界为√2/3（数值更小），两者不是同一结论，讲义加强版尚未复证。",
+    "source_id": "aops:20260823205341807573_8630",
+    "relation": "strengthened_bound_variant"
+  },
+  {
+    "case_id": "lingyu-ineq.088",
+    "kind": "verified_related_origin",
+    "note": "原库正实数且参数固定为1；讲义非负实数及0≤λ≤n。需核对推广，不强行合并。",
+    "source_id": "aops:20260823205341860227_13222",
+    "relation": "parameter_generalization"
   }
 ]

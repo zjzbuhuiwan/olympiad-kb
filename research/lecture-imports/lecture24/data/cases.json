@@ -967,6 +967,15 @@
     "canonical_candidate_id": "lecture24.algebra100.026",
     "collection_tags": [
       "Algebra 100 Problems"
+    ],
+    "related_bank_origins": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341868783_14184",
+        "source": "India IMO Training Camp | 2005 India IMO Training Camp | National and Regional Contests",
+        "relation": "restricted_variant",
+        "comparison": "2005 India IMO Training Camp: 原库系数不全为0，讲义要求全部非零；其他式子一致。"
+      }
     ]
   },
   {
@@ -1703,6 +1712,15 @@
       "递推不变量",
       "能量单调",
       "乘积控制"
+    ],
+    "related_bank_origins": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341873968_14774",
+        "source": "2007 Korea National Olympiad | Korea National Olympiad | National and Regional Contests",
+        "relation": "parameter_variant",
+        "comparison": "2007 Korea National Olympiad: 初值2007及结论2007改为2020；相同递推，已有证明适用于两版本。"
+      }
     ]
   },
   {
@@ -1761,6 +1779,15 @@
     "canonical_candidate_id": "lecture24.algebra100.048",
     "collection_tags": [
       "Algebra 100 Problems"
+    ],
+    "related_bank_origins": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341763952_3725",
+        "source": "2018 China National Olympiad | 2018 Contests | AoPS Yearly Contest Collections",
+        "relation": "notation_or_statement_variant",
+        "comparison": "2018 CMO候选使用小数部分，讲义明确使用到最近整数的距离。两者不相同。"
+      }
     ]
   },
   {
@@ -3357,13 +3384,27 @@
       "共同辅助值",
       "刚性"
     ],
-    "original_source": null,
+    "original_source": "Iran Mathematical Olympiad 2018 Round 2 P4",
     "original_bank_id": null,
-    "original_source_status": "unconfirmed",
+    "original_source_status": "external_statement_matched",
     "canonical_candidate_id": "lecture24.functional.002",
     "collection_tags": [
       "函数方程专题讲义"
-    ]
+    ],
+    "source_evidence": [
+      {
+        "occurrence_id": "lecture24.functional.002",
+        "source_label": "Iran Mathematical Olympiad 2018 Round 2 P4",
+        "evidence_kind": "contest_transcript",
+        "match_scope": "same_statement",
+        "url": "https://artofproblemsolving.com/downloads/printable_post_collections/647701.pdf#page=1",
+        "locator": "P4",
+        "comparison": "AoPS赛事转录，立方和与函数乘积一致",
+        "bank_id": null,
+        "checked_on": "2026-12-24"
+      }
+    ],
+    "verified_contest_label": "Iran Mathematical Olympiad 2018 Round 2 P4"
   },
   {
     "id": "lecture24.functional.003",
@@ -3487,16 +3528,60 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
-    "original_source": null,
+    "approved_proofs": [
+      {
+        "id": "lecture24.functional.005.proof.01",
+        "statement": "求 f:R→R 满足 f(x+f(x+y))+f(xy)=x+f(x+y)+yf(x)。",
+        "proof": "记 c=f(0)。P(0,y) 给 f(f(y))=f(y)+c(y−1)，P(x,1) 给 x+f(x+1) 为不动点。若 c≠0，则不动点 u 必满足 c(u−1)=0，故所有 x+f(x+1)=1，得 f(t)=2−t。若 c=0，则 f(f(t))=f(t)，P(−1,1) 给 f(−1)=−1，P(1,−1) 给 f(1)=1。取 P(x,−x) 得 f(−x²)=x−(x+1)f(x)，与 P(−x,x) 比较得 (x+1)f(x)+(x−1)f(−x)=2x。对任意不动点 r，P(1,r−1) 给 f(r+1)+f(r−1)=2r，P(−1,r+1) 给 f(r−1)+f(−r−1)=−2，故 f(r+1)−f(−r−1)=2(r+1)。与前式联立，若 r+1≠0 则 f(r+1)=r+1；若为0亦成立。于是所有 f(t)+1 都是不动点。取 P(1,t−1)，左第一项=f(1+f(t))=1+f(t)，故 f(t−1)=t−1。两种函数 f=x、f=2−x 直接验证成立。",
+        "variant": "as_stated",
+        "knowledge": [
+          "不动点",
+          "特殊赋值",
+          "后继闭包"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.9 AI re-derivation",
+        "source_ids": [
+          "lecture-40b30d162c7d032c"
+        ]
+      }
+    ],
+    "original_source": "IMO 2015 P5",
     "original_bank_id": null,
-    "original_source_status": "unconfirmed",
+    "original_source_status": "external_statement_matched",
     "canonical_candidate_id": "lecture24.functional.005",
     "collection_tags": [
       "函数方程专题讲义"
+    ],
+    "source_evidence": [
+      {
+        "occurrence_id": "lecture24.functional.005",
+        "source_label": "IMO 2015 P5",
+        "evidence_kind": "official_document",
+        "match_scope": "same_statement",
+        "url": "https://www.imo-official.org/assets/documents/problems/2015/2015_eng.pdf#page=2",
+        "locator": "P5; 同题亦为 IMO Shortlist 2015 A4",
+        "comparison": "实函数定义域和值域以及原方程一致",
+        "bank_id": null,
+        "checked_on": "2026-12-24",
+        "source_aliases": [
+          "IMO Shortlist 2015 A4"
+        ],
+        "additional_url": "https://www.imo-official.org/assets/documents/problems/2015/IMO2015SL.pdf#page=4"
+      }
+    ],
+    "verified_contest_label": "IMO 2015 P5",
+    "tags": [
+      "不动点",
+      "特殊赋值",
+      "后继闭包"
     ]
   },
   {
@@ -3536,6 +3621,29 @@
     "canonical_candidate_id": "lecture24.functional.006",
     "collection_tags": [
       "函数方程专题讲义"
+    ],
+    "source_evidence": [
+      {
+        "occurrence_id": "lecture24.functional.006",
+        "source_label": "IMO Shortlist 2018 A5",
+        "evidence_kind": "official_document",
+        "match_scope": "restricted_variant",
+        "url": "https://www.imo-official.org/assets/documents/problems/2018/IMO2018SL.pdf#page=5",
+        "locator": "A5",
+        "comparison": "官方值域 R，讲义值域 R>0，属受限版本",
+        "bank_id": "加试:1359",
+        "checked_on": "2026-12-24"
+      }
+    ],
+    "related_origin_label": "IMO Shortlist 2018 A5",
+    "related_bank_origins": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1359",
+        "source": "IMOSL代数2018第5题",
+        "relation": "restricted_variant",
+        "comparison": "官方及原库值域R，讲义值域正实数。"
+      }
     ]
   },
   {
@@ -3700,13 +3808,27 @@
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
     "approved_proofs": [],
-    "original_source": null,
+    "original_source": "Korea Mathematical Olympiad 2020 Final P3",
     "original_bank_id": null,
-    "original_source_status": "unconfirmed",
+    "original_source_status": "external_statement_matched",
     "canonical_candidate_id": "lecture24.functional.010",
     "collection_tags": [
       "函数方程专题讲义"
-    ]
+    ],
+    "source_evidence": [
+      {
+        "occurrence_id": "lecture24.functional.010",
+        "source_label": "Korea Mathematical Olympiad 2020 Final P3",
+        "evidence_kind": "contest_transcript",
+        "match_scope": "same_statement",
+        "url": "https://artofproblemsolving.com/downloads/printable_post_collections/1228160.pdf#page=1",
+        "locator": "P3",
+        "comparison": "AoPS赛事转录，正有理数三元约束和函数和一致",
+        "bank_id": null,
+        "checked_on": "2026-12-24"
+      }
+    ],
+    "verified_contest_label": "Korea Mathematical Olympiad 2020 Final P3"
   },
   {
     "id": "lecture24.functional.011",
@@ -3994,13 +4116,27 @@
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
     "approved_proofs": [],
-    "original_source": null,
+    "original_source": "Polish Mathematical Olympiad 2018 Final P3",
     "original_bank_id": null,
-    "original_source_status": "unconfirmed",
+    "original_source_status": "external_statement_matched",
     "canonical_candidate_id": "lecture24.functional.016",
     "collection_tags": [
       "函数方程专题讲义"
-    ]
+    ],
+    "source_evidence": [
+      {
+        "occurrence_id": "lecture24.functional.016",
+        "source_label": "Polish Mathematical Olympiad 2018 Final P3",
+        "evidence_kind": "official_document",
+        "match_scope": "same_statement",
+        "url": "https://om.sem.edu.pl/static/app_main/problems/om69_3.pdf#page=1",
+        "locator": "2018-04-18 P3",
+        "comparison": "实函数存在性及参数 c 的方程一致",
+        "bank_id": null,
+        "checked_on": "2026-12-24"
+      }
+    ],
+    "verified_contest_label": "Polish Mathematical Olympiad 2018 Final P3"
   },
   {
     "id": "lecture24.functional.017",
@@ -4483,9 +4619,9 @@
         ]
       }
     ],
-    "original_source": null,
+    "original_source": "All-Russian Mathematical Olympiad 2000 Grade 11 Day 1 P1",
     "original_bank_id": null,
-    "original_source_status": "unconfirmed",
+    "original_source_status": "external_statement_matched",
     "canonical_candidate_id": "lecture24.functional.025",
     "collection_tags": [
       "函数方程专题讲义"
@@ -4493,7 +4629,21 @@
     "tags": [
       "可逆线性换元",
       "上下界"
-    ]
+    ],
+    "source_evidence": [
+      {
+        "occurrence_id": "lecture24.functional.025",
+        "source_label": "All-Russian Mathematical Olympiad 2000 Grade 11 Day 1 P1",
+        "evidence_kind": "contest_archive",
+        "match_scope": "same_statement",
+        "url": "https://problems.ru/view_problem_details_new.php?id=109707",
+        "locator": "00.5.11.1",
+        "comparison": "赛事数据库给出作者、年级和编号；三元函数不等式一致",
+        "bank_id": null,
+        "checked_on": "2026-12-24"
+      }
+    ],
+    "verified_contest_label": "All-Russian Mathematical Olympiad 2000 Grade 11 Day 1 P1"
   },
   {
     "id": "lecture24.functional.026",
@@ -4513,10 +4663,32 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "needs_review",
-    "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "review_status": "AI_rederived_bank_version",
+    "retrieval_scope": "trusted_proof",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [
+      {
+        "id": "lecture24.functional.026.proof.01",
+        "statement": "【原题库校勘版】求 f:Q>0→Q>0 满足 f(f(x)² y)=x³ f(xy)（x,y 为任意正有理数）。",
+        "proof": "取 y=1 得 f(f(x)²)=x³f(x)，故 f(a)=f(b) 蕴含 a=b。将原式先应用 (x,y)，再应用 (y,f(x)²)，得 f(f(x)²f(y)²)=(xy)³f(xy)=f(f(xy)²)；单射及正性给 f(xy)=f(x)f(y)。故 f(1)=1，f(f(x))²=x³f(x)。令 g(x)=xf(x)，则 g 保乘法，且 g(g(x))²=g(x)^5（展开并使用上式）。迭代得 2^k·v_p(g^{∘(k+1)}(x))=5^k·v_p(g(x)) 对任意素数 p 与 k≥1；因左侧为 2^k 的倍数而 gcd(2^k,5^k)=1，v_p(g(x))=0。故 g(x)=1，唯一解 f(x)=1/x，反代成立。此证明仅针对官方指数3，上传指数2另行隔离。",
+        "variant": "bank_statement_corrected",
+        "knowledge": [
+          "单射",
+          "乘法性",
+          "有理数素因子指数",
+          "迭代"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.9 AI re-derivation",
+        "source_ids": [
+          "lecture-557fc8994f5bb9f8"
+        ]
+      }
+    ],
     "issues": [
       {
         "case_id": "lecture24.functional.026",
@@ -4526,13 +4698,43 @@
         "status": "needs_review"
       }
     ],
-    "original_source": null,
-    "original_bank_id": null,
-    "original_source_status": "unconfirmed",
-    "canonical_candidate_id": "lecture24.functional.026",
+    "original_source": "IMOSL代数2010第5题",
+    "original_bank_id": "加试:1305",
+    "original_source_status": "bank_statement_matched_corrected_version",
+    "canonical_candidate_id": "shuzhimi:加试:1305",
     "collection_tags": [
       "函数方程专题讲义"
-    ]
+    ],
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1305",
+        "source": "IMOSL代数2010第5题",
+        "question_sha256": "d50fe0601cd63a267d7e181b9a2ed7defa8ed2393959c8b23ec3019448acc739"
+      }
+    ],
+    "bank_version_note": "官方2010 A5右端为 x^3 f(xy)，与讲义所列校勘后的原题一致；上传 x² 版本不是同题面，证明须区分。",
+    "source_evidence": [
+      {
+        "occurrence_id": "lecture24.functional.026",
+        "source_label": "IMO Shortlist 2010 A5",
+        "evidence_kind": "official_document",
+        "match_scope": "corrected_version",
+        "url": "https://www.imo-official.org/assets/documents/problems/2010/IMO2010SL.pdf#page=14",
+        "locator": "A5",
+        "comparison": "官方指数为3；讲义明确列出校勘原题，上传指数2不能合并",
+        "bank_id": "加试:1305",
+        "checked_on": "2026-12-24"
+      }
+    ],
+    "related_origin_label": "IMO Shortlist 2010 A5",
+    "tags": [
+      "单射",
+      "乘法性",
+      "有理数素因子指数",
+      "迭代"
+    ],
+    "proof_version_note": "只复证官方 x³ 版；上传 x² 版的解答尚未独立批准。"
   },
   {
     "id": "lecture24.functional.027",
@@ -4570,7 +4772,21 @@
     "canonical_candidate_id": "shuzhimi:加试:1355",
     "collection_tags": [
       "函数方程专题讲义"
-    ]
+    ],
+    "source_evidence": [
+      {
+        "occurrence_id": "lecture24.functional.027",
+        "source_label": "IMO Shortlist 2018 A1",
+        "evidence_kind": "official_document",
+        "match_scope": "same_statement",
+        "url": "https://www.imo-official.org/assets/documents/problems/2018/IMO2018SL.pdf#page=5",
+        "locator": "A1",
+        "comparison": "原有加试:1355匹配，新增官方题面证据",
+        "bank_id": "加试:1355",
+        "checked_on": "2026-12-24"
+      }
+    ],
+    "verified_contest_label": "IMO Shortlist 2018 A1"
   },
   {
     "id": "lecture24.functional.028",
@@ -4717,13 +4933,27 @@
         "status": "needs_review"
       }
     ],
-    "original_source": null,
+    "original_source": "IMO Shortlist 2013 A5",
     "original_bank_id": null,
-    "original_source_status": "unconfirmed",
+    "original_source_status": "external_statement_matched",
     "canonical_candidate_id": "lecture24.functional.031",
     "collection_tags": [
       "函数方程专题讲义"
-    ]
+    ],
+    "source_evidence": [
+      {
+        "occurrence_id": "lecture24.functional.031",
+        "source_label": "IMO Shortlist 2013 A5",
+        "evidence_kind": "official_document",
+        "match_scope": "same_statement",
+        "url": "https://www.imo-official.org/assets/documents/problems/2013/IMO2013SL.pdf#page=3",
+        "locator": "A5",
+        "comparison": "非负整数域及三次迭代方程一致",
+        "bank_id": null,
+        "checked_on": "2026-12-24"
+      }
+    ],
+    "verified_contest_label": "IMO Shortlist 2013 A5"
   },
   {
     "id": "lecture24.functional.032",
@@ -4768,9 +4998,9 @@
         ]
       }
     ],
-    "original_source": null,
+    "original_source": "Zhautykov Olympiad 2011 P2",
     "original_bank_id": null,
-    "original_source_status": "unconfirmed",
+    "original_source_status": "external_statement_matched",
     "canonical_candidate_id": "lecture24.functional.032",
     "collection_tags": [
       "函数方程专题讲义"
@@ -4779,7 +5009,22 @@
       "平方差",
       "周期群",
       "值域差"
-    ]
+    ],
+    "source_evidence": [
+      {
+        "occurrence_id": "lecture24.functional.032",
+        "source_label": "Zhautykov Olympiad 2011 P2",
+        "evidence_kind": "contest_archive",
+        "match_scope": "same_statement",
+        "url": "https://www.matol.kz/olympiads/256",
+        "locator": "P2",
+        "comparison": "赛事题目档案，完整等式一致",
+        "bank_id": null,
+        "checked_on": "2026-12-24",
+        "additional_url": "https://matematickitalent.mk/uploads/books/STdWcQiKZUSB-sK3dLrv2A.pdf#page=1"
+      }
+    ],
+    "verified_contest_label": "Zhautykov Olympiad 2011 P2"
   },
   {
     "id": "lecture24.functional.033",
@@ -5247,16 +5492,58 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
-    "original_source": null,
+    "approved_proofs": [
+      {
+        "id": "lecture24.functional.041.proof.01",
+        "statement": "f:R→R 同时凸且次可加。(a) 若 a≤b≤c≤d 且 b+c=a+d，证明 f(b)+f(c)≤f(a)+f(d)。(b) n≥3，证明 f(∑x_i)+(n−2)∑f(x_i)≥∑_{i<j}f(x_i+x_j)。",
+        "proof": "(a) 若 a=d 显然；否则 b,c 为 a,d 的互补凸组合，分别用凸性后相加即可。(b) 记差式 H_n。n=2 有 H_2=0。n≥3 必有两个同号数 y,z（零允许），令 u=y+z，其余 n−2 个数为 x_i。由(a)有 f(x_i+y)+f(x_i+z)≤f(x_i)+f(x_i+u)，且 f(u)≤f(y)+f(z)。直接相减 H_n−H_{n−1}(x_1,…,x_{n−2},u)=∑[f(x_i)+f(x_i+u)−f(x_i+y)−f(x_i+z)]+(n−2)[f(y)+f(z)−f(u)]≥0。归纳成立。",
+        "variant": "as_stated",
+        "knowledge": [
+          "凸性",
+          "次可加性",
+          "同号合并",
+          "归纳"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.9 AI re-derivation",
+        "source_ids": [
+          "lecture-d4d7a4a78a1e89de"
+        ]
+      }
+    ],
+    "original_source": "Romanian National Olympiad 2016 Grade 10 P2",
     "original_bank_id": null,
-    "original_source_status": "unconfirmed",
+    "original_source_status": "external_statement_matched",
     "canonical_candidate_id": "lecture24.functional.041",
     "collection_tags": [
       "函数方程专题讲义"
+    ],
+    "source_evidence": [
+      {
+        "occurrence_id": "lecture24.functional.041",
+        "source_label": "Romanian National Olympiad 2016 Grade 10 P2",
+        "evidence_kind": "official_document",
+        "match_scope": "same_statement",
+        "url": "https://ssmr.ro/files/onm2016/subiecte/ONM_2016_Clasa_X.pdf#page=1",
+        "locator": "PDF第1–2页 P2",
+        "comparison": "凸性、次可加性和两问全部一致",
+        "bank_id": null,
+        "checked_on": "2026-12-24"
+      }
+    ],
+    "verified_contest_label": "Romanian National Olympiad 2016 Grade 10 P2",
+    "tags": [
+      "凸性",
+      "次可加性",
+      "同号合并",
+      "归纳"
     ]
   },
   {
@@ -5768,7 +6055,7 @@
     ],
     "review_status": "AI_rederived_complete",
     "retrieval_scope": "trusted_proof",
-    "official_identity_status": "unverified",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
     "approved_proofs": [
       {
         "id": "lecture24.polynomial.054.proof.01",
@@ -5795,12 +6082,20 @@
         "educational_evidence": "mathematical_analysis_not_student_trial"
       }
     ],
-    "original_source": null,
-    "original_bank_id": null,
-    "original_source_status": "unconfirmed",
-    "canonical_candidate_id": "lecture24.polynomial.054",
+    "original_source": "西部2015第7题",
+    "original_bank_id": "加试:174",
+    "original_source_status": "bank_statement_matched",
+    "canonical_candidate_id": "shuzhimi:加试:174",
     "collection_tags": [
       "多项式专题讲义"
+    ],
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:174",
+        "source": "西部2015第7题",
+        "question_sha256": "12b04b3057cdd3bd8b91bbb6b2aaa3eccb1d7291d8fdc2a0e6e7ae21ddf6412c"
+      }
     ]
   },
   {
@@ -6093,17 +6388,26 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
+    "review_status": "linked_variant",
+    "retrieval_scope": "linked_reference",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
     "approved_proofs": [],
-    "original_source": null,
-    "original_bank_id": null,
-    "original_source_status": "unconfirmed",
-    "canonical_candidate_id": "lecture24.inequality_training.134",
+    "original_source": "2008 Vietnam National Olympiad | Vietnam National Olympiad | National and Regional Contests",
+    "original_bank_id": "aops:20260823205341913806_19306",
+    "original_source_status": "bank_statement_matched",
+    "canonical_candidate_id": "ineq.v12.vietnam2008",
     "collection_tags": [
       "不等式基础真题训练"
-    ]
+    ],
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341913806_19306",
+        "source": "2008 Vietnam National Olympiad | Vietnam National Olympiad | National and Regional Contests",
+        "question_sha256": "a545e135fa1ef8713a05465e4f17eeaf9412750af331ce789ec0c57827b9312f"
+      }
+    ],
+    "primary_reference": "ineq.v12.vietnam2008"
   },
   {
     "id": "lecture24.inequality_training.135",
@@ -6123,16 +6427,48 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": [],
-    "original_source": null,
-    "original_bank_id": null,
-    "original_source_status": "unconfirmed",
-    "canonical_candidate_id": "lecture24.inequality_training.135",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [
+      {
+        "id": "lecture24.inequality_training.135.proof.01",
+        "statement": "求最小常数 C，使对任意实数 x,y，1+(x+y)²≤C(1+x²)(1+y²)。",
+        "proof": "恒等式 4(1+x²)(1+y²)−3[1+(x+y)²]=(x−y)²+(2xy−1)²≥0，故 C=4/3 可行。x=y=±1/√2 时取等，因此 C 最小，等号恰上述两点。",
+        "variant": "as_stated",
+        "knowledge": [
+          "平方和证书",
+          "最佳常数"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.9 AI re-derivation",
+        "source_ids": [
+          "lecture-8a2723d687b34f16"
+        ]
+      }
+    ],
+    "original_source": "2008 German National Olympiad | German National Olympiad | National and Regional Contests",
+    "original_bank_id": "aops:20260823205341864296_13701",
+    "original_source_status": "bank_statement_matched",
+    "canonical_candidate_id": "aops:20260823205341864296_13701",
     "collection_tags": [
       "不等式基础真题训练"
+    ],
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341864296_13701",
+        "source": "2008 German National Olympiad | German National Olympiad | National and Regional Contests",
+        "question_sha256": "d78ef6faf3ac257282622aad2a6a42b13f7dd34cef5b27d3fc993efb021862bc"
+      }
+    ],
+    "tags": [
+      "平方和证书",
+      "最佳常数"
     ]
   },
   {
@@ -6307,16 +6643,50 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": [],
-    "original_source": null,
-    "original_bank_id": null,
-    "original_source_status": "unconfirmed",
-    "canonical_candidate_id": "lecture24.inequality_training.140",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [
+      {
+        "id": "lecture24.inequality_training.140.proof.01",
+        "statement": "n 为正整数，实数 a_i∈[−1,1]、∑a_i=0。证明对每个 |x|≤1，∑|x−a_i|≤n。",
+        "proof": "置 λ=(1+x)/2∈[0,1]，由三角不等式 |x−a_i|=|λ(1−a_i)+(1−λ)(−1−a_i)|≤λ(1−a_i)+(1−λ)(1+a_i)=1−xa_i。相加得结论。x=±1 时恒等；−1<x<1 时每项等号要求 a_i=±1，并由零和知两种数各半。",
+        "variant": "as_stated",
+        "knowledge": [
+          "端点弦",
+          "凸性",
+          "零和抵消"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.9 AI re-derivation",
+        "source_ids": [
+          "lecture-8a2723d687b34f16"
+        ]
+      }
+    ],
+    "original_source": "Romania National Olympiad | 2008 Romania National Olympiad | National and Regional Contests",
+    "original_bank_id": "aops:20260823205341890666_16666",
+    "original_source_status": "bank_statement_matched",
+    "canonical_candidate_id": "aops:20260823205341890666_16666",
     "collection_tags": [
       "不等式基础真题训练"
+    ],
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341890666_16666",
+        "source": "Romania National Olympiad | 2008 Romania National Olympiad | National and Regional Contests",
+        "question_sha256": "e8bacbfb986e616bd76b209ef004ec2884d5d6cf16a4764df3a76c9ca35175fa"
+      }
+    ],
+    "tags": [
+      "端点弦",
+      "凸性",
+      "零和抵消"
     ]
   },
   {
@@ -6394,16 +6764,50 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": [],
-    "original_source": null,
-    "original_bank_id": null,
-    "original_source_status": "unconfirmed",
-    "canonical_candidate_id": "lecture24.inequality_training.142",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [
+      {
+        "id": "lecture24.inequality_training.142.proof.01",
+        "statement": "正数 a,b,c 满足 a³+b³=c³，证明 a²+b²−c²>6(c−a)(c−b)。",
+        "proof": "齐次性令 c=1，s=a+b，p=ab。因 a,b>0，有 s>1；凸性给 s≤2^(2/3)<8/5。由 s³−3ps=1 得 p=(s³−1)/(3s)。两边之差 s²−2p−1−6(1−s+p)=s²+6s−7−8p；乘 3s 得 (s−1)²(8−5s)>0。",
+        "variant": "as_stated",
+        "knowledge": [
+          "齐次化",
+          "对称量",
+          "严格区间"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.9 AI re-derivation",
+        "source_ids": [
+          "lecture-3476e77224bd4f0e"
+        ]
+      }
+    ],
+    "original_source": "2009 India National Olympiad | 2009 Contests | AoPS Yearly Contest Collections",
+    "original_bank_id": "aops:20260823205341740921_1034",
+    "original_source_status": "bank_statement_matched",
+    "canonical_candidate_id": "aops:20260823205341740921_1034",
     "collection_tags": [
       "不等式基础真题训练"
+    ],
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341740921_1034",
+        "source": "2009 India National Olympiad | 2009 Contests | AoPS Yearly Contest Collections",
+        "question_sha256": "a3eb0f4a6d8ac202d43b5889d3403026b334efc9640f2ecd6032d449f9c1222d"
+      }
+    ],
+    "tags": [
+      "齐次化",
+      "对称量",
+      "严格区间"
     ]
   },
   {
@@ -6514,16 +6918,50 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": [],
-    "original_source": null,
-    "original_bank_id": null,
-    "original_source_status": "unconfirmed",
-    "canonical_candidate_id": "lecture24.inequality_training.146",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [
+      {
+        "id": "lecture24.inequality_training.146.proof.01",
+        "statement": "非负 x,y,z 满足 x+y+z=2。证明 x²y²+y²z²+z²x²+xyz≤1，并求等号。",
+        "proof": "记 p=xy+yz+zx,r=xyz。目标左端=p²−3r。若 p≤1，则≤1，取等要求 p=1,r=0。若 p>1，由三次 Schur 得 8+9r≥8p，故 3r≥(8/3)(p−1)>(p+1)(p−1)，其中 p≤4/3 来自平方和非负。于是 p²−3r<1。取等时一数为0，其余和2、积1，恰 (1,1,0) 的排列。",
+        "variant": "as_stated",
+        "knowledge": [
+          "对称量",
+          "Schur",
+          "边界等号"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.9 AI re-derivation",
+        "source_ids": [
+          "lecture-3476e77224bd4f0e"
+        ]
+      }
+    ],
+    "original_source": "2009 Greece National Olympiad | 2009 Contests | AoPS Yearly Contest Collections",
+    "original_bank_id": "aops:20260823205341740721_1010",
+    "original_source_status": "bank_statement_matched",
+    "canonical_candidate_id": "aops:20260823205341740721_1010",
     "collection_tags": [
       "不等式基础真题训练"
+    ],
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341740721_1010",
+        "source": "2009 Greece National Olympiad | 2009 Contests | AoPS Yearly Contest Collections",
+        "question_sha256": "d88650f3e98bdeca9792e8a44a8f27ffef4a14c02e44182e3dec35f24f806ecf"
+      }
+    ],
+    "tags": [
+      "对称量",
+      "Schur",
+      "边界等号"
     ]
   },
   {
@@ -6563,6 +7001,15 @@
     "canonical_candidate_id": "lecture24.inequality_training.147",
     "collection_tags": [
       "不等式基础真题训练"
+    ],
+    "related_bank_origins": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341854079_12492",
+        "source": "2009 Bulgaria National Olympiad | Bulgaria National Olympiad | National and Regional Contests",
+        "relation": "misprinted_variant",
+        "comparison": "原库为正确混合项a_i b_j；讲义误录右端为a_i a_j。正确版本与凌禹94完全一致，原错误记录仍隔离。"
+      }
     ]
   },
   {
@@ -6651,16 +7098,50 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": [],
-    "original_source": null,
-    "original_bank_id": null,
-    "original_source_status": "unconfirmed",
-    "canonical_candidate_id": "lecture24.inequality_training.150",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [
+      {
+        "id": "lecture24.inequality_training.150.proof.01",
+        "statement": "正实数 x,y,z 满足 xy+yz+zx=x+y+z，证明 ∑cyc1/(x²+y+1)≤1，并求等号。",
+        "proof": "记 s=x+y+z=xy+yz+zx>0，由 s≤s²/3 得 s≥3。恒等式 (x²+y+1)(z²+y+1)−s²=(xz−1)²+y(x−1)²+y(z−1)²≥0（使用 xy+yz+zx=s）。于是 1/(x²+y+1)≤(z²+y+1)/s²。循环相加，利用 ∑x²=s²−2s 得左端≤(s²−s+3)/s²≤1。取等要求 s=3，进而三数全1；反代成立。",
+        "variant": "as_stated",
+        "knowledge": [
+          "伴随分母",
+          "平方余量",
+          "对称约束"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.9 AI re-derivation",
+        "source_ids": [
+          "lecture-3476e77224bd4f0e"
+        ]
+      }
+    ],
+    "original_source": "2009 Serbia Team Selection Test | 2009 Contests | AoPS Yearly Contest Collections",
+    "original_bank_id": "aops:20260823205341742457_1210",
+    "original_source_status": "bank_statement_matched",
+    "canonical_candidate_id": "aops:20260823205341742457_1210",
     "collection_tags": [
       "不等式基础真题训练"
+    ],
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341742457_1210",
+        "source": "2009 Serbia Team Selection Test | 2009 Contests | AoPS Yearly Contest Collections",
+        "question_sha256": "842133cef7c31448270b90a92ce3b5ee55710065641e7d33fbb1e3524f129fc5"
+      }
+    ],
+    "tags": [
+      "伴随分母",
+      "平方余量",
+      "对称约束"
     ]
   },
   {

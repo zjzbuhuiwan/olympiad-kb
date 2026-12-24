@@ -67,7 +67,7 @@ def summary(case, batch):
     s = {"batch": batch, "id": case["id"], "series": case.get("series"), "number": case.get("number"),
          "title": case.get("title"), "status": _status(case, batch),
          "default_proof_visible": visible(case, batch)}
-    s.update({k: case.get(k) for k in ("canonical_candidate_id", "original_source", "original_bank_id", "collection_tags", "primary_reference")})
+    s.update({k: case.get(k) for k in ("canonical_candidate_id", "original_source", "original_source_status", "original_bank_id", "verified_contest_label", "related_origin_label", "collection_tags", "primary_reference")})
     if batch == "lecture24":
         s["approved_proof_count"] = len(case.get("approved_proofs", []))
         s["proof_variants"] = [p.get("variant", "as_stated") for p in case.get("approved_proofs", [])]
@@ -208,6 +208,21 @@ def verify():
                     errors.append("bank evidence mismatch "+m["occurrence_id"])
                 elif all_cases[m["occurrence_id"]].get("original_bank_id") != m["source_id"]:
                     errors.append("case bank link mismatch "+m["occurrence_id"])
+    for bank in ("aops", "shuzhimi"):
+        with sqlite3.connect((paths.REPO_ROOT / "sources" / "databases" / (bank+".db")).as_uri()+"?mode=ro", uri=True) as con:
+            for e in reg.get("related_bank_origins", []):
+                if e["bank"] != bank: continue
+                row = con.execute("select question,source from questions where source_id=?", (e["source_id"],)).fetchone()
+                if (e["occurrence_id"] not in all_cases or not row or
+                    hashlib.sha256(row[0].encode()).hexdigest() != e["question_sha256"] or row[1] != e["source"]):
+                    errors.append("related bank evidence mismatch "+e["occurrence_id"])
+    for e in reg.get("external_source_evidence", []):
+        c = all_cases.get(e["occurrence_id"])
+        if (not c or not e.get("url", "").startswith("https://") or
+            not e.get("locator") or e.get("match_scope") not in ("same_statement", "corrected_version", "restricted_variant")):
+            errors.append("invalid external evidence "+e["occurrence_id"])
+        elif e["match_scope"] == "same_statement" and c.get("verified_contest_label") != e["source_label"]:
+            errors.append("external contest label mismatch "+e["occurrence_id"])
     for m in reg["memberships"]:
         c = all_cases.get(m["occurrence_id"])
         if not c or c.get("canonical_candidate_id") != m["canonical_id"] or m["collection"] not in c.get("collection_tags", []):
@@ -247,6 +262,12 @@ def lookup_identity(query, full=False):
     for m in reg["bank_matches"]:
         if q in (str(m["source_id"]).casefold(), str(m["source"]).casefold(), str(m["canonical_id"]).casefold()):
             ids.add(m["canonical_id"])
+    canonical_by_occ = {m["occurrence_id"]: m["canonical_id"] for m in reg["memberships"]}
+    for ev in reg.get("external_source_evidence", []):
+        if ev["match_scope"] in ("same_statement", "corrected_version"):
+            labels = [ev["source_label"], *ev.get("source_aliases", [])]
+            if q in [str(x).strip().casefold() for x in labels]:
+                ids.add(canonical_by_occ[ev["occurrence_id"]])
     for m in reg["memberships"]:
         aliases = [m["occurrence_id"], m["canonical_id"], f'{m["collection"]}{m["number"]}', f'{m["collection"]} {m["number"]}']
         if q in (str(a).casefold() for a in aliases):
@@ -278,10 +299,20 @@ def lookup_identity(query, full=False):
         entry = {"canonical_id":cid,"collection_tags":identity["collection_tags"],"occurrences":occurrences,
                  "bank_matches":[m for m in reg["bank_matches"] if m["canonical_id"] == cid],
                  "memberships":[m for m in reg["memberships"] if m["canonical_id"] == cid]}
+        entry["external_source_evidence"] = [e for e in reg.get("external_source_evidence", []) if e["occurrence_id"] in identity["occurrence_ids"]]
+        entry["related_bank_origins"] = [e for e in reg.get("related_bank_origins", []) if e["occurrence_id"] in identity["occurrence_ids"]]
         if full: entry["approved_primary_proofs"] = proofs
         out.append(entry)
     return {"query":query,"total":len(out),"results":out,
             "notice":"仅精确身份关联；题库原解不是已复核证明。corrected_version 只对应校勘后版本。"}
+
+def provenance(query=None):
+    """Evidence lookup; related variants remain separate from exact identities."""
+    reg = load_identity()
+    q = str(query or "").strip().casefold()
+    return {key: [e for e in reg.get(key, []) if not q or q in json.dumps(e, ensure_ascii=False).casefold()]
+            for key in ("bank_matches", "external_source_evidence", "related_bank_origins")}
+
 
 def combined_stats():
     m = load_manifest()
@@ -304,6 +335,7 @@ def main(argv=None):
     p = sub.add_parser("review"); p.add_argument("--batch", choices=BATCHES)
     sub.add_parser("variants")
     sub.add_parser("origins")
+    p = sub.add_parser("provenance"); p.add_argument("query", nargs="?")
     sub.add_parser("relations")
     sub.add_parser("collections")
     p = sub.add_parser("lookup"); p.add_argument("query"); p.add_argument("--full", action="store_true")
@@ -326,6 +358,8 @@ def main(argv=None):
             out = variants()
         elif a.cmd == "lookup":
             out = lookup_identity(a.query, a.full)
+        elif a.cmd == "provenance":
+            out = provenance(a.query)
         elif a.cmd == "origins":
             out = load_identity()["bank_matches"]
         elif a.cmd == "relations":

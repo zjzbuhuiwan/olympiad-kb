@@ -1,5 +1,5 @@
 {
-  "schema": "olympiad-kb/lecture-identity@2.8",
+  "schema": "olympiad-kb/lecture-identity@2.9",
   "scope": "both lecture batches; compared to local raw banks; unmatched identities provisional",
   "memberships": [
     {
@@ -1144,7 +1144,7 @@
     },
     {
       "occurrence_id": "lecture24.functional.026",
-      "canonical_id": "lecture24.functional.026",
+      "canonical_id": "shuzhimi:加试:1305",
       "collection": "函数方程专题讲义",
       "number": 26,
       "batch": "lecture24",
@@ -1424,7 +1424,7 @@
     },
     {
       "occurrence_id": "lecture24.polynomial.054",
-      "canonical_id": "lecture24.polynomial.054",
+      "canonical_id": "shuzhimi:加试:174",
       "collection": "多项式专题讲义",
       "number": 54,
       "batch": "lecture24",
@@ -1514,7 +1514,7 @@
     },
     {
       "occurrence_id": "lecture24.inequality_training.134",
-      "canonical_id": "lecture24.inequality_training.134",
+      "canonical_id": "ineq.v12.vietnam2008",
       "collection": "不等式基础真题训练",
       "number": 134,
       "batch": "lecture24",
@@ -1524,7 +1524,7 @@
     },
     {
       "occurrence_id": "lecture24.inequality_training.135",
-      "canonical_id": "lecture24.inequality_training.135",
+      "canonical_id": "aops:20260823205341864296_13701",
       "collection": "不等式基础真题训练",
       "number": 135,
       "batch": "lecture24",
@@ -1574,7 +1574,7 @@
     },
     {
       "occurrence_id": "lecture24.inequality_training.140",
-      "canonical_id": "lecture24.inequality_training.140",
+      "canonical_id": "aops:20260823205341890666_16666",
       "collection": "不等式基础真题训练",
       "number": 140,
       "batch": "lecture24",
@@ -1594,7 +1594,7 @@
     },
     {
       "occurrence_id": "lecture24.inequality_training.142",
-      "canonical_id": "lecture24.inequality_training.142",
+      "canonical_id": "aops:20260823205341740921_1034",
       "collection": "不等式基础真题训练",
       "number": 142,
       "batch": "lecture24",
@@ -1634,7 +1634,7 @@
     },
     {
       "occurrence_id": "lecture24.inequality_training.146",
-      "canonical_id": "lecture24.inequality_training.146",
+      "canonical_id": "aops:20260823205341740721_1010",
       "collection": "不等式基础真题训练",
       "number": 146,
       "batch": "lecture24",
@@ -1674,7 +1674,7 @@
     },
     {
       "occurrence_id": "lecture24.inequality_training.150",
-      "canonical_id": "lecture24.inequality_training.150",
+      "canonical_id": "aops:20260823205341742457_1210",
       "collection": "不等式基础真题训练",
       "number": 150,
       "batch": "lecture24",
@@ -2344,7 +2344,7 @@
     },
     {
       "occurrence_id": "basic-ineq.165",
-      "canonical_id": "basic-ineq.165",
+      "canonical_id": "shuzhimi:加试:2464",
       "collection": "不等式基础真题训练",
       "number": 165,
       "batch": "lecture25",
@@ -2444,7 +2444,7 @@
     },
     {
       "occurrence_id": "basic-ineq.175",
-      "canonical_id": "basic-ineq.175",
+      "canonical_id": "aops:20260823205341897205_17414",
       "collection": "不等式基础真题训练",
       "number": 175,
       "batch": "lecture25",
@@ -2744,7 +2744,7 @@
     },
     {
       "occurrence_id": "basic-ineq.215",
-      "canonical_id": "basic-ineq.215",
+      "canonical_id": "aops:20260823205341862723_13519",
       "collection": "不等式基础真题训练",
       "number": 215,
       "batch": "lecture25",
@@ -2984,7 +2984,7 @@
     },
     {
       "occurrence_id": "lingyu-ineq.081",
-      "canonical_id": "lingyu-ineq.081",
+      "canonical_id": "aops:20260823205341860704_13281",
       "collection": "凌禹",
       "number": 81,
       "batch": "lecture25",
@@ -3114,7 +3114,7 @@
     },
     {
       "occurrence_id": "lingyu-ineq.094",
-      "canonical_id": "lingyu-ineq.094",
+      "canonical_id": "aops:20260823205341854079_12492",
       "collection": "凌禹",
       "number": 94,
       "batch": "lecture25",
@@ -3374,7 +3374,7 @@
     },
     {
       "occurrence_id": "yipai-algebra.096",
-      "canonical_id": "yipai-algebra.096",
+      "canonical_id": "aops:20260823205341868377_14138",
       "collection": "易湃代数一百题",
       "number": 96,
       "batch": "lecture25",
@@ -4215,6 +4215,174 @@
       "comparison": "逐项核对数学条件与结论；非官方扫描核验",
       "match_scope": "same_statement",
       "candidate_similarity": 55.3
+    },
+    {
+      "occurrence_id": "lecture24.inequality_training.134",
+      "canonical_id": "ineq.v12.vietnam2008",
+      "bank": "aops",
+      "source_id": "aops:20260823205341913806_19306",
+      "source": "2008 Vietnam National Olympiad | Vietnam National Olympiad | National and Regional Contests",
+      "question_sha256": "a545e135fa1ef8713a05465e4f17eeaf9412750af331ce789ec0c57827b9312f",
+      "statement_snapshot": "设 $ x, y, z$ 为互不相同的非负实数。证明\n\n\\[ \\frac{1}{(x\\minus{}y)^2} \\plus{} \\frac{1}{(y\\minus{}z)^2} \\plus{} \\frac{1}{(z\\minus{}x)^2} \\geq \\frac{4}{xy \\plus{} yz \\plus{} zx}.\\]\n\n等号何时成立？",
+      "comparison": "逐项核对数学条件与结论；非官方扫描核验",
+      "match_scope": "same_statement",
+      "candidate_similarity": null
+    },
+    {
+      "occurrence_id": "lecture24.inequality_training.142",
+      "canonical_id": "aops:20260823205341740921_1034",
+      "bank": "aops",
+      "source_id": "aops:20260823205341740921_1034",
+      "source": "2009 India National Olympiad | 2009 Contests | AoPS Yearly Contest Collections",
+      "question_sha256": "a3eb0f4a6d8ac202d43b5889d3403026b334efc9640f2ecd6032d449f9c1222d",
+      "statement_snapshot": "设 $ a,b,c$ 为正实数，且满足 $ a^3 \\plus{} b^3 \\equal{} c^3$ 。证明：\n\n $ a^2 \\plus{} b^2 \\minus{} c^2 > 6(c \\minus{} a)(c \\minus{} b)$ 。",
+      "comparison": "逐项核对数学条件与结论；非官方扫描核验",
+      "match_scope": "same_statement",
+      "candidate_similarity": null
+    },
+    {
+      "occurrence_id": "basic-ineq.215",
+      "canonical_id": "aops:20260823205341862723_13519",
+      "bank": "aops",
+      "source_id": "aops:20260823205341862723_13519",
+      "source": "2011 Estonia Team Selection Test | Estonia Team Selection Test | National and Regional Contests",
+      "question_sha256": "78057c8ccb7202b22b56438ec3fb9642bd139604be1611f0c5f42eef5fe8db25",
+      "statement_snapshot": "设 $a,b,c$ 为正实数，且满足 $2a^2 +b^2=9c^2$。证明 $\\displaystyle \\frac{2c}{a}+\\frac cb \\ge\\sqrt 3$。",
+      "comparison": "逐项核对数学条件与结论；非官方扫描核验",
+      "match_scope": "same_statement",
+      "candidate_similarity": null
+    },
+    {
+      "occurrence_id": "lecture24.inequality_training.146",
+      "canonical_id": "aops:20260823205341740721_1010",
+      "bank": "aops",
+      "source_id": "aops:20260823205341740721_1010",
+      "source": "2009 Greece National Olympiad | 2009 Contests | AoPS Yearly Contest Collections",
+      "question_sha256": "d88650f3e98bdeca9792e8a44a8f27ffef4a14c02e44182e3dec35f24f806ecf",
+      "statement_snapshot": "设 $ x,y,z$ 为非负实数，且满足 $ x \\plus{} y \\plus{} z \\equal{} 2$。证明 $ x^{2}y^{2} \\plus{} y^{2}z^{2} \\plus{} z^{2}x^{2} \\plus{} xyz\\leq 1$。等号何时成立？",
+      "comparison": "逐项核对数学条件与结论；非官方扫描核验",
+      "match_scope": "same_statement",
+      "candidate_similarity": null
+    },
+    {
+      "occurrence_id": "lecture24.inequality_training.150",
+      "canonical_id": "aops:20260823205341742457_1210",
+      "bank": "aops",
+      "source_id": "aops:20260823205341742457_1210",
+      "source": "2009 Serbia Team Selection Test | 2009 Contests | AoPS Yearly Contest Collections",
+      "question_sha256": "842133cef7c31448270b90a92ce3b5ee55710065641e7d33fbb1e3524f129fc5",
+      "statement_snapshot": "设 $ x,y,z$ 为正实数，且满足 $ xy \\plus{} yz \\plus{} zx \\equal{} x \\plus{} y \\plus{} z$ 。证明不等式\n\n$ \\frac1{x^2 \\plus{} y \\plus{} 1} \\plus{} \\frac1{y^2 \\plus{} z \\plus{} 1} \\plus{} \\frac1{z^2 \\plus{} x \\plus{} 1}\\le1$\n\n等号何时成立？",
+      "comparison": "逐项核对数学条件与结论；非官方扫描核验",
+      "match_scope": "same_statement",
+      "candidate_similarity": null
+    },
+    {
+      "occurrence_id": "lecture24.inequality_training.140",
+      "canonical_id": "aops:20260823205341890666_16666",
+      "bank": "aops",
+      "source_id": "aops:20260823205341890666_16666",
+      "source": "Romania National Olympiad | 2008 Romania National Olympiad | National and Regional Contests",
+      "question_sha256": "e8bacbfb986e616bd76b209ef004ec2884d5d6cf16a4764df3a76c9ca35175fa",
+      "statement_snapshot": "设 $ n$ 为正整数，且 $ a_i$ 为实数，$ i \\equal{} 1,2,\\ldots,n$ 满足 $ |a_i|\\leq 1$ 和 $ \\sum_{i\\equal{}1}^n a_i \\equal{} 0$。\n证明：对于每个满足 $ |x|\\le 1$ 的 $ x\\in \\mathbb{R}$，有 $ \\sum_{i\\equal{}1}^n |x \\minus{} a_i|\\leq n$。",
+      "comparison": "逐项核对数学条件与结论；非官方扫描核验",
+      "match_scope": "same_statement",
+      "candidate_similarity": null
+    },
+    {
+      "occurrence_id": "lecture24.polynomial.054",
+      "canonical_id": "shuzhimi:加试:174",
+      "bank": "shuzhimi",
+      "source_id": "加试:174",
+      "source": "西部2015第7题",
+      "question_sha256": "12b04b3057cdd3bd8b91bbb6b2aaa3eccb1d7291d8fdc2a0e6e7ae21ddf6412c",
+      "statement_snapshot": "设 $a \\in (0,1)$，$f(z) = z^2 - z + a$，$z \\in \\mathbb{C}$。求证：对任意满足 $|z| \\ge 1$ 的复数 $z$，存在满足 $|z_0| = 1$ 的复数 $z_0$，使得 $|f(z_0)| \\le |f(z)|$。",
+      "comparison": "逐项核对数学条件与结论；非官方扫描核验",
+      "match_scope": "same_statement",
+      "candidate_similarity": null
+    },
+    {
+      "occurrence_id": "lecture24.inequality_training.135",
+      "canonical_id": "aops:20260823205341864296_13701",
+      "bank": "aops",
+      "source_id": "aops:20260823205341864296_13701",
+      "source": "2008 German National Olympiad | German National Olympiad | National and Regional Contests",
+      "question_sha256": "d78ef6faf3ac257282622aad2a6a42b13f7dd34cef5b27d3fc993efb021862bc",
+      "statement_snapshot": "求最小的常数 $ C$，使得对所有实数 $ x,y$ 都有  \n\\[ 1\\plus{}(x\\plus{}y)^2 \\leq C \\cdot (1\\plus{}x^2) \\cdot (1\\plus{}y^2)\\]  \n成立。",
+      "comparison": "逐项核对数学条件与结论；非官方扫描核验",
+      "match_scope": "same_statement",
+      "candidate_similarity": null
+    },
+    {
+      "occurrence_id": "yipai-algebra.096",
+      "canonical_id": "aops:20260823205341868377_14138",
+      "bank": "aops",
+      "source_id": "aops:20260823205341868377_14138",
+      "source": "India IMO Training Camp | 2001 India IMO Training Camp | National and Regional Contests",
+      "question_sha256": "1296b617a522531b3f10f5fc4713dcdd2c8a69f35c7602513a27ec3f87973921",
+      "statement_snapshot": "设 $P(x)$ 是次数为 $n$ 的实系数多项式，且 $a\\geq  3$。证明：\n\\[\\max_{0\\leq j \\leq n+1}\\left | a^j-P(j) \\right |\\geq 1\\]",
+      "comparison": "逐项核对数学条件与结论；非官方扫描核验",
+      "match_scope": "same_statement",
+      "candidate_similarity": null
+    },
+    {
+      "occurrence_id": "basic-ineq.175",
+      "canonical_id": "aops:20260823205341897205_17414",
+      "bank": "aops",
+      "source_id": "aops:20260823205341897205_17414",
+      "source": "2010 Saudi Arabia Pre-TST | Saudi Arabia Pre-TST + Training Tests | National and Regional Contests",
+      "question_sha256": "95567088eee3ff93a489393b293fb1dc90e2a0dbf24390f948d6f8a86a431225",
+      "statement_snapshot": "设 $a, b, c$ 为正实数，且满足 $abc = 8$。证明 $$ \\frac{a-2}{a+1}+\\frac{b-2}{b+1}+\\frac{c-2}{c+1} \\le 0 $$",
+      "comparison": "逐项核对数学条件与结论；非官方扫描核验",
+      "match_scope": "same_statement",
+      "candidate_similarity": null
+    },
+    {
+      "occurrence_id": "basic-ineq.165",
+      "canonical_id": "shuzhimi:加试:2464",
+      "bank": "shuzhimi",
+      "source_id": "加试:2464",
+      "source": "日本数学奥林匹克2010第4题",
+      "question_sha256": "97998b02ef9593d3313c18c5424a299bc5445821c65e54781c63ff71b816a506",
+      "statement_snapshot": "设 $x, y, z$ 是正实数，求证：\n$$ \\frac{1 + xy + xz}{(1 + y + z)^2} + \\frac{1 + yz + yx}{(1 + z + x)^2} + \\frac{1 + zx + zy}{(1 + x + y)^2} \\ge 1. $$",
+      "comparison": "逐项核对数学条件与结论；非官方扫描核验",
+      "match_scope": "same_statement",
+      "candidate_similarity": null
+    },
+    {
+      "occurrence_id": "lingyu-ineq.094",
+      "canonical_id": "aops:20260823205341854079_12492",
+      "bank": "aops",
+      "source_id": "aops:20260823205341854079_12492",
+      "source": "2009 Bulgaria National Olympiad | Bulgaria National Olympiad | National and Regional Contests",
+      "question_sha256": "4566ea201bb2e7d547a8fb6c4123b81ad25faf2d6b3309e12dca46bea81b365f",
+      "statement_snapshot": "证明：若 $ a_{1},a_{2},\\ldots,a_{n}$ 、 $ b_{1},b_{2},\\ldots,b_{n}$ 是任意实数，且 $ c_{1},c_{2},\\ldots,c_{n}$ 是正实数，则 $ \\left(\\sum_{i,j \\equal{} 1}^{n}\\frac {a_{i}a_{j}}{c_{i} \\plus{} c_{j}}\\right)\\left(\\sum_{i,j \\equal{} 1}^{n}\\frac {b_{i}b_{j}}{c_{i} \\plus{} c_{j}}\\right)\\ge \\left(\\sum_{i,j \\equal{} 1}^{n}\\frac {a_{i}b_{j}}{c_{i} \\plus{} c_{j}}\\right)^{2}$ 。",
+      "comparison": "逐项核对数学条件与结论；非官方扫描核验",
+      "match_scope": "same_statement",
+      "candidate_similarity": null
+    },
+    {
+      "occurrence_id": "lingyu-ineq.081",
+      "canonical_id": "aops:20260823205341860704_13281",
+      "bank": "aops",
+      "source_id": "aops:20260823205341860704_13281",
+      "source": "China Team Selection Test | 2008 China Team Selection Test | National and Regional Contests",
+      "question_sha256": "91878f0b2412068c926389a178570a47a437943b9ef74365cd160ea8ac469049",
+      "statement_snapshot": "设 $ 0 < x_{1}\\leq\\frac {x_{2}}{2}\\leq\\cdots\\leq\\frac {x_{n}}{n}, 0 < y_{n}\\leq y_{n \\minus{} 1}\\leq\\cdots\\leq y_{1},$ 证明 $ (\\sum_{k \\equal{} 1}^{n}x_{k}y_{k})^2\\leq(\\sum_{k \\equal{} 1}^{n}y_{k})(\\sum_{k \\equal{} 1}^{n}(x_{k}^2 \\minus{} \\frac {1}{4}x_{k}x_{k \\minus{} 1})y_{k}).$ 其中 $ x_{0} \\equal{} 0.$",
+      "comparison": "逐项核对数学条件与结论；非官方扫描核验",
+      "match_scope": "same_statement",
+      "candidate_similarity": null
+    },
+    {
+      "occurrence_id": "lecture24.functional.026",
+      "canonical_id": "shuzhimi:加试:1305",
+      "bank": "shuzhimi",
+      "source_id": "加试:1305",
+      "source": "IMOSL代数2010第5题",
+      "question_sha256": "d50fe0601cd63a267d7e181b9a2ed7defa8ed2393959c8b23ec3019448acc739",
+      "statement_snapshot": "求所有的函数 $f: \\mathbb{Q}_+ \\to \\mathbb{Q}_+$，使得对任意正有理数 $x, y$，均有\n$$\nf(f(x)^2 y) = x^3 f(xy).\n$$",
+      "comparison": "官方2010 A5右端为 x^3 f(xy)，与讲义所列校勘后的原题一致；上传 x² 版本不是同题面，证明须区分。",
+      "match_scope": "corrected_version",
+      "candidate_similarity": null
     }
   ],
   "relations": [
@@ -4325,6 +4493,18 @@
       "to_id": "lecture24.algebra100.050",
       "relation": "same_problem",
       "note": "两份题面均为 2z(z−1)P′+[(c−n)z+(c+n)]P 的单位圆根保持命题，条件 c≥0 一致。只保留 Algebra 100 Problems 50 主解。"
+    },
+    {
+      "from_id": "lecture24.inequality_training.147",
+      "to_id": "lingyu-ineq.094",
+      "relation": "corrected_statement_reference",
+      "note": "只允许研究查阅修正关系；错误原题不开放默认主解。"
+    },
+    {
+      "from_id": "lecture24.inequality_training.134",
+      "to_id": "ineq.v12.vietnam2008",
+      "relation": "same_problem",
+      "note": "题设、差分目标及黄金比例等号条件一致；复用既有主解。"
     }
   ],
   "conflicts": [
@@ -4461,12 +4641,39 @@
       ]
     },
     {
+      "id": "aops:20260823205341740721_1010",
+      "collection_tags": [
+        "不等式基础真题训练"
+      ],
+      "occurrence_ids": [
+        "lecture24.inequality_training.146"
+      ]
+    },
+    {
+      "id": "aops:20260823205341740921_1034",
+      "collection_tags": [
+        "不等式基础真题训练"
+      ],
+      "occurrence_ids": [
+        "lecture24.inequality_training.142"
+      ]
+    },
+    {
       "id": "aops:20260823205341741748_1123",
       "collection_tags": [
         "不等式基础真题训练"
       ],
       "occurrence_ids": [
         "lecture24.inequality_training.149"
+      ]
+    },
+    {
+      "id": "aops:20260823205341742457_1210",
+      "collection_tags": [
+        "不等式基础真题训练"
+      ],
+      "occurrence_ids": [
+        "lecture24.inequality_training.150"
       ]
     },
     {
@@ -4614,6 +4821,15 @@
       ]
     },
     {
+      "id": "aops:20260823205341854079_12492",
+      "collection_tags": [
+        "凌禹"
+      ],
+      "occurrence_ids": [
+        "lingyu-ineq.094"
+      ]
+    },
+    {
       "id": "aops:20260823205341857514_12901",
       "collection_tags": [
         "复数与多项式2025版·第六讲"
@@ -4650,6 +4866,33 @@
       ]
     },
     {
+      "id": "aops:20260823205341860704_13281",
+      "collection_tags": [
+        "凌禹"
+      ],
+      "occurrence_ids": [
+        "lingyu-ineq.081"
+      ]
+    },
+    {
+      "id": "aops:20260823205341862723_13519",
+      "collection_tags": [
+        "不等式基础真题训练"
+      ],
+      "occurrence_ids": [
+        "basic-ineq.215"
+      ]
+    },
+    {
+      "id": "aops:20260823205341864296_13701",
+      "collection_tags": [
+        "不等式基础真题训练"
+      ],
+      "occurrence_ids": [
+        "lecture24.inequality_training.135"
+      ]
+    },
+    {
       "id": "aops:20260823205341865553_13848",
       "collection_tags": [
         "不等式基础真题训练"
@@ -4659,12 +4902,39 @@
       ]
     },
     {
+      "id": "aops:20260823205341868377_14138",
+      "collection_tags": [
+        "易湃代数一百题"
+      ],
+      "occurrence_ids": [
+        "yipai-algebra.096"
+      ]
+    },
+    {
       "id": "aops:20260823205341890658_16665",
       "collection_tags": [
         "不等式基础真题训练"
       ],
       "occurrence_ids": [
         "lecture24.inequality_training.139"
+      ]
+    },
+    {
+      "id": "aops:20260823205341890666_16666",
+      "collection_tags": [
+        "不等式基础真题训练"
+      ],
+      "occurrence_ids": [
+        "lecture24.inequality_training.140"
+      ]
+    },
+    {
+      "id": "aops:20260823205341897205_17414",
+      "collection_tags": [
+        "不等式基础真题训练"
+      ],
+      "occurrence_ids": [
+        "basic-ineq.175"
       ]
     },
     {
@@ -4701,15 +4971,6 @@
       ],
       "occurrence_ids": [
         "basic-ineq.164"
-      ]
-    },
-    {
-      "id": "basic-ineq.165",
-      "collection_tags": [
-        "不等式基础真题训练"
-      ],
-      "occurrence_ids": [
-        "basic-ineq.165"
       ]
     },
     {
@@ -4782,15 +5043,6 @@
       ],
       "occurrence_ids": [
         "basic-ineq.174"
-      ]
-    },
-    {
-      "id": "basic-ineq.175",
-      "collection_tags": [
-        "不等式基础真题训练"
-      ],
-      "occurrence_ids": [
-        "basic-ineq.175"
       ]
     },
     {
@@ -5010,15 +5262,6 @@
       ]
     },
     {
-      "id": "basic-ineq.215",
-      "collection_tags": [
-        "不等式基础真题训练"
-      ],
-      "occurrence_ids": [
-        "basic-ineq.215"
-      ]
-    },
-    {
       "id": "basic-ineq.219",
       "collection_tags": [
         "不等式基础真题训练"
@@ -5144,6 +5387,15 @@
       ],
       "occurrence_ids": [
         "lecture24.inequality_training.194"
+      ]
+    },
+    {
+      "id": "ineq.v12.vietnam2008",
+      "collection_tags": [
+        "不等式基础真题训练"
+      ],
+      "occurrence_ids": [
+        "lecture24.inequality_training.134"
       ]
     },
     {
@@ -6248,15 +6500,6 @@
       ]
     },
     {
-      "id": "lecture24.functional.026",
-      "collection_tags": [
-        "函数方程专题讲义"
-      ],
-      "occurrence_ids": [
-        "lecture24.functional.026"
-      ]
-    },
-    {
       "id": "lecture24.functional.031",
       "collection_tags": [
         "函数方程专题讲义"
@@ -6365,24 +6608,6 @@
       ]
     },
     {
-      "id": "lecture24.inequality_training.134",
-      "collection_tags": [
-        "不等式基础真题训练"
-      ],
-      "occurrence_ids": [
-        "lecture24.inequality_training.134"
-      ]
-    },
-    {
-      "id": "lecture24.inequality_training.135",
-      "collection_tags": [
-        "不等式基础真题训练"
-      ],
-      "occurrence_ids": [
-        "lecture24.inequality_training.135"
-      ]
-    },
-    {
       "id": "lecture24.inequality_training.137",
       "collection_tags": [
         "不等式基础真题训练"
@@ -6392,30 +6617,12 @@
       ]
     },
     {
-      "id": "lecture24.inequality_training.140",
-      "collection_tags": [
-        "不等式基础真题训练"
-      ],
-      "occurrence_ids": [
-        "lecture24.inequality_training.140"
-      ]
-    },
-    {
       "id": "lecture24.inequality_training.141",
       "collection_tags": [
         "不等式基础真题训练"
       ],
       "occurrence_ids": [
         "lecture24.inequality_training.141"
-      ]
-    },
-    {
-      "id": "lecture24.inequality_training.142",
-      "collection_tags": [
-        "不等式基础真题训练"
-      ],
-      "occurrence_ids": [
-        "lecture24.inequality_training.142"
       ]
     },
     {
@@ -6446,15 +6653,6 @@
       ]
     },
     {
-      "id": "lecture24.inequality_training.146",
-      "collection_tags": [
-        "不等式基础真题训练"
-      ],
-      "occurrence_ids": [
-        "lecture24.inequality_training.146"
-      ]
-    },
-    {
       "id": "lecture24.inequality_training.147",
       "collection_tags": [
         "不等式基础真题训练"
@@ -6470,15 +6668,6 @@
       ],
       "occurrence_ids": [
         "lecture24.inequality_training.148"
-      ]
-    },
-    {
-      "id": "lecture24.inequality_training.150",
-      "collection_tags": [
-        "不等式基础真题训练"
-      ],
-      "occurrence_ids": [
-        "lecture24.inequality_training.150"
       ]
     },
     {
@@ -6626,15 +6815,6 @@
       ]
     },
     {
-      "id": "lecture24.polynomial.054",
-      "collection_tags": [
-        "多项式专题讲义"
-      ],
-      "occurrence_ids": [
-        "lecture24.polynomial.054"
-      ]
-    },
-    {
       "id": "lecture24.polynomial.057",
       "collection_tags": [
         "多项式专题讲义"
@@ -6695,15 +6875,6 @@
       ],
       "occurrence_ids": [
         "lingyu-ineq.080"
-      ]
-    },
-    {
-      "id": "lingyu-ineq.081",
-      "collection_tags": [
-        "凌禹"
-      ],
-      "occurrence_ids": [
-        "lingyu-ineq.081"
       ]
     },
     {
@@ -6794,15 +6965,6 @@
       ],
       "occurrence_ids": [
         "lingyu-ineq.093"
-      ]
-    },
-    {
-      "id": "lingyu-ineq.094",
-      "collection_tags": [
-        "凌禹"
-      ],
-      "occurrence_ids": [
-        "lingyu-ineq.094"
       ]
     },
     {
@@ -6932,6 +7094,15 @@
       ]
     },
     {
+      "id": "shuzhimi:加试:1305",
+      "collection_tags": [
+        "函数方程专题讲义"
+      ],
+      "occurrence_ids": [
+        "lecture24.functional.026"
+      ]
+    },
+    {
       "id": "shuzhimi:加试:1306",
       "collection_tags": [
         "函数方程专题讲义"
@@ -7004,6 +7175,15 @@
       ]
     },
     {
+      "id": "shuzhimi:加试:174",
+      "collection_tags": [
+        "多项式专题讲义"
+      ],
+      "occurrence_ids": [
+        "lecture24.polynomial.054"
+      ]
+    },
+    {
       "id": "shuzhimi:加试:2053",
       "collection_tags": [
         "易湃代数一百题"
@@ -7064,6 +7244,15 @@
       ],
       "occurrence_ids": [
         "lecture24.functional.033"
+      ]
+    },
+    {
+      "id": "shuzhimi:加试:2464",
+      "collection_tags": [
+        "不等式基础真题训练"
+      ],
+      "occurrence_ids": [
+        "basic-ineq.165"
       ]
     },
     {
@@ -7294,15 +7483,6 @@
       ]
     },
     {
-      "id": "yipai-algebra.096",
-      "collection_tags": [
-        "易湃代数一百题"
-      ],
-      "occurrence_ids": [
-        "yipai-algebra.096"
-      ]
-    },
-    {
       "id": "yipai-algebra.097",
       "collection_tags": [
         "易湃代数一百题"
@@ -7328,6 +7508,241 @@
       "occurrence_ids": [
         "yipai-algebra.099"
       ]
+    }
+  ],
+  "external_source_evidence": [
+    {
+      "occurrence_id": "lecture24.functional.005",
+      "source_label": "IMO 2015 P5",
+      "evidence_kind": "official_document",
+      "match_scope": "same_statement",
+      "url": "https://www.imo-official.org/assets/documents/problems/2015/2015_eng.pdf#page=2",
+      "locator": "P5; 同题亦为 IMO Shortlist 2015 A4",
+      "comparison": "实函数定义域和值域以及原方程一致",
+      "bank_id": null,
+      "checked_on": "2026-12-24",
+      "source_aliases": [
+        "IMO Shortlist 2015 A4"
+      ],
+      "additional_url": "https://www.imo-official.org/assets/documents/problems/2015/IMO2015SL.pdf#page=4"
+    },
+    {
+      "occurrence_id": "lecture24.functional.031",
+      "source_label": "IMO Shortlist 2013 A5",
+      "evidence_kind": "official_document",
+      "match_scope": "same_statement",
+      "url": "https://www.imo-official.org/assets/documents/problems/2013/IMO2013SL.pdf#page=3",
+      "locator": "A5",
+      "comparison": "非负整数域及三次迭代方程一致",
+      "bank_id": null,
+      "checked_on": "2026-12-24"
+    },
+    {
+      "occurrence_id": "lecture24.functional.016",
+      "source_label": "Polish Mathematical Olympiad 2018 Final P3",
+      "evidence_kind": "official_document",
+      "match_scope": "same_statement",
+      "url": "https://om.sem.edu.pl/static/app_main/problems/om69_3.pdf#page=1",
+      "locator": "2018-04-18 P3",
+      "comparison": "实函数存在性及参数 c 的方程一致",
+      "bank_id": null,
+      "checked_on": "2026-12-24"
+    },
+    {
+      "occurrence_id": "lecture24.functional.041",
+      "source_label": "Romanian National Olympiad 2016 Grade 10 P2",
+      "evidence_kind": "official_document",
+      "match_scope": "same_statement",
+      "url": "https://ssmr.ro/files/onm2016/subiecte/ONM_2016_Clasa_X.pdf#page=1",
+      "locator": "PDF第1–2页 P2",
+      "comparison": "凸性、次可加性和两问全部一致",
+      "bank_id": null,
+      "checked_on": "2026-12-24"
+    },
+    {
+      "occurrence_id": "complex-poly-l6.013",
+      "source_label": "IMO 2016 P5",
+      "evidence_kind": "official_document",
+      "match_scope": "same_statement",
+      "url": "https://www.imo-official.org/assets/documents/problems/2016/2016_eng.pdf#page=2",
+      "locator": "P5; 同题亦为 IMO Shortlist 2016 A6",
+      "comparison": "4032因式、最少擦去数、每边留项、无实根一致",
+      "bank_id": null,
+      "checked_on": "2026-12-24",
+      "source_aliases": [
+        "IMO Shortlist 2016 A6"
+      ],
+      "additional_url": "https://www.imo-official.org/assets/documents/problems/2016/IMO2016SL.pdf#page=7"
+    },
+    {
+      "occurrence_id": "lecture24.functional.025",
+      "source_label": "All-Russian Mathematical Olympiad 2000 Grade 11 Day 1 P1",
+      "evidence_kind": "contest_archive",
+      "match_scope": "same_statement",
+      "url": "https://problems.ru/view_problem_details_new.php?id=109707",
+      "locator": "00.5.11.1",
+      "comparison": "赛事数据库给出作者、年级和编号；三元函数不等式一致",
+      "bank_id": null,
+      "checked_on": "2026-12-24"
+    },
+    {
+      "occurrence_id": "lecture24.functional.032",
+      "source_label": "Zhautykov Olympiad 2011 P2",
+      "evidence_kind": "contest_archive",
+      "match_scope": "same_statement",
+      "url": "https://www.matol.kz/olympiads/256",
+      "locator": "P2",
+      "comparison": "赛事题目档案，完整等式一致",
+      "bank_id": null,
+      "checked_on": "2026-12-24",
+      "additional_url": "https://matematickitalent.mk/uploads/books/STdWcQiKZUSB-sK3dLrv2A.pdf#page=1"
+    },
+    {
+      "occurrence_id": "lecture24.functional.002",
+      "source_label": "Iran Mathematical Olympiad 2018 Round 2 P4",
+      "evidence_kind": "contest_transcript",
+      "match_scope": "same_statement",
+      "url": "https://artofproblemsolving.com/downloads/printable_post_collections/647701.pdf#page=1",
+      "locator": "P4",
+      "comparison": "AoPS赛事转录，立方和与函数乘积一致",
+      "bank_id": null,
+      "checked_on": "2026-12-24"
+    },
+    {
+      "occurrence_id": "lecture24.functional.010",
+      "source_label": "Korea Mathematical Olympiad 2020 Final P3",
+      "evidence_kind": "contest_transcript",
+      "match_scope": "same_statement",
+      "url": "https://artofproblemsolving.com/downloads/printable_post_collections/1228160.pdf#page=1",
+      "locator": "P3",
+      "comparison": "AoPS赛事转录，正有理数三元约束和函数和一致",
+      "bank_id": null,
+      "checked_on": "2026-12-24"
+    },
+    {
+      "occurrence_id": "lecture24.functional.006",
+      "source_label": "IMO Shortlist 2018 A5",
+      "evidence_kind": "official_document",
+      "match_scope": "restricted_variant",
+      "url": "https://www.imo-official.org/assets/documents/problems/2018/IMO2018SL.pdf#page=5",
+      "locator": "A5",
+      "comparison": "官方值域 R，讲义值域 R>0，属受限版本",
+      "bank_id": "加试:1359",
+      "checked_on": "2026-12-24"
+    },
+    {
+      "occurrence_id": "lecture24.functional.026",
+      "source_label": "IMO Shortlist 2010 A5",
+      "evidence_kind": "official_document",
+      "match_scope": "corrected_version",
+      "url": "https://www.imo-official.org/assets/documents/problems/2010/IMO2010SL.pdf#page=14",
+      "locator": "A5",
+      "comparison": "官方指数为3；讲义明确列出校勘原题，上传指数2不能合并",
+      "bank_id": "加试:1305",
+      "checked_on": "2026-12-24"
+    },
+    {
+      "occurrence_id": "lecture24.functional.027",
+      "source_label": "IMO Shortlist 2018 A1",
+      "evidence_kind": "official_document",
+      "match_scope": "same_statement",
+      "url": "https://www.imo-official.org/assets/documents/problems/2018/IMO2018SL.pdf#page=5",
+      "locator": "A1",
+      "comparison": "原有加试:1355匹配，新增官方题面证据",
+      "bank_id": "加试:1355",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "related_bank_origins": [
+    {
+      "occurrence_id": "lecture24.algebra100.046",
+      "bank": "aops",
+      "source_id": "aops:20260823205341873968_14774",
+      "source": "2007 Korea National Olympiad | Korea National Olympiad | National and Regional Contests",
+      "relation": "parameter_variant",
+      "comparison": "2007 Korea National Olympiad: 初值2007及结论2007改为2020；相同递推，已有证明适用于两版本。",
+      "question_sha256": "0ee1a2297f143efd2ae2682f4bb4e7d6fd98b2592f223f3e2f0a082005139a87",
+      "statement_snapshot": "两个实数数列 $ \\{x_{n}\\}$ 和 $ \\{y_{n}\\}$ 满足以下递推公式；\n\n$ x_{0}\\equal{} 1$ ， $ y_{0}\\equal{} 2007$ \n$ x_{n\\plus{}1}\\equal{} x_{n}\\minus{}(x_{n}y_{n}\\plus{}x_{n\\plus{}1}y_{n\\plus{}1}\\minus{}2)(y_{n}\\plus{}y_{n\\plus{}1})$ ，\n$ y_{n\\plus{}1}\\equal{} y_{n}\\minus{}(x_{n}y_{n}\\plus{}x_{n\\plus{}1}y_{n\\plus{}1}\\minus{}2)(x_{n}\\plus{}x_{n\\plus{}1})$ \n\n则证明：对所有非负整数 $ n$ ，有 $ {x_{n}}^{2}\\leq 2007$ 。"
+    },
+    {
+      "occurrence_id": "lecture24.algebra100.026",
+      "bank": "aops",
+      "source_id": "aops:20260823205341868783_14184",
+      "source": "India IMO Training Camp | 2005 India IMO Training Camp | National and Regional Contests",
+      "relation": "restricted_variant",
+      "comparison": "2005 India IMO Training Camp: 原库系数不全为0，讲义要求全部非零；其他式子一致。",
+      "question_sha256": "ed666ee721f01daa2297291ac5a1cb30a78081da96edbebea4558e6954b7990b",
+      "statement_snapshot": "对于实数 $a,b,c,d$ 不全等于 $0$ ，定义实函数 $f(x) = a +b\\cos{2x} + c\\sin{5x} +d \\cos{8x}$ 。假设对于某个实数 $t$ ，有 $f(t) = 4a$ 。证明存在实数 $s$ ，使得 $f(s)<0$ 。"
+    },
+    {
+      "occurrence_id": "basic-ineq.189",
+      "bank": "aops",
+      "source_id": "aops:20260823205341835393_10325",
+      "source": "Silk Road | International Contests | 2010 Silk Road",
+      "relation": "restricted_variant",
+      "comparison": "2010 Silk Road: 原库d≤1，无a≤1限制；讲义额外限制a≤1。",
+      "question_sha256": "cfa5ed0f00f733aa92c1095deff90bb5ed1c495c2fda531f9627fab765e8d1e7",
+      "statement_snapshot": "对于满足以下条件的正实数 $a, b, c, d,$： $a(c^2 - 1)=b(b^2+c^2)$ 和 $d \\leq 1$ ，证明： $d(a \\sqrt{1-d^2} + b^2 \\sqrt{1+d^2}) \\leq \\frac{(a+b)c}{2}$"
+    },
+    {
+      "occurrence_id": "lecture24.algebra100.048",
+      "bank": "aops",
+      "source_id": "aops:20260823205341763952_3725",
+      "source": "2018 China National Olympiad | 2018 Contests | AoPS Yearly Contest Collections",
+      "relation": "notation_or_statement_variant",
+      "comparison": "2018 CMO候选使用小数部分，讲义明确使用到最近整数的距离。两者不相同。",
+      "question_sha256": "72cba74f61cccaf453a0326d255e941f7d6edb37649ff63a5457abc4e472f46e",
+      "statement_snapshot": "设 $q$ 是一个不是完全立方数的正整数。证明存在一个正常数 $C$，使得对所有自然数 $n$，有 $$ \\{ nq^{\\frac{1}{3}} \\} + \\{ nq^{\\frac{2}{3}} \\} \\geq Cn^{-\\frac{1}{2}} $$，其中 $\\{ x \\}$ 表示 $x$ 的小数部分。"
+    },
+    {
+      "occurrence_id": "lingyu-ineq.091",
+      "bank": "shuzhimi",
+      "source_id": "加试:3665",
+      "source": "俄罗斯数学奥林匹克2017第12题",
+      "relation": "statement_variant",
+      "comparison": "原库a_i、b_i为正实数；讲义a_i为整数且未明确排除零；不将原库证法自动授予讲义。",
+      "question_sha256": "1daa134259f2bf2c731bc6338f441efda2b3a0bd997eb2604be8c323c61afcbe",
+      "statement_snapshot": "设 $a_1, a_2, \\cdots, a_n$ 是正实数. 求证：存在正实数 $b_1, b_2, \\cdots, b_n$，使得\n(1) 对 $1 \\le i \\le n$，$b_i \\ge a_i$；\n(2) 对 $1 \\le i < j \\le n$，$b_i$ 与 $b_j$ 有整数倍关系；\n(3) $b_1 b_2 \\cdots b_n \\le 2^{\\frac{n-1}{2}} a_1 a_2 \\cdots a_n$."
+    },
+    {
+      "occurrence_id": "lingyu-ineq.089",
+      "bank": "aops",
+      "source_id": "aops:20260823205341807573_8630",
+      "source": "2007 IMO Shortlist | International Contests | IMO Shortlist",
+      "relation": "strengthened_bound_variant",
+      "comparison": "2007 IMO Shortlist候选的上界为严格12/25；讲义上界为√2/3（数值更小），两者不是同一结论，讲义加强版尚未复证。",
+      "question_sha256": "9103216013853555264d2f0677a435ca263a6d5855e729f2d06014668d51f8a6",
+      "statement_snapshot": "设 $ a_1, a_2, \\ldots, a_{100}$ 为非负实数，且满足 $ a^2_1 \\plus{} a^2_2 \\plus{} \\ldots \\plus{} a^2_{100} \\equal{} 1.$。证明：\n\\[ a^2_1 \\cdot a_2 \\plus{} a^2_2 \\cdot a_3 \\plus{} \\ldots \\plus{} a^2_{100} \\cdot a_1 < \\frac {12}{25}.\r\n\\]\n作者：马尔钦·库兹马，波兰"
+    },
+    {
+      "occurrence_id": "lecture24.inequality_training.147",
+      "bank": "aops",
+      "source_id": "aops:20260823205341854079_12492",
+      "source": "2009 Bulgaria National Olympiad | Bulgaria National Olympiad | National and Regional Contests",
+      "relation": "misprinted_variant",
+      "comparison": "原库为正确混合项a_i b_j；讲义误录右端为a_i a_j。正确版本与凌禹94完全一致，原错误记录仍隔离。",
+      "question_sha256": "4566ea201bb2e7d547a8fb6c4123b81ad25faf2d6b3309e12dca46bea81b365f",
+      "statement_snapshot": "证明：若 $ a_{1},a_{2},\\ldots,a_{n}$ 、 $ b_{1},b_{2},\\ldots,b_{n}$ 是任意实数，且 $ c_{1},c_{2},\\ldots,c_{n}$ 是正实数，则 $ \\left(\\sum_{i,j \\equal{} 1}^{n}\\frac {a_{i}a_{j}}{c_{i} \\plus{} c_{j}}\\right)\\left(\\sum_{i,j \\equal{} 1}^{n}\\frac {b_{i}b_{j}}{c_{i} \\plus{} c_{j}}\\right)\\ge \\left(\\sum_{i,j \\equal{} 1}^{n}\\frac {a_{i}b_{j}}{c_{i} \\plus{} c_{j}}\\right)^{2}$ 。"
+    },
+    {
+      "occurrence_id": "lecture24.functional.006",
+      "bank": "shuzhimi",
+      "source_id": "加试:1359",
+      "source": "IMOSL代数2018第5题",
+      "relation": "restricted_variant",
+      "comparison": "官方及原库值域R，讲义值域正实数。",
+      "question_sha256": "6a52b4c2e7f777dbb3fcdf308de16b7745851f3802ffe609054155e9828afb07",
+      "statement_snapshot": "求所有的函数 $ f : \\mathbb{R}_+ \\to \\mathbb{R} $，使得对任意正实数 $ x, y $，均有\n$$\n\\left( x + \\frac{1}{x} \\right) f(y) = f(xy) + f\\left( \\frac{y}{x} \\right).\n$$"
+    },
+    {
+      "occurrence_id": "lingyu-ineq.088",
+      "bank": "aops",
+      "source_id": "aops:20260823205341860227_13222",
+      "source": "China Team Selection Test | 2006 China Team Selection Test | National and Regional Contests",
+      "relation": "parameter_generalization",
+      "comparison": "原库正实数且参数固定为1；讲义非负实数及0≤λ≤n。需核对推广，不强行合并。",
+      "question_sha256": "9cb705a6968e1f5b3369290e95c285a5f74d3e99df28395cc487a8e308efb4ac",
+      "statement_snapshot": "$x_{1}, x_{2}, \\cdots, x_{n}$ 是正数，且满足 $\\sum_{i=1}^{n}x_{i}= 1$。证明 \\[\\left( \\sum_{i=1}^{n}\\sqrt{x_{i}}\\right) \\left( \\sum_{i=1}^{n}\\frac{1}{\\sqrt{1+x_{i}}}\\right) \\leq \\frac{n^{2}}{\\sqrt{n+1}}\\]"
     }
   ]
 }

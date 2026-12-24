@@ -99,7 +99,8 @@
     "kind": "source_reported_variant",
     "note": "指数2与3版本答案不同；属讲义校勘声明，未独立核对官方题面。",
     "evidence_or_diagnosis": null,
-    "status": "needs_review"
+    "status": "needs_review",
+    "resolution_v29": "官方题面及原库已比对；指数3版复证完成，指数2版仍独立处理。"
   },
   {
     "case_id": "lecture24.functional.031",
@@ -217,5 +218,40 @@
     "case_id": "lecture24.algebra100.059",
     "kind": "related_bank_variant",
     "note": "IMOSL 2006 A2 是 K=1 的特例；讲义是 K 次卷积推广，保留为相关原题线索，不认定同一题面。"
+  },
+  {
+    "case_id": "lecture24.algebra100.046",
+    "kind": "verified_related_origin",
+    "note": "2007 Korea National Olympiad: 初值2007及结论2007改为2020；相同递推，已有证明适用于两版本。",
+    "source_id": "aops:20260823205341873968_14774",
+    "relation": "parameter_variant"
+  },
+  {
+    "case_id": "lecture24.algebra100.026",
+    "kind": "verified_related_origin",
+    "note": "2005 India IMO Training Camp: 原库系数不全为0，讲义要求全部非零；其他式子一致。",
+    "source_id": "aops:20260823205341868783_14184",
+    "relation": "restricted_variant"
+  },
+  {
+    "case_id": "lecture24.algebra100.048",
+    "kind": "verified_related_origin",
+    "note": "2018 CMO候选使用小数部分，讲义明确使用到最近整数的距离。两者不相同。",
+    "source_id": "aops:20260823205341763952_3725",
+    "relation": "notation_or_statement_variant"
+  },
+  {
+    "case_id": "lecture24.inequality_training.147",
+    "kind": "verified_related_origin",
+    "note": "原库为正确混合项a_i b_j；讲义误录右端为a_i a_j。正确版本与凌禹94完全一致，原错误记录仍隔离。",
+    "source_id": "aops:20260823205341854079_12492",
+    "relation": "misprinted_variant"
+  },
+  {
+    "case_id": "lecture24.functional.006",
+    "kind": "verified_related_origin",
+    "note": "官方及原库值域R，讲义值域正实数。",
+    "source_id": "加试:1359",
+    "relation": "restricted_variant"
   }
 ]

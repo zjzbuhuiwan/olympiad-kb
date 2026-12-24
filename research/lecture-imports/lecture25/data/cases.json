@@ -732,14 +732,22 @@
     "statement": "正数 x,y,z，证明 ∑cyc (1+xy+xz)/(1+y+z)²≥1。",
     "review": "v2.6 第一批逐步数学复导，非专家认证",
     "prerequisites": "初等代数",
-    "original_source": null,
-    "original_source_status": "unconfirmed",
-    "original_bank_id": null,
+    "original_source": "日本数学奥林匹克2010第4题",
+    "original_source_status": "bank_statement_matched",
+    "original_bank_id": "加试:2464",
     "collection_tags": [
       "不等式基础真题训练"
     ],
-    "canonical_candidate_id": "basic-ineq.165",
-    "document_source": "不等式基础真题训练161-170_深度解析.pdf"
+    "canonical_candidate_id": "shuzhimi:加试:2464",
+    "document_source": "不等式基础真题训练161-170_深度解析.pdf",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2464",
+        "source": "日本数学奥林匹克2010第4题",
+        "question_sha256": "97998b02ef9593d3313c18c5424a299bc5445821c65e54781c63ff71b816a506"
+      }
+    ]
   },
   {
     "id": "basic-ineq.166",
@@ -1058,14 +1066,22 @@
     "statement": "正数 a,b,c 满足 abc=8，证明 ∑cyc(a−2)/(a+1)≤0。",
     "review": "v2.6 第一批逐步数学复导，非专家认证",
     "prerequisites": "初等代数",
-    "original_source": null,
-    "original_source_status": "unconfirmed",
-    "original_bank_id": null,
+    "original_source": "2010 Saudi Arabia Pre-TST | Saudi Arabia Pre-TST + Training Tests | National and Regional Contests",
+    "original_source_status": "bank_statement_matched",
+    "original_bank_id": "aops:20260823205341897205_17414",
     "collection_tags": [
       "不等式基础真题训练"
     ],
-    "canonical_candidate_id": "basic-ineq.175",
-    "document_source": "不等式基础真题训练171-180_深度解析.pdf"
+    "canonical_candidate_id": "aops:20260823205341897205_17414",
+    "document_source": "不等式基础真题训练171-180_深度解析.pdf",
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341897205_17414",
+        "source": "2010 Saudi Arabia Pre-TST | Saudi Arabia Pre-TST + Training Tests | National and Regional Contests",
+        "question_sha256": "95567088eee3ff93a489393b293fb1dc90e2a0dbf24390f948d6f8a86a431225"
+      }
+    ]
   },
   {
     "id": "basic-ineq.176",
@@ -1542,7 +1558,16 @@
       "不等式基础真题训练"
     ],
     "canonical_candidate_id": "basic-ineq.189",
-    "document_source": "Inequalities_181-190_Analysis.pdf"
+    "document_source": "Inequalities_181-190_Analysis.pdf",
+    "related_bank_origins": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341835393_10325",
+        "source": "Silk Road | International Contests | 2010 Silk Road",
+        "relation": "restricted_variant",
+        "comparison": "2010 Silk Road: 原库d≤1，无a≤1限制；讲义额外限制a≤1。"
+      }
+    ]
   },
   {
     "id": "basic-ineq.190",
@@ -2077,14 +2102,22 @@
     "statement": "正数 a,b,c，2a²+b²=9c²，证明 2c/a+c/b≥√3。",
     "review": "v2.6 第一批逐步数学复导，非专家认证",
     "prerequisites": "初等代数",
-    "original_source": null,
-    "original_source_status": "unconfirmed",
-    "original_bank_id": null,
+    "original_source": "2011 Estonia Team Selection Test | Estonia Team Selection Test | National and Regional Contests",
+    "original_source_status": "bank_statement_matched",
+    "original_bank_id": "aops:20260823205341862723_13519",
     "collection_tags": [
       "不等式基础真题训练"
     ],
-    "canonical_candidate_id": "basic-ineq.215",
-    "document_source": "不等式基础真题训练211-222_深度解析.pdf"
+    "canonical_candidate_id": "aops:20260823205341862723_13519",
+    "document_source": "不等式基础真题训练211-222_深度解析.pdf",
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341862723_13519",
+        "source": "2011 Estonia Team Selection Test | Estonia Team Selection Test | National and Regional Contests",
+        "question_sha256": "78057c8ccb7202b22b56438ec3fb9642bd139604be1611f0c5f42eef5fe8db25"
+      }
+    ]
   },
   {
     "id": "basic-ineq.216",
@@ -2783,15 +2816,33 @@
     "statement": "等号两侧各为 ∏_{i=1}^{2016}(x−i)。恰擦去 k 个因式，每侧至少留一项，要求所得方程无实数解，求最小 k。",
     "review": "v2.6 第一批逐步数学复导，非专家认证",
     "prerequisites": "初等代数",
-    "original_source": null,
-    "original_source_status": "unconfirmed_in_bank",
+    "original_source": "IMO 2016 P5",
+    "original_source_status": "external_statement_matched",
     "original_bank_id": null,
     "collection_tags": [
       "复数与多项式2025版·第六讲"
     ],
     "canonical_candidate_id": "complex-poly-l6.013",
     "document_source": "complex_polynomials_L6_P9-13.pdf",
-    "source_clue": "IMO 2016 P5 / Shortlist A6 (previous review; not in local bank search results)"
+    "source_clue": "IMO 2016 P5 / Shortlist A6 (previous review; not in local bank search results)",
+    "source_evidence": [
+      {
+        "occurrence_id": "complex-poly-l6.013",
+        "source_label": "IMO 2016 P5",
+        "evidence_kind": "official_document",
+        "match_scope": "same_statement",
+        "url": "https://www.imo-official.org/assets/documents/problems/2016/2016_eng.pdf#page=2",
+        "locator": "P5; 同题亦为 IMO Shortlist 2016 A6",
+        "comparison": "4032因式、最少擦去数、每边留项、无实根一致",
+        "bank_id": null,
+        "checked_on": "2026-12-24",
+        "source_aliases": [
+          "IMO Shortlist 2016 A6"
+        ],
+        "additional_url": "https://www.imo-official.org/assets/documents/problems/2016/IMO2016SL.pdf#page=7"
+      }
+    ],
+    "verified_contest_label": "IMO 2016 P5"
   },
   {
     "id": "lingyu-ineq.076",
@@ -2959,21 +3010,36 @@
     "line_start": 12,
     "line_end": 3,
     "statement_raw": "题目. 设\n                        0 < x1 ≤x2 ≤· · · ≤xn ,    0 < yn ≤· · · ≤y1.\n                                 2        n\n证明（约定x0 = 0）              (                           n     )2  ( n  ) n (        )        ∑    ∑ ∑\n                             xkyk  ≤      yk       x2k −1          yk.                                                     4xkxk−1\n                          k=1            k=1    k=1",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "设 μ_m=(∑_{k≤m}x_k)/m，V_m=∑_{k≤m}(x_k−μ_m)²。对 m≥2 有 V_m−V_{m−1}=(m−1)(x_m−μ_{m−1})²/m。由 x_k/k≤x_m/m 得 μ_{m−1}≤x_m/2、x_{m−1}≤(m−1)x_m/m，故增量≥x_m x_{m−1}/4。于是 V_m≥∑_{k≤m}x_k x_{k−1}/4。记 μ=(∑x_k y_k)/(∑y_k)，d_m=y_m−y_{m+1}≥0，y_{n+1}=0。则 ∑y_k(x_k−μ)²=∑d_m∑_{k≤m}(x_k−μ)²≥∑d_m V_m≥(1/4)∑y_k x_k x_{k−1}。展开加权方差得结论。n≥2 时等号要求 x_k=kx₁（由所有前缀增量取等，d_n>0），且 y₁=…=yₙ（因为不同前缀均值互异，中心项取等迫使 d_m=0 对 m<n）；反之取等。n=1 恒等。",
+    "status": "reviewed_ai",
     "source_text_sha256": "9d7c634604b10af1e424f29556c670782a455cce7362fcc5d67ceeb5f13c2a40",
-    "tags": [],
+    "tags": [
+      "加权方差",
+      "前缀分解",
+      "递减权重"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
     "source_id": "pdf-5a6b33a37ea2d08e8f61",
-    "original_source": null,
-    "original_source_status": "unconfirmed",
-    "original_bank_id": null,
+    "original_source": "China Team Selection Test | 2008 China Team Selection Test | National and Regional Contests",
+    "original_source_status": "bank_statement_matched",
+    "original_bank_id": "aops:20260823205341860704_13281",
     "collection_tags": [
       "凌禹"
     ],
-    "canonical_candidate_id": "lingyu-ineq.081",
-    "document_source": "lingyu81_85_revised.pdf"
+    "canonical_candidate_id": "aops:20260823205341860704_13281",
+    "document_source": "lingyu81_85_revised.pdf",
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341860704_13281",
+        "source": "China Team Selection Test | 2008 China Team Selection Test | National and Regional Contests",
+        "question_sha256": "91878f0b2412068c926389a178570a47a437943b9ef74365cd160ea8ac469049"
+      }
+    ],
+    "statement": "0<x₁≤x₂/2≤…≤xₙ/n，0<yₙ≤…≤y₁，x₀=0。证明 (∑x_k y_k)²≤(∑y_k)∑(x_k²−x_k x_{k−1}/4)y_k。",
+    "prerequisites": "均值、平方和",
+    "review": "v2.9 AI 复导；PDF原页核对"
   },
   {
     "id": "lingyu-ineq.082",
@@ -3192,7 +3258,16 @@
       "凌禹"
     ],
     "canonical_candidate_id": "lingyu-ineq.088",
-    "document_source": "Lingyu_86-90.pdf"
+    "document_source": "Lingyu_86-90.pdf",
+    "related_bank_origins": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341860227_13222",
+        "source": "China Team Selection Test | 2006 China Team Selection Test | National and Regional Contests",
+        "relation": "parameter_generalization",
+        "comparison": "原库正实数且参数固定为1；讲义非负实数及0≤λ≤n。需核对推广，不强行合并。"
+      }
+    ]
   },
   {
     "id": "lingyu-ineq.089",
@@ -3221,7 +3296,16 @@
       "凌禹"
     ],
     "canonical_candidate_id": "lingyu-ineq.089",
-    "document_source": "Lingyu_86-90.pdf"
+    "document_source": "Lingyu_86-90.pdf",
+    "related_bank_origins": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341807573_8630",
+        "source": "2007 IMO Shortlist | International Contests | IMO Shortlist",
+        "relation": "strengthened_bound_variant",
+        "comparison": "2007 IMO Shortlist候选的上界为严格12/25；讲义上界为√2/3（数值更小），两者不是同一结论，讲义加强版尚未复证。"
+      }
+    ]
   },
   {
     "id": "lingyu-ineq.090",
@@ -3279,7 +3363,16 @@
       "凌禹"
     ],
     "canonical_candidate_id": "lingyu-ineq.091",
-    "document_source": "Lingyu_91-95_XeLaTeX.pdf"
+    "document_source": "Lingyu_91-95_XeLaTeX.pdf",
+    "related_bank_origins": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3665",
+        "source": "俄罗斯数学奥林匹克2017第12题",
+        "relation": "statement_variant",
+        "comparison": "原库a_i、b_i为正实数；讲义a_i为整数且未明确排除零；不将原库证法自动授予讲义。"
+      }
+    ]
   },
   {
     "id": "lingyu-ineq.092",
@@ -3369,14 +3462,22 @@
     "statement": "实数 a_i,b_i，正数 c_i。证明 (∑_{i,j}a_i a_j/(c_i+c_j))(∑_{i,j}b_i b_j/(c_i+c_j))≥(∑_{i,j}a_i b_j/(c_i+c_j))²。",
     "review": "v2.6 第一批逐步数学复导，非专家认证",
     "prerequisites": "积分、指数函数、积分柯西",
-    "original_source": null,
-    "original_source_status": "unconfirmed",
-    "original_bank_id": null,
+    "original_source": "2009 Bulgaria National Olympiad | Bulgaria National Olympiad | National and Regional Contests",
+    "original_source_status": "bank_statement_matched",
+    "original_bank_id": "aops:20260823205341854079_12492",
     "collection_tags": [
       "凌禹"
     ],
-    "canonical_candidate_id": "lingyu-ineq.094",
-    "document_source": "Lingyu_91-95_XeLaTeX.pdf"
+    "canonical_candidate_id": "aops:20260823205341854079_12492",
+    "document_source": "Lingyu_91-95_XeLaTeX.pdf",
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341854079_12492",
+        "source": "2009 Bulgaria National Olympiad | Bulgaria National Olympiad | National and Regional Contests",
+        "question_sha256": "4566ea201bb2e7d547a8fb6c4123b81ad25faf2d6b3309e12dca46bea81b365f"
+      }
+    ]
   },
   {
     "id": "lingyu-ineq.095",
@@ -4253,17 +4354,25 @@
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
     "source_id": "pdf-fc8eedf2ff75eba65adb",
-    "original_source": null,
-    "original_source_status": "unconfirmed",
-    "original_bank_id": null,
+    "original_source": "India IMO Training Camp | 2001 India IMO Training Camp | National and Regional Contests",
+    "original_source_status": "bank_statement_matched",
+    "original_bank_id": "aops:20260823205341868377_14138",
     "collection_tags": [
       "易湃代数一百题"
     ],
-    "canonical_candidate_id": "yipai-algebra.096",
+    "canonical_candidate_id": "aops:20260823205341868377_14138",
     "document_source": "易湃代数第91-100题_深度解析.pdf",
     "statement": "实数 a≥3，deg P=n，证明 max_{0≤i≤n+1}|a^i−P(i)|≥1（整数 i）。",
     "prerequisites": "初等代数",
-    "review": "v2.7 AI 数学复导，非独立专家审稿"
+    "review": "v2.7 AI 数学复导，非独立专家审稿",
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341868377_14138",
+        "source": "India IMO Training Camp | 2001 India IMO Training Camp | National and Regional Contests",
+        "question_sha256": "1296b617a522531b3f10f5fc4713dcdd2c8a69f35c7602513a27ec3f87973921"
+      }
+    ]
   },
   {
     "id": "yipai-algebra.097",

@@ -97,3 +97,8 @@ python3 kb.py lecture variants
 `python kb.py lecture lookup "凌禹96" --full` 按题集题号反查统一身份；
 `python kb.py lookup 加试:596 --full` 同时联查原有研究与讲义身份。
 `match_scope=corrected_version` 仅说明校勘后的题面与题库一致；`approved_proofs[].variant` 或 `proof_variants` 明确证明针对哪个版本。原始误录不能共享修订版证明。SQLite 的 `lecture_bank_collections` 提供按原题库 source_id 反查所有题集标签的关系视图。
+
+
+## v2.9 来源证据查询
+
+`python kb.py lecture provenance [收录ID或赛事关键词]` 分栏返回本地题库匹配、公开出处证据及相关变式。`lecture lookup` 支持经核对的赛事题号与正式赛/Shortlist别名。相关版本不得自动合并；公开出处没有本地ID时保持 `original_bank_id` 为空。证据记录中 `corrected_version` 仅指校勘后题面。
