@@ -166,5 +166,68 @@
     "source": "不等式基础真题训练201-210_深度解析.pdf",
     "page_start": 2,
     "page_end": 3
+  },
+  {
+    "case_id": "basic-ineq.166",
+    "kind": "proof_gap_repaired",
+    "note": "讲义逆推仅写 2i−1<a_i²<2i+1，却后续使用更强下界；旧算式也有偏差。本轮以闭区间 [2i,2i+1/(2i)] 重证递推和全部约束。",
+    "source": "不等式基础真题训练161-170_深度解析.pdf",
+    "page_start": 8,
+    "page_end": 10
+  },
+  {
+    "case_id": "lingyu-ineq.093",
+    "kind": "proof_simplified",
+    "note": "两次 AM–GM 直接控制互补变量的几何平均之和；不保留原对数 Jensen 为第二主解。",
+    "source": "Lingyu_91-95_XeLaTeX.pdf",
+    "page_start": 4,
+    "page_end": 5
+  },
+  {
+    "case_id": "lingyu-ineq.082",
+    "kind": "duplicate_variant_linked",
+    "note": "与基础不等式222经取倒数相联系，主解已覆盖严格性及最佳常数。",
+    "source": "lingyu81_85_revised.pdf",
+    "page_start": 3,
+    "page_end": 4
+  },
+  {
+    "case_id": "lingyu-ineq.091",
+    "kind": "domain_ambiguity",
+    "note": "原题允许整数 a_i；零情形原解出现 b_k=0，至少一个商可为0但另一个商无定义。须明确原题允许哪种整除/商解释，以及 b_i 数域，暂不批准整题证明。",
+    "source": "Lingyu_91-95_XeLaTeX.pdf",
+    "page_start": 1,
+    "page_end": 3
+  },
+  {
+    "case_id": "algebra100.037",
+    "kind": "false_statement",
+    "note": "取 φ(z)=z,n=1，β₀=β₁=1，原严格式两边均为2。仅非严格修订可能成立。"
+  },
+  {
+    "case_id": "basic-ineq.201",
+    "candidate": "aops:20260823205341746596_1716",
+    "reason": "原题库左侧四项含平方根，讲义版本不含平方根；不能将−4的证明用于题库原式。",
+    "kind": "bank_statement_conflict",
+    "note": "原题库左侧四项含平方根，讲义版本不含平方根；不能将−4的证明用于题库原式。"
+  },
+  {
+    "case_id": "yipai-algebra.082",
+    "candidate": "aops:20260823205341900715_17812",
+    "reason": "右端复合自变量 x²−x+3 与 x²+2 不同，拒绝相似度匹配。",
+    "kind": "bank_statement_conflict",
+    "note": "右端复合自变量 x²−x+3 与 x²+2 不同，拒绝相似度匹配。"
+  },
+  {
+    "case_id": "lingyu-ineq.098",
+    "candidate": "aops:20260823205341761946_3488",
+    "reason": "原题库目标含总和分母，讲义目标未除以总和；不能合并。",
+    "kind": "bank_statement_conflict",
+    "note": "原题库目标含总和分母，讲义目标未除以总和；不能合并。"
+  },
+  {
+    "case_id": "basic-ineq.186",
+    "kind": "bank_statement_conflict",
+    "note": "原题库候选 2011 Morocco National Olympiad 要求同一个 C 同时满足两个式子；讲义分别求两个最大值。两题有关联，但本轮不认定为完全相同的题面。"
   }
 ]

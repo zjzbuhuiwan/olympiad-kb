@@ -1,10 +1,10 @@
-# Olympiad-KB v2.5
+# Olympiad-KB v2.7
 
 > 中学奥林匹克数学知识库 · 单一当前版本 · 由 Git 管理历史
 
 Olympiad-KB 是面向数学研究者与 AI Agent 的共同基础：它把**原始资料**、**数学知识**、**专题研究**、**教学研究**与**调用程序**分开维护，所有检索只读。
 
-当前主线版本：**2.5.0**（2026-12-24）。
+当前主线版本：**2.7.0**（2026-12-24）。
 
 > v2.1 并入不等式研究 v1.6–v1.8（第 9–12 章）：研究案例 152 → **246**，方法小节覆盖 72 → **115 / 115**；并新增题目身份联查（`kb.py lookup`）、统一检索增强、覆盖率统计（`kb.py coverage`）与自动 Release 产物。
 >
@@ -13,6 +13,12 @@ Olympiad-KB 是面向数学研究者与 AI Agent 的共同基础：它把**原�
 > **v2.3** 完成 v2.2 审核的 P0/P1：25 处跨节研究（24 案）、14 条新推导、72 条旧操作补全、12 份方法档案、25 条类型化方法关系；推导 275 → **289**、操作 709 → **723**。
 >
 > **v2.4 / v2.5** 并入两批讲义导入候选（`research/lecture-imports/`）：**342 个题号位置**（209 + 133）、38 个来源文件、46 条问题/纠错记录、8 条修订线索；默认可见的 AI 复导证明 **21 条**（12 + 9）。**导入身份未跨库去重，不是 canonical 题号，也不是 342 道净新增真题。**
+>
+> **v2.6** 两批讲义统一标签登记：50 条已核原题库关联、17 条跨档关联；合并前轮复核并新复导 17 条，默认可见主解 66 条。
+>
+> **v2.7** 新复导 32 题，默认可见主解 98 条；新增 13 条原题库关联（其中 4 条仅匹配校勘后版本）；打通题库 ID / 题集题号反查与统一 lookup，新增题面版本差异诊断与身份一致性校验。
+
+> 注：`v2.7.0` 完整离线包是**累计快照**（含 v2.6 的内容）；独立的 v2.6 最终快照未随包提供，2.6 的增量以报告与汇总计数形式记录在 `docs/content-review-v26.md` 与 lecture manifest 的 `review_v26` 中。
 
 ## 这个仓库回答什么问题
 
@@ -94,7 +100,7 @@ python3 kb.py research stats
 
 同时保留带版本号的资产（如 `Olympiad-KB-v2.5.0-offline.zip`）；最新版页面见 <https://github.com/zjzbuhuiwan/olympiad-kb/releases/latest>。
 
-## v2.5 数据规模
+## v2.7 数据规模
 
 | 内容 | 数量 | 位置 |
 |---|---:|---|
@@ -108,8 +114,8 @@ python3 kb.py research stats
 | 跨题研究专题 | 87 | `.../profiles.json` |
 | 增补记录 / 数学工具 / 方法档案 / 证明依赖试点 | 15 / 9 / 12 / 3 | `.../supplements.json`、`.../tools.json`、`.../method-research.json`、`.../reviews/proof-research-pilot.json` |
 | 已覆盖方法小节 | 115 / 115 | `.../catalog/sections.json` 的 `research_case_ids` |
-| 讲义导入候选（lecture24 + lecture25） | **342** 题号位置（209 + 133） / 38 来源 / 46 问题 / 8 修订线索 | `research/lecture-imports/` |
-| 其中默认可见 AI 复导证明 | 21（12 + 9；`approved_proofs` / `reviewed_ai`） | `.../lecture-imports/lecture*/data/cases.json` |
+| 讲义导入候选（lecture24 + lecture25） | **342** 题号位置（209 + 133） / 38 来源 / 60 问题 / 8 修订线索 | `research/lecture-imports/` |
+| 其中默认可见 AI 复导证明 | 98（lecture24 36 + lecture25 62；`approved_proofs` / `reviewed_ai`） | `.../lecture-imports/lecture*/data/cases.json` |
 | 题目身份簇（identity） | 283（2 个教学↔研究已关联） | `identity/problems.json` |
 | 文献 | 7 份 PDF | `sources/literature/` |
 | 原始数据库 | 2 份（只读） | `sources/databases/` |
@@ -124,7 +130,7 @@ python3 kb.py research stats
 4. **一题一文件。** 246 道研究题各占 `cases/<稳定 ID>.json`，多人/多 Agent 可以并行修改而不冲突；统一索引由程序自动构建（`cases/index.json` 只记录顺序与 ID）。
 5. **目录合并维护。** 115 节方法目录把 v0.6 的来源字段与 v1.5 的研究字段合并成一份 `sections.json`，不再各自维护两套。
 6. **证据分层。** 数学证明、教学假设、学生实证与审核状态分开存放，不互相替代。
-7. **版本由 Git 管理。** 重要节点用 tag / GitHub Release 标记；历史需要时用 `git checkout <tag>` 查看。v2.5.0 的变更见 [CHANGELOG.md](CHANGELOG.md) 与 [docs/migration-v2.md](docs/migration-v2.md)。
+7. **版本由 Git 管理。** 重要节点用 tag / GitHub Release 标记；历史需要时用 `git checkout <tag>` 查看。v2.7.0 的变更见 [CHANGELOG.md](CHANGELOG.md) 与 [docs/migration-v2.md](docs/migration-v2.md)。
 8. **跨模块身份索引。** `identity/problems.json` 把教学题 ID、研究案例 ID 与题库 source_id 聚成同题簇，用户可用任意一种 ID 或规范化标题 `kb.py lookup` 一次联查。
 9. **自动发行。** 打 tag 后 GitHub Actions 生成并上传 `Olympiad-KB-v<version>-offline.zip`、`.sqlite` 快照与 `SHA256SUMS.txt` 到 Release。
 10. **Skill 按需读取。** `skills/olympiad-kb/SKILL.md` 只是轻量入口，不内嵌数据。
@@ -158,6 +164,8 @@ manifest.json  →  kb.py validate  (CI 中执行)
 
 ## 版本历史
 
+- **v2.7.0** (2026-12-24) — 讲义反查与分批数学复核：默认可见主解 98（36 + 62），原题库关联 63，统一 `kb.py lecture lookup` 与 identity。
+- **v2.6.0** (2026-12-24) — 两批讲义统一身份标签：50 条已核原库关联、17 条跨档关联，66 条默认可见主解（此阶段为 v2.7 完整包内的累计阶段，未单独发离线包）。
 - **v2.5.0** (2026-12-24) — 并入 v2.3.0 内容审校（289 推导 / 723 操作 / 12 方法档案 / 25 方法关系）与 v2.4+v2.5 讲义导入候选（342 题号位置 / 38 来源 / 46 问题 / 8 变式；默认可见 21 条 AI 复导证明）。
 - **v2.3.0** (2026-12-24) — v2.2 审核 P0：25 处跨节研究、14 条新推导、72 条旧操作补全、12 份方法档案与类型化方法关系。
 
@@ -178,3 +186,17 @@ manifest.json  →  kb.py validate  (CI 中执行)
 
 ## v2.3 不等式研究
 `python3 kb.py research methods --section 8.7` 查询方法；`python3 kb.py research method-cases --section 8.9 --relation direct_application` 仅返回已核直接应用，`--relation all` 查看全部已分类关系。普通 search 仍是候选检索。`python3 kb.py research audit` 返回当前审校；旧 v19 索引保留历史。离线首次使用题库前运行 `python3 tools/build_database.py`。所有教学标注为研究假设。
+
+## v2.6 讲义题集与原始题库联查
+`python kb.py lecture origins` 查询已核原库关联；
+`python kb.py lecture memberships --collection 凌禹` 查看收录关系；
+`python kb.py lecture relations` 查看同题及变式；
+`python kb.py lecture list --collection 凌禹 --research` 查看含待审题目的题集记录；
+`python kb.py lecture case lingyu-ineq.096` 解析至已有研究主档。
+`lecture verify` 校验原件与原库题面指纹。
+
+## v2.7 题库反查与分批复核
+`python kb.py lecture lookup 加试:596 --full` 从原题库 ID 反查题集收录及唯一主解；
+`python kb.py lecture lookup "凌禹96" --full` 按题集题号反查统一身份；
+`python kb.py lookup 加试:596 --full` 同时联查原有研究与讲义身份。
+`match_scope=corrected_version` 仅说明校勘后的题面与题库一致；`approved_proofs[].variant` 或 `proof_variants` 明确证明针对哪个版本。原始误录不能共享修订版证明。SQLite 的 `lecture_bank_collections` 提供按原题库 source_id 反查所有题集标签的关系视图。

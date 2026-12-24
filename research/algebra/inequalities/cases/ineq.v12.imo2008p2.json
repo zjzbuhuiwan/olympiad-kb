@@ -137,5 +137,11 @@
       "question_snapshot": "(a) 证明：对所有实数 $x$ 、$y$ 、$z$ ，它们均不同于 $1$ ，且满足 $xyz=1$ ，有 \\[\\frac {x^{2}}{\\left(x \\minus{} 1\\right)^{2}} \\plus{} \\frac {y^{2}}{\\left(y \\minus{} 1\\right)^{2}} \\plus{} \\frac {z^{2}}{\\left(z \\minus{} 1\\right)^{2}} \\geq 1\\] 。\n\n(b) 证明：上述等号对无穷多组有理数三元组 $x$ 、$y$ 、$z$ 成立，其中每个数均不同于 $1$ ，且满足 $xyz=1$ 。\n\n作者：Walther Janous，奥地利"
     }
   ],
-  "annotation_status": "v1.2 detailed"
+  "annotation_status": "v1.2 detailed",
+  "collection_tags": [
+    "不等式基础真题训练"
+  ],
+  "collection_occurrence_ids": [
+    "lecture24.inequality_training.136"
+  ]
 }

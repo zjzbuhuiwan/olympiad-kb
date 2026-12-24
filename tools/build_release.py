@@ -58,7 +58,8 @@ def build_offline_zip(path: Path):
             z.write(ROOT / rel, f"{prefix}/{rel.as_posix()}")
         # convenience entry point at the archive root (content is the normal Skill)
         skill = (ROOT / "skills" / "olympiad-kb" / "SKILL.md").read_text(encoding="utf-8")
-        z.writestr(f"{prefix}/SKILL.md", skill)
+        if Path("SKILL.md") not in files:
+            z.writestr(f"{prefix}/SKILL.md", skill)
     return len(files)
 
 
@@ -117,6 +118,29 @@ def build_snapshot(path: Path):
                         [(_bid, i, json.dumps(x, ensure_ascii=False)) for i, x in enumerate(_b["issues"], 1)])
     con.executemany("insert or replace into lecture_variants(id,data) values(?,?)",
                     [(v["id"], json.dumps(v, ensure_ascii=False)) for v in _lect["lecture25"]["variants"]])
+    _reg = _lecture.load_identity()
+    for _table, _key, _rows in (
+        ("lecture_collection_memberships", "occurrence_id", _reg["memberships"]),
+        ("lecture_bank_matches", "occurrence_id", _reg["bank_matches"]),
+        ("lecture_problem_identities", "id", _reg["canonical_problems"]),
+        ("lecture_problem_relations", "from_id", _reg["relations"]),
+    ):
+        con.execute(f"create table if not exists {_table}(id text primary key, data text not null)")
+        con.executemany(f"insert into {_table} values(?,?)", [(r[_key],json.dumps(r,ensure_ascii=False)) for r in _rows])
+    con.execute("""create view if not exists lecture_trusted_cases as
+        select * from lecture_cases where
+        (batch='lecture24' and json_array_length(json_extract(data,'$.approved_proofs'))>0)
+        or (batch='lecture25' and json_extract(data,'$.status')='reviewed_ai')""")
+    con.execute("""create view if not exists lecture_bank_collections as
+        select distinct json_extract(b.data,'$.bank') as bank,
+               json_extract(b.data,'$.source_id') as source_id,
+               json_extract(b.data,'$.canonical_id') as canonical_id,
+               json_extract(b.data,'$.match_scope') as match_scope,
+               json_extract(m.data,'$.collection') as collection,
+               json_extract(m.data,'$.number') as collection_number,
+               m.id as occurrence_id
+        from lecture_bank_matches b join lecture_collection_memberships m
+        on json_extract(b.data,'$.canonical_id')=json_extract(m.data,'$.canonical_id')""")
     meta = {"version": version.__version__, "generated": "2026-12-24",
             "source": "https://github.com/zjzbuhuiwan/olympiad-kb",
             "counts": json.dumps(store.load_manifest().get("counts", {}), ensure_ascii=False),

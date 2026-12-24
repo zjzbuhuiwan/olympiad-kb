@@ -120,5 +120,11 @@
       "question_snapshot": "设非负实数 $x_1, x_2, \\cdots, x_{100}$ 满足：对 $1 \\le i \\le 100$，有 $x_i + x_{i+1} + x_{i+2} \\le 1$，其中 $x_{101} = x_1, x_{102} = x_2$. 求 $\\sum_{i=1}^{100} x_i x_{i+2}$ 的最大值."
     }
   ],
-  "annotation_status": "v1.2 detailed"
+  "annotation_status": "v1.2 detailed",
+  "collection_tags": [
+    "不等式基础真题训练"
+  ],
+  "collection_occurrence_ids": [
+    "lecture24.inequality_training.194"
+  ]
 }

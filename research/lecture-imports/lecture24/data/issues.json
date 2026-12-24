@@ -46,14 +46,16 @@
     "kind": "source_reported_variant",
     "note": "迭代次数记号差异；属讲义校勘声明，未独立核对官方题面。",
     "evidence_or_diagnosis": null,
-    "status": "needs_review"
+    "status": "needs_review",
+    "resolution_v27": "已复导原题库核对的正式版本；上传字面误录仍不作为正确题面。"
   },
   {
     "case_id": "lecture24.functional.015",
     "kind": "source_reported_variant",
     "note": "竞赛年份题号更正；属讲义校勘声明，未独立核对官方题面。",
     "evidence_or_diagnosis": null,
-    "status": "needs_review"
+    "status": "needs_review",
+    "resolution_v27": "本轮已独立复导；原始校勘记录仍保留。"
   },
   {
     "case_id": "lecture24.functional.019",
@@ -81,14 +83,16 @@
     "kind": "source_reported_variant",
     "note": "公式差异改变结论；属讲义校勘声明，未独立核对官方题面。",
     "evidence_or_diagnosis": null,
-    "status": "needs_review"
+    "status": "needs_review",
+    "resolution_v27": "已复导原题库核对的正式版本；上传字面误录仍不作为正确题面。"
   },
   {
     "case_id": "lecture24.functional.024",
     "kind": "source_reported_variant",
     "note": "加强结论待复证；属讲义校勘声明，未独立核对官方题面。",
     "evidence_or_diagnosis": null,
-    "status": "needs_review"
+    "status": "needs_review",
+    "resolution_v27": "本轮已独立复导；原始校勘记录仍保留。"
   },
   {
     "case_id": "lecture24.functional.026",
@@ -109,7 +113,8 @@
     "kind": "source_reported_variant",
     "note": "迭代次数 n 与 f(n) 不同；属讲义校勘声明，未独立核对官方题面。",
     "evidence_or_diagnosis": null,
-    "status": "needs_review"
+    "status": "needs_review",
+    "resolution_v27": "已复导原题库核对的正式版本；上传字面误录仍不作为正确题面。"
   },
   {
     "case_id": "lecture24.functional.040",
@@ -173,5 +178,34 @@
     "note": "原文缺少明确的非零整数解存在性陈述，待校勘。",
     "evidence_or_diagnosis": null,
     "status": "needs_review"
+  },
+  {
+    "case_id": "lecture24.algebra100.037",
+    "kind": "false_statement",
+    "note": "取 φ(z)=z,n=1，β₀=β₁=1，原严格式两边均为2。仅非严格修订可能成立。"
+  },
+  {
+    "case_id": "lecture24.algebra100.042",
+    "kind": "false_statement",
+    "note": "与第二批同题，原题单位圆条件不能推出周期。反例为 α=√2，f(x)=cos(2παx)+cos(2π(α+1)x)，对应特征多项式 z²−2cos(2πα)z+1。"
+  },
+  {
+    "case_id": "lecture24.algebra100.038",
+    "kind": "primary_proof_replaced",
+    "note": "复向量恒等式替代球面立体投影主解；旧 PDF/资料保留；不重复统计证明。"
+  },
+  {
+    "case_id": "lecture24.inequality_training.137",
+    "candidate": "加试:1292",
+    "reason": "题库结论为严格小于，讲义错误题面为严格大于；仅为可能的原始出处线索。",
+    "kind": "bank_statement_conflict",
+    "note": "题库结论为严格小于，讲义错误题面为严格大于；仅为可能的原始出处线索。"
+  },
+  {
+    "case_id": "lecture24.functional.006",
+    "candidate": "加试:1359",
+    "reason": "题库值域为R，讲义值域为正实数；属于不同版本，待专项核对。",
+    "kind": "bank_statement_conflict",
+    "note": "题库值域为R，讲义值域为正实数；属于不同版本，待专项核对。"
   }
 ]

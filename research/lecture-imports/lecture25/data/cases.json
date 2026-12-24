@@ -18,7 +18,15 @@
       "讲义标为修订旧题；旧题版本未提供，暂不替换旧档。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-53c4d25593b08da4a1f6"
+    "source_id": "pdf-53c4d25593b08da4a1f6",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "代数竞赛四题（2026-11）"
+    ],
+    "canonical_candidate_id": "algebra-four-202611.001",
+    "document_source": "代数竞赛四题_修订与新题_完整解析.pdf"
   },
   {
     "id": "algebra-four-202611.002",
@@ -37,7 +45,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-53c4d25593b08da4a1f6"
+    "source_id": "pdf-53c4d25593b08da4a1f6",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "代数竞赛四题（2026-11）"
+    ],
+    "canonical_candidate_id": "algebra-four-202611.002",
+    "document_source": "代数竞赛四题_修订与新题_完整解析.pdf"
   },
   {
     "id": "algebra-four-202611.003",
@@ -56,7 +72,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-53c4d25593b08da4a1f6"
+    "source_id": "pdf-53c4d25593b08da4a1f6",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "代数竞赛四题（2026-11）"
+    ],
+    "canonical_candidate_id": "algebra-four-202611.003",
+    "document_source": "代数竞赛四题_修订与新题_完整解析.pdf"
   },
   {
     "id": "algebra-four-202611.004",
@@ -75,7 +99,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-53c4d25593b08da4a1f6"
+    "source_id": "pdf-53c4d25593b08da4a1f6",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "代数竞赛四题（2026-11）"
+    ],
+    "canonical_candidate_id": "algebra-four-202611.004",
+    "document_source": "代数竞赛四题_修订与新题_完整解析.pdf"
   },
   {
     "id": "algebra100.036",
@@ -89,14 +121,23 @@
     "line_end": 32,
     "statement_raw": "题目\n\n  给定正整数m, n, p，满足m ≤n ≤p，以及正实数a, x1, . . . , xp。证明\n                                !−ma\n          X X      X Y                       p                          p\n                nma                     xi    ≤               x−aj   .             m                     n\n                                        I⊆{1,...,p}   i∈I                      J⊆{1,...,p} j∈J\n                                     |I|=n                         |J|=m",
     "proof": null,
-    "status": "pending_review",
+    "status": "linked_variant",
     "source_text_sha256": "8dd578ef90586867cf0bd5aa3ed9f4673c74f36147b0bfdc5574c4e79828b70c",
     "tags": [],
     "notes": [
       "上一批代数100题1–89存在同编号记录；需按完整题面核对，暂不计为净新增。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-6def0fe2eb5439b9d6eb"
+    "source_id": "pdf-6def0fe2eb5439b9d6eb",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ],
+    "canonical_candidate_id": "lecture24.algebra100.036",
+    "document_source": "Algebra_100_Problems_36-40_Rewritten.pdf",
+    "primary_reference": "lecture24.algebra100.036"
   },
   {
     "id": "algebra100.037",
@@ -110,14 +151,22 @@
     "line_end": 31,
     "statement_raw": "题目\n\n  设\n               X∞\n                                     φ(z) =    akzk\n                                             k=1\n\n在z = 0 附近解析，令\n                X∞\n                                ψ(z) = eφ(z) =    βkzk.\n                                                k=0\n\n原题声称对n ≥1，\n                               \"                          #\n     Xn        Xn                                       1                        |βk|2 < (n + 1) exp          (n + 1 −k)  k|ak|2 −1      .\n                               n + 1                      k\n                 k=0                         k=1\n\n  题面辨析。原题印刷的是严格不等号，但它并不总成立。取φ(z) = z，则β0 = β1 = 1；当\nn = 1 时两边均为2。因此正确结论应将“<” 改为“≤”。以下证明修正后的命题，并给出完整取等\n条件。",
     "proof": null,
-    "status": "pending_review",
+    "status": "false_original",
     "source_text_sha256": "de451aceeef2cf7afb2e7166fa79bfc67d313573722b02f5bc86438ba3b599e1",
     "tags": [],
     "notes": [
       "上一批代数100题1–89存在同编号记录；需按完整题面核对，暂不计为净新增。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-6def0fe2eb5439b9d6eb"
+    "source_id": "pdf-6def0fe2eb5439b9d6eb",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ],
+    "canonical_candidate_id": "lecture24.algebra100.037",
+    "document_source": "Algebra_100_Problems_36-40_Rewritten.pdf"
   },
   {
     "id": "algebra100.038",
@@ -130,8 +179,8 @@
     "line_start": 32,
     "line_end": 47,
     "statement_raw": "题目\n\n   设x, y, z 是三个复数，定义\n\n                                                   |x −y|\n                                 d(x, y) = p                              .\n                                            (1 + |x|2)(1 + |y|2)\n\n求证\n                                    d(x, y) ≤d(x, z) + d(z, y).",
-    "proof": "乘以公共正因子 √[(1+|x|²)(1+|y|²)(1+|z|²)] 后，利用 C² 中的向量恒等式 (x−y,z(x−y))=(x−z,y(x−z))+(z−y,x(z−y))。取欧氏范数并用三角不等式，得到 |x−y|√(1+|z|²)≤|x−z|√(1+|y|²)+|z−y|√(1+|x|²)。除以公共因子即证。",
-    "status": "replacement_candidate",
+    "proof": null,
+    "status": "linked_variant",
     "source_text_sha256": "d4738bb51ddcc6fe3fd9a373e3d2f54095bab44bbf128877be86f4bb11609d1a",
     "tags": [
       "复向量",
@@ -146,7 +195,16 @@
     "review": "本轮逐步复导；非独立专家审稿",
     "possible_existing_id": "v2.4 algebra100 第38题（旧实际 ID 待核）",
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-6def0fe2eb5439b9d6eb"
+    "source_id": "pdf-6def0fe2eb5439b9d6eb",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ],
+    "canonical_candidate_id": "lecture24.algebra100.038",
+    "document_source": "Algebra_100_Problems_36-40_Rewritten.pdf",
+    "primary_reference": "lecture24.algebra100.038"
   },
   {
     "id": "algebra100.039",
@@ -160,14 +218,23 @@
     "line_end": 3,
     "statement_raw": "题目\n\n  若非实数z 满足Re(z) ≥1，那么对任意正整数n，证明\n\n                                    |zn+1 −1| > |z|n|z −1|.",
     "proof": null,
-    "status": "pending_review",
+    "status": "linked_variant",
     "source_text_sha256": "56af426f7e9b8c42d39bf9a8cf97d96f25ca1532a9ced6c67f76af51158bf278",
     "tags": [],
     "notes": [
       "上一批代数100题1–89存在同编号记录；需按完整题面核对，暂不计为净新增。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-6def0fe2eb5439b9d6eb"
+    "source_id": "pdf-6def0fe2eb5439b9d6eb",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ],
+    "canonical_candidate_id": "lecture24.algebra100.039",
+    "document_source": "Algebra_100_Problems_36-40_Rewritten.pdf",
+    "primary_reference": "lecture24.algebra100.039"
   },
   {
     "id": "algebra100.040",
@@ -181,14 +248,23 @@
     "line_end": 64,
     "statement_raw": "题目\n\n   设a, b, c > 0，且一元二次方程\n                                    ax2 + bx + c = 0\n\n有两个不相等的实数根。数列{an}, {bn} 满足\n\n                                b0 = ca0 > 0,     b1 = ca1 −ba0 > 0,\n\n以及\n                             bn = aan−2 −ban−1 + can,    n ≥2.\n\n若对所有n ≥0 都有bn > 0，是否必有an > 0？",
     "proof": null,
-    "status": "pending_review",
+    "status": "linked_variant",
     "source_text_sha256": "b5b4f1bcb7db45d88d8eefc9e428932e476a302e29fb67816906ebb031251d01",
     "tags": [],
     "notes": [
       "上一批代数100题1–89存在同编号记录；需按完整题面核对，暂不计为净新增。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-6def0fe2eb5439b9d6eb"
+    "source_id": "pdf-6def0fe2eb5439b9d6eb",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ],
+    "canonical_candidate_id": "lecture24.algebra100.040",
+    "document_source": "Algebra_100_Problems_36-40_Rewritten.pdf",
+    "primary_reference": "lecture24.algebra100.040"
   },
   {
     "id": "algebra100.041",
@@ -209,7 +285,15 @@
       "上一批代数100题1–89存在同编号记录；需按完整题面核对，暂不计为净新增。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-ddfdb1d409c34a537f10"
+    "source_id": "pdf-ddfdb1d409c34a537f10",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ],
+    "canonical_candidate_id": "lecture24.algebra100.041",
+    "document_source": "Algebra100Problems_41-45题解析_教学修订版.pdf"
   },
   {
     "id": "algebra100.042",
@@ -231,7 +315,15 @@
       "上一批代数100题1–89存在同编号记录；需按完整题面核对，暂不计为净新增。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-ddfdb1d409c34a537f10"
+    "source_id": "pdf-ddfdb1d409c34a537f10",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ],
+    "canonical_candidate_id": "lecture24.algebra100.042",
+    "document_source": "Algebra100Problems_41-45题解析_教学修订版.pdf"
   },
   {
     "id": "algebra100.043",
@@ -252,7 +344,15 @@
       "上一批代数100题1–89存在同编号记录；需按完整题面核对，暂不计为净新增。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-ddfdb1d409c34a537f10"
+    "source_id": "pdf-ddfdb1d409c34a537f10",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ],
+    "canonical_candidate_id": "lecture24.algebra100.043",
+    "document_source": "Algebra100Problems_41-45题解析_教学修订版.pdf"
   },
   {
     "id": "algebra100.044",
@@ -273,7 +373,15 @@
       "上一批代数100题1–89存在同编号记录；需按完整题面核对，暂不计为净新增。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-ddfdb1d409c34a537f10"
+    "source_id": "pdf-ddfdb1d409c34a537f10",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ],
+    "canonical_candidate_id": "lecture24.algebra100.044",
+    "document_source": "Algebra100Problems_41-45题解析_教学修订版.pdf"
   },
   {
     "id": "algebra100.045",
@@ -287,14 +395,23 @@
     "line_end": 50,
     "statement_raw": "题目 设𝑎𝑖> 0 (1 ≤𝑖≤𝑛)，记\n                   𝑛                  𝑎𝑖\n       𝐴= ∑ 𝑎𝑖,   𝑥𝑖=            ,   𝜎𝑘= ∑     𝑥𝑖1 ⋯𝑥𝑖𝑘.\n                      𝑖=1        𝐴−𝑎𝑖           1≤𝑖1<⋯<𝑖𝑘≤𝑛\n证明𝑇𝑘= (𝑛−1)𝑘𝜎𝑘/(𝑛𝑘) 单调不增。\n取𝑛≥2, 1 ≤𝑘≤𝑛。若𝑛= 1，分母为零。为何从𝑘= 1 开始，见下例。",
     "proof": null,
-    "status": "pending_review",
+    "status": "linked_variant",
     "source_text_sha256": "c0a33a4f967480a6beb9be754c5b924f43dc5dd47160380e2efdc959489681c3",
     "tags": [],
     "notes": [
       "上一批代数100题1–89存在同编号记录；需按完整题面核对，暂不计为净新增。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-ddfdb1d409c34a537f10"
+    "source_id": "pdf-ddfdb1d409c34a537f10",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ],
+    "canonical_candidate_id": "lecture24.algebra100.045",
+    "document_source": "Algebra100Problems_41-45题解析_教学修订版.pdf",
+    "primary_reference": "lecture24.algebra100.045"
   },
   {
     "id": "algebra100.096",
@@ -313,7 +430,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-6fab0f135c3df8e8ab2d"
+    "source_id": "pdf-6fab0f135c3df8e8ab2d",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ],
+    "canonical_candidate_id": "algebra100.096",
+    "document_source": "Algebra_96-100.pdf"
   },
   {
     "id": "algebra100.097",
@@ -332,7 +457,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-6fab0f135c3df8e8ab2d"
+    "source_id": "pdf-6fab0f135c3df8e8ab2d",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ],
+    "canonical_candidate_id": "algebra100.097",
+    "document_source": "Algebra_96-100.pdf"
   },
   {
     "id": "algebra100.098",
@@ -351,7 +484,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-6fab0f135c3df8e8ab2d"
+    "source_id": "pdf-6fab0f135c3df8e8ab2d",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ],
+    "canonical_candidate_id": "algebra100.098",
+    "document_source": "Algebra_96-100.pdf"
   },
   {
     "id": "algebra100.099",
@@ -364,13 +505,28 @@
     "line_start": 5,
     "line_end": 4,
     "statement_raw": "题目设z1, . . . , zn ∈C，n ≥2，且z1 + · · · + zn = 0。定义\n       v\n       u n       u X\n       ∥Z∥= t    |zk|2,   min |∆Z| = min |z2 −z1|, |z3 −z2|, . . . , |zn −zn−1|  .\n                   k=1\n\n求β(n) 的最大值，使得∥Z∥≥β(n) min |∆Z|。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "设 p=⌈n/2⌉,q=⌊n/2⌋，奇偶位模长均值分别 U,W。相邻两模长和≥d。偶数 n 时直接相邻配对得 U+W≥d；奇数 n 时依次留出每一个奇数位，左右分别相邻配成 q 对，汇总 p 次配对得 q∑奇|z_i|+p∑偶|z_i|≥pqd，仍得 U+W≥d。柯西给 ∑|z_i|²≥pU²+qW²≥pq(U+W)²/n≥pqd²/n。奇数位取 q/n，偶数位取−p/n，总和0，相邻距1，平方和 pq/n，故 β=√(pq/n)。d>0 取等要求两组模长分别恒定、pU=qW、U+W=d，且所有相邻两数反向，故等号构型为上述交替构造乘任意非零复数；d=0 仅全零取等。",
+    "status": "reviewed_ai",
     "source_text_sha256": "8d3ee648fdc2ebbe9cd288e40fcfc90b0b3322ec3923a32f864d731d7190bac2",
-    "tags": [],
+    "tags": [
+      "交替匹配",
+      "分组柯西",
+      "锐性"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-6fab0f135c3df8e8ab2d"
+    "source_id": "pdf-6fab0f135c3df8e8ab2d",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ],
+    "canonical_candidate_id": "algebra100.099",
+    "document_source": "Algebra_96-100.pdf",
+    "statement": "n≥2，复数 z_i 和为0，令 d=min_{1≤i<n}|z_{i+1}−z_i|，求最佳 β(n) 使 √(∑|z_i|²)≥β(n)d。",
+    "prerequisites": "复数模、柯西",
+    "review": "v2.7 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "algebra100.100",
@@ -389,7 +545,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-6fab0f135c3df8e8ab2d"
+    "source_id": "pdf-6fab0f135c3df8e8ab2d",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ],
+    "canonical_candidate_id": "algebra100.100",
+    "document_source": "Algebra_96-100.pdf"
   },
   {
     "id": "basic-ineq.161",
@@ -402,13 +566,36 @@
     "line_start": 4,
     "line_end": 41,
     "statement_raw": "题目 正实数a, b, c 满足ab + bc + ca ≤3abc。证明\n\n      r    r    r\n               a2 + b2      b2 + c2      c2 + a2    √ √    √    √\n             +      +      + 3 ≤  2  a + b +  b + c +  c + a  .\n              a + b        b + c        c + a",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "由柯西，√[(a²+b²)/(a+b)]+√[2ab/(a+b)]≤√[2(a+b)]。记 u,v,w 为三个循环的第二根式，则 ∑1/u²=∑1/a≤3，柯西得 ∑1/u≤3，再用 (∑u)(∑1/u)≥9 得 ∑u≥3。相加即证；取等要求 a=b=c 且 u=v=w=1，即全1。",
+    "status": "reviewed_ai",
     "source_text_sha256": "68f0db0d53ad6cba4ccd773d6d21fbf846ccca901ec52906e113a332a05e7ade",
-    "tags": [],
+    "tags": [
+      "根式补项",
+      "调和均值",
+      "柯西"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-d2797797a4164f7f77bb"
+    "source_id": "pdf-d2797797a4164f7f77bb",
+    "original_source": "IMOSL代数2009第4题",
+    "original_source_status": "bank_statement_matched",
+    "original_bank_id": "加试:1297",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "shuzhimi:加试:1297",
+    "document_source": "不等式基础真题训练161-170_深度解析.pdf",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1297",
+        "source": "IMOSL代数2009第4题",
+        "question_sha256": "e8608639c80ebd597f9e813763b4813f0e44bd428f310d2334cedb4b79ae6fa7"
+      }
+    ],
+    "statement": "正数 a,b,c 满足 ab+bc+ca≤3abc，证明 ∑cyc√[(a²+b²)/(a+b)]+3≤√2∑cyc√(a+b)。",
+    "prerequisites": "初等代数",
+    "review": "v2.7 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "basic-ineq.162",
@@ -421,13 +608,28 @@
     "line_start": 42,
     "line_end": 40,
     "statement_raw": "题目  设a1, . . . , an（n ≥3）为实数，an+1 = a1，且M = maxi ai、m = mini ai。证明\n\n         Xn  Xn        jn k\n                                 a2i −    aiai+1 ≤   (M −m)2.                                               2\n                                 i=1      i=1",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "左边为 (1/2)∑(a_i−a_{i+1})²。若 M=m 显然；否则逐个固定其余坐标，关于当前坐标的平方和为凸二次函数，可将其改为区间端点 m 或 M 而不减小平方和。最终得到二值循环；变号边数为偶数，最多 2⌊n/2⌋，每条贡献 (M−m)²。交替排列（奇数长度留一条同值边）达到上界。",
+    "status": "reviewed_ai",
     "source_text_sha256": "69cafdff0fdca4c709c3fb78f725adea500e816aa1cc4f0abdeb7103319c1fef",
-    "tags": [],
+    "tags": [
+      "逐坐标凸性",
+      "二值化",
+      "循环最大割"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-d2797797a4164f7f77bb"
+    "source_id": "pdf-d2797797a4164f7f77bb",
+    "statement": "n≥3，实数 a_i 循环编号，M=max a_i，m=min a_i。证明 ∑a_i²−∑a_i a_{i+1}≤⌊n/2⌋(M−m)²。",
+    "review": "v2.6 第一批逐步数学复导，非专家认证",
+    "prerequisites": "初等代数",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.162",
+    "document_source": "不等式基础真题训练161-170_深度解析.pdf"
   },
   {
     "id": "basic-ineq.163",
@@ -446,7 +648,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-d2797797a4164f7f77bb"
+    "source_id": "pdf-d2797797a4164f7f77bb",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.163",
+    "document_source": "不等式基础真题训练161-170_深度解析.pdf"
   },
   {
     "id": "basic-ineq.164",
@@ -459,13 +669,28 @@
     "line_start": 4,
     "line_end": 20,
     "statement_raw": "题目 对任意正实数a, b, c，证明\n\n                                               1                                     1                                                        1   ≥9                       (ab + bc + ca)                           +                                 +                                     (a + b)2    (b + c)2    (c + a)2     4.",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "记 q=ab+bc+ca,D=(a+b)²(b+c)²(c+a)²>0。展开恒等式 D(4q∑cyc1/(a+b)²−9)=∑cyc ab(a−b)²(4a²+7ab+4b²)+2abc∑cyc a(a−b)(a−c)。第一项逐项非负；第二个循环和是对称式，设 a≥b≥c 后等于 (a−b)²(a+b−c)+c(a−c)(b−c)≥0。故结论。正数下第一项为零恰全相等，且此时原式取等。恒等式已用符号展开额外核验。",
+    "status": "reviewed_ai",
     "source_text_sha256": "671b96bbedc8fb0276c58bae46a2902b8f4af2d295724add918189276736089a",
-    "tags": [],
+    "tags": [
+      "通分",
+      "平方差",
+      "Schur"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-d2797797a4164f7f77bb"
+    "source_id": "pdf-d2797797a4164f7f77bb",
+    "statement": "正数 a,b,c，证明 (ab+bc+ca)∑cyc 1/(a+b)²≥9/4。",
+    "review": "v2.6 第一批逐步数学复导，非专家认证",
+    "prerequisites": "初等代数",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.164",
+    "document_source": "不等式基础真题训练161-170_深度解析.pdf"
   },
   {
     "id": "basic-ineq.165",
@@ -478,13 +703,28 @@
     "line_start": 21,
     "line_end": 16,
     "statement_raw": "题目 设x, y, z > 0，证明\n\n                       1 + xy + xz   1 + yz + yx   1 + zx + zy\n                      +        +          ≥1.\n                          (1 + y + z)2   (1 + z + x)2   (1 + x + y)2",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "对 x,t>0，(1+xt)(x+t)−x(1+t)²=t(x−1)²≥0。除以正分母得 (1+xt)/(1+t)²≥x/(x+t)。令 t=y+z 并循环相加，右侧为1。等号当且仅当 x=y=z=1。",
+    "status": "reviewed_ai",
     "source_text_sha256": "398d5c890bec716c232841fd3750594ca6fb48488720e2dcd9a10f97b6f04963",
-    "tags": [],
+    "tags": [
+      "逐项放缩",
+      "目标分母",
+      "平方余量"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-d2797797a4164f7f77bb"
+    "source_id": "pdf-d2797797a4164f7f77bb",
+    "statement": "正数 x,y,z，证明 ∑cyc (1+xy+xz)/(1+y+z)²≥1。",
+    "review": "v2.6 第一批逐步数学复导，非专家认证",
+    "prerequisites": "初等代数",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.165",
+    "document_source": "不等式基础真题训练161-170_深度解析.pdf"
   },
   {
     "id": "basic-ineq.166",
@@ -497,13 +737,38 @@
     "line_start": 17,
     "line_end": 49,
     "statement_raw": "题目  设a1, . . . , a2010 为正实数，且任意不同的i, j ∈{1, . . . , 2010} 都满足\n\n                                             aiaj ≤i + j.\n\n求乘积a1a2 · · · a2010 的最大值，并证明之。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "相邻奇偶配对得上界 ∏_{k=1}^{1005}(4k−1)。构造 a_2009=√4018，a_2010=4019/a_2009，逆向定义 a_i=(2i+1)/a_{i+1}。于是所有相邻乘积等于2i+1。证明对1≤i≤2009，2i≤a_i²≤2i+1/(2i)：末项成立；若 2i+2≤a_{i+1}²≤2i+2+1/(2i+2)，则 a_i²≤(2i+1)²/(2i+2)=2i+1/(2i+2)，且 (2i+1)²≥2i(2i+2+1/(2i+2))，故下界成立。由 a_{i+1}²≥2i+2 得 a_i a_{i+2}=(2i+1)(2i+3)/a_{i+1}²<2i+2。对距离 j−i≥3 归纳，a_i a_j=a_i a_{j−2}(2j−1)/(2j−3)≤(i+j−2)(2j−1)/(2j−3)<i+j，末个差为 2(j−i−1)/(2j−3)>0。故构造满足全部约束并达到上界。",
+    "status": "reviewed_ai",
     "source_text_sha256": "5ffee72cbcb8c5d9605ed3836e9a7c1ff2964dd184c2eaa717152044534a0993",
-    "tags": [],
-    "notes": [],
+    "tags": [
+      "配对上界",
+      "递推构造",
+      "区间不变量"
+    ],
+    "notes": [
+      "讲义逆推仅写 2i−1<a_i²<2i+1，却后续使用更强下界；旧算式也有偏差。本轮以闭区间 [2i,2i+1/(2i)] 重证递推和全部约束。"
+    ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-d2797797a4164f7f77bb"
+    "source_id": "pdf-d2797797a4164f7f77bb",
+    "statement": "2010个正数 a_i 满足不同 i,j 时 a_i a_j≤i+j，求总乘积最大值。",
+    "review": "v2.6 第一批逐步数学复导，非专家认证",
+    "prerequisites": "初等代数",
+    "original_source": "美国数学奥林匹克2010第3题",
+    "original_source_status": "bank_statement_matched",
+    "original_bank_id": "加试:2603",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "shuzhimi:加试:2603",
+    "document_source": "不等式基础真题训练161-170_深度解析.pdf",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2603",
+        "source": "美国数学奥林匹克2010第3题",
+        "question_sha256": "48cd5dd6214b60a961fef22aa5a0d67840050f1feee7320a1d2e2d69f55c1734"
+      }
+    ]
   },
   {
     "id": "basic-ineq.167",
@@ -516,13 +781,28 @@
     "line_start": 50,
     "line_end": 44,
     "statement_raw": "题目 对任意x, y, z > 0，证明\n\n                            4(x + y + z)3 > 27(x2y + y2z + z2x).",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "循环轮换令 z=min，u=x−z≥0,v=y−z≥0。直接展开差式为 (u−2v)²(4u+v)+9z(u+v)²+27z²(u+v)+27z³>0。令 z→0⁺ 且 x=2,y=1，系数27达到极限，故最优。",
+    "status": "reviewed_ai",
     "source_text_sha256": "f26eac2120f52f854b21dfd3dee7a8b65af1420a83f1193a585b89694ab0c839",
-    "tags": [],
+    "tags": [
+      "最小元平移",
+      "平方因子",
+      "边界锐性"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-d2797797a4164f7f77bb"
+    "source_id": "pdf-d2797797a4164f7f77bb",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.167",
+    "document_source": "不等式基础真题训练161-170_深度解析.pdf",
+    "statement": "正数 x,y,z，证明 4(x+y+z)³>27(x²y+y²z+z²x)。",
+    "prerequisites": "初等代数",
+    "review": "v2.7 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "basic-ineq.168",
@@ -541,7 +821,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-d2797797a4164f7f77bb"
+    "source_id": "pdf-d2797797a4164f7f77bb",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.168",
+    "document_source": "不等式基础真题训练161-170_深度解析.pdf"
   },
   {
     "id": "basic-ineq.169",
@@ -560,7 +848,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-d2797797a4164f7f77bb"
+    "source_id": "pdf-d2797797a4164f7f77bb",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.169",
+    "document_source": "不等式基础真题训练161-170_深度解析.pdf"
   },
   {
     "id": "basic-ineq.170",
@@ -581,7 +877,15 @@
       "原式第二项非齐次；取 (a,b,c)=(1/10,1/5,3/10)，原式左端为 63/20<5。讲义另有齐次修正版，不能当作原题。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-d2797797a4164f7f77bb"
+    "source_id": "pdf-d2797797a4164f7f77bb",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.170",
+    "document_source": "不等式基础真题训练161-170_深度解析.pdf"
   },
   {
     "id": "basic-ineq.171",
@@ -594,13 +898,28 @@
     "line_start": 4,
     "line_end": 25,
     "statement_raw": "题目 实数a1, a2, . . . , an 满足a1 ≥1，且ak+1 ≥ak + 1（1 ≤k < n）。证明\n                                      n         n   !2            X  X\n                                         a3k ≥      ak     .\n                                    k=1       k=1",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "归纳。n=1 显然。记前 n 项和 S，t=a_{n+1}≥n+1，则 S≤nt−n(n+1)/2，故 t²−t−2S≥(t−n)(t−n−1)≥0。乘 t>0 得 t³≥2tS+t²。结合归纳假设即得结论。等号逐步要求 a_k=k。",
+    "status": "reviewed_ai",
     "source_text_sha256": "9a93c56fe8244424e58e111864db48b3eb1d8ec29f4969d7304f01190696ed9a",
-    "tags": [],
+    "tags": [
+      "归纳",
+      "间隔约束",
+      "增量"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-4bb12ef9e9aeeb43081b"
+    "source_id": "pdf-4bb12ef9e9aeeb43081b",
+    "statement": "实数 a_1≥1，a_{k+1}≥a_k+1，证明 ∑a_k³≥(∑a_k)²。",
+    "review": "v2.6 第一批逐步数学复导，非专家认证",
+    "prerequisites": "初等代数",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.171",
+    "document_source": "不等式基础真题训练171-180_深度解析.pdf"
   },
   {
     "id": "basic-ineq.172",
@@ -621,7 +940,15 @@
       "讲义说明题号后含上一题孤立推导式；本档仅索引后续 a,b,c 命题。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-4bb12ef9e9aeeb43081b"
+    "source_id": "pdf-4bb12ef9e9aeeb43081b",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.172",
+    "document_source": "不等式基础真题训练171-180_深度解析.pdf"
   },
   {
     "id": "basic-ineq.173",
@@ -634,13 +961,28 @@
     "line_start": 48,
     "line_end": 22,
     "statement_raw": "题目 正实数a1, . . . , an（n > 2）满足Pni=1 ai = 1。证明\n                   Q\n           Xn                                                           k̸=i ak       1\n                             ≤               .\n                                            ai + n −2   (n −1)2                                      i=1",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "记 P=∏a_i。a_i+n−2=∑_{j≠i}(1−a_j)，由柯西有 1/(a_i+n−2)≤(n−1)^−2∑_{j≠i}1/(1−a_j)。代入后换序，左侧≤(n−1)^−2∑_j[a_j/(1−a_j)]∑_{i≠j}∏_{k≠i,j}a_k。固定 j，将其余数循环排列为 b_r。每个删去 b_r 的乘积≤b_{r+1}，因为所有因子∈(0,1)，故内和≤∑_{i≠j}a_i=1−a_j。代回得结论。n>3 时严格；n=3 全等时取等，且柯西等号要求全等。",
+    "status": "reviewed_ai",
     "source_text_sha256": "977bafd13518fc9e9f82d64517c2e1ca8b614f70623ea6a993ac42336a6e6075",
-    "tags": [],
+    "tags": [
+      "分母倒数",
+      "柯西",
+      "循环配对"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-4bb12ef9e9aeeb43081b"
+    "source_id": "pdf-4bb12ef9e9aeeb43081b",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.173",
+    "document_source": "不等式基础真题训练171-180_深度解析.pdf",
+    "statement": "n>2，a_i>0且∑a_i=1，证明 ∑_i (∏_{k≠i}a_k)/(a_i+n−2)≤1/(n−1)²。",
+    "prerequisites": "初等代数",
+    "review": "v2.7 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "basic-ineq.174",
@@ -653,13 +995,28 @@
     "line_start": 23,
     "line_end": 14,
     "statement_raw": "题目 正实数a ≥b ≥c。证明\n\n                                          1   1   1\n                                 (a −b + c)  + +   ≥1.\n                                       a   b   c",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "a−b+c≥c>0，且倒数和>1/c，故乘积>1。取 a=b=t,c=1,t→∞，左边→1，常数最佳。",
+    "status": "reviewed_ai",
     "source_text_sha256": "ccda081b617cf9ff71a85af7ad225a0a6c1dae2c0515d78fb418477262dd9494",
-    "tags": [],
+    "tags": [
+      "有序条件",
+      "逐项下界",
+      "锐性"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-4bb12ef9e9aeeb43081b"
+    "source_id": "pdf-4bb12ef9e9aeeb43081b",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.174",
+    "document_source": "不等式基础真题训练171-180_深度解析.pdf",
+    "statement": "正数 a≥b≥c，证明 (a−b+c)(1/a+1/b+1/c)≥1。",
+    "prerequisites": "初等代数",
+    "review": "v2.6 第二批 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "basic-ineq.175",
@@ -672,13 +1029,28 @@
     "line_start": 15,
     "line_end": 13,
     "statement_raw": "题目 正实数a, b, c 满足abc = 8，证明\n\n                              a −2   b −2   c −2\n                        +    +     ≤0.\n                              a + 1   b + 1   c + 1",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "原式等价于 ∑1/(a+1)≥1。通分后差为 (a+b+c+2−abc)/[(a+1)(b+1)(c+1)]，即 (a+b+c−6)/正分母，由 AM–GM 非负。等号仅 a=b=c=2。",
+    "status": "reviewed_ai",
     "source_text_sha256": "703b3e539e1059e3de49b9a00a5060a56cb5ffc26a812600c5154d572fc9cdb4",
-    "tags": [],
+    "tags": [
+      "通分",
+      "乘积约束",
+      "AM–GM"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-4bb12ef9e9aeeb43081b"
+    "source_id": "pdf-4bb12ef9e9aeeb43081b",
+    "statement": "正数 a,b,c 满足 abc=8，证明 ∑cyc(a−2)/(a+1)≤0。",
+    "review": "v2.6 第一批逐步数学复导，非专家认证",
+    "prerequisites": "初等代数",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.175",
+    "document_source": "不等式基础真题训练171-180_深度解析.pdf"
   },
   {
     "id": "basic-ineq.176",
@@ -691,13 +1063,35 @@
     "line_start": 14,
     "line_end": 26,
     "statement_raw": "题目 证明\n                               22 + 1   32 + 1        20102 + 1                     2010 <    +    + · · · +      < 20101                               22 −1   32 −1        20102 −1        2.\n这里2010 1 表示2010 + 1            2        2。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "恒等式 (k²+1)/(k²−1)=1+1/(k−1)−1/(k+1)。求和得 S=2010+1/2−1/2010−1/2011，两末项和严格在0与1/2之间。",
+    "status": "reviewed_ai",
     "source_text_sha256": "c6ae173203ba68304a210c6b428e4a34307046cce11397884adea519cf9c868d",
-    "tags": [],
+    "tags": [
+      "裂项",
+      "望远镜"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-4bb12ef9e9aeeb43081b"
+    "source_id": "pdf-4bb12ef9e9aeeb43081b",
+    "original_source": "2011 Morocco National Olympiad | 2011 Contests | AoPS Yearly Contest Collections",
+    "original_source_status": "bank_statement_matched",
+    "original_bank_id": "aops:20260823205341747229_1795",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "aops:20260823205341747229_1795",
+    "document_source": "不等式基础真题训练171-180_深度解析.pdf",
+    "statement": "证明 2010<∑_{k=2}^{2010}(k²+1)/(k²−1)<2010+1/2。",
+    "prerequisites": "初等代数",
+    "review": "v2.6 第二批 AI 数学复导，非独立专家审稿",
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341747229_1795",
+        "source": "2011 Morocco National Olympiad | 2011 Contests | AoPS Yearly Contest Collections",
+        "question_sha256": "3a336fa80e381abcc1efd35643adc181de1a3a09ae2b5836a29835cffb02c048"
+      }
+    ]
   },
   {
     "id": "basic-ineq.177",
@@ -710,13 +1104,27 @@
     "line_start": 27,
     "line_end": 43,
     "statement_raw": "题目 求所有整数对(m, n)，使得对任意正实数x, y 都有\n\n                            xm + yn ≥xnym.",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "取 y=1，考察 x→0⁺ 与 x→∞，得 n∈[min(m,0),max(m,0)]；取 x=1 同理得 m∈[min(n,0),max(n,0)]，迫使 m=n=r。取 x=y=t，得 t^r≤2 对所有 t>0，只能 r=0。m=n=0 时显然成立。",
+    "status": "reviewed_ai",
     "source_text_sha256": "73090ace909075bc02ce315f31ef06873c8c28d8fefffe1f89683bab13ca3a03",
-    "tags": [],
+    "tags": [
+      "极限必要条件",
+      "指数比较"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-4bb12ef9e9aeeb43081b"
+    "source_id": "pdf-4bb12ef9e9aeeb43081b",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.177",
+    "document_source": "不等式基础真题训练171-180_深度解析.pdf",
+    "statement": "求整数对 (m,n)，使 x^m+y^n≥x^n y^m 对任意正数 x,y 成立。",
+    "prerequisites": "初等代数",
+    "review": "v2.6 第二批 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "basic-ineq.178",
@@ -737,7 +1145,15 @@
       "原式含 a^4−4b²c²；取 a=b=c=1，循环和为 −9/2<0。修正版改为 a^4−b²c²，另待复证。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-4bb12ef9e9aeeb43081b"
+    "source_id": "pdf-4bb12ef9e9aeeb43081b",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.178",
+    "document_source": "不等式基础真题训练171-180_深度解析.pdf"
   },
   {
     "id": "basic-ineq.179",
@@ -750,13 +1166,28 @@
     "line_start": 32,
     "line_end": 3,
     "statement_raw": "题目 已知正整数a1 < a2 < · · · < an，且对任意不同的i, j 都有\n\n                                              (aj −ai) | ai.\n\n\n证明对任意1 ≤i < j ≤n，均有\n                                                  iaj ≤jai.",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "固定 j，令 N=a_j。对 k≤i，N−a_k 是 N 的正真约数，故 q_k=N/(N−a_k) 是整数且 2≤q_1<…<q_i，q_i≥i+1。整理得 iN≤(i+1)a_i≤j a_i。",
+    "status": "reviewed_ai",
     "source_text_sha256": "a79b86f9e91d35923f615116256e4885cd5c0653da05c7aca4cb2b5d9d073e9a",
-    "tags": [],
+    "tags": [
+      "整除",
+      "有序商",
+      "离散下界"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-4bb12ef9e9aeeb43081b"
+    "source_id": "pdf-4bb12ef9e9aeeb43081b",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.179",
+    "document_source": "不等式基础真题训练171-180_深度解析.pdf",
+    "statement": "正整数 a_1<…<a_n，任意 i≠j 有 (a_j−a_i)|a_i。证明 i a_j≤j a_i (i<j)。",
+    "prerequisites": "初等代数",
+    "review": "v2.7 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "basic-ineq.180",
@@ -769,13 +1200,27 @@
     "line_start": 4,
     "line_end": 33,
     "statement_raw": "题目  a, b, c 为非零实数，且对一切实数x 都有\n\n                                    ax2 + bx + c > cx.\n\n\n证明对一切实数x 都有\n                                    cx2 −bx + a > cx −b.",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "原差 P=ax²+(b−c)x+c 恒正且 a≠0，故 a,c>0、判别式 (b−c)²−4ac<0。目标差 Q=cx²−(b+c)x+(a+b)，首项系数 c>0，判别式 (b+c)²−4c(a+b)=(b−c)²−4ac<0，故 Q 恒正。",
+    "status": "reviewed_ai",
     "source_text_sha256": "cbb1252371324370de94bf10e411e22614f3dba9d8fb6058e091621eb6a5e905",
-    "tags": [],
+    "tags": [
+      "二次函数",
+      "判别式"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-4bb12ef9e9aeeb43081b"
+    "source_id": "pdf-4bb12ef9e9aeeb43081b",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.180",
+    "document_source": "不等式基础真题训练171-180_深度解析.pdf",
+    "statement": "非零实数 a,b,c，若 ax²+bx+c>cx 对一切实数 x，证明 cx²−bx+a>cx−b 对一切实数 x。",
+    "prerequisites": "初等代数",
+    "review": "v2.6 第二批 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "basic-ineq.181",
@@ -801,7 +1246,23 @@
     "prerequisites": "因式分解",
     "review": "本轮逐步复导；非独立专家审稿",
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-99ed978034c3e9084dda"
+    "source_id": "pdf-99ed978034c3e9084dda",
+    "original_source": "2010 Lithuania National Olympiad | 2010 Contests | AoPS Yearly Contest Collections",
+    "original_source_status": "bank_statement_matched",
+    "original_bank_id": "aops:20260823205341744305_1435",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "aops:20260823205341744305_1435",
+    "document_source": "Inequalities_181-190_Analysis.pdf",
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341744305_1435",
+        "source": "2010 Lithuania National Olympiad | 2010 Contests | AoPS Yearly Contest Collections",
+        "question_sha256": "cde751fff9f289c2af5d6a59ca802572d9fe1dba709385fd5a8b4f41daaf8675"
+      }
+    ]
   },
   {
     "id": "basic-ineq.182",
@@ -820,7 +1281,23 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-99ed978034c3e9084dda"
+    "source_id": "pdf-99ed978034c3e9084dda",
+    "original_source": "2010 Turkey Team Selection Test | 2010 Contests | AoPS Yearly Contest Collections",
+    "original_source_status": "bank_statement_matched",
+    "original_bank_id": "aops:20260823205341745571_1589",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "aops:20260823205341745571_1589",
+    "document_source": "Inequalities_181-190_Analysis.pdf",
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341745571_1589",
+        "source": "2010 Turkey Team Selection Test | 2010 Contests | AoPS Yearly Contest Collections",
+        "question_sha256": "bd453df96a94335ecc0c13960e70c5be67412399b130dac57a608d0f107d9cdf"
+      }
+    ]
   },
   {
     "id": "basic-ineq.183",
@@ -833,13 +1310,28 @@
     "line_start": 31,
     "line_end": 34,
     "statement_raw": "题目  n ≥4 为整数，实数x1, . . . , xn 满足\n\n           ∑n    ∑n\n                                         xi ≥n,        x2i ≥n2.\n                                      i=1             i=1\n\n证明：至少有一个xi ≥2。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "反设每项<2，则每项 x_i>n−2(n−1)=2−n。故 (2−x_i)(x_i+n−2)>0，即 x_i²<(4−n)x_i+2n−4。求和并用 4−n≤0，得 ∑x_i²<(4−n)n+n(2n−4)=n²，矛盾。",
+    "status": "reviewed_ai",
     "source_text_sha256": "af3668d404c0a1c16126a8e35c945fb696afe23fead83e8890f7bef2bffda591",
-    "tags": [],
+    "tags": [
+      "反证",
+      "恢复区间",
+      "截线"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-99ed978034c3e9084dda"
+    "source_id": "pdf-99ed978034c3e9084dda",
+    "statement": "整数 n≥4，实数 x_i 满足 ∑x_i≥n，∑x_i²≥n²。证明至少一项≥2。",
+    "review": "v2.6 第一批逐步数学复导，非专家认证",
+    "prerequisites": "初等代数",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.183",
+    "document_source": "Inequalities_181-190_Analysis.pdf"
   },
   {
     "id": "basic-ineq.184",
@@ -852,13 +1344,27 @@
     "line_start": 35,
     "line_end": 44,
     "statement_raw": "题目 正实数a, b, c 满足a + b + c = 3。证明\n\n                                   a4                                                 b4                                                           c4  ≥3                       +                             +                                     b2 + c    c2 + a   a2 + b    2.",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "令 Q=∑a²≥3。分式柯西给出左侧≥Q²/(Q+3)。其与3/2之差为 (Q−3)(2Q+3)/[2(Q+3)]≥0。等号恰在 a=b=c=1。",
+    "status": "reviewed_ai",
     "source_text_sha256": "94bd00de6c895243be5e682d2008680a90d8fa327ad9e398724fe9d1fa84ba25",
-    "tags": [],
+    "tags": [
+      "分式柯西",
+      "固定和"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-99ed978034c3e9084dda"
+    "source_id": "pdf-99ed978034c3e9084dda",
+    "statement": "正数 a,b,c，a+b+c=3，证明 ∑cyc a⁴/(b²+c)≥3/2。",
+    "review": "v2.6 第一批逐步数学复导，非专家认证",
+    "prerequisites": "初等代数",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.184",
+    "document_source": "Inequalities_181-190_Analysis.pdf"
   },
   {
     "id": "basic-ineq.185",
@@ -871,13 +1377,27 @@
     "line_start": 45,
     "line_end": 3,
     "statement_raw": "题目 对任意正实数a, b, c，求使\n\n                             a + b     b + c    c + a\n                       +    +    < D\n                             a + 2b   b + 2c   c + 2a\n\n恒成立的最小实数D。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "原和=3−T，T=∑cyc b/(a+2b)。记 Q=∑a²,P=ab+bc+ca>0，分式柯西给 T≥(a+b+c)²/(P+2Q)=(Q+2P)/(2Q+P)>1/2，故 D=5/2 可行。取 (a,b,c)=(1,t,t²),t→0⁺，原和→1+1+1/2=5/2，因此最佳且不能达到。",
+    "status": "reviewed_ai",
     "source_text_sha256": "cbeec00a375735e1731b7272c12d8cfd140e74c8e154b2950706f89ccfaca145",
-    "tags": [],
+    "tags": [
+      "分式柯西",
+      "严格上确界"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-99ed978034c3e9084dda"
+    "source_id": "pdf-99ed978034c3e9084dda",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.185",
+    "document_source": "Inequalities_181-190_Analysis.pdf",
+    "statement": "正数 a,b,c，求最小 D，使 ∑cyc(a+b)/(a+2b)<D 恒成立。",
+    "prerequisites": "初等代数",
+    "review": "v2.6 第二批 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "basic-ineq.186",
@@ -890,13 +1410,28 @@
     "line_start": 4,
     "line_end": 14,
     "statement_raw": "题目 求最大实数c，使得对任意实数x, y，分别有\n\n                 (1)  x2 + y2 + 1 ≥c(x + y),     (2)  x2 + y2 + xy + 1 ≥c(x + y).",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "令 s=x+y,t=x−y。第一差为 t²/2+(s−c)²/2+1−c²/2；第二差为 t²/4+3(s−2c/3)²/4+1−c²/3。因为 s,t 可任意独立取值，必要充分条件分别是 |c|≤√2、|c|≤√3。最大值分别 √2、√3，等号分别 x=y=1/√2、1/√3。",
+    "status": "reviewed_ai",
     "source_text_sha256": "99ddc8bebd32be28a5be97349071517fa1736256e128245dec5668c6f3b86cc7",
-    "tags": [],
+    "tags": [
+      "配方",
+      "二次型",
+      "最优参数"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-99ed978034c3e9084dda"
+    "source_id": "pdf-99ed978034c3e9084dda",
+    "statement": "分别求最大实数 c，使 x²+y²+1≥c(x+y) 及 x²+y²+xy+1≥c(x+y) 对任意实数 x,y 成立。",
+    "review": "v2.6 第一批逐步数学复导，非专家认证",
+    "prerequisites": "初等代数",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.186",
+    "document_source": "Inequalities_181-190_Analysis.pdf"
   },
   {
     "id": "basic-ineq.187",
@@ -909,13 +1444,27 @@
     "line_start": 15,
     "line_end": 28,
     "statement_raw": "题目  x, y, z 为非负实数。证明\n\n                           √\n                    x2 + y2 + z2 + xy + yz + zx ≤x + y + z   x2 + y2 + z2 .\n                               6                  3           3",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "设 S=∑x,Q=∑x²。Q=0 显然；否则 √Q≤S≤√(3Q)。原式等价 √3(S²+Q)≤4S√Q；差为 (√3 S−√Q)(√(3Q)−S)≥0。第一因子正，等号当且仅当 x=y=z（含全零）。",
+    "status": "reviewed_ai",
     "source_text_sha256": "4c72a9a095b5a8d00e5c55d7a7fd0967c45ff992704c218851f71c2c3dfdea6f",
-    "tags": [],
+    "tags": [
+      "降维",
+      "区间因式分解"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-99ed978034c3e9084dda"
+    "source_id": "pdf-99ed978034c3e9084dda",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.187",
+    "document_source": "Inequalities_181-190_Analysis.pdf",
+    "statement": "非负实数 x,y,z，证明 (x²+y²+z²+xy+yz+zx)/6≤((x+y+z)/3)√[(x²+y²+z²)/3]。",
+    "prerequisites": "初等代数",
+    "review": "v2.6 第二批 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "basic-ineq.188",
@@ -928,13 +1477,28 @@
     "line_start": 29,
     "line_end": 40,
     "statement_raw": "题目 正实数a, b, c 满足abc ≤1。证明\n\n                                1   1   1          6\n                      + +  ≥1 +                              a   b   c      a + b + c.",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "令 S=∑a,T=∑1/a。AM–GM 给 T≥3，柯西给 ST≥9。因此 ST=(ST)/3+2(ST)/3≥S+6，除以 S。取等要求 T=3 且 ST=9，即 a=b=c=1。",
+    "status": "reviewed_ai",
     "source_text_sha256": "75cd2ee220632c96a90b8d7a7a3197a3470cc643cda1c108d8434387a5744cc5",
-    "tags": [],
+    "tags": [
+      "混合下界",
+      "AM–GM",
+      "柯西"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-99ed978034c3e9084dda"
+    "source_id": "pdf-99ed978034c3e9084dda",
+    "statement": "正数 a,b,c 满足 abc≤1，证明 ∑1/a≥1+6/(a+b+c)。",
+    "review": "v2.6 第一批逐步数学复导，非专家认证",
+    "prerequisites": "初等代数",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.188",
+    "document_source": "Inequalities_181-190_Analysis.pdf"
   },
   {
     "id": "basic-ineq.189",
@@ -955,7 +1519,15 @@
       "实数根式要求 0<d≤1；须核对原题定义域。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-99ed978034c3e9084dda"
+    "source_id": "pdf-99ed978034c3e9084dda",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.189",
+    "document_source": "Inequalities_181-190_Analysis.pdf"
   },
   {
     "id": "basic-ineq.190",
@@ -968,13 +1540,28 @@
     "line_start": 31,
     "line_end": 30,
     "statement_raw": "题目 正实数x, y, z 满足x + y + z ≥6。求\n\n                                   x           y            z\n         M = x2 + y2 + z2 +       +       +\n                                        y2 + z + 1   z2 + x + 1   x2 + y + 1\n\n的最小值。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "记 P=x+y+z,Q=x²+y²+z²,D=y²+z+1。三项 AM–GM 给 x²/14+x/D+2D/49≥3x/7（乘积=x³/343）。循环相加得 Q/14+H+2(Q+P+3)/49≥3P/7，其中 H 为分式和。故 M≥87Q/98+19P/49−6/49。因 P≥6,Q≥P²/3≥12，得 M≥90/7。x=y=z=2 时所有等号成立；Q=12,P=6 也迫使此点。",
+    "status": "reviewed_ai",
     "source_text_sha256": "8ca69951c6bc97980d335ba82d9feac293839118757afe0360367eba73ceaace",
-    "tags": [],
+    "tags": [
+      "等号配权",
+      "AM–GM",
+      "平方和"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-99ed978034c3e9084dda"
+    "source_id": "pdf-99ed978034c3e9084dda",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.190",
+    "document_source": "Inequalities_181-190_Analysis.pdf",
+    "statement": "正数 x,y,z 满足 x+y+z≥6，求 M=x²+y²+z²+∑cyc x/(y²+z+1) 的最小值。",
+    "prerequisites": "初等代数",
+    "review": "v2.7 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "basic-ineq.201",
@@ -1002,7 +1589,15 @@
     "prerequisites": "展开、平方和",
     "review": "本轮逐步复导；非独立专家审稿",
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-8c20ac7a0ad49c96b780"
+    "source_id": "pdf-8c20ac7a0ad49c96b780",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.201",
+    "document_source": "不等式基础真题训练201-210_深度解析.pdf"
   },
   {
     "id": "basic-ineq.202",
@@ -1028,7 +1623,23 @@
     "prerequisites": "均值不等式",
     "review": "本轮逐步复导；非独立专家审稿",
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-8c20ac7a0ad49c96b780"
+    "source_id": "pdf-8c20ac7a0ad49c96b780",
+    "original_source": "美国数学奥林匹克2011第1题",
+    "original_source_status": "bank_statement_matched",
+    "original_bank_id": "加试:2607",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "shuzhimi:加试:2607",
+    "document_source": "不等式基础真题训练201-210_深度解析.pdf",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2607",
+        "source": "美国数学奥林匹克2011第1题",
+        "question_sha256": "11cfb8f9cdee473e9ca17f48fc7fa40f86786d369eb9fa2bb61c4c0b95a643fc"
+      }
+    ]
   },
   {
     "id": "basic-ineq.203",
@@ -1041,13 +1652,27 @@
     "line_start": 30,
     "line_end": 14,
     "statement_raw": "题目．正数x, y, z 满足\n                                    1   1   1    1\n                        +  +  <        .\n                               x   y   z   xyz\n证明\n                              2x      2y      2z\n                        +    +    < 3.\n                               1 + x2   1 + y2   1 + z2",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "每项 2t/(1+t²)=1−(t−1)²/(1+t²)≤1，等号须 t=1。总和等于3须 x=y=z=1；而题设等价于 xy+yz+zx<1，排除该点。",
+    "status": "reviewed_ai",
     "source_text_sha256": "eed9c8be6cc57a7b584a9647257795b1ef152e54fd084c29ff8498bf4996465b",
-    "tags": [],
+    "tags": [
+      "逐项上界",
+      "严格等号排除"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-8c20ac7a0ad49c96b780"
+    "source_id": "pdf-8c20ac7a0ad49c96b780",
+    "statement": "正数 x,y,z 满足 1/x+1/y+1/z<1/(xyz)。证明 ∑2x/(1+x²)<3。",
+    "review": "v2.6 第一批逐步数学复导，非专家认证",
+    "prerequisites": "初等代数",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.203",
+    "document_source": "不等式基础真题训练201-210_深度解析.pdf"
   },
   {
     "id": "basic-ineq.204",
@@ -1060,13 +1685,27 @@
     "line_start": 15,
     "line_end": 3,
     "statement_raw": "题目．实数x, y 满足\n                                    x2 + 3xy + 4y2 ≤7                                                         2.\n证明x + y ≤2。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "8(x²+3xy+4y²)=7(x+y)²+(x+5y)²≥7(x+y)²，故 |x+y|≤2。x=5/2,y=−1/2 达到上界。",
+    "status": "reviewed_ai",
     "source_text_sha256": "b5b2d1bd3c532d87ca5f509951e61fc6bff143698645879b6bcc5724bca4ae51",
-    "tags": [],
+    "tags": [
+      "二次型",
+      "平方分解"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-8c20ac7a0ad49c96b780"
+    "source_id": "pdf-8c20ac7a0ad49c96b780",
+    "statement": "实数 x,y 满足 x²+3xy+4y²≤7/2，证明 x+y≤2。",
+    "review": "v2.6 第一批逐步数学复导，非专家认证",
+    "prerequisites": "初等代数",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.204",
+    "document_source": "不等式基础真题训练201-210_深度解析.pdf"
   },
   {
     "id": "basic-ineq.205",
@@ -1079,13 +1718,28 @@
     "line_start": 4,
     "line_end": 14,
     "statement_raw": "题目．正实数x, y, z 满足xyz = 1。证明\n\n                   (−x + y + z)(x −y + z) + (x −y + z)(x + y −z)\n\n                 + (x + y −z)(−x + y + z) ≤3.",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "展开左侧为4xy−(x+y−z)²。因对称可设 z 为最小元，0<z≤1，xy=1/z，x+y−z≥2/√z−z>0。平方得 (x+y−z)²≥4/z−4√z+z²≥4/z−3，最后差 z²−4√z+3=(√z−1)²(z+2√z+3)≥0。等号仅全1。",
+    "status": "reviewed_ai",
     "source_text_sha256": "a7b30e43ed0a34a0623a2662744450c0d5079528ceff30eb9d5f3492215214e7",
-    "tags": [],
+    "tags": [
+      "固定最小元",
+      "AM–GM",
+      "平方余量"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-8c20ac7a0ad49c96b780"
+    "source_id": "pdf-8c20ac7a0ad49c96b780",
+    "statement": "正数 x,y,z，xyz=1。证明 (−x+y+z)(x−y+z)+(x−y+z)(x+y−z)+(x+y−z)(−x+y+z)≤3。",
+    "review": "v2.6 第一批逐步数学复导，非专家认证",
+    "prerequisites": "初等代数",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.205",
+    "document_source": "不等式基础真题训练201-210_深度解析.pdf"
   },
   {
     "id": "basic-ineq.206",
@@ -1098,13 +1752,28 @@
     "line_start": 15,
     "line_end": 12,
     "statement_raw": "题目．实数a, b, c < 1，满足\n\n\n                           2(a + b + c) + 4abc = 3(ab + bc + ca) + 1.\n\n证明a + b + c ≤34。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "重排得 4(1−a)(1−b)(1−c)=∑cyc(1−a)(1−b)。除以正乘积得 ∑1/(1−a)=4。柯西给 4(3−a−b−c)≥9，故结论；等号仅 a=b=c=1/4，反代成立。",
+    "status": "reviewed_ai",
     "source_text_sha256": "ee51f6c9ecbfc4b948fd1c859eb58b92d62f03d8eda72ea5b04eb2fc607855e2",
-    "tags": [],
+    "tags": [
+      "正变量换元",
+      "对称恒等式",
+      "柯西"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-8c20ac7a0ad49c96b780"
+    "source_id": "pdf-8c20ac7a0ad49c96b780",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.206",
+    "document_source": "不等式基础真题训练201-210_深度解析.pdf",
+    "statement": "实数 a,b,c<1，2(a+b+c)+4abc=3(ab+bc+ca)+1，证明 a+b+c≤3/4。",
+    "prerequisites": "初等代数",
+    "review": "v2.7 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "basic-ineq.207",
@@ -1117,13 +1786,27 @@
     "line_start": 13,
     "line_end": 19,
     "statement_raw": "题目．设x, y, z > 0。证明\n                        x + 1                                    y + 1\n                     +                          +                                              z + 1 ≤x + y + z                            y + 1   z + 1   x + 1   y   z   x.",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "令 f(t)=1/[t(t+1)] 严格递减。两侧之差（右减左）为 ∑cyc (x−y)f(y)=∑cyc x f(y)−∑cyc x f(x)。重排不等式（交换任意同序配对可使乘积和减小）表明反序配对 ∑x f(x) 最小，故结论。严格递减使取等必须循环配对中每个变量与其等值变量匹配，故全相等。",
+    "status": "reviewed_ai",
     "source_text_sha256": "46331e0de8917f9a4bc9016853f6e11f17b167dea631f37b386995603e7bd3d7",
-    "tags": [],
+    "tags": [
+      "重排",
+      "差式转换"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-8c20ac7a0ad49c96b780"
+    "source_id": "pdf-8c20ac7a0ad49c96b780",
+    "statement": "正数 x,y,z，证明 ∑cyc(x+1)/(y+1)≤∑cyc x/y。",
+    "review": "v2.6 第一批逐步数学复导，非专家认证",
+    "prerequisites": "初等代数",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.207",
+    "document_source": "不等式基础真题训练201-210_深度解析.pdf"
   },
   {
     "id": "basic-ineq.208",
@@ -1136,13 +1819,28 @@
     "line_start": 20,
     "line_end": 27,
     "statement_raw": "题目．正数b, c 满足下列待证不等式：\n\n                            (b −c)2011(b + c)2011(c −b)2011\n\n                            ≥(b2011 −c2011)(b2011 + c2011)(c2011 −b2011).",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "设 n=2011，因对称可取 b≥c。对 u≥v≥0，二项式给 u^n−v^n≥(u−v)^n。应用于 (b,c) 与 (b²,c²) 后相乘，得 (b^n−c^n)(b^(2n)−c^(2n))≥(b−c)^n(b²−c²)^n。利用奇数 n，两侧乘−1即为目标；b≠c 时严格，等号仅 b=c。",
+    "status": "reviewed_ai",
     "source_text_sha256": "35c41e95adfe8c123180d0367996ac06683eefe8ed93d15376c949b675c0c7b2",
-    "tags": [],
+    "tags": [
+      "奇次幂",
+      "符号",
+      "二项式"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-8c20ac7a0ad49c96b780"
+    "source_id": "pdf-8c20ac7a0ad49c96b780",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.208",
+    "document_source": "不等式基础真题训练201-210_深度解析.pdf",
+    "statement": "正数 b,c，证明 (b−c)^2011(b+c)^2011(c−b)^2011≥(b^2011−c^2011)(b^2011+c^2011)(c^2011−b^2011)。",
+    "prerequisites": "初等代数",
+    "review": "v2.6 第二批 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "basic-ineq.209",
@@ -1163,7 +1861,15 @@
       "讲义称补全原参考解的关键分式步骤；目前未独立复证。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-8c20ac7a0ad49c96b780"
+    "source_id": "pdf-8c20ac7a0ad49c96b780",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.209",
+    "document_source": "不等式基础真题训练201-210_深度解析.pdf"
   },
   {
     "id": "basic-ineq.210",
@@ -1182,7 +1888,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-8c20ac7a0ad49c96b780"
+    "source_id": "pdf-8c20ac7a0ad49c96b780",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.210",
+    "document_source": "不等式基础真题训练201-210_深度解析.pdf"
   },
   {
     "id": "basic-ineq.211",
@@ -1195,13 +1909,36 @@
     "line_start": 11,
     "line_end": 14,
     "statement_raw": "题目．已知a, b, c > 0，a + b + c = 6。求\n                             3√          3√          3√\n                    S =   a2 + 2bc +   b2 + 2ca +   c2 + 2ab\n\n的最大值。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "令 X=a²+2bc,Y=b²+2ca,Z=c²+2ab，总和36。由立方根凹性（或 Hölder）和≤3·12^(1/3)，全2达到。取等须 X=Y=Z。不妨 a≥b≥c，X−Y=(a−b)(a+b−2c)，若 a>b 则正，故 a=b。此时 X−Z=−(a−c)²，故 a=c。",
+    "status": "reviewed_ai",
     "source_text_sha256": "8daa162c135bc4d80329b28f6c0b7c66d22e6c1bdaf0faa67fc1efceba470561",
-    "tags": [],
+    "tags": [
+      "总量控制",
+      "凹性",
+      "等号"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-fbe6d9388434d8ac833c"
+    "source_id": "pdf-fbe6d9388434d8ac833c",
+    "statement": "正数 a,b,c，a+b+c=6，求 ∑cyc (a²+2bc)^(1/3) 最大值。",
+    "review": "v2.6 第一批逐步数学复导，非专家认证",
+    "prerequisites": "初等代数",
+    "original_source": "2011 Contests | 2011 Greece National Olympiad | AoPS Yearly Contest Collections",
+    "original_source_status": "bank_statement_matched",
+    "original_bank_id": "aops:20260823205341746396_1691",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "aops:20260823205341746396_1691",
+    "document_source": "不等式基础真题训练211-222_深度解析.pdf",
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341746396_1691",
+        "source": "2011 Contests | 2011 Greece National Olympiad | AoPS Yearly Contest Collections",
+        "question_sha256": "a733ae77c434759494ddcee52197f47618e76ce86d68ed6a7645987c2f620481"
+      }
+    ]
   },
   {
     "id": "basic-ineq.212",
@@ -1214,13 +1951,28 @@
     "line_start": 15,
     "line_end": 33,
     "statement_raw": "题目．设n 为正整数，a1, . . . , an 为实数，且对所有1 ≤m ≤n，\n\n                  am + am+1 + · · · + an ≥m + (m + 1) + · · · + n.\n\n\n证明\n           ∑n\n                                      a2k ≥n(n + 1)(2n + 1) .                                              6\n                                 k=1",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "记 T_m=∑_{k=m}^n k>0。加权柯西给 T_m²≤(∑_{k=m}^n a_k)²≤T_m∑_{k=m}^n a_k²/k，因此 ∑_{k=m}^n a_k²/k≥T_m。对 m 求和，每个 a_k²/k 出现 k 次，右侧每个 k 出现 k 次，得结论。取等要求所有尾和等于 T_m，逐项相减得 a_k=k。",
+    "status": "reviewed_ai",
     "source_text_sha256": "dcdc3bd0b45852e619fe7bf197baff9e3b3fc9c694fd72d0a66f893679f9d5c5",
-    "tags": [],
+    "tags": [
+      "尾和",
+      "加权柯西",
+      "交换求和"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-fbe6d9388434d8ac833c"
+    "source_id": "pdf-fbe6d9388434d8ac833c",
+    "statement": "实数 a_i 满足对每个 m，∑_{k=m}^n a_k≥∑_{k=m}^n k。证明 ∑a_k²≥n(n+1)(2n+1)/6。",
+    "review": "v2.6 第一批逐步数学复导，非专家认证",
+    "prerequisites": "初等代数",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.212",
+    "document_source": "不等式基础真题训练211-222_深度解析.pdf"
   },
   {
     "id": "basic-ineq.213",
@@ -1233,13 +1985,27 @@
     "line_start": 34,
     "line_end": 41,
     "statement_raw": "题目．若k, n 为正整数，x1, . . . , xn 为实数，满足\n\n            ∑n                                          1      1\n                              = k,                                            x2kj + k                                        j=1\n\n证明\n           ∑n                                        1           1\n                                      (   )2     ≤                                                            1.                                   j=1  x2kj  + k + 2   k +",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "令 y=x_j^(2k)≥0。k(y²+k+2)−(k+1)(y+k)=k(y−1)²+(k−1)y≥0，故 1/(y²+k+2)≤k/[(k+1)(y+k)]。求和即得。k≥2 时严格；k=1 取等要求所有 y=1，题设给 n=2，x_j=±1。",
+    "status": "reviewed_ai",
     "source_text_sha256": "d48a1c5a4c646a5d1be7168359c57b028f0f27b8e0b102fc11279a40911fe638",
-    "tags": [],
+    "tags": [
+      "局部有理式比较",
+      "平方余量"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-fbe6d9388434d8ac833c"
+    "source_id": "pdf-fbe6d9388434d8ac833c",
+    "statement": "正整数 k,n，实数 x_j 满足 ∑1/(x_j^(2k)+k)=1/k，证明 ∑1/((x_j^(2k))²+k+2)≤1/(k+1)。",
+    "review": "v2.6 第一批逐步数学复导，非专家认证",
+    "prerequisites": "初等代数",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.213",
+    "document_source": "不等式基础真题训练211-222_深度解析.pdf"
   },
   {
     "id": "basic-ineq.214",
@@ -1260,7 +2026,15 @@
       "讲义记录原式右方括号外漏平方；n=1、a1=2013 时原式不成立。修订版独立待核。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-fbe6d9388434d8ac833c"
+    "source_id": "pdf-fbe6d9388434d8ac833c",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.214",
+    "document_source": "不等式基础真题训练211-222_深度解析.pdf"
   },
   {
     "id": "basic-ineq.215",
@@ -1273,15 +2047,29 @@
     "line_start": 4,
     "line_end": 3,
     "statement_raw": "题目．若a, b, c > 0 且2a2 + b2 = 9c2，证明\n                                        2c   c  √\n                          + ≥   3.\n                                    a    b\n校勘说明．原题的题面完整；但参考答案中第215 题后紧接的证明讨论∑a2/(a + b2) 等完全不同\n\n的式子，与本题不相符。本题以下重新推导。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "AM–GM 给 9c²≥3(a²b)^(2/3)，故 c≥(a²b)^(1/3)/√3；又 2/a+1/b≥3/(a²b)^(1/3)。两式相乘即得，等号恰 a=b=√3c。",
+    "status": "reviewed_ai",
     "source_text_sha256": "5d7d7c60c106a4e74855f621a59b5a03616f5426a488a984dd51ca128f0e0508",
-    "tags": [],
+    "tags": [
+      "双重 AM–GM",
+      "幂次匹配"
+    ],
     "notes": [
       "讲义指出参考证明串题；拒绝旧参考证明，现有重写解答待复证。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-fbe6d9388434d8ac833c"
+    "source_id": "pdf-fbe6d9388434d8ac833c",
+    "statement": "正数 a,b,c，2a²+b²=9c²，证明 2c/a+c/b≥√3。",
+    "review": "v2.6 第一批逐步数学复导，非专家认证",
+    "prerequisites": "初等代数",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.215",
+    "document_source": "不等式基础真题训练211-222_深度解析.pdf"
   },
   {
     "id": "basic-ineq.216",
@@ -1302,7 +2090,13 @@
       "讲义明确记载原题集跳过此题号；不生成题面、答案或证明。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-fbe6d9388434d8ac833c"
+    "source_id": "pdf-fbe6d9388434d8ac833c",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [],
+    "canonical_candidate_id": "basic-ineq.216",
+    "document_source": "不等式基础真题训练211-222_深度解析.pdf"
   },
   {
     "id": "basic-ineq.217",
@@ -1323,7 +2117,13 @@
       "讲义明确记载原题集跳过此题号；不生成题面、答案或证明。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-fbe6d9388434d8ac833c"
+    "source_id": "pdf-fbe6d9388434d8ac833c",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [],
+    "canonical_candidate_id": "basic-ineq.217",
+    "document_source": "不等式基础真题训练211-222_深度解析.pdf"
   },
   {
     "id": "basic-ineq.218",
@@ -1336,13 +2136,36 @@
     "line_start": 4,
     "line_end": 24,
     "statement_raw": "题目．若a, b, c > 0 且a2 + b2 + c2 ≥3，证明\n\n                      (a + 1)(b + 2)                                           (b + 1)(c + 2)                                                            (c + 1)(a + 2) ≥3                     +                              +                         (b + 1)(b + 5)    (c + 1)(c + 5)   (a + 1)(a + 5)    2.",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "由 4(t+2)²−3(t+1)(t+5)=(t−1)²≥0，原式≥(3/4)∑cyc(a+1)/(b+2)。设 s=a+b+c,q=∑a²,D=∑cyc(a+1)(b+2)=(s²−q)/2+3s+6=((s+3)²−(q−3))/2≤(s+3)²/2。柯西给该循环和≥(s+3)²/D≥2，得证。等号唯一 a=b=c=1。",
+    "status": "reviewed_ai",
     "source_text_sha256": "87b894decafd85c44043114e9529ac539c9dbe6bb9d37b720a10f97b31de7884",
-    "tags": [],
+    "tags": [
+      "局部平方余量",
+      "分式柯西",
+      "条件匹配"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-fbe6d9388434d8ac833c"
+    "source_id": "pdf-fbe6d9388434d8ac833c",
+    "original_source": "Germany Team Selection Test | 2012 Germany Team Selection Test | National and Regional Contests",
+    "original_source_status": "bank_statement_matched",
+    "original_bank_id": "aops:20260823205341865553_13848",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "aops:20260823205341865553_13848",
+    "document_source": "不等式基础真题训练211-222_深度解析.pdf",
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341865553_13848",
+        "source": "Germany Team Selection Test | 2012 Germany Team Selection Test | National and Regional Contests",
+        "question_sha256": "2e947727bd6a1274972bcac672fb88c6d0d2642bc7bbd768285145f1c4a78750"
+      }
+    ],
+    "statement": "正数 a,b,c 满足 a²+b²+c²≥3，证明 ∑cyc (a+1)(b+2)/[(b+1)(b+5)]≥3/2。",
+    "prerequisites": "初等代数",
+    "review": "v2.7 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "basic-ineq.219",
@@ -1355,13 +2178,28 @@
     "line_start": 25,
     "line_end": 33,
     "statement_raw": "题目．设A 是由正实数组成的有限集，定义\n                   {x      }\n               B =        : x, y ∈A   ,   C = {xy : x, y ∈A}.\n                              y\n\n证明|A||B| ≤|C|2。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "空集显然；对每个 r∈B 固定表示 r=x_r/y_r。构造 A×B→C×C，(a,r)↦(ax_r,ay_r)。若像相同，两坐标之比确定 r，继而第一坐标确定 a，故为单射。比较基数即得。",
+    "status": "reviewed_ai",
     "source_text_sha256": "301203de9ef046fe64637f20f8fb5ffba598d8097886d8044e8366a992855a46",
-    "tags": [],
+    "tags": [
+      "单射",
+      "商集",
+      "乘积集"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-fbe6d9388434d8ac833c"
+    "source_id": "pdf-fbe6d9388434d8ac833c",
+    "statement": "有限正实数集 A，B={x/y:x,y∈A}，C={xy:x,y∈A}。证明 |A||B|≤|C|²。",
+    "review": "v2.6 第一批逐步数学复导，非专家认证",
+    "prerequisites": "有限集合、单射",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.219",
+    "document_source": "不等式基础真题训练211-222_深度解析.pdf"
   },
   {
     "id": "basic-ineq.220",
@@ -1374,13 +2212,28 @@
     "line_start": 34,
     "line_end": 50,
     "statement_raw": "题目．设a, b, c 为两两不同的正整数，正整数k 满足ab + bc + ca ≥3k2 −1。证明\n\n                                    a3 + b3 + c3\n                                    ≥abc + 3k.\n                                     3",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "记 Q=∑a²−ab−bc−ca=1/2∑cyc(a−b)²，排序后间距至少1,1,2，故 Q≥3。记 S=a+b+c，P=ab+bc+ca，S²=Q+3P≥9k²，故 S≥3k。恒等式 ∑a³−3abc=SQ≥9k。取等要求 Q=3,S=3k，故为(k−1,k,k+1)排列，k≥2，反之成立。",
+    "status": "reviewed_ai",
     "source_text_sha256": "d9d3591b8b6bee60e49d689a53496fb18aa5f4dda79b3dcf7ea942d09d2ba553",
-    "tags": [],
+    "tags": [
+      "整数间距",
+      "对称恒等式",
+      "等号"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-fbe6d9388434d8ac833c"
+    "source_id": "pdf-fbe6d9388434d8ac833c",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "basic-ineq.220",
+    "document_source": "不等式基础真题训练211-222_深度解析.pdf",
+    "statement": "两两不同的正整数 a,b,c，正整数 k 满足 ab+bc+ca≥3k²−1，证明 (a³+b³+c³)/3≥abc+3k。",
+    "prerequisites": "初等代数",
+    "review": "v2.7 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "basic-ineq.221",
@@ -1399,7 +2252,23 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-fbe6d9388434d8ac833c"
+    "source_id": "pdf-fbe6d9388434d8ac833c",
+    "original_source": "IMOSL代数2011第7题",
+    "original_source_status": "bank_statement_matched",
+    "original_bank_id": "加试:1315",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "canonical_candidate_id": "shuzhimi:加试:1315",
+    "document_source": "不等式基础真题训练211-222_深度解析.pdf",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1315",
+        "source": "IMOSL代数2011第7题",
+        "question_sha256": "0d20261bc693ec9fa9d1b87c337c6c28e8e3039732d84634a45823a6eb1c761c"
+      }
+    ]
   },
   {
     "id": "basic-ineq.222",
@@ -1412,13 +2281,32 @@
     "line_start": 50,
     "line_end": 61,
     "statement_raw": "题目．对任意正整数n 及正实数a1, . . . , an，证明\n\n         ∑n         ∑n                                      k\n                                ≤2    ak,\n                              a−11 + a−12 + · · · + a−1k      k=1                             k=1\n\n并讨论右端的常数2 是否可以换成一个更小的正整数。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "柯西给 (k(k+1)/2)²≤(∑_{j≤k}j²a_j)(∑_{j≤k}1/a_j)。故第 k 项≤[4/(k(k+1)²)]∑_{j≤k}j²a_j。系数严格小于 2(1/k²−1/(k+1)²)，差为2/[k²(k+1)²]。交换求和并望远镜，得左端<2∑a_j(1−j²/(n+1)²)<2∑a_j。取 a_j=1/j 时比值为2(H_{n+1}−1)/H_n→2，故2为最佳统一实常数。",
+    "status": "reviewed_ai",
     "source_text_sha256": "51803e39d7cf0f109f1bd7ed0868ed885097d1cdaa2329be2b609787d724d7e4",
-    "tags": [],
-    "notes": [],
+    "tags": [
+      "加权柯西",
+      "前缀和",
+      "望远镜",
+      "锐性"
+    ],
+    "notes": [
+      "与凌禹82经逐项取倒数等价于同一核心问题；严格版及最佳常数已在此主解证明。"
+    ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-fbe6d9388434d8ac833c"
+    "source_id": "pdf-fbe6d9388434d8ac833c",
+    "statement": "正数 a_1,…,a_n，证明 ∑_{k=1}^n k/(∑_{j=1}^k 1/a_j)≤2∑a_j，并讨论常数2能否降低。",
+    "review": "v2.6 第一批逐步数学复导，非专家认证",
+    "prerequisites": "初等代数",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练",
+      "凌禹"
+    ],
+    "canonical_candidate_id": "basic-ineq.222",
+    "document_source": "不等式基础真题训练211-222_深度解析.pdf"
   },
   {
     "id": "complex-poly-l6.001",
@@ -1444,7 +2332,15 @@
     "prerequisites": "整系数多项式、整除、最大公因数",
     "review": "本轮逐步复导；非独立专家审稿",
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-cbc6bd2508c0bdb35c85"
+    "source_id": "pdf-cbc6bd2508c0bdb35c85",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "复数与多项式2025版·第六讲"
+    ],
+    "canonical_candidate_id": "complex-poly-l6.001",
+    "document_source": "complex_polynomials_L6_P1-4_retypeset.pdf"
   },
   {
     "id": "complex-poly-l6.002",
@@ -1470,7 +2366,15 @@
     "prerequisites": "连续性、介值定理、多项式次数",
     "review": "本轮逐步复导；非独立专家审稿",
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-cbc6bd2508c0bdb35c85"
+    "source_id": "pdf-cbc6bd2508c0bdb35c85",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "复数与多项式2025版·第六讲"
+    ],
+    "canonical_candidate_id": "complex-poly-l6.002",
+    "document_source": "complex_polynomials_L6_P1-4_retypeset.pdf"
   },
   {
     "id": "complex-poly-l6.003",
@@ -1483,13 +2387,36 @@
     "line_start": 4,
     "line_end": 3,
     "statement_raw": "题目  设𝑧1, 𝑧2, . . . , 𝑧𝑛为复数，满足\n\n                                                |𝑧1| + |𝑧2| + · · · + |𝑧𝑛| = 1.\n  证明：其中存在若干个复数，它们的和的模不小于1                              6。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "写 z_i=x_i+iy_i。由 1=∑|z_i|≤∑|x_i|+∑|y_i|，实部或虚部绝对值和≥1/2。再按该坐标的正负号分组，至少一组同号坐标的绝对值和≥1/4。该组复数和的模≥其坐标绝对值≥1/4>1/6，故结论。",
+    "status": "reviewed_ai",
     "source_text_sha256": "fbec5549c1393a766324a684fc41b9b2958196b2776b27a081193a74c518d542",
-    "tags": [],
+    "tags": [
+      "复数投影",
+      "正负分组",
+      "加强界"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-cbc6bd2508c0bdb35c85"
+    "source_id": "pdf-cbc6bd2508c0bdb35c85",
+    "original_source": "China National Olympiad | 1986 China National Olympiad | National and Regional Contests",
+    "original_source_status": "bank_statement_matched",
+    "original_bank_id": "aops:20260823205341857514_12901",
+    "collection_tags": [
+      "复数与多项式2025版·第六讲"
+    ],
+    "canonical_candidate_id": "aops:20260823205341857514_12901",
+    "document_source": "complex_polynomials_L6_P1-4_retypeset.pdf",
+    "statement": "复数 z_i 满足 ∑|z_i|=1，证明存在非空子集 I 使 |∑_{i∈I}z_i|≥1/6。",
+    "prerequisites": "复数模",
+    "review": "v2.6 第二批 AI 数学复导，非独立专家审稿",
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341857514_12901",
+        "source": "China National Olympiad | 1986 China National Olympiad | National and Regional Contests",
+        "question_sha256": "5266b5abe631ee0a2fcf54a07368e331380a861acad9a4e538d51e2a24129a4d"
+      }
+    ]
   },
   {
     "id": "complex-poly-l6.004",
@@ -1502,13 +2429,35 @@
     "line_start": 4,
     "line_end": 64,
     "statement_raw": "题目 证明：对任意整数𝑛≥4，存在一个𝑛次多项式\n\n                                 𝑓(𝑥) = 𝑥𝑛+ 𝑎𝑛−1𝑥𝑛−1 + · · · + 𝑎1𝑥+ 𝑎0\n\n 具有以下性质：\n\n      (1) 𝑎0, 𝑎1, . . . , 𝑎𝑛−1 均为正整数；\n\n      (2) 对任意正整数𝑚以及任意𝑘≥2 个互不相同的正整数𝑟1, . . . , 𝑟𝑘，均有\n\n                                  𝑓(𝑚) ≠𝑓(𝑟1) 𝑓(𝑟2) · · · 𝑓(𝑟𝑘).",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "取 f(x)=∏_{j=1}^n(x+j)+2。首一且所有其余系数为正整数。任意整数 t，n 个连续整数中含4的倍数，故 f(t)≡2(mod 4)。至少两个这样的值相乘被4整除，不可能等于 f(m)。",
+    "status": "reviewed_ai",
     "source_text_sha256": "6259676e59d9e93e80aff4d813a60b9e4162f9e2357b83479f215c50513d3fe8",
-    "tags": [],
+    "tags": [
+      "模4不变量",
+      "多项式构造"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-cbc6bd2508c0bdb35c85"
+    "source_id": "pdf-cbc6bd2508c0bdb35c85",
+    "statement": "任意整数 n≥4，构造首一 n 次多项式 f，其余系数均为正整数，且任意正整数 m 和 k≥2 个互异正整数 r_j 均有 f(m)≠∏f(r_j)。",
+    "review": "v2.6 第一批逐步数学复导，非专家认证",
+    "prerequisites": "初等代数",
+    "original_source": "高联二试2011A第2题",
+    "original_source_status": "bank_statement_matched",
+    "original_bank_id": "加试:722",
+    "collection_tags": [
+      "复数与多项式2025版·第六讲"
+    ],
+    "canonical_candidate_id": "shuzhimi:加试:722",
+    "document_source": "complex_polynomials_L6_P1-4_retypeset.pdf",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:722",
+        "source": "高联二试2011A第2题",
+        "question_sha256": "c4c5e47b1f2561060c26950342ec197c3561a7e4af1ceb821aae552e2a77142a"
+      }
+    ]
   },
   {
     "id": "complex-poly-l6.005",
@@ -1534,7 +2483,23 @@
     "prerequisites": "复数、代数基本定理、多项式恒等式",
     "review": "本轮逐步复导；非独立专家审稿",
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-64bacf75b03102b5236b"
+    "source_id": "pdf-64bacf75b03102b5236b",
+    "original_source": "2007 Czech-Polish-Slovak Match | International Contests | Czech-Polish-Slovak Match",
+    "original_source_status": "bank_statement_matched",
+    "original_bank_id": "aops:20260823205341785533_6168",
+    "collection_tags": [
+      "复数与多项式2025版·第六讲"
+    ],
+    "canonical_candidate_id": "aops:20260823205341785533_6168",
+    "document_source": "complex_polynomials_L6_P5-8.pdf",
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341785533_6168",
+        "source": "2007 Czech-Polish-Slovak Match | International Contests | Czech-Polish-Slovak Match",
+        "question_sha256": "3cd46570fa3cd2e092875fc5dfd83d90daa580abef15baf935037d3212fead21"
+      }
+    ]
   },
   {
     "id": "complex-poly-l6.006",
@@ -1560,7 +2525,15 @@
     "prerequisites": "二项式定理、多项式次数",
     "review": "本轮逐步复导；非独立专家审稿",
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-64bacf75b03102b5236b"
+    "source_id": "pdf-64bacf75b03102b5236b",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "复数与多项式2025版·第六讲"
+    ],
+    "canonical_candidate_id": "complex-poly-l6.006",
+    "document_source": "complex_polynomials_L6_P5-8.pdf"
   },
   {
     "id": "complex-poly-l6.007",
@@ -1573,13 +2546,28 @@
     "line_start": 4,
     "line_end": 3,
     "statement_raw": "题目 设𝑓= 𝑓(𝑥, 𝑦, 𝑧) 为三元多项式，且对任意实数𝜔，有\n\n                                         𝑓(𝜔, 𝜔, 𝜔) = 0.\n\n  证明：存在三元多项式𝐴, 𝐵, 𝐶，满足𝐴+ 𝐵+ 𝐶= 0，并且\n\n                                𝑓(𝑥, 𝑦, 𝑧) = 𝐴(𝑥−𝑦) + 𝐵(𝑦−𝑧) + 𝐶(𝑧−𝑥).",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "由因式定理，f(x,y,z)−f(y,y,z)=(x−y)U，f(y,y,z)−f(z,z,z)=(y−z)V。故 f=U(x−y)+V(y−z)。令 C=−(U+V)/3,A=U+C,B=V+C，则 A+B+C=0，利用三条差式之和为0即得表示。",
+    "status": "reviewed_ai",
     "source_text_sha256": "87e78573fa1d4af0dd8376c5a8b08b8f3cd7cc3f0b1ddb6484e5ac413a73fa2f",
-    "tags": [],
+    "tags": [
+      "因式定理",
+      "差式分解",
+      "系数归一"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-64bacf75b03102b5236b"
+    "source_id": "pdf-64bacf75b03102b5236b",
+    "statement": "实系数三元多项式 f 满足 f(t,t,t)=0 对每个实数 t 成立。证明存在三元多项式 A,B,C，A+B+C=0 且 f=A(x−y)+B(y−z)+C(z−x)。",
+    "review": "v2.6 第一批逐步数学复导，非专家认证",
+    "prerequisites": "初等代数",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "复数与多项式2025版·第六讲"
+    ],
+    "canonical_candidate_id": "complex-poly-l6.007",
+    "document_source": "complex_polynomials_L6_P5-8.pdf"
   },
   {
     "id": "complex-poly-l6.008",
@@ -1592,13 +2580,36 @@
     "line_start": 4,
     "line_end": 64,
     "statement_raw": "题目 给定整数𝑛≥3，求所有非常数实系数多项式𝑓1(𝑥), 𝑓2(𝑥), . . . , 𝑓𝑛(𝑥)，使得对任意实数𝑥\n  和1 ≤𝑘≤𝑛，\n                                                                                  (                                       𝑓𝑘(𝑥) 𝑓𝑘+1(𝑥) = 𝑓𝑘+1  𝑓𝑘+2(𝑥)),\n\n  其中下标循环计算，𝑓𝑛+1 ≡𝑓1，𝑓𝑛+2 ≡𝑓2。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "令 d_k=deg f_k≥1，则 d_k=d_{k+1}(d_{k+2}−1)，故每个 d_k≥2，且 d_k≥d_{k+1}，循环得相等并为2。写 f_k=a_k x²+b_k x+c_k；首项比较得 a_k=a_{k+2}²>0，沿加2的循环反复平方得 a_k=1。三次项给 b_k+b_{k+1}=2b_{k+2}；取最大 b 值并向前两位逆推，得全部 b_k=b。二次项给 c_k+c_{k+1}−2c_{k+2}=b，求和得 b=0；同一循环平均论证得 c_k=c。代回 (x²+c)²=(x²+c)²+c 得 c=0。所有 f_k=x² 确实成立。",
+    "status": "reviewed_ai",
     "source_text_sha256": "f604279fd0e9f82c9c25eba3c2e6b481fa61a1f957ba49142162999f944c7714",
-    "tags": [],
+    "tags": [
+      "次数",
+      "循环平均",
+      "系数比较"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-64bacf75b03102b5236b"
+    "source_id": "pdf-64bacf75b03102b5236b",
+    "original_source": "2009 Bulgaria National Olympiad | Bulgaria National Olympiad | National and Regional Contests",
+    "original_source_status": "bank_statement_matched",
+    "original_bank_id": "aops:20260823205341854071_12491",
+    "collection_tags": [
+      "复数与多项式2025版·第六讲"
+    ],
+    "canonical_candidate_id": "aops:20260823205341854071_12491",
+    "document_source": "complex_polynomials_L6_P5-8.pdf",
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341854071_12491",
+        "source": "2009 Bulgaria National Olympiad | Bulgaria National Olympiad | National and Regional Contests",
+        "question_sha256": "a8c7c2d6e0e272b2ab2cb0b094e8c75670f42fc74091d5c223db46742796121b"
+      }
+    ],
+    "statement": "n≥3，非常数实系数多项式 f_1,…,f_n 循环编号，满足 f_k(x)f_{k+1}(x)=f_{k+1}(f_{k+2}(x))，求全部解。",
+    "prerequisites": "初等代数",
+    "review": "v2.7 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "complex-poly-l6.009",
@@ -1611,13 +2622,28 @@
     "line_start": 4,
     "line_end": 31,
     "statement_raw": "题目 设复数𝑧满足\n                                          1   1\n                               𝑧+  <                                          2    2.\n\n 证明：对任意正整数𝑛，均有\n                                            |1 + 𝑧+ 𝑧2 + · · · + 𝑧𝑛| < 1.",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "令 r=|z|，平方条件得 Re z<−r²，故 0<r<1。于是 |1−z|²>1+3r²>(1+r²)²，后一差 r²(1−r²)>0。等比求和得 |∑_{k=0}^n z^k|≤(1+r^(n+1))/|1−z|≤(1+r²)/|1−z|<1。",
+    "status": "reviewed_ai",
     "source_text_sha256": "1ee8d86bbdcbdf76be89e820a973f9d13ee59eb41deacbe269dc8aee906f6cf7",
-    "tags": [],
+    "tags": [
+      "圆盘",
+      "实部",
+      "等比和"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-d887fa11882303a1b46a"
+    "source_id": "pdf-d887fa11882303a1b46a",
+    "statement": "复数 z 满足 |z+1/2|<1/2。证明对所有正整数 n，|1+z+…+z^n|<1。",
+    "review": "v2.6 第一批逐步数学复导，非专家认证",
+    "prerequisites": "初等代数",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "复数与多项式2025版·第六讲"
+    ],
+    "canonical_candidate_id": "complex-poly-l6.009",
+    "document_source": "complex_polynomials_L6_P9-13.pdf"
   },
   {
     "id": "complex-poly-l6.010",
@@ -1636,7 +2662,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-d887fa11882303a1b46a"
+    "source_id": "pdf-d887fa11882303a1b46a",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "复数与多项式2025版·第六讲"
+    ],
+    "canonical_candidate_id": "complex-poly-l6.010",
+    "document_source": "complex_polynomials_L6_P9-13.pdf"
   },
   {
     "id": "complex-poly-l6.011",
@@ -1655,7 +2689,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-d887fa11882303a1b46a"
+    "source_id": "pdf-d887fa11882303a1b46a",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "复数与多项式2025版·第六讲"
+    ],
+    "canonical_candidate_id": "complex-poly-l6.011",
+    "document_source": "complex_polynomials_L6_P9-13.pdf"
   },
   {
     "id": "complex-poly-l6.012",
@@ -1668,13 +2710,37 @@
     "line_start": 29,
     "line_end": 3,
     "statement_raw": "题目 设复数𝑎, 𝑏, 𝑐满足：对任意|𝑧| ≤1，\n\n                                            |𝑎𝑧2 + 𝑏𝑧+ 𝑐| ≤1.\n\n   求|𝑏𝑐| 的最大值。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "若 bc=0 无碍。通过单位复数整体乘法和变量旋转令 b,c≥0 实数；再以 [P(z)+overline(P(overline(z)))]/2 替代 P，保持约束和 b,c，故可设 a 实数。取 |ζ|=1, Re ζ=1/√3，展开 |P(ζ)|²=(a−c/3+b/√3)²+2b²/3+8c²/9+8bc/(3√3)≥16bc/(3√3)，故 bc≤3√3/16。取 P(z)=(−z²+2√3 z+3)/(4√2)，bc=3√3/16，单位圆上 |P|²=1−(3/8)(Re z−1/√3)²≤1。由最大模原理，闭圆盘内也≤1。可用初等证明：若非常数多项式在内点取全局最大，取小圆及次数+1个等距单位根，对模平方求平均，正交性给平均=中心模平方+正的高次项，矛盾。",
+    "status": "reviewed_ai",
     "source_text_sha256": "89661e9a6facd2a97e8d8d7f56d4e3febeac31071941f752fb44ed6f37da5e3c",
-    "tags": [],
+    "tags": [
+      "相位归一",
+      "系数实化",
+      "平方余量",
+      "最大模"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-d887fa11882303a1b46a"
+    "source_id": "pdf-d887fa11882303a1b46a",
+    "original_source": "2010 China National Olympiad | 2010 Contests | AoPS Yearly Contest Collections",
+    "original_source_status": "bank_statement_matched",
+    "original_bank_id": "aops:20260823205341743125_1291",
+    "collection_tags": [
+      "复数与多项式2025版·第六讲"
+    ],
+    "canonical_candidate_id": "aops:20260823205341743125_1291",
+    "document_source": "complex_polynomials_L6_P9-13.pdf",
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341743125_1291",
+        "source": "2010 China National Olympiad | 2010 Contests | AoPS Yearly Contest Collections",
+        "question_sha256": "e999f57a18bd24bbc8777a71c6a26b3b7a694ad1bd31108a73289b77474130d7"
+      }
+    ],
+    "statement": "复数 a,b,c 满足对 |z|≤1 有 |az²+bz+c|≤1，求 |bc| 最大值。",
+    "prerequisites": "复数、AM–GM、单位根求和",
+    "review": "v2.7 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "complex-poly-l6.013",
@@ -1687,13 +2753,30 @@
     "line_start": 4,
     "line_end": 51,
     "statement_raw": "题目 黑板上写有方程\n\n\n                 (𝑥−1)(𝑥−2) · · · (𝑥−2016) = (𝑥−1)(𝑥−2) · · · (𝑥−2016).\n\n  等号两边各有2016 个一次因式。求最小的正整数𝑘，使得能在两侧共4032 个因式中恰好擦去\n  𝑘个，要求每一侧至少保留一个因式，且得到的方程没有实数根。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "若某因式两侧均保留，其根即为实解，因此 k≥2016。对 j=0,…,503，令 A_j=(x−4j−1)(x−4j−4)，B_j=(x−4j−2)(x−4j−3)，保留左侧 A_j、右侧 B_j 的因式，恰擦2016个。B_j=A_j+2。若 x 不在任何外根开区间内，则所有 A_j≥0,B_j>0，∏B_j>∏A_j。若 x 在唯一外根区间 h 内且 B_h≥0，则 ∏A_j<0≤∏B_j。剩余情形 x 在 h 组内根之间，设 u=−B_h∈(0,1/4]，A_h=−(u+2)。对 j≠h，t=|j−h|≥1，有 B_j≥4t(4t−1)≥6t(t+1)；每个 t 至多两组，故 ∑_{j≠h}1/B_j≤(1/3)∑_{t≥1}1/[t(t+1)]=1/3。R=∏_{j≠h}(1−2/B_j)≥1−2∑1/B_j≥1/3（乘积补余不等式，归纳自 (1−s)(1−t)≥1−s−t）。于是 ∏B_j−∏A_j=(∏_{j≠h}B_j)[(u+2)R−u]≥(∏_{j≠h}B_j)(2−2u)/3>0。所有实数均覆盖，构造成立，最小值2016。",
+    "status": "reviewed_ai",
     "source_text_sha256": "f83935a50ae26a1ca4e6c7fbeb250abcceeebaa09d8038c96a4db20d68165a47",
-    "tags": [],
+    "tags": [
+      "公共根",
+      "分块构造",
+      "乘积补余",
+      "望远镜"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-d887fa11882303a1b46a"
+    "source_id": "pdf-d887fa11882303a1b46a",
+    "statement": "等号两侧各为 ∏_{i=1}^{2016}(x−i)。恰擦去 k 个因式，每侧至少留一项，要求所得方程无实数解，求最小 k。",
+    "review": "v2.6 第一批逐步数学复导，非专家认证",
+    "prerequisites": "初等代数",
+    "original_source": null,
+    "original_source_status": "unconfirmed_in_bank",
+    "original_bank_id": null,
+    "collection_tags": [
+      "复数与多项式2025版·第六讲"
+    ],
+    "canonical_candidate_id": "complex-poly-l6.013",
+    "document_source": "complex_polynomials_L6_P9-13.pdf",
+    "source_clue": "IMO 2016 P5 / Shortlist A6 (previous review; not in local bank search results)"
   },
   {
     "id": "lingyu-ineq.076",
@@ -1718,7 +2801,15 @@
     "prerequisites": "分式、连乘",
     "review": "本轮逐步复导；非独立专家审稿",
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-da8c4742e92f254aa92a"
+    "source_id": "pdf-da8c4742e92f254aa92a",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "凌禹"
+    ],
+    "canonical_candidate_id": "lingyu-ineq.076",
+    "document_source": "lingyu_76_80.pdf"
   },
   {
     "id": "lingyu-ineq.077",
@@ -1737,7 +2828,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-da8c4742e92f254aa92a"
+    "source_id": "pdf-da8c4742e92f254aa92a",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "凌禹"
+    ],
+    "canonical_candidate_id": "lingyu-ineq.077",
+    "document_source": "lingyu_76_80.pdf"
   },
   {
     "id": "lingyu-ineq.078",
@@ -1750,13 +2849,28 @@
     "line_start": 4,
     "line_end": 3,
     "statement_raw": "题目  设x1, x2, . . . , xn ∈R+，满足x1x2 · · · xn = 1。证明：\n                          {        }\n         ∑n     ∑n  ∑n                                                      1\n                              xn−1k  ≥max      xk,                .                                                       xk\n                             k=1              k=1    k=1",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "n=1 显然。n≥2，令 m=n−1。AM–GM 得 x_i^m+m−1≥m x_i；求和并用 ∑x_i≥n 得 ∑x_i^m≥∑x_i。又 1/x_i=∏_{j≠i}x_j≤(1/m)∑_{j≠i}x_j^m，求和得第二下界。n=2 恒等；n≥3 任一边取等均要求全1。",
+    "status": "reviewed_ai",
     "source_text_sha256": "18078be18824532e5f9c8d112362f2c327b89cc8be12286d30cd69582e040edd",
-    "tags": [],
+    "tags": [
+      "乘积约束",
+      "AM–GM",
+      "删项"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-da8c4742e92f254aa92a"
+    "source_id": "pdf-da8c4742e92f254aa92a",
+    "statement": "正数 x_i，∏x_i=1。证明 ∑x_i^(n−1)≥max(∑x_i,∑1/x_i)。",
+    "review": "v2.6 第一批逐步数学复导，非专家认证",
+    "prerequisites": "初等代数",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "凌禹"
+    ],
+    "canonical_candidate_id": "lingyu-ineq.078",
+    "document_source": "lingyu_76_80.pdf"
   },
   {
     "id": "lingyu-ineq.079",
@@ -1775,7 +2889,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-da8c4742e92f254aa92a"
+    "source_id": "pdf-da8c4742e92f254aa92a",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "凌禹"
+    ],
+    "canonical_candidate_id": "lingyu-ineq.079",
+    "document_source": "lingyu_76_80.pdf"
   },
   {
     "id": "lingyu-ineq.080",
@@ -1788,13 +2910,28 @@
     "line_start": 4,
     "line_end": 60,
     "statement_raw": "题目  设a1, a2, . . . , an（n ≥2）是互异实数，记\n                S = a21 + a22 + · · · + a2n,  M = 1≤i<j≤n(aimin    −aj)2.\n\n证明：\n                             S ≥n(n2 −1) .\n                  M      12",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "排序为 b_1<…<b_n，d=√M，则 b_j−b_i≥(j−i)d。恒等式 nS=(∑b_i)²+∑_{i<j}(b_j−b_i)²≥M∑_{i<j}(j−i)²=M n²(n²−1)/12。除以 nM 即得；等号当且仅当 b_i=d(i−(n+1)/2)，d>0。",
+    "status": "reviewed_ai",
     "source_text_sha256": "c9050caf0757e10af5a307d5e34e77d5faec96b01d5aa9d3fb96f20ed02acb55",
-    "tags": [],
+    "tags": [
+      "排序",
+      "最小间距",
+      "中心化"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-da8c4742e92f254aa92a"
+    "source_id": "pdf-da8c4742e92f254aa92a",
+    "statement": "互异实数 a_i（n≥2），S=∑a_i²，M=min_{i<j}(a_i−a_j)²。证明 S/M≥n(n²−1)/12。",
+    "review": "v2.6 第一批逐步数学复导，非专家认证",
+    "prerequisites": "初等代数",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "凌禹"
+    ],
+    "canonical_candidate_id": "lingyu-ineq.080",
+    "document_source": "lingyu_76_80.pdf"
   },
   {
     "id": "lingyu-ineq.081",
@@ -1813,7 +2950,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-5a6b33a37ea2d08e8f61"
+    "source_id": "pdf-5a6b33a37ea2d08e8f61",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "凌禹"
+    ],
+    "canonical_candidate_id": "lingyu-ineq.081",
+    "document_source": "lingyu81_85_revised.pdf"
   },
   {
     "id": "lingyu-ineq.082",
@@ -1827,12 +2972,33 @@
     "line_end": 3,
     "statement_raw": "题目.  设a1, . . . , an > 0，证明\n           ∑n      ∑n                                       k             1\n                               < 2          .\n                                       a1 + · · · + ak          ai                                  k=1                   i=1",
     "proof": null,
-    "status": "pending_review",
+    "status": "linked_variant",
     "source_text_sha256": "a72261183b8012adec1d5afa2a80117bc1329f7dafee289c980952dd83920a47",
-    "tags": [],
-    "notes": [],
+    "tags": [
+      "加权柯西",
+      "前缀和",
+      "望远镜",
+      "锐性"
+    ],
+    "notes": [
+      "与基础不等式222经取倒数相联系，主解已覆盖严格性及最佳常数。"
+    ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-5a6b33a37ea2d08e8f61"
+    "source_id": "pdf-5a6b33a37ea2d08e8f61",
+    "statement": "正数 a_i，证明 ∑_{k=1}^n k/(a_1+…+a_k)<2∑1/a_i。",
+    "review": "v2.6 已复核并链接唯一主解，不再重复存储证明。",
+    "prerequisites": "初等代数",
+    "canonical_candidate_id": "basic-ineq.222",
+    "variant_transform": "令基础不等式222的 a_i=1/b_i（b_i 为凌禹82变量）。基础题要求≤2及常数最优，其证明实际给出严格<2，因此覆盖凌禹82。",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "不等式基础真题训练",
+      "凌禹"
+    ],
+    "document_source": "lingyu81_85_revised.pdf",
+    "primary_reference": "basic-ineq.222"
   },
   {
     "id": "lingyu-ineq.083",
@@ -1851,7 +3017,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-5a6b33a37ea2d08e8f61"
+    "source_id": "pdf-5a6b33a37ea2d08e8f61",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "凌禹"
+    ],
+    "canonical_candidate_id": "lingyu-ineq.083",
+    "document_source": "lingyu81_85_revised.pdf"
   },
   {
     "id": "lingyu-ineq.084",
@@ -1870,7 +3044,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-5a6b33a37ea2d08e8f61"
+    "source_id": "pdf-5a6b33a37ea2d08e8f61",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "凌禹"
+    ],
+    "canonical_candidate_id": "lingyu-ineq.084",
+    "document_source": "lingyu81_85_revised.pdf"
   },
   {
     "id": "lingyu-ineq.085",
@@ -1883,13 +3065,36 @@
     "line_start": 4,
     "line_end": 65,
     "statement_raw": "题目.  设a1, . . . , an, b1, . . . , bn ∈R，满足\n\n          ∑n  ∑n    ∑n\n                                   a2i =     b2i = 1,          aibi = 0.\n                                   i=1      i=1             i=1\n\n证明                    (                                     n   )2  ( n  )2            ∑   ∑\n                                               ai  +        bi  ≤n.\n                                         i=1           i=1",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "记 A=∑a_i,B=∑b_i。直接展开 ∑(1−Aa_i−Bb_i)²=n−A²−B²≥0。等号当且仅当所有 i 均满足 1=Aa_i+Bb_i。n=1 无可行数据；n≥2 取 a_i=1/√n,b_1=1/√2,b_2=−1/√2，其余 b_i=0，即取等。",
+    "status": "reviewed_ai",
     "source_text_sha256": "a88b8a2cd27df5edbad191ca8866da1bf8bcdc0de266095ba40428fb02a0e006",
-    "tags": [],
+    "tags": [
+      "正交投影",
+      "平方和",
+      "Bessel"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-5a6b33a37ea2d08e8f61"
+    "source_id": "pdf-5a6b33a37ea2d08e8f61",
+    "statement": "实数 a_i,b_i 满足 ∑a_i²=∑b_i²=1，∑a_ib_i=0。证明 (∑a_i)²+(∑b_i)²≤n。",
+    "review": "v2.6 第一批逐步数学复导，非专家认证",
+    "prerequisites": "初等代数",
+    "original_source": "International Contests | Balkan MO Shortlist | 2007 Balkan MO Shortlist",
+    "original_source_status": "bank_statement_matched",
+    "original_bank_id": "aops:20260823205341775801_5065",
+    "collection_tags": [
+      "凌禹"
+    ],
+    "canonical_candidate_id": "aops:20260823205341775801_5065",
+    "document_source": "lingyu81_85_revised.pdf",
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341775801_5065",
+        "source": "International Contests | Balkan MO Shortlist | 2007 Balkan MO Shortlist",
+        "question_sha256": "d0a31ae15650b98947836f175b4aaadcc827aae42ff80aecece2587d782f772a"
+      }
+    ]
   },
   {
     "id": "lingyu-ineq.086",
@@ -1910,7 +3115,15 @@
       "严格不等式在所有 a_i=0 时失败（0<0）。补充不全为零的版本另待复证。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-2af0233a037fe5758457"
+    "source_id": "pdf-2af0233a037fe5758457",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "凌禹"
+    ],
+    "canonical_candidate_id": "lingyu-ineq.086",
+    "document_source": "Lingyu_86-90.pdf"
   },
   {
     "id": "lingyu-ineq.087",
@@ -1929,7 +3142,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-2af0233a037fe5758457"
+    "source_id": "pdf-2af0233a037fe5758457",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "凌禹"
+    ],
+    "canonical_candidate_id": "lingyu-ineq.087",
+    "document_source": "Lingyu_86-90.pdf"
   },
   {
     "id": "lingyu-ineq.088",
@@ -1948,7 +3169,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-2af0233a037fe5758457"
+    "source_id": "pdf-2af0233a037fe5758457",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "凌禹"
+    ],
+    "canonical_candidate_id": "lingyu-ineq.088",
+    "document_source": "Lingyu_86-90.pdf"
   },
   {
     "id": "lingyu-ineq.089",
@@ -1969,7 +3198,15 @@
       "原平方和上限 n 与100个变量不一致；讲义采用100，题面版本待确认。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-2af0233a037fe5758457"
+    "source_id": "pdf-2af0233a037fe5758457",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "凌禹"
+    ],
+    "canonical_candidate_id": "lingyu-ineq.089",
+    "document_source": "Lingyu_86-90.pdf"
   },
   {
     "id": "lingyu-ineq.090",
@@ -1990,7 +3227,15 @@
       "循环下标 x_{n+1}=x_1 是讲义解释，待核原件。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-2af0233a037fe5758457"
+    "source_id": "pdf-2af0233a037fe5758457",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "凌禹"
+    ],
+    "canonical_candidate_id": "lingyu-ineq.090",
+    "document_source": "Lingyu_86-90.pdf"
   },
   {
     "id": "lingyu-ineq.091",
@@ -2007,9 +3252,19 @@
     "status": "pending_review",
     "source_text_sha256": "9fffc2e0812971f6ec0162e1e07ff83028a578ee729920684fa01a49e2dd896d",
     "tags": [],
-    "notes": [],
+    "notes": [
+      "原题允许整数 a_i；零情形原解出现 b_k=0，至少一个商可为0但另一个商无定义。须明确原题允许哪种整除/商解释，以及 b_i 数域，暂不批准整题证明。"
+    ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-f448ef0400d0e015136a"
+    "source_id": "pdf-f448ef0400d0e015136a",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "凌禹"
+    ],
+    "canonical_candidate_id": "lingyu-ineq.091",
+    "document_source": "Lingyu_91-95_XeLaTeX.pdf"
   },
   {
     "id": "lingyu-ineq.092",
@@ -2028,7 +3283,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-f448ef0400d0e015136a"
+    "source_id": "pdf-f448ef0400d0e015136a",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "凌禹"
+    ],
+    "canonical_candidate_id": "lingyu-ineq.092",
+    "document_source": "Lingyu_91-95_XeLaTeX.pdf"
   },
   {
     "id": "lingyu-ineq.093",
@@ -2041,13 +3304,30 @@
     "line_start": 4,
     "line_end": 3,
     "statement_raw": "题目\n\n  给定正整数n，已知a0, a1, . . . , an > 0，记Sk = a0 + · · · + ak。证明\n                                    !1/n\n            Yn                                            ai              a0  1/n\n                           ≤1 −                .\n                                        Si           Sn                                      i=1",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "令 x_i=S_{i−1}/S_i∈(0,1)，则 a_i/S_i=1−x_i，∏x_i=a_0/S_n。两次 AM–GM 得 (∏x_i)^(1/n)+(∏(1−x_i))^(1/n)≤(∑x_i+∑(1−x_i))/n=1。等号当且仅当 x_i 全等，即部分和构成等比数列（n=1 恒等）。本初等证明替代讲义的对数 Jensen。",
+    "status": "reviewed_ai",
     "source_text_sha256": "aa80bc9b90f9cccd10de9db06b51500c61dc702994b2d695429c02ff4b41b2c2",
-    "tags": [],
-    "notes": [],
+    "tags": [
+      "望远镜乘积",
+      "AM–GM",
+      "互补权重"
+    ],
+    "notes": [
+      "两次 AM–GM 直接控制互补变量的几何平均之和；不保留原对数 Jensen 为第二主解。"
+    ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-f448ef0400d0e015136a"
+    "source_id": "pdf-f448ef0400d0e015136a",
+    "statement": "正数 a_0,…,a_n，n≥1，S_i=∑_{j=0}^i a_j，证明 (∏_{i=1}^n a_i/S_i)^(1/n)≤1−(a_0/S_n)^(1/n)。",
+    "review": "v2.6 第一批逐步数学复导，非专家认证",
+    "prerequisites": "初等代数",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "凌禹"
+    ],
+    "canonical_candidate_id": "lingyu-ineq.093",
+    "document_source": "Lingyu_91-95_XeLaTeX.pdf"
   },
   {
     "id": "lingyu-ineq.094",
@@ -2060,13 +3340,28 @@
     "line_start": 4,
     "line_end": 3,
     "statement_raw": "题目\n\n   设a1, . . . , an, b1, . . . , bn ∈R，c1, . . . , cn ∈R+。证明\n                                  2\n        Xn    Xn     Xn                                 aiaj              bibj                 aibj                        ≥         .\n                                      ci + cj            ci + cj               ci + cj                              i,j=1              i,j=1                 i,j=1",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "令 F(t)=∑a_i e^(−c_it)，G(t)=∑b_i e^(−c_it)，t≥0，均平方可积。逐项积分 ∫₀∞e^(−(c_i+c_j)t)dt=1/(c_i+c_j)，三项分别为 ∫F²、∫G²、∫FG。积分柯西即得。等号是 F,G 在函数空间线性相关（含零函数）；连续性使几乎处处相等提升为处处。",
+    "status": "reviewed_ai",
     "source_text_sha256": "ad9f29bacea66add0f348835a8cece05e5168a9b1fda79f267cf6a538a2aaa93",
-    "tags": [],
+    "tags": [
+      "正定核",
+      "积分表示",
+      "柯西"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-f448ef0400d0e015136a"
+    "source_id": "pdf-f448ef0400d0e015136a",
+    "statement": "实数 a_i,b_i，正数 c_i。证明 (∑_{i,j}a_i a_j/(c_i+c_j))(∑_{i,j}b_i b_j/(c_i+c_j))≥(∑_{i,j}a_i b_j/(c_i+c_j))²。",
+    "review": "v2.6 第一批逐步数学复导，非专家认证",
+    "prerequisites": "积分、指数函数、积分柯西",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "凌禹"
+    ],
+    "canonical_candidate_id": "lingyu-ineq.094",
+    "document_source": "Lingyu_91-95_XeLaTeX.pdf"
   },
   {
     "id": "lingyu-ineq.095",
@@ -2087,7 +3382,15 @@
       "n=2、a=(1,2)、b=(2,1)，原式左端1、右端4。对称化修订属于研究建议。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-f448ef0400d0e015136a"
+    "source_id": "pdf-f448ef0400d0e015136a",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "凌禹"
+    ],
+    "canonical_candidate_id": "lingyu-ineq.095",
+    "document_source": "Lingyu_91-95_XeLaTeX.pdf"
   },
   {
     "id": "lingyu-ineq.096",
@@ -2100,8 +3403,8 @@
     "line_start": 4,
     "line_end": 3,
     "statement_raw": "题目 设整数𝑛≥2，正实数𝑎1, … , 𝑎𝑛满足\n                                      1        1          1  2\n                          + ⋯+                           (𝑎1 + ⋯+ 𝑎𝑛) (                                 ) ≤(𝑛+ 2)  .                                         𝑎1                                              𝑎𝑛\n求证max{𝑎1, … , 𝑎𝑛} ≤4 min{𝑎1, … , 𝑎𝑛}。",
-    "proof": "记 m=min a_i、M=max a_i，在倒数和中交换一个最小元与一个最大元，柯西给出 √[(∑a_i)(∑1/a_i)]≥n−2+√(M/m)+√(m/M)。设 t=√(M/m)≥1，则 t+1/t≤5/2，即 (2t−1)(t−2)≤0，故 t≤2。取 M=4m，其余 n−2 个数均为2m，恰达到题设上界，所以4最优。若 M=4m，柯西取等也要求所有中间项等于2m。",
-    "status": "reviewed_ai",
+    "proof": null,
+    "status": "linked_variant",
     "source_text_sha256": "e3325d3d7ef3f22b7a2f06d64a9ea24351f5881dc9045e06b8815b15dc2d2aa7",
     "tags": [
       "极值反序配对",
@@ -2113,7 +3416,24 @@
     "prerequisites": "柯西不等式",
     "review": "本轮逐步复导；非独立专家审稿",
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-86f91a41f7894d8f8af3"
+    "source_id": "pdf-86f91a41f7894d8f8af3",
+    "original_source": "美国数学奥林匹克2009第4题",
+    "original_source_status": "bank_statement_matched",
+    "original_bank_id": "加试:2598",
+    "collection_tags": [
+      "凌禹"
+    ],
+    "canonical_candidate_id": "ineq.v18.usamo2009p4",
+    "document_source": "凌禹不等式_96-100题解析_修订版.pdf",
+    "primary_reference": "ineq.v18.usamo2009p4",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2598",
+        "source": "美国数学奥林匹克2009第4题",
+        "question_sha256": "d734c81c84c4c9c9a52327e76622be7114e857e47f2eb275241739ec4acd1feb"
+      }
+    ]
   },
   {
     "id": "lingyu-ineq.097",
@@ -2134,7 +3454,15 @@
       "N=3、n=m=1、a_i=1 时原式左端1/2、右端3/2；n>N 还会出现未定义下标。修订求和上限为 N，另待复证。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-86f91a41f7894d8f8af3"
+    "source_id": "pdf-86f91a41f7894d8f8af3",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "凌禹"
+    ],
+    "canonical_candidate_id": "lingyu-ineq.097",
+    "document_source": "凌禹不等式_96-100题解析_修订版.pdf"
   },
   {
     "id": "lingyu-ineq.098",
@@ -2153,7 +3481,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-86f91a41f7894d8f8af3"
+    "source_id": "pdf-86f91a41f7894d8f8af3",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "凌禹"
+    ],
+    "canonical_candidate_id": "lingyu-ineq.098",
+    "document_source": "凌禹不等式_96-100题解析_修订版.pdf"
   },
   {
     "id": "lingyu-ineq.099",
@@ -2172,7 +3508,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-86f91a41f7894d8f8af3"
+    "source_id": "pdf-86f91a41f7894d8f8af3",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "凌禹"
+    ],
+    "canonical_candidate_id": "lingyu-ineq.099",
+    "document_source": "凌禹不等式_96-100题解析_修订版.pdf"
   },
   {
     "id": "lingyu-ineq.100",
@@ -2193,7 +3537,15 @@
       "n=2、a=(2,1)、b=(1,1) 时原式左端2/3、右端1。将固定 a1 改为 ai 是待核修订。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-86f91a41f7894d8f8af3"
+    "source_id": "pdf-86f91a41f7894d8f8af3",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "凌禹"
+    ],
+    "canonical_candidate_id": "lingyu-ineq.100",
+    "document_source": "凌禹不等式_96-100题解析_修订版.pdf"
   },
   {
     "id": "mock-20261107.001",
@@ -2214,7 +3566,15 @@
       "讲义补充 G≠D；另使用外公切线交点有限等非退化条件。未完成几何复证。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-cfc08ba9176c6261231b"
+    "source_id": "pdf-cfc08ba9176c6261231b",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "20261107模拟联赛加试"
+    ],
+    "canonical_candidate_id": "mock-20261107.001",
+    "document_source": "全国高中数学联赛模拟20261107_加试部分参考解答及评分标准.pdf"
   },
   {
     "id": "mock-20261107.002",
@@ -2233,7 +3593,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-cfc08ba9176c6261231b"
+    "source_id": "pdf-cfc08ba9176c6261231b",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "20261107模拟联赛加试"
+    ],
+    "canonical_candidate_id": "mock-20261107.002",
+    "document_source": "全国高中数学联赛模拟20261107_加试部分参考解答及评分标准.pdf"
   },
   {
     "id": "mock-20261107.003",
@@ -2254,7 +3622,15 @@
       "讲义依赖 Tao 对数平均 Elliott 定理，并将奇素因子解释为不同奇素因子；定理适用性及题意待核，不作联赛标准解。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-cfc08ba9176c6261231b"
+    "source_id": "pdf-cfc08ba9176c6261231b",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "20261107模拟联赛加试"
+    ],
+    "canonical_candidate_id": "mock-20261107.003",
+    "document_source": "全国高中数学联赛模拟20261107_加试部分参考解答及评分标准.pdf"
   },
   {
     "id": "mock-20261107.004",
@@ -2273,7 +3649,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-cfc08ba9176c6261231b"
+    "source_id": "pdf-cfc08ba9176c6261231b",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "20261107模拟联赛加试"
+    ],
+    "canonical_candidate_id": "mock-20261107.004",
+    "document_source": "全国高中数学联赛模拟20261107_加试部分参考解答及评分标准.pdf"
   },
   {
     "id": "yipai-algebra.081",
@@ -2286,15 +3670,31 @@
     "line_start": 3,
     "line_end": 2,
     "statement_raw": "题目 试求所有正整数n 及n 次多项式\n               Xn\n                                       f(x) =     aixi,\n                                                     i=0\n 使得{a0, a1, . . . , an} = {0, 1, . . . , n}，且f(x) 的n 个根均为实数（按重数计）。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "非负系数排除正根；若 a_0>0，则全根负，因式展开全部系数正，与零系数矛盾。故 f=xg，g 次数 m=n−1，正系数 b_k 排列1,…,m+1，根均负。写 g=b_m∏(x+r_j)，r_j>0；对子集乘积用 AM–GM 得 b_k≥C(m,k)b_0^((m−k)/m)b_m^(k/m)≥C(m,k)。m≥4 时 b_2>m+1 矛盾。m=3 时 b_1,b_2 为3,4；若 b_1=3，Newton 给 b_1²≥3b_0b_2≥12 矛盾；若 b_2=3 对称同理。m=2 时 b_1≥2√(b_0b_2)迫使 b_1=3，端点为1,2，因式分别(1+x)(1+2x)、(x+1)(x+2)。m=1 任意两种排列，m=0 得 g=1。因此 n=1,2,3；f=x；x(1+2x),x(2+x)；x(1+3x+2x²),x(2+3x+x²)。逐项验证。",
+    "status": "reviewed_ai",
     "source_text_sha256": "ed55b03ce661b7ee4d05436aad703cb9cc3f3c4f7c5082fa5e6b69a469b3797e",
-    "tags": [],
+    "tags": [
+      "实根",
+      "系数",
+      "AM–GM",
+      "Newton"
+    ],
     "notes": [
       "与上一批代数100题可能有题源交叉；系列名称和题号不足以确认同题，待比对原题。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-b587034e627a00e52173"
+    "source_id": "pdf-b587034e627a00e52173",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "易湃代数一百题"
+    ],
+    "canonical_candidate_id": "yipai-algebra.081",
+    "document_source": "易湃代数第81-90题_深度解析.pdf",
+    "statement": "求正整数 n 及 n 次多项式 f=∑a_i x^i，系数集合{0,1,…,n}且所有根均实。",
+    "prerequisites": "因式分解、Newton不等式",
+    "review": "v2.7 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "yipai-algebra.082",
@@ -2315,7 +3715,15 @@
       "与上一批代数100题可能有题源交叉；系列名称和题号不足以确认同题，待比对原题。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-b587034e627a00e52173"
+    "source_id": "pdf-b587034e627a00e52173",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "易湃代数一百题"
+    ],
+    "canonical_candidate_id": "yipai-algebra.082",
+    "document_source": "易湃代数第81-90题_深度解析.pdf"
   },
   {
     "id": "yipai-algebra.083",
@@ -2336,7 +3744,15 @@
       "与上一批代数100题可能有题源交叉；系列名称和题号不足以确认同题，待比对原题。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-b587034e627a00e52173"
+    "source_id": "pdf-b587034e627a00e52173",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "易湃代数一百题"
+    ],
+    "canonical_candidate_id": "yipai-algebra.083",
+    "document_source": "易湃代数第81-90题_深度解析.pdf"
   },
   {
     "id": "yipai-algebra.084",
@@ -2358,7 +3774,15 @@
       "与上一批代数100题可能有题源交叉；系列名称和题号不足以确认同题，待比对原题。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-b587034e627a00e52173"
+    "source_id": "pdf-b587034e627a00e52173",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "易湃代数一百题"
+    ],
+    "canonical_candidate_id": "yipai-algebra.084",
+    "document_source": "易湃代数第81-90题_深度解析.pdf"
   },
   {
     "id": "yipai-algebra.085",
@@ -2379,7 +3803,15 @@
       "与上一批代数100题可能有题源交叉；系列名称和题号不足以确认同题，待比对原题。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-b587034e627a00e52173"
+    "source_id": "pdf-b587034e627a00e52173",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "易湃代数一百题"
+    ],
+    "canonical_candidate_id": "yipai-algebra.085",
+    "document_source": "易湃代数第81-90题_深度解析.pdf"
   },
   {
     "id": "yipai-algebra.086",
@@ -2400,7 +3832,15 @@
       "与上一批代数100题可能有题源交叉；系列名称和题号不足以确认同题，待比对原题。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-b587034e627a00e52173"
+    "source_id": "pdf-b587034e627a00e52173",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "易湃代数一百题"
+    ],
+    "canonical_candidate_id": "yipai-algebra.086",
+    "document_source": "易湃代数第81-90题_深度解析.pdf"
   },
   {
     "id": "yipai-algebra.087",
@@ -2414,14 +3854,32 @@
     "line_end": 2,
     "statement_raw": "题目 设\n                                                 2019X\n                         f(x) = x2020 +     cixi,      ci ∈{−1, 0, 1}.\n                                              i=0\n记N 为f(x) 的正整数根的个数（含重根）。若方程f(x) = 0 无负整数根，求N 的最大值。",
     "proof": null,
-    "status": "pending_review",
+    "status": "linked_variant",
     "source_text_sha256": "52b37afbf664a878335b243ab18d5ae6c2e4c5693ab8be62d940cc6f31221150",
     "tags": [],
     "notes": [
       "与上一批代数100题可能有题源交叉；系列名称和题号不足以确认同题，待比对原题。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-b587034e627a00e52173"
+    "source_id": "pdf-b587034e627a00e52173",
+    "original_source": "东南2020第3题",
+    "original_source_status": "bank_statement_matched",
+    "original_bank_id": "加试:596",
+    "collection_tags": [
+      "多项式专题讲义",
+      "易湃代数一百题"
+    ],
+    "canonical_candidate_id": "shuzhimi:加试:596",
+    "document_source": "易湃代数第81-90题_深度解析.pdf",
+    "primary_reference": "lecture24.polynomial.051",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:596",
+        "source": "东南2020第3题",
+        "question_sha256": "d06a194b55984c937fdddf64e1f5ffb1ab2aac34055205d5e49cb1ca24cc13ea"
+      }
+    ]
   },
   {
     "id": "yipai-algebra.088",
@@ -2442,7 +3900,15 @@
       "与上一批代数100题可能有题源交叉；系列名称和题号不足以确认同题，待比对原题。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-b587034e627a00e52173"
+    "source_id": "pdf-b587034e627a00e52173",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "易湃代数一百题"
+    ],
+    "canonical_candidate_id": "yipai-algebra.088",
+    "document_source": "易湃代数第81-90题_深度解析.pdf"
   },
   {
     "id": "yipai-algebra.089",
@@ -2455,15 +3921,30 @@
     "line_start": 3,
     "line_end": 2,
     "statement_raw": "题目 给定正整数n，已知n 次有理系数多项式P(x) 在Q[x] 上不可约。若次数小于n 的有理系数\n\n非常数多项式Q(x) 满足\n\n                                  P(x) | P(Q(x)),\n\n就称Q 是“神奇多项式”。证明：神奇多项式的个数不超过n。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "取 P 的任一复根 α，则其最小多项式次数为 n。由整除 P(Q(α))=0，所以 Q(α) 只能在 P 的至多 n 个根中取值。若 Q_1(α)=Q_2(α)，则次数<n 的 Q_1−Q_2 在 α 为零，必须恒零。映射 Q↦Q(α) 为单射。",
+    "status": "reviewed_ai",
     "source_text_sha256": "17aad5e9023ffd329bd8fa29aaec291a5cdafb6f25f7ff4921800a972410a22a",
-    "tags": [],
+    "tags": [
+      "不可约",
+      "最小多项式",
+      "单射"
+    ],
     "notes": [
       "与上一批代数100题可能有题源交叉；系列名称和题号不足以确认同题，待比对原题。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-b587034e627a00e52173"
+    "source_id": "pdf-b587034e627a00e52173",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "易湃代数一百题"
+    ],
+    "canonical_candidate_id": "yipai-algebra.089",
+    "document_source": "易湃代数第81-90题_深度解析.pdf",
+    "statement": "n 次不可约有理系数多项式 P，证明次数<n且非常数、满足 P(x)|P(Q(x)) 的有理系数 Q 不超过 n 个。",
+    "prerequisites": "有理多项式不可约性",
+    "review": "v2.7 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "yipai-algebra.090",
@@ -2476,13 +3957,28 @@
     "line_start": 3,
     "line_end": 18,
     "statement_raw": "题目 给定正整数n。设P(x), Q(x) 均为次数不大于n 的实系数多项式，满足\n\n                            xn+1P(x) + (x + 1)n+1Q(x) = 1.\n\n求Q(x)，并求出Q(−12) 的值。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "模 x^(n+1)，Q 必为 (1+x)^(−n−1) 的前 n+1 项，即 Q=∑_{k=0}^n(−1)^k C(n+k,k)x^k（负二项式展开）。此式使 1−(1+x)^(n+1)Q 被 x^(n+1) 整除，商次数≤n，故存在 P。因 x 与 x+1 互素，两个解之差迫使 Q 差被 x^(n+1) 整除，故唯一。代换 x↦−1−x 得另一组解 ((−1)^(n+1)Q(−1−x),(−1)^(n+1)P(−1−x))；唯一性给 P(−1/2)=(−1)^(n+1)Q(−1/2)。代回原式得 1=2Q(−1/2)/2^(n+1)，故 Q(−1/2)=2^n。",
+    "status": "reviewed_ai",
     "source_text_sha256": "26cd60de13879bd9eb011ad658ca8ec606b00252330e7b355a2fb33c8361689f",
-    "tags": [],
+    "tags": [
+      "截断级数",
+      "Bezout恒等式",
+      "反射对称"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-b587034e627a00e52173"
+    "source_id": "pdf-b587034e627a00e52173",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "易湃代数一百题"
+    ],
+    "canonical_candidate_id": "yipai-algebra.090",
+    "document_source": "易湃代数第81-90题_深度解析.pdf",
+    "statement": "正整数 n，deg P,deg Q≤n，且 x^(n+1)P(x)+(x+1)^(n+1)Q(x)=1，求 Q 和 Q(−1/2)。",
+    "prerequisites": "形式幂级数、二项式定理",
+    "review": "v2.7 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "yipai-algebra.091",
@@ -2495,13 +3991,28 @@
     "line_start": 3,
     "line_end": 2,
     "statement_raw": "题目 给定正整数n，试求所有实系数多项式f(x)，使得deg f = 2n + 1，且\n\n                        (x −1)n | (f(x) + 1),     (x + 1)n | (f(x) −1).",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "令 H(x)=1−2 ∫_0^{(x+1)/2} t^(n−1)(1−t)^(n−1)dt / ∫_0^1 t^(n−1)(1−t)^(n−1)dt。H 为次数2n−1的多项式；在 x=−1 时 H−1 至少 n 重零点，在 x=1 时 H+1 至少 n 重零点（积分端点的被积函数零阶为 n−1）。任何解与 H 的差被互素的两因式同时整除，故 f=H+(x²−1)^n(Ax+B)。次数恰2n+1 要求 A≠0，B 任意实数。反代成立。",
+    "status": "reviewed_ai",
     "source_text_sha256": "62e0d12c662bc7015f197ade1a68178c74c9a5836c3f0613096f60e1fffdb106",
-    "tags": [],
+    "tags": [
+      "高重接触",
+      "插值",
+      "互素整除"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-fc8eedf2ff75eba65adb"
+    "source_id": "pdf-fc8eedf2ff75eba65adb",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "易湃代数一百题"
+    ],
+    "canonical_candidate_id": "yipai-algebra.091",
+    "document_source": "易湃代数第91-100题_深度解析.pdf",
+    "statement": "正整数 n，求 deg f=2n+1 的实多项式，满足 (x−1)^n|(f+1),(x+1)^n|(f−1)。",
+    "prerequisites": "多项式积分",
+    "review": "v2.7 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "yipai-algebra.092",
@@ -2520,7 +4031,23 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-fc8eedf2ff75eba65adb"
+    "source_id": "pdf-fc8eedf2ff75eba65adb",
+    "original_source": "罗马尼亚大师杯2018第2题",
+    "original_source_status": "bank_statement_matched",
+    "original_bank_id": "加试:2053",
+    "collection_tags": [
+      "易湃代数一百题"
+    ],
+    "canonical_candidate_id": "shuzhimi:加试:2053",
+    "document_source": "易湃代数第91-100题_深度解析.pdf",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2053",
+        "source": "罗马尼亚大师杯2018第2题",
+        "question_sha256": "3bcdc655d7f32b42ce89f1736a6de98a74b106486ba74b6f7c0ae91b411c5fb6"
+      }
+    ]
   },
   {
     "id": "yipai-algebra.093",
@@ -2539,7 +4066,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-fc8eedf2ff75eba65adb"
+    "source_id": "pdf-fc8eedf2ff75eba65adb",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "易湃代数一百题"
+    ],
+    "canonical_candidate_id": "yipai-algebra.093",
+    "document_source": "易湃代数第91-100题_深度解析.pdf"
   },
   {
     "id": "yipai-algebra.094",
@@ -2558,7 +4093,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-fc8eedf2ff75eba65adb"
+    "source_id": "pdf-fc8eedf2ff75eba65adb",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "易湃代数一百题"
+    ],
+    "canonical_candidate_id": "yipai-algebra.094",
+    "document_source": "易湃代数第91-100题_深度解析.pdf"
   },
   {
     "id": "yipai-algebra.095",
@@ -2577,7 +4120,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-fc8eedf2ff75eba65adb"
+    "source_id": "pdf-fc8eedf2ff75eba65adb",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "易湃代数一百题"
+    ],
+    "canonical_candidate_id": "yipai-algebra.095",
+    "document_source": "易湃代数第91-100题_深度解析.pdf"
   },
   {
     "id": "yipai-algebra.096",
@@ -2590,13 +4141,28 @@
     "line_start": 3,
     "line_end": 2,
     "statement_raw": "题目 设a ≥3 为给定实数，P(x) ∈R[x]，deg P = n。证明\n\n                            max   |ai −P(i)| ≥1.\n                                          i∈Z\n                                   0≤i≤n+1",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "令 e_i=a^i−P(i), M=max|e_i|。n+1 阶差分消去 P，而 Δ^(n+1)a^0=(a−1)^(n+1)。展开差分并取绝对值得 (a−1)^(n+1)≤∑ C(n+1,i)|e_i|≤2^(n+1)M。因此 M≥((a−1)/2)^(n+1)≥1。",
+    "status": "reviewed_ai",
     "source_text_sha256": "eb662ca34c242d7af587283f6b8fb72f63512cf22946426804f71cbf58c209a9",
-    "tags": [],
+    "tags": [
+      "有限差分",
+      "指数",
+      "一致逼近"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-fc8eedf2ff75eba65adb"
+    "source_id": "pdf-fc8eedf2ff75eba65adb",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "易湃代数一百题"
+    ],
+    "canonical_candidate_id": "yipai-algebra.096",
+    "document_source": "易湃代数第91-100题_深度解析.pdf",
+    "statement": "实数 a≥3，deg P=n，证明 max_{0≤i≤n+1}|a^i−P(i)|≥1（整数 i）。",
+    "prerequisites": "初等代数",
+    "review": "v2.7 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "yipai-algebra.097",
@@ -2615,7 +4181,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-fc8eedf2ff75eba65adb"
+    "source_id": "pdf-fc8eedf2ff75eba65adb",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "易湃代数一百题"
+    ],
+    "canonical_candidate_id": "yipai-algebra.097",
+    "document_source": "易湃代数第91-100题_深度解析.pdf"
   },
   {
     "id": "yipai-algebra.098",
@@ -2628,13 +4202,28 @@
     "line_start": 3,
     "line_end": 2,
     "statement_raw": "题目 已知正整数n > 1，a1, . . . , an+1 为互不相同的正整数。问是否存在次数至多为n 的整系数多\n项式P(x)，使得\n\n                                 gcd(P(ai), P(aj)) > 1   (i < j),\n\n且\n\n                           gcd(P(ai), P(aj), P(ak)) = 1   (i < j < k)?",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "令 D=∏_{i<j}(a_i−a_j)≠0。为每对 i,j 选不同素数 p_ij，不整除 D∏a_i。构造 P=Ax²+Bx+1：模 D 的每个素因子 q 令 A=B=0；模 p_ij 令 A=(a_i a_j)^−1,B=−(a_i+a_j)(a_i a_j)^−1。中国剩余定理给整数 A,B。每对值被专属 p_ij 整除，且每个值非零（选不含此指标的另一对，模其素数非零）。若素数 q 同时整除三个值，q|D 时 P≡1 矛盾；q∤D 时三个节点在 F_q 中不同，但常数项1的非零二次多项式至多有两根，矛盾。故存在且次数≤2≤n。",
+    "status": "reviewed_ai",
     "source_text_sha256": "2c1f67b27a97936245fa333be63d75a59a586b5675fd05ef7be76c4cdb16f219",
-    "tags": [],
+    "tags": [
+      "中国剩余定理",
+      "有限域根数",
+      "局部构造"
+    ],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-fc8eedf2ff75eba65adb"
+    "source_id": "pdf-fc8eedf2ff75eba65adb",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "易湃代数一百题"
+    ],
+    "canonical_candidate_id": "yipai-algebra.098",
+    "document_source": "易湃代数第91-100题_深度解析.pdf",
+    "statement": "n>1，互异正整数 a_1,…,a_{n+1}，是否存在次数≤n的整系数 P 使任意两值 gcd>1，任意三值 gcd=1？",
+    "prerequisites": "CRT、域上多项式根数",
+    "review": "v2.7 AI 数学复导，非独立专家审稿"
   },
   {
     "id": "yipai-algebra.099",
@@ -2653,7 +4242,15 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-fc8eedf2ff75eba65adb"
+    "source_id": "pdf-fc8eedf2ff75eba65adb",
+    "original_source": null,
+    "original_source_status": "unconfirmed",
+    "original_bank_id": null,
+    "collection_tags": [
+      "易湃代数一百题"
+    ],
+    "canonical_candidate_id": "yipai-algebra.099",
+    "document_source": "易湃代数第91-100题_深度解析.pdf"
   },
   {
     "id": "yipai-algebra.100",
@@ -2672,6 +4269,22 @@
     "tags": [],
     "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
-    "source_id": "pdf-fc8eedf2ff75eba65adb"
+    "source_id": "pdf-fc8eedf2ff75eba65adb",
+    "original_source": "亚太地区数学奥林匹克2018第5题",
+    "original_source_status": "bank_statement_matched",
+    "original_bank_id": "加试:2254",
+    "collection_tags": [
+      "易湃代数一百题"
+    ],
+    "canonical_candidate_id": "shuzhimi:加试:2254",
+    "document_source": "易湃代数第91-100题_深度解析.pdf",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2254",
+        "source": "亚太地区数学奥林匹克2018第5题",
+        "question_sha256": "f8eef639ee28b1c4d0d95f04acc8b8b1c8aeec2f1a4c223de1fa0f61287f986f"
+      }
+    ]
   }
 ]

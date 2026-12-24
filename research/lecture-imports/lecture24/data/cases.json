@@ -19,7 +19,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.001",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.002",
@@ -41,7 +48,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.002",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.003",
@@ -63,7 +77,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.003",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.004",
@@ -85,7 +106,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.004",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.005",
@@ -104,10 +132,43 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.005.proof.01",
+        "statement": "给定互异 n 维向量 v_i 和实数 a_i。若对每个 i 有 ∑_{j≠i} a_j(v_j−v_i)/||v_j−v_i||³=0，问 ∑_{i<j}a_i a_j/||v_j−v_i|| 能否为正。",
+        "proof": "不能，且必为0。将第 i 个向量等式与 a_i v_i 作内积，再对 i 求和。每对 i<j 的合计贡献为 a_i a_j [v_i·(v_j−v_i)+v_j·(v_i−v_j)]/||v_j−v_i||³=−a_i a_j/||v_j−v_i||。左侧总和为0，结论成立。互异性保证分母非零。",
+        "variant": "as_stated",
+        "knowledge": [
+          "向量内积",
+          "对称配对",
+          "齐次性"
+        ],
+        "prerequisites": [
+          "向量内积"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.6 independent re-derivation",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
+    "tags": [
+      "向量内积",
+      "对称配对",
+      "齐次性"
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.005",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.006",
@@ -126,10 +187,43 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.006.proof.01",
+        "statement": "任意实数 a_1,…,a_n，证明 ∑_{i,j} a_i a_j/(1+|i−j|)≥0。",
+        "proof": "对 0≤t<1，构造正交单位向量 e_1,…,e_n，令 u_1=e_1，u_k=t u_{k−1}+√(1−t²)e_k。归纳知 ||u_k||=1，且 i≤j 时 u_i·u_j=t^(j−i)，故 ∑a_i a_j t^|i−j|=||∑a_i u_i||²≥0。t=1 时仍为(∑a_i)²≥0。对 t∈[0,1] 积分，利用 ∫₀¹t^m dt=1/(m+1)，即得结论。",
+        "variant": "as_stated",
+        "knowledge": [
+          "正定核",
+          "Gram矩阵",
+          "积分"
+        ],
+        "prerequisites": [
+          "向量内积、积分"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.6 independent re-derivation",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
+    "tags": [
+      "正定核",
+      "Gram矩阵",
+      "积分"
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.006",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.007",
@@ -151,7 +245,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.007",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.008",
@@ -173,7 +274,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.008",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.009",
@@ -192,10 +300,43 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.009.proof.01",
+        "statement": "a,b,c,x,y,z∈[−1,1]，且 1+2abc≥a²+b²+c²、1+2xyz≥x²+y²+z²。证明 1+2abcxyz≥a²x²+b²y²+c²z²。",
+        "proof": "矩阵 M=[[1,a,b],[a,1,c],[b,c,1]] 的所有主子式非负：一阶为1，二阶由绝对值≤1，三阶为1+2abc−a²−b²−c²≥0，故 M 半正定。同理 N=[[1,x,y],[x,1,z],[y,z,1]] 半正定。分别写为单位向量 Gram 矩阵 M_ij=u_i·u_j、N_ij=v_i·v_j。取张量向量 w_i=(u_{i,r}v_{i,s})_{r,s}，则 w_i·w_j=M_ij N_ij。因此逐项乘积矩阵仍为 Gram 矩阵，其行列式非负，展开正是所证。",
+        "variant": "as_stated",
+        "knowledge": [
+          "Gram矩阵",
+          "Schur乘积",
+          "半正定"
+        ],
+        "prerequisites": [
+          "半正定矩阵主子式判据、Gram分解"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.6 independent re-derivation",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
+    "tags": [
+      "Gram矩阵",
+      "Schur乘积",
+      "半正定"
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.009",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.010",
@@ -217,7 +358,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.010",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.011",
@@ -239,7 +387,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.011",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.012",
@@ -261,7 +416,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.012",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.013",
@@ -283,7 +445,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.013",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.014",
@@ -305,7 +474,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.014",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.015",
@@ -327,7 +503,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.015",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.016",
@@ -349,7 +532,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.016",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.017",
@@ -371,7 +561,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.017",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.018",
@@ -393,7 +590,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.018",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.019",
@@ -415,7 +619,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.019",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.020",
@@ -437,7 +648,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.020",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.021",
@@ -459,7 +677,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.021",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.022",
@@ -481,7 +706,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.022",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.023",
@@ -503,7 +735,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.023",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.024",
@@ -525,7 +764,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.024",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.025",
@@ -547,7 +793,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.025",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.026",
@@ -569,7 +822,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.026",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.027",
@@ -591,7 +851,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.027",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.028",
@@ -613,7 +880,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.028",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.029",
@@ -635,7 +909,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.029",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.030",
@@ -657,7 +938,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.030",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.031",
@@ -679,7 +967,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.031",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.032",
@@ -701,7 +996,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.032",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.033",
@@ -723,7 +1025,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.033",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.034",
@@ -745,7 +1054,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.034",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.035",
@@ -767,7 +1083,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.035",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.036",
@@ -786,10 +1109,43 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.036.proof.01",
+        "statement": "正整数 m≤n≤p，正数 a,x_1,…,x_p。证明 n^(ma) C(p,m)∑_{|I|=n}(∑_{i∈I}x_i)^(−ma)≤C(p,n)∑_{|J|=m}∏_{j∈J}x_j^(−a)。",
+        "proof": "固定 n 元集 I。AM–GM 给 (∑_{i∈I}x_i/n)^(−ma)≤∏_{i∈I}x_i^(−ma/n)。再对所有 J⊂I、|J|=m 的正数 ∏_{j∈J}x_j^(−a) 用 AM–GM，其几何平均正是 ∏_{i∈I}x_i^(−ma/n)，因为每个 i 出现 C(n−1,m−1) 次。对 I 求平均，每个 J 出现 C(p−m,n−m) 次；用 C(p,n)C(n,m)=C(p,m)C(p−m,n−m)，即得原式。",
+        "variant": "as_stated",
+        "knowledge": [
+          "双重 AM–GM",
+          "子集平均",
+          "双计数"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.6 independent re-derivation",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
+    "tags": [
+      "双重 AM–GM",
+      "子集平均",
+      "双计数"
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.036",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.037",
@@ -808,10 +1164,17 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
+    "review_status": "false_statement",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.037",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.038",
@@ -836,28 +1199,36 @@
     "approved_proofs": [
       {
         "id": "lecture24.algebra100.038.proof.01",
-        "statement": "对复数 $x,y$ 定义 $d(x,y)=|x-y|/\\sqrt{(1+|x|^2)(1+|y|^2)}$，证三角不等式。",
-        "proof": "定义 $U(z)=(2\\operatorname{Re}z,2\\operatorname{Im}z,|z|^2-1)/(1+|z|^2)$。直接平方知 $\\|U(z)\\|=1$；由内积\n$U(x)\\cdot U(y)=[4\\operatorname{Re}(x\\bar y)+(|x|^2-1)(|y|^2-1)]/[(1+|x|^2)(1+|y|^2)]$，\n得 $\\|U(x)-U(y)\\|^2=4|x-y|^2/[(1+|x|^2)(1+|y|^2)]$。于是 $2d(x,y)=\\|U(x)-U(y)\\|$，由欧氏三角不等式得证。",
+        "statement": "对复数 x,y，定义 d(x,y)=|x−y|/√[(1+|x|²)(1+|y|²)]。证明对任意复数 x,y,z 有 d(x,y)≤d(x,z)+d(z,y)。",
+        "proof": "乘以公共正因子 √[(1+|x|²)(1+|y|²)(1+|z|²)] 后，利用 C² 中的向量恒等式 (x−y,z(x−y))=(x−z,y(x−z))+(z−y,x(z−y))。取欧氏范数并用三角不等式，得到 |x−y|√(1+|z|²)≤|x−z|√(1+|y|²)+|z−y|√(1+|x|²)。除以公共因子即证。",
         "variant": "as_stated",
         "knowledge": [
-          "立体投影",
-          "向量距离"
+          "复向量",
+          "三角不等式"
         ],
-        "operation": "把分式距离表征为球面弦长的一半。",
-        "discovery": "分母 1+|z|² 提示球面归一化。",
-        "understanding": "弦长不是球面弧长。",
+        "operation": "通分后构造二维复向量和",
+        "discovery": "共同分母提示范数表示",
+        "understanding": "无需构造三维球面；旧球面解释留在原讲义",
         "prerequisites": [
-          "三维向量"
+          "复数模",
+          "欧氏范数"
         ],
         "review_status": "AI_rederived_complete",
         "independent_expert_review": false,
         "source_ids": [
           "lecture-2774d807bcd8480c"
         ],
-        "proof_origin": "new_independent_derivation",
+        "proof_origin": "v2.5 新讲义主解，v2.6 复证替换",
         "official_problem_identity": "not_independently_verified",
         "educational_evidence": "mathematical_analysis_not_student_trial"
       }
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.038",
+    "collection_tags": [
+      "Algebra 100 Problems"
     ]
   },
   {
@@ -877,10 +1248,43 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.039.proof.01",
+        "statement": "非实复数 z 满足 Re z≥1。证明每个正整数 n 有 |z^(n+1)−1|>|z|^n|z−1|。",
+        "proof": "令 w=1/z=r e^{iθ}，共轭后可设 0<θ<π/2，由 Re z≥1 得 r≤cosθ<1。设 k=n+1≥2，目标等价 |1−w^k|>|1−w|。若 cos(kθ)≤cosθ，平方差≥(r−r^k)(2cosθ−r−r^k)>0。否则 kθ>2π−θ，即 θ>2π/(k+1)，且 k≥4。置 t=arccos r≥θ，则 (k−2)t>2π(k−2)/(k+1)≥4π/5>2。因 2(1−cos t)/t≥sin t（由 tan(t/2)≥t/2），得 (k−2)(1−r)>sin t。Bernoulli 给 r^{−(k−2)}≥1+(k−2)(1−r)/r>1+sin t，故 r^k<r²/(1+sin t)=1−sin t。于是 |1−w^k|≥1−r^k>sin t≥|1−w|，末步来自 |1−w|²=1+r²−2r cosθ≤1−r²。",
+        "variant": "as_stated",
+        "knowledge": [
+          "倒数圆盘",
+          "辐角分类",
+          "Bernoulli"
+        ],
+        "prerequisites": [
+          "复数极坐标、三角函数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.6 independent re-derivation",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
+    "tags": [
+      "倒数圆盘",
+      "辐角分类",
+      "Bernoulli"
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.039",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.040",
@@ -899,10 +1303,43 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.040.proof.01",
+        "statement": "正数 a,b,c，ax²+bx+c=0 有两个不同实根。b_0=ca_0>0，b_1=ca_1−ba_0>0，b_n=aa_{n−2}−ba_{n−1}+ca_n (n≥2)。若所有 b_n>0，证明所有 a_n>0。",
+        "proof": "方程 ct²−bt+a=0 有两个正根 λ,μ，满足 λ+μ=b/c、λμ=a/c。令 d_n=a_n−λa_{n−1}，则 d_1=b_1/c+μa_0>0，且 n≥2 时 d_n=b_n/c+μd_{n−1}>0。由 a_0=b_0/c>0 及 a_n=λa_{n−1}+d_n，归纳得所有 a_n>0。",
+        "variant": "as_stated",
+        "knowledge": [
+          "特征根",
+          "一阶差递推",
+          "正性归纳"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.6 independent re-derivation",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
+    "tags": [
+      "特征根",
+      "一阶差递推",
+      "正性归纳"
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.040",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.041",
@@ -924,7 +1361,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.041",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.042",
@@ -943,10 +1387,17 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
+    "review_status": "false_statement",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.042",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.043",
@@ -968,7 +1419,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.043",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.044",
@@ -990,7 +1448,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.044",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.045",
@@ -1009,10 +1474,43 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.045.proof.01",
+        "statement": "n≥2，a_i>0，A=∑a_i，x_i=a_i/(A−a_i)，σ_k 为 x_i 的第 k 个基本对称和。证明 T_k=(n−1)^kσ_k/C(n,k) 在 k=1,…,n 单调不增。",
+        "proof": "由 x_i=∑_{j≠i}a_i a_j/(A−a_i)²，配对得 ∑x_i−2∑_{i<j}x_i x_j=∑_{i<j}a_i a_j(1/(A−a_i)−1/(A−a_j))²≥0，故 T_1≥T_2（两者公共系数 (n−1)/n）。T_k 是正数 (n−1)x_i 的归一化基本对称和；Newton 不等式 T_k²≥T_{k−1}T_{k+1}（1≤k<n）给相邻比值非增，因 T_2/T_1≤1，故全部后续比值≤1。全等时 T_k=1，否则第一步严格且其后均严格。",
+        "variant": "as_stated",
+        "knowledge": [
+          "基本对称和",
+          "Newton不等式",
+          "平方差"
+        ],
+        "prerequisites": [
+          "Newton不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.6 independent re-derivation",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
+    "tags": [
+      "基本对称和",
+      "Newton不等式",
+      "平方差"
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.045",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.046",
@@ -1034,7 +1532,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.046",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.047",
@@ -1056,7 +1561,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.047",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.048",
@@ -1078,7 +1590,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.048",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.049",
@@ -1100,7 +1619,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.049",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.050",
@@ -1122,7 +1648,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.050",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.051",
@@ -1144,7 +1677,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.051",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.052",
@@ -1166,7 +1706,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.052",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.053",
@@ -1188,7 +1735,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.053",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.054",
@@ -1237,6 +1791,13 @@
         "official_problem_identity": "not_independently_verified",
         "educational_evidence": "mathematical_analysis_not_student_trial"
       }
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.054",
+    "collection_tags": [
+      "Algebra 100 Problems"
     ]
   },
   {
@@ -1259,7 +1820,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.055",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.056",
@@ -1290,6 +1858,13 @@
         "evidence_or_diagnosis": null,
         "status": "needs_review"
       }
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.056",
+    "collection_tags": [
+      "Algebra 100 Problems"
     ]
   },
   {
@@ -1312,7 +1887,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.057",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.058",
@@ -1334,7 +1916,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.058",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.059",
@@ -1356,7 +1945,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.059",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.060",
@@ -1378,7 +1974,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.060",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.061",
@@ -1400,7 +2003,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.061",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.062",
@@ -1422,7 +2032,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.062",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.063",
@@ -1444,7 +2061,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.063",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.064",
@@ -1491,6 +2115,13 @@
         "official_problem_identity": "not_independently_verified",
         "educational_evidence": "mathematical_analysis_not_student_trial"
       }
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.064",
+    "collection_tags": [
+      "Algebra 100 Problems"
     ]
   },
   {
@@ -1513,7 +2144,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.065",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.066",
@@ -1535,7 +2173,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.066",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.067",
@@ -1557,7 +2202,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.067",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.068",
@@ -1579,7 +2231,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.068",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.069",
@@ -1601,7 +2260,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.069",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.070",
@@ -1623,7 +2289,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.070",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.071",
@@ -1644,8 +2317,23 @@
     ],
     "review_status": "pending",
     "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [],
+    "original_source": "2013 Contests | 2013 Kazakhstan National Olympiad | AoPS Yearly Contest Collections",
+    "original_bank_id": "aops:20260823205341752283_2365",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341752283_2365",
+        "source": "2013 Contests | 2013 Kazakhstan National Olympiad | AoPS Yearly Contest Collections",
+        "question_sha256": "f3efa47efc32f456b679915cd149fb3e4188923f2243a58ab466d6b1208a7ca0"
+      }
+    ],
+    "canonical_candidate_id": "aops:20260823205341752283_2365",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.072",
@@ -1667,7 +2355,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.072",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.073",
@@ -1689,7 +2384,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.073",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.074",
@@ -1711,7 +2413,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.074",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.075",
@@ -1733,7 +2442,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.075",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.076",
@@ -1755,7 +2471,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.076",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.077",
@@ -1777,7 +2500,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.077",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.078",
@@ -1799,7 +2529,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.078",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.079",
@@ -1821,7 +2558,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.079",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.080",
@@ -1843,7 +2587,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.080",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.081",
@@ -1865,7 +2616,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.081",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.082",
@@ -1887,7 +2645,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.082",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.083",
@@ -1918,6 +2683,13 @@
         "evidence_or_diagnosis": null,
         "status": "needs_review"
       }
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.083",
+    "collection_tags": [
+      "Algebra 100 Problems"
     ]
   },
   {
@@ -1940,7 +2712,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.084",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.085",
@@ -1962,7 +2741,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.085",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.086",
@@ -1984,7 +2770,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.086",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.087",
@@ -2015,6 +2808,13 @@
         "evidence_or_diagnosis": null,
         "status": "needs_review"
       }
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.087",
+    "collection_tags": [
+      "Algebra 100 Problems"
     ]
   },
   {
@@ -2037,7 +2837,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.088",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.algebra100.089",
@@ -2059,7 +2866,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra100.089",
+    "collection_tags": [
+      "Algebra 100 Problems"
+    ]
   },
   {
     "id": "lecture24.functional.001",
@@ -2081,7 +2895,7 @@
     ],
     "review_status": "AI_rederived_complete",
     "retrieval_scope": "trusted_proof",
-    "official_identity_status": "unverified",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
     "approved_proofs": [
       {
         "id": "lecture24.functional.001.proof.01",
@@ -2107,6 +2921,21 @@
         "official_problem_identity": "not_independently_verified",
         "educational_evidence": "mathematical_analysis_not_student_trial"
       }
+    ],
+    "original_source": "IMO2019第1题",
+    "original_bank_id": "加试:1059",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1059",
+        "source": "IMO2019第1题",
+        "question_sha256": "295a43cfc965040703b52bde28e5bc946e2127a8a14c8b062a9c02cd69ee8981"
+      }
+    ],
+    "canonical_candidate_id": "IMO2019P1",
+    "collection_tags": [
+      "函数方程专题讲义"
     ]
   },
   {
@@ -2127,10 +2956,43 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "lecture24.functional.002.proof.01",
+        "statement": "求 f:R→R，满足 f(x+y)f(x²−xy+y²)=x³+y³ 对任意实数 x,y 成立。",
+        "proof": "记 s=x+y,t=x²−xy+y²=s²/4+3(x−y)²/4。任意 s∈R 和 t≥s²/4 都能实现，故 f(s)f(t)=st。给任意两个非零 s_1,s_2，选共同的正 t≥max(s_1²,s_2²)/4；由乘积非零知 f(t)≠0，故 f(s_1)/s_1=f(s_2)/s_2。于是非零点 f(s)=cs，取 s=t=1 得 c²=1。取 s=0,t=1 得 f(0)=0。f(x)=±x 均满足原式。",
+        "variant": "as_stated",
+        "knowledge": [
+          "可行域",
+          "共同辅助值",
+          "刚性"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.6 independent re-derivation",
+        "source_ids": [
+          "lecture-40b30d162c7d032c"
+        ]
+      }
+    ],
+    "tags": [
+      "可行域",
+      "共同辅助值",
+      "刚性"
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.functional.002",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ]
   },
   {
     "id": "lecture24.functional.003",
@@ -2152,8 +3014,23 @@
     ],
     "review_status": "pending",
     "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [],
+    "original_source": "亚太地区数学奥林匹克2019第5题",
+    "original_bank_id": "加试:2259",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2259",
+        "source": "亚太地区数学奥林匹克2019第5题",
+        "question_sha256": "a008550361e98cd6334ed7a8ac33904d2836724048613f94825e30c68d12f694"
+      }
+    ],
+    "canonical_candidate_id": "shuzhimi:加试:2259",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ]
   },
   {
     "id": "lecture24.functional.004",
@@ -2173,10 +3050,53 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [
+      {
+        "id": "lecture24.functional.004.proof.01",
+        "statement": "求 f:R→R，满足 f(f(x)f(y))+f(x+y)=f(xy) 对任意实数 x,y 成立。",
+        "proof": "令 c=f(0)。若 c=0，取 y=0 得 f≡0。否则 f(c²)=0；若 f(z)=0 且 z≠1，令 x=z,y=z/(z−1)，则 x+y=xy 导致 f(0)=0，矛盾。因此唯一零点1，c²=1。原式在 f 整体取负下不变，可设 c=1。取 y=1,0 分别得 f(x+1)=f(x)−1、f(f(x))=1−f(x)，从而 f(z)=1 当且仅当 z=0。若 f(a)=f(b)，取充分大的正整数 N 使 (a+N+1)²≥4(b+N)，选实数 x,y 使 x+y=a+N+1,xy=b+N。平移式给 f(f(x)f(y))=f(b+N)−f(a+N+1)=1，故 f(x)f(y)=0，x=1 或 y=1，进而 x+y=xy+1，a=b。故 f 单射。由 f(1−f(x))=f(f(f(x)))=1−f(f(x))=f(x) 得 f(x)=1−x。恢复取负，全部解 f≡0、f=1−x、f=x−1，反代均成立。",
+        "variant": "as_stated",
+        "knowledge": [
+          "零点",
+          "平移",
+          "指定和积",
+          "单射"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.7 independent re-derivation",
+        "source_ids": [
+          "lecture-40b30d162c7d032c"
+        ]
+      }
+    ],
+    "original_source": "IMO2017第2题",
+    "original_bank_id": "加试:1048",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1048",
+        "source": "IMO2017第2题",
+        "question_sha256": "4cc9197d7b665b32258822cd7415f83c6b119d2d5ad2c13e6f1405e01ea618d5"
+      }
+    ],
+    "canonical_candidate_id": "shuzhimi:加试:1048",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ],
+    "tags": [
+      "零点",
+      "平移",
+      "指定和积",
+      "单射"
+    ]
   },
   {
     "id": "lecture24.functional.005",
@@ -2199,7 +3119,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.functional.005",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ]
   },
   {
     "id": "lecture24.functional.006",
@@ -2231,6 +3158,13 @@
         "evidence_or_diagnosis": null,
         "status": "needs_review"
       }
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.functional.006",
+    "collection_tags": [
+      "函数方程专题讲义"
     ]
   },
   {
@@ -2251,10 +3185,51 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [
+      {
+        "id": "lecture24.functional.007.proof.01",
+        "statement": "给定整数 n，求 f:Z→Z 满足 f(x+y+f(y))=f(x)+ny。",
+        "proof": "记 g(y)=y+f(y)。n=0 时，周期群 T 为整数加法子群，且包含所有 g(y)。若 T={0} 则 f(y)=−y；否则 T=dZ，d>0，故 f 是 d 周期且 f(r)≡−r(mod d)。任取整数 c_r 令 f(r+md)=dc_r−r (0≤r<d) 即为解。n≠0 时，c=f(0) 是周期，g(y+c)=g(y)+c；由 f(g(y))=c+ny 得 nc=0，故 c=0。再得 g(x+g(y))=g(x)+g(g(y))。令 H 为 g 的值生成的子群，非零，H=dZ；有限次正反平移给 g(x+h)=g(x)+g(h) (h∈H)，所以 g(h)=qh (h∈H)，q=g(d)/d∈Z。于是 ny=f(g(y))=(q−1)g(y)，q≠1，故 g(y)=g(1)y，f(y)=ay (a∈Z)。代回要求 n=a(a+1)，所有这样的整数 a 都给解；n<0 无解，n>0 仅在 n=k(k+1) 时有 f(y)=ky 或−(k+1)y。",
+        "variant": "as_stated",
+        "knowledge": [
+          "整数加法子群",
+          "周期",
+          "参数分类"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.7 independent re-derivation",
+        "source_ids": [
+          "lecture-11df8e1da2aa24c6"
+        ]
+      }
+    ],
+    "original_source": "中国TST2012第6题",
+    "original_bank_id": "加试:3152",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3152",
+        "source": "中国TST2012第6题",
+        "question_sha256": "d179be0471465abdb4e3d885ca4f2618d9c2d72d3a2d596ab29d9ccc5695eeaa"
+      }
+    ],
+    "canonical_candidate_id": "shuzhimi:加试:3152",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ],
+    "tags": [
+      "整数加法子群",
+      "周期",
+      "参数分类"
+    ]
   },
   {
     "id": "lecture24.functional.008",
@@ -2276,8 +3251,23 @@
     ],
     "review_status": "pending",
     "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [],
+    "original_source": "中国TST2019第5题",
+    "original_bank_id": "加试:3280",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3280",
+        "source": "中国TST2019第5题",
+        "question_sha256": "4e1a6c5acacfe2db99f21d03c6a20f729719415871f7c38a4b70df6034a6106a"
+      }
+    ],
+    "canonical_candidate_id": "shuzhimi:加试:3280",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ]
   },
   {
     "id": "lecture24.functional.009",
@@ -2299,8 +3289,23 @@
     ],
     "review_status": "pending",
     "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [],
+    "original_source": "美国数学奥林匹克2018第2题",
+    "original_bank_id": "加试:2650",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2650",
+        "source": "美国数学奥林匹克2018第2题",
+        "question_sha256": "fcf00a02c3d23b0fc06800de0a236e5be8f7158feafbfc1178486db20ad1b204"
+      }
+    ],
+    "canonical_candidate_id": "shuzhimi:加试:2650",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ]
   },
   {
     "id": "lecture24.functional.010",
@@ -2323,7 +3328,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.functional.010",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ]
   },
   {
     "id": "lecture24.functional.011",
@@ -2345,8 +3357,23 @@
     ],
     "review_status": "pending",
     "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [],
+    "original_source": "IMOSL数论2007第5题",
+    "original_bank_id": "加试:1439",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1439",
+        "source": "IMOSL数论2007第5题",
+        "question_sha256": "596f7f68080ee36bb6d482bd12ec3acb71ebf4ba121de75f933e6948cc370842"
+      }
+    ],
+    "canonical_candidate_id": "shuzhimi:加试:1439",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ]
   },
   {
     "id": "lecture24.functional.012",
@@ -2368,8 +3395,23 @@
     ],
     "review_status": "pending",
     "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [],
+    "original_source": "2017 Taiwan TST Round 2 | TST Round 2 | National and Regional Contests",
+    "original_bank_id": "aops:20260823205341902415_17990",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341902415_17990",
+        "source": "2017 Taiwan TST Round 2 | TST Round 2 | National and Regional Contests",
+        "question_sha256": "9f444344ff1e211bb783221d05a000d14977c0c732c3e2be1ab5030b42a09a49"
+      }
+    ],
+    "canonical_candidate_id": "aops:20260823205341902415_17990",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ]
   },
   {
     "id": "lecture24.functional.013",
@@ -2389,10 +3431,32 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "needs_review",
-    "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "review_status": "AI_rederived_bank_version",
+    "retrieval_scope": "trusted_proof",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [
+      {
+        "id": "lecture24.functional.013.proof.01",
+        "statement": "f:Z>0→Z>0，f^{∘f(n)}(n)·f^{∘2}(n)=n²，求 f(1000) 的全部可能值。",
+        "proof": "若 f(a)=f(b)，所有从第一步起的迭代相同，两个乘积相同，故 a²=b²，a=b。于是 f 单射。任取 n 的前向轨道，取其最小元素 m；两个因子 f^{∘f(m)}(m), f^{∘2}(m) 均在该轨道且≥m，乘积 m² 迫使二者为 m。若 m=f^{∘k}(n)，由 f^{∘k} 单射得 f^{∘2}(n)=n。因此 f 是对合，方程进一步要求 f^{∘f(n)}(n)=n。若 f(n) 奇，则 f(n)=n；任何非平凡二循环的两点必须都是偶数（对两个点分别应用）。反之固定所有奇数并在偶数上任意作对合均满足。故 f(1000) 可以且只能是任意正偶数。",
+        "variant": "bank_statement_corrected",
+        "knowledge": [
+          "迭代",
+          "良序",
+          "单射",
+          "奇偶"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.7 independent re-derivation",
+        "source_ids": [
+          "lecture-71a0e44c4047234e"
+        ]
+      }
+    ],
     "issues": [
       {
         "case_id": "lecture24.functional.013",
@@ -2401,7 +3465,30 @@
         "evidence_or_diagnosis": null,
         "status": "needs_review"
       }
-    ]
+    ],
+    "original_source": "美国数学奥林匹克2019第1题",
+    "original_bank_id": "加试:2655",
+    "original_source_status": "bank_statement_matched_corrected_version",
+    "canonical_candidate_id": "shuzhimi:加试:2655",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ],
+    "tags": [
+      "迭代",
+      "良序",
+      "单射",
+      "奇偶"
+    ],
+    "proof_version_note": "仅证明经原题库核对的正式题面；上传误录版本不共享此证明。",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2655",
+        "source": "美国数学奥林匹克2019第1题",
+        "question_sha256": "e4073d5e6d5c3873cddd591c253793388352704b131efc5ac92550f8dafc6acd"
+      }
+    ],
+    "bank_version_note": "题库匹配的是讲义明确列出的校勘后版本；上传字面误录不视为等价。"
   },
   {
     "id": "lecture24.functional.014",
@@ -2423,8 +3510,23 @@
     ],
     "review_status": "pending",
     "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [],
+    "original_source": "中国TST2011第7题",
+    "original_bank_id": "加试:3135",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3135",
+        "source": "中国TST2011第7题",
+        "question_sha256": "2ce832363e4c6e002b16eb00fada72cc8d83fdee4d6177b587f42a3f6b0b349d"
+      }
+    ],
+    "canonical_candidate_id": "shuzhimi:加试:3135",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ]
   },
   {
     "id": "lecture24.functional.015",
@@ -2444,10 +3546,31 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "needs_review",
-    "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [
+      {
+        "id": "lecture24.functional.015.proof.01",
+        "statement": "求 f:R→R 满足 f(x−f(y))=f(f(y))+xf(y)+f(x)−1。",
+        "proof": "设 A=f(R), c=f(0)。对 s∈A 取 x=s,f(y)=s，得 f(s)=(c+1−s²)/2。取 y=0 得 f(x−c)−f(x)=cx+f(c)−1；若 c=0 则 0=−1，矛盾，所以 A−A=R。任取 t=a−b,a,b∈A，代 x=a,f(y)=b 得 f(t)=f(a)+f(b)+ab−1=c−t²/2。比较 t∈A 上的两个公式得 c=1。故唯一解 f(t)=1−t²/2，直接展开原式成立。",
+        "variant": "as_stated",
+        "knowledge": [
+          "值域差集",
+          "局部公式",
+          "二次函数"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.7 independent re-derivation",
+        "source_ids": [
+          "lecture-71a0e44c4047234e"
+        ]
+      }
+    ],
     "issues": [
       {
         "case_id": "lecture24.functional.015",
@@ -2455,6 +3578,26 @@
         "note": "竞赛年份题号更正；属讲义校勘声明，未独立核对官方题面。",
         "evidence_or_diagnosis": null,
         "status": "needs_review"
+      }
+    ],
+    "original_source": "1999 IMO | International Contests | IMO",
+    "original_bank_id": "aops:20260823205341794146_7141",
+    "original_source_status": "bank_statement_matched",
+    "canonical_candidate_id": "aops:20260823205341794146_7141",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ],
+    "tags": [
+      "值域差集",
+      "局部公式",
+      "二次函数"
+    ],
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341794146_7141",
+        "source": "1999 IMO | International Contests | IMO",
+        "question_sha256": "e61e3785054caf259521c50895ca1559464f22db4b2c3a99169d09e6ca7ab5e5"
       }
     ]
   },
@@ -2479,7 +3622,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.functional.016",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ]
   },
   {
     "id": "lecture24.functional.017",
@@ -2501,8 +3651,23 @@
     ],
     "review_status": "pending",
     "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [],
+    "original_source": "IMOSL代数2010第6题",
+    "original_bank_id": "加试:1306",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1306",
+        "source": "IMOSL代数2010第6题",
+        "question_sha256": "301439cb789ee858a7fb5544c664212b2a8a353a8f80069476aa6645effdc1d2"
+      }
+    ],
+    "canonical_candidate_id": "shuzhimi:加试:1306",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ]
   },
   {
     "id": "lecture24.functional.018",
@@ -2522,10 +3687,51 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [
+      {
+        "id": "lecture24.functional.018.proof.01",
+        "statement": "求 f:Z>0→Z>0 满足 f(n+1)>f(f(n))。",
+        "proof": "对 k 归纳证明 n≥k⇒f(n)≥k。k=1 显然；n≥k+1 时 f(n−1)≥k，再应用归纳假设得 f(f(n−1))≥k，故 f(n)≥k+1。于是 f(n)≥n，进而 f(n+1)>f(f(n))≥f(n)，f 严格递增。因此 f(f(n))<f(n+1) 蕴含 f(n)<n+1，整数性给 f(n)≤n，故 f(n)=n。反代成立。",
+        "variant": "as_stated",
+        "knowledge": [
+          "阈值归纳",
+          "复合",
+          "单调性"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.7 independent re-derivation",
+        "source_ids": [
+          "lecture-f6e514e2e9425d6e"
+        ]
+      }
+    ],
+    "original_source": "1977 IMO | International Contests | IMO",
+    "original_bank_id": "aops:20260823205341792778_6987",
+    "original_source_status": "bank_statement_matched",
+    "canonical_candidate_id": "aops:20260823205341792778_6987",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ],
+    "tags": [
+      "阈值归纳",
+      "复合",
+      "单调性"
+    ],
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341792778_6987",
+        "source": "1977 IMO | International Contests | IMO",
+        "question_sha256": "4eb968a00ae740393c8c055d691bae8304f2b538731a5fef36e24d8ae028e926"
+      }
+    ]
   },
   {
     "id": "lecture24.functional.019",
@@ -2547,7 +3753,7 @@
     ],
     "review_status": "needs_review",
     "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
     "approved_proofs": [],
     "issues": [
       {
@@ -2557,7 +3763,23 @@
         "evidence_or_diagnosis": null,
         "status": "needs_review"
       }
-    ]
+    ],
+    "original_source": "中国TST2021第10题",
+    "original_bank_id": "加试:3297",
+    "original_source_status": "bank_statement_matched_corrected_version",
+    "canonical_candidate_id": "shuzhimi:加试:3297",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ],
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3297",
+        "source": "中国TST2021第10题",
+        "question_sha256": "496ae51df6f696fd7054bfd4bf30a7d16d6d7800e100a4a941290a0a311eaabf"
+      }
+    ],
+    "bank_version_note": "题库匹配的是讲义明确列出的校勘后版本；上传字面误录不视为等价。"
   },
   {
     "id": "lecture24.functional.020",
@@ -2589,6 +3811,13 @@
         "evidence_or_diagnosis": null,
         "status": "needs_review"
       }
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.functional.020",
+    "collection_tags": [
+      "函数方程专题讲义"
     ]
   },
   {
@@ -2621,6 +3850,13 @@
         "evidence_or_diagnosis": null,
         "status": "needs_review"
       }
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.functional.021",
+    "collection_tags": [
+      "函数方程专题讲义"
     ]
   },
   {
@@ -2643,7 +3879,7 @@
     ],
     "review_status": "AI_rederived_complete",
     "retrieval_scope": "trusted_proof",
-    "official_identity_status": "unverified",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
     "approved_proofs": [
       {
         "id": "lecture24.functional.022.proof.01",
@@ -2669,6 +3905,21 @@
         "official_problem_identity": "not_independently_verified",
         "educational_evidence": "mathematical_analysis_not_student_trial"
       }
+    ],
+    "original_source": "俄罗斯数学奥林匹克2014第10题",
+    "original_bank_id": "加试:3553",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3553",
+        "source": "俄罗斯数学奥林匹克2014第10题",
+        "question_sha256": "dc120be86bde4f06785911635ba35507e73932d5179563f9dbc870db33641875"
+      }
+    ],
+    "canonical_candidate_id": "shuzhimi:加试:3553",
+    "collection_tags": [
+      "函数方程专题讲义"
     ]
   },
   {
@@ -2689,10 +3940,31 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "needs_review",
-    "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "review_status": "AI_rederived_bank_version",
+    "retrieval_scope": "trusted_proof",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [
+      {
+        "id": "lecture24.functional.023.proof.01",
+        "statement": "求 f:(1,∞)→(1,∞)，满足 f(x^u y^v)≤f(x)^(1/(4u)) f(y)^(1/(4v))，其中 x,y>1、u,v>0。",
+        "proof": "令 g(t)=ln f(e^t)>0 (t>0)，得 g(ut+vs)≤g(t)/(4u)+g(s)/(4v)。取 s=t,u=v=r/2 得 g(rt)≤g(t)/r。再以 rt 为输入、1/r 为倍率，得相反方向，故 g(rt)=g(t)/r，即 g(t)=C/t,C>0。反代需 1/(ut+vs)≤1/(4ut)+1/(4vs)，由 (ut−vs)²≥0 成立。因此 f(x)=exp(C/ln x)，C>0。",
+        "variant": "bank_statement_corrected",
+        "knowledge": [
+          "对数换元",
+          "尺度互逆",
+          "齐次性"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.7 independent re-derivation",
+        "source_ids": [
+          "lecture-98b14e2b61cdb392"
+        ]
+      }
+    ],
     "issues": [
       {
         "case_id": "lecture24.functional.023",
@@ -2701,7 +3973,29 @@
         "evidence_or_diagnosis": null,
         "status": "needs_review"
       }
-    ]
+    ],
+    "original_source": "1989 China National Olympiad | China National Olympiad | National and Regional Contests",
+    "original_bank_id": "aops:20260823205341857657_12918",
+    "original_source_status": "bank_statement_matched_corrected_version",
+    "canonical_candidate_id": "aops:20260823205341857657_12918",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ],
+    "tags": [
+      "对数换元",
+      "尺度互逆",
+      "齐次性"
+    ],
+    "proof_version_note": "仅证明经原题库核对的正式题面；上传误录版本不共享此证明。",
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341857657_12918",
+        "source": "1989 China National Olympiad | China National Olympiad | National and Regional Contests",
+        "question_sha256": "e0eea903d43b202dc4fb83e0782409be06e8e0b90a3c0f848e80a354ca1f8f0d"
+      }
+    ],
+    "bank_version_note": "题库匹配的是讲义明确列出的校勘后版本；上传字面误录不视为等价。"
   },
   {
     "id": "lecture24.functional.024",
@@ -2721,10 +4015,31 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "needs_review",
-    "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [
+      {
+        "id": "lecture24.functional.024.proof.01",
+        "statement": "f:[0,∞)→R，对 x,y≥0 有 f(x)f(y)≤y²f(x/2)+x²f(y/2)，且在[0,1]上有界，证明 f(x)≤x²。",
+        "proof": "取 x=y=0 得 f(0)=0；取 x=y=2t (t>0) 得 0≤f(2t)²≤8t²f(t)，故 f(t)≥0。取 x=y>0，令 h(x)=2f(x)/x²，则 h(x/2)≥h(x)²。若 h(x)>1，迭代得 f(x/2^k)≥(x²/2)h(x)^(2^k)/4^k→∞，与局部有界矛盾。因此实际有 0≤f(x)≤x²/2，特别得原结论。f(x)=x²/2 满足所有条件且取到加强界。",
+        "variant": "as_stated",
+        "knowledge": [
+          "尺度归一",
+          "平方迭代",
+          "有界性"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.7 independent re-derivation",
+        "source_ids": [
+          "lecture-98b14e2b61cdb392"
+        ]
+      }
+    ],
     "issues": [
       {
         "case_id": "lecture24.functional.024",
@@ -2732,6 +4047,26 @@
         "note": "加强结论待复证；属讲义校勘声明，未独立核对官方题面。",
         "evidence_or_diagnosis": null,
         "status": "needs_review"
+      }
+    ],
+    "original_source": "China National Olympiad | 1990 China National Olympiad | National and Regional Contests",
+    "original_bank_id": "aops:20260823205341857689_12922",
+    "original_source_status": "bank_statement_matched",
+    "canonical_candidate_id": "aops:20260823205341857689_12922",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ],
+    "tags": [
+      "尺度归一",
+      "平方迭代",
+      "有界性"
+    ],
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341857689_12922",
+        "source": "China National Olympiad | 1990 China National Olympiad | National and Regional Contests",
+        "question_sha256": "f75ac5155d9d34195ab9699d762da17e2e9a9949897b6798f706be7e0b5212f1"
       }
     ]
   },
@@ -2753,10 +4088,41 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "lecture24.functional.025.proof.01",
+        "statement": "求 f:R→R 满足 f(x+y)+f(y+z)+f(z+x)≥3f(x+2y+3z)。",
+        "proof": "令 A=x+y,B=y+z,C=z+x，三者独立取遍实数，右侧自变量为 2B+C。取 B=C=0,A=t 得 f(t)≥f(0)；取 A=C=t,B=0 得 f(t)≤f(0)。故任意常函数且仅常函数满足。",
+        "variant": "as_stated",
+        "knowledge": [
+          "可逆线性换元",
+          "上下界"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.7 independent re-derivation",
+        "source_ids": [
+          "lecture-98b14e2b61cdb392"
+        ]
+      }
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.functional.025",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ],
+    "tags": [
+      "可逆线性换元",
+      "上下界"
+    ]
   },
   {
     "id": "lecture24.functional.026",
@@ -2788,6 +4154,13 @@
         "evidence_or_diagnosis": null,
         "status": "needs_review"
       }
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.functional.026",
+    "collection_tags": [
+      "函数方程专题讲义"
     ]
   },
   {
@@ -2810,8 +4183,23 @@
     ],
     "review_status": "pending",
     "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [],
+    "original_source": "IMOSL代数2018第1题",
+    "original_bank_id": "加试:1355",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1355",
+        "source": "IMOSL代数2018第1题",
+        "question_sha256": "55df7f64aae11f1ca2ebee7d5e0e60f40ed77f47db34e3859950fd92cbecbedf"
+      }
+    ],
+    "canonical_candidate_id": "shuzhimi:加试:1355",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ]
   },
   {
     "id": "lecture24.functional.028",
@@ -2833,8 +4221,23 @@
     ],
     "review_status": "pending",
     "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [],
+    "original_source": "欧洲杯数学奥林匹克2023第4题",
+    "original_bank_id": "加试:2336",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2336",
+        "source": "欧洲杯数学奥林匹克2023第4题",
+        "question_sha256": "33b12681f1a219ecaee087eeebc3a1b08a4a810d0b7dd2aff597f23f3e187ce0"
+      }
+    ],
+    "canonical_candidate_id": "shuzhimi:加试:2336",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ]
   },
   {
     "id": "lecture24.functional.029",
@@ -2856,8 +4259,23 @@
     ],
     "review_status": "pending",
     "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [],
+    "original_source": "IMOSL代数2019第7题",
+    "original_bank_id": "加试:1367",
+    "original_source_status": "bank_statement_matched",
+    "canonical_candidate_id": "shuzhimi:加试:1367",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ],
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1367",
+        "source": "IMOSL代数2019第7题",
+        "question_sha256": "eca41218183afb11ade3964f9aefd6fda122d062374ee25c6a80aea422e9f5d4"
+      }
+    ]
   },
   {
     "id": "lecture24.functional.030",
@@ -2879,8 +4297,23 @@
     ],
     "review_status": "pending",
     "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [],
+    "original_source": "IMOSL代数2012第6题",
+    "original_bank_id": "加试:1321",
+    "original_source_status": "bank_statement_matched",
+    "canonical_candidate_id": "shuzhimi:加试:1321",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ],
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1321",
+        "source": "IMOSL代数2012第6题",
+        "question_sha256": "04c7efdff311b169f45d40ca67ee1d4ab6dd2f5ade925efe0c543568714c3331"
+      }
+    ]
   },
   {
     "id": "lecture24.functional.031",
@@ -2912,6 +4345,13 @@
         "evidence_or_diagnosis": null,
         "status": "needs_review"
       }
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.functional.031",
+    "collection_tags": [
+      "函数方程专题讲义"
     ]
   },
   {
@@ -2932,10 +4372,43 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "lecture24.functional.032.proof.01",
+        "statement": "求 f:R→R，满足 f(x+f(y))=f(x−f(y))+4xf(y)。",
+        "proof": "令 g(x)=f(x)−x²，等式化为 g(t+2f(y))=g(t)。若 f≡0 成立；否则取 a=f(y0)≠0。因 2a 为 g 的周期，f(t+2a)−f(t)=4at+4a²。所有 2f(u) 都是 g 的周期，周期群对差封闭，故 8at+8a² 是周期；当 t 遍历 R 时此值遍历 R。g 为常数，f(x)=x²+c。反代知所有这些函数及零函数均成立。",
+        "variant": "as_stated",
+        "knowledge": [
+          "平方差",
+          "周期群",
+          "值域差"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.7 independent re-derivation",
+        "source_ids": [
+          "lecture-d4d7a4a78a1e89de"
+        ]
+      }
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.functional.032",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ],
+    "tags": [
+      "平方差",
+      "周期群",
+      "值域差"
+    ]
   },
   {
     "id": "lecture24.functional.033",
@@ -2957,8 +4430,23 @@
     ],
     "review_status": "pending",
     "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [],
+    "original_source": "欧洲女子数学奥林匹克2017第2题",
+    "original_bank_id": "加试:2376",
+    "original_source_status": "bank_statement_matched",
+    "canonical_candidate_id": "shuzhimi:加试:2376",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ],
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2376",
+        "source": "欧洲女子数学奥林匹克2017第2题",
+        "question_sha256": "213ca6cf48ba83a98c5fe660aab6e2b990e49ecd321d6cb32b3c94eea1c93a5a"
+      }
+    ]
   },
   {
     "id": "lecture24.functional.034",
@@ -2980,8 +4468,23 @@
     ],
     "review_status": "pending",
     "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [],
+    "original_source": "IMOSL代数2005第2题",
+    "original_bank_id": "加试:1271",
+    "original_source_status": "bank_statement_matched",
+    "canonical_candidate_id": "shuzhimi:加试:1271",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ],
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1271",
+        "source": "IMOSL代数2005第2题",
+        "question_sha256": "aaae982141a67fdacd35b9240df1962d47075ece4d9409646a8ab28425cbccfd"
+      }
+    ]
   },
   {
     "id": "lecture24.functional.035",
@@ -3001,10 +4504,51 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [
+      {
+        "id": "lecture24.functional.035.proof.01",
+        "statement": "求 f:(0,∞)→(0,∞)，满足 f(x+1)=f(x)+1、f(1/f(x))=1/x。",
+        "proof": "由 f(1+1/f(x))=1+1/x 再应用第二式，得 f(V(x))=V(f(x))，其中 V(t)=t/(1+t)。正性与平移式给 x>1⇒f(x)>1，V 的值域给 0<x<1⇒f(x)<1；由 f(1/f(1))=1 得 f(1)=1。对既约正有理数 p/q 按 p+q 归纳：f 固定 p/q，且保持 x 相对 p/q 的严格大小关系。基准1已证；p>q 时阈值为1+(p−q)/q，利用平移及 x≤1 的情形；p<q 时阈值为 V(p/(q−p))，利用 V 单调递增、在(0,1)上的逆映射及 x≥1 的情形。两个较小阈值的分子分母和分别为 p、q，归纳合法。故 f 保持全部正有理阈值，由有理数稠密性得 f(x)=x。反代成立。",
+        "variant": "as_stated",
+        "knowledge": [
+          "分式线性变换",
+          "有理阈值",
+          "归纳"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.7 independent re-derivation",
+        "source_ids": [
+          "lecture-d4d7a4a78a1e89de"
+        ]
+      }
+    ],
+    "original_source": "Tuymaada Olympiad | International Contests | 2006 Tuymaada Olympiad",
+    "original_bank_id": "aops:20260823205341840912_10975",
+    "original_source_status": "bank_statement_matched",
+    "canonical_candidate_id": "aops:20260823205341840912_10975",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ],
+    "tags": [
+      "分式线性变换",
+      "有理阈值",
+      "归纳"
+    ],
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341840912_10975",
+        "source": "Tuymaada Olympiad | International Contests | 2006 Tuymaada Olympiad",
+        "question_sha256": "9413338702885b4ca8562045a47c1fe1a595989f2d4896e6a31a15a9f78f4146"
+      }
+    ]
   },
   {
     "id": "lecture24.functional.036",
@@ -3024,10 +4568,51 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [
+      {
+        "id": "lecture24.functional.036.proof.01",
+        "statement": "求 f:Z→Z 满足 f(f(m)+n)+f(m)=f(n)+f(3m)+2014。",
+        "proof": "设 a=f(0)，取 m=0 得 f(n+a)=f(n)+2014，所以 a≠0、f(ka)=a+2014k。取 m=ka 得 f(n+2014k)=f(n)+4028k。两式分别计算 f(n+2014a)，得 2014²=4028a，a=1007。令 g(n)=f(n)−2n−1007，则 g 以1007为周期，因而在整数域有界。原式化为 g(n+f(m))−g(n)=g(3m)−3g(m)。固定 m 迭代平移，由有界性知右侧为0；再迭代 g(3^j m)=3^j g(m) 迫使 g(m)=0。唯一解 f(n)=2n+1007，直接代入成立。",
+        "variant": "as_stated",
+        "knowledge": [
+          "平移相容",
+          "周期扰动",
+          "有界性"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.7 independent re-derivation",
+        "source_ids": [
+          "lecture-d4d7a4a78a1e89de"
+        ]
+      }
+    ],
+    "original_source": "IMOSL代数2014第4题",
+    "original_bank_id": "加试:1332",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1332",
+        "source": "IMOSL代数2014第4题",
+        "question_sha256": "a7bdb48e1fc6a6274b28892e0db279fa6bffaa83df63fc5fcefa37e3cffc2b5c"
+      }
+    ],
+    "canonical_candidate_id": "shuzhimi:加试:1332",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ],
+    "tags": [
+      "平移相容",
+      "周期扰动",
+      "有界性"
+    ]
   },
   {
     "id": "lecture24.functional.037",
@@ -3047,10 +4632,32 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "needs_review",
-    "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "review_status": "AI_rederived_bank_version",
+    "retrieval_scope": "trusted_proof",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [
+      {
+        "id": "lecture24.functional.037.proof.01",
+        "statement": "求 f:Z>0→Z>0，使 f^{∘f(n)}(m)+mn=f(m)f(n) 对任意正整数 m,n 成立。",
+        "proof": "取 n=m，因迭代值为正得 f(m)²>m²，故 f(m)≥m+1；每个轨道严格递增。对称性给 f^{∘f(n)}(m)=f^{∘f(m)}(n)。取 n=f(m)，比较同一起点的迭代次数得 f(f(m))=f(m)+1。因而对 r≥1 有 f^{∘r}(m)=f(m)+r−1。代回得 (f(m)−1)(f(n)−1)=mn，取 m=n 且 f(m)−1>0 得 f(m)=m+1。反代满足。上传字面版若为 f^{∘n}(m)，则 m=n=1 得 f(1)²−f(1)=1，无正整数解；不与此版共享证明。",
+        "variant": "bank_statement_corrected",
+        "knowledge": [
+          "迭代",
+          "对称性",
+          "严格增长",
+          "值域"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.7 independent re-derivation",
+        "source_ids": [
+          "lecture-d4d7a4a78a1e89de"
+        ]
+      }
+    ],
     "issues": [
       {
         "case_id": "lecture24.functional.037",
@@ -3059,7 +4666,30 @@
         "evidence_or_diagnosis": null,
         "status": "needs_review"
       }
-    ]
+    ],
+    "original_source": "日本数学奥林匹克2022第2题",
+    "original_bank_id": "加试:2519",
+    "original_source_status": "bank_statement_matched_corrected_version",
+    "canonical_candidate_id": "shuzhimi:加试:2519",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ],
+    "tags": [
+      "迭代",
+      "对称性",
+      "严格增长",
+      "值域"
+    ],
+    "proof_version_note": "仅证明经原题库核对的正式题面；上传误录版本不共享此证明。",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2519",
+        "source": "日本数学奥林匹克2022第2题",
+        "question_sha256": "14751d491be302a761db8e321ec93000a618e3f3c8315a164f65bff071d0a2a8"
+      }
+    ],
+    "bank_version_note": "题库匹配的是讲义明确列出的校勘后版本；上传字面误录不视为等价。"
   },
   {
     "id": "lecture24.functional.038",
@@ -3079,10 +4709,51 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [
+      {
+        "id": "lecture24.functional.038.proof.01",
+        "statement": "证明不存在 f:R→R 使 f(f(x))=x²−1996。",
+        "proof": "记 P(x)=x²−1996。若 f²=P（复合），则 fP=Pf。因 P²(x)−x=(x²−x−1996)(x²+x−1995)，P 恰有两不动点及一对互异非不动的二周期点 α,β（后因式的两根；两因式无共同实根）。P 交换 α,β。由交换性，f(α) 是 P² 的不动点。若为 P 的不动点，则 f(β)=P(f(α))=f(α)，应用 f 得 P(β)=P(α)，矛盾。故 f 将这对二周期点映入自身。二元集上任何映射的平方不可能是交换：非双射的平方非双射，而两种双射的平方均为恒等。矛盾。",
+        "variant": "as_stated",
+        "knowledge": [
+          "复合平方根",
+          "周期点",
+          "有限置换"
+        ],
+        "prerequisites": [
+          "初等代数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.7 independent re-derivation",
+        "source_ids": [
+          "lecture-d4d7a4a78a1e89de"
+        ]
+      }
+    ],
+    "original_source": "International Contests | Tournament Of Towns | 1996 Tournament Of Towns",
+    "original_bank_id": "aops:20260823205341836862_10498",
+    "original_source_status": "bank_statement_matched",
+    "canonical_candidate_id": "aops:20260823205341836862_10498",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ],
+    "tags": [
+      "复合平方根",
+      "周期点",
+      "有限置换"
+    ],
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341836862_10498",
+        "source": "International Contests | Tournament Of Towns | 1996 Tournament Of Towns",
+        "question_sha256": "34e4b8692be3be727f380cdd0a50ffc9712577a4c13f6190d16475f5aa50332c"
+      }
+    ]
   },
   {
     "id": "lecture24.functional.039",
@@ -3102,10 +4773,43 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "lecture24.functional.039.proof.01",
+        "statement": "是否存在 f,g:R→R 使不同 x,y 均有 |f(x)−f(y)|+|g(x)−g(y)|>1？",
+        "proof": "不存在。将 R² 分割成可数多个边长1/3的半开正方形；同一方格内两点的曼哈顿距离小于2/3，因此每格至多对应一个输入 x 的像 (f(x),g(x))。这给出从不可数集 R 到可数方格集的单射，矛盾。",
+        "variant": "as_stated",
+        "knowledge": [
+          "可数分割",
+          "离散像",
+          "不可数性"
+        ],
+        "prerequisites": [
+          "实数不可数性"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.7 independent re-derivation",
+        "source_ids": [
+          "lecture-d4d7a4a78a1e89de"
+        ]
+      }
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.functional.039",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ],
+    "tags": [
+      "可数分割",
+      "离散像",
+      "不可数性"
+    ]
   },
   {
     "id": "lecture24.functional.040",
@@ -3127,7 +4831,7 @@
     ],
     "review_status": "needs_review",
     "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
     "approved_proofs": [],
     "issues": [
       {
@@ -3137,6 +4841,21 @@
         "evidence_or_diagnosis": null,
         "status": "needs_review"
       }
+    ],
+    "original_source": "罗马尼亚大师杯预选题2023第9题",
+    "original_bank_id": "加试:2151",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2151",
+        "source": "罗马尼亚大师杯预选题2023第9题",
+        "question_sha256": "ad2680ec85ad8f90d8d276fd4c641639319e57f5cf58733251e7b47d103a364a"
+      }
+    ],
+    "canonical_candidate_id": "shuzhimi:加试:2151",
+    "collection_tags": [
+      "函数方程专题讲义"
     ]
   },
   {
@@ -3160,7 +4879,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.functional.041",
+    "collection_tags": [
+      "函数方程专题讲义"
+    ]
   },
   {
     "id": "lecture24.polynomial.042",
@@ -3209,6 +4935,13 @@
         "official_problem_identity": "not_independently_verified",
         "educational_evidence": "mathematical_analysis_not_student_trial"
       }
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.polynomial.042",
+    "collection_tags": [
+      "多项式专题讲义"
     ]
   },
   {
@@ -3232,7 +4965,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.polynomial.043",
+    "collection_tags": [
+      "多项式专题讲义"
+    ]
   },
   {
     "id": "lecture24.polynomial.044",
@@ -3255,7 +4995,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.polynomial.044",
+    "collection_tags": [
+      "多项式专题讲义"
+    ]
   },
   {
     "id": "lecture24.polynomial.045",
@@ -3278,7 +5025,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.polynomial.045",
+    "collection_tags": [
+      "多项式专题讲义"
+    ]
   },
   {
     "id": "lecture24.polynomial.046",
@@ -3300,7 +5054,7 @@
     ],
     "review_status": "needs_review",
     "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
     "approved_proofs": [],
     "issues": [
       {
@@ -3310,6 +5064,21 @@
         "evidence_or_diagnosis": null,
         "status": "needs_review"
       }
+    ],
+    "original_source": "IMOSL代数2014第5题",
+    "original_bank_id": "加试:1333",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1333",
+        "source": "IMOSL代数2014第5题",
+        "question_sha256": "27edf7dea2d2ce1806a0870cab8894235cd96f8948342c68b6688961a0293723"
+      }
+    ],
+    "canonical_candidate_id": "shuzhimi:加试:1333",
+    "collection_tags": [
+      "多项式专题讲义"
     ]
   },
   {
@@ -3333,7 +5102,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.polynomial.047",
+    "collection_tags": [
+      "多项式专题讲义"
+    ]
   },
   {
     "id": "lecture24.polynomial.048",
@@ -3381,6 +5157,13 @@
         "official_problem_identity": "not_independently_verified",
         "educational_evidence": "mathematical_analysis_not_student_trial"
       }
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.polynomial.048",
+    "collection_tags": [
+      "多项式专题讲义"
     ]
   },
   {
@@ -3404,7 +5187,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.polynomial.049",
+    "collection_tags": [
+      "多项式专题讲义"
+    ]
   },
   {
     "id": "lecture24.polynomial.050",
@@ -3427,7 +5217,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.polynomial.050",
+    "collection_tags": [
+      "多项式专题讲义"
+    ]
   },
   {
     "id": "lecture24.polynomial.051",
@@ -3447,10 +5244,52 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [
+      {
+        "id": "lecture24.polynomial.051.proof.01",
+        "statement": "首一 2020 次多项式 f，其余系数属于{−1,0,1}，且无负整数根，求正整数根总重数 N 的最大值。",
+        "proof": "对整数 |t|≥2，低次项绝对值和≤∑_{i=0}^{2019}|t|^i<|t|^2020，故唯一可能正根为1。若重数 m，则 f=(x−1)^m H，H∈Z[x]，故 2^m 整除非零 f(−1)，且 |f(−1)|≤2021<2^11，得 m≤10。取奇数超递增指数 d=(1,3,5,11,21,43,85,171,341,683)，和1364；F=x^656∏(x^d−1)。不同子集指数和互异，展开系数为±1或0，首一且次数2020；1恰10重，−1非根，|t|≥2也非根，达到10。",
+        "variant": "as_stated",
+        "knowledge": [
+          "整数根定位",
+          "二进制整除",
+          "超递增构造"
+        ],
+        "prerequisites": [
+          "整系数多项式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.7 independent re-derivation",
+        "source_ids": [
+          "lecture-0c8ae693c596edcc"
+        ]
+      }
+    ],
+    "original_source": "东南2020第3题",
+    "original_bank_id": "加试:596",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:596",
+        "source": "东南2020第3题",
+        "question_sha256": "d06a194b55984c937fdddf64e1f5ffb1ab2aac34055205d5e49cb1ca24cc13ea"
+      }
+    ],
+    "canonical_candidate_id": "shuzhimi:加试:596",
+    "collection_tags": [
+      "多项式专题讲义",
+      "易湃代数一百题"
+    ],
+    "tags": [
+      "整数根定位",
+      "二进制整除",
+      "超递增构造"
+    ]
   },
   {
     "id": "lecture24.polynomial.052",
@@ -3472,7 +5311,7 @@
     ],
     "review_status": "needs_review",
     "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
     "approved_proofs": [],
     "issues": [
       {
@@ -3482,6 +5321,21 @@
         "evidence_or_diagnosis": null,
         "status": "needs_review"
       }
+    ],
+    "original_source": "罗马尼亚大师杯预选题2018第8题",
+    "original_bank_id": "加试:2110",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:2110",
+        "source": "罗马尼亚大师杯预选题2018第8题",
+        "question_sha256": "7b6de27ad3a4285a8b6c4eb2f9679dce408c7d2444e83d176aaf1004d347a7c1"
+      }
+    ],
+    "canonical_candidate_id": "shuzhimi:加试:2110",
+    "collection_tags": [
+      "多项式专题讲义"
     ]
   },
   {
@@ -3514,6 +5368,13 @@
         "evidence_or_diagnosis": null,
         "status": "needs_review"
       }
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.polynomial.053",
+    "collection_tags": [
+      "多项式专题讲义"
     ]
   },
   {
@@ -3562,6 +5423,13 @@
         "official_problem_identity": "not_independently_verified",
         "educational_evidence": "mathematical_analysis_not_student_trial"
       }
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.polynomial.054",
+    "collection_tags": [
+      "多项式专题讲义"
     ]
   },
   {
@@ -3584,8 +5452,23 @@
     ],
     "review_status": "pending",
     "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [],
+    "original_source": "东南2023第14题",
+    "original_bank_id": "加试:639",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:639",
+        "source": "东南2023第14题",
+        "question_sha256": "4081d2d6c6f56399d34efde2a249d3c61ed45702338cd51f07f79ff46839c759"
+      }
+    ],
+    "canonical_candidate_id": "shuzhimi:加试:639",
+    "collection_tags": [
+      "多项式专题讲义"
+    ]
   },
   {
     "id": "lecture24.polynomial.056",
@@ -3607,8 +5490,23 @@
     ],
     "review_status": "pending",
     "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [],
+    "original_source": "IMO2023第3题",
+    "original_bank_id": "加试:1085",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1085",
+        "source": "IMO2023第3题",
+        "question_sha256": "c0ca6abd4225149cc7179b24cf291054a937527793054558086ce3ec4f682c90"
+      }
+    ],
+    "canonical_candidate_id": "shuzhimi:加试:1085",
+    "collection_tags": [
+      "多项式专题讲义"
+    ]
   },
   {
     "id": "lecture24.polynomial.057",
@@ -3631,7 +5529,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.polynomial.057",
+    "collection_tags": [
+      "多项式专题讲义"
+    ]
   },
   {
     "id": "lecture24.polynomial.058",
@@ -3653,8 +5558,23 @@
     ],
     "review_status": "pending",
     "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [],
+    "original_source": "2017 Contests | 2017 Iran Team Selection Test | AoPS Yearly Contest Collections",
+    "original_bank_id": "aops:20260823205341762814_3589",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341762814_3589",
+        "source": "2017 Contests | 2017 Iran Team Selection Test | AoPS Yearly Contest Collections",
+        "question_sha256": "e714a8bf95fbd48d40e069265671dc8e4eb8835bb7c261f9ec480fbd03dca2ca"
+      }
+    ],
+    "canonical_candidate_id": "aops:20260823205341762814_3589",
+    "collection_tags": [
+      "多项式专题讲义"
+    ]
   },
   {
     "id": "lecture24.polynomial.059",
@@ -3677,7 +5597,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.polynomial.059",
+    "collection_tags": [
+      "多项式专题讲义"
+    ]
   },
   {
     "id": "lecture24.inequality_training.131",
@@ -3700,7 +5627,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.inequality_training.131",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ]
   },
   {
     "id": "lecture24.inequality_training.132",
@@ -3722,8 +5656,23 @@
     ],
     "review_status": "pending",
     "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [],
+    "original_source": "2012 Junior Balkan Team Selection Tests - Moldova | 2012 Contests | AoPS Yearly Contest Collections",
+    "original_bank_id": "aops:20260823205341749741_2057",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341749741_2057",
+        "source": "2012 Junior Balkan Team Selection Tests - Moldova | 2012 Contests | AoPS Yearly Contest Collections",
+        "question_sha256": "6c68b3f3dea503e0ce7094a1d7a9bea9e5dc03c583014648b6109c1be73fbea7"
+      }
+    ],
+    "canonical_candidate_id": "aops:20260823205341749741_2057",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ]
   },
   {
     "id": "lecture24.inequality_training.133",
@@ -3746,7 +5695,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.inequality_training.133",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ]
   },
   {
     "id": "lecture24.inequality_training.134",
@@ -3769,7 +5725,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.inequality_training.134",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ]
   },
   {
     "id": "lecture24.inequality_training.135",
@@ -3792,7 +5755,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.inequality_training.135",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ]
   },
   {
     "id": "lecture24.inequality_training.136",
@@ -3812,10 +5782,26 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "review_status": "linked_variant",
+    "retrieval_scope": "linked_reference",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [],
+    "original_source": "IMO2008第2题",
+    "original_bank_id": "加试:1001",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1001",
+        "source": "IMO2008第2题",
+        "question_sha256": "853ad7e4b68ab4404b18dd7a06b7fd43800f3c15134980b5726079f774cff39b"
+      }
+    ],
+    "canonical_candidate_id": "ineq.v12.imo2008p2",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "primary_reference": "ineq.v12.imo2008p2"
   },
   {
     "id": "lecture24.inequality_training.137",
@@ -3847,6 +5833,13 @@
         "evidence_or_diagnosis": "a=2,b=c=1/10,d=50，乘积1，变量和52.2，正向循环比值和46.002，反向501.09。",
         "status": "counterexample_verified"
       }
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.inequality_training.137",
+    "collection_tags": [
+      "不等式基础真题训练"
     ]
   },
   {
@@ -3869,8 +5862,23 @@
     ],
     "review_status": "pending",
     "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [],
+    "original_source": "IMOSL代数2008第7题",
+    "original_bank_id": "加试:1293",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1293",
+        "source": "IMOSL代数2008第7题",
+        "question_sha256": "87bdfb4f57a7dec83e9b9d06925382228610d9fae97c5ffb583aa344662c1dd5"
+      }
+    ],
+    "canonical_candidate_id": "shuzhimi:加试:1293",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ]
   },
   {
     "id": "lecture24.inequality_training.139",
@@ -3892,8 +5900,23 @@
     ],
     "review_status": "pending",
     "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [],
+    "original_source": "Romania National Olympiad | 2008 Romania National Olympiad | National and Regional Contests",
+    "original_bank_id": "aops:20260823205341890658_16665",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341890658_16665",
+        "source": "Romania National Olympiad | 2008 Romania National Olympiad | National and Regional Contests",
+        "question_sha256": "59e20de4026ccb8f416669dd4922b71f7453dec33f46f7fe45133c336aee19db"
+      }
+    ],
+    "canonical_candidate_id": "aops:20260823205341890658_16665",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ]
   },
   {
     "id": "lecture24.inequality_training.140",
@@ -3916,7 +5939,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.inequality_training.140",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ]
   },
   {
     "id": "lecture24.inequality_training.141",
@@ -3966,6 +5996,13 @@
         "official_problem_identity": "not_independently_verified",
         "educational_evidence": "mathematical_analysis_not_student_trial"
       }
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.inequality_training.141",
+    "collection_tags": [
+      "不等式基础真题训练"
     ]
   },
   {
@@ -3989,7 +6026,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.inequality_training.142",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ]
   },
   {
     "id": "lecture24.inequality_training.143",
@@ -4012,7 +6056,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.inequality_training.143",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ]
   },
   {
     "id": "lecture24.inequality_training.144",
@@ -4035,7 +6086,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.inequality_training.144",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ]
   },
   {
     "id": "lecture24.inequality_training.145",
@@ -4058,7 +6116,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.inequality_training.145",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ]
   },
   {
     "id": "lecture24.inequality_training.146",
@@ -4081,7 +6146,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.inequality_training.146",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ]
   },
   {
     "id": "lecture24.inequality_training.147",
@@ -4113,6 +6185,13 @@
         "evidence_or_diagnosis": "n=1,a_1=1,b_1=0,c_1=1，左端0，右端1/4。",
         "status": "counterexample_verified"
       }
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.inequality_training.147",
+    "collection_tags": [
+      "不等式基础真题训练"
     ]
   },
   {
@@ -4136,7 +6215,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.inequality_training.148",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ]
   },
   {
     "id": "lecture24.inequality_training.149",
@@ -4158,8 +6244,23 @@
     ],
     "review_status": "pending",
     "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [],
+    "original_source": "2009 Macedonia National Olympiad | 2009 Contests | AoPS Yearly Contest Collections",
+    "original_bank_id": "aops:20260823205341741748_1123",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "aops",
+        "source_id": "aops:20260823205341741748_1123",
+        "source": "2009 Macedonia National Olympiad | 2009 Contests | AoPS Yearly Contest Collections",
+        "question_sha256": "3bcf3755b6fd1f57275f7ce827126518060b6a479287f28f99112c94adeae523"
+      }
+    ],
+    "canonical_candidate_id": "aops:20260823205341741748_1123",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ]
   },
   {
     "id": "lecture24.inequality_training.150",
@@ -4182,7 +6283,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.inequality_training.150",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ]
   },
   {
     "id": "lecture24.inequality_training.191",
@@ -4239,6 +6347,13 @@
         "evidence_or_diagnosis": "平方和至少3>1/2。",
         "status": "empty_domain_verified"
       }
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.inequality_training.191",
+    "collection_tags": [
+      "不等式基础真题训练"
     ]
   },
   {
@@ -4288,6 +6403,13 @@
         "official_problem_identity": "not_independently_verified",
         "educational_evidence": "mathematical_analysis_not_student_trial"
       }
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.inequality_training.192",
+    "collection_tags": [
+      "不等式基础真题训练"
     ]
   },
   {
@@ -4308,10 +6430,26 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "review_status": "linked_variant",
+    "retrieval_scope": "linked_reference",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [],
+    "canonical_candidate_id": "ineq.v11.imosl2010",
+    "primary_reference": "ineq.v11.imosl2010",
+    "original_source": "IMOSL代数2010第2题",
+    "original_bank_id": "加试:1302",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1302",
+        "source": "IMOSL代数2010第2题",
+        "question_sha256": "3127d7d59acae19497d160f9f7dbfd91896414af899f1dfa7851257ba4d9947c"
+      }
+    ],
+    "collection_tags": [
+      "不等式基础真题训练"
+    ]
   },
   {
     "id": "lecture24.inequality_training.194",
@@ -4331,10 +6469,26 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "review_status": "linked_variant",
+    "retrieval_scope": "linked_reference",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [],
+    "original_source": "IMOSL代数2010第3题",
+    "original_bank_id": "加试:1303",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1303",
+        "source": "IMOSL代数2010第3题",
+        "question_sha256": "9a63d1e1bc4eae285746a2eee470114d4b1a46c24f3b89e649d0f5bee7c8e321"
+      }
+    ],
+    "canonical_candidate_id": "ineq.v12.imosl2010a3",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "primary_reference": "ineq.v12.imosl2010a3"
   },
   {
     "id": "lecture24.inequality_training.195",
@@ -4354,10 +6508,26 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "review_status": "linked_variant",
+    "retrieval_scope": "linked_reference",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [],
+    "original_source": "IMOSL代数2010第8题",
+    "original_bank_id": "加试:1308",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:1308",
+        "source": "IMOSL代数2010第8题",
+        "question_sha256": "18c23e8997b0f6967c4f57000dd2bc45ba3590116ef056697f80af7da8c94e7c"
+      }
+    ],
+    "canonical_candidate_id": "ineq.v15.imosl2010a8",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ],
+    "primary_reference": "ineq.v15.imosl2010a8"
   },
   {
     "id": "lecture24.inequality_training.196",
@@ -4380,7 +6550,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.inequality_training.196",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ]
   },
   {
     "id": "lecture24.inequality_training.197",
@@ -4403,7 +6580,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.inequality_training.197",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ]
   },
   {
     "id": "lecture24.inequality_training.198",
@@ -4426,7 +6610,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.inequality_training.198",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ]
   },
   {
     "id": "lecture24.inequality_training.199",
@@ -4449,7 +6640,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.inequality_training.199",
+    "collection_tags": [
+      "不等式基础真题训练"
+    ]
   },
   {
     "id": "lecture24.inequality_training.200",
@@ -4481,6 +6679,13 @@
         "evidence_or_diagnosis": null,
         "status": "needs_review"
       }
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.inequality_training.200",
+    "collection_tags": [
+      "不等式基础真题训练"
     ]
   },
   {
@@ -4549,6 +6754,13 @@
         "evidence_or_diagnosis": "n=1,x_0=0,x_1=1，平方相等要求 z_0=±z_1，实部无法匹配。",
         "status": "counterexample_verified"
       }
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.complex61_80.061",
+    "collection_tags": [
+      "第61–80题讲义"
     ]
   },
   {
@@ -4579,10 +6791,52 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
-    "official_identity_status": "unverified",
-    "approved_proofs": []
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
+    "official_identity_status": "bank_statement_matched_not_official_scan",
+    "approved_proofs": [
+      {
+        "id": "lecture24.complex61_80.062.proof.01",
+        "statement": "复数 x_i,y_i 模均为1，X=(∑x_i)/n,Y=(∑y_i)/n，z_i=X y_i+Y x_i−x_i y_i。证明 ∑|z_i|≤n。",
+        "proof": "z_i=XY−(x_i−X)(y_i−Y)。三角不等式及柯西给 ∑|z_i|≤n|X||Y|+√[(∑|x_i−X|²)(∑|y_i−Y|²)]。展开中心化平方和得 ∑|x_i−X|²=n(1−|X|²)，另一组同理。再用二维柯西，|X||Y|+√[(1−|X|²)(1−|Y|²)]≤1，故结论。",
+        "variant": "as_stated",
+        "knowledge": [
+          "复数",
+          "中心化",
+          "两次柯西"
+        ],
+        "prerequisites": [
+          "复数模、柯西"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.6 independent re-derivation",
+        "source_ids": [
+          "lecture-35f4139e7665f6f4",
+          "lecture-6711d75772e40b4b"
+        ]
+      }
+    ],
+    "tags": [
+      "复数",
+      "中心化",
+      "两次柯西"
+    ],
+    "original_source": "中国TST2012第1题",
+    "original_bank_id": "加试:3147",
+    "original_source_status": "bank_statement_matched",
+    "bank_links": [
+      {
+        "bank": "shuzhimi",
+        "source_id": "加试:3147",
+        "source": "中国TST2012第1题",
+        "question_sha256": "8762110d6992b1594031d0fb69f107c556d6f4a5acc533a05ae63ecba47f70e1"
+      }
+    ],
+    "canonical_candidate_id": "shuzhimi:加试:3147",
+    "collection_tags": [
+      "第61–80题讲义"
+    ]
   },
   {
     "id": "lecture24.complex61_80.063",
@@ -4615,7 +6869,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.complex61_80.063",
+    "collection_tags": [
+      "第61–80题讲义"
+    ]
   },
   {
     "id": "lecture24.complex61_80.064",
@@ -4648,7 +6909,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.complex61_80.064",
+    "collection_tags": [
+      "第61–80题讲义"
+    ]
   },
   {
     "id": "lecture24.complex61_80.065",
@@ -4681,7 +6949,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.complex61_80.065",
+    "collection_tags": [
+      "第61–80题讲义"
+    ]
   },
   {
     "id": "lecture24.complex61_80.066",
@@ -4714,7 +6989,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.complex61_80.066",
+    "collection_tags": [
+      "第61–80题讲义"
+    ]
   },
   {
     "id": "lecture24.complex61_80.067",
@@ -4747,7 +7029,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.complex61_80.067",
+    "collection_tags": [
+      "第61–80题讲义"
+    ]
   },
   {
     "id": "lecture24.complex61_80.068",
@@ -4780,7 +7069,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.complex61_80.068",
+    "collection_tags": [
+      "第61–80题讲义"
+    ]
   },
   {
     "id": "lecture24.complex61_80.069",
@@ -4813,7 +7109,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.complex61_80.069",
+    "collection_tags": [
+      "第61–80题讲义"
+    ]
   },
   {
     "id": "lecture24.complex61_80.070",
@@ -4846,7 +7149,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.complex61_80.070",
+    "collection_tags": [
+      "第61–80题讲义"
+    ]
   },
   {
     "id": "lecture24.complex61_80.071",
@@ -4888,6 +7198,13 @@
         "evidence_or_diagnosis": null,
         "status": "needs_review"
       }
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.complex61_80.071",
+    "collection_tags": [
+      "第61–80题讲义"
     ]
   },
   {
@@ -4921,7 +7238,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.complex61_80.072",
+    "collection_tags": [
+      "第61–80题讲义"
+    ]
   },
   {
     "id": "lecture24.complex61_80.073",
@@ -4954,7 +7278,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.complex61_80.073",
+    "collection_tags": [
+      "第61–80题讲义"
+    ]
   },
   {
     "id": "lecture24.complex61_80.074",
@@ -4987,7 +7318,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.complex61_80.074",
+    "collection_tags": [
+      "第61–80题讲义"
+    ]
   },
   {
     "id": "lecture24.complex61_80.075",
@@ -5020,7 +7358,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.complex61_80.075",
+    "collection_tags": [
+      "第61–80题讲义"
+    ]
   },
   {
     "id": "lecture24.complex61_80.076",
@@ -5053,7 +7398,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.complex61_80.076",
+    "collection_tags": [
+      "第61–80题讲义"
+    ]
   },
   {
     "id": "lecture24.complex61_80.077",
@@ -5086,7 +7438,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.complex61_80.077",
+    "collection_tags": [
+      "第61–80题讲义"
+    ]
   },
   {
     "id": "lecture24.complex61_80.078",
@@ -5119,7 +7478,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.complex61_80.078",
+    "collection_tags": [
+      "第61–80题讲义"
+    ]
   },
   {
     "id": "lecture24.complex61_80.079",
@@ -5152,7 +7518,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.complex61_80.079",
+    "collection_tags": [
+      "第61–80题讲义"
+    ]
   },
   {
     "id": "lecture24.complex61_80.080",
@@ -5185,7 +7558,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.complex61_80.080",
+    "collection_tags": [
+      "第61–80题讲义"
+    ]
   },
   {
     "id": "lecture24.algebra_test_20261031.001",
@@ -5217,6 +7597,13 @@
         "evidence_or_diagnosis": "Q≥L 且 Q+S≥C 不蕴含 L+S≥C。",
         "status": "proof_error_verified"
       }
+    ],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra_test_20261031.001",
+    "collection_tags": [
+      "20261031代数专题测试"
     ]
   },
   {
@@ -5240,7 +7627,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra_test_20261031.002",
+    "collection_tags": [
+      "20261031代数专题测试"
+    ]
   },
   {
     "id": "lecture24.algebra_test_20261031.003",
@@ -5263,7 +7657,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra_test_20261031.003",
+    "collection_tags": [
+      "20261031代数专题测试"
+    ]
   },
   {
     "id": "lecture24.algebra_test_20261031.004",
@@ -5286,7 +7687,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra_test_20261031.004",
+    "collection_tags": [
+      "20261031代数专题测试"
+    ]
   },
   {
     "id": "lecture24.algebra_test_20261031.005",
@@ -5309,7 +7717,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.algebra_test_20261031.005",
+    "collection_tags": [
+      "20261031代数专题测试"
+    ]
   },
   {
     "id": "lecture24.inequality_test_20261031.001",
@@ -5332,7 +7747,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.inequality_test_20261031.001",
+    "collection_tags": [
+      "20261031不等式专题测试"
+    ]
   },
   {
     "id": "lecture24.inequality_test_20261031.002",
@@ -5355,7 +7777,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.inequality_test_20261031.002",
+    "collection_tags": [
+      "20261031不等式专题测试"
+    ]
   },
   {
     "id": "lecture24.inequality_test_20261031.003",
@@ -5378,7 +7807,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.inequality_test_20261031.003",
+    "collection_tags": [
+      "20261031不等式专题测试"
+    ]
   },
   {
     "id": "lecture24.inequality_test_20261031.004",
@@ -5401,7 +7837,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.inequality_test_20261031.004",
+    "collection_tags": [
+      "20261031不等式专题测试"
+    ]
   },
   {
     "id": "lecture24.inequality_test_20261031.005",
@@ -5424,7 +7867,14 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.inequality_test_20261031.005",
+    "collection_tags": [
+      "20261031不等式专题测试"
+    ]
   },
   {
     "id": "lecture24.inequality_test_20261031.006",
@@ -5447,6 +7897,13 @@
     "review_status": "pending",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
-    "approved_proofs": []
+    "approved_proofs": [],
+    "original_source": null,
+    "original_bank_id": null,
+    "original_source_status": "unconfirmed",
+    "canonical_candidate_id": "lecture24.inequality_test_20261031.006",
+    "collection_tags": [
+      "20261031不等式专题测试"
+    ]
   }
 ]

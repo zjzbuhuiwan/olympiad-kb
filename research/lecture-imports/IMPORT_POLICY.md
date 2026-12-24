@@ -7,3 +7,12 @@
 6. reviewed_ai 表示本轮完整 AI 复导，不表示专家认证。只有该状态进入默认证明检索；replacement_candidate 必须先与历史主档合并审查。待复核题面的原始解答仅见原文档，不进入 proof 字段。
 7. 独立先修条件和高级定理依赖必须标注；评分标准保留原件，不自动认证其合理性。
 8. 合并前检查来源指纹、ID 冲突、同题候选、历史版本及状态；合并后测试数据一致性和错误隔离。统计分开报告原始题号、有效题面、净新增题、复证证明。
+
+## v2.6 原始出处与多题集关系
+题集名不是赛事出处。identity.json 保存统一身份及多对多关系；原题库匹配须逐项核对条件与结论，保存库名、source_id、题面 SHA256 与原题快照。match-candidates-v26.json 仅是待核候选。已有研究ID优先保留。同题主解引用只有在目标已复核时才允许默认查询。错误原题不得用修订版证明替代。AoPS 比赛级来源没有明确题号时不臆造题号；库内匹配不等同于核对官方扫描件。
+
+## v2.7 题库反查与分批复核
+`python kb.py lecture lookup 加试:596 --full` 从原题库 ID 反查题集收录及唯一主解；
+`python kb.py lecture lookup "凌禹96" --full` 按题集题号反查统一身份；
+`python kb.py lookup 加试:596 --full` 同时联查原有研究与讲义身份。
+`match_scope=corrected_version` 仅说明校勘后的题面与题库一致；`approved_proofs[].variant` 或 `proof_variants` 明确证明针对哪个版本。原始误录不能共享修订版证明。SQLite 的 `lecture_bank_collections` 提供按原题库 source_id 反查所有题集标签的关系视图。

@@ -132,5 +132,11 @@
       "question_snapshot": "设正实数 $a,b,c,d,e,f$ 满足 $a < b < c < d < e < f$. 记 $a + c + e = S$, $b + d + f = T$，求证：\n$$\n2ST > \\sqrt{3(S + T)[S(bd + bf + df) + T(ac + ae + ce)]}.\n$$"
     }
   ],
-  "annotation_status": "v1.5 detailed"
+  "annotation_status": "v1.5 detailed",
+  "collection_tags": [
+    "不等式基础真题训练"
+  ],
+  "collection_occurrence_ids": [
+    "lecture24.inequality_training.195"
+  ]
 }

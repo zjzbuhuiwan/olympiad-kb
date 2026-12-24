@@ -59,6 +59,8 @@ def lookup(query: str, full: bool = False, limit: int = 20):
     tp = {x["id"]: x for x in teaching}
     cm = {x["id"]: x for x in cases}
 
+    from . import lecture
+    lecture_hits = lecture.lookup_identity(query, full=full)
     out = []
     for it in hits:
         entry = {"identity": {k: v for k, v in it.items() if k != "evidence"},
@@ -114,8 +116,31 @@ def lookup(query: str, full: bool = False, limit: int = 20):
             else:
                 entry["bank_note"] = ("build/problems.sqlite 不存在；先运行 python3 tools/build_database.py"
                                       "（身份簇仍然返回）")
+        entry["lecture"] = lecture.lookup_identity(it["id"], full=full)["results"]
         out.append(entry)
-
+    # New lecture/bank identities need not be pre-existing teaching or inequality identities.
+    seen = {e["identity"]["id"] for e in out}
+    for lh in lecture_hits["results"]:
+        cid = lh["canonical_id"]
+        if cid in seen: continue
+        if len(out) >= max(0,int(limit)): break
+        bank_records = list({(m["bank"],m["source_id"]):{"source_id":m["source_id"],"bank":m["bank"],"source":m["source"]} for m in lh["bank_matches"]}.values())
+        entry = {"identity":{"id":cid,"label":bank_records[0]["source"] if bank_records else cid,
+                              "status":"lecture_registry_identity","bank_records":bank_records,
+                              "collection_tags":lh["collection_tags"]},
+                 "evidence":lh["bank_matches"],"teaching":[],"research":[],"bank":[],
+                 "bank_note":None,"lecture":[lh]}
+        from . import problem_bank
+        if problem_bank.DB.exists():
+            for b in bank_records:
+                try:
+                    rec = problem_bank.get_problem(b["source_id"], include_solution=False)
+                    if not full: rec["question"] = _clip(rec.get("question"),260)
+                    entry["bank"].append(rec)
+                except Exception as exc: entry["bank_note"] = str(exc)
+        out.append(entry)
+        seen.add(cid)
+    total = total + len({x["canonical_id"] for x in lecture_hits["results"]} - {h["id"] for h in hits})
     return {"query": query, "total_matches": total, "full": bool(full), "results": out,
             "notice": "lookup 汇拢各模块已有记录及其显式关联；不替代模块原 ID，也不重新证明数学命题。"
                       "跨模块关联的核验状态见 evidence。"}

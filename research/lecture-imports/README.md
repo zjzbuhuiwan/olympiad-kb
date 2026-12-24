@@ -83,3 +83,17 @@ python3 kb.py lecture variants
 - 原讲义中的错误仅用于追溯，不进入可信证明表；`false_original` / `counterexample_verified` / `proof_error_verified` 等必须保留原状态。
 - 未取到历史主档的修订题（如 `algebra100.038` 的 replacement_candidate）只作候选，不覆盖旧主档。
 - 继续推进需按 `IMPORT_POLICY.md` 逐条数学复核；AI 复导/自动检查不等于独立审校。
+
+## v2.6 讲义题集与原始题库联查
+`python kb.py lecture origins` 查询已核原库关联；
+`python kb.py lecture memberships --collection 凌禹` 查看收录关系；
+`python kb.py lecture relations` 查看同题及变式；
+`python kb.py lecture list --collection 凌禹 --research` 查看含待审题目的题集记录；
+`python kb.py lecture case lingyu-ineq.096` 解析至已有研究主档。
+`lecture verify` 校验原件与原库题面指纹。
+
+## v2.7 题库反查与分批复核
+`python kb.py lecture lookup 加试:596 --full` 从原题库 ID 反查题集收录及唯一主解；
+`python kb.py lecture lookup "凌禹96" --full` 按题集题号反查统一身份；
+`python kb.py lookup 加试:596 --full` 同时联查原有研究与讲义身份。
+`match_scope=corrected_version` 仅说明校勘后的题面与题库一致；`approved_proofs[].variant` 或 `proof_variants` 明确证明针对哪个版本。原始误录不能共享修订版证明。SQLite 的 `lecture_bank_collections` 提供按原题库 source_id 反查所有题集标签的关系视图。

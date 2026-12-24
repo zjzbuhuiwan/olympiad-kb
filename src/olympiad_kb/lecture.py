@@ -59,12 +59,19 @@ def _status(case, batch):
     return case.get("review_status") if batch == "lecture24" else case.get("status")
 
 
+def load_identity():
+    return _read(ROOT / "identity.json")
+
+
 def summary(case, batch):
     s = {"batch": batch, "id": case["id"], "series": case.get("series"), "number": case.get("number"),
          "title": case.get("title"), "status": _status(case, batch),
          "default_proof_visible": visible(case, batch)}
+    s.update({k: case.get(k) for k in ("canonical_candidate_id", "original_source", "original_bank_id", "collection_tags", "primary_reference")})
     if batch == "lecture24":
         s["approved_proof_count"] = len(case.get("approved_proofs", []))
+        s["proof_variants"] = [p.get("variant", "as_stated") for p in case.get("approved_proofs", [])]
+        s["proof_version_note"] = case.get("proof_version_note")
         s["source_ids"] = sorted({x["source_id"] for x in case.get("source_records", [])})
     else:
         s["source_id"] = case.get("source_id")
@@ -73,12 +80,14 @@ def summary(case, batch):
     return s
 
 
-def list_cases(batch=None, series=None, research=False, limit=None):
+def list_cases(batch=None, series=None, research=False, limit=None, collection=None):
     batches = load_all()
     out = []
     for bid in ([batch] if batch else BATCHES):
         for c in batches[bid]["cases"]:
             if series and c.get("series") != series:
+                continue
+            if collection and collection not in c.get("collection_tags", []):
                 continue
             if not research and not visible(c, bid):
                 continue
@@ -88,13 +97,15 @@ def list_cases(batch=None, series=None, research=False, limit=None):
     return out
 
 
-def search_cases(query, batch=None, series=None, research=False, limit=None):
+def search_cases(query, batch=None, series=None, research=False, limit=None, collection=None):
     q = (query or "").casefold()
     batches = load_all()
     out = []
     for bid in ([batch] if batch else BATCHES):
         for c in batches[bid]["cases"]:
             if series and c.get("series") != series:
+                continue
+            if collection and collection not in c.get("collection_tags", []):
                 continue
             if not research and not visible(c, bid):
                 continue
@@ -110,6 +121,16 @@ def get_case(case_id, research=False):
     for bid, b in load_all().items():
         for c in b["cases"]:
             if c["id"] == case_id:
+                if not research and not visible(c, bid) and c.get("primary_reference"):
+                    target = c["primary_reference"]
+                    if target.startswith("ineq."):
+                        from . import store
+                        main = next((x for x in store.load_cases() if x["id"] == target), None)
+                        if main and main.get("solutions"):
+                            return {"batch": bid, "case": dict(c, resolved_primary=main, resolution="existing inequality research")}
+                    else:
+                        resolved = get_case(target, False)
+                        return {"batch": bid, "case": dict(c, resolved_primary=resolved["case"], resolution="linked lecture primary")}
                 if not research and not visible(c, bid):
                     raise ValueError(f"{case_id} is not in the default view ({_status(c, bid)}); use --research")
                 return {"batch": bid, "case": c}
@@ -175,14 +196,98 @@ def verify():
                     errors.append(f"{bid}: {c['id']} source_text_sha256 mismatch")
         stats[bid] = {"cases": len(b["cases"]), "sources": len(b["sources"]),
                       "issues": len(b["issues"]), "variants": len(b["variants"])}
+    reg = load_identity()
+    all_cases = {c["id"]: c for b in load_all().values() for c in b["cases"]}
+    import sqlite3
+    for bank in ("aops", "shuzhimi"):
+        with sqlite3.connect(paths.REPO_ROOT / "sources" / "databases" / (bank+".db")) as con:
+            for m in reg["bank_matches"]:
+                if m["bank"] != bank: continue
+                result = con.execute("select question,source from questions where source_id=?", (m["source_id"],)).fetchone()
+                if not result or hashlib.sha256(result[0].encode()).hexdigest() != m["question_sha256"] or result[1] != m["source"]:
+                    errors.append("bank evidence mismatch "+m["occurrence_id"])
+                elif all_cases[m["occurrence_id"]].get("original_bank_id") != m["source_id"]:
+                    errors.append("case bank link mismatch "+m["occurrence_id"])
+    for m in reg["memberships"]:
+        c = all_cases.get(m["occurrence_id"])
+        if not c or c.get("canonical_candidate_id") != m["canonical_id"] or m["collection"] not in c.get("collection_tags", []):
+            errors.append("invalid membership "+m["occurrence_id"])
+    for rel in reg["relations"]:
+        if rel["from_id"] not in all_cases or (rel["to_id"] not in all_cases and not rel["to_id"].startswith("ineq.")):
+            errors.append("invalid relation "+rel["from_id"])
+    grouped = {}
+    for m in reg["memberships"]:
+        grouped.setdefault(m["canonical_id"], []).append(m)
+    canonical = {x["id"]:x for x in reg["canonical_problems"]}
+    if len(canonical) != len(reg["canonical_problems"]) or set(canonical) != set(grouped):
+        errors.append("canonical registry membership groups inconsistent")
+    for cid, rows in grouped.items():
+        x = canonical.get(cid, {})
+        if sorted(x.get("occurrence_ids", [])) != sorted(r["occurrence_id"] for r in rows) or sorted(x.get("collection_tags", [])) != sorted({r["collection"] for r in rows}):
+            errors.append("canonical group mismatch "+cid)
+    if len({m["occurrence_id"] for m in reg["memberships"]}) != len(reg["memberships"]):
+        errors.append("duplicate collection occurrence")
+    for m in reg["bank_matches"]:
+        c = all_cases[m["occurrence_id"]]
+        if c.get("canonical_candidate_id") != m["canonical_id"]:
+            errors.append("bank canonical id mismatch "+m["occurrence_id"])
+        if m.get("match_scope") == "corrected_version" and not c.get("bank_version_note"):
+            errors.append("missing corrected-version warning "+m["occurrence_id"])
+    for c in all_cases.values():
+        if c.get("primary_reference") and (c.get("proof") or c.get("approved_proofs")):
+            errors.append("duplicate proof on alias "+c["id"])
     return {"ok": not errors, "errors": errors, "batches": stats}
 
+
+def lookup_identity(query, full=False):
+    """Exact ID / source / collection-number reverse lookup; no fuzzy identity promotion."""
+    reg = load_identity()
+    q = str(query).strip().casefold()
+    ids = set()
+    for m in reg["bank_matches"]:
+        if q in (str(m["source_id"]).casefold(), str(m["source"]).casefold(), str(m["canonical_id"]).casefold()):
+            ids.add(m["canonical_id"])
+    for m in reg["memberships"]:
+        aliases = [m["occurrence_id"], m["canonical_id"], f'{m["collection"]}{m["number"]}', f'{m["collection"]} {m["number"]}']
+        if q in (str(a).casefold() for a in aliases):
+            ids.add(m["canonical_id"])
+    allb = load_all()
+    by_id = {c["id"]:(bid,c) for bid,b in allb.items() for c in b["cases"]}
+    out = []
+    for cid in sorted(ids):
+        identity = next(x for x in reg["canonical_problems"] if x["id"] == cid)
+        occurrences = []
+        proofs = []
+        referenced = set()
+        for oid in identity["occurrence_ids"]:
+            bid,c = by_id[oid]
+            item = summary(c,bid)
+            occurrences.append(item)
+            if not full: continue
+            if visible(c,bid):
+                if bid == "lecture24":
+                    proofs.extend({"occurrence_id":oid, **p} for p in c["approved_proofs"])
+                else:
+                    proofs.append({"occurrence_id":oid,"statement":c.get("statement"),"proof":c["proof"],"variant":"as_stated","review_status":c.get("review")})
+            elif c.get("primary_reference", "").startswith("ineq.") and c["primary_reference"] not in referenced:
+                from . import store
+                master = next((r for r in store.load_cases() if r["id"] == c["primary_reference"]), None)
+                if master:
+                    proofs.append({"research_case_id":master["id"],"statement":master["statement"],"solutions":master["solutions"],"review_status":master.get("mathematical_review")})
+                    referenced.add(master["id"])
+        entry = {"canonical_id":cid,"collection_tags":identity["collection_tags"],"occurrences":occurrences,
+                 "bank_matches":[m for m in reg["bank_matches"] if m["canonical_id"] == cid],
+                 "memberships":[m for m in reg["memberships"] if m["canonical_id"] == cid]}
+        if full: entry["approved_primary_proofs"] = proofs
+        out.append(entry)
+    return {"query":query,"total":len(out),"results":out,
+            "notice":"仅精确身份关联；题库原解不是已复核证明。corrected_version 只对应校勘后版本。"}
 
 def combined_stats():
     m = load_manifest()
     allb = load_all()
     return {"schema": m.get("schema"), "version": m.get("version"),
-            "totals": m.get("totals"), "batches": m.get("batches"),
+            "totals": m.get("totals"), "batches": m.get("batches"), "identity_counts": m.get("identity_counts"),
             "verified_counts": {bid: {"cases": len(b["cases"]), "sources": len(b["sources"]),
                                        "issues": len(b["issues"]), "variants": len(b["variants"])}
                                 for bid, b in allb.items()}}
@@ -193,11 +298,16 @@ def main(argv=None):
     sub = parser.add_subparsers(dest="cmd", required=True)
     sub.add_parser("stats")
     sub.add_parser("verify")
-    p = sub.add_parser("list"); p.add_argument("--batch", choices=BATCHES); p.add_argument("--series"); p.add_argument("--research", action="store_true"); p.add_argument("--limit", type=int)
-    p = sub.add_parser("search"); p.add_argument("query"); p.add_argument("--batch", choices=BATCHES); p.add_argument("--series"); p.add_argument("--research", action="store_true"); p.add_argument("--limit", type=int)
+    p = sub.add_parser("list"); p.add_argument("--batch", choices=BATCHES); p.add_argument("--series"); p.add_argument("--collection"); p.add_argument("--research", action="store_true"); p.add_argument("--limit", type=int)
+    p = sub.add_parser("search"); p.add_argument("query"); p.add_argument("--batch", choices=BATCHES); p.add_argument("--series"); p.add_argument("--collection"); p.add_argument("--research", action="store_true"); p.add_argument("--limit", type=int)
     p = sub.add_parser("case"); p.add_argument("id"); p.add_argument("--research", action="store_true")
     p = sub.add_parser("review"); p.add_argument("--batch", choices=BATCHES)
     sub.add_parser("variants")
+    sub.add_parser("origins")
+    sub.add_parser("relations")
+    sub.add_parser("collections")
+    p = sub.add_parser("lookup"); p.add_argument("query"); p.add_argument("--full", action="store_true")
+    p = sub.add_parser("memberships"); p.add_argument("--collection")
     a = parser.parse_args(argv if argv is not None else sys.argv[1:])
     try:
         if a.cmd == "stats":
@@ -205,15 +315,26 @@ def main(argv=None):
         elif a.cmd == "verify":
             out = verify(); print(json.dumps(out, ensure_ascii=False, indent=2)); return 0 if out["ok"] else 1
         elif a.cmd == "list":
-            out = list_cases(a.batch, a.series, a.research, a.limit)
+            out = list_cases(a.batch, a.series, a.research, a.limit, a.collection)
         elif a.cmd == "search":
-            out = search_cases(a.query, a.batch, a.series, a.research, a.limit)
+            out = search_cases(a.query, a.batch, a.series, a.research, a.limit, a.collection)
         elif a.cmd == "case":
             out = get_case(a.id, a.research)["case"]
         elif a.cmd == "review":
             out = review(a.batch)
         elif a.cmd == "variants":
             out = variants()
+        elif a.cmd == "lookup":
+            out = lookup_identity(a.query, a.full)
+        elif a.cmd == "origins":
+            out = load_identity()["bank_matches"]
+        elif a.cmd == "relations":
+            out = load_identity()["relations"]
+        elif a.cmd == "memberships":
+            out = [m for m in load_identity()["memberships"] if not a.collection or m["collection"] == a.collection]
+        elif a.cmd == "collections":
+            from collections import Counter
+            out = dict(Counter(m["collection"] for m in load_identity()["memberships"]))
         print(json.dumps(out, ensure_ascii=False, indent=2))
         return 0
     except ValueError as exc:

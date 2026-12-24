@@ -15,5 +15,27 @@
   "issues": 21,
   "unique_source_hashes": 20,
   "default_proof_status": "reviewed_ai",
-  "historical_merge": "pending"
+  "historical_merge": "pending",
+  "review_v26": {
+    "approved_primary_proofs": 45,
+    "issues": 29,
+    "status_counts": {
+      "pending_review": 69,
+      "linked_variant": 8,
+      "false_original": 9,
+      "reviewed_ai": 45,
+      "missing_statement": 2
+    }
+  },
+  "review_v27": {
+    "approved_primary_proofs": 62,
+    "issues": 30,
+    "status_counts": {
+      "pending_review": 52,
+      "linked_variant": 8,
+      "false_original": 9,
+      "reviewed_ai": 62,
+      "missing_statement": 2
+    }
+  }
 }

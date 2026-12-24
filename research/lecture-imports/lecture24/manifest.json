@@ -26,5 +26,34 @@
   "reviewed_proofs": 12,
   "issues": 25,
   "cross_repository_deduplication": "not_run_upstream_v2.3_absent",
-  "policy": "数学正确性为准入门槛；优先不同题型；多解按价值收录；未经复证只用于研究检索。"
+  "policy": "数学正确性为准入门槛；优先不同题型；多解按价值收录；未经复证只用于研究检索。",
+  "review_v26": {
+    "approved_primary_proofs": 21,
+    "issues": 30,
+    "status_counts": {
+      "pending": 159,
+      "AI_rederived_complete": 19,
+      "false_statement": 2,
+      "needs_review": 20,
+      "linked_variant": 4,
+      "counterexample_verified": 2,
+      "revised_variant_only": 2,
+      "proof_error_verified": 1
+    }
+  },
+  "review_v27": {
+    "approved_primary_proofs": 36,
+    "issues": 30,
+    "status_counts": {
+      "pending": 149,
+      "AI_rederived_complete": 31,
+      "false_statement": 2,
+      "needs_review": 15,
+      "AI_rederived_bank_version": 3,
+      "linked_variant": 4,
+      "counterexample_verified": 2,
+      "revised_variant_only": 2,
+      "proof_error_verified": 1
+    }
+  }
 }
