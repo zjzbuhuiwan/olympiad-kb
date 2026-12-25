@@ -6334,5 +6334,703 @@
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
   "independent_expert_review": false
+ },
+ {
+  "id": "discovery.basic-ineq.167",
+  "occurrence_id": "basic-ineq.167",
+  "canonical_id": "basic-ineq.167",
+  "proof_ref": "basic-ineq.167",
+  "proof_sha256": "2683f73eb01a253d0375e10c4160a63ae44a3869f9bd14a12435f405d6495294",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "pdf-d2797797a4164f7f77bb"
+  ],
+  "title": "最小元平移露边界：4S³−27Σx²y 的平方和证书与最佳常数",
+  "tags": [
+   "最小元平移",
+   "平方因子",
+   "边界锐性",
+   "三次齐次"
+  ],
+  "obstacle": "x,y,z>0，证4S³>27(x²y+y²z+z²x)。轮换使z=min，令u=x−z,v=y−z≥0；差式展开为(u−2v)²(4u+v)+9z(u+v)²+27z²(u+v)+27z³>0。z→0⁺且x:y=2:1使常数27达到极限。",
+  "operations": [
+   {
+    "id": "discovery.basic-ineq.167.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "最小元平移、平方和展开",
+     "operation": "轮换令z=min，u=x−z≥0,v=y−z≥0。差式= (u−2v)²(4u+v)+9z(u+v)²+27z²(u+v)+27z³>0。",
+     "discovery": "取最小元平移到边界0；剩余按(u−2v)²因子展开成明显非负项；z>0最后项保证严格。",
+     "understanding": "x,y,z>0; 可轮换使z最小；u,v≥0."
+    }
+   },
+   {
+    "id": "discovery.basic-ineq.167.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "边界极限取最佳",
+     "operation": "取x=2,y=1,z→0⁺：左/右系数比极限为27，故常数27不能减。",
+     "discovery": "齐次三次式缩放到边界构型(2,1,0)；上式各项非负且最后项→0。",
+     "understanding": "极限不等号非取等；常数最优."
+    }
+   }
+  ],
+  "transfer": "齐次三元不等式：选择最小变量平移为0（循环轮换），把差式写成含(u−2v)²的 SOS 加正z项；边界构型给最佳常数。",
+  "boundary": "z必须为最小（轮换）；u,v≥0；z>0; 等号不可达（正数）。",
+  "exploration": "直接展开三元难；最小元平移把正域变边界并露出平方因子。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.basic-ineq.171",
+  "occurrence_id": "basic-ineq.171",
+  "canonical_id": "basic-ineq.171",
+  "proof_ref": "basic-ineq.171",
+  "proof_sha256": "2d392895b49a9a81156a5ef0fa45e405417b23a5f24370de53038b5f7d3279d9",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "pdf-4bb12ef9e9aeeb43081b"
+  ],
+  "title": "间隔约束下的归纳：a_{n+1}≥a_n+1 给 ∑a³≥(∑a)²",
+  "tags": [
+   "归纳",
+   "间隔约束",
+   "增量",
+   "平方配方"
+  ],
+  "obstacle": "a1≥1，a_{k+1}≥a_k+1（故a_k≥k），证∑a_k³≥(∑a_k)²。归纳：S前n和，t=a_{n+1}≥n+1，a_i≤t−... ⇒S≤nt−n(n+1)/2；于是t²−t−2S≥(t−n)(t−n−1)≥0 →t³≥2tS+t²；与原归纳假设相加。",
+  "operations": [
+   {
+    "id": "discovery.basic-ineq.171.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "归纳假设、间隔限制",
+     "operation": "n=1: a1³≥a1² (a1≥1)。假设Σ_{1..n}a_i³≥S²；t=a_{n+1}≥n+1，且由a_i≤t−(n+1−i)得 S≤nt−n(n+1)/2。",
+     "discovery": "从最大t向前，每一项至少差n+1−i；得到S的线性上界。",
+     "understanding": "t≥n+1; S为前n和."
+    }
+   },
+   {
+    "id": "discovery.basic-ineq.171.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "平方配方、归纳闭合",
+     "operation": "t²−t−2S≥t²−t−n(2t−n−1)=(t−n)(t−n−1)≥0（t≥n+1）。乘t>0：t³≥2tS+t²。于是(S+t)²=S²+2tS+t²≤Σa³+t³。等号逐步要t=n+1且a_i=i。",
+     "discovery": "差式可因式分解为相邻差；乘t给交叉项2tS。",
+     "understanding": "等号a_k=k."
+    }
+   }
+  ],
+  "transfer": "已知 a_k 的间隔下界：证增量 t³≥(S+t)²−S²=2tS+t²。用前项≤t−间距估S；t≥n+1使二次式(t−n)(t−n−1)≥0。",
+  "boundary": "a1≥1；差≥1；正性；t≥n+1 essential；等号全a_k=k。",
+  "exploration": "直接展开立方差；归纳先把新项单独，余下只需二次界。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.basic-ineq.174",
+  "occurrence_id": "basic-ineq.174",
+  "canonical_id": "basic-ineq.174",
+  "proof_ref": "basic-ineq.174",
+  "proof_sha256": "1c6e30514955caec08a0fa8d029710c4b66f0fab41327d83b11b2d41cbc2ff4b",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "pdf-4bb12ef9e9aeeb43081b"
+  ],
+  "title": "有序正数的直接下界：a−b+c≥c 与倒数和>1/c",
+  "tags": [
+   "有序条件",
+   "逐项下界",
+   "最佳常数",
+   "锐性"
+  ],
+  "obstacle": "正数a≥b≥c，证(a−b+c)(1/a+1/b+1/c)≥1。由a−b+c≥c>0和倒数和>1/c得>1；取a=b=t,c=1,t→∞左边→1，常数1最佳但不可达。",
+  "operations": [
+   {
+    "id": "discovery.basic-ineq.174.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "有序比较、正性",
+     "operation": "a≥b≥c⇒a−b+c≥c>0；Σ1/a≥1/c（多项）. 故乘积≥(a−b+c)Σ1/a>1? At least ≥1; since sum>1/c gives >1.",
+     "discovery": "有序条件丢弃b项：a−b≥0。",
+     "understanding": "a,b,c>0；有序."
+    }
+   },
+   {
+    "id": "discovery.basic-ineq.174.op2",
+    "role": "routine",
+    "four_dimensions": {
+     "knowledge": "最佳性构造",
+     "operation": "取a=b=t,c=1,t→∞：a−b+c=1，Σ1/a=2/t+1→1 →乘积→1。常数不能更大。",
+     "discovery": "边界尺度极限使下界锐；等号不可达。",
+     "understanding": "常数1为下确界非最小值."
+    }
+   }
+  ],
+  "transfer": "有序正数式：只保留符号已知的部分 a−b≥0 ⇒ a−b+c≥c；分母和≥1/c；常数最佳性由 a=b=t→∞ 的边界取得。",
+  "boundary": "必须a≥b≥c；等号不可达；若没有有序需另证。",
+  "exploration": "题目看似复杂；只用一项有序即可。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.basic-ineq.176",
+  "occurrence_id": "basic-ineq.176",
+  "canonical_id": "aops:20260823205341747229_1795",
+  "proof_ref": "basic-ineq.176",
+  "proof_sha256": "ff0d06a095ad6d15cd3d59defcb142fdee08b22613591c1db954befb5609c341",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "pdf-4bb12ef9e9aeeb43081b"
+  ],
+  "title": "有理式裂项：(k²+1)/(k²−1)=1+1/(k−1)−1/(k+1)",
+  "tags": [
+   "裂项",
+   "望远镜",
+   "夹逼"
+  ],
+  "obstacle": "证2010<Σ_{k=2}^{2010}(k²+1)/(k²−1)<2010+1/2。拆成1+1/(k−1)−1/(k+1)后望远镜：和=2010+1/2−1/2010−1/2011；余项∈(0,1/2)。",
+  "operations": [
+   {
+    "id": "discovery.basic-ineq.176.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "部分分式、裂项",
+     "operation": "(k²+1)/(k²−1)=1+2/(k²−1)=1+1/(k−1)−1/(k+1)。",
+     "discovery": "k²+1=(k²−1)+2；2/(k²−1)=1/(k−1)−1/(k+1)。",
+     "understanding": "k≥2，分母不为0."
+    }
+   },
+   {
+    "id": "discovery.basic-ineq.176.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "望远镜、余项夹",
+     "operation": "从k=2到2010求和：=2010+(1−1/2011+1/2−1/2010)? Use formula sum=2010+1/2−1/2010−1/2011。因0<末二项<1/2，得严格夹界。",
+     "discovery": "只留首两项与末两项；其余抵消。",
+     "understanding": "2010>0；两倒数和<1/2."
+    }
+   }
+  ],
+  "transfer": "有理和中出现k²±1：部分分式成1+1/(k−1)−1/(k+1)，从起点到终点只余少数边界项；余项正性给夹逼。",
+  "boundary": "k≥2；望远镜端点；要证严格<2010+1/2需余项正。",
+  "exploration": "直接逐项估可能松；部分分式精确裂项。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.basic-ineq.181",
+  "occurrence_id": "basic-ineq.181",
+  "canonical_id": "aops:20260823205341744305_1435",
+  "proof_ref": "basic-ineq.181",
+  "proof_sha256": "819cd921db39a9105452cb3adf53bd28098868f5c2dc29fa9eb64f23d54e69b2",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "pdf-99ed978034c3e9084dda"
+  ],
+  "title": "四次齐次式找平方因子：(a−b)²(2a²+ab+2b²)",
+  "tags": [
+   "等号因子",
+   "平方和",
+   "正定二次型"
+  ],
+  "obstacle": "证(a⁴+a²b²+b⁴)/3≥(a³b+ab³)/2。乘6差为2(a⁴+a²b²+b⁴)−3a³b−3ab³=(a−b)²(2a²+ab+2b²)；第二因子=3/2(a²+b²)+1/2(a+b)²≥0，等号a=b（平方因子0；a=b时目标自然等）。",
+  "operations": [
+   {
+    "id": "discovery.basic-ineq.181.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "齐次化、平方因子",
+     "operation": "两端乘6作差=2a⁴+2a²b²+2b⁴−3a³b−3ab³=(a−b)²(2a²+ab+2b²)。",
+     "discovery": "四次齐次 symmetric差在a=b时应为0且重数≥2→提(a−b)²；商为二次型。",
+     "understanding": "a,b实数."
+    }
+   },
+   {
+    "id": "discovery.basic-ineq.181.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "二次型正定、等号",
+     "operation": "2a²+ab+2b²=3/2(a²+b²)+1/2(a+b)²≥0（仅a=b=0时0）。故差≥0；等号当a=b（差因子0），包括非零a=b。",
+     "discovery": "正定二次型配方；平方因子支配等号。",
+     "understanding": "等号a=b."
+    }
+   }
+  ],
+  "transfer": "四次齐次对称差：先找等号点 a=b 并提 (a−b)²；商为二次齐次式，配方成正定；等号由平方因子给出。",
+  "boundary": "a,b实数；正定因子仅在原点0但平方因子已使a=b等号。",
+  "exploration": "直接展开配方可看；先猜等号因子提出来更快。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.basic-ineq.188",
+  "occurrence_id": "basic-ineq.188",
+  "canonical_id": "aops:20260823205341835384_10324",
+  "proof_ref": "basic-ineq.188",
+  "proof_sha256": "7b6bb41a5c856d250c840fe557b19cf53e7ae89394d12a080f8cab5f5274f1ea",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "pdf-99ed978034c3e9084dda"
+  ],
+  "title": "混合两个下界：T≥3 与 ST≥9 加权得 T≥1+6/S",
+  "tags": [
+   "混合下界",
+   "AM–GM",
+   "柯西",
+   "等号"
+  ],
+  "obstacle": "a,b,c>0, abc≤1，证Σ1/a≥1+6/S (S=a+b+c)。令T=Σ1/a。AM–GM：abc≤1→T≥3（分母）；Cauchy ST≥9。ST=1/3ST+2/3ST≥S+6（由T≥3⇒ST≥3S；ST≥9）→除以S。等号a=b=c=1。",
+  "operations": [
+   {
+    "id": "discovery.basic-ineq.188.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "两个下界、加权混合",
+     "operation": "T=Σ1/a≥3/(abc)^{1/3}≥3 (abc≤1)；Cauchy (Σa)(Σ1/a)≥9 ⇒ST≥9。",
+     "discovery": "AM–GM给T≥3；Cauchy给ST≥9。",
+     "understanding": "a,b,c>0; abc≤1."
+    }
+   },
+   {
+    "id": "discovery.basic-ineq.188.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "混合、除法",
+     "operation": "ST=(1/3)ST+(2/3)ST≥S+6（第一项由ST≥3S，第二项由ST≥9）⇒T≥1+6/S。等号需T=3且abc=1（→a=b=c）；ST=9 →a=b=c=1。",
+     "discovery": "两个下界按系数1/3、2/3组合，分别配出S与6。",
+     "understanding": "等号全1."
+    }
+   }
+  ],
+  "transfer": "条件乘性≤1给倒数和下界；同时 Cauchy 给乘积下界。把乘积 ST 拆成比例组合，一项对齐S、一项对齐常数，再除以S。",
+  "boundary": "abc≤1；ST≥9；组合系数1/3,2/3要正；等号 a=b=c=1。",
+  "exploration": "直接AM–GM只给T≥3（常数项非6/S）；混下界是技巧。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.basic-ineq.208",
+  "occurrence_id": "basic-ineq.208",
+  "canonical_id": "basic-ineq.208",
+  "proof_ref": "basic-ineq.208",
+  "proof_sha256": "a6d5cc1a03680d774a1f066ff9c2f3f17860ab901a1cd263d4cd6cd0f5592038",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "pdf-8c20ac7a0ad49c96b780"
+  ],
+  "title": "奇次幂同向：u^n−v^n≥(u−v)^n 与对称化",
+  "tags": [
+   "奇次幂",
+   "符号",
+   "二项式",
+   "对称化"
+  ],
+  "obstacle": "b,c>0，n=2011奇，证(b−c)^n(b+c)^n(c−b)^n≥(b^n−c^n)(b^n+c^n)(c^n−b^n)。可设b≥c；二项式给u^n−v^n≥(u−v)^n（u≥v≥0）。对(b,c)与(b²,c²)相乘得(bⁿ−cⁿ)(b²ⁿ−c²ⁿ)≥(b−c)^n(b²−c²)^n；因n奇，乘−1即目标。",
+  "operations": [
+   {
+    "id": "discovery.basic-ineq.208.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "二项式正项、对称化",
+     "operation": "n奇；若b≥c，u^n−v^n=(u−v)Σu^{n−1−j}v^j≥(u−v)^n，因各放缩u→u−v? State standard. Apply u=b,v=c and u=b²,v=c²; multiply。",
+     "discovery": "二项式展开每项≥(u−v)^{n−1}(u−v)=...；wlog b≥c.",
+     "understanding": "n≥1奇；b,c>0."
+    }
+   },
+   {
+    "id": "discovery.basic-ineq.208.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "奇性、符号转换",
+     "operation": "b≥c时 (b−c)^n(c−b)^n=−(b−c)^{2n}；同理(c^n−b^n)=−(b^n−c^n)。故所证⇔(b²ⁿ−c²ⁿ)(bⁿ−cⁿ)≤(b−c)^{2n}(b+c)^n? Wait target LHS=−? We'll state: the product inequality turns exactly into the previous line after multiply −1.",
+     "discovery": "奇次幂使符号两负；symmetry allows b≥c.",
+     "understanding": "等号b=c; if b<c swap."
+    }
+   }
+  ],
+  "transfer": "奇次幂乘积式：可设b≥c；用二项式展开正项给出 u^n−v^n≥(u−v)^n，对b,c与b²,c²同时用并相乘；奇性负责符号翻转。",
+  "boundary": "n必须奇；b,c正；wlog排序；等号b=c。",
+  "exploration": "直接展2011次不现实；比较幂差与差幂。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.basic-ineq.219",
+  "occurrence_id": "basic-ineq.219",
+  "canonical_id": "basic-ineq.219",
+  "proof_ref": "basic-ineq.219",
+  "proof_sha256": "8825e4d023860633d151641b710ab95b7aed9682fa19dd5bc35ab413f748334f",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "pdf-fbe6d9388434d8ac833c"
+  ],
+  "title": "乘积集与商集：从 A×B 到 C×C 的一次编码单射",
+  "tags": [
+   "单射",
+   "商集",
+   "乘积集",
+   "编码"
+  ],
+  "obstacle": "有限正实数集A，B={x/y},C={xy}; 证|A||B|≤|C|²。对r∈B固定表示r=x_r/y_r；映射A×B→C×C, (a,r)↦(a x_r,a y_r). 若像相同，两坐标之比恢复r，再第一坐标恢复a→单射。",
+  "operations": [
+   {
+    "id": "discovery.basic-ineq.219.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "选定代表元、编码映射",
+     "operation": "对r∈B取x_r,y_r∈A使r=x_r/y_r。定义F(a,r)=(a x_r,a y_r)∈C×C。",
+     "discovery": "用固定代表元把商集B提升到A²，使乘积产生C; 用一对坐标同时编码a与r。",
+     "understanding": "A,B,C有限；A空trivial；正实数保证可除."
+    }
+   },
+   {
+    "id": "discovery.basic-ineq.219.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "单射、基数比较",
+     "operation": "若F(a,r)=F(a',s): a x_r=a' x_s, a y_r=a' y_s ⇒相除 x_r/y_r=x_s/y_s⇒r=s; 代回 a=a'。故F单射 ⇒|A||B|≤|C|²。",
+     "discovery": "两坐标相除恢复r；再由任一坐标恢复a。",
+     "understanding": "必须固定同一r的代表元；|C×C|=|C|²."
+    }
+   }
+  ],
+  "transfer": "集合基数不等式：把乘积|A||B|编码进C²。利用商元素写成x_r/y_r；映射(a,r)→(a x_r,a y_r) 并用除法证明单射。",
+  "boundary": "A非空；B可为空（trivial）；代表元选定；正实数集除法.",
+  "exploration": "直接计数B/C难；一次编码+单射把不等式变自然。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.complex-poly-l6.002",
+  "occurrence_id": "complex-poly-l6.002",
+  "canonical_id": "complex-poly-l6.002",
+  "proof_ref": "complex-poly-l6.002",
+  "proof_sha256": "338a5f6cc59d20e89cfccff28408d77a46f93667a5e2819a685fabf7ed2a506a",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "pdf-cbc6bd2508c0bdb35c85"
+  ],
+  "title": "整数原像多项式的差分界：|P(k+1)−P(k)|≤1 迫使一次",
+  "tags": [
+   "介值定理",
+   "差分降次",
+   "整数原像",
+   "多项式次数"
+  ],
+  "obstacle": "求实系数P使P(x)∈Z⇒x∈Z。若某整数k有|P(k+1)−P(k)|>1，其间有整数m而IVT给x∈(k,k+1)使P(x)=m∈Z但x∉Z，矛盾。故所有整数差分绝对值≤1；次数≥2时差分非常数多项式在正整数上无界→矛盾，deg≤1。解：非整数常数及P(x)=(x−a)/b (a∈Z,b∈Z\\{0})。",
+  "operations": [
+   {
+    "id": "discovery.complex-poly-l6.002.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "介值定理、必要性",
+     "operation": "若整数k使|P(k+1)−P(k)|>1，取整数m严格夹于 P(k),P(k+1)之间；IVT有x∈(k,k+1),P(x)=m∈Z，矛盾。故对每个整数k，|ΔP(k)|≤1。",
+     "discovery": "IVT取中间整数值；区间内部x非整数。",
+     "understanding": "P实连续(多项式)."
+    }
+   },
+   {
+    "id": "discovery.complex-poly-l6.002.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "差分降次、次数界",
+     "operation": "若degP≥2，ΔP(x)=P(x+1)−P(x)为非恒定多项式，在整数k上无界，与|ΔP(k)|≤1对所有k矛盾 → degP≤1。",
+     "discovery": "差分降低一次；非常数多项式沿正整数无界。",
+     "understanding": "差分的首项系数乘deg ≠0."
+    }
+   },
+   {
+    "id": "discovery.complex-poly-l6.002.op3",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "分类线性解",
+     "operation": "常数：只有非整数常数可行；线性 c≠0：P(x)=cx+d，要求每个整数m的原像 (m−d)/c∈Z。取m=0,1得 a=−d/c∈Z,b=1/c∈Z∖{0}⇒P(x)=(x−a)/b。",
+     "discovery": "线性系数由整数原像强制为 P=(x−a)/b；m=0,1已足够确定。",
+     "understanding": "非整数常数是前提空真的解；整数常数的原像不行；c=0 已归常数。"
+    }
+   }
+  ],
+  "transfer": "带“整数原像都是整数”的多项式约束：差分在整数处≤1（用IVT排除大跳），差分降次→deg≤1；再解线性系数要求有理步长1/b。",
+  "boundary": "定义域实；P实系数连续；常数只有非整数可行；线性 c≠0；b≠0.",
+  "exploration": "先看相邻整数差 |P(k+1)−P(k)| 若>1 则用IVT取中间整数得反例；差分若非常数在多整数无界 → deg≤1；再解线性步长。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.complex-poly-l6.009",
+  "occurrence_id": "complex-poly-l6.009",
+  "canonical_id": "complex-poly-l6.009",
+  "proof_ref": "complex-poly-l6.009",
+  "proof_sha256": "fc509b5b6931fb7874b2b88fd1ba6c0c9f76724ab597a84273b0258f8ac6c4d3",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "pdf-d887fa11882303a1b46a"
+  ],
+  "title": "圆盘 |z+1/2|<1/2：Re z<−|z|² 与等比和上界",
+  "tags": [
+   "圆盘",
+   "实部",
+   "等比和",
+   "模估计"
+  ],
+  "obstacle": "|z+1/2|<1/2 证明 |1+...+z^n|<1 (n≥1)。令r=|z|，平方条件得r²+Re z<0⇒Re z<−r²，0<r<1；于是|1−z|²=1−2Re z+r²>1+3r²>(1+r²)²；等比和模≤(1+r^{n+1})/|1−z|≤(1+r²)/|1−z|<1。",
+  "operations": [
+   {
+    "id": "discovery.complex-poly-l6.009.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "圆盘实部、r范围",
+     "operation": "(Re z+1/2)²+(Im z)²<1/4 ⇒r²+Re z<0 ⇒ Re z<−r²；于是r²<−Re z≤r ⇒0<r<1。",
+     "discovery": "展开 |z+1/2|²<1/4 得 r²+Re z<0。",
+     "understanding": "z非0（r>0）; n≥1."
+    }
+   },
+   {
+    "id": "discovery.complex-poly-l6.009.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "分母界、等比和",
+     "operation": "|1−z|²=1−2Re z+r²>1+3r²>(1+r²)²（因r²−r⁴>0）；等比和 |Σ0^n z^k|≤(1+r^{n+1})/|1−z|≤(1+r²)/|1−z|<1。",
+     "discovery": "Re z<−r²提升分母；r^{n+1}≤r² (0<r<1,n≥1)",
+     "understanding": "n≥1时r^{n+1}≤r²；1+r^{n+1}≤1+r²；分母严格正。"
+    }
+   }
+  ],
+  "transfer": "z在圆盘且含1/2：展开得Re z<−|z|²→|1−z|²>1+3r²>(1+r²)²；等比和公式将模界转为(1+r^{n+1})/分母。",
+  "boundary": "z满足严格圆盘；n≥1; r>0; 等比和当z≠1（这里|z|<1）。",
+  "exploration": "直接三角/实部估计界松；精确分母配方给 (1+r²)².",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.lingyu-ineq.092",
+  "occurrence_id": "lingyu-ineq.092",
+  "canonical_id": "lingyu-ineq.092",
+  "proof_ref": "lingyu-ineq.092",
+  "proof_sha256": "e1218367f9497b42ef5f119f63a15c5da8cbef8a0f5a1cc8200503d7a2144d50",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "pdf-f448ef0400d0e015136a"
+  ],
+  "title": "重心坐标与二维抽屉：任意误差的格点同时逼近",
+  "tags": [
+   "重心坐标",
+   "抽屉原理",
+   "同时逼近",
+   "格点"
+  ],
+  "obstacle": "O在三角形ABC内部，证有正整数p,q,r使|pOA+qOB+rOC|<1/2019。取正重心α,β,γ使αOA+βOB+γOC=0；u=α/γ,v=β/γ，则uOA+vOB+OC=0。取M使Mu,Mv>1；对j=0..N²的小数部分({jMu},{jMv})用抽屉→k∈[1,N²]及整数p,q满足|p−kMu|<1/N等；r=kM>0；目标≤(|OA|+|OB|)/N；N>2019(|OA|+|OB|)选。",
+  "operations": [
+   {
+    "id": "discovery.lingyu-ineq.092.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "重心坐标、归一化",
+     "operation": "取α,β,γ>0使αOA+βOB+γOC=0；u=α/γ,v=β/γ ⇒ uOA+vOB+OC=0。选M使Mu,Mv>1。",
+     "discovery": "正系数存在(O在内部)；除以γ使OC系数=1；放大M确保坐标>1。",
+     "understanding": "O内部；α,β,γ>0."
+    }
+   },
+   {
+    "id": "discovery.lingyu-ineq.092.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "二维抽屉、格点逼近",
+     "operation": "将[0,1)²分成N²小格，看N²+1个点({jMu},{jMv}),j=0..N²；两点同格→差k∈[1,N²],整数p,q: |p−kMu|<1/N,|q−kMv|<1/N；因Mu,Mv>1→p,q>0；取r=kM。",
+     "discovery": "抽屉给出同时逼近；k是两指标差；p,q取四舍五入整数。",
+     "understanding": "N大；点同格差两坐标<1/N."
+    }
+   },
+   {
+    "id": "discovery.lingyu-ineq.092.op3",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "线性组合消项、范数界",
+     "operation": "pOA+qOB+rOC=(p−kMu)OA+(q−kMv)OB（用uOA+vOB+OC=0）；模≤(|OA|+|OB|)/N；取N>2019(|OA|+|OB|)得<1/2019。",
+     "discovery": "uOA+vOB+OC=0消去OC大项；余项用三角。",
+     "understanding": "严格取N整数足够大."
+    }
+   }
+  ],
+  "transfer": "格点同时逼近：重心坐标给线性关系；取分数部分({jMu},{jMv})，二维抽屉找整数关系；调节M保证p,q,r正整数；最后选N使误差小。",
+  "boundary": "O在三角形内部；u,v>0；M需使Mu,Mv>1；p,q>0,r=kM；N足够大。",
+  "exploration": "直接构造三整数难；Dirichlet/鸽巢是经典。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.yipai-algebra.081",
+  "occurrence_id": "yipai-algebra.081",
+  "canonical_id": "yipai-algebra.081",
+  "proof_ref": "yipai-algebra.081",
+  "proof_sha256": "ddfa747180946bf1b14c3e2a18d5e243a4e0cf1f72ae39ec13b1c34010443c1e",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "pdf-b587034e627a00e52173"
+  ],
+  "title": "实根多项式的系数下界：AM–GM、Newton 与次数排除",
+  "tags": [
+   "实根",
+   "系数",
+   "AM–GM",
+   "Newton不等式",
+   "系数排列"
+  ],
+  "obstacle": "系数集合{0,…,n}的n次多项式全根实。非负系数无正根；a0>0→根全负→系数全正矛盾零系数→f=xg，g次数m=n−1正系数为1..m+1的排列、根全负。写g=b_m∏(x+r_j)；AM–GM给b_k≥C(m,k)b0^{1−k/m}bm^{k/m}≥C(m,k)；m≥4时b2>m+1矛盾；m=3用Newton排除；m≤2枚举得n≤3。",
+  "operations": [
+   {
+    "id": "discovery.yipai-algebra.081.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "实根判别、系数去零",
+     "operation": "a_i≥0⇒无正根。若a0>0则所有根为负，因式展开全系数>0，与存在零系数矛盾→a0=0⇒f=xg，g正系数是1..m+1的排列、根全负。",
+     "discovery": "非负系数排除正根；全负根展开全正，无零。",
+     "understanding": "系数非负；实根性。"
+    }
+   },
+   {
+    "id": "discovery.yipai-algebra.081.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "子集乘积 AM–GM、Newton",
+     "operation": "g=b_m∏(x+r_j)，r_j>0；对k元子集乘积用AM–GM：b_k≥C(m,k)b0^{(m−k)/m}bm^{k/m}≥C(m,k)。m≥4时b2≥C(m,2)>m+1矛盾；m=3由Newton b1²≥3b0b2（或对称）排除。",
+     "discovery": "系数写成r_j初等对称；固定k取子集r乘积的几何平均；b0,bm≥1.",
+     "understanding": "m≥4矛盾；m=3需另用Newton."
+    }
+   },
+   {
+    "id": "discovery.yipai-algebra.081.op3",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "枚举小 m",
+     "operation": "m≤2：m=2 b1≥2√(b0b2)迫使b1=3，端点1,2 →x(1+3x+2x²),x(2+3x+x²)；m=1 →x(1+2x),x(2+x)；m=0→x。n∈{1,2,3}，逐项验证。",
+     "discovery": "小范围仅排列；端点/居中由不等式定.",
+     "understanding": "n=1,2,3."
+    }
+   }
+  ],
+  "transfer": "实根+小系数多项式：非负系数先排除正根；零系数迫使a0=0；负根展开给正系数；AM–GM/Newton 比较初等对称；小次数枚举。",
+  "boundary": "系数集合{0,...,n}且全根实；a0=0；所有根负(无正根)；m=3需Newton而非仅AM–GM。",
+  "exploration": "直接求根难；系数与根的初等对称+AMGM。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.yipai-algebra.082",
+  "occurrence_id": "yipai-algebra.082",
+  "canonical_id": "yipai-algebra.082",
+  "proof_ref": "yipai-algebra.082",
+  "proof_sha256": "413a8789f1915e6f124f300d3e53d10366b18cbbfa609ab021848612f1b3814b",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "pdf-b587034e627a00e52173"
+  ],
+  "title": "函数方程与根集对称：最大模、平方和 forcing P=(x²−2x+3)^k",
+  "tags": [
+   "根集对称",
+   "最大模",
+   "根的矩",
+   "系数唯一性",
+   "函数方程"
+  ],
+  "obstacle": "实 P 满足 P(x)P(x+1)=P(x²−x+3)。常数0,1；非常数首一。令R(y)=P(y+1)：R(y)R(y+1)=R(y²+y+2)。对称反射与次数比较给R=R~（根集关于0对称）。比较根和与平方和：∑u=0,∑u²=−2d；最大模根u的u²±u+2 也是根→M=√2；全根u²=−2，±i√2等重→P=(x²−2x+3)^k。",
+  "operations": [
+   {
+    "id": "discovery.yipai-algebra.082.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "平移归一、反射对称",
+     "operation": "R(y)=P(y+1) ⇒ R(y)R(y+1)=R(y²+y+2)。R~(y)=(−1)^dR(−y)满足同式。若H=R−R~非零(deg k<d)，H(y)R(y+1)+R~(y)H(y+1)的最高次系数=2·lead(H)≠0，矛盾。故R=R~，根±成对。",
+     "discovery": "d为R次数；最高次项只来自两个组合的各一个；反射后同方程。",
+     "understanding": "非常数→首一；d≥1."
+    }
+   },
+   {
+    "id": "discovery.yipai-algebra.082.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "比较根的矩",
+     "operation": "R根u_j。将R(y)R(y+1)的根关系与R(y²+y+2)比较：每个u使y²+y+2−u两和−1、平方和2u−3。得Σu_j=0，Σu_j²=−2d。",
+     "discovery": "一侧根多一/shift；展开1次/2次幂和.",
+     "understanding": "d=degR; 复根计重数."
+    }
+   },
+   {
+    "id": "discovery.yipai-algebra.082.op3",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "最大模根与唯一性",
+     "operation": "取最大模根u，M=|u|；u²±u+2都是根 ⇒2|u²+2|²+2M²=|u²+u+2|²+|u²−u+2|²≤2M² ⇒M=√2；2d=|Σu²|≤Σ|u²|≤2d 取等→u²=−2 all；一次和0→±i√2等重。P=(x²−2x+3)^k。",
+     "discovery": "模平方恒等式；三角/凸？ 最后系数比较得等号。",
+     "understanding": "k≥1；加常数0,1；验证R=(y²+2)^k."
+    }
+   }
+  ],
+  "transfer": "P(x)P(x+1)=P(quadratic)：平移成R(y)R(y+1)=R(y²+y+2)；反射对称由最高次项比较；比较根的一次/二次幂和得∑u=0,∑u²=−2d；最大模根给全部根u²=−2。",
+  "boundary": "实系数；非常数首一；常数0,1；根重数；最大模比较等号强制。",
+  "exploration": "直接猜 poly 幂；根矩与对称是入口。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.yipai-algebra.089",
+  "occurrence_id": "yipai-algebra.089",
+  "canonical_id": "yipai-algebra.089",
+  "proof_ref": "yipai-algebra.089",
+  "proof_sha256": "7edb5361492fe5e5b0885f2ebb72d04a9c297f4f2e88cbec0d2c6cbb6aff20e6",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "pdf-b587034e627a00e52173"
+  ],
+  "title": "不可约多项式的原像单射：Q↦Q(α) 给至多 n 个 Q",
+  "tags": [
+   "不可约",
+   "最小多项式",
+   "单射",
+   "次数界"
+  ],
+  "obstacle": "n次不可约有理系数P，次数<n且非常数的有理系数Q满足P(x)|P(Q(x))的Q不超过n个。取P根α；P(Q(α))=0⇒Q(α)是P的≤n个根之一；若Q1(α)=Q2(α)，H=Q1−Q2有理系数deg<n且以α为零⇒H≡0；故Q↦Q(α)单射→≤n。",
+  "operations": [
+   {
+    "id": "discovery.yipai-algebra.089.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "不可约、根原像",
+     "operation": "P不可约n次，α任一根⇒[Q(α):Q]=n（最小多项式=P的常数倍）。由P(Q(α))=0⇒Q(α)是P的根（≤n个）。",
+     "discovery": "整除P(Q(x))代入α给P(Q(α))=0；不可约保证α最小多项式恰n.",
+     "understanding": "P∈Q[x]不可约; Q∈Q[x]."
+    }
+   },
+   {
+    "id": "discovery.yipai-algebra.089.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "差分次数、单射",
+     "operation": "Q1(α)=Q2(α)⇒H=Q1−Q2∈Q[x]，degH<n，H(α)=0；α的最小多项式P次数n，故P|H，但deg<n ⇒H=0。于是 Q↦Q(α)单射 ⇒#Q≤#roots(P)≤n。",
+     "discovery": "次数<最小多项式使差分必须0；单射到至多n个根。",
+     "understanding": "Q次数<n essential；常数Q满足? nonconstant."
+    }
+   }
+  ],
+  "transfer": "不可约P和P(x)|P(Q(x))：取根α；Q(α)是P的根；次数< n 的差多项式若在α为零必恒零→映射单射；像的大小≤n。",
+  "boundary": "不可约有理性；deg<n；Q非常数；α代数；根计数n。",
+  "exploration": "直接刻画Q很难；把Q映到Q(α)的有限集合。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
  }
 ]

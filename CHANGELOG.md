@@ -1,3 +1,16 @@
+## v2.16.0 — 2026-12-25
+
+续作推进（v2.15 之后）。
+
+### Added
+- discovery：records 118→**132**（131 occurrences / 131 canonical candidates）、四维操作 309→**341**、标签 422→**464**、跨题方法 13、版本级证明 3。
+- batch9 新增 14 份：basic-ineq.167/171/174/176/181/188/208/219、complex-poly-l6.002/009、lingyu-ineq.092、yipai-algebra.081/082/089。
+- 核心方法档案 32→**36**：新增 4.3 系数统一、7.1 缺元求导法、7.4 整体平移与降维、11.1 离散型组合极值；method-relations 90→**108**；catalog 覆盖 36 节。
+- 报告 docs/content-review-v216.md。
+
+### Verification
+- validate --release 2.16.0 ok（manifest 503 文件指纹）；research_lecture verify ok；88 tests OK。
+
 ## v2.15.0 — 2026-12-25
 
 续作推进（v2.14 之后）。

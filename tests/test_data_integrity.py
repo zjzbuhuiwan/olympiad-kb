@@ -11,8 +11,8 @@ from olympiad_kb import paths, store, validate, version  # noqa: E402
 
 class DataIntegrityTests(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(version.__version__, "2.15.0")
-        self.assertEqual(store.load_manifest()["version"], "2.15.0")
+        self.assertEqual(version.__version__, "2.16.0")
+        self.assertEqual(store.load_manifest()["version"], "2.16.0")
 
     def test_validate_ok(self):
         result = validate.run("release")
@@ -64,7 +64,7 @@ class DataIntegrityTests(unittest.TestCase):
         self.assertEqual(len(store.load_profiles()), 87)
         self.assertEqual(len(store.load_supplements()), 15)
         self.assertEqual(len(store.read_json(paths.INEQUALITIES / "tools.json")), 9)
-        self.assertEqual(len(store.read_json(paths.INEQUALITIES / "method-research.json")), 32)
+        self.assertEqual(len(store.read_json(paths.INEQUALITIES / "method-research.json")), 36)
         self.assertEqual(len(store.read_json(paths.INEQUALITIES / "audit" / "body-headings-v19.json")), 824)
 
     def test_v21_content_review_applied(self):

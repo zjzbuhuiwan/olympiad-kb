@@ -73,7 +73,7 @@ class Revision(unittest.TestCase):
    self.assertEqual(sum(min(i+1,j+1)*x[i]*x[j] for i in range(4) for j in range(4)),sum(sum(x[k:])**2 for k in range(4)))
   for a,b in itertools.product([F(1,3),F(1),F(2),F(5)],repeat=2):
    c=1/(a*b);self.assertEqual(1/(1+a+a*b)+1/(1+b+b*c)+1/(1+c+c*a),1)
-  self.assertEqual(len(load('method-research-v19')),32)
+  self.assertEqual(len(load('method-research-v19')),36)
  def test_db(self):
   with closing(sqlite3.connect(paths.SOURCES/'databases'/'shuzhimi.db')) as db:
    for cid,sid in [('ineq.v18.gaolian2025p2','加试:843'),('ineq.v11.usamo2017','加试:2648')]:

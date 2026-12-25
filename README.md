@@ -1,10 +1,10 @@
-# Olympiad-KB v2.15
+# Olympiad-KB v2.16
 
 > 中学奥林匹克数学知识库 · 单一当前版本 · 由 Git 管理历史
 
 Olympiad-KB 是面向数学研究者与 AI Agent 的共同基础：它把**原始资料**、**数学知识**、**专题研究**、**教学研究**与**调用程序**分开维护，所有检索只读。
 
-当前主线版本：**2.15.0**（2026-12-25）。
+当前主线版本：**2.16.0**（2026-12-25）。
 
 > v2.1 并入不等式研究 v1.6–v1.8（第 9–12 章）：研究案例 152 → **246**，方法小节覆盖 72 → **115 / 115**；并新增题目身份联查（`kb.py lookup`）、统一检索增强、覆盖率统计（`kb.py coverage`）与自动 Release 产物。
 >
@@ -33,6 +33,8 @@ Olympiad-KB 是面向数学研究者与 AI Agent 的共同基础：它把**原�
 > **v2.14** 续作：数学发现档案 90→**104**（四维操作 239→**275**，标签 329→**377**）；核心不等式方法档案 24→**28**（新增 4.5 依符号调整权重、6.2 切断归纳法、11.4 离散介值法、7.5 合并变量），方法关系 65→**78**。
 >
 > **v2.15** 续作：数学发现档案 104→**118**（四维操作 275→**309**，标签 377→**422**）；核心不等式方法档案 28→**32**（新增 3.2 排序不等式、5.7 配方法、6.1 最简命题归约、9.1 平方去绝对值），方法关系 78→**90**。
+>
+> **v2.16** 续作：数学发现档案 118→**132**（四维操作 309→**341**，标签 422→**464**）；核心不等式方法档案 32→**36**（新增 4.3 系数统一、7.1 缺元求导法、7.4 整体平移与降维、11.1 离散型组合极值），方法关系 90→**108**。
 
 > 注：`v2.7.0` 完整离线包是**累计快照**（含 v2.6 的内容）；独立的 v2.6 最终快照未随包提供，2.6 的增量以报告与汇总计数形式记录在 `docs/content-review-v26.md` 与 lecture manifest 的 `review_v26` 中。
 
@@ -116,7 +118,7 @@ python3 kb.py research stats
 
 同时保留带版本号的资产（如 `Olympiad-KB-v2.5.0-offline.zip`）；最新版页面见 <https://github.com/zjzbuhuiwan/olympiad-kb/releases/latest>。
 
-## v2.15 数据规模
+## v2.16 数据规模
 
 | 内容 | 数量 | 位置 |
 |---|---:|---|
@@ -128,12 +130,12 @@ python3 kb.py research stats
 | 不等式研究案例 | **246**（v1.6 +28 / v1.7 +22 / v1.8 +44） | `research/algebra/inequalities/cases/<id>.json` |
 | 研究推导 / 操作 / 详细标注 | 289 / 723 / 723 | 同上（每题的 `solutions`、`operations`） |
 | 跨题研究专题 | 87 | `.../profiles.json` |
-| 增补记录 / 数学工具 / 方法档案 / 证明依赖试点 | 15 / 9 / 32 / 3 | `.../supplements.json`、`.../tools.json`、`.../method-research.json`、`.../reviews/proof-research-pilot.json` |
+| 增补记录 / 数学工具 / 方法档案 / 证明依赖试点 | 15 / 9 / 36 / 3 | `.../supplements.json`、`.../tools.json`、`.../method-research.json`、`.../reviews/proof-research-pilot.json` |
 | 已覆盖方法小节 | 115 / 115 | `.../catalog/sections.json` 的 `research_case_ids` |
 | 讲义导入候选（lecture24 + lecture25） | **342** 题号位置（209 + 133） / 38 来源 / 80 问题 / 9 修订线索 | `research/lecture-imports/` |
 | 直接存证的主解（`approved_proofs` / `reviewed_ai`） | 149（lecture24 72 + lecture25 77） | `.../lecture-imports/lecture*/data/cases.json` |
 | 默认视图可用讲义主解（含16条 `primary_reference`） | **165**（lecture24 79 + lecture25 86） | 同上（默认 `lecture list`） |
-| 数学发现研究档案（v2.15） | **118** 份（117 收录位置）/ **309** 条四维操作 / **422** 标签 / **13** 份跨题方法 / 3 份新版本证明 | `research/lecture-imports/discovery/` |
+| 数学发现研究档案（v2.16） | **132** 份（131 收录位置）/ **341** 条四维操作 / **464** 标签 / **13** 份跨题方法 / 3 份新版本证明 | `research/lecture-imports/discovery/` |
 | 题目身份簇（identity） | 283（2 个教学↔研究已关联） | `identity/problems.json` |
 | 文献 | 7 份 PDF | `sources/literature/` |
 | 原始数据库 | 2 份（只读） | `sources/databases/` |
@@ -148,7 +150,7 @@ python3 kb.py research stats
 4. **一题一文件。** 246 道研究题各占 `cases/<稳定 ID>.json`，多人/多 Agent 可以并行修改而不冲突；统一索引由程序自动构建（`cases/index.json` 只记录顺序与 ID）。
 5. **目录合并维护。** 115 节方法目录把 v0.6 的来源字段与 v1.5 的研究字段合并成一份 `sections.json`，不再各自维护两套。
 6. **证据分层。** 数学证明、教学假设、学生实证与审核状态分开存放，不互相替代。
-7. **版本由 Git 管理。** 重要节点用 tag / GitHub Release 标记；历史需要时用 `git checkout <tag>` 查看。v2.15.0 的变更见 [CHANGELOG.md](CHANGELOG.md) 与 [docs/migration-v2.md](docs/migration-v2.md)。
+7. **版本由 Git 管理。** 重要节点用 tag / GitHub Release 标记；历史需要时用 `git checkout <tag>` 查看。v2.16.0 的变更见 [CHANGELOG.md](CHANGELOG.md) 与 [docs/migration-v2.md](docs/migration-v2.md)。
 8. **跨模块身份索引。** `identity/problems.json` 把教学题 ID、研究案例 ID 与题库 source_id 聚成同题簇，用户可用任意一种 ID 或规范化标题 `kb.py lookup` 一次联查。
 9. **自动发行。** 打 tag 后 GitHub Actions 生成并上传 `Olympiad-KB-v<version>-offline.zip`、`.sqlite` 快照与 `SHA256SUMS.txt` 到 Release。
 10. **Skill 按需读取。** `skills/olympiad-kb/SKILL.md` 只是轻量入口，不内嵌数据。
@@ -182,6 +184,7 @@ manifest.json  →  kb.py validate  (CI 中执行)
 
 ## 版本历史
 
+- **v2.16.0** (2026-12-25) — 续作：discovery 118→132 档案 / 309→341 四维操作 / 422→464 标签；核心不等式方法档案 32→36、关系 90→108（新增 4.3/7.1/7.4/11.1）。
 - **v2.15.0** (2026-12-25) — 续作：discovery 104→118 档案 / 275→309 四维操作 / 377→422 标签；核心不等式方法档案 28→32、关系 78→90（新增 3.2/5.7/6.1/9.1）。
 - **v2.14.0** (2026-12-25) — 续作：discovery 90→104 档案 / 239→275 四维操作 / 329→377 标签；核心不等式方法档案 24→28、关系 65→78（新增 4.5/6.2/11.4/7.5）。
 - **v2.13.0** (2026-12-25) — 续作：discovery 76→90 档案 / 201→239 四维操作 / 279→329 标签；核心不等式方法档案 20→24、关系 52→65（新增 1.1/5.1/11.8/12.5）。

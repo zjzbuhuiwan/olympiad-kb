@@ -1406,5 +1406,247 @@
     "solution_id": "ineq.v16.japan2008p9.s1"
    }
   ]
+ },
+ {
+  "id": "ineq.v212.method.4.3",
+  "section": "4.3",
+  "name": "系数统一：前缀上界、归一化与权函数吸收",
+  "principle": "各项的系数/权重随下标变时，找统一上界或统一尺度：用M=max B_j/j、S_j、a₁a_n等吸收变系数；交换求和使内层系数统一；或平移归一化为t_i使分母同型。目标是把和式压到单一公共系数×已知总和。",
+  "proof": "Korea2016：a_{n+1}=0,B_j=Σ_{i≤j}b_i,M=max B_j/j；Σa_ib_i=Σ(a_j−a_{j+1})B_j≤MΣj(a_j−a_{j+1})=MΣa_j。CWMI2016：交换和得Σ_j a_j²Σ_{i≤j}a_iS_i≤Σ_j a_j²S_j²=Σ(a_jS_j)²。IMOSL2006A4：4ab/(a+b)=a+b−(a−b)²/(a+b)，2nT=(n−1)S²−D；差=1/4Σ(diff²)(1/(a_i+a_j)−1/S)≥0。Russian2000：t_i=x_i^{13}−x_i 符号由正到负且Σt=0⇒前缀T_k≥0，Abel给Σt_i y_i=ΣT_k(y_k−y_{k+1})<0。CMO1992P2：t_i=(x_i−a)/(1+a)，左减n=Σ(t_i−t_{i+1})/(1+t_{i+1})≤Σt_i²/(1+t_i)≤Σt_i²。CWMI2018：d_i≥0；左=Σd_i(1/a_{i+1}−1/a₁)≤[1/(a₁a_n)]Σd_i(a₁−a_{i+1})=循环差²/(2a₁a_n)。",
+  "recognition": "和式含不同系数、前缀、权重比；目标常数与 Σa_i 相乘；系数分母随i；出现 B_j/j、S_j、归一化 t_i。",
+  "failure": "统一上界只能用于非负量；M取max后等式一般失去但上界正确；交换求和需保证内项非负/可交换；归一化平移需分母正；系数放大后要检查等号可达性。",
+  "case_ids": [
+   "ineq.v11.cwmi2016",
+   "ineq.v12.imosl2006a4",
+   "ineq.v12.russian2000",
+   "ineq.v12.korea2016",
+   "ineq.v14.cmo1992p2",
+   "ineq.v12.cwmi2018"
+  ],
+  "related_sections": [
+   "5.2",
+   "5.9",
+   "5.10"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v11.cwmi2016",
+    "section": "4.3",
+    "relationship": "direct_application",
+    "reason": "交换求和：左边=Σ_j a_j²Σ_{i≤j}a_iS_i；S_i≤S_j，内和≤S_j²；统一为Σ(a_jS_j)²。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v11.cwmi2016.s1"
+   },
+   {
+    "case_id": "ineq.v12.imosl2006a4",
+    "section": "4.3",
+    "relationship": "direct_application",
+    "reason": "局部4ab/(a+b)=a+b−(a−b)²/(a+b)；2nT=(n−1)S²−D；差=1/4Σ差²(1/(a_i+a_j)−1/S)≥0。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v12.imosl2006a4.s1"
+   },
+   {
+    "case_id": "ineq.v12.russian2000",
+    "section": "4.3",
+    "relationship": "direct_application",
+    "reason": "t_i=x_i^13−x_i，符号由正到负、Σt=0→前缀T_k≥0；Abel权重统一：Σt_i y_i=ΣT_k(y_k−y_{k+1})<0。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v12.russian2000.s1"
+   },
+   {
+    "case_id": "ineq.v12.korea2016",
+    "section": "4.3",
+    "relationship": "direct_application",
+    "reason": "a_{n+1}=0,B_j=前缀,M=max B_j/j；Σa_i b_i=ΣΔa_jB_j≤MΣjΔa_j=MΣa_j。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v12.korea2016.s1"
+   },
+   {
+    "case_id": "ineq.v14.cmo1992p2",
+    "section": "4.3",
+    "relationship": "direct_application",
+    "reason": "t_i=(x_i−a)/(1+a)归一化：左减n=Σ(t_i−t_{i+1})/(1+t_{i+1})≤Σt_i²/(1+t_i)≤Σt_i²。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v14.cmo1992p2.s2"
+   },
+   {
+    "case_id": "ineq.v12.cwmi2018",
+    "section": "4.3",
+    "relationship": "direct_application",
+    "reason": "d_i=a_i−a_{i+1}；左端=Σd_i(1/a_{i+1}−1/a₁)≤[1/(a₁a_n)]Σd_i(a₁−a_{i+1})；后和=循环差平方一半。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v12.cwmi2018.s1"
+   }
+  ]
+ },
+ {
+  "id": "ineq.v212.method.7.1",
+  "section": "7.1",
+  "name": "缺元求导法：固定其余变量看一元函数",
+  "principle": "把多变量式先消去分母/固定约束，留下一个变量 t（在区间内）。对 t 求导找临界点，或配方/二阶导判凸；得到最值在临界点或端点。逐次固定（或由排序定范围）即可降到可证。",
+  "proof": "British2007：固定a,b，右边=4a²b²−(c²−a²−b²)²≤4a²b²≤(a²+b²)²；差=(a²−b²)²+(c²−a²−b²)²。Nordic1988P2：消分母右=(a−c)b(a+c−b)；固定a,c对b配方，差=(a−c)[(b−(a+c)/2)²+(a−c)²/12]≥0。Romania2012：F对x的二阶导4ab/[9(yz)^{1/3}x^{7/3}]>0→最大值在端点，逐坐标到8顶点；对角线给下界。Iran2016：固定a,c，f′(b)=1/3−9a²c²/(... )²，临界b*=2ac/(a+c)，最小f(b*)=(c−a)²/[3(a+c)]≥(c−a)²/(6c)。",
+  "recognition": "多变量中只有一个自由变量（或可先固定其他）；表达式关于某变量二次/分式；要求最佳常数或取值范围；出现临界点/凸性。",
+  "failure": "先确认变量的合法区间（排序a≤b≤c/边界）；导数零点可能不在范围；二阶导判凸给最大/最小方向相反；极值可能在边界；固定其它变量后得到的最值还需能同时取到。",
+  "case_ids": [
+   "ineq.v13.british2007",
+   "ineq.v14.nordic1988p2",
+   "ineq.v14.romania2012",
+   "ineq.v12.iran2016"
+  ],
+  "related_sections": [
+   "7.3",
+   "7.7",
+   "7.8"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v13.british2007",
+    "section": "7.1",
+    "relationship": "direct_application",
+    "reason": "固定a,b：右边=4a²b²−(c²−a²−b²)²≤4a²b²≤(a²+b²)²；差=(a²−b²)²+(c²−a²−b²)²。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v13.british2007.s1"
+   },
+   {
+    "case_id": "ineq.v14.nordic1988p2",
+    "section": "7.1",
+    "relationship": "direct_application",
+    "reason": "消分母后右侧=(a−c)b(a+c−b)；固定a,c对b配方；差=(a−c)[(b−(a+c)/2)²+(a−c)²/12]≥0。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v14.nordic1988p2.s1"
+   },
+   {
+    "case_id": "ineq.v14.romania2012",
+    "section": "7.1",
+    "relationship": "direct_application",
+    "reason": "固定y,z看F(x)凸（二阶导>0）→最大值在端点；逐坐标到八顶点；对角线给下界，顶点给上界。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v14.romania2012.s1"
+   },
+   {
+    "case_id": "ineq.v12.iran2016",
+    "section": "7.1",
+    "relationship": "direct_application",
+    "reason": "对固定a,c的单变量f(b)求导；临界b*=2ac/(a+c)∈[a,c]，f(b)≥f(b*)=(c−a)²/[3(a+c)]≥(c−a)²/(6c)。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v12.iran2016.s1"
+   }
+  ]
+ },
+ {
+  "id": "ineq.v212.method.7.4",
+  "section": "7.4",
+  "name": "整体平移与降维：中心化、最小元归零与消项",
+  "principle": "若不等式只依赖差（或给定均值），对所有变量同时平移不改变/简化问题。选平移量使均值为0、最小元为0或制造零和数对，从而消去线性项、降低维数（删除零项/相反对）。",
+  "proof": "Baltic1997：y_i=x_i−a(均值)，Σy=0；正项和=负绝对值和=s，Σy²≤s²+s²=2s²=(Σ|y|)²/2。Canada2017P1：排序a>b>c≥0，整体减c，分母差不变、分子平方不增⇒只需证(d²/s²+s²/d²>2)。Vietnam2008：平移最小元x到0不改左端，原Q=xy+yz+zx 与新Q′差=x(2y+2z−x)≥0，故证更强Q′界；乘分母后分子=(y²−3yz+z²)²。IMO2003P5：平移使Σx=0；Σ_{i,j}|x_i−x_j|=2Σ(2i−n−1)x_i，Cauchy与Lagrange恒等式得常数。IMO2021P2：强归纳，调平移使某零和x_i+x_j=0（或最小和移动），删x_i=0或x_i=−x_j（对应项相同）降维。",
+  "recognition": "式含差/均值、分母只差、Σx=0 可归一；有整体平移自由度；出现 min=0 可令；需删除零项或对称项。",
+  "failure": "平移必须对两侧一致（若不平移不变会改变不等式）；中心化需用给定均值；最小元归零需确认remains nonnegative；IMO2021需要证明平移存在且删除项对应相等；等号/边界。",
+  "case_ids": [
+   "ineq.v13.imo2021p2",
+   "ineq.v13.baltic1997",
+   "ineq.v14.canada2017p1",
+   "ineq.v12.vietnam2008",
+   "ineq.v12.imo2003p5"
+  ],
+  "related_sections": [
+   "7.5",
+   "8.1",
+   "7.3"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v13.imo2021p2",
+    "section": "7.4",
+    "relationship": "direct_application",
+    "reason": "平移不变左；强归纳调平移使零和数对出现；删x_i=0或x_i=−x_j时对应项相同，降维。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v13.imo2021p2.s1"
+   },
+   {
+    "case_id": "ineq.v13.baltic1997",
+    "section": "7.4",
+    "relationship": "direct_application",
+    "reason": "令y_i=x_i−a，Σy=0；正负绝对值和均为s；Σy²≤s²+s²=2s²=(Σ|y|)²/2。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v13.baltic1997.s1"
+   },
+   {
+    "case_id": "ineq.v14.canada2017p1",
+    "section": "7.4",
+    "relationship": "direct_application",
+    "reason": "a>b>c≥0；整体减c，分母差不变，分子平方不增⇒只需证(t²/s²+s²/t²>2)。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v14.canada2017p1.s1"
+   },
+   {
+    "case_id": "ineq.v12.vietnam2008",
+    "section": "7.4",
+    "relationship": "direct_application",
+    "reason": "平移最小元到0不改左端；Q原−Q′=(新)差≥0，故只需证更强Q′界；分母乘后=(y²−3yz+z²)²≥0。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v12.vietnam2008.v23.s1"
+   },
+   {
+    "case_id": "ineq.v12.imo2003p5",
+    "section": "7.4",
+    "relationship": "direct_application",
+    "reason": "平移使Σx=0；Σ_{i,j}|diff|=2Σ(2i−n−1)x_i，Cauchy+拉格朗日得常数。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v12.imo2003p5.s1"
+   }
+  ]
+ },
+ {
+  "id": "ineq.v212.method.11.1",
+  "section": "11.1",
+  "name": "离散型组合极值：连续界的整数/互质/奇偶收紧",
+  "principle": "先用连续松弛（AM–GM、最小二乘、最优化）得界，但到达点可能受离散约束（整数、互质、奇偶、互异）排除；在离散格点上找最近可行点或做奇偶/公因数检查，必要时构造达到。也可用删元-插入归纳。",
+  "proof": "Japan2021P1：m+n=90，wlog m=45−d,n=45+d，mn=2025−d²。d=0 gcd45、d=1 gcd2不可行；d=2给43、47互质，max2021。German1983P3：u_i=(10−2i)/5 是两约束的连续最小二乘解，Σ(x_i−u_i)²≥0给Σx_i²≥24/5；整数时Σx_i²≡Σx_i=4 (mod2)⇒≥6；等于6时恰一个2、两个1、一个0，第二约束给两组直接验。Putnam1996B3：删最大n，邻点x,y，增量n x+n y−xy=n²−(n−x)(n−y)≤n²−2，归纳 M_n≤M_{n−1}+n²−2；按j插在j−2,j−1之间增量j²−2，达到等号。",
+  "recognition": "有整数/互质/奇偶/互异条件；连续最优解不合条件；出现mn、圆排列、加权和；目标是存在最大值。",
+  "failure": "连续上界不一定可达，不能直接取等；离散修正（d=0,1）可能被排除；奇偶同余、gcd、边界；归纳插入要证上界和构造都匹配。",
+  "case_ids": [
+   "ineq.v18.japan2021p1",
+   "ineq.v18.german1983p3",
+   "ineq.v18.putnam1996b3"
+  ],
+  "related_sections": [
+   "11.2",
+   "11.4",
+   "7.8"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v18.japan2021p1",
+    "section": "11.1",
+    "relationship": "direct_application",
+    "reason": "m+n=90→mn=2025−d² (d=(n−m)/2 integer)；d=0,1违反gcd条件；d=2给43,47互质→2021。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v18.japan2021p1.s1"
+   },
+   {
+    "case_id": "ineq.v18.german1983p3",
+    "section": "11.1",
+    "relationship": "direct_application",
+    "reason": "连续最小二乘投影 u=(10−2i)/5 给24/5；整数Σx²≡4 mod2→≥6；=6时分情况得两组。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v18.german1983p3.s1"
+   },
+   {
+    "case_id": "ineq.v18.putnam1996b3",
+    "section": "11.1",
+    "relationship": "direct_application",
+    "reason": "删n增界 + 插入构造：M_n≤M_{n−1}+n²−2；从1,2起插入j到j−2,j−1之间达等号。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v18.putnam1996b3.s1"
+   }
+  ]
  }
 ]

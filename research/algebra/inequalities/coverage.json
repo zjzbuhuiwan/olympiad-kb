@@ -1,6 +1,6 @@
 {
  "schema": "olympiad-kb/coverage@2.1",
- "version": "2.15.0",
+ "version": "2.16.0",
  "generated": "2026-12-24",
  "definitions": {
   "reference_count": "来源文献中列出的出处标签数（原样，未核验）。",
@@ -18,9 +18,9 @@
   "solutions": 289,
   "operations": 723,
   "tools": 9,
-  "methods": 32,
+  "methods": 36,
   "supplements": 15,
-  "sections_with_methods": 32,
+  "sections_with_methods": 36,
   "independent_math_review_records": 0,
   "student_evidence_records": 0
  },
@@ -66,7 +66,7 @@
    "solutions": 50,
    "operations": 120,
    "tools": 0,
-   "methods": 4,
+   "methods": 5,
    "supplements": 0
   },
   {
@@ -99,7 +99,7 @@
    "solutions": 42,
    "operations": 105,
    "tools": 0,
-   "methods": 3,
+   "methods": 5,
    "supplements": 0
   },
   {
@@ -143,7 +143,7 @@
    "solutions": 32,
    "operations": 67,
    "tools": 3,
-   "methods": 2,
+   "methods": 3,
    "supplements": 5
   },
   {
@@ -865,7 +865,7 @@
    "detailed_operation_count": 24,
    "transformation_certificates": 2,
    "tool_count": 0,
-   "method_research_count": 0,
+   "method_research_count": 1,
    "supplement_count": 0,
    "supplementary_case_count": 0,
    "independent_math_review_count": 0,
@@ -1417,7 +1417,7 @@
    "detailed_operation_count": 12,
    "transformation_certificates": 3,
    "tool_count": 0,
-   "method_research_count": 0,
+   "method_research_count": 1,
    "supplement_count": 0,
    "supplementary_case_count": 0,
    "independent_math_review_count": 0,
@@ -1486,7 +1486,7 @@
    "detailed_operation_count": 17,
    "transformation_certificates": 3,
    "tool_count": 0,
-   "method_research_count": 0,
+   "method_research_count": 1,
    "supplement_count": 0,
    "supplementary_case_count": 0,
    "independent_math_review_count": 0,
@@ -2337,7 +2337,7 @@
    "detailed_operation_count": 6,
    "transformation_certificates": 3,
    "tool_count": 0,
-   "method_research_count": 0,
+   "method_research_count": 1,
    "supplement_count": 0,
    "supplementary_case_count": 0,
    "independent_math_review_count": 0,

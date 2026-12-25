@@ -716,5 +716,149 @@
   "reason": "平方x_{i+1}²−x_i²=2x_i+1；求和+末项给2Σx=(x_2008+1)²−1000009；奇偶→x_2008偶→平方≥1→和≥−500004。",
   "review": "AI proof-level comparison; no independent review",
   "solution_id": "ineq.v16.japan2008p9.s1"
+ },
+ {
+  "case_id": "ineq.v11.cwmi2016",
+  "section": "4.3",
+  "relationship": "direct_application",
+  "reason": "交换求和：左边=Σ_j a_j²Σ_{i≤j}a_iS_i；S_i≤S_j，内和≤S_j²；统一为Σ(a_jS_j)²。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v11.cwmi2016.s1"
+ },
+ {
+  "case_id": "ineq.v12.imosl2006a4",
+  "section": "4.3",
+  "relationship": "direct_application",
+  "reason": "局部4ab/(a+b)=a+b−(a−b)²/(a+b)；2nT=(n−1)S²−D；差=1/4Σ差²(1/(a_i+a_j)−1/S)≥0。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v12.imosl2006a4.s1"
+ },
+ {
+  "case_id": "ineq.v12.russian2000",
+  "section": "4.3",
+  "relationship": "direct_application",
+  "reason": "t_i=x_i^13−x_i，符号由正到负、Σt=0→前缀T_k≥0；Abel权重统一：Σt_i y_i=ΣT_k(y_k−y_{k+1})<0。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v12.russian2000.s1"
+ },
+ {
+  "case_id": "ineq.v12.korea2016",
+  "section": "4.3",
+  "relationship": "direct_application",
+  "reason": "a_{n+1}=0,B_j=前缀,M=max B_j/j；Σa_i b_i=ΣΔa_jB_j≤MΣjΔa_j=MΣa_j。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v12.korea2016.s1"
+ },
+ {
+  "case_id": "ineq.v14.cmo1992p2",
+  "section": "4.3",
+  "relationship": "direct_application",
+  "reason": "t_i=(x_i−a)/(1+a)归一化：左减n=Σ(t_i−t_{i+1})/(1+t_{i+1})≤Σt_i²/(1+t_i)≤Σt_i²。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v14.cmo1992p2.s2"
+ },
+ {
+  "case_id": "ineq.v12.cwmi2018",
+  "section": "4.3",
+  "relationship": "direct_application",
+  "reason": "d_i=a_i−a_{i+1}；左端=Σd_i(1/a_{i+1}−1/a₁)≤[1/(a₁a_n)]Σd_i(a₁−a_{i+1})；后和=循环差平方一半。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v12.cwmi2018.s1"
+ },
+ {
+  "case_id": "ineq.v13.british2007",
+  "section": "7.1",
+  "relationship": "direct_application",
+  "reason": "固定a,b：右边=4a²b²−(c²−a²−b²)²≤4a²b²≤(a²+b²)²；差=(a²−b²)²+(c²−a²−b²)²。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v13.british2007.s1"
+ },
+ {
+  "case_id": "ineq.v14.nordic1988p2",
+  "section": "7.1",
+  "relationship": "direct_application",
+  "reason": "消分母后右侧=(a−c)b(a+c−b)；固定a,c对b配方；差=(a−c)[(b−(a+c)/2)²+(a−c)²/12]≥0。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v14.nordic1988p2.s1"
+ },
+ {
+  "case_id": "ineq.v14.romania2012",
+  "section": "7.1",
+  "relationship": "direct_application",
+  "reason": "固定y,z看F(x)凸（二阶导>0）→最大值在端点；逐坐标到八顶点；对角线给下界，顶点给上界。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v14.romania2012.s1"
+ },
+ {
+  "case_id": "ineq.v12.iran2016",
+  "section": "7.1",
+  "relationship": "direct_application",
+  "reason": "对固定a,c的单变量f(b)求导；临界b*=2ac/(a+c)∈[a,c]，f(b)≥f(b*)=(c−a)²/[3(a+c)]≥(c−a)²/(6c)。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v12.iran2016.s1"
+ },
+ {
+  "case_id": "ineq.v13.imo2021p2",
+  "section": "7.4",
+  "relationship": "direct_application",
+  "reason": "平移不变左；强归纳调平移使零和数对出现；删x_i=0或x_i=−x_j时对应项相同，降维。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v13.imo2021p2.s1"
+ },
+ {
+  "case_id": "ineq.v13.baltic1997",
+  "section": "7.4",
+  "relationship": "direct_application",
+  "reason": "令y_i=x_i−a，Σy=0；正负绝对值和均为s；Σy²≤s²+s²=2s²=(Σ|y|)²/2。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v13.baltic1997.s1"
+ },
+ {
+  "case_id": "ineq.v14.canada2017p1",
+  "section": "7.4",
+  "relationship": "direct_application",
+  "reason": "a>b>c≥0；整体减c，分母差不变，分子平方不增⇒只需证(t²/s²+s²/t²>2)。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v14.canada2017p1.s1"
+ },
+ {
+  "case_id": "ineq.v12.vietnam2008",
+  "section": "7.4",
+  "relationship": "direct_application",
+  "reason": "平移最小元到0不改左端；Q原−Q′=(新)差≥0，故只需证更强Q′界；分母乘后=(y²−3yz+z²)²≥0。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v12.vietnam2008.v23.s1"
+ },
+ {
+  "case_id": "ineq.v12.imo2003p5",
+  "section": "7.4",
+  "relationship": "direct_application",
+  "reason": "平移使Σx=0；Σ_{i,j}|diff|=2Σ(2i−n−1)x_i，Cauchy+拉格朗日得常数。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v12.imo2003p5.s1"
+ },
+ {
+  "case_id": "ineq.v18.japan2021p1",
+  "section": "11.1",
+  "relationship": "direct_application",
+  "reason": "m+n=90→mn=2025−d² (d=(n−m)/2 integer)；d=0,1违反gcd条件；d=2给43,47互质→2021。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v18.japan2021p1.s1"
+ },
+ {
+  "case_id": "ineq.v18.german1983p3",
+  "section": "11.1",
+  "relationship": "direct_application",
+  "reason": "连续最小二乘投影 u=(10−2i)/5 给24/5；整数Σx²≡4 mod2→≥6；=6时分情况得两组。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v18.german1983p3.s1"
+ },
+ {
+  "case_id": "ineq.v18.putnam1996b3",
+  "section": "11.1",
+  "relationship": "direct_application",
+  "reason": "删n增界 + 插入构造：M_n≤M_{n−1}+n²−2；从1,2起插入j到j−2,j−1之间达等号。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v18.putnam1996b3.s1"
  }
 ]
