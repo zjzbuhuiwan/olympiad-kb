@@ -12357,6 +12357,25 @@
     ],
     "review_correction_notes": [
       "保留原群代数证明；新增路线只作可选的初等对照。"
+    ],
+    "deep_research_followups": [
+      {
+        "id": "discovery.algebra-four-202611.003.followup.affine-invariants",
+        "title": "有限域仿射函数方程：仿射不变量、解空间基与算子解释",
+        "kind": "affine_invariant_and_solution_space",
+        "status": "AI follow-up research; not independent expert review",
+        "source_document": "docs/deep-research-followup.md §1",
+        "source": "Olympiad-KB-deep-research-followup.md（其他 agent 发来的后续开发方案，由本地 agent 归档）",
+        "statement": "p 奇素数，2≤m≤p−1，h∈F_p^×，b∈F_p，d=ord_p(m)。求 f:F_p→F_p 满足 f(mx+b)=Σ_{j=0}^{m−1} f(x+jh)。解的总数为 p^{(p−1)/d}。解空间与满足 g(mx+b)=g(x)、Σg=0 的空间线性同构。",
+        "proof_outline": "令 g(x)=f(x+mh)−f(x)。将方程代入 x+h 与原式相减，得 g(mx+b)=g(x)；平移 x↦x+mh 是置换，故 Σg=0。反过来，按 δ=mh 的循环 0,δ,…, (p−1)δ 排序并令 f0(kδ)=Σ_{r<k} g(rδ)，零和保证递推闭合，f0(x+mh)−f0(x)=g(x)。误差 E(x)=f0(mx+b)−Σ_{j=0}^{m−1}f0(x+jh) 满足 E(x+h)−E(x)=g(mx+b)−g(x)=0，故 E 为常数；给 f0 加 c/(m−1) 唯一消去误差。仿射映射 φ(x)=mx+b 的唯一不动点 x0=b/(1−m)；平移 x0 后与 y↦my 共轭，轨道为一个长度1的不动点以及 (p−1)/d 个长度 d 的非零轨道。非零轨道 O_i 上 g 取常数 c_i，零和条件确定 g(x0)=−dΣc_i；基可取 g_i=1_{O_i}−d·1_{x0}，按递推恢复 f_i，全部解 f=Σ c_i f_i。算子恒等式 (T_h−I)M_m=M_m(T_{mh}−I) 与 (T_h−I)(I+T_h+…+T_h^{m−1})=T_{mh}−I 把原方程化为 M_m g=g。",
+        "boundary": "h≠0、m≠0,1 (mod p) 是恢复唯一性和轨道计数的所需条件；m=1、h=0 需另行分类。本文是 AI 研究，不是独立专家审稿。",
+        "verification": "p=3,5,7,11,13 的全部 2≤m≤p−1、h≠0、b∈F_p 共2982组线性方程组；高斯消元零空间维数均吻合。",
+        "prerequisites": [
+          "有限域/模 p 线性方程",
+          "置换与轨道",
+          "线性映射的核与常函数"
+        ]
+      }
     ]
   },
   {
@@ -12498,6 +12517,32 @@
         "proof_scope": "整数 b；U_{k+2}=U_{k+1}+bU_k；p≡1(mod4)且U_0=0，或p≡3(mod4)且U_0=2U_1",
         "content": "对任意整数 b，令整数序列满足 U_{k+2}=U_{k+1}+bU_k。令 m=(p−1)/2。k>m 时 C(2k,k) 被 p 整除，平方后模p²为0。k≤m 时将相邻项比值 (2j−1)²/(4j²) 的分子改为同余的 (2j−1)²−p² 并连乘，得到整数系数 d_k=(−1)^k C(m,k)C(m+k,k)。令 P(t)=Σ_{k=0}^m d_k t^k=[h^m](t+h)^m(1−t−h)^m。将h换为−h得 P(1−t)=(−1)^m P(t)。对任意整数b，t²−t−b 在 t↦1−t 下不变，故P除以该递推多项式所得余式 ut+v 满足 u(1−t)+v=(−1)^m(ut+v)；m偶时u=0，m奇时u+2v=0。线性泛函 L(t^k)=U_k 由递推关系消去所有 t²−t−b 倍式，故 L(P)=uU_1+vU_0=0。结合权重模 p² 的同余即得结论。初值条件：p≡1(mod4)且U_0=0，或p≡3(mod4)且U_0=2U_1。",
         "verification_note": "评审报告对3至97的24个奇素数及 −4≤b≤4 共216组，按相应初值直接求和核对通过。"
+      }
+    ],
+    "deep_research_followups": [
+      {
+        "id": "discovery.algebra100.043.followup.reflection-invariant-recurrence",
+        "title": "反射不变递推的高阶推广：余式判据与四阶实例",
+        "kind": "reflection_invariant_higher_order_recurrence",
+        "status": "AI follow-up research; not independent expert review",
+        "source_document": "docs/deep-research-followup.md §3",
+        "source": "Olympiad-KB-deep-research-followup.md（其他 agent 发来的后续开发方案，由本地 agent 归档）",
+        "statement": "设 R(t)∈Z[t] 为首一 2r 次多项式且 R(1−t)=R(t)，整数序列 U 满足由 R 给出的递推 L(t^kR(t))=0（k≥0），即 L 消去所有 R 的倍式。记 s=t(1−t)。若 p≡1(mod4) 且 L(s^j)=0（0≤j<r），或 p≡3(mod4) 且 L((2t−1)s^j)=0（0≤j<r），则 Σ_{k=0}^{p−1} C(2k,k)^2 U_k/16^k ≡0 (mod p²)。这是充分判据。",
+        "proof_outline": "P_m(t)=Σ d_k t^k=[h^m](t+h)^m(1−t−h)^m 满足 P_m(1−t)=(−1)^m P_m(t)。将 P_m 除以 R：P_m=RQ+S，deg S<2r；R 反射不变，故 S(1−t)=(−1)^m S(t)。反射不变且次数<2r 的多项式由 1,s,…,s^{r−1} 张成，反射反对称者由 (2t−1),(2t−1)s,…,(2t−1)s^{r−1} 张成；于是分别得到 L(s^j)=0 或 L((2t−1)s^j)=0 的条件，L(P_m)=0，再由模 p² 的权重同余得结论。",
+        "fourth_order_example": {
+          "R": "R(t)=s²+cs+d=t⁴−2t³+(1−c)t²+ct+d (c,d∈Z)",
+          "recurrence": "U_{k+4}−2U_{k+3}+(1−c)U_{k+2}+cU_{k+1}+dU_k=0",
+          "p≡1(mod4)_initial_conditions": "U_0=0, U_1=U_2",
+          "p≡3(mod4)_initial_conditions": "2U_1−U_0=0, −2U_3+3U_2−U_1=0"
+        },
+        "boundary": "R 为首一偶次反射不变多项式；条件是充分判据，不声称必要性。二阶 t²−t−b 是 r=1 的特例。本文是 AI 研究，不是独立专家审稿。",
+        "verification": "对11个奇素数及多组整数 (c,d)，按两种奇偶初值条件生成序列并直接计算模 p² 加权和，均为0。",
+        "prerequisites": [
+          "多项式同余/余式",
+          "线性递推",
+          "反射 t↦1−t",
+          "二项式系数模 p"
+        ]
       }
     ]
   },

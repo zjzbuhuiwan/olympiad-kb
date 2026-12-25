@@ -213,7 +213,7 @@ class ReviewDocsTests(unittest.TestCase):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         self.assertTrue(readme.startswith(f"# Olympiad-KB v{short}"))
         self.assertIn(f"当前主线版本：**{ver}**", readme)
-        self.assertIn("## v2.29.1 数据规模", readme)
+        self.assertIn("## v2.30.0 数据规模", readme)
         self.assertIn("190（lecture24 97 + lecture25 93）", readme)
         self.assertIn("**206**（lecture24 104 + lecture25 102）", readme)
         self.assertIn("**193** 份 / **481** 条四维操作 / **502** 标签 / **19** 份跨题方法", readme)
@@ -322,6 +322,51 @@ class ReviewV2281Fixes(unittest.TestCase):
                            capture_output=True, text=True, encoding="utf-8", cwd=ROOT)
         self.assertEqual(r.returncode, 0, r.stderr[:500])
         self.assertIn('"ok": true', r.stdout)
+
+
+class DeepResearchFollowupTests(unittest.TestCase):
+    def test_memo_archived_and_three_records_have_followups(self):
+        doc = (ROOT / "docs/deep-research-followup.md").read_text(encoding="utf-8")
+        self.assertIn("有限域函数方程：仿射不变量与解空间分类", doc)
+        self.assertIn("p-adic 质量树", doc)
+        self.assertIn("反射不变的高阶递推", doc)
+        dc = json.loads((ROOT / "research/lecture-imports/discovery/cases.json").read_text(encoding="utf-8"))
+        by = {x["occurrence_id"]: x for x in dc}
+        for oid, token in (("algebra-four-202611.003", "affine-invariants"),
+                           ("algebra100.043", "reflection-invariant-recurrence")):
+            f = by[oid]["deep_research_followups"][0]
+            self.assertIn(token, f["id"])
+            self.assertIn("AI follow-up research", f["status"])
+            self.assertEqual(f["source_document"][:len("docs/deep-research-followup.md")], "docs/deep-research-followup.md")
+        rs = json.loads((ROOT / "research/collections/wang-inequalities-400/research.json").read_text(encoding="utf-8"))
+        w = next(x for x in rs if x["occurrence_id"] == "wang400.v1.021")
+        f = w["deep_research_followups"][0]
+        self.assertIn("padic-mass-tree", f["id"])
+        self.assertIn("C_5=13/41", f["example"])
+        self.assertIn("(6,10,9,10,6)/41", f["example"])
+        # previous review additions and original proof are retained
+        self.assertTrue(w["review_additions"])
+        self.assertTrue(w["proof_ref"] and w["proof_sha256"])
+
+    def test_padic_recursion_reproduces_review_example(self):
+        from fractions import Fraction
+        def C(n, p=2, alpha=1):
+            rho = Fraction(1, p ** alpha)
+            cs = [Fraction(0)] * (n + 1)
+            for k in range(2, n + 1):
+                if k < p:
+                    cs[k] = Fraction(k - 1, 2 * k)
+                else:
+                    a, b = divmod(k, p)
+                    lens = [a + 1] * b + [a] * (p - b)
+                    ds = [1 - 2 * rho * cs[l] for l in lens]
+                    H = sum(Fraction(1, d) for d in ds)
+                    cs[k] = Fraction(1, 2) * (1 - 1 / H)
+            return cs[n]
+        self.assertEqual(C(2), Fraction(1, 4))
+        self.assertEqual(C(3), Fraction(2, 7))
+        self.assertEqual(C(5), Fraction(13, 41))
+        self.assertEqual(C(8), Fraction(21, 64))
 
 
 if __name__ == "__main__":

@@ -31,7 +31,7 @@ python -m unittest discover -s tests
   "issues": 43,
   "queue_groups": 14,
   "merge_decisions": 63,
-  "baseline_manifest_files": 575,
+  "baseline_manifest_files": 577,
   "query_tests": 10,
   "source_candidates": 75,
   "related_pending": 120,
@@ -75,11 +75,11 @@ python -m unittest discover -s tests
 
 ## 4. 基线完整性
 
-- `manifest.json` 中 575 个文件的 sha256 全部与本地文件一致。
-- `python kb.py validate --release`：`ok=true, version=2.29.1, errors=[], warnings=[]`
-- `python -m unittest discover -s tests`：**192 tests OK**
+- `manifest.json` 中 577 个文件的 sha256 全部与本地文件一致。
+- `python kb.py validate --release`：`ok=true, version=2.30.0, errors=[], warnings=[]`
+- `python -m unittest discover -s tests`：**194 tests OK**
 - 新分类层位于 `wang400-classification/` 独立目录；分类层生成时未改 `cases.json`/原题面。后续 v2.25 review 修订只给 `research.json` 增补 review 字段/learning_layers/statement_sha256 与补证，未改原题面。
-- 合并 v2.29.1 后运行了 `tools/update_manifest.py`，本分类层的 20 个文件已纳入本地 manifest 指纹；v2.27.1、v2.28.1 已推送 GitHub，v2.29.1 为当前合并版。
+- 合并 v2.29.1 后运行了 `tools/update_manifest.py`，本分类层的 20 个文件已纳入本地 manifest 指纹；v2.27.1、v2.28.1 已推送 GitHub，v2.29.1 为上一发布版，当前为 v2.30.0（后续深度研究归档）。
 - v2.26.0 delta 的 discovery 层有 3 类缺口已在本机修复（lecture25 新 discovery 的 `proof_ref` 后缀、6 条新记录的 `tag_themes`、4 个 raw tag 的 canonical 映射）；详见 `docs/` 外的本地整合记录（见工作区 `wang400-classification-work`）。
 
 ## 5. 组合查询测试（`query_tests.json`，10/10 通过）

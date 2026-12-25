@@ -1,3 +1,9 @@
+## 2.30.0 — 2026-12-25
+
+- 归档另一 agent 的后续深度研究备忘录 `docs/deep-research-followup.md`（有限域差分、p-adic 质量树、反射不变递推）。
+- 将三组成果以 `deep_research_followups` 附加到 `algebra-four-202611.003`、`wang400.v1.021`、`algebra100.043`；原证明、题面、计数与索引不变。
+- 详见 `docs/content-review-v230.md`。
+
 ## 2.29.1 — 2026-12-25
 
 - 合并 v2.29.0 增量（原342题新增5道研究、5份AI复导、5份发现档案、10条四维操作）与本地 v2.28.1 review/分类/题源层；版本提升为 2.29.1。

@@ -1391,6 +1391,28 @@
       "optional_theory": [],
       "advanced_extensions": "把 p=2 的二进赋值推广为任意素数 p、α>0：权重 p^{−α v_p(j−i)}，统一最佳常数为 C_{p,α}=p^α(p−1)/[2(p^{α+1}−1)]。进一步，当 n=p^m 时精确最佳常数为 C_m=p^α(p−1)/[2(p^{α+1}−1)](1−p^{−m(α+1)})，由递推 C_m=(p−1)/(2p)+p^{−(α+1)}C_{m−1}（C_0=0）得到；p=2,α=1 时 C_m=(1−4^{−m})/3。",
       "source_basis": "v2.25 review — knowledge/prerequisites same list; learning_layers added without deleting legacy tags"
-    }
+    },
+    "deep_research_followups": [
+      {
+        "id": "wang400.v1.021.followup.padic-mass-tree",
+        "title": "任意长度的 p-adic 质量树：唯一最优向量、精确缺口递推与极限",
+        "kind": "arbitrary_length_exact_recursion_and_mass_tree",
+        "status": "AI follow-up research; not independent expert review",
+        "source_document": "docs/deep-research-followup.md §2",
+        "source": "Olympiad-KB-deep-research-followup.md（其他 agent 发来的后续开发方案，由本地 agent 归档）",
+        "statement": "p 为素数，α>0，ρ=p^{−α}。对总质量1的非负 n 维向量定义 C_n=max Σ_{0≤i<j<n} ρ^{v_p(j−i)} x_i x_j。当 1≤n<p 时 C_n=(n−1)/(2n)，唯一最优向量为均匀向量。当 n≥p，写 n=ap+b (0≤b<p)，按模 p 分 p 个非空类：b 类长度 a+1，其余 p−b 类长度 a。令 D_k=1−2ρC_k，H_n=Σ_s 1/D_{n_s}，则 C_n=1/2(1−1/H_n)，最优类质量 A_s=D_{n_s}^{-1}/H_n；唯一归一化最优向量递归为 X_{s+pt}^{(n)}=A_s X_t^{(n_s)}。这是按 p-adic 数位分配质量的树；由于唯一性与反转对称，最优向量必为回文。",
+        "proof_outline": "按模 p 分组，类间权重1、类内权重多因子ρ；固定类质量并进行类内最优化，目标化为 1/2(1−Σ D_{n_s} A_s²)；由 C_k≤1/2 得 D_k>0，加权柯西给出 Σ D_{n_s} A_s²≥1/H_n，等号当且仅当 D_{n_s}A_s 相等。所有 D>0 使每个类获得正质量；结合 n<p 的均匀唯一性归纳得全局唯一性。",
+        "gap_recurrence": "令 L=(p−1)/(2(p−ρ))，D_∞=1−2ρL=p(1−ρ)/(p−ρ)。对 n≥p，L−C_n=(ρ/p)Σ_s A_s(L−C_{n_s})，其中 A_s=D_s^{-1}/H_n。令 K=⌊log_p n⌋，则 0<L−C_n≤L(ρ/p)^K，故 L−C_n=O(n^{−(α+1)})，lim_{n→∞}C_n=L=(p−1)/(2(p−p^{−α}))。若 n=q p^K，L−C_{q p^K}=(ρ/p)^K(L−C_q)；取 q=1 得 C_{p^K}=L(1−(ρ/p)^K)。",
+        "example": "p=2,α=1,ρ=1/2: C_2=1/4,C_3=2/7。n=5 分成偶类长度3、奇类长度2，类质量 A_even=21/41,A_odd=20/41；唯一最优向量为 (6,10,9,10,6)/41，C_5=13/41，不是均匀向量。n=8=2^3 时各层等分，唯一最优向量重新成为均匀向量，C_8=21/64。",
+        "boundary": "n<p 时均匀且唯一；n≥p 时递推适用于所有有限长度 n，p^m 闭式是等长退化的特例。m 不用于这里的记号；本结果不声称存在任意长度的统一闭式。本文是 AI 研究，不是独立专家审稿。",
+        "verification": "对 p=2,3,5、α=1,2、1≤n≤40 用有理数精确计算递推向量并代回原二次型；最优值、唯一向量、缺口递推与素数幂公式均吻合。",
+        "prerequisites": [
+          "非负质量与加权柯西",
+          "按模 p 分组",
+          "p-adic 赋值",
+          "递归"
+        ]
+      }
+    ]
   }
 ]
