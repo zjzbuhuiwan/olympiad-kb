@@ -1218,5 +1218,193 @@
     "solution_id": "ineq.v14.romania2016.s1"
    }
   ]
+ },
+ {
+  "id": "ineq.v212.method.3.2",
+  "section": "3.2",
+  "name": "排序不等式与逆序交换",
+  "principle": "重排不等式：同序和≥任意排列和≥逆序和。其交换证明：若 i<j 而配对数逆序，交换后的差是多非负的 (x_i−x_j)(z_j−z_i)。也可给权排序后把和降到最小/最大。",
+  "proof": "交换公式：若 i<j、x_i≥x_j、z_i<z_j，则Σ(x_i−z_i)²−Σ(x_i−z_i^swapped)²=2(x_i−x_j)(z_j−z_i)≥0；反复相邻逆序交换将z排成y，平方和不增（IMO1975P1）。更一般地，对实数列x↓、权w↓，Σx_iw_i≥Σx_iw_{π(i)}。IMO1978P5：把前n项排成b₁<…<b_n，重排给Σa_k/k²≥Σb_k/k²，且b_k≥k。Silk2014：排序x≥y≥z；集合(ab,bc,ca)的排序为xy,xz,yz，重排上界≤x²·xy+y²·xz+z²·yz=y(4−y³)≤3。",
+  "recognition": "两个序列的配对和、平方差和、分母/权单调；有“任意排列”或可进行排序；出现 Σa_i b_i 而非对称式。",
+  "failure": "要确保序列同为升序或同降序；只适用于可自由重排的乘积和，不能套到循环相邻/固定结构。等号需相等块条件；实数可负但乘性重排也需同序；两个序列排序要正确识别。",
+  "case_ids": [
+   "ineq.v11.imo1975p1",
+   "ineq.v11.imo1978p5",
+   "ineq.v11.silk2014"
+  ],
+  "related_sections": [
+   "3.3",
+   "3.4",
+   "4.3"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v11.imo1975p1",
+    "section": "3.2",
+    "relationship": "direct_application",
+    "reason": "x降序，相邻逆序交换 z_i<z_j 改变量 2(x_i−x_j)(z_j−z_i)≥0；排序使平方和最小。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v11.imo1975p1.s1"
+   },
+   {
+    "case_id": "ineq.v11.imo1978p5",
+    "section": "3.2",
+    "relationship": "direct_application",
+    "reason": "权1/k²递减，重排给Σa_k/k²≥Σb_k/k²（b递增）；互异正整数 b_k≥k →≥Σ1/k。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v11.imo1978p5.s1"
+   },
+   {
+    "case_id": "ineq.v11.silk2014",
+    "section": "3.2",
+    "relationship": "direct_application",
+    "reason": "排序x≥y≥z，对(a²,b²,c²)与(ab,bc,ca)分别排序作rearrangement；化到 y(4−y³)≤3。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v11.silk2014.s1"
+   }
+  ]
+ },
+ {
+  "id": "ineq.v212.method.5.7",
+  "section": "5.7",
+  "name": "配方法：平移等号点、约束吸收与新变量",
+  "principle": "把一个不等式改成“差≥0”，在等号点平移变量；用约束(如平方和)吸收常数；或将分式取为新变量，使表达式成为平方和（SOS）。关键是找到让非负平方结构出现的变量/常数。",
+  "proof": "Russian1993：设u=a−1,v=b−1，a²+ab+b²−3(a+b−1)=u²+uv+v²=1/2[u²+v²+(u+v)²]≥0。Russian2015：由a²+b²+c²+d²=4，2[(2+a)(2+b)−cd]=(a+b+2)²+(c−d)²≥0。IMO2008P2：置a=x/(x−1),b=y/(y−1),c=z/(z−1)，反解x=a/(a−1)等；xyz=1得abc=(a−1)(b−1)(c−1)⇒ab+bc+ca=a+b+c−1；原和=a²+b²+c²=1+(a+b+c−1)²≥1。",
+  "recognition": "二次/对称式、分式；先猜等号点并平移；有约束a²+...=const可吸收常数；分式变量可反解；怀疑目标是完全平方+非负项。",
+  "failure": "SOS系数必须匹配所证方向；“配成平方和”不是万能，若不恒非负则配方失败。平移分母/新变量需合法(x≠1等)；约束要正确；等号点若在边界/无法取到需注明。",
+  "case_ids": [
+   "ineq.v12.russian1993",
+   "ineq.v12.russian2015",
+   "ineq.v12.imo2008p2"
+  ],
+  "related_sections": [
+   "5.8",
+   "5.7",
+   "7.3"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v12.russian1993",
+    "section": "5.7",
+    "relationship": "direct_application",
+    "reason": "令u=a−1,v=b−1；差=u²+uv+v²=[u²+v²+(u+v)²]/2≥0。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v12.russian1993.s1"
+   },
+   {
+    "case_id": "ineq.v12.russian2015",
+    "section": "5.7",
+    "relationship": "direct_application",
+    "reason": "用a²+b²+c²+d²=4：2[(2+a)(2+b)−cd]=(a+b+2)²+(c−d)²≥0。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v12.russian2015.s1"
+   },
+   {
+    "case_id": "ineq.v12.imo2008p2",
+    "section": "5.7",
+    "relationship": "direct_application",
+    "reason": "令a=x/(x−1)等；xyz=1 ⇒abc=(a−1)(b−1)(c−1)⇒ab+bc+ca=a+b+c−1；原和=1+(a+b+c−1)²≥1。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v12.imo2008p2.s1"
+   }
+  ]
+ },
+ {
+  "id": "ineq.v212.method.6.1",
+  "section": "6.1",
+  "name": "只去证明最简命题：局部基例与归约",
+  "principle": "把一般 n 的命题先化为最小核心：三元/四元/二元局部引理（用凸性、交换、配对等证明），再按块分组、删最大元或归纳把一般情形归约到该核心。证明中只处理最简命题的结构。",
+  "proof": "Iran1998：F_n−F_{n−1}正是(a₁,a_{n−1},a_n)三元循环差；t⁴严格凸给三元差>0，F1=F2=0归纳。Gaolian2018：每因子≤g(k_i)=(Ak_i+1)/(A+1)；先证g(uv)≥g(u)g(v) (差=A(u−1)(v−1)/(A+1)²≥0)，逐次合并k_i后用∏k_i≤B/A。CTST2018P11：四元环引理由√[(1−u²)(1−v²)]≤1−uv得u₁u₂+u₃u₄≤1→Σu≤3；n=4k按模k分k个四元环；n>4k删最大项，窗口补下一项，归纳。Romania2016：n=3选同号u,v及w；u+w,v+w介于w和u+v+w且同和，凸性给f(u+w)+f(v+w)≤f(w)+f(u+v+w)；再用次可加f(u+v)≤f(u)+f(v)；n归纳合并末两项。",
+  "recognition": "命题含 n、循环、窗口、大参数；猜“最小的是3或4”；通过分组/删除/合并末项降到基例；有凸性/交换/局部不等式。",
+  "failure": "基例必须足以推出一般：归约时形式、系数、边界要匹配；仅证 n=3 不代表 n 大（可能需额外项/更强界）；删项需要保持条件；等号需反向构造。",
+  "case_ids": [
+   "ineq.v13.iran1998",
+   "ineq.v13.gaolian2018",
+   "ineq.v14.ctst2018p11",
+   "ineq.v14.romania2016"
+  ],
+  "related_sections": [
+   "6.2",
+   "6.3",
+   "6.4"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v13.iran1998",
+    "section": "6.1",
+    "relationship": "direct_application",
+    "reason": "F_n−F_{n−1}恰为三元循环差；t⁴严格凸给三元差>0；F1=F2=0归纳。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v13.iran1998.s1"
+   },
+   {
+    "case_id": "ineq.v13.gaolian2018",
+    "section": "6.1",
+    "relationship": "direct_application",
+    "reason": "先证二合并不等式 g(uv)−g(u)g(v)=A(u−1)(v−1)/(A+1)²≥0，逐次合并k_i，最后用∏k_i≤B/A。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v13.gaolian2018.s1"
+   },
+   {
+    "case_id": "ineq.v14.ctst2018p11",
+    "section": "6.1",
+    "relationship": "direct_application",
+    "reason": "先证四元环引理Σu≤3（√[(1−u²)(1−v²)]≤1−uv）；n=4k按模k分块；n>4k删最大项并归纳。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v14.ctst2018p11.s1"
+   },
+   {
+    "case_id": "ineq.v14.romania2016",
+    "section": "6.1",
+    "relationship": "direct_application",
+    "reason": "n=3基例：选同号u,v；凸性给f(u+w)+f(v+w)≤f(w)+f(u+v+w)，再加次可加f(u+v)≤f(u)+f(v)；归纳合并末两项。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v14.romania2016.s1"
+   }
+  ]
+ },
+ {
+  "id": "ineq.v212.method.9.1",
+  "section": "9.1",
+  "name": "平方消去绝对值与平方差递推",
+  "principle": "若两边非负，可平方去掉绝对值。|a|≥|b+c| 等可直接平方相加；形如 |x_n|=|x_{n−1}+1| 的递推，平方后变为 x_{n}²−x_{n−1}²=2x_{n−1}+1，求和望远镜并利用整数奇偶性给下界。",
+  "proof": "BalticWay1995P8：由 |a|≥|b+c| 等三式平方相加：a²+b²+c²≥(b+c)²+(c+a)²+(a+b)²。右−左=a²+b²+c²+2(ab+bc+ca)=(a+b+c)²，故(a+b+c)²≤0，和=0；反向显然。Japan2008P9：|x_{n}|=|x_{n−1}+1| 平方得 x_n²−x_{n−1}²=2x_{n−1}+1；对 i=1..2007 求和并加末项：2Σ_{i=1}^{2008}x_i=(x_{2008}+1)²−1000009。递推使各x_i整数且奇偶翻转；x1=±999奇→x2008偶⇒(x2008+1)²≥1，故Σx≥−500004。构造 x_i=i−1000 (1..1000)，其后1008项循环(−1,0)取到。",
+  "recognition": "出现绝对值比较、|a|≥|b+c|、递推 |x_n|=|x_{n−1}+1|、整数序列；目标出现平方和；想到先平方（确认非负）。",
+  "failure": "平方前两边必须非负/取绝对值；平方可能增根/失去符号，需另验存在性。递推的初始奇偶和最终步数决定下界；telescope项数不能错；最后要构造可达。",
+  "case_ids": [
+   "ineq.v16.baltic1995p8",
+   "ineq.v16.japan2008p9"
+  ],
+  "related_sections": [
+   "9.2",
+   "9.3",
+   "9.5"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v16.baltic1995p8",
+    "section": "9.1",
+    "relationship": "direct_application",
+    "reason": "三式两边非负可平方相加；得a²+b²+c²≥Σ(b+c)²；右−左=(a+b+c)²→和0。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v16.baltic1995p8.s1"
+   },
+   {
+    "case_id": "ineq.v16.japan2008p9",
+    "section": "9.1",
+    "relationship": "direct_application",
+    "reason": "平方x_{i+1}²−x_i²=2x_i+1；求和+末项给2Σx=(x_2008+1)²−1000009；奇偶→x_2008偶→平方≥1→和≥−500004。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v16.japan2008p9.s1"
+   }
+  ]
  }
 ]

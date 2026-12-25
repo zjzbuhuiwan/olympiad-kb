@@ -1,3 +1,16 @@
+## v2.15.0 — 2026-12-25
+
+续作推进（v2.14 之后）。
+
+### Added
+- discovery：records 104→**118**（117 occurrences / 117 canonical candidates）、四维操作 275→**309**、标签 377→**422**、跨题方法 13、版本级证明 3。
+- batch8 新增 14 份：algebra100.054/059/064、functional.013/037（bank_statement_corrected）、polynomial.048、inequality_training.132/191（positive_real_variant）、complex61_80.061（corrected_n_ge_1）、basic-ineq.161/163/165、complex-poly-l6.003、lingyu-ineq.080。
+- 核心方法档案 28→**32**：新增 3.2 排序不等式与逆序交换、5.7 配方法、6.1 只去证明最简命题、9.1 平方消去绝对值与平方差递推；method-relations 78→**90**；catalog 覆盖 32 节。
+- 报告 docs/content-review-v215.md。
+
+### Verification
+- validate --release 2.15.0 ok（manifest 502 文件指纹）；research_lecture verify ok；88 tests OK。
+
 ## v2.14.0 — 2026-12-25
 
 续作推进（v2.13 之后）。

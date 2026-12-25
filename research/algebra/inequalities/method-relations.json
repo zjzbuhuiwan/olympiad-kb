@@ -620,5 +620,101 @@
   "reason": "(a) 互补凸组合相加；(b) n=3取同号u,v及w，凸性给f(u+w)+f(v+w)≤f(w)+f(u+v+w)；再加f(u+v)≤f(u)+f(v)；归纳合并末两项。",
   "review": "AI proof-level comparison; no independent review",
   "solution_id": "ineq.v14.romania2016.s1"
+ },
+ {
+  "case_id": "ineq.v11.imo1975p1",
+  "section": "3.2",
+  "relationship": "direct_application",
+  "reason": "x降序，相邻逆序交换 z_i<z_j 改变量 2(x_i−x_j)(z_j−z_i)≥0；排序使平方和最小。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v11.imo1975p1.s1"
+ },
+ {
+  "case_id": "ineq.v11.imo1978p5",
+  "section": "3.2",
+  "relationship": "direct_application",
+  "reason": "权1/k²递减，重排给Σa_k/k²≥Σb_k/k²（b递增）；互异正整数 b_k≥k →≥Σ1/k。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v11.imo1978p5.s1"
+ },
+ {
+  "case_id": "ineq.v11.silk2014",
+  "section": "3.2",
+  "relationship": "direct_application",
+  "reason": "排序x≥y≥z，对(a²,b²,c²)与(ab,bc,ca)分别排序作rearrangement；化到 y(4−y³)≤3。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v11.silk2014.s1"
+ },
+ {
+  "case_id": "ineq.v12.russian1993",
+  "section": "5.7",
+  "relationship": "direct_application",
+  "reason": "令u=a−1,v=b−1；差=u²+uv+v²=[u²+v²+(u+v)²]/2≥0。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v12.russian1993.s1"
+ },
+ {
+  "case_id": "ineq.v12.russian2015",
+  "section": "5.7",
+  "relationship": "direct_application",
+  "reason": "用a²+b²+c²+d²=4：2[(2+a)(2+b)−cd]=(a+b+2)²+(c−d)²≥0。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v12.russian2015.s1"
+ },
+ {
+  "case_id": "ineq.v12.imo2008p2",
+  "section": "5.7",
+  "relationship": "direct_application",
+  "reason": "令a=x/(x−1)等；xyz=1 ⇒abc=(a−1)(b−1)(c−1)⇒ab+bc+ca=a+b+c−1；原和=1+(a+b+c−1)²≥1。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v12.imo2008p2.s1"
+ },
+ {
+  "case_id": "ineq.v13.iran1998",
+  "section": "6.1",
+  "relationship": "direct_application",
+  "reason": "F_n−F_{n−1}恰为三元循环差；t⁴严格凸给三元差>0；F1=F2=0归纳。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v13.iran1998.s1"
+ },
+ {
+  "case_id": "ineq.v13.gaolian2018",
+  "section": "6.1",
+  "relationship": "direct_application",
+  "reason": "先证二合并不等式 g(uv)−g(u)g(v)=A(u−1)(v−1)/(A+1)²≥0，逐次合并k_i，最后用∏k_i≤B/A。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v13.gaolian2018.s1"
+ },
+ {
+  "case_id": "ineq.v14.ctst2018p11",
+  "section": "6.1",
+  "relationship": "direct_application",
+  "reason": "先证四元环引理Σu≤3（√[(1−u²)(1−v²)]≤1−uv）；n=4k按模k分块；n>4k删最大项并归纳。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v14.ctst2018p11.s1"
+ },
+ {
+  "case_id": "ineq.v14.romania2016",
+  "section": "6.1",
+  "relationship": "direct_application",
+  "reason": "n=3基例：选同号u,v；凸性给f(u+w)+f(v+w)≤f(w)+f(u+v+w)，再加次可加f(u+v)≤f(u)+f(v)；归纳合并末两项。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v14.romania2016.s1"
+ },
+ {
+  "case_id": "ineq.v16.baltic1995p8",
+  "section": "9.1",
+  "relationship": "direct_application",
+  "reason": "三式两边非负可平方相加；得a²+b²+c²≥Σ(b+c)²；右−左=(a+b+c)²→和0。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v16.baltic1995p8.s1"
+ },
+ {
+  "case_id": "ineq.v16.japan2008p9",
+  "section": "9.1",
+  "relationship": "direct_application",
+  "reason": "平方x_{i+1}²−x_i²=2x_i+1；求和+末项给2Σx=(x_2008+1)²−1000009；奇偶→x_2008偶→平方≥1→和≥−500004。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v16.japan2008p9.s1"
  }
 ]

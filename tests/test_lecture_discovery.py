@@ -7,14 +7,14 @@ class DiscoveryTests(unittest.TestCase):
     def test_integrity(self):
         result=D["verify"](ROOT)
         self.assertTrue(result["ok"],result)
-        self.assertEqual(result["counts"],{"research_records":104,"distinct_occurrences":103,"distinct_canonical_candidates":103,"operations":275,"tags":377,"method_profiles":13,"new_version_specific_proofs":3})
+        self.assertEqual(result["counts"],{"research_records":118,"distinct_occurrences":117,"distinct_canonical_candidates":117,"operations":309,"tags":422,"method_profiles":13,"new_version_specific_proofs":3})
     def test_v212_batch2_records(self):
         rows,methods,tags=D["assets"](ROOT)
         ids={r["id"] for r in rows}
         self.assertIn("discovery.lecture24.inequality_training.140.proof.01",ids)
         self.assertIn("discovery.basic-ineq.190",ids)
         self.assertIn("discovery.yipai-algebra.091",ids)
-        self.assertEqual(len(rows),104)
+        self.assertEqual(len(rows),118)
         self.assertEqual(len(methods),13)
         self.assertIn("lecture-method.equality-config-weight",{m["id"] for m in methods})
         self.assertIn("lecture-method.convex-endpoint-chord",{m["id"] for m in methods})

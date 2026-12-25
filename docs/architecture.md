@@ -1,4 +1,4 @@
-# Olympiad-KB v2.14 架构
+# Olympiad-KB v2.15 架构
 
 ## 1. 一句话
 
@@ -245,3 +245,10 @@ python3 kb.py research --help
 - discovery：records 90→104、operations 239→275、tags 329→377（+14 records / +36 ops / +48 tags）。batch7：algebra100.005/006/009/040/073、functional.002/023/038、polynomial.042/051/054、basic-ineq.164/201、lingyu-ineq.085。
 - 核心方法：method-research 24→28；新增 4.5 依符号调整权重、6.2 切断归纳法、11.4 离散介值法、7.5 合并变量；method-relations 65→78；catalog 覆盖28节。
 - validate --release 2.14.0 ok（manifest 501 文件）；research_lecture verify 104 records；88 tests OK。
+
+
+## 15. v2.15.0 续作（2026-12-25）
+
+- discovery：records 104→118、operations 275→309、tags 377→422（+14 records / +34 ops / +45 tags）。batch8：algebra100.054/059/064、functional.013/037、polynomial.048、inequality_training.132/191、complex61_80.061、basic-ineq.161/163/165、complex-poly-l6.003、lingyu-ineq.080。
+- 核心方法：method-research 28→32；新增 3.2 排序不等式与逆序交换、5.7 配方法、6.1 只去证明最简命题、9.1 平方消去绝对值；method-relations 78→90；catalog 覆盖32节。
+- validate --release 2.15.0 ok（manifest 502 文件）；research_lecture verify 118 records；88 tests OK。
