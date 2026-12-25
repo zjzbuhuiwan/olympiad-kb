@@ -10,7 +10,7 @@ class V220Research(unittest.TestCase):
     def test_all_indexed_proof_versions_covered(self):
         rows,methods,_=D['assets'](ROOT)
         self.assertEqual({r['proof_ref'] for r in rows},set(D['proof_index'](ROOT)))
-        self.assertEqual(len(rows),174)
+        self.assertEqual(len(rows),184)
         self.assertTrue({'lecture-method.modular-orbit-and-root-capacity','lecture-method.uniform-cover-budget'}<={m['id'] for m in methods})
     def test_odd_path_matching_weights(self):
         for n in range(3,30,2):

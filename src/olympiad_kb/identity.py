@@ -140,7 +140,60 @@ def lookup(query: str, full: bool = False, limit: int = 20):
                 except Exception as exc: entry["bank_note"] = str(exc)
         out.append(entry)
         seen.add(cid)
+    # v2.26 review: expose already-recorded cross-layer links in lookup
+    # results as read-only associations. They never merge identity clusters.
+    try:
+        xlinks = store.read_json(paths.INEQUALITIES / "cross-layer-links.json").get("links", [])
+    except Exception:
+        xlinks = []
+
+    def _entry_ids(e):
+        ids = {e.get("identity", {}).get("id")}
+        for t in e.get("teaching", []):
+            ids.add(t.get("id"))
+        for r in e.get("research", []):
+            ids.add(r.get("id"))
+        for b in e.get("bank", []):
+            ids.add(b.get("source_id"))
+        for lh in e.get("lecture", []):
+            ids.add(lh.get("canonical_id"))
+            for o in lh.get("occurrences", []):
+                ids.add(o.get("id"))
+        return {x for x in ids if x}
+
+    matched_links = []
+    seen_links = set()
+    for e in out:
+        ids = _entry_ids(e)
+        matched = []
+        for lk in xlinks:
+            if lk.get("lecture_id") in ids or lk.get("core_case_id") in ids:
+                mk = (lk.get("lecture_id"), lk.get("core_case_id"), lk.get("relation"))
+                item = dict(lk, read_only=True, identity_merged=False,
+                            note="已登记的跨层只读关联；不合并 identity，也不是新增证明。")
+                matched.append(item)
+                if mk not in seen_links:
+                    seen_links.add(mk); matched_links.append(item)
+        if matched:
+            e["cross_layer_links"] = matched
     total = total + len({x["canonical_id"] for x in lecture_hits["results"]} - {h["id"] for h in hits})
-    return {"query": query, "total_matches": total, "full": bool(full), "results": out,
-            "notice": "lookup 汇拢各模块已有记录及其显式关联；不替代模块原 ID，也不重新证明数学命题。"
-                      "跨模块关联的核验状态见 evidence。"}
+    result = {"query": query, "total_matches": total, "full": bool(full), "results": out,
+              "cross_layer_links": matched_links,
+              "notice": "lookup 汇拢各模块已有记录及其显式关联；不替代模块原 ID，也不重新证明数学命题。"
+                        "跨模块关联的核验状态见 cross_layer_links / evidence。"}
+    if not out and query.strip().lower().startswith("wang400."):
+        try:
+            from . import collection_stage
+            cs = collection_stage.case(query.strip())
+            c = cs["case"]
+            result["hint"] = {
+                "kind": "staged_collection_research_only",
+                "collection": "wang-inequalities-400",
+                "occurrence_id": c["id"],
+                "title": c.get("title"),
+                "redirect_command": f"python kb.py collection case {c['id']}",
+                "notice": "wang400 是 independent staged classification layer / research_only，尚未并入主 identity；请用 collection case 查看。",
+            }
+        except Exception:
+            pass
+    return result

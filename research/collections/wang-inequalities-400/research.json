@@ -44,7 +44,26 @@
     "exploration": "若直接把 1/(1+x_i) 与 a_i/S 逐项比较，部分项的方向错误。",
     "discovery_status": "AI reconstructed rationale; not historical attribution",
     "teaching_status": "research hypothesis; no student evidence",
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "statement_sha256": "9fc1a1c2426be529e781f972d99bb7c2fdfbf1ba55d93968a37d7031bb18bfc3",
+    "learning_layers": {
+      "review_status": "AI_proposed_unreviewed; minimal prerequisites NOT human-verified",
+      "human_unknown": [
+        "minimal_prerequisites",
+        "expert_grade_of_difficulty"
+      ],
+      "minimal_prerequisites": null,
+      "target_operations": [
+        {
+          "operation_id": "discovery.wang400.v1.001.proof.01.op1",
+          "operation": "以 Σa_i/S=1 配平右端；S−t−x_i=a_i−t。",
+          "discovery": "先比较每项与 a_i/S，而非用统一常数逐项放缩。"
+        }
+      ],
+      "optional_theory": [],
+      "advanced_extensions": "允许原约束从等式放宽为 Σa_i x_i≥tΣx_i，并允许任意 t>0；同一平方证书成立。",
+      "source_basis": "v2.25 review — knowledge/prerequisites same list; learning_layers added without deleting legacy tags"
+    }
   },
   {
     "id": "discovery.wang400.v1.002.proof.01",
@@ -90,7 +109,26 @@
     "exploration": "直接 Jensen 忽视取小数部分的跳跃。",
     "discovery_status": "AI reconstructed rationale; not historical attribution",
     "teaching_status": "research hypothesis; no student evidence",
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "statement_sha256": "ebe6523de19a7af38172136d48b9b8a418102cd3f1998f1b2649fe6b822d35f7",
+    "learning_layers": {
+      "review_status": "AI_proposed_unreviewed; minimal prerequisites NOT human-verified",
+      "human_unknown": [
+        "minimal_prerequisites",
+        "expert_grade_of_difficulty"
+      ],
+      "minimal_prerequisites": null,
+      "target_operations": [
+        {
+          "operation_id": "discovery.wang400.v1.002.proof.01.op1",
+          "operation": "通过(2,{√2})、(3,{√3})作直线 L，并核查整数1及≥4。",
+          "discovery": "总量平均落在2、3之间，候选最优分布提示支撑线。"
+        }
+      ],
+      "optional_theory": [],
+      "advanced_extensions": "完整解决整数总和 S∈[2n,3n] 的最大值问题；可迁移到离散函数上凸包的支撑线研究。",
+      "source_basis": "v2.25 review — knowledge/prerequisites same list; learning_layers added without deleting legacy tags"
+    }
   },
   {
     "id": "discovery.wang400.v1.004.proof.01",
@@ -147,7 +185,26 @@
     "exploration": "仅靠对所有 a_i 独立取上界 √Q 会破坏循环条件和取等。",
     "discovery_status": "AI reconstructed rationale; not historical attribution",
     "teaching_status": "research hypothesis; no student evidence",
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "statement_sha256": "d61b9663dcf8935d755222c7ccc556df20c6e36628387f1983de23735b44ba76",
+    "learning_layers": {
+      "review_status": "AI_proposed_unreviewed; minimal prerequisites NOT human-verified",
+      "human_unknown": [
+        "minimal_prerequisites",
+        "expert_grade_of_difficulty"
+      ],
+      "minimal_prerequisites": null,
+      "target_operations": [
+        {
+          "operation_id": "discovery.wang400.v1.004.proof.01.op1",
+          "operation": "a_i⁴≤(Q−a_{i+1})²。",
+          "discovery": "原约束提供恰为下一项的一次式上界，平方后只留下同一变量的二次项。"
+        }
+      ],
+      "optional_theory": [],
+      "advanced_extensions": "建立带 Q,B 的一族精确最大值；可研究 B<2Q+1 时是否存在其他最优构型。",
+      "source_basis": "v2.25 review — knowledge/prerequisites same list; learning_layers added without deleting legacy tags"
+    }
   },
   {
     "id": "discovery.wang400.v1.006.proof.01",
@@ -204,7 +261,26 @@
     "exploration": "直接对相邻项用 AM–GM 并求和会重复计算顶点能量。",
     "discovery_status": "AI reconstructed rationale; not historical attribution",
     "teaching_status": "research hypothesis; no student evidence",
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "statement_sha256": "f806c2e281dee1decad137bc326112bfbb338f8d9138b8fcb82ac1c4a450f3c9",
+    "learning_layers": {
+      "review_status": "AI_proposed_unreviewed; minimal prerequisites NOT human-verified",
+      "human_unknown": [
+        "minimal_prerequisites",
+        "expert_grade_of_difficulty"
+      ],
+      "minimal_prerequisites": null,
+      "target_operations": [
+        {
+          "operation_id": "discovery.wang400.v1.006.proof.01.op1",
+          "operation": "把边集放宽为 U×V，和式成为两组幂和的乘积。",
+          "discovery": "寻找相邻关系的二分性，而不是估计各边后累加重复预算。"
+        }
+      ],
+      "optional_theory": [],
+      "advanced_extensions": "任意非空有限简单二分图及 p≥2 的绝对值边和最优值为2^{−p}。可与凌禹89的二分容量比较，但凌禹89目标不对称、需额外平方证书。",
+      "source_basis": "v2.25 review — knowledge/prerequisites same list; learning_layers added without deleting legacy tags"
+    }
   },
   {
     "id": "discovery.wang400.v1.014.proof.01",
@@ -251,7 +327,26 @@
     "exploration": "仅用 1+x≤e^x 给统一界并不足以证明常数最优。",
     "discovery_status": "AI reconstructed rationale; not historical attribution",
     "teaching_status": "research hypothesis; no student evidence",
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "statement_sha256": "90f5db718aece9a72e2f8b2f6274252e6d7d38caa57556bff71e6fa1af01c25d",
+    "learning_layers": {
+      "review_status": "AI_proposed_unreviewed; minimal prerequisites NOT human-verified",
+      "human_unknown": [
+        "minimal_prerequisites",
+        "expert_grade_of_difficulty"
+      ],
+      "minimal_prerequisites": null,
+      "target_operations": [
+        {
+          "operation_id": "discovery.wang400.v1.014.proof.01.op1",
+          "operation": "x_iP_{i−1}=P_i−P_{i−1}。",
+          "discovery": "每项恰等于加入当前因子后乘积的增量。"
+        }
+      ],
+      "optional_theory": [],
+      "advanced_extensions": "推广到任意非负总量 T，明确固定维数与全维数的锐常数。",
+      "source_basis": "v2.25 review — knowledge/prerequisites same list; learning_layers added without deleting legacy tags"
+    }
   },
   {
     "id": "discovery.wang400.v1.007.proof.01",
@@ -299,7 +394,26 @@
     "exploration": "若分别估计 s_i/a_i 而忽略其他前缀，局部等号可能互相冲突。",
     "discovery_status": "AI reconstructed rationale; not historical attribution",
     "teaching_status": "research hypothesis; no student evidence",
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "statement_sha256": "bcda59e4edc4fa05dec5ec745205ee4a25cafc6b9ddcb00628ac9f774d9935d4",
+    "learning_layers": {
+      "review_status": "AI_proposed_unreviewed; minimal prerequisites NOT human-verified",
+      "human_unknown": [
+        "minimal_prerequisites",
+        "expert_grade_of_difficulty"
+      ],
+      "minimal_prerequisites": null,
+      "target_operations": [
+        {
+          "operation_id": "discovery.wang400.v1.007.proof.01.op1",
+          "operation": "r_i=a_i/s_{i-1}；逐项重写并交换乘积",
+          "discovery": "前缀递推天然适合以增量/旧状态为坐标"
+        }
+      ],
+      "optional_theory": [],
+      "advanced_extensions": "任意正实权重前缀乘积可按尾部指数预算分离；研究完整下确界和取等条件。",
+      "source_basis": "v2.25 review — knowledge/prerequisites same list; learning_layers added without deleting legacy tags"
+    }
   },
   {
     "id": "discovery.wang400.v1.009.proof.01",
@@ -347,7 +461,26 @@
     "exploration": "逐项 |a_i−a_{i+1}|≤|a_i|+|a_{i+1}| 忽略奇环缺陷。",
     "discovery_status": "AI reconstructed rationale; not historical attribution",
     "teaching_status": "research hypothesis; no student evidence",
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "statement_sha256": "bbfe62caca0a59e35b51fed95f9593ed5f997cf88349312cf2007fe54e62d529",
+    "learning_layers": {
+      "review_status": "AI_proposed_unreviewed; minimal prerequisites NOT human-verified",
+      "human_unknown": [
+        "minimal_prerequisites",
+        "expert_grade_of_difficulty"
+      ],
+      "minimal_prerequisites": null,
+      "target_operations": [
+        {
+          "operation_id": "discovery.wang400.v1.009.proof.01.op1",
+          "operation": "Σ|d_i|=max_ε Σ ε_i d_i；交换有限 max 与球面 max",
+          "discovery": "把非光滑优化转换为有限符号问题"
+        }
+      ],
+      "optional_theory": [],
+      "advanced_extensions": "正权循环给出精确常数；一般图的关联矩阵公式可连接线性代数和图论。",
+      "source_basis": "v2.25 review — knowledge/prerequisites same list; learning_layers added without deleting legacy tags"
+    }
   },
   {
     "id": "discovery.wang400.v1.010.proof.01",
@@ -396,7 +529,26 @@
     "exploration": "试图把奇环直接当二分图会漏掉首尾边；只给出团支撑构型不能声称全部等号。",
     "discovery_status": "AI reconstructed rationale; not historical attribution",
     "teaching_status": "research hypothesis; no student evidence",
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "statement_sha256": "a95a3a2d69cf1a6d58150dc1db2fe632ba5a75fc48e9ff57b575efd7c1723de1",
+    "learning_layers": {
+      "review_status": "AI_proposed_unreviewed; minimal prerequisites NOT human-verified",
+      "human_unknown": [
+        "minimal_prerequisites",
+        "expert_grade_of_difficulty"
+      ],
+      "minimal_prerequisites": null,
+      "target_operations": [
+        {
+          "operation_id": "discovery.wang400.v1.010.proof.01.op1",
+          "operation": "固定非邻接点质量和，将其移动至系数较大端点",
+          "discovery": "缺失交叉边使二次目标在该方向退化为线性"
+        }
+      ],
+      "optional_theory": [],
+      "advanced_extensions": "一般简单图的单纯形二次型最大值由最大团数决定，与第6题二分图容量形成互补。",
+      "source_basis": "v2.25 review — knowledge/prerequisites same list; learning_layers added without deleting legacy tags"
+    }
   },
   {
     "id": "discovery.wang400.v1.012.proof.01",
@@ -444,7 +596,26 @@
     "exploration": "只用 M²≤1 无法得到最佳上界；将上界推导反向使用不能得到最小 M。",
     "discovery_status": "AI reconstructed rationale; not historical attribution",
     "teaching_status": "research hypothesis; no student evidence",
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "statement_sha256": "a48afb62881eb80b21d06671f9b317af078847cfa4c6240656c9967357b6559c",
+    "learning_layers": {
+      "review_status": "AI_proposed_unreviewed; minimal prerequisites NOT human-verified",
+      "human_unknown": [
+        "minimal_prerequisites",
+        "expert_grade_of_difficulty"
+      ],
+      "minimal_prerequisites": null,
+      "target_operations": [
+        {
+          "operation_id": "discovery.wang400.v1.012.proof.01.op1",
+          "operation": "Σ|a|=2s；夹住组内平方和",
+          "discovery": "把符号未知的向量变成两组非负质量"
+        }
+      ],
+      "optional_theory": [],
+      "advanced_extensions": "中心化后给任意均值与方差下的精确最大坐标和绝对偏差和界。",
+      "source_basis": "v2.25 review — knowledge/prerequisites same list; learning_layers added without deleting legacy tags"
+    }
   },
   {
     "id": "discovery.wang400.v1.015.proof.01",
@@ -502,7 +673,26 @@
     "exploration": "仅对每条边用 x_u+x_v≤Q 会得过松的独立边上界。",
     "discovery_status": "AI reconstructed rationale; not historical attribution",
     "teaching_status": "research hypothesis; no student evidence",
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "statement_sha256": "8af3b6fc189b09106170b0764bf215c1e0bbdaa1b9603f59c8a2127468a5bd47",
+    "learning_layers": {
+      "review_status": "AI_proposed_unreviewed; minimal prerequisites NOT human-verified",
+      "human_unknown": [
+        "minimal_prerequisites",
+        "expert_grade_of_difficulty"
+      ],
+      "minimal_prerequisites": null,
+      "target_operations": [
+        {
+          "operation_id": "discovery.wang400.v1.015.proof.01.op1",
+          "operation": "乘中心顶点 x_v 后双计数边贡献",
+          "discovery": "中心项乘局部预算自然生成平方与边积"
+        }
+      ],
+      "optional_theory": [],
+      "advanced_extensions": "正则图的闭邻域容量约束给精确锐界和可分解缺口；与第10题无局部约束的团极值作对照。",
+      "source_basis": "v2.25 review — knowledge/prerequisites same list; learning_layers added without deleting legacy tags"
+    }
   },
   {
     "id": "discovery.wang400.v1.016.proof.01",
@@ -560,7 +750,26 @@
     "exploration": "取 a=x=均分只能提供某个必要上界，不是全局最坏情况。",
     "discovery_status": "AI reconstructed rationale; not historical attribution",
     "teaching_status": "research hypothesis; no student evidence",
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "statement_sha256": "31f3da6149a7e9794d2f4e543a6bf20cb60f7be6bf92cc41bf02f69bed3866e4",
+    "learning_layers": {
+      "review_status": "AI_proposed_unreviewed; minimal prerequisites NOT human-verified",
+      "human_unknown": [
+        "minimal_prerequisites",
+        "expert_grade_of_difficulty"
+      ],
+      "minimal_prerequisites": null,
+      "target_operations": [
+        {
+          "operation_id": "discovery.wang400.v1.016.proof.01.op1",
+          "operation": "固定 x，a 在单纯形顶点取得线性泛函最大 t",
+          "discovery": "先消去只线性出现的一组变量"
+        }
+      ],
+      "optional_theory": [],
+      "advanced_extensions": "乘积幂 r 的完整参数分类；解释何时最佳常数为零、有限正值或只能渐近逼近。",
+      "source_basis": "v2.25 review — knowledge/prerequisites same list; learning_layers added without deleting legacy tags"
+    }
   },
   {
     "id": "discovery.wang400.v1.003.proof.01",
@@ -608,7 +817,26 @@
     "exploration": "若忽略 k−n 的整性，仅从 k>n 出发，分母可任意小；应先检验连续放宽是否仍有界。",
     "discovery_status": "AI reconstructed rationale; not historical attribution",
     "teaching_status": "research hypothesis; no student evidence",
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "statement_sha256": "d5e19d4619b3377662b3615750163112a7387b3bc6fb9369ef366430c261bca9",
+    "learning_layers": {
+      "review_status": "AI_proposed_unreviewed; minimal prerequisites NOT human-verified",
+      "human_unknown": [
+        "minimal_prerequisites",
+        "expert_grade_of_difficulty"
+      ],
+      "minimal_prerequisites": null,
+      "target_operations": [
+        {
+          "operation_id": "discovery.wang400.v1.003.proof.01.op1",
+          "operation": "令 k=xy；由 z≥y 得 n<k≤3n，再用 k∈Z 得 k−n≥1。",
+          "discovery": "先排序并把方程改写成 (k−n)z=n(x+y)，让整性直接控制分母。"
+        }
+      ],
+      "optional_theory": [],
+      "advanced_extensions": "当整系数方程解出变量后出现整数分母差时，先寻找“正整数且非零”带来的最小间隙，再配合排序给出上界。",
+      "source_basis": "v2.25 review — knowledge/prerequisites same list; learning_layers added without deleting legacy tags"
+    }
   },
   {
     "id": "discovery.wang400.v1.005.proof.01",
@@ -651,12 +879,38 @@
         }
       }
     ],
-    "transfer": "一般地，若 q>0 且凹，在 [τ,b) 上非增，q(τ)=cτ，且 ∏q(t_i)=c^n∏t_i，则必有几何平均 G≤τ：否则 A≥G>τ，AM–GM 与 Jensen 给 cG≤(∏q)^(1/n)≤q(A)≤q(τ)=cτ，矛盾。",
-    "boundary": "本题 q(t)=1+t−2t²，τ=1/2，c=2；q 在 [1/2,1) 上严格递减。推广引理要求变量位于区间内且 q 保持正值。",
+    "transfer": "设 I⊂(0,∞) 为区间，q 在 I 上取正值且凹，在 I∩[τ,∞) 上非增；c>0，t_i,τ∈I，q(τ)=cτ，且 ∏q(t_i)=c^n∏t_i。记 G=(∏t_i)^(1/n)、A=(Σt_i)/n。若 G>τ，则 A≥G>τ，从而 cG≤(∏q(t_i))^(1/n)≤q(A)≤q(τ)=cτ，矛盾；故 G≤τ。",
+    "boundary": "本题 q(t)=1+t−2t²，取 I=(0,1)、τ=1/2、c=2；q 在 I 上正且凹，在 I∩[1/2,∞)=[1/2,1) 上严格递减。原题 n≥3 保留。推广时须写明 I⊂(0,∞)、t_i,τ∈I、c>0，以及 q 的正性、凹性与区间单调性。",
     "exploration": "单独对 ∏t_i 使用 AM–GM 不能利用原乘积等式；关键是对另一侧的凹因子乘积取几何平均。",
     "discovery_status": "AI reconstructed rationale; not historical attribution",
     "teaching_status": "research hypothesis; no student evidence",
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "review_resolution": [
+      {
+        "review": "Olympiad-KB v2.25.0-review.md",
+        "date": "2026-12-25",
+        "action": "推广假设补齐：q 的正性、凹性、区间单调性以及 I,t_i,τ,c 的条件；原题 n≥3 保留。"
+      }
+    ],
+    "statement_sha256": "9d92593e4c6b7f4e69899538868677e71214702380f9423ed092e60cbdb65410",
+    "learning_layers": {
+      "review_status": "AI_proposed_unreviewed; minimal prerequisites NOT human-verified",
+      "human_unknown": [
+        "minimal_prerequisites",
+        "expert_grade_of_difficulty"
+      ],
+      "minimal_prerequisites": null,
+      "target_operations": [
+        {
+          "operation_id": "discovery.wang400.v1.005.proof.01.op1",
+          "operation": "以 t_i=cosθ_i 代换，约去正弦因子，将 cosθ−cos2θ 化为 q(t)=1+t−2t²。",
+          "discovery": "先消掉两边共同的正因子，使问题变成同一组 t_i 上两个正乘积的比较。"
+        }
+      ],
+      "optional_theory": [],
+      "advanced_extensions": "设 I⊂(0,∞) 为区间，q 在 I 上取正值且凹，在 I∩[τ,∞) 上非增；c>0，t_i,τ∈I，q(τ)=cτ，且 ∏q(t_i)=c^n∏t_i。记 G=(∏t_i)^(1/n)、A=(Σt_i)/n。若 G>τ，则 A≥G>τ，从而 cG≤(∏q(t_i))^(1/n)≤q(A)≤q(τ)=cτ，矛盾；故 G≤τ。",
+      "source_basis": "v2.25 review — knowledge/prerequisites same list; learning_layers added without deleting legacy tags"
+    }
   },
   {
     "id": "discovery.wang400.v1.008.proof.01",
@@ -709,12 +963,70 @@
         }
       }
     ],
-    "transfer": "对形如 ∏(1+a_k)^{w_k} 且 ∏a_k 固定的乘积优化，可先取对数，再用严格凸性和公共乘子求唯一极小点；随后比较显式证书与精确极值的渐近比值。",
-    "boundary": "n≥2，a_k>0。精确常数由唯一隐式根 λ_n 决定；不能把原书显式下界误称为固定 n 的最佳常数。",
+    "transfer": "对形如 ∏(1+a_k)^{w_k} 且 ∏a_k 固定的乘积优化，若各权重 w_k>0，可先取对数，再用严格凸性和公共乘子求唯一极小点；随后比较显式证书与精确极值的渐近比值。",
+    "boundary": "n≥2，a_k>0。推广到一般权重时要求各权重 w_k>0（并需保证相应极小点存在）；精确常数由唯一隐式根 λ_n 决定；不能把原书显式下界误称为固定 n 的最佳常数。",
     "exploration": "直接对每个因子独立使用 AM–GM 会忽略乘积约束导致的耦合；应先把约束变为线性关系。",
     "discovery_status": "AI reconstructed rationale; not historical attribution",
     "teaching_status": "research hypothesis; no student evidence",
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "review_additions": [
+      {
+        "id": "wang400.v1.008.review-addendum.elementary-asymptotic",
+        "kind": "elementary_proof_addendum",
+        "status": "AI review supplement (not independent expert review)",
+        "title": "从原书等号条件直接证明渐近锐性",
+        "content": "记 M_n 为真实极小值，L_n=n^n(n−1)^{n−1}/4^{n−1}。原书对 k≥3 的分组 AM–GM 的等号条件为 a_k=2/(k−2)。取 a_k=2/(k−2)（3≤k≤n），a_2=(n−2)!/2^{n−2}，则 ∏_{k=2}^n a_k=1。除 k=2 的因子外，其余分组 AM–GM 全部取等；代入目标与下界之比得 1 < M_n/L_n ≤ (1+1/a_2)^2 = (1+2^{n−2}/(n−2)!)^2 → 1。故 M_n/L_n→1，并给出显式误差上界。若保留档案中的 ε=2−λ_n 渐近，令 m=n−2，由根方程可得 0<ε≤2^{m+1}/m!，故 mε→0；在 εm!/2^{m+1}=(1−ε/2)^{m+1}∏_{j=1}^m(1+ε/j)^{-1} 中，右侧两因子均趋于1，第二因子取对数后的绝对值至多 ε∑_{j=1}^m 1/j。"
+      },
+      {
+        "id": "wang400.v1.008.review-addendum.weighted-amgm-fixed-dim",
+        "kind": "elementary_proof_addendum",
+        "status": "AI review supplement (not independent expert review)",
+        "title": "固定维精确最优值的加权 AM–GM 初等证明",
+        "content": "取 0<λ<2 使 b_k=λ/(k−λ) 满足 ∏_{k=2}^n b_k=1。乘积随 λ 严格递增，由 0 趋于正无穷，故根唯一。对 k≥2，加权 AM–GM 给出 (1+a_k)/(1+b_k)=1−λ/k+(λ/k)(a_k/b_k) ≥ (a_k/b_k)^{λ/k}。取 k 次方后连乘，右侧=(∏a_k/∏b_k)^λ=1，故 ∏(1+a_k)^k ≥ ∏(1+b_k)^k；等号当且仅当所有 a_k=b_k（k=2,…,n）。这给出固定维精确极小值的另一条只用量加权 AM–GM 的路线，与原档案的拉格朗日乘子路线并列；拉格朗日乘子可留作进阶研究。"
+      }
+    ],
+    "review_resolution": [
+      {
+        "review": "Olympiad-KB v2.25.0-review.md",
+        "date": "2026-12-25",
+        "action": "一般权重推广补 w_k>0；补原书等号条件直接证明渐近锐性与加权 AM–GM 固定维精确证明两条初等路线。"
+      }
+    ],
+    "statement_sha256": "df246b2607545b2ee220967e47beff93f999a783d44f1d6f47a55036a489c860",
+    "learning_layers": {
+      "review_status": "AI-proposed from v2.25 review; no student evidence; needs teacher/human check",
+      "human_unknown": [
+        "expert_grade_of_difficulty",
+        "full-domain necessity of individual tools"
+      ],
+      "minimal_prerequisites": [
+        "均值不等式（分组 AM–GM，含等号条件）",
+        "正整数幂与乘积运算",
+        "乘积约束∏a_k=1"
+      ],
+      "target_operations": [
+        {
+          "operation_id": "wang400.v1.008.review-addendum.elementary-asymptotic",
+          "operation": "对 k≥3 把 1 分为 k−2 份、把 a_k 分为两份用 AM–GM，得到 (1+a_k)^k ≥ k^k(k−2)^{k−2} a_k²/4；k=2 单独保留精确差；代入 a_k=2/(k−2) 与 a_2=(n−2)!/2^{n−2} 比较误差。"
+        },
+        {
+          "operation_id": "wang400.v1.008.review-addendum.weighted-amgm-fixed-dim",
+          "operation": "取 0<λ<2 使 ∏_{k=2}^n λ/(k−λ)=1，利用加权 AM–GM 比较 (1+a_k)/(1+b_k) 与 (a_k/b_k)^{λ/k}，乘 k 次方后连乘。"
+        }
+      ],
+      "optional_theory": [
+        "对数坐标与严格凸性",
+        "拉格朗日乘子",
+        "精确极小值的隐式根 λ_n",
+        "渐近锐性分析"
+      ],
+      "advanced_extensions": [
+        "固定维精确极小点 b_k=λ/(k−λ)：可由上面的加权 AM–GM 初等路线得到。",
+        "一般权重 w_k>0 的严格凸优化与隐式根。"
+      ],
+      "route_note": "原书主解只用分组 AM–GM 与等号条件；拉格朗日/对数凸性是精确极小值的进阶解释，不是最低先修。",
+      "source_basis": "v2.25 review — knowledge/prerequisites same list; learning_layers added without deleting legacy tags"
+    }
   },
   {
     "id": "discovery.wang400.v1.011.proof.01",
@@ -757,12 +1069,38 @@
         }
       }
     ],
-    "transfer": "若 0≤c_ij≤1、c_ii=1，且非负向量满足 Σ_{i,j}c_ij a_i b_j=1，则同样有 AB≥1，故 (Σmax)²+(Σmin)²≥2；集中于同一坐标可取等。",
-    "boundary": "原题 n=1 与 n≥2 的最小值不同；推广到核矩阵时需要 0≤c_ij≤1 且对角线 c_ii=1。",
+    "transfer": "若 0≤c_ij≤1 且至少一个对角元 c_kk=1（其余对角元允许 ≤1），非负向量 a,b 满足 Σ_{i,j} c_ij a_i b_j=1，则同样有 AB≥1，故 (Σmax)²+(Σmin)²≥2；集中于同一坐标可取等。原条件 c_ii=1 是更强的充分特例。",
+    "boundary": "原题 n=1 与 n≥2 的最小值不同；推广到核矩阵时需 0≤c_ij≤1 且存在对角元 c_kk=1；原版 c_ii=1 是更强的充分条件。",
     "exploration": "直接估计每个相邻项而不先重排循环求和，会重复消耗总量预算。",
     "discovery_status": "AI reconstructed rationale; not historical attribution",
     "teaching_status": "research hypothesis; no student evidence",
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "review_resolution": [
+      {
+        "review": "Olympiad-KB v2.25.0-review.md",
+        "date": "2026-12-25",
+        "action": "推广加强为 0≤c_ij≤1 且至少一个 c_kk=1；原 c_ii=1 条件作为更强特例保留。"
+      }
+    ],
+    "statement_sha256": "1b5ca59ec49aefd96e188f527a139685cb4011f57cf2761482e474e1d34abe7c",
+    "learning_layers": {
+      "review_status": "AI_proposed_unreviewed; minimal prerequisites NOT human-verified",
+      "human_unknown": [
+        "minimal_prerequisites",
+        "expert_grade_of_difficulty"
+      ],
+      "minimal_prerequisites": null,
+      "target_operations": [
+        {
+          "operation_id": "discovery.wang400.v1.011.proof.01.op1",
+          "operation": "设 U=Σmax、V=Σmin，则 U+V=A+B；先用平方和下界把目标压到总和。",
+          "discovery": "每一对 max/min 的和等于原两变量之和，聚合后无需逐项比较大小。"
+        }
+      ],
+      "optional_theory": [],
+      "advanced_extensions": "若 0≤c_ij≤1 且至少一个对角元 c_kk=1（其余对角元允许 ≤1），非负向量 a,b 满足 Σ_{i,j} c_ij a_i b_j=1，则同样有 AB≥1，故 (Σmax)²+(Σmin)²≥2；集中于同一坐标可取等。原条件 c_ii=1 是更强的充分特例。",
+      "source_basis": "v2.25 review — knowledge/prerequisites same list; learning_layers added without deleting legacy tags"
+    }
   },
   {
     "id": "discovery.wang400.v1.017.proof.01",
@@ -805,12 +1143,52 @@
         }
       }
     ],
-    "transfer": "对任意非零权重向量 w，若 w·a=0，则最佳常数为 n−(Σw_i)²/(Σw_i²)，等号向量为 a∝1−[(Σw_i)/(Σw_i²)]w。多条线性约束时，常数推广为目标向量在约束核空间上的投影长度平方。",
-    "boundary": "原题权重 w_i=i 且 n≥2。推广公式要求权重向量非零；若 w 与全1向量平行，目标和在约束下恒为0。",
+    "transfer": "对任意 n≥2 和非零权重向量 w，若 w·a=0，令 u=1−((1·w)/(w·w))w；则最佳常数为 ‖u‖²。若 u≠0，等号当且仅当 a=t u（t∈R）；若 u=0（即 w 与全1向量平行），最佳常数为0，且每个满足 w·a=0 的 a 都取等（例如 w=(1,1), a=(1,−1)）。多条线性约束时，常数是目标向量在约束核空间上的投影长度平方；若可行空间只有零向量，应明确求最小非负常数。",
+    "boundary": "原题 w_i=i 且 n≥2（此时 u≠0）。推广公式要求权重向量 w≠0；若 w 与全1向量平行，则 u=0，常数退化为0且所有可行向量取等。多条约束的退化情形需单独说明。",
     "exploration": "不利用线性约束直接套柯西会给出非锐常数 n；关键是先从目标向量中减去约束向量的适当倍数。",
     "discovery_status": "AI reconstructed rationale; not historical attribution",
     "teaching_status": "research hypothesis; no student evidence",
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "review_resolution": [
+      {
+        "review": "Olympiad-KB v2.25.0-review.md",
+        "date": "2026-12-25",
+        "action": "修正 transfer 的等号分类：u≠0 时 a=t u；u=0 时所有可行向量取等，并补充 w 与全1向量平行的退化例。"
+      }
+    ],
+    "statement_sha256": "1c8de3968881ecb71413ec7f726bae878e574aaf84b1398495343a92b7754416",
+    "learning_layers": {
+      "review_status": "AI-proposed from v2.25 review; no student evidence; needs teacher/human check",
+      "human_unknown": [
+        "expert_grade_of_difficulty"
+      ],
+      "minimal_prerequisites": [
+        "柯西不等式",
+        "线性约束",
+        "二次型/平方和",
+        "向量内积"
+      ],
+      "target_operations": [
+        {
+          "operation_id": "wang400.v1.017.review-addendum.canonical-projection",
+          "operation": "令 u=1−((1·w)/(w·w))w，使 u 与约束 w 正交；目标 Σa_i=u·a≤‖u‖‖a‖，等号 a=t u（u≠0）。"
+        },
+        {
+          "operation_id": "wang400.v1.017.review-addendum.degenerate",
+          "operation": "检查 u=0（w∥1）的退化：常数0，一切可行 a 均取等；多条约束时区分最小非负常数与不可达常数。"
+        }
+      ],
+      "optional_theory": [
+        "正交投影（可作解释，不是柯西主解的最低先修）",
+        "约束核空间上的投影长度平方",
+        "残差与等号分类"
+      ],
+      "advanced_extensions": [
+        "多条线性约束：目标向量在约束核上的投影长度平方；若可行空间={0}，区分最小非负常数。"
+      ],
+      "route_note": "柯西解只需内积/投影的事实，不要求学生先学正交投影理论；u=0 的退化分类是新增检查点。",
+      "source_basis": "v2.25 review — knowledge/prerequisites same list; learning_layers added without deleting legacy tags"
+    }
   },
   {
     "id": "discovery.wang400.v1.018.proof.01",
@@ -868,7 +1246,26 @@
     "exploration": "只对 |x−y| 使用普通三角不等式会留下不匹配的分母；应寻找能同时控制两端归一化因子的中间点恒等式。",
     "discovery_status": "AI reconstructed rationale; not historical attribution",
     "teaching_status": "research hypothesis; no student evidence",
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "statement_sha256": "ce585d9587cc1078e960881c32117ae3fa18b7e895476249f3f35265c3738840",
+    "learning_layers": {
+      "review_status": "AI_proposed_unreviewed; minimal prerequisites NOT human-verified",
+      "human_unknown": [
+        "minimal_prerequisites",
+        "expert_grade_of_difficulty"
+      ],
+      "minimal_prerequisites": null,
+      "target_operations": [
+        {
+          "operation_id": "discovery.wang400.v1.018.proof.01.op1",
+          "operation": "插入因子 1+|z|²，将 x−y 分解成经过 z 的两段，并补出 1+y\\bar z、1+x\\bar z。",
+          "discovery": "分母中的归一化因子提示在分子两段旁构造共轭配对。"
+        }
+      ],
+      "optional_theory": [],
+      "advanced_extensions": "对 R^m 采用 Φ(u)=(2u/(1+||u||²), (||u||²−1)/(1+||u||²))，可把同一归一化距离识别为单位球面弦长的一半，直接得到度量性质。",
+      "source_basis": "v2.25 review — knowledge/prerequisites same list; learning_layers added without deleting legacy tags"
+    }
   },
   {
     "id": "discovery.wang400.v1.021.proof.01",
@@ -921,11 +1318,46 @@
         }
       }
     ],
-    "transfer": "把 p=2 的二进赋值推广为任意素数 p，并把权重 2^(−v_2) 推广为 p^(−αv_p)；统一最佳常数为 p^α(p−1)/[2(p^(α+1)−1)]。",
-    "boundary": "p 为素数、α>0、x_i≥0。结论的锐性针对所有 n 的统一常数；等权构型在 n=p^m 时趋近而非必然有限维取等。",
+    "transfer": "把 p=2 的二进赋值推广为任意素数 p、α>0：权重 p^{−α v_p(j−i)}，统一最佳常数为 C_{p,α}=p^α(p−1)/[2(p^{α+1}−1)]。进一步，当 n=p^m 时精确最佳常数为 C_m=p^α(p−1)/[2(p^{α+1}−1)](1−p^{−m(α+1)})，由递推 C_m=(p−1)/(2p)+p^{−(α+1)}C_{m−1}（C_0=0）得到；p=2,α=1 时 C_m=(1−4^{−m})/3。",
+    "boundary": "p 为素数、α>0、x_i≥0。n=p^m 时等号构型为各类质量相等且类内等权；其他有限 n 可补零到某个 p^m，故总质量非零时统一常数严格不可达。结论不声称任意长度的精确最优值已知。",
     "exploration": "若只用 x_ix_j≤(x_i²+x_j²)/2，会抹掉赋值核的层级结构；应按模 p 递归拆分。",
     "discovery_status": "AI reconstructed rationale; not historical attribution",
     "teaching_status": "research hypothesis; no student evidence",
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "review_additions": [
+      {
+        "id": "wang400.v1.021.review-addendum.finite-p-power",
+        "kind": "finite_dimension_exact_constant",
+        "status": "AI review supplement (not independent expert review)",
+        "title": "n=p^m 时的精确最佳常数（递归证明要点）",
+        "content": "评审给出的递归推导：n=p^m 时按模 p 分组，每类恰有 p^{m−1} 项，类内用 C_{m−1}，类间用各类总质量的平方和下界。由于 p^{−α} C_{m−1}<1/2，各类质量相等且类内等权时达到上界。因此 C_m=(p−1)/(2p)+p^{−(α+1)}C_{m−1}，解得 C_m=p^α(p−1)/[2(p^{α+1}−1)](1−p^{−m(α+1)})；原题 p=2,α=1 即 (1−4^{−m})/3。"
+      }
+    ],
+    "review_resolution": [
+      {
+        "review": "Olympiad-KB v2.25.0-review.md",
+        "date": "2026-12-25",
+        "action": "补充 n=p^m 的精确常数、递推与等号构型；明确与所有 n 的统一常数（严格不可达）区分。"
+      }
+    ],
+    "statement_sha256": "e9e59545ed6f85c45f4305418e7f3c7bfbfe6bb461306ea78f2ee5e1326923a2",
+    "learning_layers": {
+      "review_status": "AI_proposed_unreviewed; minimal prerequisites NOT human-verified",
+      "human_unknown": [
+        "minimal_prerequisites",
+        "expert_grade_of_difficulty"
+      ],
+      "minimal_prerequisites": null,
+      "target_operations": [
+        {
+          "operation_id": "discovery.wang400.v1.021.proof.01.op1",
+          "operation": "将指标分成 p 个同余类；跨类赋值为0，同类差值的赋值增加1。",
+          "discovery": "赋值核在同余类内部缩放为原核的 p^(−α) 倍，从而出现递归。"
+        }
+      ],
+      "optional_theory": [],
+      "advanced_extensions": "把 p=2 的二进赋值推广为任意素数 p、α>0：权重 p^{−α v_p(j−i)}，统一最佳常数为 C_{p,α}=p^α(p−1)/[2(p^{α+1}−1)]。进一步，当 n=p^m 时精确最佳常数为 C_m=p^α(p−1)/[2(p^{α+1}−1)](1−p^{−m(α+1)})，由递推 C_m=(p−1)/(2p)+p^{−(α+1)}C_{m−1}（C_0=0）得到；p=2,α=1 时 C_m=(1−4^{−m})/3。",
+      "source_basis": "v2.25 review — knowledge/prerequisites same list; learning_layers added without deleting legacy tags"
+    }
   }
 ]

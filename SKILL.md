@@ -1,9 +1,9 @@
 ---
 name: olympiad-kb
-description: 查询 Olympiad-KB v2.19 中学数学竞赛知识库：真题与出处、数之谜评分、通用知识与教学操作、数竞史学代数不等式 115 节方法目录、246 道不等式研究案例（289 条推导）与 9 个数学工具、36 份方法档案；另有 342 个讲义导入候选题号位置（149 条直接证明、165 条默认可用）以及 132 份数学发现研究档案、341 条四维操作、13 份跨题方法档案。用于撰写/修订/评审竞赛数学解析、比较候选解法、判断先修与认知障碍、设计脚手架、查来源与审核状态时；按需渐进检索，严格区分数学证明、教学假设与学生证据。
+description: 查询 Olympiad-KB v2.27.1 中学数学竞赛知识库：原始题库与出处、数之谜评分、通用知识与教学操作、代数不等式方法目录（115 节）、246 道不等式研究案例（289 条推导）、36 份方法档案、342 个讲义导入题号位置（181 条直接证明、16 条引用主解，默认 197 条可见）、184 份数学发现档案（463 条四维操作、492 标签、19 份跨题方法），以及王永喜 400 题暂存层（18 份复导/发现记录、43 条操作）。用于撰写/修订/评审竞赛数学解析、比较候选解法、判断先修与认知障碍、设计脚手架、查来源与审核状态；按需渐进检索，严格区分数学证明、教学假设与学生证据。
 ---
 
-# Olympiad-KB v2.19 · 轻量 Skill 入口
+# Olympiad-KB v2.27.1 · 轻量 Skill 入口
 
 本 Skill 不内嵌数据，只说明如何调用同一个仓库里的知识库。**先确认版本，再按需检索，不要一次加载整个数据目录。**
 
@@ -12,10 +12,10 @@ description: 查询 Olympiad-KB v2.19 中学数学竞赛知识库：真题与出
 设仓库根目录为 `$S`（含 `manifest.json`、`kb.py` 的目录；本文件在 `$S/skills/olympiad-kb/`）。
 
 ```bash
-cat "$S/manifest.json"        # version（应为 2.19.0）、counts、files 指纹
-python3 "$S/kb.py" validate   # dev：结构/引用（快）
-python3 "$S/kb.py" validate --release   # 发布：counts + 全文件指纹
-python3 "$S/kb.py" stats      # 数据规模
+cat "$S/manifest.json"                   # version（当前 2.27.1）、counts、files 指纹
+python3 "$S/kb.py" stats                 # 实时数据规模；不要依赖本文写死的计数
+python3 "$S/kb.py" validate              # dev：结构/引用（快）
+python3 "$S/kb.py" validate --release    # 发布：counts + 全文件指纹
 ```
 
 若 `build/problems.sqlite` 不存在，先：
@@ -40,14 +40,19 @@ python3 "$S/tools/build_database.py"    # 从 sources/ 两份原始 DB 重建（
 | 不等式研究案例与证明 | `python3 "$S/kb.py" research case ineq.v15.korea2014p7` |
 | 方法小节的 主档+增补+工具 | `python3 "$S/kb.py" research section 10.7` |
 | 数学工具（引理） | `python3 "$S/kb.py" research tools --section 10.7`、`research tool <id>` |
-| 方法档案（v1.9） | `python3 "$S/kb.py" research methods --section 8.7`、`research method <id>` |
+| 方法档案 | `python3 "$S/kb.py" research methods --section 8.7`、`research method <id>` |
+| 讲义导入默认 / 待审 | `python3 "$S/kb.py" lecture list`、`lecture list --research`、`lecture case <id>`、`lecture verify` |
+| 讲义发现档案 | `python3 "$S/kb.py" lecture stats`、`python3 "$S/tools/research_lecture.py" list|case <id>|verify` |
+| 证明版本 / 引用主解 | `python3 "$S/kb.py" lecture proof-versions algebra100.042`（同簇两个入口都返回同一组版本） |
+| 王永喜 400 题暂存层 | `python3 "$S/kb.py" collection stats|search <词>|case wang400.v1.021` |
+| 400 题独立分类层 | `python3 "$S/wang400-classification/query_classification.py" --method 柯西不等式 --structure 循环` |
 | 当前审计清单 | `python3 "$S/kb.py" research audit` |
 | 研究统计 / 目录 / 专题 | `python3 "$S/kb.py" research stats`、`research catalog --chapter 10`、`research profile 柯西` |
 | 覆盖率/缺口统计 | `python3 "$S/kb.py" coverage`、`coverage --section 8.7` |
 
-每个命令组支持 `--help`；`research --help` 列出全部子命令（discover / search / case / compare / transformation / supplements / tools / tool / proof-research / history / crosswalk / bank-read / bank-search / verify-db）。
+每个命令组支持 `--help`。`research --help` 列出全部子命令。
 
-**遇到任何 ID 或标题先 `lookup`**：它会把 `teaching`（教学题/解法/操作）、`research`（案例证明）、`bank`（原题与评分）一次联查，并给出身份簇的关联证据。例：`加试:1025`、`IMO2012P2`、`IMO 2012 P2` 是同一题（IMO 2012 P2）。
+**遇到任何 ID 或标题先 `lookup`**：它把 `teaching`、`research`、`bank`、`lecture` 一次联查。`lookup` v2.26 新增 `cross_layer_links`（已登记的跨层只读关联、`read_only: true`、不合并 identity）；王永喜暂存层 ID 精确 lookup 无结果时会返回 `hint` 和 `collection case` 跳转命令。`lookup` 不替代模块原 ID，也不重新证明数学命题。
 
 ## 2. 渐进检索步骤
 
@@ -66,6 +71,7 @@ python3 "$S/tools/build_database.py"    # 从 sources/ 两份原始 DB 重建（
 - **教学假设**：`application_level`（basic/fluent/strategic/constructive）、`role`、`teaching_review` 等是 `ai_teaching_hypothesis`；`student_evidence: none` 表示没有学生实测（学生实证记录 = 0）。
 - **来源标签**：`listed_unverified` / `needs_verification` / `source_label_only` 的 references 只是来源标签，不是逐字核对过的题面；`candidate_case_ids` 只是候选；`history/` 都是未核验候选。
 - **题面冲突**：`reviews/statement-conflicts.json` 与 `flagged_problem_refs` 必须显式提示，不能自动当已核锚点。
+- **王永喜 400 题**：`research/collections/wang-inequalities-400/` 与 `wang400-classification/` 是独立暂存/研究层（`research_only`），不是 `lecture_trusted_cases`，不自动并入默认主解。分类、相似题与题源候选均为 AI 候选：`source_provenance.json` 只是本地题库/网页对照候选，未写回 `original_source`。
 
 评分：数之谜 `raw_score` 是七分制原值；`calibrated_score` / `difficulty` 为另存字段，不自动换算；AoPS 无评分，不得跨库借分；高联分只作辅助参考（`rating_note`）。
 
@@ -73,86 +79,38 @@ python3 "$S/tools/build_database.py"    # 从 sources/ 两份原始 DB 重建（
 
 | 需要 | 文件 |
 |---|---|
-| 跨模块身份索引（283 簇） | `identity/problems.json` |
-| 知识节点 35 | `knowledge/nodes.json` |
-| 教学题目/解法/操作 39/48/82 | `pedagogy/{problems,solutions,operations}.json` |
-| 方法目录 115 节（合并） | `research/algebra/inequalities/catalog/sections.json` |
-| 研究案例 246（一题一文件） | `research/algebra/inequalities/cases/<id>.json` |
-| 跨题专题 87 / 工具 9 / 增补 15 / 方法档案 8 | `.../profiles.json`、`.../tools.json`、`.../supplements.json`、`.../method-research.json` |
-| 审校/题头索引 | `.../audit/audit-v19.json`、`.../audit/body-headings-v19.json` |
-| 覆盖率 | `.../coverage.json`、`docs/coverage.md` |
-| 审核 / 历史 / crosswalk | `.../reviews/`、`.../history/`、`.../crosswalk/` |
+| 跨模块身份索引 | `identity/problems.json` |
+| 通用知识节点 | `knowledge/nodes.json` |
+| 教学题目 / 解法 / 操作 | `pedagogy/{problems,solutions,operations}.json` |
+| 代数不等式方法目录 | `research/algebra/inequalities/catalog/sections.json` |
+| 研究案例（一题一文件） | `research/algebra/inequalities/cases/<id>.json` |
+| 跨题专题 / 工具 / 增补 / 方法档案 | `.../profiles.json`、`.../tools.json`、`.../supplements.json`、`.../method-research.json` |
+| 讲义导入候选与版本 | `research/lecture-imports/`（`lecture*/data/cases.json`、`discovery/`、`identity.json`） |
+| 讲义来源证据 / 复核 | `lecture provenance <id>`，`research/lecture-imports/**` |
+| 王永喜暂存层 | `research/collections/wang-inequalities-400/` |
+| 王永喜独立分类 / 相似题 / 题源候选 | `wang400-classification/`（`classification_report.md`、`research_queue.json`、`source_provenance.json`、`bank_similarity_candidates.json`） |
+| 审校 / 历史 / crosswalk | `.../reviews/`、`.../history/`、`.../crosswalk/` |
 | 来源指纹 | `sources/manifest.json` |
 | 架构与字段合同 | `docs/architecture.md` |
 
+**当前清单规模（v2.27.1；以 `manifest.json`/`kb.py stats` 为准）**：原始题库 22,798；知识 35；教学 39/48/82；方法目录 115 节；研究案例 246 / 推导 289 / 操作 723 / 方法档案 36；讲义导入位置 342 / 38 来源 / 80 问题 / 9 修订线索；**直接证明 181 + 引用主解 16 = 默认可见 197**；发现档案 184 / 四维操作 463 / 标签 492 / 跨题方法 19；王永喜暂存 400 / 18 条复导与研究记录 / 43 操作 / 11 问题等（以 manifest counts 为准）。
+
 **开发/修改**本知识库前先读根目录 `AGENTS.md`：一题一文件、稳定 ID、原始资料只读、改后 `python3 tools/update_manifest.py` + `python3 kb.py validate --release` + tests。
 
+## 5. 证明版本、引用与跨层关联（v2.26）
 
-## v2.3 不等式研究
-`python3 kb.py research methods --section 8.7` 查询方法；`python3 kb.py research method-cases --section 8.9 --relation direct_application` 仅返回已核直接应用，`--relation all` 查看全部已分类关系。普通 search 仍是候选检索。`python3 kb.py research audit` 返回当前审校；旧 v19 索引保留历史。离线首次使用题库前运行 `python3 tools/build_database.py`。所有教学标注为研究假设。
+- `lecture.proof-versions <case_id>` 按同簇解析：`algebra100.042` 与 `lecture24.algebra100.042` 都返回相同的 `canonical_id`、`cluster_occurrence_ids`、`occurrences`、`discovery_records`、`statement_versions`、`attached_proofs`。
+- `attached_proofs` 区分 `source_kind=direct`（本簇直接批准的 proof）与 `statement_version`（校勘/异版证明）；每条带 `proof_id`、`variant`/`statement_scope`、`proof_sha256`。
+- `primary_reference` 指向的引用主解放在 `references` 与 `referenced_proofs`（不是直接证明）；引用目标、是否同簇、目标 proof id 都保留。修正版的证明只适用于修正版题面，不是原错题的证明。
+- 旧讲义候选用 `lecture list --research` 才能看到 pending / false_original；不要用默认可见性推断数学真假。
 
+## 6. 本地发布与代码体检
 
-## 讲义导入候选（v2.4 + v2.5）
+```bash
+python3 tools/update_manifest.py
+python3 kb.py validate --release
+python3 -m unittest discover -s tests
+python3 tools/build_release.py --out <输出目录>   # offline.zip + sqlite + SHA256SUMS
+```
 
-`python3 "$S/kb.py" lecture stats`、`lecture list --research --series <系列>`、`lecture case <id> --research`、`lecture review`、`lecture verify`。默认只返回 `approved_proofs` / `reviewed_ai`；`--research` 包含 pending / false_original / missing_statement 候选。导入身份未跨库去重，不能按编号当同题；详见 `research/lecture-imports/README.md`。
-
-## v2.6 讲义题集与原始题库联查
-`python kb.py lecture origins` 查询已核原库关联；
-`python kb.py lecture memberships --collection 凌禹` 查看收录关系；
-`python kb.py lecture relations` 查看同题及变式；
-`python kb.py lecture list --collection 凌禹 --research` 查看含待审题目的题集记录；
-`python kb.py lecture case lingyu-ineq.096` 解析至已有研究主档。
-`lecture verify` 校验原件与原库题面指纹。
-
-## v2.7 题库反查与分批复核
-`python kb.py lecture lookup 加试:596 --full` 从原题库 ID 反查题集收录及唯一主解；
-`python kb.py lecture lookup "凌禹96" --full` 按题集题号反查统一身份；
-`python kb.py lookup 加试:596 --full` 同时联查原有研究与讲义身份。
-`match_scope=corrected_version` 仅说明校勘后的题面与题库一致；`approved_proofs[].variant` 或 `proof_variants` 明确证明针对哪个版本。原始误录不能共享修订版证明。SQLite 的 `lecture_bank_collections` 提供按原题库 source_id 反查所有题集标签的关系视图。
-
-
-## v2.9 来源证据查询
-
-`python kb.py lecture provenance [收录ID或赛事关键词]` 分栏返回本地题库匹配、公开出处证据及相关变式。`lecture lookup` 支持经核对的赛事题号与正式赛/Shortlist别名。相关版本不得自动合并；公开出处没有本地ID时保持 `original_bank_id` 为空。证据记录中 `corrected_version` 仅指校勘后题面。
-
-
-## v2.10 跨库复收录
-
-`lecture provenance` 增加 `corroborating_bank_records`；它证明两库有相同题面，不表示最早赛事归属。互证ID可精确反查同一主档，原始出处、相关变式仍分栏。
-
-
-## v2.12 研究推进与查询补全
-
-`python tools/research_lecture.py verify|list|case <id>|tag <标签>|methods|versions` 读取 132 份数学发现研究档案；`python kb.py lecture source <source_id>`、`lecture page <source_id> <page>`、`lecture text <case_id>` 读取原始讲义；`lecture proof-versions <case_id>` 查看按题面版本绑定的证明适用范围。`lecture list/search` 默认已包含经 `primary_reference` 可用主解的 16 条记录（共165）。所有发现/教学标注均为 AI 研究假设，非独立专家认证。
-
-
-## v2.13 续作
-
-发现档案 90 份（341 条四维操作、464 标签、13 跨题方法）；核心方法档案 24 份、方法关系 65 条。新增 1.1 补项拆项与配权、5.1 拉格朗日恒等式、11.8 奇圈交替破缺与删元、12.5 部分和离散裂项。全部新增研究均为 AI 研究假设。
-
-
-## v2.14 续作
-
-发现档案 104 份（341 条四维操作、464 标签、13 跨题方法）；核心方法档案 28 份、关系 78 条。新增 4.5 依符号调整权重、6.2 切断归纳法、11.4 离散介值法、7.5 合并变量。
-
-
-## v2.15 续作
-
-发现档案 118 份（341 条四维操作、464 标签、13 跨题方法）；核心方法 32 份、关系 90 条。新增 3.2 排序不等式、5.7 配方法、6.1 最简命题归约、9.1 平方去绝对值。
-
-
-## v2.16 续作
-
-发现档案 132 份（341 条四维操作、464 标签、13 跨题方法）；核心方法 36 份、关系 108 条。新增 4.3 系数统一、7.1 缺元求导法、7.4 整体平移与降维、11.1 离散型组合极值。
-
-
-## v2.17 标签治理与调用链
-
-发现层新增 canonical tag（464 raw→371 canonical，23合并组）和16主题。`python tools/research_lecture.py tag-info 分式柯西`、`theme 代数恒等式与平方结构`、`taxonomy`。`kb.py search` 的返回新增 discovery_records / discovery_methods / discovery_tags。所有 taxonomy 为 AI 提议，不是专家审定。
-
-
-## v2.18–v2.19 标签工程 Stage1–Stage2
-
-- Stage1：`research/algebra/inequalities/operation-taxonomy.json` 22 个受控操作类型；`operation-tags.json` overlay 覆盖723条 core operation；`operation-type-index.json`。
-- Stage2：`research/algebra/inequalities/cross-layer-links.json`（7 同题+2 相关机制），注意 only same_problem 表示同题。
-- 本地 v2.18 阶段合并入 v2.19.0 发布；详细报告 docs/content-review-v218.md / v219.md。
+SQLite 快照包含 `wang400_cases`、`wang400_research`、`wang400_links`、`wang400_issues` 与 `wang400_collection`，并在 `meta.snapshot_table_counts` 给出实际表行数；`wang400_*` 均为 research_only，不进入 `lecture_trusted_cases`。`meta.generated` 为构建当日日期。

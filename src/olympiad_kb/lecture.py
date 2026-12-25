@@ -446,36 +446,203 @@ def case_text(case_id):
 
 
 def proof_versions(case_id):
-    """Version-level proof applicability view (v2.11 statement versions + proofs)."""
+    """Version-level proof applicability view (v2.11 statement versions + proofs).
+
+    v2.26 review additions:
+    * resolve the whole identity cluster of the requested occurrence (e.g. both
+      algebra100.042 and lecture24.algebra100.042 see the same corrected version);
+    * expose direct proofs from all occurrences in the cluster;
+    * attach proof records of statement versions / reviewed corrected variants using
+      the same proof_id/variant/proof_sha256 fields;
+    * follow primary_reference links (lecture occurrence or ineq.* core case) and
+      return the reference target and traceable proof ids separately from direct proofs.
+    """
+    allb = load_all()
+    by_id = {c["id"]: (bid, c) for bid, b in allb.items() for c in b["cases"]}
+
+    def _cluster(q):
+        reg = load_identity()
+        canon = None
+        for m in reg.get("memberships", []):
+            if m.get("occurrence_id") == q:
+                canon = m.get("canonical_id")
+                break
+        if canon is None:
+            for m in reg.get("memberships", []):
+                if m.get("canonical_id") == q:
+                    canon = q
+                    break
+        if canon is None:
+            return [q] if q in by_id else [], None
+        ids = [m["occurrence_id"] for m in reg["memberships"]
+               if m.get("canonical_id") == canon and m.get("occurrence_id") in by_id]
+        if canon in by_id and canon not in ids:
+            ids.append(canon)
+        return ids, canon
+
+    cluster_ids, canon = _cluster(case_id)
+    if not cluster_ids:
+        raise ValueError("unknown lecture case: " + str(case_id))
+    if case_id in by_id:
+        base_id = case_id
+    else:
+        base_id = cluster_ids[0]
+    base_bid = by_id[base_id][0]
+    cluster_set = set(cluster_ids)
+
     disc = _read(ROOT / "discovery" / "cases.json")
-    recs = [r for r in disc if r.get("occurrence_id") == case_id or r.get("canonical_id") == case_id]
-    versions = [v for v in _read(ROOT / "discovery" / "statement-versions.json") if v.get("parent_id") == case_id]
-    # v2.17: also expose reviewed corrected variants stored in lecture25 variants.json (e.g. algebra100.037/042).
-    variants = [v for v in _read(ROOT / "lecture25" / "data" / "variants.json") if v.get("parent_id") == case_id]
-    for v in variants:
+    recs = [r for r in disc
+            if r.get("occurrence_id") in cluster_set
+            or r.get("canonical_id") in cluster_set
+            or (canon is not None and r.get("canonical_id") == canon)]
+    # preserve first-seen order without duplicating records
+    seen_rec = set()
+    recs = [r for r in recs if not (r.get("id") in seen_rec or seen_rec.add(r.get("id")))]
+
+    raw_versions = [v for v in _read(ROOT / "discovery" / "statement-versions.json")
+                    if v.get("parent_id") in cluster_set]
+    raw_variants = [v for v in _read(ROOT / "lecture25" / "data" / "variants.json")
+                    if v.get("parent_id") in cluster_set]
+    versions = []
+    seen_ver = set()
+    for v in raw_versions:
+        vv = dict(v)
+        if vv.get("version_scope") and not vv.get("statement_scope"):
+            vv["statement_scope"] = vv.get("version_scope")
+        if vv.get("proof"):
+            vv.setdefault("proof_sha256", hashlib.sha256(vv["proof"].encode()).hexdigest())
+        if vv.get("statement"):
+            vv.setdefault("statement_sha256", hashlib.sha256(vv["statement"].encode()).hexdigest())
+        if vv.get("id") not in seen_ver:
+            versions.append(vv); seen_ver.add(vv.get("id"))
+    for v in raw_variants:
         if v.get("version_scope") or v.get("statement") or v.get("proof"):
-            versions.append(dict(v, statement_scope=v.get("version_scope") or v.get("status"),
-                                 proof_sha256=hashlib.sha256(v["proof"].encode()).hexdigest() if v.get("proof") else None))
+            vv = dict(v)
+            vv["statement_scope"] = vv.get("version_scope") or vv.get("status")
+            if vv.get("proof"):
+                vv["proof_sha256"] = hashlib.sha256(vv["proof"].encode()).hexdigest()
+            if vv.get("statement"):
+                vv["statement_sha256"] = hashlib.sha256(vv["statement"].encode()).hexdigest()
+            if vv.get("id") not in seen_ver:
+                versions.append(vv); seen_ver.add(vv.get("id"))
+
+    def _proof_entry(oid, proof_id, variant, origin, proof, statement, kind):
+        e = {"proof_id": proof_id, "variant": variant, "proof_origin": origin,
+             "occurrence_id": oid, "statement_scope": variant, "source_kind": kind}
+        if proof is not None:
+            e["proof_sha256"] = hashlib.sha256(proof.encode("utf-8")).hexdigest()
+        if statement is not None:
+            e["statement_sha256"] = hashlib.sha256(statement.encode("utf-8")).hexdigest()
+        return e
+
     attached = []
-    for bid, b in load_all().items():
-        for c in b["cases"]:
-            if c["id"] == case_id:
-                if bid == "lecture24":
-                    attached = [{"proof_id": p["id"], "variant": p.get("variant", "as_stated"),
-                                 "proof_origin": p.get("proof_origin")} for p in c.get("approved_proofs", [])]
-                else:
-                    if c.get("proof"):
-                        attached = [{"proof_id": case_id, "variant": "as_stated" if c.get("status") == "reviewed_ai" else c.get("status"),
-                                     "proof_origin": c.get("review")}]
-                for v in variants:
-                    if v.get("proof"):
-                        attached.append({"proof_id": v["id"], "variant": v.get("version_scope") or v.get("status"),
-                                         "proof_origin": v.get("proof_origin"),
-                                         "proof_sha256": hashlib.sha256(v["proof"].encode()).hexdigest()})
-                return {"case_id": case_id, "batch": bid, "discovery_records": recs,
-                        "statement_versions": versions, "attached_proofs": attached,
-                        "notice": "Only records whose statement_scope/variant matches the requested statement version may be cited; corrected versions are not proofs of the original statement."}
-    raise ValueError("unknown lecture case: " + str(case_id))
+    seen_pid = set()
+
+    def _add_attached(e):
+        if e["proof_id"] in seen_pid:
+            return
+        seen_pid.add(e["proof_id"]); attached.append(e)
+
+    for oid in cluster_ids:
+        bid, c = by_id[oid]
+        if bid == "lecture24":
+            for pr in c.get("approved_proofs", []):
+                _add_attached(_proof_entry(oid, pr["id"], pr.get("variant", "as_stated"),
+                                           pr.get("proof_origin"), pr.get("proof"),
+                                           pr.get("statement"), "direct"))
+        else:
+            if c.get("proof"):
+                variant = "as_stated" if c.get("status") == "reviewed_ai" else c.get("status")
+                _add_attached(_proof_entry(oid, oid, variant, c.get("review"), c.get("proof"),
+                                           c.get("statement") or c.get("statement_raw"), "direct"))
+    for v in versions:
+        if v.get("proof"):
+            _add_attached(_proof_entry(v.get("parent_id"), v["id"],
+                                       v.get("version_scope") or v.get("status"),
+                                       v.get("proof_origin"), v.get("proof"),
+                                       v.get("statement"), "statement_version"))
+
+    # identity-cluster occurrence table (keeps original occurrence ids and statuses)
+    occurrences = []
+    for oid in cluster_ids:
+        bid, c = by_id[oid]
+        occurrences.append({"occurrence_id": oid, "batch": bid, "title": c.get("title"),
+                            "status": _status(c, bid), "default_proof_visible": visible(c, bid),
+                            "proof_available": proof_available(c, bid, by_id),
+                            "primary_reference": c.get("primary_reference"),
+                            "proof_version_note": c.get("proof_version_note"),
+                            "canonical_candidate_id": c.get("canonical_candidate_id")})
+
+    # primary_reference resolution (lecture occurrence or ineq.* core case)
+    core_cases = None
+    references = []
+    ref_proofs = []
+    ref_discovery_ids = []
+    for oid in cluster_ids:
+        bid, c = by_id[oid]
+        ref = c.get("primary_reference")
+        if not ref:
+            continue
+        item = {"from_occurrence": oid, "reference_target": ref}
+        if ref in by_id:
+            tbid, tc = by_id[ref]
+            # find target cluster ids from identity
+            treg = load_identity()
+            tcanon = next((m.get("canonical_id") for m in treg["memberships"]
+                           if m.get("occurrence_id") == ref), None)
+            tids = {m["occurrence_id"] for m in treg["memberships"] if m.get("canonical_id") == tcanon}
+            t_proofs = [p for p in attached if p.get("occurrence_id") in tids]
+            t_recs = [r for r in recs if r.get("occurrence_id") in tids or r.get("canonical_id") in tids or r.get("canonical_id") == tcanon]
+            item.update({"target_kind": "lecture_occurrence", "target_batch": tbid,
+                         "target_title": tc.get("title"), "target_in_same_identity_cluster": ref in cluster_set,
+                         "target_direct_proof_ids": [p["proof_id"] for p in t_proofs],
+                         "target_discovery_record_ids": [r.get("id") for r in t_recs],
+                         "resolution": "resolved lecture occurrence"})
+            if not (ref in cluster_set):
+                # target outside cluster: include its direct proofs as referenced proof entries
+                for p in t_proofs:
+                    ref_proofs.append(dict(p, from_occurrence=oid, reference_target=ref))
+            ref_discovery_ids.extend(r.get("id") for r in t_recs)
+        else:
+            if core_cases is None:
+                from . import store
+                core_cases = {x["id"]: x for x in store.load_cases()}
+            core = core_cases.get(ref)
+            if core:
+                sols = []
+                for s in core.get("solutions", []):
+                    sol = {"solution_id": s.get("id"), "method": s.get("method"),
+                           "proof_sha256": hashlib.sha256(s.get("proof", "").encode()).hexdigest(),
+                           "prerequisites": s.get("prerequisites", []),
+                           "origin": s.get("origin"), "proof": s.get("proof")}
+                    sols.append(sol)
+                    ref_proofs.append(dict(sol, from_occurrence=oid, reference_target=ref,
+                                           proof_id=s.get("id"), variant="core_research_solution",
+                                           proof_origin=s.get("origin"), source_kind="referenced_core_solution"))
+                item.update({"target_kind": "core_research_case", "target_title": core.get("title"),
+                             "target_statement": core.get("statement"),
+                             "target_solution_ids": [s.get("id") for s in sols],
+                             "target_solutions": sols,
+                             "target_discovery": core.get("discovery"),
+                             "target_sections": core.get("sections"),
+                             "resolution": "resolved existing inequality research case"})
+            else:
+                item.update({"target_kind": "unknown", "resolution": "primary_reference target not found"})
+        references.append(item)
+
+    return {"case_id": case_id, "batch": base_bid,
+            "canonical_id": canon, "cluster_occurrence_ids": cluster_ids,
+            "occurrences": occurrences,
+            "discovery_records": recs,
+            "statement_versions": versions,
+            "attached_proofs": attached,
+            "referenced_proofs": ref_proofs,
+            "referenced_discovery_record_ids": sorted(set(x for x in ref_discovery_ids if x)),
+            "references": references,
+            "counts": {"discovery_records": len(recs), "statement_versions": len(versions),
+                       "attached_proofs": len(attached), "referenced_proofs": len(ref_proofs),
+                       "references": len(references)},
+            "notice": "Only records whose statement_scope/variant matches the requested statement version may be cited; corrected versions are not proofs of the original statement. primary_reference proofs are referenced, not direct proofs."}
 
 
 def combined_stats():

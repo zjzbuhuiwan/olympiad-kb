@@ -1,0 +1,314 @@
+{
+ "schema": "olympiad-kb/wang400-duplicate-clusters@1",
+ "version": "0.1.0",
+ "baseline": "olympiad-kb v2.25.0",
+ "created": "2026-12-25",
+ "status": "candidate clusters only; no deletion and no canonical merge performed",
+ "policy": "可合并标签和身份关系，但不能删除原始收录记录；候选组统一保留 occurrence ID。",
+ "counts": {
+  "clusters": 16,
+  "within_wang400": 7,
+  "cross_collection": 9,
+  "related_not_duplicate": 9
+ },
+ "clusters": [
+  {
+   "cluster_id": "w400.dup.001",
+   "scope": "within_wang400",
+   "cluster_type": "same_problem_candidate",
+   "members": [
+    "wang400.v1.018",
+    "wang400.v2.096"
+   ],
+   "confidence": 0.98,
+   "evidence": "两处题面仅排版/空格差异，identical after normalization；都是复数双曲距离三角不等式。",
+   "recommended_action": "candidate_canonical_link; do_not_delete_occurrences"
+  },
+  {
+   "cluster_id": "w400.dup.002",
+   "scope": "within_wang400",
+   "cluster_type": "same_problem_candidate",
+   "members": [
+    "wang400.v2.003",
+    "wang400.v3.048"
+   ],
+   "confidence": 0.95,
+   "evidence": "同一道 a0..a2025 交替乘积最值题；仅空格式差异。",
+   "recommended_action": "candidate_canonical_link; do_not_delete_occurrences"
+  },
+  {
+   "cluster_id": "w400.dup.003",
+   "scope": "within_wang400",
+   "cluster_type": "same_problem_candidate",
+   "members": [
+    "wang400.v2.047",
+    "wang400.v2.087"
+   ],
+   "confidence": 0.97,
+   "evidence": "同一道 Σa_i=0, Σa_i²=1, √nΣa_i³ 条件的存在性题；仅 max 下标写法差异。",
+   "recommended_action": "candidate_canonical_link; do_not_delete_occurrences"
+  },
+  {
+   "cluster_id": "w400.dup.004",
+   "scope": "within_wang400",
+   "cluster_type": "same_problem_candidate",
+   "members": [
+    "wang400.v2.011",
+    "wang400.v3.049"
+   ],
+   "confidence": 0.94,
+   "evidence": "同一道前缀加权和 (Σa_i)²≤2MN；仅排版差异。",
+   "recommended_action": "candidate_canonical_link; do_not_delete_occurrences"
+  },
+  {
+   "cluster_id": "w400.dup.005",
+   "scope": "within_wang400",
+   "cluster_type": "same_problem_candidate",
+   "members": [
+    "wang400.v2.053",
+    "wang400.v3.096"
+   ],
+   "confidence": 0.92,
+   "evidence": "同一道 λ 最优常数/平方和递推不等式；仅符号排版差异。",
+   "recommended_action": "candidate_canonical_link; do_not_delete_occurrences"
+  },
+  {
+   "cluster_id": "w400.dup.006",
+   "scope": "within_wang400",
+   "cluster_type": "same_problem_candidate",
+   "members": [
+    "wang400.v2.060",
+    "wang400.v3.018"
+   ],
+   "confidence": 0.94,
+   "evidence": "同一道 λ Σ a_i²a_j²(a_i−a_j)² ≤ ... 的最佳常数题。",
+   "recommended_action": "candidate_canonical_link; do_not_delete_occurrences"
+  },
+  {
+   "cluster_id": "w400.dup.007",
+   "scope": "within_wang400",
+   "cluster_type": "same_problem_candidate",
+   "members": [
+    "wang400.v1.006",
+    "wang400.v2.051"
+   ],
+   "confidence": 0.9,
+   "evidence": "同一道 Σ x_i³x_{i+1} 的最大值题；v1.006 的 n/2021 下标冲突见 quality flag，v2.051 为澄清版。",
+   "recommended_action": "candidate_canonical_link; do_not_delete_occurrences"
+  },
+  {
+   "cluster_id": "w400.xdup.001",
+   "scope": "cross_collection_342_400",
+   "cluster_type": "same_problem_candidate",
+   "members": [
+    "wang400.v1.018",
+    "wang400.v2.096",
+    "lecture24.algebra100.038",
+    "algebra100.038"
+   ],
+   "confidence": 0.95,
+   "evidence": "复数双曲距离三角不等式；400卷内两条与342卷两条均同题；原342两条在 identity.json 共用 canonical_id=lecture24.algebra100.038。",
+   "existing_canonical_anchors": [
+    "lecture24.algebra100.038"
+   ],
+   "recommended_action": "candidate_canonical_link; do_not_delete_occurrences"
+  },
+  {
+   "cluster_id": "w400.xdup.002",
+   "scope": "cross_collection_342_400",
+   "cluster_type": "same_problem_candidate",
+   "members": [
+    "wang400.v1.029",
+    "lecture24.algebra100.040",
+    "algebra100.040"
+   ],
+   "confidence": 0.9,
+   "evidence": "二阶递推正性题；l24/l25 两条同题（identity canonical=lecture24.algebra100.040）。",
+   "existing_canonical_anchors": [
+    "lecture24.algebra100.040"
+   ],
+   "recommended_action": "candidate_canonical_link; do_not_delete_occurrences"
+  },
+  {
+   "cluster_id": "w400.xdup.003",
+   "scope": "cross_collection_342_400",
+   "cluster_type": "same_problem_candidate",
+   "members": [
+    "wang400.v1.040",
+    "lecture24.complex61_80.068"
+   ],
+   "confidence": 0.92,
+   "evidence": "0<r<1, |z_k−1|≤r 的模长乘积下界；题面相同。",
+   "existing_canonical_anchors": [
+    "shuzhimi:加试:908"
+   ],
+   "recommended_action": "candidate_canonical_link; do_not_delete_occurrences"
+  },
+  {
+   "cluster_id": "w400.xdup.004",
+   "scope": "cross_collection_342_400",
+   "cluster_type": "same_problem_candidate",
+   "members": [
+    "wang400.v4.039",
+    "lecture24.algebra100.039",
+    "algebra100.039"
+   ],
+   "confidence": 0.93,
+   "evidence": "非实数 z, Re z≥1 的 |z^{n+1}−1|>|z|^n|z−1|；l24/l25均为同题。",
+   "existing_canonical_anchors": [
+    "lecture24.algebra100.039"
+   ],
+   "recommended_action": "candidate_canonical_link; do_not_delete_occurrences"
+  },
+  {
+   "cluster_id": "w400.xdup.005",
+   "scope": "cross_collection_342_400",
+   "cluster_type": "same_problem_candidate",
+   "members": [
+    "wang400.v1.097",
+    "lecture24.inequality_training.147"
+   ],
+   "confidence": 0.84,
+   "evidence": "柯西核双线性不等式；旧档记录原题笔误并给出修正版，王卷与修正版一致；需核对原卷/修正。",
+   "existing_canonical_anchors": [
+    "lecture24.inequality_training.147"
+   ],
+   "recommended_action": "candidate_canonical_link; do_not_delete_occurrences"
+  },
+  {
+   "cluster_id": "w400.xdup.006",
+   "scope": "cross_collection_342_400",
+   "cluster_type": "same_problem_candidate",
+   "members": [
+    "wang400.v3.074",
+    "lecture24.complex61_80.072"
+   ],
+   "confidence": 0.92,
+   "evidence": "复数列和为零，λ max|z_k|² ≤ Σ|z_{k+1}−z_k|²；题面相同。",
+   "existing_canonical_anchors": [
+    "lecture24.complex61_80.072"
+   ],
+   "recommended_action": "candidate_canonical_link; do_not_delete_occurrences"
+  },
+  {
+   "cluster_id": "w400.xdup.007",
+   "scope": "cross_collection_342_400",
+   "cluster_type": "same_problem_candidate",
+   "members": [
+    "wang400.v4.090",
+    "lecture24.algebra100.041",
+    "algebra100.041"
+   ],
+   "confidence": 0.9,
+   "evidence": "反向 Hölder 型带 A,B 常数估计；l24/l25 同题。",
+   "existing_canonical_anchors": [
+    "lecture24.algebra100.041"
+   ],
+   "recommended_action": "candidate_canonical_link; do_not_delete_occurrences"
+  },
+  {
+   "cluster_id": "w400.xdup.008",
+   "scope": "cross_collection_342_400",
+   "cluster_type": "same_problem_candidate",
+   "members": [
+    "wang400.v2.025",
+    "lingyu-ineq.089"
+   ],
+   "confidence": 0.96,
+   "evidence": "非负循环 a_i²a_{i+1}≤√2/3；题面相同。",
+   "existing_canonical_anchors": [
+    "lingyu-ineq.089"
+   ],
+   "recommended_action": "candidate_canonical_link; do_not_delete_occurrences"
+  },
+  {
+   "cluster_id": "w400.xdup.009",
+   "scope": "cross_collection_342_400",
+   "cluster_type": "same_problem_candidate",
+   "members": [
+    "wang400.v3.002",
+    "basic-ineq.166"
+   ],
+   "confidence": 0.92,
+   "evidence": "2010项正实数列 a_i a_j≤i+j 的最大乘积；题面相同（只差标点/排版）。",
+   "existing_canonical_anchors": [
+    "shuzhimi:加试:2603"
+   ],
+   "recommended_action": "candidate_canonical_link; do_not_delete_occurrences"
+  }
+ ],
+ "related_but_not_duplicate": [
+  {
+   "pair": [
+    "wang400.v1.075",
+    "wang400.v1.076"
+   ],
+   "relation": "related_variant",
+   "reason": "同一60变量交替和 setup；v1.075 为 x_i³ 的‘最值’，v1.076 为 x_i² 的‘最大值’，指数与目标不同。不得合并。"
+  },
+  {
+   "pair": [
+    "wang400.v1.015",
+    "wang400.v2.038"
+   ],
+   "relation": "structural_similarity",
+   "reason": "同型三项重叠约束；n=100 的 Σx_ix_{i+1} vs n=10 的 S²+T²，不同题。"
+  },
+  {
+   "pair": [
+    "wang400.v2.015",
+    "wang400.v2.042"
+   ],
+   "relation": "structural_similarity",
+   "reason": "同型循环平方根最值；约束/目标不同。"
+  },
+  {
+   "pair": [
+    "wang400.v2.025",
+    "wang400.v2.078"
+   ],
+   "relation": "structural_similarity",
+   "reason": "同用100个循环实变量；一为平方乘积和上界，一为相邻平方差最佳常数。"
+  },
+  {
+   "pair": [
+    "wang400.v4.029",
+    "wang400.v4.067"
+   ],
+   "relation": "structural_similarity",
+   "reason": "同用 n×n 边界为零阵列的行列变差；目标不等式不同。"
+  },
+  {
+   "pair": [
+    "wang400.v1.015",
+    "lecture24.inequality_training.194"
+   ],
+   "relation": "related_variant",
+   "reason": "三项重叠约束相同，但194问 Σx_ix_{i+2} 而王卷v1.015问 Σx_ix_{i+1}，不是同题。"
+  },
+  {
+   "pair": [
+    "wang400.v1.046",
+    "lecture24.complex61_80.066"
+   ],
+   "relation": "related_variant",
+   "reason": "都为三点复数 z1+z2+z3=0 的λ；王卷用 e2 的模平方，旧档用 (Σz_i²)²（相差常数因子），目标权重不同，非直接同题。"
+  },
+  {
+   "pair": [
+    "wang400.v4.094",
+    "lecture24.complex61_80.073"
+   ],
+   "relation": "structural_similarity",
+   "reason": "都涉及复数列循环差分与单位根谱；目标分别为 Σ|z_{k+1}−z_k+z_{k-1}|² 和 min|z_{k+1}−z_k|²，不是同题。"
+  },
+  {
+   "pair": [
+    "wang400.v3.074",
+    "lecture24.complex61_80.073"
+   ],
+   "relation": "structural_similarity",
+   "reason": "同为复循环差分的λ常数；目标不同。"
+  }
+ ]
+}

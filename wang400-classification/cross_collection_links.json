@@ -1,0 +1,2022 @@
+{
+ "schema": "olympiad-kb/wang400-cross-collection-links@1",
+ "version": "0.1.0",
+ "baseline": "olympiad-kb v2.25.0",
+ "created": "2026-12-25",
+ "status": "candidate link network; not canonical identity; all candidate links require review",
+ "scope": {
+  "source_collection": "wang400 (400 occurrences)",
+  "target_collection": "original lecture-imports 342 occurrences",
+  "total_positions": 742
+ },
+ "relation_taxonomy": {
+  "same_problem": "题面实质相同（候选；保持原始occurrence，不删不并档）",
+  "mathematical_equivalence": "换元/双射等可转化为同一命题（只有已有 links.json 的经核项标 verified）",
+  "method_similarity": "相同或相近的证明机制/方法（不是同题）",
+  "structural_similarity": "约束、表达式或数学模型相似（不是同题）"
+ },
+ "evidence_levels": {
+  "verified_existing_links_json": "旧库 links.json 的已记录关系；不是本轮新证明",
+  "candidate_unreviewed": "AI 语句相似度或标签重叠召回，尚待数学复核"
+ },
+ "counts": {
+  "total": 114,
+  "by_relationship": {
+   "mathematical_equivalence": 1,
+   "method_similarity": 91,
+   "same_problem": 15,
+   "structural_similarity": 7
+  },
+  "verified_existing": 4,
+  "candidate": 110
+ },
+ "links": [
+  {
+   "source_occurrence": "wang400.v1.036",
+   "target_occurrence": "basic-ineq.222",
+   "relationship": "mathematical_equivalence",
+   "status": "verified_existing_links_json",
+   "confidence": 1.0,
+   "evidence": [
+    "旧 links.json: 令旧档变量 b_i=1/a_i；正实数域上的逐项倒数为双射，两个不等式逐项完全相同。旧档另外要求讨论常数2的锐性。"
+   ],
+   "shared_tags": [],
+   "review_action": "沿用已有正式 links.json 关系；仍不自动作为 canonical 同题",
+   "id": "w400.link.0001"
+  },
+  {
+   "source_occurrence": "wang400.v1.006",
+   "target_occurrence": "lingyu-ineq.089",
+   "relationship": "method_similarity",
+   "status": "verified_related_mechanism_existing_links_json",
+   "confidence": 0.9,
+   "evidence": [
+    "旧 links.json 明确标注 related_mechanism_not_same_problem: 两者都用奇偶组平方预算控制相邻边贡献；新题目标为路径对称三次积，旧题为偶循环中的 a_i² a_{i+1}，后者还需移位平方证书。"
+   ],
+   "shared_tags": [],
+   "review_action": "沿用已有正式 links.json 关系；仍不自动作为 canonical 同题",
+   "id": "w400.link.0002"
+  },
+  {
+   "source_occurrence": "wang400.v1.010",
+   "target_occurrence": "lingyu-ineq.089",
+   "relationship": "method_similarity",
+   "status": "verified_related_mechanism_existing_links_json",
+   "confidence": 0.9,
+   "evidence": [
+    "旧 links.json 明确标注 related_mechanism_not_same_problem: 两题均研究相邻积在非负质量约束下的极值；此题以非邻接线性压缩推广到最大团，凌禹89使用二分图容量和平方证书；不作同题归并。"
+   ],
+   "shared_tags": [],
+   "review_action": "沿用已有正式 links.json 关系；仍不自动作为 canonical 同题",
+   "id": "w400.link.0003"
+  },
+  {
+   "source_occurrence": "wang400.v1.015",
+   "target_occurrence": "lingyu-ineq.089",
+   "relationship": "method_similarity",
+   "status": "verified_related_mechanism_existing_links_json",
+   "confidence": 0.9,
+   "evidence": [
+    "旧 links.json 明确标注 related_mechanism_not_same_problem: 共同利用相邻图的双计数与平方差，但本题使用正则图闭邻域容量，凌禹89的局部表达式及约束不同。"
+   ],
+   "shared_tags": [],
+   "review_action": "沿用已有正式 links.json 关系；仍不自动作为 canonical 同题",
+   "id": "w400.link.0004"
+  },
+  {
+   "source_occurrence": "wang400.v1.018",
+   "target_occurrence": "lecture24.algebra100.038",
+   "relationship": "same_problem",
+   "status": "candidate_unreviewed",
+   "confidence": 0.96,
+   "evidence": [
+    "题面实质相同；复数双曲距离的三角不等式",
+    "char4 containment(W statement in O source)=0.5",
+    "char4 cosine(W statement, O statement)=0.461"
+   ],
+   "shared_tags": [],
+   "review_action": "候选同题；保留所有原始 occurrence；身份归并待数学复核",
+   "target_existing_canonical_id": "lecture24.algebra100.038",
+   "id": "w400.link.0005"
+  },
+  {
+   "source_occurrence": "wang400.v1.018",
+   "target_occurrence": "algebra100.038",
+   "relationship": "same_problem",
+   "status": "candidate_unreviewed",
+   "confidence": 0.96,
+   "evidence": [
+    "同上；l25 中 algebra100.038 与 l24 同题异记录",
+    "char4 containment(W statement in O source)=0.0",
+    "char4 cosine(W statement, O statement)=0.0"
+   ],
+   "shared_tags": [],
+   "review_action": "候选同题；保留所有原始 occurrence；身份归并待数学复核",
+   "target_existing_canonical_id": "lecture24.algebra100.038",
+   "id": "w400.link.0006"
+  },
+  {
+   "source_occurrence": "wang400.v2.096",
+   "target_occurrence": "lecture24.algebra100.038",
+   "relationship": "same_problem",
+   "status": "candidate_unreviewed",
+   "confidence": 0.96,
+   "evidence": [
+    "与 v1.018 同题的第二条收录；题面实质相同",
+    "char4 containment(W statement in O source)=0.5",
+    "char4 cosine(W statement, O statement)=0.461"
+   ],
+   "shared_tags": [],
+   "review_action": "候选同题；保留所有原始 occurrence；身份归并待数学复核",
+   "target_existing_canonical_id": "lecture24.algebra100.038",
+   "id": "w400.link.0007"
+  },
+  {
+   "source_occurrence": "wang400.v2.096",
+   "target_occurrence": "algebra100.038",
+   "relationship": "same_problem",
+   "status": "candidate_unreviewed",
+   "confidence": 0.96,
+   "evidence": [
+    "同上；l25 复收录",
+    "char4 containment(W statement in O source)=0.0",
+    "char4 cosine(W statement, O statement)=0.0"
+   ],
+   "shared_tags": [],
+   "review_action": "候选同题；保留所有原始 occurrence；身份归并待数学复核",
+   "target_existing_canonical_id": "lecture24.algebra100.038",
+   "id": "w400.link.0008"
+  },
+  {
+   "source_occurrence": "wang400.v1.029",
+   "target_occurrence": "lecture24.algebra100.040",
+   "relationship": "same_problem",
+   "status": "candidate_unreviewed",
+   "confidence": 0.93,
+   "evidence": [
+    "二阶递推正性题；题面仅作少量记号整理",
+    "char4 containment(W statement in O source)=0.224",
+    "char4 cosine(W statement, O statement)=0.192"
+   ],
+   "shared_tags": [],
+   "review_action": "候选同题；保留所有原始 occurrence；身份归并待数学复核",
+   "target_existing_canonical_id": "lecture24.algebra100.040",
+   "id": "w400.link.0009"
+  },
+  {
+   "source_occurrence": "wang400.v1.029",
+   "target_occurrence": "algebra100.040",
+   "relationship": "same_problem",
+   "status": "candidate_unreviewed",
+   "confidence": 0.93,
+   "evidence": [
+    "同上；l25 复收录",
+    "char4 containment(W statement in O source)=0.0",
+    "char4 cosine(W statement, O statement)=0.0"
+   ],
+   "shared_tags": [],
+   "review_action": "候选同题；保留所有原始 occurrence；身份归并待数学复核",
+   "target_existing_canonical_id": "lecture24.algebra100.040",
+   "id": "w400.link.0010"
+  },
+  {
+   "source_occurrence": "wang400.v1.040",
+   "target_occurrence": "lecture24.complex61_80.068",
+   "relationship": "same_problem",
+   "status": "candidate_unreviewed",
+   "confidence": 0.95,
+   "evidence": [
+    "复数模长倒数乘积下界；题面相同",
+    "char4 containment(W statement in O source)=0.0",
+    "char4 cosine(W statement, O statement)=0.0"
+   ],
+   "shared_tags": [],
+   "review_action": "候选同题；保留所有原始 occurrence；身份归并待数学复核",
+   "target_existing_canonical_id": "shuzhimi:加试:908",
+   "id": "w400.link.0011"
+  },
+  {
+   "source_occurrence": "wang400.v4.039",
+   "target_occurrence": "lecture24.algebra100.039",
+   "relationship": "same_problem",
+   "status": "candidate_unreviewed",
+   "confidence": 0.95,
+   "evidence": [
+    "|z^{n+1}−1|>|z|^n|z−1|；题面相同",
+    "char4 containment(W statement in O source)=0.128",
+    "char4 cosine(W statement, O statement)=0.086"
+   ],
+   "shared_tags": [],
+   "review_action": "候选同题；保留所有原始 occurrence；身份归并待数学复核",
+   "target_existing_canonical_id": "lecture24.algebra100.039",
+   "id": "w400.link.0012"
+  },
+  {
+   "source_occurrence": "wang400.v4.039",
+   "target_occurrence": "algebra100.039",
+   "relationship": "same_problem",
+   "status": "candidate_unreviewed",
+   "confidence": 0.95,
+   "evidence": [
+    "同上；l25 复收录",
+    "char4 containment(W statement in O source)=0.0",
+    "char4 cosine(W statement, O statement)=0.0"
+   ],
+   "shared_tags": [],
+   "review_action": "候选同题；保留所有原始 occurrence；身份归并待数学复核",
+   "target_existing_canonical_id": "lecture24.algebra100.039",
+   "id": "w400.link.0013"
+  },
+  {
+   "source_occurrence": "wang400.v1.097",
+   "target_occurrence": "lecture24.inequality_training.147",
+   "relationship": "same_problem",
+   "status": "candidate_unreviewed",
+   "confidence": 0.88,
+   "evidence": [
+    "同题；旧档注明原题笔误并给出修正形式，王卷取修正版",
+    "char4 containment(W statement in O source)=0.553",
+    "char4 cosine(W statement, O statement)=0.539"
+   ],
+   "shared_tags": [],
+   "review_action": "候选同题；保留所有原始 occurrence；身份归并待数学复核",
+   "target_existing_canonical_id": "lecture24.inequality_training.147",
+   "id": "w400.link.0014"
+  },
+  {
+   "source_occurrence": "wang400.v3.074",
+   "target_occurrence": "lecture24.complex61_80.072",
+   "relationship": "same_problem",
+   "status": "candidate_unreviewed",
+   "confidence": 0.95,
+   "evidence": [
+    "和为零复数列的 λ_n 最大常数；题面相同",
+    "char4 containment(W statement in O source)=0.014",
+    "char4 cosine(W statement, O statement)=0.002"
+   ],
+   "shared_tags": [],
+   "review_action": "候选同题；保留所有原始 occurrence；身份归并待数学复核",
+   "target_existing_canonical_id": "lecture24.complex61_80.072",
+   "id": "w400.link.0015"
+  },
+  {
+   "source_occurrence": "wang400.v4.090",
+   "target_occurrence": "lecture24.algebra100.041",
+   "relationship": "same_problem",
+   "status": "candidate_unreviewed",
+   "confidence": 0.93,
+   "evidence": [
+    "反向 Hölder 型估计；题面相同",
+    "char4 containment(W statement in O source)=0.03",
+    "char4 cosine(W statement, O statement)=0.013"
+   ],
+   "shared_tags": [],
+   "review_action": "候选同题；保留所有原始 occurrence；身份归并待数学复核",
+   "target_existing_canonical_id": "lecture24.algebra100.041",
+   "id": "w400.link.0016"
+  },
+  {
+   "source_occurrence": "wang400.v4.090",
+   "target_occurrence": "algebra100.041",
+   "relationship": "same_problem",
+   "status": "candidate_unreviewed",
+   "confidence": 0.93,
+   "evidence": [
+    "同上；l25 复收录",
+    "char4 containment(W statement in O source)=0.0",
+    "char4 cosine(W statement, O statement)=0.0"
+   ],
+   "shared_tags": [],
+   "review_action": "候选同题；保留所有原始 occurrence；身份归并待数学复核",
+   "target_existing_canonical_id": "lecture24.algebra100.041",
+   "id": "w400.link.0017"
+  },
+  {
+   "source_occurrence": "wang400.v2.025",
+   "target_occurrence": "lingyu-ineq.089",
+   "relationship": "same_problem",
+   "status": "candidate_unreviewed",
+   "confidence": 0.97,
+   "evidence": [
+    "非负循环 a_i² a_{i+1} ≤√2/3；题面相同",
+    "char4 containment(W statement in O source)=0.0",
+    "char4 cosine(W statement, O statement)=0.0"
+   ],
+   "shared_tags": [],
+   "review_action": "候选同题；保留所有原始 occurrence；身份归并待数学复核",
+   "target_existing_canonical_id": "lingyu-ineq.089",
+   "id": "w400.link.0018"
+  },
+  {
+   "source_occurrence": "wang400.v3.002",
+   "target_occurrence": "basic-ineq.166",
+   "relationship": "same_problem",
+   "status": "candidate_unreviewed",
+   "confidence": 0.94,
+   "evidence": [
+    "2010 项正实数列成对乘积 ≤i+j 的最大乘积；题面相同",
+    "char4 containment(W statement in O source)=0.0",
+    "char4 cosine(W statement, O statement)=0.0"
+   ],
+   "shared_tags": [],
+   "review_action": "候选同题；保留所有原始 occurrence；身份归并待数学复核",
+   "target_existing_canonical_id": "shuzhimi:加试:2603",
+   "id": "w400.link.0019"
+  },
+  {
+   "source_occurrence": "wang400.v1.015",
+   "target_occurrence": "lecture24.inequality_training.194",
+   "relationship": "structural_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.8,
+   "evidence": [
+    "同型三项重叠约束 x_i+x_{i+1}+x_{i+2}≤1 的循环最值；旧档194问Σx_i x_{i+2}、王卷 v1.015 问Σx_i x_{i+1}，不同题。",
+    "char4 containment(W statement in O source)=0.605"
+   ],
+   "shared_tags": [],
+   "review_action": "候选结构相似；不得作为同题/等价合并",
+   "target_existing_canonical_id": "ineq.v12.imosl2010a3",
+   "id": "w400.link.0020"
+  },
+  {
+   "source_occurrence": "wang400.v2.038",
+   "target_occurrence": "lecture24.inequality_training.194",
+   "relationship": "structural_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.6,
+   "evidence": [
+    "同用循环三项重叠界/相邻乘积结构；n=10 的 S²+T² 与 n=100 的 Σx_i x_{i+2} 目标不同。",
+    "char4 containment(W statement in O source)=0.405"
+   ],
+   "shared_tags": [],
+   "review_action": "候选结构相似；不得作为同题/等价合并",
+   "target_existing_canonical_id": "ineq.v12.imosl2010a3",
+   "id": "w400.link.0021"
+  },
+  {
+   "source_occurrence": "wang400.v1.010",
+   "target_occurrence": "lecture24.inequality_training.192",
+   "relationship": "structural_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.65,
+   "evidence": [
+    "同为循环相邻乘积的极值/临界常数问题；v1.010 在 x_i≥−1,Σx=0 下求 Σx_i x_{i+1} 最值，旧档192找所有 n 的 (Σx)²≥nΣx_ix_{i+1}。",
+    "char4 containment(W statement in O source)=0.368"
+   ],
+   "shared_tags": [],
+   "review_action": "候选结构相似；不得作为同题/等价合并",
+   "target_existing_canonical_id": "lecture24.inequality_training.192",
+   "id": "w400.link.0022"
+  },
+  {
+   "source_occurrence": "wang400.v4.094",
+   "target_occurrence": "lecture24.complex61_80.073",
+   "relationship": "structural_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.72,
+   "evidence": [
+    "都研究复数列循环差分/单位根谱常数；王卷目标 Σ|z_{k+1}−z_k+z_{k-1}|²，旧档73为 min|z_{k+1}−z_k|²，不同题。",
+    "char4 containment(W statement in O source)=0.0"
+   ],
+   "shared_tags": [],
+   "review_action": "候选结构相似；不得作为同题/等价合并",
+   "target_existing_canonical_id": "ineq.v16.ctst2014p17",
+   "id": "w400.link.0023"
+  },
+  {
+   "source_occurrence": "wang400.v3.074",
+   "target_occurrence": "lecture24.complex61_80.073",
+   "relationship": "structural_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.55,
+   "evidence": [
+    "同为和为零复数列的循环差分 λ 常数；旧档73的 min 相邻差目标不同。",
+    "char4 containment(W statement in O source)=0.043"
+   ],
+   "shared_tags": [],
+   "review_action": "候选结构相似；不得作为同题/等价合并",
+   "target_existing_canonical_id": "ineq.v16.ctst2014p17",
+   "id": "w400.link.0024"
+  },
+  {
+   "source_occurrence": "wang400.v1.046",
+   "target_occurrence": "lecture24.complex61_80.066",
+   "relationship": "structural_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.72,
+   "evidence": [
+    "同为 z1+z2+z3=0 的三点复多项式λ；王卷 |e2|²+|e3|²，旧档 |Σz_i²|²+|e3|²（差常数因子4），目标权重不同。",
+    "char4 containment(W statement in O source)=0.0"
+   ],
+   "shared_tags": [],
+   "review_action": "候选结构相似；不得作为同题/等价合并",
+   "target_existing_canonical_id": "lecture24.complex61_80.066",
+   "id": "w400.link.0025"
+  },
+  {
+   "source_occurrence": "wang400.v4.007",
+   "target_occurrence": "lecture24.complex61_80.070",
+   "relationship": "structural_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.7,
+   "evidence": [
+    "同用 |∏_{i∈I}(1+a_i)−1|≤1/2 的复数列子集条件；王卷证 Σ|a_j|≤3，旧档70证 Σ|a_j|≤1/2+ln2+π/3，界不同。",
+    "char4 containment(W statement in O source)=0.031"
+   ],
+   "shared_tags": [],
+   "review_action": "候选结构相似；不得作为同题/等价合并",
+   "target_existing_canonical_id": "lecture24.complex61_80.070",
+   "id": "w400.link.0026"
+  },
+  {
+   "source_occurrence": "wang400.v2.067",
+   "target_occurrence": "lingyu-ineq.080",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.68,
+   "evidence": [
+    "共享分类标签：拉格朗日恒等式、排序与有序；TF-IDF 标签余弦 0.454",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "拉格朗日恒等式",
+    "排序与有序"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "lingyu-ineq.080",
+   "id": "w400.link.0027"
+  },
+  {
+   "source_occurrence": "wang400.v4.076",
+   "target_occurrence": "lecture24.algebra100.064",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.63,
+   "evidence": [
+    "共享分类标签：二项式与系数提取、生成函数；TF-IDF 标签余弦 0.373",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "二项式与系数提取",
+    "生成函数"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "lecture24.algebra100.064",
+   "id": "w400.link.0028"
+  },
+  {
+   "source_occurrence": "wang400.v4.059",
+   "target_occurrence": "lecture24.algebra100.064",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.63,
+   "evidence": [
+    "共享分类标签：二项式与系数提取、生成函数；TF-IDF 标签余弦 0.372",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "二项式与系数提取",
+    "生成函数"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "lecture24.algebra100.064",
+   "id": "w400.link.0029"
+  },
+  {
+   "source_occurrence": "wang400.v2.077",
+   "target_occurrence": "basic-ineq.222",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.62,
+   "evidence": [
+    "共享分类标签：交换求和与裂项、柯西不等式；TF-IDF 标签余弦 0.361",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "交换求和与裂项",
+    "柯西不等式"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.222",
+   "id": "w400.link.0030"
+  },
+  {
+   "source_occurrence": "wang400.v2.038",
+   "target_occurrence": "basic-ineq.186",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.62,
+   "evidence": [
+    "共享分类标签：二次型、平方结构与配方；TF-IDF 标签余弦 0.359",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "二次型",
+    "平方结构与配方"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.186",
+   "id": "w400.link.0031"
+  },
+  {
+   "source_occurrence": "wang400.v4.020",
+   "target_occurrence": "basic-ineq.222",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.61,
+   "evidence": [
+    "共享分类标签：交换求和与裂项、柯西不等式；TF-IDF 标签余弦 0.350",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "交换求和与裂项",
+    "柯西不等式"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.222",
+   "id": "w400.link.0032"
+  },
+  {
+   "source_occurrence": "wang400.v4.053",
+   "target_occurrence": "basic-ineq.222",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.61,
+   "evidence": [
+    "共享分类标签：交换求和与裂项、柯西不等式；TF-IDF 标签余弦 0.345",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "交换求和与裂项",
+    "柯西不等式"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.222",
+   "id": "w400.link.0033"
+  },
+  {
+   "source_occurrence": "wang400.v2.052",
+   "target_occurrence": "basic-ineq.186",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.6,
+   "evidence": [
+    "共享分类标签：二次型、平方结构与配方；TF-IDF 标签余弦 0.338",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "二次型",
+    "平方结构与配方"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.186",
+   "id": "w400.link.0034"
+  },
+  {
+   "source_occurrence": "wang400.v4.045",
+   "target_occurrence": "basic-ineq.222",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.6,
+   "evidence": [
+    "共享分类标签：交换求和与裂项、柯西不等式；TF-IDF 标签余弦 0.335",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "交换求和与裂项",
+    "柯西不等式"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.222",
+   "id": "w400.link.0035"
+  },
+  {
+   "source_occurrence": "wang400.v1.068",
+   "target_occurrence": "basic-ineq.205",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.59,
+   "evidence": [
+    "共享分类标签：AM–GM、乘积约束、平方结构与配方；TF-IDF 标签余弦 0.334",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "AM–GM",
+    "乘积约束",
+    "平方结构与配方"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.205",
+   "id": "w400.link.0036"
+  },
+  {
+   "source_occurrence": "wang400.v1.050",
+   "target_occurrence": "basic-ineq.205",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.59,
+   "evidence": [
+    "共享分类标签：AM–GM、乘积约束、平方结构与配方；TF-IDF 标签余弦 0.331",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "AM–GM",
+    "乘积约束",
+    "平方结构与配方"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.205",
+   "id": "w400.link.0037"
+  },
+  {
+   "source_occurrence": "wang400.v1.053",
+   "target_occurrence": "basic-ineq.222",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.59,
+   "evidence": [
+    "共享分类标签：交换求和与裂项、柯西不等式；TF-IDF 标签余弦 0.331",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "交换求和与裂项",
+    "柯西不等式"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.222",
+   "id": "w400.link.0038"
+  },
+  {
+   "source_occurrence": "wang400.v4.066",
+   "target_occurrence": "basic-ineq.186",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.59,
+   "evidence": [
+    "共享分类标签：二次型、平方结构与配方；TF-IDF 标签余弦 0.331",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "二次型",
+    "平方结构与配方"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.186",
+   "id": "w400.link.0039"
+  },
+  {
+   "source_occurrence": "wang400.v4.078",
+   "target_occurrence": "lecture24.inequality_training.149",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.59,
+   "evidence": [
+    "共享分类标签：对称性、柯西不等式；TF-IDF 标签余弦 0.327",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "对称性",
+    "柯西不等式"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "aops:20260823205341741748_1123",
+   "id": "w400.link.0040"
+  },
+  {
+   "source_occurrence": "wang400.v2.038",
+   "target_occurrence": "basic-ineq.204",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.58,
+   "evidence": [
+    "共享分类标签：二次型、平方结构与配方；TF-IDF 标签余弦 0.321",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "二次型",
+    "平方结构与配方"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.204",
+   "id": "w400.link.0041"
+  },
+  {
+   "source_occurrence": "wang400.v3.049",
+   "target_occurrence": "yipai-algebra.090",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.58,
+   "evidence": [
+    "共享分类标签：截断逆元；TF-IDF 标签余弦 0.321",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "截断逆元"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "yipai-algebra.090",
+   "id": "w400.link.0042"
+  },
+  {
+   "source_occurrence": "wang400.v4.062",
+   "target_occurrence": "lecture24.inequality_training.140",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.58,
+   "evidence": [
+    "共享分类标签：凸性、端点化；TF-IDF 标签余弦 0.319",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "凸性",
+    "端点化"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "aops:20260823205341890666_16666",
+   "id": "w400.link.0043"
+  },
+  {
+   "source_occurrence": "wang400.v4.058",
+   "target_occurrence": "lecture24.inequality_training.140",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.58,
+   "evidence": [
+    "共享分类标签：凸性、端点化；TF-IDF 标签余弦 0.319",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "凸性",
+    "端点化"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "aops:20260823205341890666_16666",
+   "id": "w400.link.0044"
+  },
+  {
+   "source_occurrence": "wang400.v4.076",
+   "target_occurrence": "lecture24.algebra100.059",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.57,
+   "evidence": [
+    "共享分类标签：二项式与系数提取、生成函数；TF-IDF 标签余弦 0.314",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "二项式与系数提取",
+    "生成函数"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "lecture24.algebra100.059",
+   "id": "w400.link.0045"
+  },
+  {
+   "source_occurrence": "wang400.v4.059",
+   "target_occurrence": "lecture24.algebra100.059",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.57,
+   "evidence": [
+    "共享分类标签：二项式与系数提取、生成函数；TF-IDF 标签余弦 0.313",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "二项式与系数提取",
+    "生成函数"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "lecture24.algebra100.059",
+   "id": "w400.link.0046"
+  },
+  {
+   "source_occurrence": "wang400.v2.033",
+   "target_occurrence": "basic-ineq.186",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.57,
+   "evidence": [
+    "共享分类标签：二次型、平方结构与配方；TF-IDF 标签余弦 0.312",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "二次型",
+    "平方结构与配方"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.186",
+   "id": "w400.link.0047"
+  },
+  {
+   "source_occurrence": "wang400.v2.081",
+   "target_occurrence": "basic-ineq.207",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.57,
+   "evidence": [
+    "共享分类标签：循环、排序与有序；TF-IDF 标签余弦 0.311",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "循环",
+    "排序与有序"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.207",
+   "id": "w400.link.0048"
+  },
+  {
+   "source_occurrence": "wang400.v1.017",
+   "target_occurrence": "lecture24.inequality_training.149",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.57,
+   "evidence": [
+    "共享分类标签：柯西不等式、目标反推；TF-IDF 标签余弦 0.310",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "柯西不等式",
+    "目标反推"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "aops:20260823205341741748_1123",
+   "id": "w400.link.0049"
+  },
+  {
+   "source_occurrence": "wang400.v1.094",
+   "target_occurrence": "basic-ineq.205",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.57,
+   "evidence": [
+    "共享分类标签：AM–GM、乘积约束、平方结构与配方；TF-IDF 标签余弦 0.306",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "AM–GM",
+    "乘积约束",
+    "平方结构与配方"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.205",
+   "id": "w400.link.0050"
+  },
+  {
+   "source_occurrence": "wang400.v2.052",
+   "target_occurrence": "basic-ineq.204",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.56,
+   "evidence": [
+    "共享分类标签：二次型、平方结构与配方；TF-IDF 标签余弦 0.303",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "二次型",
+    "平方结构与配方"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.204",
+   "id": "w400.link.0051"
+  },
+  {
+   "source_occurrence": "wang400.v1.040",
+   "target_occurrence": "lecture24.inequality_training.149",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.56,
+   "evidence": [
+    "共享分类标签：柯西不等式、目标反推；TF-IDF 标签余弦 0.302",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "柯西不等式",
+    "目标反推"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "aops:20260823205341741748_1123",
+   "id": "w400.link.0052"
+  },
+  {
+   "source_occurrence": "wang400.v4.062",
+   "target_occurrence": "lingyu-ineq.098",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.56,
+   "evidence": [
+    "共享分类标签：凸性、端点化；TF-IDF 标签余弦 0.301",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "凸性",
+    "端点化"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "lingyu-ineq.098",
+   "id": "w400.link.0053"
+  },
+  {
+   "source_occurrence": "wang400.v4.058",
+   "target_occurrence": "lingyu-ineq.098",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.56,
+   "evidence": [
+    "共享分类标签：凸性、端点化；TF-IDF 标签余弦 0.301",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "凸性",
+    "端点化"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "lingyu-ineq.098",
+   "id": "w400.link.0054"
+  },
+  {
+   "source_occurrence": "wang400.v4.028",
+   "target_occurrence": "basic-ineq.220",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.56,
+   "evidence": [
+    "共享分类标签：对称性、排序与有序；TF-IDF 标签余弦 0.299",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "对称性",
+    "排序与有序"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.220",
+   "id": "w400.link.0055"
+  },
+  {
+   "source_occurrence": "wang400.v4.066",
+   "target_occurrence": "basic-ineq.204",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.56,
+   "evidence": [
+    "共享分类标签：二次型、平方结构与配方；TF-IDF 标签余弦 0.296",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "二次型",
+    "平方结构与配方"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.204",
+   "id": "w400.link.0056"
+  },
+  {
+   "source_occurrence": "wang400.v3.093",
+   "target_occurrence": "basic-ineq.222",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.56,
+   "evidence": [
+    "共享分类标签：交换求和与裂项、柯西不等式；TF-IDF 标签余弦 0.296",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "交换求和与裂项",
+    "柯西不等式"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.222",
+   "id": "w400.link.0057"
+  },
+  {
+   "source_occurrence": "wang400.v3.073",
+   "target_occurrence": "basic-ineq.220",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.55,
+   "evidence": [
+    "共享分类标签：对称性、排序与有序；TF-IDF 标签余弦 0.292",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "对称性",
+    "排序与有序"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.220",
+   "id": "w400.link.0058"
+  },
+  {
+   "source_occurrence": "wang400.v1.078",
+   "target_occurrence": "lecture24.inequality_training.140",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.55,
+   "evidence": [
+    "共享分类标签：凸性、端点化；TF-IDF 标签余弦 0.292",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "凸性",
+    "端点化"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "aops:20260823205341890666_16666",
+   "id": "w400.link.0059"
+  },
+  {
+   "source_occurrence": "wang400.v1.096",
+   "target_occurrence": "basic-ineq.205",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.55,
+   "evidence": [
+    "共享分类标签：AM–GM、乘积约束、平方结构与配方；TF-IDF 标签余弦 0.292",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "AM–GM",
+    "乘积约束",
+    "平方结构与配方"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.205",
+   "id": "w400.link.0060"
+  },
+  {
+   "source_occurrence": "wang400.v4.090",
+   "target_occurrence": "lecture24.inequality_training.140",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.55,
+   "evidence": [
+    "共享分类标签：凸性、端点化；TF-IDF 标签余弦 0.285",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "凸性",
+    "端点化"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "aops:20260823205341890666_16666",
+   "id": "w400.link.0061"
+  },
+  {
+   "source_occurrence": "wang400.v2.003",
+   "target_occurrence": "basic-ineq.186",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.55,
+   "evidence": [
+    "共享分类标签：二次型、平方结构与配方；TF-IDF 标签余弦 0.285",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "二次型",
+    "平方结构与配方"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.186",
+   "id": "w400.link.0062"
+  },
+  {
+   "source_occurrence": "wang400.v1.097",
+   "target_occurrence": "basic-ineq.186",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.54,
+   "evidence": [
+    "共享分类标签：二次型、平方结构与配方；TF-IDF 标签余弦 0.285",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "二次型",
+    "平方结构与配方"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.186",
+   "id": "w400.link.0063"
+  },
+  {
+   "source_occurrence": "wang400.v2.023",
+   "target_occurrence": "basic-ineq.167",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.54,
+   "evidence": [
+    "共享分类标签：平方结构与配方、平移与中心化；TF-IDF 标签余弦 0.284",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "平方结构与配方",
+    "平移与中心化"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.167",
+   "id": "w400.link.0064"
+  },
+  {
+   "source_occurrence": "wang400.v4.078",
+   "target_occurrence": "lecture24.inequality_training.135",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.54,
+   "evidence": [
+    "共享分类标签：对称性、平方结构与配方；TF-IDF 标签余弦 0.282",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "对称性",
+    "平方结构与配方"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "aops:20260823205341864296_13701",
+   "id": "w400.link.0065"
+  },
+  {
+   "source_occurrence": "wang400.v1.004",
+   "target_occurrence": "basic-ineq.205",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.54,
+   "evidence": [
+    "共享分类标签：AM–GM、乘积约束、平方结构与配方；TF-IDF 标签余弦 0.281",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "AM–GM",
+    "乘积约束",
+    "平方结构与配方"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.205",
+   "id": "w400.link.0066"
+  },
+  {
+   "source_occurrence": "wang400.v2.030",
+   "target_occurrence": "basic-ineq.188",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.54,
+   "evidence": [
+    "共享分类标签：AM–GM、柯西不等式；TF-IDF 标签余弦 0.281",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "AM–GM",
+    "柯西不等式"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "aops:20260823205341835384_10324",
+   "id": "w400.link.0067"
+  },
+  {
+   "source_occurrence": "wang400.v4.021",
+   "target_occurrence": "basic-ineq.186",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.54,
+   "evidence": [
+    "共享分类标签：二次型、平方结构与配方；TF-IDF 标签余弦 0.281",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "二次型",
+    "平方结构与配方"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.186",
+   "id": "w400.link.0068"
+  },
+  {
+   "source_occurrence": "wang400.v3.005",
+   "target_occurrence": "lecture24.inequality_training.140",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.54,
+   "evidence": [
+    "共享分类标签：凸性、端点化；TF-IDF 标签余弦 0.280",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "凸性",
+    "端点化"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "aops:20260823205341890666_16666",
+   "id": "w400.link.0069"
+  },
+  {
+   "source_occurrence": "wang400.v3.057",
+   "target_occurrence": "basic-ineq.186",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.54,
+   "evidence": [
+    "共享分类标签：二次型、平方结构与配方；TF-IDF 标签余弦 0.280",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "二次型",
+    "平方结构与配方"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.186",
+   "id": "w400.link.0070"
+  },
+  {
+   "source_occurrence": "wang400.v2.033",
+   "target_occurrence": "basic-ineq.204",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.54,
+   "evidence": [
+    "共享分类标签：二次型、平方结构与配方；TF-IDF 标签余弦 0.280",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "二次型",
+    "平方结构与配方"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.204",
+   "id": "w400.link.0071"
+  },
+  {
+   "source_occurrence": "wang400.v3.087",
+   "target_occurrence": "basic-ineq.186",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.54,
+   "evidence": [
+    "共享分类标签：二次型、平方结构与配方；TF-IDF 标签余弦 0.280",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "二次型",
+    "平方结构与配方"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.186",
+   "id": "w400.link.0072"
+  },
+  {
+   "source_occurrence": "wang400.v2.074",
+   "target_occurrence": "basic-ineq.207",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.54,
+   "evidence": [
+    "共享分类标签：循环、排序与有序；TF-IDF 标签余弦 0.277",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "循环",
+    "排序与有序"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.207",
+   "id": "w400.link.0073"
+  },
+  {
+   "source_occurrence": "wang400.v1.023",
+   "target_occurrence": "lecture24.inequality_training.144",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.54,
+   "evidence": [
+    "共享分类标签：AM–GM、乘积约束；TF-IDF 标签余弦 0.276",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "AM–GM",
+    "乘积约束"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "lecture24.inequality_training.144",
+   "id": "w400.link.0074"
+  },
+  {
+   "source_occurrence": "wang400.v1.023",
+   "target_occurrence": "lecture24.inequality_training.143",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.54,
+   "evidence": [
+    "共享分类标签：AM–GM、乘积约束；TF-IDF 标签余弦 0.276",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "AM–GM",
+    "乘积约束"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "lecture24.inequality_training.143",
+   "id": "w400.link.0075"
+  },
+  {
+   "source_occurrence": "wang400.v1.078",
+   "target_occurrence": "lingyu-ineq.098",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.54,
+   "evidence": [
+    "共享分类标签：凸性、端点化；TF-IDF 标签余弦 0.276",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "凸性",
+    "端点化"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "lingyu-ineq.098",
+   "id": "w400.link.0076"
+  },
+  {
+   "source_occurrence": "wang400.v3.089",
+   "target_occurrence": "algebra100.099",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.54,
+   "evidence": [
+    "共享分类标签：匹配平均；TF-IDF 标签余弦 0.275",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "匹配平均"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "algebra100.099",
+   "id": "w400.link.0077"
+  },
+  {
+   "source_occurrence": "wang400.v4.060",
+   "target_occurrence": "lecture24.inequality_training.140",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.54,
+   "evidence": [
+    "共享分类标签：凸性、端点化；TF-IDF 标签余弦 0.275",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "凸性",
+    "端点化"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "aops:20260823205341890666_16666",
+   "id": "w400.link.0078"
+  },
+  {
+   "source_occurrence": "wang400.v1.023",
+   "target_occurrence": "basic-ineq.205",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.54,
+   "evidence": [
+    "共享分类标签：AM–GM、乘积约束；TF-IDF 标签余弦 0.275",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "AM–GM",
+    "乘积约束"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.205",
+   "id": "w400.link.0079"
+  },
+  {
+   "source_occurrence": "wang400.v4.022",
+   "target_occurrence": "lecture24.inequality_training.140",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.53,
+   "evidence": [
+    "共享分类标签：凸性、端点化；TF-IDF 标签余弦 0.274",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "凸性",
+    "端点化"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "aops:20260823205341890666_16666",
+   "id": "w400.link.0080"
+  },
+  {
+   "source_occurrence": "wang400.v1.063",
+   "target_occurrence": "basic-ineq.205",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.53,
+   "evidence": [
+    "共享分类标签：AM–GM、乘积约束、平方结构与配方；TF-IDF 标签余弦 0.272",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "AM–GM",
+    "乘积约束",
+    "平方结构与配方"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.205",
+   "id": "w400.link.0081"
+  },
+  {
+   "source_occurrence": "wang400.v3.022",
+   "target_occurrence": "algebra100.037",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.53,
+   "evidence": [
+    "共享分类标签：交换求和与裂项、生成函数；TF-IDF 标签余弦 0.269",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "交换求和与裂项",
+    "生成函数"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "lecture24.algebra100.037",
+   "id": "w400.link.0082"
+  },
+  {
+   "source_occurrence": "wang400.v4.090",
+   "target_occurrence": "lingyu-ineq.098",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.53,
+   "evidence": [
+    "共享分类标签：凸性、端点化；TF-IDF 标签余弦 0.269",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "凸性",
+    "端点化"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "lingyu-ineq.098",
+   "id": "w400.link.0083"
+  },
+  {
+   "source_occurrence": "wang400.v3.088",
+   "target_occurrence": "lecture24.inequality_training.140",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.53,
+   "evidence": [
+    "共享分类标签：凸性、端点化；TF-IDF 标签余弦 0.269",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "凸性",
+    "端点化"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "aops:20260823205341890666_16666",
+   "id": "w400.link.0084"
+  },
+  {
+   "source_occurrence": "wang400.v2.086",
+   "target_occurrence": "lecture24.functional.028",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.53,
+   "evidence": [
+    "共享分类标签：同余不变量、平方结构与配方；TF-IDF 标签余弦 0.267",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "同余不变量",
+    "平方结构与配方"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "shuzhimi:加试:2336",
+   "id": "w400.link.0085"
+  },
+  {
+   "source_occurrence": "wang400.v3.053",
+   "target_occurrence": "algebra100.099",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.53,
+   "evidence": [
+    "共享分类标签：匹配平均；TF-IDF 标签余弦 0.266",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "匹配平均"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "algebra100.099",
+   "id": "w400.link.0086"
+  },
+  {
+   "source_occurrence": "wang400.v3.023",
+   "target_occurrence": "lecture24.inequality_training.149",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.53,
+   "evidence": [
+    "共享分类标签：柯西不等式、目标反推；TF-IDF 标签余弦 0.266",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "柯西不等式",
+    "目标反推"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "aops:20260823205341741748_1123",
+   "id": "w400.link.0087"
+  },
+  {
+   "source_occurrence": "wang400.v1.099",
+   "target_occurrence": "lecture24.inequality_training.149",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.53,
+   "evidence": [
+    "共享分类标签：柯西不等式、目标反推；TF-IDF 标签余弦 0.265",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "柯西不等式",
+    "目标反推"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "aops:20260823205341741748_1123",
+   "id": "w400.link.0088"
+  },
+  {
+   "source_occurrence": "wang400.v3.005",
+   "target_occurrence": "lingyu-ineq.098",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.52,
+   "evidence": [
+    "共享分类标签：凸性、端点化；TF-IDF 标签余弦 0.264",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "凸性",
+    "端点化"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "lingyu-ineq.098",
+   "id": "w400.link.0089"
+  },
+  {
+   "source_occurrence": "wang400.v4.085",
+   "target_occurrence": "lecture24.algebra100.054",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.52,
+   "evidence": [
+    "共享分类标签：二项式与系数提取、柯西不等式；TF-IDF 标签余弦 0.263",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "二项式与系数提取",
+    "柯西不等式"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "lecture24.algebra100.054",
+   "id": "w400.link.0090"
+  },
+  {
+   "source_occurrence": "wang400.v4.012",
+   "target_occurrence": "yipai-algebra.081",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.52,
+   "evidence": [
+    "共享分类标签：Newton不等式；TF-IDF 标签余弦 0.261",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "Newton不等式"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "yipai-algebra.081",
+   "id": "w400.link.0091"
+  },
+  {
+   "source_occurrence": "wang400.v3.067",
+   "target_occurrence": "lecture24.inequality_training.140",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.52,
+   "evidence": [
+    "共享分类标签：凸性、端点化；TF-IDF 标签余弦 0.261",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "凸性",
+    "端点化"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "aops:20260823205341890666_16666",
+   "id": "w400.link.0092"
+  },
+  {
+   "source_occurrence": "wang400.v4.060",
+   "target_occurrence": "lingyu-ineq.098",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.52,
+   "evidence": [
+    "共享分类标签：凸性、端点化；TF-IDF 标签余弦 0.260",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "凸性",
+    "端点化"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "lingyu-ineq.098",
+   "id": "w400.link.0093"
+  },
+  {
+   "source_occurrence": "wang400.v1.041",
+   "target_occurrence": "basic-ineq.205",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.52,
+   "evidence": [
+    "共享分类标签：AM–GM、乘积约束、平方结构与配方；TF-IDF 标签余弦 0.259",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "AM–GM",
+    "乘积约束",
+    "平方结构与配方"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.205",
+   "id": "w400.link.0094"
+  },
+  {
+   "source_occurrence": "wang400.v4.022",
+   "target_occurrence": "lingyu-ineq.098",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.52,
+   "evidence": [
+    "共享分类标签：凸性、端点化；TF-IDF 标签余弦 0.259",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "凸性",
+    "端点化"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "lingyu-ineq.098",
+   "id": "w400.link.0095"
+  },
+  {
+   "source_occurrence": "wang400.v1.028",
+   "target_occurrence": "lecture24.algebra100.054",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.52,
+   "evidence": [
+    "共享分类标签：二项式与系数提取、柯西不等式；TF-IDF 标签余弦 0.258",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "二项式与系数提取",
+    "柯西不等式"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "lecture24.algebra100.054",
+   "id": "w400.link.0096"
+  },
+  {
+   "source_occurrence": "wang400.v2.003",
+   "target_occurrence": "basic-ineq.204",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.52,
+   "evidence": [
+    "共享分类标签：二次型、平方结构与配方；TF-IDF 标签余弦 0.255",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "二次型",
+    "平方结构与配方"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.204",
+   "id": "w400.link.0097"
+  },
+  {
+   "source_occurrence": "wang400.v1.068",
+   "target_occurrence": "lecture24.inequality_training.144",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.52,
+   "evidence": [
+    "共享分类标签：AM–GM、乘积约束；TF-IDF 标签余弦 0.255",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "AM–GM",
+    "乘积约束"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "lecture24.inequality_training.144",
+   "id": "w400.link.0098"
+  },
+  {
+   "source_occurrence": "wang400.v1.068",
+   "target_occurrence": "lecture24.inequality_training.143",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.52,
+   "evidence": [
+    "共享分类标签：AM–GM、乘积约束；TF-IDF 标签余弦 0.255",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "AM–GM",
+    "乘积约束"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "lecture24.inequality_training.143",
+   "id": "w400.link.0099"
+  },
+  {
+   "source_occurrence": "wang400.v3.077",
+   "target_occurrence": "basic-ineq.186",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.51,
+   "evidence": [
+    "共享分类标签：二次型、平方结构与配方；TF-IDF 标签余弦 0.255",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "二次型",
+    "平方结构与配方"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.186",
+   "id": "w400.link.0100"
+  },
+  {
+   "source_occurrence": "wang400.v1.097",
+   "target_occurrence": "basic-ineq.204",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.51,
+   "evidence": [
+    "共享分类标签：二次型、平方结构与配方；TF-IDF 标签余弦 0.255",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "二次型",
+    "平方结构与配方"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.204",
+   "id": "w400.link.0101"
+  },
+  {
+   "source_occurrence": "wang400.v1.036",
+   "target_occurrence": "lecture24.inequality_training.149",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.51,
+   "evidence": [
+    "共享分类标签：柯西不等式、目标反推；TF-IDF 标签余弦 0.254",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "柯西不等式",
+    "目标反推"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "aops:20260823205341741748_1123",
+   "id": "w400.link.0102"
+  },
+  {
+   "source_occurrence": "wang400.v3.088",
+   "target_occurrence": "lingyu-ineq.098",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.51,
+   "evidence": [
+    "共享分类标签：凸性、端点化；TF-IDF 标签余弦 0.254",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "凸性",
+    "端点化"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "lingyu-ineq.098",
+   "id": "w400.link.0103"
+  },
+  {
+   "source_occurrence": "wang400.v4.067",
+   "target_occurrence": "lecture24.inequality_training.149",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.51,
+   "evidence": [
+    "共享分类标签：对称性、柯西不等式；TF-IDF 标签余弦 0.254",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "对称性",
+    "柯西不等式"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "aops:20260823205341741748_1123",
+   "id": "w400.link.0104"
+  },
+  {
+   "source_occurrence": "wang400.v2.079",
+   "target_occurrence": "basic-ineq.167",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.51,
+   "evidence": [
+    "共享分类标签：平方结构与配方、平移与中心化；TF-IDF 标签余弦 0.253",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "平方结构与配方",
+    "平移与中心化"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.167",
+   "id": "w400.link.0105"
+  },
+  {
+   "source_occurrence": "wang400.v1.050",
+   "target_occurrence": "lecture24.inequality_training.144",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.51,
+   "evidence": [
+    "共享分类标签：AM–GM、乘积约束；TF-IDF 标签余弦 0.253",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "AM–GM",
+    "乘积约束"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "lecture24.inequality_training.144",
+   "id": "w400.link.0106"
+  },
+  {
+   "source_occurrence": "wang400.v1.050",
+   "target_occurrence": "lecture24.inequality_training.143",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.51,
+   "evidence": [
+    "共享分类标签：AM–GM、乘积约束；TF-IDF 标签余弦 0.253",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "AM–GM",
+    "乘积约束"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "lecture24.inequality_training.143",
+   "id": "w400.link.0107"
+  },
+  {
+   "source_occurrence": "wang400.v1.011",
+   "target_occurrence": "lecture24.inequality_training.149",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.51,
+   "evidence": [
+    "共享分类标签：柯西不等式、目标反推；TF-IDF 标签余弦 0.252",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "柯西不等式",
+    "目标反推"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "aops:20260823205341741748_1123",
+   "id": "w400.link.0108"
+  },
+  {
+   "source_occurrence": "wang400.v4.021",
+   "target_occurrence": "basic-ineq.204",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.51,
+   "evidence": [
+    "共享分类标签：二次型、平方结构与配方；TF-IDF 标签余弦 0.252",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "二次型",
+    "平方结构与配方"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.204",
+   "id": "w400.link.0109"
+  },
+  {
+   "source_occurrence": "wang400.v4.012",
+   "target_occurrence": "lecture24.algebra100.045",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.51,
+   "evidence": [
+    "共享分类标签：Newton不等式；TF-IDF 标签余弦 0.251",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "Newton不等式"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "lecture24.algebra100.045",
+   "id": "w400.link.0110"
+  },
+  {
+   "source_occurrence": "wang400.v2.036",
+   "target_occurrence": "basic-ineq.167",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.51,
+   "evidence": [
+    "共享分类标签：平方结构与配方、平移与中心化；TF-IDF 标签余弦 0.251",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "平方结构与配方",
+    "平移与中心化"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.167",
+   "id": "w400.link.0111"
+  },
+  {
+   "source_occurrence": "wang400.v3.057",
+   "target_occurrence": "basic-ineq.204",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.51,
+   "evidence": [
+    "共享分类标签：二次型、平方结构与配方；TF-IDF 标签余弦 0.251",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "二次型",
+    "平方结构与配方"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.204",
+   "id": "w400.link.0112"
+  },
+  {
+   "source_occurrence": "wang400.v2.056",
+   "target_occurrence": "basic-ineq.222",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.51,
+   "evidence": [
+    "共享分类标签：交换求和与裂项；TF-IDF 标签余弦 0.251",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "交换求和与裂项"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.222",
+   "id": "w400.link.0113"
+  },
+  {
+   "source_occurrence": "wang400.v3.087",
+   "target_occurrence": "basic-ineq.204",
+   "relationship": "method_similarity",
+   "status": "candidate_unreviewed",
+   "confidence": 0.51,
+   "evidence": [
+    "共享分类标签：二次型、平方结构与配方；TF-IDF 标签余弦 0.250",
+    "仅由分类标签重叠召回的方法/结构相似候选；不是同题、等价或数学机制已证的声明。"
+   ],
+   "shared_tags": [
+    "二次型",
+    "平方结构与配方"
+   ],
+   "review_action": "候选方法/结构相似；禁止据此合并题目身份",
+   "target_existing_canonical_id": "basic-ineq.204",
+   "id": "w400.link.0114"
+  }
+ ],
+ "limits": [
+  "char4 相似度与标签交集只是候选召回，不是数学证明或身份判定。",
+  "同题候选未改变任何原始 occurrence / cases.json / research.json / identity。",
+  "只有旧 links.json 的 4 条关系在本层标注为 verified；其余均为 candidate_unreviewed。"
+ ]
+}

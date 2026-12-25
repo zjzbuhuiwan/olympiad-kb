@@ -156,10 +156,44 @@ def build_snapshot(path: Path):
         con.execute(f"create table if not exists {_table}(id text primary key, data text not null)")
         con.executemany(f"insert or replace into {_table}(id,data) values(?,?)",
                         [(r["id"], json.dumps(r,ensure_ascii=False)) for r in _rows])
-    meta = {"version": version.__version__, "generated": "2026-12-24",
+    # v2.26 review: include the staged wang400 collection in the published snapshot.
+    # Research-only scope is retained: these are *not* added to lecture_trusted_cases.
+    from olympiad_kb import collection_stage as _collection_stage
+    _w400 = _collection_stage.load("manifest.json")
+    _w400_cases = _collection_stage.load("cases.json")
+    _w400_research = _collection_stage.load("research.json")
+    _w400_links = _collection_stage.load("links.json")
+    _w400_issues = _collection_stage.load("issues.json")
+    con.execute("create table if not exists wang400_collection(key text primary key, value text not null)")
+    con.executemany("insert or replace into wang400_collection(key,value) values(?,?)",
+                    [("manifest", json.dumps(_w400, ensure_ascii=False)),
+                     ("scope", "research_only; staged collection; not default trusted proof")])
+    con.execute("create table if not exists wang400_cases(id text primary key, volume text, number integer, title text, review_status text, retrieval_scope text, data text not null)")
+    con.executemany("insert or replace into wang400_cases(id,volume,number,title,review_status,retrieval_scope,data) values(?,?,?,?,?,?,?)",
+                    [(c["id"], c.get("volume"), c.get("number"), c.get("title"), c.get("review_status"),
+                      c.get("retrieval_scope"), json.dumps(c, ensure_ascii=False)) for c in _w400_cases])
+    con.execute("create table if not exists wang400_research(id text primary key, occurrence_id text, data text not null)")
+    con.executemany("insert or replace into wang400_research(id,occurrence_id,data) values(?,?,?)",
+                    [(r["id"], r["occurrence_id"], json.dumps(r, ensure_ascii=False)) for r in _w400_research])
+    con.execute("create table if not exists wang400_links(id text primary key, data text not null)")
+    con.executemany("insert or replace into wang400_links(id,data) values(?,?)",
+                    [(r["id"], json.dumps(r, ensure_ascii=False)) for r in _w400_links])
+    con.execute("create table if not exists wang400_issues(id text primary key, data text not null)")
+    con.executemany("insert or replace into wang400_issues(id,data) values(?,?)",
+                    [(r["id"], json.dumps(r, ensure_ascii=False)) for r in _w400_issues])
+    _snapshot_tables = ("p", "teaching_problems", "teaching_solutions", "teaching_operations",
+                        "inequality_cases", "identity",
+                        "lecture_cases", "lecture_sources", "lecture_issues", "lecture_variants",
+                        "lecture_trusted_cases", "lecture_discovery_cases", "lecture_statement_versions",
+                        "wang400_cases", "wang400_research", "wang400_links", "wang400_issues")
+    _snapshot_counts = {t: con.execute(f"select count(*) from {t}").fetchone()[0] for t in _snapshot_tables}
+    meta = {"version": version.__version__, "generated": __import__("datetime").date.today().isoformat(),
             "source": "https://github.com/zjzbuhuiwan/olympiad-kb",
             "counts": json.dumps(store.load_manifest().get("counts", {}), ensure_ascii=False),
-            "notes": "p = merged bank; problems is a compatibility view; research tables store JSON in data column. PDFs and scripts are not included."}
+            "project_counts": json.dumps(store.load_manifest().get("counts", {}), ensure_ascii=False),
+            "snapshot_table_counts": json.dumps(_snapshot_counts, ensure_ascii=False),
+            "snapshot_scope": "SQLite snapshot includes bank, teaching/inequality research, lecture-imports, and a research_only wang400 staged collection; PDFs and scripts excluded. wang400 is not part of lecture_trusted_cases.",
+            "notes": "p = merged bank; problems is a compatibility view; research tables store JSON in data column. PDFs and scripts are not included. wang400_cases/research are research_only and not trusted main proofs."}
     con.executemany("insert or replace into meta(key,value) values(?,?)", list(meta.items()))
     con.commit()
     con.execute("pragma optimize")

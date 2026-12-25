@@ -1,56 +1,56 @@
 {
- "schema": "olympiad-kb/lecture-imports-manifest@2.5",
- "version": "2.24.0",
- "updated": "2026-12-25",
- "notice": "题集、原题库身份、公开赛事出处、相关变式证据四层分离；原库未找到可凭赛事证据登记出处但不得虚构题库ID；校勘版证明不适用于错误原文。",
- "batches": {
-  "lecture24": {
-   "path": "lecture24",
-   "version": "2.4.0-lecture-import-candidate",
-   "cases": 209,
-   "sources": 18,
-   "issues": 41,
-   "trusted_proofs": 94,
-   "label": "v2.4 lecture import candidate"
+  "schema": "olympiad-kb/lecture-imports-manifest@2.5",
+  "version": "2.27.0",
+  "updated": "2026-12-25",
+  "notice": "题集、原题库身份、公开赛事出处、相关变式证据四层分离；原库未找到可凭赛事证据登记出处但不得虚构题库ID；校勘版证明不适用于错误原文。",
+  "batches": {
+    "lecture24": {
+      "path": "lecture24",
+      "version": "2.4.0-lecture-import-candidate",
+      "cases": 209,
+      "sources": 18,
+      "issues": 41,
+      "trusted_proofs": 97,
+      "label": "v2.4 lecture import candidate"
+    },
+    "lecture25": {
+      "path": "lecture25",
+      "version": "2.5-import-candidate",
+      "cases": 133,
+      "sources": 20,
+      "issues": 39,
+      "variants": 9,
+      "trusted_proofs": 84,
+      "label": "v2.5 lecture import candidate"
+    }
   },
-  "lecture25": {
-   "path": "lecture25",
-   "version": "2.5-import-candidate",
-   "cases": 133,
-   "sources": 20,
-   "issues": 39,
-   "variants": 9,
-   "trusted_proofs": 77,
-   "label": "v2.5 lecture import candidate"
-  }
- },
- "totals": {
-  "cases": 342,
-  "sources": 38,
-  "issues": 80,
-  "variants": 9,
-  "trusted_proofs": 171
- },
- "proof_policy": {
-  "lecture24": "approved_proofs non-empty",
-  "lecture25": "status == reviewed_ai"
- },
- "identity_counts": {
-  "memberships": 340,
-  "canonical_candidates": 325,
-  "bank_matched_occurrences": 85,
-  "distinct_bank_records": 83,
-  "relations": 22,
-  "rejected_or_variant_candidates": 8,
-  "original_bank_records_screened": 22798,
-  "bank_corrected_version_matches": 5,
-  "external_source_evidence": 23,
-  "external_only_confirmed_occurrences": 9,
-  "related_bank_origins": 17,
-  "confirmed_source_occurrences": 94,
-  "corroborating_bank_records": 13,
-  "screened_unmatched_occurrences_v210": 253,
-  "reverified_external_v210": 12
- },
- "discovery_manifest": "discovery/manifest.json"
+  "totals": {
+    "cases": 342,
+    "sources": 38,
+    "issues": 80,
+    "variants": 9,
+    "trusted_proofs": 181
+  },
+  "proof_policy": {
+    "lecture24": "approved_proofs non-empty",
+    "lecture25": "status == reviewed_ai"
+  },
+  "identity_counts": {
+    "memberships": 340,
+    "canonical_candidates": 325,
+    "bank_matched_occurrences": 85,
+    "distinct_bank_records": 83,
+    "relations": 22,
+    "rejected_or_variant_candidates": 8,
+    "original_bank_records_screened": 22798,
+    "bank_corrected_version_matches": 5,
+    "external_source_evidence": 23,
+    "external_only_confirmed_occurrences": 9,
+    "related_bank_origins": 17,
+    "confirmed_source_occurrences": 94,
+    "corroborating_bank_records": 13,
+    "screened_unmatched_occurrences_v210": 253,
+    "reverified_external_v210": 12
+  },
+  "discovery_manifest": "discovery/manifest.json"
 }

@@ -1,0 +1,1157 @@
+{
+ "schema": "olympiad-kb/wang400-issue-register@1",
+ "version": "0.1.0",
+ "baseline": "olympiad-kb v2.25.0",
+ "created": "2026-12-25",
+ "status": "draft issue register; candidate flags are AI screening, not independent math review",
+ "policy": "不修改原文；每条保留原文、问题、建议澄清版本、依据与是否需要数学复核。",
+ "source_issue_file": "research/collections/wang-inequalities-400/issues.json",
+ "summary": {
+  "total_entries": 43,
+  "existing_issues_referenced": 4,
+  "candidate_ai_review": 39,
+  "severity_counts": {
+   "high": 5,
+   "medium": 27,
+   "low": 11
+  },
+  "kind_counts": {
+   "implicit_domain": 3,
+   "index_domain_ambiguity": 1,
+   "公式抽取": 10,
+   "条件遗漏": 15,
+   "排版疑似": 4,
+   "分母为零": 2,
+   "定义域": 4,
+   "下标歧义": 4
+  }
+ },
+ "issues": [
+  {
+   "id": "wang400.issue.001",
+   "occurrence_id": "wang400.v1.001",
+   "source_page": 4,
+   "kind": "implicit_domain",
+   "kind_labels": [
+    "定义域"
+   ],
+   "severity": "medium",
+   "original_statement": "给定正整数n，正实数a1, . . . , an 满足Pn\ni=1 ai =\n2\nn−1\nP\n1≤i<j≤n aiaj。记xi = Pn\nj=1 aj−\nai，求证Pn\ni=1\n1\n1+xi ≤1。",
+   "original_excerpt": "给定正整数n，正实数a1, . . . , an 满足…2/(n−1)…",
+   "issue": "题面称 n 为正整数但分母与条件含 n−1，n=1 时无意义；证明需 n≥2（与 issues.json 一致）。",
+   "suggested_clarification": "显式补 n≥2，或把题面改为正整数 n≥2。",
+   "basis": "原书动机/证明自注 + AI 分类复核（existing issues.json 已有登记）",
+   "needs_math_review": true,
+   "status": "existing_issue_referenced",
+   "raw_flags": [
+    {
+     "kind": "定义域",
+     "severity": "medium",
+     "detail": "题面称 n 为正整数但分母与条件含 n−1，n=1 时无意义；证明需 n≥2（与 issues.json 一致）。",
+     "quote": "给定正整数n，正实数a1, . . . , an 满足…2/(n−1)…",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.006",
+   "occurrence_id": "wang400.v1.006",
+   "source_page": 6,
+   "kind": "index_domain_ambiguity",
+   "kind_labels": [
+    "下标歧义"
+   ],
+   "severity": "medium",
+   "original_statement": "已知xi (i = 1, 2, . . . , n) 是实数，且P2021\ni=1 x2\ni = 1。求P2020\ni=1 x3\ni x3\ni+1 的最大值。",
+   "original_excerpt": "已知xi (i = 1, 2, . . . , n) 是实数，且P2021 i=1 x2 i = 1",
+   "issue": "变量下标写到 n，而两个求和上限固定 2021、2020，未说明 n≥2021 或只取前 2021 项（与 issues.json 一致）。",
+   "suggested_clarification": "补充 n≥2021（或仅取前 2021 项），并声明总和下标含义。",
+   "basis": "原书动机/证明自注 + AI 分类复核（existing issues.json 已有登记）",
+   "needs_math_review": true,
+   "status": "existing_issue_referenced",
+   "raw_flags": [
+    {
+     "kind": "下标歧义",
+     "severity": "medium",
+     "detail": "变量下标写到 n，而两个求和上限固定 2021、2020，未说明 n≥2021 或只取前 2021 项（与 issues.json 一致）。",
+     "quote": "已知xi (i = 1, 2, . . . , n) 是实数，且P2021 i=1 x2 i = 1",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.009",
+   "occurrence_id": "wang400.v1.009",
+   "source_page": 8,
+   "kind": "implicit_domain",
+   "kind_labels": [
+    "下标歧义"
+   ],
+   "severity": "medium",
+   "original_statement": "设n 是给定的正整数，ai ∈R，且a2\n1 + · · · + a2\nn = 1。求F = Pn\nk=1 |ak −ak+1| 的最\n大值。",
+   "original_excerpt": "求F = Pn k=1 |ak −ak+1| 的最大值",
+   "issue": "题面未定义 a_{n+1}；需按循环约定 a_{n+1}=a_1 理解（与 issues.json 一致）。",
+   "suggested_clarification": "补 a_{n+1}=a_1（循环下标）。",
+   "basis": "原书动机/证明自注 + AI 分类复核（existing issues.json 已有登记）",
+   "needs_math_review": true,
+   "status": "existing_issue_referenced",
+   "raw_flags": [
+    {
+     "kind": "下标歧义",
+     "severity": "medium",
+     "detail": "题面未定义 a_{n+1}；需按循环约定 a_{n+1}=a_1 理解（与 issues.json 一致）。",
+     "quote": "求F = Pn k=1 |ak −ak+1| 的最大值",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.010",
+   "occurrence_id": "wang400.v1.010",
+   "source_page": 8,
+   "kind": "implicit_domain",
+   "kind_labels": [
+    "下标歧义",
+    "定义域"
+   ],
+   "severity": "medium",
+   "original_statement": "给定整数n ≥−2，实数x1, . . . , xn ≥−1，且x1 + · · · + xn = 0。求F = Pn\ni=1 xixi+1\n的最大值与最小值。",
+   "original_excerpt": "给定整数n ≥−2，实数x1, . . . , xn ≥−1；求F = Pn i=1 xixi+1 的最大值与最小值",
+   "issue": "题面印作 n≥−2，与 n 个变量的项数矛盾；证明按正整数 n 处理（与 issues.json 一致）。；未声明 x_{n+1}；证明使用循环约定 x_{n+1}=x_1。",
+   "suggested_clarification": "把 n≥−2 订正为 n≥1（或正整数 n）。；补循环约定 x_{n+1}=x_1。",
+   "basis": "原书动机/证明自注 + AI 分类复核（existing issues.json 已有登记）",
+   "needs_math_review": true,
+   "status": "existing_issue_referenced",
+   "raw_flags": [
+    {
+     "kind": "定义域",
+     "severity": "medium",
+     "detail": "题面印作 n≥−2，与 n 个变量的项数矛盾；证明按正整数 n 处理（与 issues.json 一致）。",
+     "quote": "给定整数n ≥−2，实数x1, . . . , xn ≥−1",
+     "need_math_review": true
+    },
+    {
+     "kind": "下标歧义",
+     "severity": "medium",
+     "detail": "未声明 x_{n+1}；证明使用循环约定 x_{n+1}=x_1。",
+     "quote": "求F = Pn i=1 xixi+1 的最大值与最小值",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.011",
+   "occurrence_id": "wang400.v1.013",
+   "source_page": 10,
+   "kind": "公式抽取",
+   "kind_labels": [
+    "公式抽取"
+   ],
+   "severity": "medium",
+   "original_statement": "给定正整数n，求最大的实数λ，使对任意正整数a1, . . . , an，均有max1≤i≤n i2a2\ni ≥\nλ Pn\ni=1 a2\nai。下标按模n 理解。",
+   "original_excerpt": "λ Pn i=1 a2 ai。下标按模n 理解。",
+   "issue": "文本层右端写成「a2 / ai」两行，易读成 Σa_i²；由证明（a_{a_i}=a_1）应为复合下标 a_{a_i}²，需核对。",
+   "suggested_clarification": "按证明澄清右端为 a_{a_i}²（或写清复合下标含义）。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "公式抽取",
+     "severity": "medium",
+     "detail": "文本层右端写成「a2 / ai」两行，易读成 Σa_i²；由证明（a_{a_i}=a_1）应为复合下标 a_{a_i}²，需核对。",
+     "quote": "λ Pn i=1 a2 ai。下标按模n 理解。",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.012",
+   "occurrence_id": "wang400.v1.027",
+   "source_page": 15,
+   "kind": "条件遗漏",
+   "kind_labels": [
+    "条件遗漏"
+   ],
+   "severity": "low",
+   "original_statement": "求实数k 的最小值，使对任意不全为正的实数x1, . . . , xn 都有\nk\nn\nY\ni=1\n(x2\ni −xi + 1) ≥(x1 · · · xn)2 −x1 · · · xn + 1。",
+   "original_excerpt": "求实数k 的最小值，使对任意不全为正的实数x1, . . . , xn 都有",
+   "issue": "n 未显式声明为正整数或固定值；结论 k=(4/3)^{n−1} 依赖 n 为正整数。",
+   "suggested_clarification": "补 n 为正整数（固定 n）。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "条件遗漏",
+     "severity": "low",
+     "detail": "n 未显式声明为正整数或固定值；结论 k=(4/3)^{n−1} 依赖 n 为正整数。",
+     "quote": "求实数k 的最小值，使对任意不全为正的实数x1, . . . , xn 都有",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.013",
+   "occurrence_id": "wang400.v1.029",
+   "source_page": 16,
+   "kind": "条件遗漏",
+   "kind_labels": [
+    "条件遗漏"
+   ],
+   "severity": "medium",
+   "original_statement": "设a, b, c > 0，方程ax2 + bx + c = 0 有两个不相等的实数根。数列{an}, {bn} 满足\nb0 = ca0 > 0, b1 = ca1 −ba0 > 0, bn = aan−2 −ban−1 + can (n ≥2)。\n若bn > 0，是否有an > 0？证明结论。",
+   "original_excerpt": "若bn > 0，是否有an > 0？证明结论。",
+   "issue": "「若 b_n>0」未量化（所有 n 还是某个 n）；证明按「各项 b_n>0」作答，并说明仅单个 b_n>0 时结论不成立（a=c=1,b=3,(1,4,−1,−1)）。",
+   "suggested_clarification": "把“若 b_n>0”量化为“若对所有 n≥0 均有 b_n>0”。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "条件遗漏",
+     "severity": "medium",
+     "detail": "「若 b_n>0」未量化（所有 n 还是某个 n）；证明按「各项 b_n>0」作答，并说明仅单个 b_n>0 时结论不成立（a=c=1,b=3,(1,4,−1,−1)）。",
+     "quote": "若bn > 0，是否有an > 0？证明结论。",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.014",
+   "occurrence_id": "wang400.v1.032",
+   "source_page": 18,
+   "kind": "条件遗漏",
+   "kind_labels": [
+    "条件遗漏"
+   ],
+   "severity": "high",
+   "original_statement": "设xi ∈(0, 1)，令σ : {1, . . . , n} →{1, . . . , n}。原卷要求证明\nX\ni\n1\n1 −xi\n≥\n\u0012\n1 +\nP\ni xi\nn\n\u0013 X\ni\n1\n1 −xixσ(i)\n.",
+   "original_excerpt": "令σ : {1, . . . , n} →{1, . . . , n}。原卷要求证明",
+   "issue": "σ 只声明为任意映射，未要求是排列；此时命题为假（证明给出反例）。需限制 σ 为 {1,…,n} 的排列。",
+   "suggested_clarification": "补 σ 是 {1,…,n} 的排列（若允许任意映射，命题为假）。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "条件遗漏",
+     "severity": "high",
+     "detail": "σ 只声明为任意映射，未要求是排列；此时命题为假（证明给出反例）。需限制 σ 为 {1,…,n} 的排列。",
+     "quote": "令σ : {1, . . . , n} →{1, . . . , n}。原卷要求证明",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.015",
+   "occurrence_id": "wang400.v1.033",
+   "source_page": 19,
+   "kind": "条件遗漏",
+   "kind_labels": [
+    "条件遗漏"
+   ],
+   "severity": "medium",
+   "original_statement": "求实数r，使任意n ≥2 个正数x1, . . . , xn 在Qn\ni=1 xi = 1 时均有Pn\ni=1 1/xi ≤\nPn\ni=1 xr\ni。（原卷乘积号后漏印xi。）",
+   "original_excerpt": "求实数r，使任意n ≥2 个正数x1, . . . , xn 在Qn i=1 xi = 1 时均有",
+   "issue": "未说明 r 是否可依赖 n；证明先给固定 n 的答案 r≤−1 或 r≥n−1，再取对所有 n 的交集 r≤−1。",
+   "suggested_clarification": "明确 r 是否允许依赖 n；若要求对所有 n 的统一 r，应写明。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "条件遗漏",
+     "severity": "medium",
+     "detail": "未说明 r 是否可依赖 n；证明先给固定 n 的答案 r≤−1 或 r≥n−1，再取对所有 n 的交集 r≤−1。",
+     "quote": "求实数r，使任意n ≥2 个正数x1, . . . , xn 在Qn i=1 xi = 1 时均有",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.016",
+   "occurrence_id": "wang400.v1.033",
+   "source_page": 19,
+   "kind": "排版疑似",
+   "kind_labels": [
+    "排版疑似"
+   ],
+   "severity": "low",
+   "original_statement": "求实数r，使任意n ≥2 个正数x1, . . . , xn 在Qn\ni=1 xi = 1 时均有Pn\ni=1 1/xi ≤\nPn\ni=1 xr\ni。（原卷乘积号后漏印xi。）",
+   "original_excerpt": "（原卷乘积号后漏印xi。）",
+   "issue": "题面自注原卷乘积号后漏印 x_i；所给文本已补为 ∏_{i=1}^n x_i=1，但原印刷缺口仍在。",
+   "suggested_clarification": "依原卷补回乘积号后的 x_i（保留校勘自注）。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "排版疑似",
+     "severity": "low",
+     "detail": "题面自注原卷乘积号后漏印 x_i；所给文本已补为 ∏_{i=1}^n x_i=1，但原印刷缺口仍在。",
+     "quote": "（原卷乘积号后漏印xi。）",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.017",
+   "occurrence_id": "wang400.v1.042",
+   "source_page": 23,
+   "kind": "分母为零",
+   "kind_labels": [
+    "分母为零"
+   ],
+   "severity": "medium",
+   "original_statement": "给定整数n ≥4，xi ∈[0, 1]，P xi = n −1。求Pn\ni=1\n∥xi∥·∥xi+1∥\nxixi+1\n的最大值。按循环下\n标，∥x∥表示到最近整数的距离。",
+   "original_excerpt": "给定整数n ≥4，xi ∈[0, 1]，P xi = n −1。求Pn i=1 ∥xi∥·∥xi+1∥ xixi+1 的最大值",
+   "issue": "只给 x_i∈[0,1]，但目标含 x_i x_{i+1} 为分母；当 x_i=0 或 x_{i+1}=0 时无定义（证明亦自注分式要求 x_i>0）。需补 x_i>0 或约定分支。",
+   "suggested_clarification": "补 x_i>0，或声明只考虑所有分母非零的 x_i。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "分母为零",
+     "severity": "medium",
+     "detail": "只给 x_i∈[0,1]，但目标含 x_i x_{i+1} 为分母；当 x_i=0 或 x_{i+1}=0 时无定义（证明亦自注分式要求 x_i>0）。需补 x_i>0 或约定分支。",
+     "quote": "给定整数n ≥4，xi ∈[0, 1]，P xi = n −1。求Pn i=1 ∥xi∥·∥xi+1∥ xixi+1 的最大值",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.018",
+   "occurrence_id": "wang400.v1.051",
+   "source_page": 27,
+   "kind": "排版疑似",
+   "kind_labels": [
+    "排版疑似"
+   ],
+   "severity": "medium",
+   "original_statement": "给定正整数m, n > 2，求最小实数C，使任意实数a1, . . . , an 中总有i < j 满足\n|ai −aj| |m −aiaj| ≤C\n\u0000m(ai −aj)2 + (m + aiaj)2\u0001\n.",
+   "original_excerpt": "原卷此题下另有孤立的“a11 = a1”",
+   "issue": "证明末指原卷此题下混入孤立公式「a_{11}=a_1」；若视为 n≥11 时的附加条件则答案变为 0，与正文「任意实数」冲突。",
+   "suggested_clarification": "删除孤立的 a_{11}=a_1，或说明其适用条件（n≥11）。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "排版疑似",
+     "severity": "medium",
+     "detail": "证明末指原卷此题下混入孤立公式「a_{11}=a_1」；若视为 n≥11 时的附加条件则答案变为 0，与正文「任意实数」冲突。",
+     "quote": "原卷此题下另有孤立的“a11 = a1”",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.019",
+   "occurrence_id": "wang400.v1.089",
+   "source_page": 44,
+   "kind": "定义域",
+   "kind_labels": [
+    "定义域"
+   ],
+   "severity": "low",
+   "original_statement": "给定正整数m ≥n，求最大c1 和最小c2，使任意和为m 的n 个非整数正实数xi 都\n满足c1 ≤P\ni{xi}/xi ≤c2。",
+   "original_excerpt": "给定正整数m ≥n，求最大c1 和最小c2，使任意和为m 的n 个非整数正实数xi",
+   "issue": "当 n=1 时不存在「和为整数 m 的非整数正实数 x_1」，可行集为空，c_1,c_2 无意义；证明自注以下设 n≥2，题面未排除 n=1。",
+   "suggested_clarification": "补 n≥2 以排除可行集为空。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "定义域",
+     "severity": "low",
+     "detail": "当 n=1 时不存在「和为整数 m 的非整数正实数 x_1」，可行集为空，c_1,c_2 无意义；证明自注以下设 n≥2，题面未排除 n=1。",
+     "quote": "给定正整数m ≥n，求最大c1 和最小c2，使任意和为m 的n 个非整数正实数xi",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.020",
+   "occurrence_id": "wang400.v2.005",
+   "source_page": 54,
+   "kind": "定义域",
+   "kind_labels": [
+    "定义域"
+   ],
+   "severity": "medium",
+   "original_statement": "设x1, . . . , x20 是自然数，且P x2\ni = 520。求S = P x3\ni 的最值。",
+   "original_excerpt": "设x1, . . . , x20 是自然数，且P x2 i = 520。求S = P x3 i 的最值。",
+   "issue": "“自然数”是否包含0未说明；证明同时讨论含0时最大值10864与从1起算时最大值10714两个不同答案。",
+   "suggested_clarification": "明确自然数是否含 0（两种约定答案不同）。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "定义域",
+     "severity": "medium",
+     "detail": "“自然数”是否包含0未说明；证明同时讨论含0时最大值10864与从1起算时最大值10714两个不同答案。",
+     "quote": "设x1, . . . , x20 是自然数，且P x2 i = 520。求S = P x3 i 的最值。",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.021",
+   "occurrence_id": "wang400.v2.039",
+   "source_page": 72,
+   "kind": "定义域",
+   "kind_labels": [
+    "定义域"
+   ],
+   "severity": "medium",
+   "original_statement": "求最大的正整数n，使任意ai ∈[0, 1] 都有Pn\ni=1\n√1 −ai/ai ≤1/(a1 · · · an)。",
+   "original_excerpt": "求最大的正整数n，使任意ai ∈[0, 1] 都有Pn i=1 √1 −ai/ai ≤1/(a1 · · · an)。",
+   "issue": "a_i∈[0,1]含端点0，此时√(1−a_i)/a_i及右端1/(a1⋯an)均无定义；动机说明应按清分母后的连续形式理解，题面未写明。",
+   "suggested_clarification": "把 a_i∈[0,1] 改为 a_i∈(0,1]（或说明仅按清分母后的连续形式理解）。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "定义域",
+     "severity": "medium",
+     "detail": "a_i∈[0,1]含端点0，此时√(1−a_i)/a_i及右端1/(a1⋯an)均无定义；动机说明应按清分母后的连续形式理解，题面未写明。",
+     "quote": "求最大的正整数n，使任意ai ∈[0, 1] 都有Pn i=1 √1 −ai/ai ≤1/(a1 · · · an)。",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.022",
+   "occurrence_id": "wang400.v2.048",
+   "source_page": 76,
+   "kind": "排版疑似",
+   "kind_labels": [
+    "排版疑似"
+   ],
+   "severity": "high",
+   "original_statement": "设x1, . . . , xm, y1, . . . , yn 为正实数，X = P xi，Y = P yj。原题要求证明\n2XY\nm\nX\ni=1\nn\nX\nj=1\n|xi −yj| ≤X2\nn\nX\ni,j=1\n|yi −yj| + Y 2\nm\nX\ni,j=1\n|xi −xj|.",
+   "original_excerpt": "2XY ... |xi −yj| ≤X2 ... |yi −yj| + Y 2 ... |xi −xj|",
+   "issue": "原题不等号方向错误：取m=n=1,x1=1,y1=2时左端2XY|x1−y1|=4、右端=0。证明指出应将“≤”改为“≥”才成立。",
+   "suggested_clarification": "把题面不等号方向由 ≤ 订正为 ≥。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "排版疑似",
+     "severity": "high",
+     "detail": "原题不等号方向错误：取m=n=1,x1=1,y1=2时左端2XY|x1−y1|=4、右端=0。证明指出应将“≤”改为“≥”才成立。",
+     "quote": "2XY ... |xi −yj| ≤X2 ... |yi −yj| + Y 2 ... |xi −xj|",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.023",
+   "occurrence_id": "wang400.v2.049",
+   "source_page": 77,
+   "kind": "条件遗漏",
+   "kind_labels": [
+    "条件遗漏"
+   ],
+   "severity": "high",
+   "original_statement": "设n ≥3，x1 + · · · + xn = 1，求\nF = x1x2x3 + x2x3x4 + · · · + xnx1x2\n的最大值。",
+   "original_excerpt": "设n ≥3，x1 + · · · + xn = 1，求 F = x1x2x3 + x2x3x4 + · · · + xnx1x2 的最大值。",
+   "issue": "未给x_i的取值范围；按原文允许负值时取x1=x2=−t,x3=1+2t（其余0）得F→+∞，故无最大值。补充x_i≥0后才有答案1/9,1/16,1/25,1/27。",
+   "suggested_clarification": "补 x_i≥0；原题若允许负值则无最大值。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "条件遗漏",
+     "severity": "high",
+     "detail": "未给x_i的取值范围；按原文允许负值时取x1=x2=−t,x3=1+2t（其余0）得F→+∞，故无最大值。补充x_i≥0后才有答案1/9,1/16,1/25,1/27。",
+     "quote": "设n ≥3，x1 + · · · + xn = 1，求 F = x1x2x3 + x2x3x4 + · · · + xnx1x2 的最大值。",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.024",
+   "occurrence_id": "wang400.v2.050",
+   "source_page": 78,
+   "kind": "条件遗漏",
+   "kind_labels": [
+    "条件遗漏"
+   ],
+   "severity": "medium",
+   "original_statement": "设x1, . . . , xn > 0（n ≥3），和为1，求F = Pn\ni=1 xi(xi+1 + xi+2) 的最大值，下标循\n环。",
+   "original_excerpt": "设x1, . . . , xn > 0（n ≥3），和为1，求F = Pn i=1 xi(xi+1 + xi+2) 的最大值",
+   "issue": "n≥7且要求x_i>0时上确界1/3不可达（只能逼近），题目所问“最大值”不存在；需分n≤6与n≥7说明或改问上确界。",
+   "suggested_clarification": "把“最大值”改为“上确界”，或限定 n≤6；n≥7 时上确界不可达。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "条件遗漏",
+     "severity": "medium",
+     "detail": "n≥7且要求x_i>0时上确界1/3不可达（只能逼近），题目所问“最大值”不存在；需分n≤6与n≥7说明或改问上确界。",
+     "quote": "设x1, . . . , xn > 0（n ≥3），和为1，求F = Pn i=1 xi(xi+1 + xi+2) 的最大值",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.025",
+   "occurrence_id": "wang400.v2.063",
+   "source_page": 84,
+   "kind": "分母为零",
+   "kind_labels": [
+    "分母为零"
+   ],
+   "severity": "low",
+   "original_statement": "求最小正数k，使任意正整数n 均存在非负实数xi，P xi = 1，且\nx2\n1\nx1 + · · · + xn\n+\nx2\n2\nx2 + · · · + xn\n+ · · · + x2\nn\nxn\n≤k\nn.",
+   "original_excerpt": "存在非负实数xi，P xi = 1，且 x2 1 x1 + · · · + xn ≤k n",
+   "issue": "变量允许为非负且仅规定和为1，x_n可为0使末项x_n²/x_n及前面若干分母为0；证明中写“各分母有定义时”。",
+   "suggested_clarification": "补 x_i>0（或约定所有分母非零）；否则单独处理 x_n=0。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "分母为零",
+     "severity": "low",
+     "detail": "变量允许为非负且仅规定和为1，x_n可为0使末项x_n²/x_n及前面若干分母为0；证明中写“各分母有定义时”。",
+     "quote": "存在非负实数xi，P xi = 1，且 x2 1 x1 + · · · + xn ≤k n",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.026",
+   "occurrence_id": "wang400.v2.064",
+   "source_page": 84,
+   "kind": "公式抽取",
+   "kind_labels": [
+    "公式抽取"
+   ],
+   "severity": "low",
+   "original_statement": "设正整数a1, . . . , an 满足Pn\ni=1 1/ai = 1，求证maxi ai ≤n2n−1。",
+   "original_excerpt": "求证maxi ai ≤n2n−1。",
+   "issue": "结论右端“n2n−1”的指数层级在文本层丢失，可能是n^{2^{n−1}}（由证明归纳所得）而非n·2^{n−1}，存在实质歧义。",
+   "suggested_clarification": "恢复指数层级为 n^{2^{n−1}}（需回原卷核对）。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "公式抽取",
+     "severity": "low",
+     "detail": "结论右端“n2n−1”的指数层级在文本层丢失，可能是n^{2^{n−1}}（由证明归纳所得）而非n·2^{n−1}，存在实质歧义。",
+     "quote": "求证maxi ai ≤n2n−1。",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.027",
+   "occurrence_id": "wang400.v2.080",
+   "source_page": 93,
+   "kind": "条件遗漏",
+   "kind_labels": [
+    "条件遗漏"
+   ],
+   "severity": "medium",
+   "original_statement": "给定正整数n，非负实数x0, . . . , xn 满足xi + xi+1 + xi+2 ≤1（0 ≤i ≤n −2），求\nF = Pn\ni=0\n\u0000n\ni\n\u0001\nxi 的最大值。",
+   "original_excerpt": "给定正整数n，非负实数x0, . . . , xn 满足xi + xi+1 + xi+2 ≤1（0 ≤i ≤n −2）",
+   "issue": "只写正整数n，未排除n=1；n=1时约束下标范围0≤i≤−1为空，Σ_{i=0}^1C(1,i)x_i=x0+x1无上界，最大值不存在。证明也注明“n=1时没有约束，故无上界”。",
+   "suggested_clarification": "补 n≥2（n=1 时无约束、无上界）。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "条件遗漏",
+     "severity": "medium",
+     "detail": "只写正整数n，未排除n=1；n=1时约束下标范围0≤i≤−1为空，Σ_{i=0}^1C(1,i)x_i=x0+x1无上界，最大值不存在。证明也注明“n=1时没有约束，故无上界”。",
+     "quote": "给定正整数n，非负实数x0, . . . , xn 满足xi + xi+1 + xi+2 ≤1（0 ≤i ≤n −2）",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.028",
+   "occurrence_id": "wang400.v2.095",
+   "source_page": 102,
+   "kind": "下标歧义",
+   "kind_labels": [
+    "下标歧义"
+   ],
+   "severity": "low",
+   "original_statement": "已知复数z1, . . . , z2023 的和为零，求P2023\ni=1 |z3\ni −1| 的最小值。原题首行末下标印为\n203，按求和上限订正为2023。",
+   "original_excerpt": "原题首行末下标印为 203，按求和上限订正为2023。",
+   "issue": "题面自注首行末下标原印为203，与求和上限及条件中的2023不一致；编者已按求和上限订正。",
+   "suggested_clarification": "已按求和上限将原印 203 订正为 2023；保留校勘注。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": false,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "下标歧义",
+     "severity": "low",
+     "detail": "题面自注首行末下标原印为203，与求和上限及条件中的2023不一致；编者已按求和上限订正。",
+     "quote": "原题首行末下标印为 203，按求和上限订正为2023。",
+     "need_math_review": false
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.029",
+   "occurrence_id": "wang400.v3.005",
+   "source_page": 109,
+   "kind": "公式抽取",
+   "kind_labels": [
+    "公式抽取"
+   ],
+   "severity": "medium",
+   "original_statement": "设xi ∈R，求证\nX\n1≤i,j≤n\n2∥xi−xj∥≤\nX\n1≤i,j≤n\n2∥xi−xj+1/2∥。\n原卷左端下标有缺字，两端均按所有有序对求和，∥x∥表示到最近整数的距离。",
+   "original_excerpt": "原卷左端下标有缺字，两端均按所有有序对求和",
+   "issue": "题面明言原卷求和下标有缺字，数据以“所有有序对求和”补释，具体下标范围需回原卷核对。",
+   "suggested_clarification": "回原卷补全左端求和下标，并明确按所有有序对求和。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "公式抽取",
+     "severity": "medium",
+     "detail": "题面明言原卷求和下标有缺字，数据以“所有有序对求和”补释，具体下标范围需回原卷核对。",
+     "quote": "原卷左端下标有缺字，两端均按所有有序对求和",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.030",
+   "occurrence_id": "wang400.v3.010",
+   "source_page": 111,
+   "kind": "下标歧义",
+   "kind_labels": [
+    "下标歧义"
+   ],
+   "severity": "medium",
+   "original_statement": "给定整数n ≥2，求最小正数λ(n)，使对任意和为1 的实数x1, . . . , xn（原卷变量表\n末项写作xm，按公式取m = n），有\nλ(n)\n X\ni\nx2\ni\n!3\n≥\n X\ni\n|xi+1 −xi|\n!2 X\ni<j\n(xi −xj)2,\nxn+1 = x1.",
+   "original_excerpt": "（原卷变量表末项写作xm，按公式取m = n）",
+   "issue": "原卷变量表末项记作 xm，与题中 m 冲突；数据按公式取 m=n 补释。",
+   "suggested_clarification": "把变量表末项 x_m 订正为 x_n（按公式 m=n）。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "下标歧义",
+     "severity": "medium",
+     "detail": "原卷变量表末项记作 xm，与题中 m 冲突；数据按公式取 m=n 补释。",
+     "quote": "（原卷变量表末项写作xm，按公式取m = n）",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.031",
+   "occurrence_id": "wang400.v3.029",
+   "source_page": 120,
+   "kind": "公式抽取",
+   "kind_labels": [
+    "公式抽取"
+   ],
+   "severity": "medium",
+   "original_statement": "给定奇素数p，实数a1, . . . , ap 满足P ai = 0, P a2\ni = 1（原卷“平方为1”按平方\n和理解）。下标按模p 计算，令ci = Pp\nj=1(aij −a(i+1)j)2。求最大实数λ 使max1≤i≤p ci ≥λ。",
+   "original_excerpt": "原卷“平方为1”按平方和理解",
+   "issue": "原卷条件“平方为1”表述含混，数据按 Σai²=1 理解；需回原卷确认。",
+   "suggested_clarification": "把“平方为1”澄清为 Σ a_i²=1。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "公式抽取",
+     "severity": "medium",
+     "detail": "原卷条件“平方为1”表述含混，数据按 Σai²=1 理解；需回原卷确认。",
+     "quote": "原卷“平方为1”按平方和理解",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.032",
+   "occurrence_id": "wang400.v3.063",
+   "source_page": 136,
+   "kind": "条件遗漏",
+   "kind_labels": [
+    "条件遗漏"
+   ],
+   "severity": "medium",
+   "original_statement": "给定整数0 ≤m ≤n−2，求最小实数C，使对任意和为n 的非负实数ai 有|T| ≤m，\n其中T = {i : aiai+1 > C}, an+1 = a1。（原题只写m ≤n −2，若m < 0 显然无解。）",
+   "original_excerpt": "（原题只写m ≤ n −2，若m < 0 显然无解。）",
+   "issue": "原卷只写 m≤n−2 未限定 m≥0；数据补“整数 0≤m≤n−2”，m<0 时无解。",
+   "suggested_clarification": "补整数 m 的范围 0≤m≤n−2。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "条件遗漏",
+     "severity": "medium",
+     "detail": "原卷只写 m≤n−2 未限定 m≥0；数据补“整数 0≤m≤n−2”，m<0 时无解。",
+     "quote": "（原题只写m ≤ n −2，若m < 0 显然无解。）",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.033",
+   "occurrence_id": "wang400.v3.066",
+   "source_page": 137,
+   "kind": "定义域",
+   "kind_labels": [
+    "定义域"
+   ],
+   "severity": "low",
+   "original_statement": "设ai ≥n −1 −\n√\nn2 −n + 1，1 ≤i ≤n，且P ai = n。求证P 1/a2\ni ≥n。（分式有\n意义时ai ̸= 0。）",
+   "original_excerpt": "（分式有意义时ai ̸= 0。）",
+   "issue": "下界允许 ai=0 而式子含 1/ai²；数据以“分式有意义时 ai≠0”补注，需明确排除零值。",
+   "suggested_clarification": "补 a_i>0，或在分式定义域内讨论（a_i≠0）。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "定义域",
+     "severity": "low",
+     "detail": "下界允许 ai=0 而式子含 1/ai²；数据以“分式有意义时 ai≠0”补注，需明确排除零值。",
+     "quote": "（分式有意义时ai ̸= 0。）",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.034",
+   "occurrence_id": "wang400.v3.076",
+   "source_page": 141,
+   "kind": "排版疑似",
+   "kind_labels": [
+    "排版疑似"
+   ],
+   "severity": "low",
+   "original_statement": "令r2(k) 为不整除正整数k 的最小二的幂，例如\nr2(12) = 8, r2(48) = 32, r2(1) = 2\n（原卷第二例误作5）。求最小正整数n，使任意和为一的实数x1, . . . , xn 满足\nn\nX\ni\nx2\ni +\nX\ni<j\nr2(j −i)xixj ≥2025。",
+   "original_excerpt": "原卷第二例误作5",
+   "issue": "原卷 r2 的第二个例子误作 5，数据已按定义更正为 r2(48)=32；原文数值需回看。",
+   "suggested_clarification": "按定义把例子 r_2(48) 订正为 32（原卷误作 5）。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": false,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "排版疑似",
+     "severity": "low",
+     "detail": "原卷 r2 的第二个例子误作 5，数据已按定义更正为 r2(48)=32；原文数值需回看。",
+     "quote": "原卷第二例误作5",
+     "need_math_review": false
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.035",
+   "occurrence_id": "wang400.v3.082",
+   "source_page": 145,
+   "kind": "下标歧义",
+   "kind_labels": [
+    "下标歧义"
+   ],
+   "severity": "medium",
+   "original_statement": "记n = 22025 −1，实数ai 满足Pn\ni=1 ai = Pn\ni=1 a2\ni = 1。求F = Pn\ni=1 aia2i 的最小值\n（原卷未写下标约定，此处按模n 解释）。",
+   "original_excerpt": "（原卷未写下标约定，此处按模n 解释）",
+   "issue": "题面 Σai a_{2i} 在 i>n/2 时下标越界，原卷未写；数据按模 n 补释。",
+   "suggested_clarification": "补下标按模 n 的约定。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "下标歧义",
+     "severity": "medium",
+     "detail": "题面 Σai a_{2i} 在 i>n/2 时下标越界，原卷未写；数据按模 n 补释。",
+     "quote": "（原卷未写下标约定，此处按模n 解释）",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.036",
+   "occurrence_id": "wang400.v3.091",
+   "source_page": 150,
+   "kind": "条件遗漏",
+   "kind_labels": [
+    "条件遗漏"
+   ],
+   "severity": "low",
+   "original_statement": "给定整数n ≥4，考虑和为n 且每个都不是整数的正实数x1, . . . , xn，求F =\nP\ni xi{xi}/(xi + 1) 的最大值与最小值。",
+   "original_excerpt": "求F =Σxi{xi}/(xi + 1) 的最大值与最小值",
+   "issue": "题面写“求最大值与最小值”，但在 xi 均非整数时其上、下界均不可达，只有上/下确界；证明末亦指出最值不存在。",
+   "suggested_clarification": "把“最大值与最小值”改为“上确界与下确界”，或说明取不到。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "条件遗漏",
+     "severity": "low",
+     "detail": "题面写“求最大值与最小值”，但在 xi 均非整数时其上、下界均不可达，只有上/下确界；证明末亦指出最值不存在。",
+     "quote": "求F =Σxi{xi}/(xi + 1) 的最大值与最小值",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.037",
+   "occurrence_id": "wang400.v3.094",
+   "source_page": 152,
+   "kind": "条件遗漏",
+   "kind_labels": [
+    "条件遗漏"
+   ],
+   "severity": "medium",
+   "original_statement": "给定整数n ≥2，正实数ai 满足P\ni ai = n，求F = P\ni 1/(ai max{ai, ai+1}) 的最小\n值（原卷漏写循环约定，此处an+1 = a1）。",
+   "original_excerpt": "（原卷漏写循环约定，此处an+1 = a1）",
+   "issue": "原卷漏写下标循环约定，数据补 an+1=a1；否则 F 的末项分母无定义。",
+   "suggested_clarification": "补循环约定 a_{n+1}=a_1。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "条件遗漏",
+     "severity": "medium",
+     "detail": "原卷漏写下标循环约定，数据补 an+1=a1；否则 F 的末项分母无定义。",
+     "quote": "（原卷漏写循环约定，此处an+1 = a1）",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.038",
+   "occurrence_id": "wang400.v3.099",
+   "source_page": 155,
+   "kind": "条件遗漏",
+   "kind_labels": [
+    "条件遗漏"
+   ],
+   "severity": "medium",
+   "original_statement": "原卷给定正整数n，若f : {1, . . . , n} →N+ 满足f(1) ≤· · · ≤f(n) ≤n + f(1)，且\nf(f(i)) ≤n + i −1（原卷写1 ≤i ̸= n，按1 ≤i < n 理解），证明P\ni f(i) ≤n2。",
+   "original_excerpt": "原题须补充n ≥2。若n = 1，取f(1) = 2 即为反例。",
+   "issue": "原题未限定 n≥2；n=1 时取 f(1)=2 为反例（f(f(1)) 越出定义域）。证明中补 n≥2。",
+   "suggested_clarification": "补 n≥2。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "条件遗漏",
+     "severity": "medium",
+     "detail": "原题未限定 n≥2；n=1 时取 f(1)=2 为反例（f(f(1)) 越出定义域）。证明中补 n≥2。",
+     "quote": "原题须补充n ≥2。若n = 1，取f(1) = 2 即为反例。",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.039",
+   "occurrence_id": "wang400.v3.099",
+   "source_page": 155,
+   "kind": "下标歧义",
+   "kind_labels": [
+    "下标歧义"
+   ],
+   "severity": "medium",
+   "original_statement": "原卷给定正整数n，若f : {1, . . . , n} →N+ 满足f(1) ≤· · · ≤f(n) ≤n + f(1)，且\nf(f(i)) ≤n + i −1（原卷写1 ≤i ̸= n，按1 ≤i < n 理解），证明P\ni f(i) ≤n2。",
+   "original_excerpt": "（原卷写1 ≤i ̸= n，按1 ≤i < n理解）",
+   "issue": "条件 f(f(i))≤n+i−1 的定义域原写作 1≤i≠n，数据按 1≤i<n 理解。",
+   "suggested_clarification": "把 1≤i≠n 订正为 1≤i<n。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "下标歧义",
+     "severity": "medium",
+     "detail": "条件 f(f(i))≤n+i−1 的定义域原写作 1≤i≠n，数据按 1≤i<n 理解。",
+     "quote": "（原卷写1 ≤i ̸= n，按1 ≤i < n理解）",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.040",
+   "occurrence_id": "wang400.v4.026",
+   "source_page": 176,
+   "kind": "条件遗漏",
+   "kind_labels": [
+    "条件遗漏"
+   ],
+   "severity": "high",
+   "original_statement": "原题设正整数q 不为完全平方数，求证存在正实数c，使对任意正整数n，{nq1/3} +\n{nq2/3} ≥cn−1/2。",
+   "original_excerpt": "原题取q = 8 时左边为零，故应将“完全平方数”改为“完全立方数”。",
+   "issue": "原题仅要求q不是完全平方数，不足以排除q=8（此时 q^{1/3}=2、q^{2/3}=4，两小数部分均为0，命题不成立）；应为非完全立方数，原题面未改。",
+   "suggested_clarification": "把“非完全平方数”改为“非完全立方数”（q=8 反例）。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "条件遗漏",
+     "severity": "high",
+     "detail": "原题仅要求q不是完全平方数，不足以排除q=8（此时 q^{1/3}=2、q^{2/3}=4，两小数部分均为0，命题不成立）；应为非完全立方数，原题面未改。",
+     "quote": "原题取q = 8 时左边为零，故应将“完全平方数”改为“完全立方数”。",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.041",
+   "occurrence_id": "wang400.v4.032",
+   "source_page": 181,
+   "kind": "条件遗漏",
+   "kind_labels": [
+    "条件遗漏"
+   ],
+   "severity": "medium",
+   "original_statement": "给定整数n ≥2，非负实数xi 满足P xi = n。以⟨x⟩表示最接近x 的整数，小数部\n分为1/2 时取⌊x⌋。求P\ni̸=j xi⟨xj⟩的最大值。",
+   "original_excerpt": "按原题舍入规则，n ≥3 时没有最大值，上式右端是上确界。",
+   "issue": "按题设“半整数向下取整”的规则，n≥3时最大值不存在：上界只能在 H 个 xi→3/2+ 时逼近，取不到；题面仍称“求最大值”，应改为求上确界或调整舍入规则。",
+   "suggested_clarification": "把最大值改为上确界，或调整舍入规则使最大值可取。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "条件遗漏",
+     "severity": "medium",
+     "detail": "按题设“半整数向下取整”的规则，n≥3时最大值不存在：上界只能在 H 个 xi→3/2+ 时逼近，取不到；题面仍称“求最大值”，应改为求上确界或调整舍入规则。",
+     "quote": "按原题舍入规则，n ≥3 时没有最大值，上式右端是上确界。",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.042",
+   "occurrence_id": "wang400.v4.044",
+   "source_page": 192,
+   "kind": "条件遗漏",
+   "kind_labels": [
+    "条件遗漏"
+   ],
+   "severity": "high",
+   "original_statement": "设a1 ≥a2 ≥· · · ≥an ≥0，下标循环，求证\n \n1\nn\nn\nX\ni=1\nY\nj̸=i\naj\n!2\n≤\n \n1\nn\nn\nX\ni=1\naiai+1\n!n−1\n.",
+   "original_excerpt": "当n = 2 时原式要求(a1 +a2)2/4 ≤a1a2，例如2, 1 不满足。故此题应补n ≥3。",
+   "issue": "原题未要求 n≥3；n=2 时原式要求 (a1+a2)²/4≤a1a2，取(a1,a2)=(2,1) 即不成立。证明亦指出应补 n≥3。",
+   "suggested_clarification": "补 n≥3（n=2 有反例 (2,1)）。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "条件遗漏",
+     "severity": "high",
+     "detail": "原题未要求 n≥3；n=2 时原式要求 (a1+a2)²/4≤a1a2，取(a1,a2)=(2,1) 即不成立。证明亦指出应补 n≥3。",
+     "quote": "当n = 2 时原式要求(a1 +a2)2/4 ≤a1a2，例如2, 1 不满足。故此题应补n ≥3。",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.043",
+   "occurrence_id": "wang400.v4.049",
+   "source_page": 196,
+   "kind": "公式抽取",
+   "kind_labels": [
+    "公式抽取"
+   ],
+   "severity": "medium",
+   "original_statement": "设aji（1 ≤j ≤m, 1 ≤i ≤n）为正数，kj ≥1, P\nj 1/kj = m −1。原题左边内层印\n为求和，取m = 2, n = 1, k1 = k2 = 2 且两数均为1 时给出2 ≤1，故订正为乘积。求证\nX\n1≤x1,...,xm≤n\nn|x1+···+xm\nm\nY\nj=1\najxj ≤\nm\nY\nj=1\n n\nX\ni=1\na\nkj\nji\n!1/kj\n.",
+   "original_excerpt": "原题左边内层印为求和，取m = 2, n = 1, k1 = k2 = 2 且两数均为1 时给出2 ≤1，故订正为乘积。",
+   "issue": "题面自注原书左边内层印为“求和”，但取 m=2,n=1,k1=k2=2 且两数均为1 时给出 2≤1，应为乘积；现文本已注明订正。",
+   "suggested_clarification": "把左边内层“求和”订正为“乘积”。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "公式抽取",
+     "severity": "medium",
+     "detail": "题面自注原书左边内层印为“求和”，但取 m=2,n=1,k1=k2=2 且两数均为1 时给出 2≤1，应为乘积；现文本已注明订正。",
+     "quote": "原题左边内层印为求和，取m = 2, n = 1, k1 = k2 = 2 且两数均为1 时给出2 ≤1，故订正为乘积。",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.044",
+   "occurrence_id": "wang400.v4.060",
+   "source_page": 206,
+   "kind": "公式抽取",
+   "kind_labels": [
+    "公式抽取"
+   ],
+   "severity": "low",
+   "original_statement": "设a1, . . . , an 为正整数，且F = Qn\ni=1(1 + 1/ai) < 2。求证F ≤2 −1/22n−1。",
+   "original_excerpt": "求证F ≤2 −1/22n−1。",
+   "issue": "题面中的界“2−1/22n−1”以及证明中的 ri=22i−1、Rj=22j−1 均为上标丢失，应读作 1/2^{2n−1}、2^{2i−1}、2^{2j−1}；否则与证明的平方差公式 r_i=2^{2i−1} 不一致。",
+   "suggested_clarification": "恢复上标：1/2^{2n−1}、r_i=2^{2i−1}、R_j=2^{2j−1}。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "公式抽取",
+     "severity": "low",
+     "detail": "题面中的界“2−1/22n−1”以及证明中的 ri=22i−1、Rj=22j−1 均为上标丢失，应读作 1/2^{2n−1}、2^{2i−1}、2^{2j−1}；否则与证明的平方差公式 r_i=2^{2i−1} 不一致。",
+     "quote": "求证F ≤2 −1/22n−1。",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.045",
+   "occurrence_id": "wang400.v4.064",
+   "source_page": 208,
+   "kind": "条件遗漏",
+   "kind_labels": [
+    "条件遗漏"
+   ],
+   "severity": "medium",
+   "original_statement": "设N 为奇数，ω = e2πi/N，多项式f(x) = PN−1\ni=1 aixi, ai ∈{−1, 1}。证明存在0 ≤\nk < N 使|f(ωk)| ≥\n√\nN。（须取N ≥3；N = 1 时空和为零。）",
+   "original_excerpt": "（须取N ≥3；N = 1 时空和为零。）",
+   "issue": "题设仅说 N 为奇数，包含 N=1；此时空和 f≡0，√N=1，结论不成立。证明已注明须取 N≥3。",
+   "suggested_clarification": "补 N≥3（N=1 时空和反例）。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "条件遗漏",
+     "severity": "medium",
+     "detail": "题设仅说 N 为奇数，包含 N=1；此时空和 f≡0，√N=1，结论不成立。证明已注明须取 N≥3。",
+     "quote": "（须取N ≥3；N = 1 时空和为零。）",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.046",
+   "occurrence_id": "wang400.v4.079",
+   "source_page": 222,
+   "kind": "公式抽取",
+   "kind_labels": [
+    "公式抽取"
+   ],
+   "severity": "medium",
+   "original_statement": "设p, q 为两个互素的奇素数。求证\np\nX\nm=1\nq\nX\nn=1\n2\ncos 2mπ\np\n+ cos 2nπ\nq\n≤pq(|p −q| + 1).",
+   "original_excerpt": "2cos 2mπp+ cos 2nπq≤pq(|p −q| + 1)",
+   "issue": "左边余弦和被抽取为不带绝对值的 2cos(2mπ/p)+cos(2nπ/q)：若按字面，完整剩余系上双重和恒为0，命题退化；而证明定义 F 并证 |F−1|≤|p−q|，说明原式应是平均绝对值（绝对值号在文本层丢失）。",
+   "suggested_clarification": "恢复绝对值/平均的写法（按证明应为平均绝对值）。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "公式抽取",
+     "severity": "medium",
+     "detail": "左边余弦和被抽取为不带绝对值的 2cos(2mπ/p)+cos(2nπ/q)：若按字面，完整剩余系上双重和恒为0，命题退化；而证明定义 F 并证 |F−1|≤|p−q|，说明原式应是平均绝对值（绝对值号在文本层丢失）。",
+     "quote": "2cos 2mπp+ cos 2nπq≤pq(|p −q| + 1)",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.047",
+   "occurrence_id": "wang400.v4.084",
+   "source_page": 227,
+   "kind": "公式抽取",
+   "kind_labels": [
+    "公式抽取"
+   ],
+   "severity": "medium",
+   "original_statement": "设n 为给定的正整数，a1, . . . , an 为任意实数。证明存在整数q（1 ≤q ≤2n+1），使\n得\nn\nY\nj=1\n∥|qaj|∥≥\n1\n2n+1,\n∥|x|∥= min\nm∈Z\n\f\f\fx −\n\u0010π\n2 + mπ\n\u0011\f\f\f .",
+   "original_excerpt": "1 ≤q ≤2n+1 ... 记M = 2n。对r = 0, 1, . . . , M 构造M 维实向量vr",
+   "issue": "文本层丢失上标：题面“1≤q≤2n+1”“1/(2n+1)”及证明“M=2n”“M维实向量”实际应为 2^n＋1、1/(2^n+1)、M=2^n（以{1,…,n}的2^n个子集标坐标，且结论q=|r−s|≤M=2^n，∏≥2^{−n}）。按字面2n与证明的维数/子集数矛盾。",
+   "suggested_clarification": "恢复 2 的幂：2^n+1、1/(2^n+1)、M=2^n。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "公式抽取",
+     "severity": "medium",
+     "detail": "文本层丢失上标：题面“1≤q≤2n+1”“1/(2n+1)”及证明“M=2n”“M维实向量”实际应为 2^n＋1、1/(2^n+1)、M=2^n（以{1,…,n}的2^n个子集标坐标，且结论q=|r−s|≤M=2^n，∏≥2^{−n}）。按字面2n与证明的维数/子集数矛盾。",
+     "quote": "1 ≤q ≤2n+1 ... 记M = 2n。对r = 0, 1, . . . , M 构造M 维实向量vr",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.048",
+   "occurrence_id": "wang400.v4.086",
+   "source_page": 229,
+   "kind": "公式抽取",
+   "kind_labels": [
+    "公式抽取"
+   ],
+   "severity": "medium",
+   "original_statement": "求最小的实数λ，使得对一切满足ai < 2i 的正实数a1, . . . , an，都有\nX\n1≤i,j≤n\n{aiaj} ≤λ\nn\nX\ni=1\n{ai},\n其中{x} 表示x 的小数部分。",
+   "original_excerpt": "对一切满足ai < 2i 的正实数a1, . . . , an ... 记mi = 2i −1,M = mn,A = ... = 2M −n",
+   "issue": "文本层丢失上标：题面“ai<2i”与证明“mi=2i−1”应为 a_i<2^i 与 m_i=2^i−1；若按字面 a_i<2i 则最大整数部分为2n−1而非 m_i，且 A=Σmi=2M−n 不成立（应为n²），证明与题面不一致。",
+   "suggested_clarification": "恢复 a_i<2^i、m_i=2^i−1。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "公式抽取",
+     "severity": "medium",
+     "detail": "文本层丢失上标：题面“ai<2i”与证明“mi=2i−1”应为 a_i<2^i 与 m_i=2^i−1；若按字面 a_i<2i 则最大整数部分为2n−1而非 m_i，且 A=Σmi=2M−n 不成立（应为n²），证明与题面不一致。",
+     "quote": "对一切满足ai < 2i 的正实数a1, . . . , an ... 记mi = 2i −1,M = mn,A = ... = 2M −n",
+     "need_math_review": true
+    }
+   ]
+  },
+  {
+   "id": "wang400.issue.049",
+   "occurrence_id": "wang400.v4.100",
+   "source_page": 242,
+   "kind": "公式抽取",
+   "kind_labels": [
+    "公式抽取"
+   ],
+   "severity": "low",
+   "original_statement": "给定正整数n ≥2，设非负实数x1, x2, . . . , xn 满足x1 + x2 + · · · + xn = 1。求\nS =\nX\n1≤i1,i2,...,in≤n\nn|i1+i2+···+in\nxi1xi2 · · · xin\n的取值范围，求和中的下标允许重复。",
+   "original_excerpt": "所求范围为[21−n, 1]",
+   "issue": "证明中的答案与下界“21−n”是上标丢失，应为 2^{1−n}（由 p^n+(1−p)^n≥2^{1−n} 得出）；按字面“21−n”在 n≥2 时远大于1，与“取值范围在[·,1]”矛盾。",
+   "suggested_clarification": "恢复答案下界 2^{1−n}。",
+   "basis": "AI 分类复核：题面/动机/证明的文字对照；未独立人工审定",
+   "needs_math_review": true,
+   "status": "candidate_ai_review",
+   "raw_flags": [
+    {
+     "kind": "公式抽取",
+     "severity": "low",
+     "detail": "证明中的答案与下界“21−n”是上标丢失，应为 2^{1−n}（由 p^n+(1−p)^n≥2^{1−n} 得出）；按字面“21−n”在 n≥2 时远大于1，与“取值范围在[·,1]”矛盾。",
+     "quote": "所求范围为[21−n, 1]",
+     "need_math_review": true
+    }
+   ]
+  }
+ ]
+}

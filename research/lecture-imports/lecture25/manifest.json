@@ -76,5 +76,27 @@
     "completed_variant_proofs": 2,
     "approved_primary_proofs": 77,
     "issues": 39
+  },
+  "review_v226": {
+    "approved_primary_proofs": 80,
+    "issues": 39,
+    "status_counts": {
+      "pending_review": 33,
+      "linked_variant": 9,
+      "false_original": 9,
+      "reviewed_ai": 80,
+      "missing_statement": 2
+    }
+  },
+  "review_v227": {
+    "approved_primary_proofs": 84,
+    "issues": 39,
+    "status_counts": {
+      "reviewed_ai": 84,
+      "linked_variant": 9,
+      "false_original": 9,
+      "pending_review": 29,
+      "missing_statement": 2
+    }
   }
 }

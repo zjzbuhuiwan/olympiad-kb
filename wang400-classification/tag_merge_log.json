@@ -1,0 +1,1200 @@
+{
+ "schema": "olympiad-kb/wang400-tag-merge-log@1",
+ "version": "0.1.0",
+ "baseline": "olympiad-kb v2.25.0",
+ "created": "2026-12-25",
+ "status": "AI proposal; no existing taxonomy/cases/research files modified",
+ "policy": "合并保留原始标签、理由与对应题目；原始 occurrence 不删除、不改名；同义不等于同题；不足以归并者登记为新标签候选。",
+ "source_taxonomies": [
+  "research/lecture-imports/discovery/taxonomy.json (v2.24.0; 487 raw → 394 canonical; this layer only reuses relevant nodes)",
+  "research/collections/wang-inequalities-400/research.json tags (18 research records)"
+ ],
+ "counts": {
+  "decisions": 63,
+  "raw_tags_in_wang_research": 65,
+  "aliased_raw_tags": 54,
+  "unmapped_raw_tags": 11
+ },
+ "decisions": [
+  {
+   "id": "merge.001",
+   "action": "alias_to_canonical",
+   "raw_tag": "AM–GM",
+   "canonical_ids": [
+    {
+     "dimension": "method",
+     "id": "AM–GM"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.004",
+    "wang400.v1.014",
+    "wang400.v1.007",
+    "wang400.v1.016"
+   ],
+   "rationale": "原始标签「AM–GM」与规范节点「AM–GM」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.002",
+   "action": "alias_to_canonical",
+   "raw_tag": "p-adic 赋值",
+   "canonical_ids": [
+    {
+     "dimension": "method",
+     "id": "p-adic赋值"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.021"
+   ],
+   "rationale": "原始标签「p-adic 赋值」与规范节点「p-adic赋值」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.003",
+   "action": "alias_to_canonical",
+   "raw_tag": "乘积约束",
+   "canonical_ids": [
+    {
+     "dimension": "structure",
+     "id": "乘积约束"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.005",
+    "wang400.v1.008"
+   ],
+   "rationale": "原始标签「乘积约束」与规范节点「乘积约束」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.004",
+   "action": "alias_to_canonical",
+   "raw_tag": "二分图",
+   "canonical_ids": [
+    {
+     "dimension": "method",
+     "id": "图论方法"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.006"
+   ],
+   "rationale": "原始标签「二分图」与规范节点「图论方法」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.005",
+   "action": "alias_to_canonical",
+   "raw_tag": "二分图",
+   "canonical_ids": [
+    {
+     "dimension": "structure",
+     "id": "图结构"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.006"
+   ],
+   "rationale": "原始标签「二分图」与规范节点「图结构」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.006",
+   "action": "alias_to_canonical",
+   "raw_tag": "二次型",
+   "canonical_ids": [
+    {
+     "dimension": "method",
+     "id": "二次型"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.017",
+    "wang400.v1.021"
+   ],
+   "rationale": "原始标签「二次型」与规范节点「二次型」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.007",
+   "action": "alias_to_canonical",
+   "raw_tag": "几何平均",
+   "canonical_ids": [
+    {
+     "dimension": "method",
+     "id": "AM–GM"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.005"
+   ],
+   "rationale": "原始标签「几何平均」与规范节点「AM–GM」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.008",
+   "action": "alias_to_canonical",
+   "raw_tag": "凹函数",
+   "canonical_ids": [
+    {
+     "dimension": "method",
+     "id": "凸性"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.005"
+   ],
+   "rationale": "原始标签「凹函数」与规范节点「凸性」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.009",
+   "action": "alias_to_canonical",
+   "raw_tag": "前缀和",
+   "canonical_ids": [
+    {
+     "dimension": "structure",
+     "id": "前缀和"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.007"
+   ],
+   "rationale": "原始标签「前缀和」与规范节点「前缀和」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.010",
+   "action": "alias_to_canonical",
+   "raw_tag": "剩余类分组",
+   "canonical_ids": [
+    {
+     "dimension": "method",
+     "id": "数论同余"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.021"
+   ],
+   "rationale": "原始标签「剩余类分组」与规范节点「数论同余」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.011",
+   "action": "alias_to_canonical",
+   "raw_tag": "双线性型",
+   "canonical_ids": [
+    {
+     "dimension": "method",
+     "id": "二次型"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.011"
+   ],
+   "rationale": "原始标签「双线性型」与规范节点「二次型」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.012",
+   "action": "alias_to_canonical",
+   "raw_tag": "变量合并",
+   "canonical_ids": [
+    {
+     "dimension": "operation",
+     "id": "升降维与变量合并"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.010"
+   ],
+   "rationale": "原始标签「变量合并」与规范节点「升降维与变量合并」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.013",
+   "action": "alias_to_canonical",
+   "raw_tag": "团",
+   "canonical_ids": [
+    {
+     "dimension": "structure",
+     "id": "图结构"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.010"
+   ],
+   "rationale": "原始标签「团」与规范节点「图结构」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.014",
+   "action": "alias_to_canonical",
+   "raw_tag": "图论",
+   "canonical_ids": [
+    {
+     "dimension": "method",
+     "id": "图论方法"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.010",
+    "wang400.v1.015"
+   ],
+   "rationale": "原始标签「图论」与规范节点「图论方法」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.015",
+   "action": "alias_to_canonical",
+   "raw_tag": "图论",
+   "canonical_ids": [
+    {
+     "dimension": "structure",
+     "id": "图结构"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.010",
+    "wang400.v1.015"
+   ],
+   "rationale": "原始标签「图论」与规范节点「图结构」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.016",
+   "action": "alias_to_canonical",
+   "raw_tag": "均值阈值",
+   "canonical_ids": [
+    {
+     "dimension": "method",
+     "id": "均值比较"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.005"
+   ],
+   "rationale": "原始标签「均值阈值」与规范节点「均值比较」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.017",
+   "action": "alias_to_canonical",
+   "raw_tag": "复数",
+   "canonical_ids": [
+    {
+     "dimension": "domain",
+     "id": "复数"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.018"
+   ],
+   "rationale": "原始标签「复数」与规范节点「复数」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.018",
+   "action": "alias_to_canonical",
+   "raw_tag": "奇偶分解",
+   "canonical_ids": [
+    {
+     "dimension": "structure",
+     "id": "奇偶"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.009"
+   ],
+   "rationale": "原始标签「奇偶分解」与规范节点「奇偶」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.019",
+   "action": "alias_to_canonical",
+   "raw_tag": "对数凸性",
+   "canonical_ids": [
+    {
+     "dimension": "method",
+     "id": "凸性"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.008"
+   ],
+   "rationale": "原始标签「对数凸性」与规范节点「凸性」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.020",
+   "action": "alias_to_canonical",
+   "raw_tag": "局部约束",
+   "canonical_ids": [
+    {
+     "dimension": "structure",
+     "id": "条件约束"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.015"
+   ],
+   "rationale": "原始标签「局部约束」与规范节点「条件约束」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.021",
+   "action": "alias_to_canonical",
+   "raw_tag": "平方余量",
+   "canonical_ids": [
+    {
+     "dimension": "operation",
+     "id": "平方结构与配方"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.001",
+    "wang400.v1.015"
+   ],
+   "rationale": "原始标签「平方余量」与规范节点「平方结构与配方」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.022",
+   "action": "alias_to_canonical",
+   "raw_tag": "平方和",
+   "canonical_ids": [
+    {
+     "dimension": "operation",
+     "id": "平方结构与配方"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.012"
+   ],
+   "rationale": "原始标签「平方和」与规范节点「平方结构与配方」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.023",
+   "action": "alias_to_canonical",
+   "raw_tag": "度量",
+   "canonical_ids": [
+    {
+     "dimension": "domain",
+     "id": "几何"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.018"
+   ],
+   "rationale": "原始标签「度量」与规范节点「几何」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.024",
+   "action": "alias_to_canonical",
+   "raw_tag": "弦长",
+   "canonical_ids": [
+    {
+     "dimension": "domain",
+     "id": "几何"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.018"
+   ],
+   "rationale": "原始标签「弦长」与规范节点「几何」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.025",
+   "action": "alias_to_canonical",
+   "raw_tag": "归一化",
+   "canonical_ids": [
+    {
+     "dimension": "operation",
+     "id": "换元与归一化"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.012"
+   ],
+   "rationale": "原始标签「归一化」与规范节点「换元与归一化」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.026",
+   "action": "alias_to_canonical",
+   "raw_tag": "循环求和",
+   "canonical_ids": [
+    {
+     "dimension": "structure",
+     "id": "循环"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.015"
+   ],
+   "rationale": "原始标签「循环求和」与规范节点「循环」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.027",
+   "action": "alias_to_canonical",
+   "raw_tag": "循环结构",
+   "canonical_ids": [
+    {
+     "dimension": "structure",
+     "id": "循环"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.004",
+    "wang400.v1.009"
+   ],
+   "rationale": "原始标签「循环结构」与规范节点「循环」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.028",
+   "action": "alias_to_canonical",
+   "raw_tag": "总和不变量",
+   "canonical_ids": [
+    {
+     "dimension": "structure",
+     "id": "求和约束"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.011"
+   ],
+   "rationale": "原始标签「总和不变量」与规范节点「求和约束」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.029",
+   "action": "alias_to_canonical",
+   "raw_tag": "总量预算",
+   "canonical_ids": [
+    {
+     "dimension": "operation",
+     "id": "约束配平"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.015"
+   ],
+   "rationale": "原始标签「总量预算」与规范节点「约束配平」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.030",
+   "action": "alias_to_canonical",
+   "raw_tag": "换元",
+   "canonical_ids": [
+    {
+     "dimension": "operation",
+     "id": "换元与归一化"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.007"
+   ],
+   "rationale": "原始标签「换元」与规范节点「换元与归一化」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.031",
+   "action": "alias_to_canonical",
+   "raw_tag": "排序",
+   "canonical_ids": [
+    {
+     "dimension": "operation",
+     "id": "排序与有序"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.003"
+   ],
+   "rationale": "原始标签「排序」与规范节点「排序与有序」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.032",
+   "action": "alias_to_canonical",
+   "raw_tag": "整数约束",
+   "canonical_ids": [
+    {
+     "dimension": "structure",
+     "id": "整数离散"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.003"
+   ],
+   "rationale": "原始标签「整数约束」与规范节点「整数离散」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.033",
+   "action": "alias_to_canonical",
+   "raw_tag": "最优常数",
+   "canonical_ids": [
+    {
+     "dimension": "problem_type",
+     "id": "最佳常数"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.002"
+   ],
+   "rationale": "原始标签「最优常数」与规范节点「最佳常数」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.034",
+   "action": "alias_to_canonical",
+   "raw_tag": "最佳上界",
+   "canonical_ids": [
+    {
+     "dimension": "problem_type",
+     "id": "最佳常数"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.003"
+   ],
+   "rationale": "原始标签「最佳上界」与规范节点「最佳常数」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.035",
+   "action": "alias_to_canonical",
+   "raw_tag": "最佳常数",
+   "canonical_ids": [
+    {
+     "dimension": "problem_type",
+     "id": "最佳常数"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.014",
+    "wang400.v1.007",
+    "wang400.v1.009",
+    "wang400.v1.016",
+    "wang400.v1.017"
+   ],
+   "rationale": "原始标签「最佳常数」与规范节点「最佳常数」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.036",
+   "action": "alias_to_canonical",
+   "raw_tag": "最佳统一常数",
+   "canonical_ids": [
+    {
+     "dimension": "problem_type",
+     "id": "最佳常数"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.021"
+   ],
+   "rationale": "原始标签「最佳统一常数」与规范节点「最佳常数」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.037",
+   "action": "alias_to_canonical",
+   "raw_tag": "望远镜",
+   "canonical_ids": [
+    {
+     "dimension": "operation",
+     "id": "交换求和与裂项"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.007"
+   ],
+   "rationale": "原始标签「望远镜」与规范节点「交换求和与裂项」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.038",
+   "action": "alias_to_canonical",
+   "raw_tag": "柯西",
+   "canonical_ids": [
+    {
+     "dimension": "method",
+     "id": "柯西不等式"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.009",
+    "wang400.v1.012"
+   ],
+   "rationale": "原始标签「柯西」与规范节点「柯西不等式」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.039",
+   "action": "alias_to_canonical",
+   "raw_tag": "柯西不等式",
+   "canonical_ids": [
+    {
+     "dimension": "method",
+     "id": "柯西不等式"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.017"
+   ],
+   "rationale": "原始标签「柯西不等式」与规范节点「柯西不等式」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.040",
+   "action": "alias_to_canonical",
+   "raw_tag": "正交投影",
+   "canonical_ids": [
+    {
+     "dimension": "method",
+     "id": "内积与投影"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.017"
+   ],
+   "rationale": "原始标签「正交投影」与规范节点「内积与投影」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.041",
+   "action": "alias_to_canonical",
+   "raw_tag": "正负分组",
+   "canonical_ids": [
+    {
+     "dimension": "structure",
+     "id": "符号正负"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.012"
+   ],
+   "rationale": "原始标签「正负分组」与规范节点「符号正负」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.042",
+   "action": "alias_to_canonical",
+   "raw_tag": "渐近锐性",
+   "canonical_ids": [
+    {
+     "dimension": "problem_type",
+     "id": "最佳常数"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.014",
+    "wang400.v1.008"
+   ],
+   "rationale": "原始标签「渐近锐性」与规范节点「最佳常数」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.043",
+   "action": "alias_to_canonical",
+   "raw_tag": "球面几何",
+   "canonical_ids": [
+    {
+     "dimension": "domain",
+     "id": "几何"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.018"
+   ],
+   "rationale": "原始标签「球面几何」与规范节点「几何」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.044",
+   "action": "alias_to_canonical",
+   "raw_tag": "目标反推",
+   "canonical_ids": [
+    {
+     "dimension": "operation",
+     "id": "目标反推"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.001"
+   ],
+   "rationale": "原始标签「目标反推」与规范节点「目标反推」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.045",
+   "action": "alias_to_canonical",
+   "raw_tag": "立体投影",
+   "canonical_ids": [
+    {
+     "dimension": "domain",
+     "id": "几何"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.018"
+   ],
+   "rationale": "原始标签「立体投影」与规范节点「几何」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.046",
+   "action": "alias_to_canonical",
+   "raw_tag": "端点控制",
+   "canonical_ids": [
+    {
+     "dimension": "operation",
+     "id": "端点化"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.002"
+   ],
+   "rationale": "原始标签「端点控制」与规范节点「端点化」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.047",
+   "action": "alias_to_canonical",
+   "raw_tag": "符号选择",
+   "canonical_ids": [
+    {
+     "dimension": "operation",
+     "id": "符号与端点选择"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.009"
+   ],
+   "rationale": "原始标签「符号选择」与规范节点「符号与端点选择」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.048",
+   "action": "alias_to_canonical",
+   "raw_tag": "等号分类",
+   "canonical_ids": [
+    {
+     "dimension": "problem_type",
+     "id": "取等条件"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.001",
+    "wang400.v1.004",
+    "wang400.v1.006",
+    "wang400.v1.010",
+    "wang400.v1.012",
+    "wang400.v1.016",
+    "wang400.v1.011"
+   ],
+   "rationale": "原始标签「等号分类」与规范节点「取等条件」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.049",
+   "action": "alias_to_canonical",
+   "raw_tag": "等号构造",
+   "canonical_ids": [
+    {
+     "dimension": "problem_type",
+     "id": "取等条件"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.002"
+   ],
+   "rationale": "原始标签「等号构造」与规范节点「取等条件」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.050",
+   "action": "alias_to_canonical",
+   "raw_tag": "算术平均",
+   "canonical_ids": [
+    {
+     "dimension": "method",
+     "id": "AM–GM"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.005"
+   ],
+   "rationale": "原始标签「算术平均」与规范节点「AM–GM」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.051",
+   "action": "alias_to_canonical",
+   "raw_tag": "精确极小值",
+   "canonical_ids": [
+    {
+     "dimension": "problem_type",
+     "id": "求最值"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.008"
+   ],
+   "rationale": "原始标签「精确极小值」与规范节点「求最值」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.052",
+   "action": "alias_to_canonical",
+   "raw_tag": "约束配平",
+   "canonical_ids": [
+    {
+     "dimension": "operation",
+     "id": "约束配平"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.001"
+   ],
+   "rationale": "原始标签「约束配平」与规范节点「约束配平」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.053",
+   "action": "alias_to_canonical",
+   "raw_tag": "线性约束",
+   "canonical_ids": [
+    {
+     "dimension": "structure",
+     "id": "条件约束"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.017"
+   ],
+   "rationale": "原始标签「线性约束」与规范节点「条件约束」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.054",
+   "action": "alias_to_canonical",
+   "raw_tag": "裂项",
+   "canonical_ids": [
+    {
+     "dimension": "operation",
+     "id": "交换求和与裂项"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.014"
+   ],
+   "rationale": "原始标签「裂项」与规范节点「交换求和与裂项」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.055",
+   "action": "alias_to_canonical",
+   "raw_tag": "递归",
+   "canonical_ids": [
+    {
+     "dimension": "structure",
+     "id": "递推"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.021"
+   ],
+   "rationale": "原始标签「递归」与规范节点「递推」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.056",
+   "action": "alias_to_canonical",
+   "raw_tag": "降次",
+   "canonical_ids": [
+    {
+     "dimension": "operation",
+     "id": "降次与消元"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.004"
+   ],
+   "rationale": "原始标签「降次」与规范节点「降次与消元」为同一概念/同一证明机制的不同表述，保留 raw_tag 作为检索别名。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.057",
+   "action": "alias_terms_registered",
+   "raw_tag": "加权柯西 | 权重柯西不等式 | Engel形式",
+   "canonical_ids": [
+    {
+     "dimension": "method",
+     "id": "柯西不等式"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.009",
+    "wang400.v1.012",
+    "wang400.v1.017"
+   ],
+   "rationale": "三者都是柯西不等式的加权/分式（Engel/Titu）形式；按照任务要求不另设 canonical 方法节点，登记为「柯西不等式」的检索别名。使用条件（权重正性/分母非零）写在方法定义中。",
+   "note": "这些写法未出现在当前 wang400 的 research.json 原始标签中；登记为规范别名，供未来标签迁移使用。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.058",
+   "action": "alias_terms_registered",
+   "raw_tag": "AM-GM | AMGM | 均值不等式",
+   "canonical_ids": [
+    {
+     "dimension": "method",
+     "id": "AM–GM"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.004",
+    "wang400.v1.007",
+    "wang400.v1.014",
+    "wang400.v1.016"
+   ],
+   "rationale": "AM-GM、AMGM、均值不等式在中文语境通常都指算术—几何平均不等式；归一为 AM–GM，原始写法保留为别名。",
+   "note": "这些写法未出现在当前 wang400 的 research.json 原始标签中；登记为规范别名，供未来标签迁移使用。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.059",
+   "action": "alias_terms_registered",
+   "raw_tag": "Schur | Schur 不等式",
+   "canonical_ids": [
+    {
+     "dimension": "method",
+     "id": "Schur不等式"
+    }
+   ],
+   "affected_occurrences": [],
+   "rationale": "同义写法，归为 Schur不等式。",
+   "note": "这些写法未出现在当前 wang400 的 research.json 原始标签中；登记为规范别名，供未来标签迁移使用。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "merge.060",
+   "action": "alias_terms_registered",
+   "raw_tag": "排序不等式 | 重排不等式",
+   "canonical_ids": [
+    {
+     "dimension": "method",
+     "id": "排序不等式"
+    }
+   ],
+   "affected_occurrences": [
+    "wang400.v1.003"
+   ],
+   "rationale": "同义/同族命名；仅作为排序不等式方法的别名。",
+   "note": "这些写法未出现在当前 wang400 的 research.json 原始标签中；登记为规范别名，供未来标签迁移使用。",
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "split.001",
+   "action": "split_by_dimension",
+   "raw_tag": "图论",
+   "into": [
+    {
+     "dimension": "method",
+     "id": "图论方法"
+    },
+    {
+     "dimension": "structure",
+     "id": "图结构"
+    }
+   ],
+   "rationale": "「图论」既可能是证明方法，也可能是题目结构特征；按维度拆分而不强行压成一个节点。",
+   "affected_occurrences": [
+    "wang400.v1.010",
+    "wang400.v1.015"
+   ],
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "split.002",
+   "action": "split_by_dimension",
+   "raw_tag": "排序",
+   "into": [
+    {
+     "dimension": "method",
+     "id": "排序不等式"
+    },
+    {
+     "dimension": "structure",
+     "id": "排序有序"
+    },
+    {
+     "dimension": "operation",
+     "id": "排序与有序"
+    }
+   ],
+   "rationale": "原标签「排序」须区分：作为不等式定理、题面结构、还是具体操作。本分类层按 proof/题面语义选择不同维度。",
+   "affected_occurrences": [
+    "wang400.v1.003"
+   ],
+   "status": "proposal_candidate_review"
+  },
+  {
+   "id": "split.003",
+   "action": "split_by_dimension",
+   "raw_tag": "等号分类 / 等号构造",
+   "into": [
+    {
+     "dimension": "problem_type",
+     "id": "取等条件"
+    }
+   ],
+   "rationale": "原标签描述的是等号/取等任务或构型，不是一种可执行方法；归一为问题类型「取等条件」。具体操作（配方、端点化）仍在 operation 维度。",
+   "affected_occurrences": [
+    "wang400.v1.001",
+    "wang400.v1.002",
+    "wang400.v1.004",
+    "wang400.v1.006",
+    "wang400.v1.010",
+    "wang400.v1.011",
+    "wang400.v1.012",
+    "wang400.v1.016"
+   ],
+   "status": "proposal_candidate_review"
+  }
+ ],
+ "kept_distinct": [
+  {
+   "terms": [
+    "切线法",
+    "凸性"
+   ],
+   "decision": "keep_distinct",
+   "rationale": "切线法是具体的线性化/支撑超平面方法，凸性（Jensen、凹性）是更广框架；可以共现，不合并。"
+  },
+  {
+   "terms": [
+    "排序不等式",
+    "排序与有序"
+   ],
+   "decision": "keep_distinct",
+   "rationale": "前者是方法/定理，后者是操作节点；词面相近但维度不同。"
+  },
+  {
+   "terms": [
+    "最佳常数",
+    "最佳常数与锐性",
+    "等号条件"
+   ],
+   "decision": "mapping_note",
+   "rationale": "旧 discovery taxonomy 的 obligation 节点在本层作为 problem_type 的最佳常数/取等条件；名称不完全相同，保留说明以便未来融合。"
+  },
+  {
+   "terms": [
+    "局部放缩",
+    "切线法",
+    "端点化"
+   ],
+   "decision": "keep_distinct",
+   "rationale": "局部放缩是宽方法；切线法与端点化是可分离的具体机制，不用宽标签吞并更具体的标签。"
+  },
+  {
+   "terms": [
+    "等号分类",
+    "等号构造",
+    "取等条件"
+   ],
+   "decision": "merge_to_equality_obligation",
+   "rationale": "都描述取等情形/等号构型；统一为 problem_type「取等条件」，但原始术语不删。"
+  }
+ ],
+ "new_tag_candidates": [
+  {
+   "raw_tag": "乘积—和极值",
+   "occurrences": [
+    "wang400.v1.003"
+   ],
+   "decision": "未并入现有 canonical；保留原始标签作为新标签候选"
+  },
+  {
+   "raw_tag": "分母间隙",
+   "occurrences": [
+    "wang400.v1.003"
+   ],
+   "decision": "未并入现有 canonical；保留原始标签作为新标签候选"
+  },
+  {
+   "raw_tag": "分组",
+   "occurrences": [
+    "wang400.v1.006"
+   ],
+   "decision": "未并入现有 canonical；保留原始标签作为新标签候选"
+  },
+  {
+   "raw_tag": "单纯形",
+   "occurrences": [
+    "wang400.v1.016"
+   ],
+   "decision": "未并入现有 canonical；保留原始标签作为新标签候选"
+  },
+  {
+   "raw_tag": "参数分类",
+   "occurrences": [
+    "wang400.v1.016"
+   ],
+   "decision": "未并入现有 canonical；保留原始标签作为新标签候选"
+  },
+  {
+   "raw_tag": "均分",
+   "occurrences": [
+    "wang400.v1.010"
+   ],
+   "decision": "未并入现有 canonical；保留原始标签作为新标签候选"
+  },
+  {
+   "raw_tag": "幂次比较",
+   "occurrences": [
+    "wang400.v1.006"
+   ],
+   "decision": "未并入现有 canonical；保留原始标签作为新标签候选"
+  },
+  {
+   "raw_tag": "拉格朗日乘子",
+   "occurrences": [
+    "wang400.v1.008"
+   ],
+   "decision": "未并入现有 canonical；保留原始标签作为新标签候选"
+  },
+  {
+   "raw_tag": "最大最小分组",
+   "occurrences": [
+    "wang400.v1.011"
+   ],
+   "decision": "未并入现有 canonical；保留原始标签作为新标签候选"
+  },
+  {
+   "raw_tag": "极值法",
+   "occurrences": [
+    "wang400.v1.010"
+   ],
+   "decision": "未并入现有 canonical；保留原始标签作为新标签候选"
+  },
+  {
+   "raw_tag": "非负矩阵",
+   "occurrences": [
+    "wang400.v1.011"
+   ],
+   "decision": "未并入现有 canonical；保留原始标签作为新标签候选"
+  }
+ ]
+}

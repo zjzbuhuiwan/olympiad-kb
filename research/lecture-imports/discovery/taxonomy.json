@@ -1,3501 +1,3516 @@
 {
- "version": "2.24.0",
- "created": "2026-12-25",
- "status": "AI-proposed controlled vocabulary; not independently reviewed",
- "note": "原始 record.tags 保留。canonical_tags 是合并同义/近义检索词后的受控词；tag_themes 是更粗的主题层。kind: knowledge/theory, object, operation, discovery, obligation, boundary, specific(未强行归类的叶节点).",
- "kinds": {
-  "knowledge": "定理/不等式原理/结构性知识",
-  "object": "数学对象或问题类型",
-  "operation": "可执行的数学操作",
-  "discovery": "发现/构造机制",
-  "obligation": "证明义务或最优性要求",
-  "specific": "未强行归类的具体术语（保留叶节点）",
-  "boundary": "边界/严格条件"
- },
- "themes": [
-  {
-   "id": "等号与最优性",
-   "description": "关于等号构型、最优常数、锐性/严格性等证明义务"
+  "version": "2.27.0",
+  "created": "2026-12-25",
+  "status": "AI-proposed controlled vocabulary; not independently reviewed",
+  "note": "原始 record.tags 保留。canonical_tags 是合并同义/近义检索词后的受控词；tag_themes 是更粗的主题层。kind: knowledge/theory, object, operation, discovery, obligation, boundary, specific(未强行归类的叶节点).",
+  "kinds": {
+    "knowledge": "定理/不等式原理/结构性知识",
+    "object": "数学对象或问题类型",
+    "operation": "可执行的数学操作",
+    "discovery": "发现/构造机制",
+    "obligation": "证明义务或最优性要求",
+    "specific": "未强行归类的具体术语（保留叶节点）",
+    "boundary": "边界/严格条件"
   },
-  {
-   "id": "不等式与比较",
-   "description": "有名字的不等式原理及比较型估计"
+  "themes": [
+    {
+      "id": "等号与最优性",
+      "description": "关于等号构型、最优常数、锐性/严格性等证明义务"
+    },
+    {
+      "id": "不等式与比较",
+      "description": "有名字的不等式原理及比较型估计"
+    },
+    {
+      "id": "对称、排序与凸性",
+      "description": "对称化、排序、有序性、凸/凹分析"
+    },
+    {
+      "id": "换元、归一化与平移",
+      "description": "换元、齐次化、归一化、缩放、中心化"
+    },
+    {
+      "id": "代数恒等式与平方结构",
+      "description": "配方、平方差/余量、恒等式与因式结构"
+    },
+    {
+      "id": "函数、迭代与值域",
+      "description": "函数方程/不等式、迭代与复合、周期与值域"
+    },
+    {
+      "id": "多项式、根与单位根",
+      "description": "多项式结构、根/重数、单位根与单位圆"
+    },
+    {
+      "id": "数论与整除",
+      "description": "素数、整除、同余、模、乘法性等"
+    },
+    {
+      "id": "组合、计数与极值",
+      "description": "计数/双计数、抽屉、组合极值、图结构"
+    },
+    {
+      "id": "线性代数与内积",
+      "description": "内积、Gram、正定核、投影、范数与矩阵"
+    },
+    {
+      "id": "复数与几何",
+      "description": "复数模/投影、圆盘、几何距离"
+    },
+    {
+      "id": "生成函数、级数与积分",
+      "description": "生成函数、级数、积分/导数、求和与裂项"
+    },
+    {
+      "id": "归纳、递推与离散",
+      "description": "归纳、递推、离散步长、差分与间隔"
+    },
+    {
+      "id": "反证、构造与存在性",
+      "description": "反证/反例、构造性存在、排除"
+    },
+    {
+      "id": "局部放缩与比较",
+      "description": "局部/逐项放缩、端点化、比较型估计"
+    },
+    {
+      "id": "参数、边界与严格性",
+      "description": "参数、约束、边界与范围控制"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "AM–GM",
+      "kind": "knowledge",
+      "theme": "不等式与比较",
+      "aliases": [
+        "AM–GM",
+        "严格AM–GM",
+        "加权AM–GM",
+        "双重AM–GM"
+      ],
+      "broader": null
+    },
+    {
+      "id": "Bernoulli不等式",
+      "kind": "knowledge",
+      "theme": "不等式与比较",
+      "aliases": [
+        "Bernoulli"
+      ],
+      "broader": null
+    },
+    {
+      "id": "Bernstein基",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "Bessel不等式",
+      "kind": "knowledge",
+      "theme": "线性代数与内积",
+      "aliases": [
+        "Bessel",
+        "Bessel不等式"
+      ],
+      "broader": null
+    },
+    {
+      "id": "Frobenius范数",
+      "kind": "specific",
+      "theme": "线性代数与内积",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "Gram矩阵与正定核",
+      "kind": "knowledge",
+      "theme": "线性代数与内积",
+      "aliases": [
+        "Gram型配对",
+        "Gram矩阵",
+        "Schur乘积",
+        "三阶主子式",
+        "伴随矩阵",
+        "半正定",
+        "张量积",
+        "正定核"
+      ],
+      "broader": null
+    },
+    {
+      "id": "Hermite插值",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "Hölder",
+      "kind": "specific",
+      "theme": "不等式与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "Lagrange插值",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "Laurent多项式",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "Liouville函数",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "Möbius分式",
+      "kind": "specific",
+      "theme": "换元、归一化与平移",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "Newton不等式",
+      "kind": "knowledge",
+      "theme": "多项式、根与单位根",
+      "aliases": [
+        "Newton不等式"
+      ],
+      "broader": null
+    },
+    {
+      "id": "Schur上三角",
+      "kind": "specific",
+      "theme": "复数与几何",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "Schur不等式",
+      "kind": "knowledge",
+      "theme": "不等式与比较",
+      "aliases": [
+        "Schur"
+      ],
+      "broader": null
+    },
+    {
+      "id": "S与Q",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "p与r",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "一阶差递推",
+      "kind": "specific",
+      "theme": "归纳、递推与离散",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "三元引理",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "三次对称恒等式",
+      "kind": "specific",
+      "theme": "对称、排序与凸性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "三次恒等式",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "三次矩",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "三次齐次",
+      "kind": "specific",
+      "theme": "换元、归一化与平移",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "三角不等式",
+      "kind": "specific",
+      "theme": "复数与几何",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "三角交错",
+      "kind": "specific",
+      "theme": "复数与几何",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "三角形边长",
+      "kind": "specific",
+      "theme": "复数与几何",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "三项因子",
+      "kind": "specific",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "上下界",
+      "kind": "specific",
+      "theme": "局部放缩与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "不动点",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "不可数性",
+      "kind": "specific",
+      "theme": "反证、构造与存在性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "不可约",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "不可约多项式",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "两两和换元",
+      "kind": "specific",
+      "theme": "换元、归一化与平移",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "严格区间",
+      "kind": "specific",
+      "theme": "参数、边界与严格性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "严格等号排除",
+      "kind": "specific",
+      "theme": "等号与最优性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "中国剩余定理",
+      "kind": "knowledge",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "临界点重数",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "临界维数",
+      "kind": "specific",
+      "theme": "参数、边界与严格性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "乘法性强制",
+      "kind": "specific",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "乘积估计",
+      "kind": "operation",
+      "theme": "不等式与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "乘积约束",
+      "kind": "specific",
+      "theme": "参数、边界与严格性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "乘积补余",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "乘积集",
+      "kind": "specific",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "二值循环",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "二次函数",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "二次剩余",
+      "kind": "object",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "二次型",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "二次多项式",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "二次约束",
+      "kind": "specific",
+      "theme": "参数、边界与严格性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "二进分组",
+      "kind": "specific",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "二进制整除",
+      "kind": "specific",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "二项式与系数提取",
+      "kind": "operation",
+      "theme": "生成函数、级数与积分",
+      "aliases": [
+        "二项式",
+        "二项式展开",
+        "二项式系数",
+        "二项矩",
+        "二项系数",
+        "广义二项式"
+      ],
+      "broader": null
+    },
+    {
+      "id": "互反共轭",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "互素整除",
+      "kind": "specific",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "交叉项符号",
+      "kind": "specific",
+      "theme": "局部放缩与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "交换性",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "交换求和与裂项",
+      "kind": "operation",
+      "theme": "生成函数、级数与积分",
+      "aliases": [
+        "Abel分部求和",
+        "交换求和",
+        "望远镜",
+        "望远镜乘积",
+        "望远镜核",
+        "裂项"
+      ],
+      "broader": null
+    },
+    {
+      "id": "介值定理与Rolle",
+      "kind": "knowledge",
+      "theme": "反证、构造与存在性",
+      "aliases": [
+        "Rolle定理",
+        "介值定理"
+      ],
+      "broader": null
+    },
+    {
+      "id": "代数整数范数",
+      "kind": "specific",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "伴随分母",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "余弦平方和",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "修订版",
+      "kind": "specific",
+      "theme": "参数、边界与严格性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "倒数变换",
+      "kind": "specific",
+      "theme": "换元、归一化与平移",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "倒数和",
+      "kind": "specific",
+      "theme": "不等式与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "倒数圆盘",
+      "kind": "specific",
+      "theme": "复数与几何",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "值域",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "值域差",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "值域差集",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "公共分母",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "公共根",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "共同辅助值",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "共轭",
+      "kind": "knowledge",
+      "theme": "复数与几何",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "共轭多项式",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "内积",
+      "kind": "specific",
+      "theme": "线性代数与内积",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "几何级数",
+      "kind": "knowledge",
+      "theme": "生成函数、级数与积分",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "凸性",
+      "kind": "knowledge",
+      "theme": "对称、排序与凸性",
+      "aliases": [
+        "凸函数中点",
+        "凸性",
+        "凸性端点控制",
+        "凹性",
+        "逐坐标凸性"
+      ],
+      "broader": null
+    },
+    {
+      "id": "函数不等式",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "函数值生成",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "函数加法公式",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "函数方程",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "分块构造",
+      "kind": "specific",
+      "theme": "反证、构造与存在性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "分子分母配对",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "分式线性变换",
+      "kind": "specific",
+      "theme": "换元、归一化与平移",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "分支",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "分段",
+      "kind": "specific",
+      "theme": "参数、边界与严格性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "分母配平",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "刚性",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "初等对称式",
+      "kind": "specific",
+      "theme": "对称、排序与凸性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "初等替代",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "前缀和",
+      "kind": "specific",
+      "theme": "归纳、递推与离散",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "前缀方差",
+      "kind": "specific",
+      "theme": "不等式与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "加强界",
+      "kind": "specific",
+      "theme": "局部放缩与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "加法子群",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "匹配",
+      "kind": "object",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "匹配平均",
+      "kind": "operation",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "区域交集",
+      "kind": "specific",
+      "theme": "反证、构造与存在性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "区间分割",
+      "kind": "specific",
+      "theme": "参数、边界与严格性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "区间配对",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "半平面",
+      "kind": "specific",
+      "theme": "复数与几何",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "半直线仿射",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "单位根与单位圆",
+      "kind": "object",
+      "theme": "多项式、根与单位根",
+      "aliases": [
+        "单位圆",
+        "单位圆根",
+        "单位根",
+        "单位根正交",
+        "单位根求和"
+      ],
+      "broader": null
+    },
+    {
+      "id": "单位模",
+      "kind": "specific",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "单射",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "单射构造",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "单射消去",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "单调性",
+      "kind": "specific",
+      "theme": "局部放缩与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "单调权重",
+      "kind": "specific",
+      "theme": "局部放缩与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "卷积",
+      "kind": "specific",
+      "theme": "生成函数、级数与积分",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "卷积递推",
+      "kind": "specific",
+      "theme": "生成函数、级数与积分",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "参数分类",
+      "kind": "specific",
+      "theme": "参数、边界与严格性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "参数区间",
+      "kind": "specific",
+      "theme": "参数、边界与严格性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "参数排除",
+      "kind": "specific",
+      "theme": "反证、构造与存在性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "参数最优性",
+      "kind": "specific",
+      "theme": "等号与最优性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "参数比较",
+      "kind": "specific",
+      "theme": "局部放缩与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "参数锁定",
+      "kind": "specific",
+      "theme": "参数、边界与严格性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "参照归一化",
+      "kind": "specific",
+      "theme": "换元、归一化与平移",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "双向夹逼",
+      "kind": "specific",
+      "theme": "局部放缩与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "双指数增长",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "双曲函数",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "双重计数与抽屉",
+      "kind": "discovery",
+      "theme": "组合、计数与极值",
+      "aliases": [
+        "双计数",
+        "子集双计数",
+        "容斥",
+        "抽屉",
+        "抽屉原理"
+      ],
+      "broader": null
+    },
+    {
+      "id": "反射原理",
+      "kind": "knowledge",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "反自反多项式",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "反证与反例",
+      "kind": "discovery",
+      "theme": "反证、构造与存在性",
+      "aliases": [
+        "反例构造",
+        "反证"
+      ],
+      "broader": null
+    },
+    {
+      "id": "取整",
+      "kind": "specific",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "可加性",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "可数分割",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "可行域",
+      "kind": "specific",
+      "theme": "反证、构造与存在性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "可逆线性换元",
+      "kind": "specific",
+      "theme": "换元、归一化与平移",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "合同变换",
+      "kind": "operation",
+      "theme": "线性代数与内积",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "合法无解版本",
+      "kind": "specific",
+      "theme": "反证、构造与存在性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "同余不变量",
+      "kind": "operation",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "同号合并",
+      "kind": "specific",
+      "theme": "局部放缩与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "同时逼近",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "后继闭包",
+      "kind": "specific",
+      "theme": "归纳、递推与离散",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "向量内积",
+      "kind": "specific",
+      "theme": "线性代数与内积",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "向量恒等式",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "周期",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "周期扰动",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "周期点",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "周期群",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "和积覆盖",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "唯一零点",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "商集",
+      "kind": "specific",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "四次和",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "因式分解",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "固定最小元",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "圆盘",
+      "kind": "specific",
+      "theme": "复数与几何",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "圆盘展开",
+      "kind": "specific",
+      "theme": "复数与几何",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "圆盘约束",
+      "kind": "specific",
+      "theme": "复数与几何",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "均值比较",
+      "kind": "specific",
+      "theme": "局部放缩与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "基准向量",
+      "kind": "specific",
+      "theme": "线性代数与内积",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "基本对称和",
+      "kind": "specific",
+      "theme": "对称、排序与凸性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "增量",
+      "kind": "specific",
+      "theme": "归纳、递推与离散",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "增量分解",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "增长率",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "复几何",
+      "kind": "specific",
+      "theme": "复数与几何",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "复合",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "复合平方根",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "复合消去",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "复合重数",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "复向量",
+      "kind": "specific",
+      "theme": "线性代数与内积",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "复数",
+      "kind": "specific",
+      "theme": "复数与几何",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "复数投影",
+      "kind": "specific",
+      "theme": "线性代数与内积",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "多项式函数方程",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "多项式刚性",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "多项式方程",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "多项式次数",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "多项式通解",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "大自变量反证",
+      "kind": "specific",
+      "theme": "反证、构造与存在性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "夹逼",
+      "kind": "specific",
+      "theme": "局部放缩与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "奇偶",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "奇偶分解",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "奇次幂",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "奇素数",
+      "kind": "specific",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "威尔逊定理",
+      "kind": "knowledge",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "子集平均",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "守恒量",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "完全乘性",
+      "kind": "specific",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "实根",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "实虚部分离",
+      "kind": "specific",
+      "theme": "复数与几何",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "实部",
+      "kind": "specific",
+      "theme": "复数与几何",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "实部下界",
+      "kind": "specific",
+      "theme": "复数与几何",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "对合",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "对数凹性",
+      "kind": "specific",
+      "theme": "对称、排序与凸性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "对称性",
+      "kind": "operation",
+      "theme": "对称、排序与凸性",
+      "aliases": [
+        "对称化",
+        "对称变量",
+        "对称性",
+        "对称恒等式",
+        "对称换元",
+        "对称约束",
+        "对称配对"
+      ],
+      "broader": null
+    },
+    {
+      "id": "对称量",
+      "kind": "specific",
+      "theme": "对称、排序与凸性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "对角消去",
+      "kind": "operation",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "尾和约束",
+      "kind": "specific",
+      "theme": "参数、边界与严格性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "局部Jensen方程",
+      "kind": "object",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "局部公式",
+      "kind": "specific",
+      "theme": "局部放缩与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "局部多项式证书",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "局部有理式比较",
+      "kind": "specific",
+      "theme": "局部放缩与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "局部有界性",
+      "kind": "specific",
+      "theme": "局部放缩与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "差分降次",
+      "kind": "specific",
+      "theme": "归纳、递推与离散",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "差式归纳",
+      "kind": "specific",
+      "theme": "归纳、递推与离散",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "常函数",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "常数强制",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "常数极值",
+      "kind": "specific",
+      "theme": "等号与最优性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "幂函数",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "幂次归约",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "平方判别式",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "平方可积",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "平方根区间",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "平方结构与配方",
+      "kind": "operation",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [
+        "局部平方余量",
+        "差平方",
+        "平方余量",
+        "平方分解",
+        "平方和",
+        "平方和分解",
+        "平方因子",
+        "平方差",
+        "平方配方",
+        "配方"
+      ],
+      "broader": null
+    },
+    {
+      "id": "平方迭代",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "平移与中心化",
+      "kind": "operation",
+      "theme": "换元、归一化与平移",
+      "aliases": [
+        "中心化",
+        "周期平移",
+        "平移",
+        "平移可加性",
+        "平移算子",
+        "最小元平移"
+      ],
+      "broader": null
+    },
+    {
+      "id": "平衡求和",
+      "kind": "specific",
+      "theme": "生成函数、级数与积分",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "序列退化",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "归纳法",
+      "kind": "operation",
+      "theme": "归纳、递推与离散",
+      "aliases": [
+        "p+q归纳",
+        "归纳",
+        "阈值归纳"
+      ],
+      "broader": null
+    },
+    {
+      "id": "循环",
+      "kind": "specific",
+      "theme": "对称、排序与凸性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "循环二次型",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "循环平均",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "循环边计数",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "总量控制",
+      "kind": "specific",
+      "theme": "局部放缩与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "截断逆元",
+      "kind": "operation",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "拉格朗日恒等式",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "指数比较",
+      "kind": "specific",
+      "theme": "局部放缩与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "换元与归一化",
+      "kind": "operation",
+      "theme": "换元、归一化与平移",
+      "aliases": [
+        "对数换元",
+        "尺度互逆",
+        "尺度归一",
+        "归一化",
+        "相位归一",
+        "系数实化",
+        "齐次化",
+        "齐次性"
+      ],
+      "broader": null
+    },
+    {
+      "id": "排序与有序",
+      "kind": "operation",
+      "theme": "对称、排序与凸性",
+      "aliases": [
+        "排序",
+        "排序估计",
+        "有序条件"
+      ],
+      "broader": null
+    },
+    {
+      "id": "整数函数方程",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "整数原像",
+      "kind": "specific",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "整数域",
+      "kind": "specific",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "整数根定位",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "整数正域",
+      "kind": "specific",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "整数间距",
+      "kind": "specific",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "整除增长",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "整除逆传",
+      "kind": "specific",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "方差",
+      "kind": "specific",
+      "theme": "不等式与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "方差分解",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "无实根构造",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "星形结构",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "显式构造",
+      "kind": "discovery",
+      "theme": "反证、构造与存在性",
+      "aliases": [
+        "极值构型",
+        "极值构造",
+        "构造",
+        "构造恒等式"
+      ],
+      "broader": null
+    },
+    {
+      "id": "曼哈顿距离",
+      "kind": "specific",
+      "theme": "复数与几何",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "最佳常数与锐性",
+      "kind": "obligation",
+      "theme": "等号与最优性",
+      "aliases": [
+        "严格上界",
+        "严格不等式",
+        "严格增长",
+        "严格比较",
+        "最佳常数",
+        "渐近最佳常数",
+        "锐性"
+      ],
+      "broader": null
+    },
+    {
+      "id": "最大割边数",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "最大模",
+      "kind": "specific",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "最大模原理",
+      "kind": "specific",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "最小值转平均",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "最小反例",
+      "kind": "operation",
+      "theme": "归纳、递推与离散",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "最小多项式",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "最小整数",
+      "kind": "specific",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "最小间距",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "最小间隔",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "有理式差",
+      "kind": "specific",
+      "theme": "不等式与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "有理数稠密性",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "有理阈值",
+      "kind": "specific",
+      "theme": "归纳、递推与离散",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "有界差分",
+      "kind": "specific",
+      "theme": "归纳、递推与离散",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "有界性",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "有界迭代",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "有限增量",
+      "kind": "specific",
+      "theme": "归纳、递推与离散",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "有限差分",
+      "kind": "specific",
+      "theme": "归纳、递推与离散",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "有限置换",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "条件交叉项",
+      "kind": "specific",
+      "theme": "参数、边界与严格性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "条件匹配",
+      "kind": "specific",
+      "theme": "参数、边界与严格性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "极值验证",
+      "kind": "specific",
+      "theme": "等号与最优性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "极端数列",
+      "kind": "specific",
+      "theme": "归纳、递推与离散",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "柯西不等式",
+      "kind": "knowledge",
+      "theme": "不等式与比较",
+      "aliases": [
+        "两次柯西",
+        "分式柯西",
+        "加权柯西",
+        "柯西"
+      ],
+      "broader": null
+    },
+    {
+      "id": "根位置",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "根位置排除",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "根式补项",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "根模平方和",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "根的矩",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "根的重数",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "根计数",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "根集对称",
+      "kind": "specific",
+      "theme": "对称、排序与凸性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "根集闭包",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "格点",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "概率表示",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "模",
+      "kind": "specific",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "模估计",
+      "kind": "specific",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "模余类置换",
+      "kind": "specific",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "模平方恒等式",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "模比较排根",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "模长增长",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "次数",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "次数奇偶",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "次数比较",
+      "kind": "specific",
+      "theme": "局部放缩与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "次数法",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "次数界",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "欧拉算子",
+      "kind": "specific",
+      "theme": "生成函数、级数与积分",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "正交分解",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "正交投影",
+      "kind": "specific",
+      "theme": "线性代数与内积",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "正交补",
+      "kind": "specific",
+      "theme": "线性代数与内积",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "正定二次型",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "正性",
+      "kind": "specific",
+      "theme": "参数、边界与严格性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "正性归纳",
+      "kind": "specific",
+      "theme": "归纳、递推与离散",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "正整数",
+      "kind": "specific",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "正根计数",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "正负分组",
+      "kind": "specific",
+      "theme": "局部放缩与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "比值单调",
+      "kind": "specific",
+      "theme": "局部放缩与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "求导计数",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "消元",
+      "kind": "specific",
+      "theme": "换元、归一化与平移",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "消去低次",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "消项构造",
+      "kind": "specific",
+      "theme": "反证、构造与存在性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "混合下界",
+      "kind": "specific",
+      "theme": "局部放缩与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "满射性",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "特征根",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "特殊赋值",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "状态计数",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "球面距离",
+      "kind": "specific",
+      "theme": "复数与几何",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "生成函数",
+      "kind": "knowledge",
+      "theme": "生成函数、级数与积分",
+      "aliases": [
+        "生成函数",
+        "生成多项式"
+      ],
+      "broader": null
+    },
+    {
+      "id": "目标分母",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "目标反推",
+      "kind": "specific",
+      "theme": "等号与最优性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "直接展开",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "相交边族",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "离散余弦",
+      "kind": "specific",
+      "theme": "归纳、递推与离散",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "离散像",
+      "kind": "specific",
+      "theme": "归纳、递推与离散",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "离散误差下界",
+      "kind": "specific",
+      "theme": "归纳、递推与离散",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "积分与导数",
+      "kind": "knowledge",
+      "theme": "生成函数、级数与积分",
+      "aliases": [
+        "对数导数",
+        "导数",
+        "积分",
+        "积分估计",
+        "积分核"
+      ],
+      "broader": null
+    },
+    {
+      "id": "积分构造",
+      "kind": "specific",
+      "theme": "生成函数、级数与积分",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "积分表示",
+      "kind": "specific",
+      "theme": "生成函数、级数与积分",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "稀疏多项式",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "立方因式分解",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "立方根",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "端点化",
+      "kind": "operation",
+      "theme": "局部放缩与比较",
+      "aliases": [
+        "端点化",
+        "端点差",
+        "端点弦",
+        "端点控制"
+      ],
+      "broader": null
+    },
+    {
+      "id": "符号",
+      "kind": "specific",
+      "theme": "局部放缩与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "符号向量",
+      "kind": "specific",
+      "theme": "线性代数与内积",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "符号对称",
+      "kind": "specific",
+      "theme": "对称、排序与凸性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "符号放缩",
+      "kind": "specific",
+      "theme": "局部放缩与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "符号计数",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "符号锚点",
+      "kind": "discovery",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "等号不可达",
+      "kind": "specific",
+      "theme": "等号与最优性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "等号分类",
+      "kind": "specific",
+      "theme": "等号与最优性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "等号反推",
+      "kind": "specific",
+      "theme": "等号与最优性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "等号因子",
+      "kind": "specific",
+      "theme": "等号与最优性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "等号条件",
+      "kind": "obligation",
+      "theme": "等号与最优性",
+      "aliases": [
+        "两步取等",
+        "取等",
+        "端点取等",
+        "等号",
+        "等号判别",
+        "等号条件",
+        "边界等号",
+        "逐项等号"
+      ],
+      "broader": null
+    },
+    {
+      "id": "等号构造",
+      "kind": "specific",
+      "theme": "等号与最优性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "等号配权",
+      "kind": "specific",
+      "theme": "等号与最优性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "等差数列",
+      "kind": "object",
+      "theme": "归纳、递推与离散",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "等比和",
+      "kind": "specific",
+      "theme": "生成函数、级数与积分",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "精细余量",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "系数",
+      "kind": "specific",
+      "theme": "生成函数、级数与积分",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "系数唯一性",
+      "kind": "specific",
+      "theme": "生成函数、级数与积分",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "系数排列",
+      "kind": "specific",
+      "theme": "生成函数、级数与积分",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "系数提取",
+      "kind": "specific",
+      "theme": "生成函数、级数与积分",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "系数正性",
+      "kind": "specific",
+      "theme": "生成函数、级数与积分",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "系数比较",
+      "kind": "specific",
+      "theme": "生成函数、级数与积分",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "素因子指数",
+      "kind": "specific",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "素数分配",
+      "kind": "discovery",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "约束代换",
+      "kind": "specific",
+      "theme": "换元、归一化与平移",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "约束变形",
+      "kind": "specific",
+      "theme": "参数、边界与严格性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "约束配平",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "线性因子",
+      "kind": "specific",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "线性目标",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "线性递推",
+      "kind": "specific",
+      "theme": "归纳、递推与离散",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "结式",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "绝对值控制",
+      "kind": "specific",
+      "theme": "局部放缩与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "编码",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "能量单调",
+      "kind": "specific",
+      "theme": "局部放缩与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "能量图",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "自由变量",
+      "kind": "specific",
+      "theme": "换元、归一化与平移",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "舒尔引理",
+      "kind": "knowledge",
+      "theme": "数论与整除",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "良序",
+      "kind": "specific",
+      "theme": "归纳、递推与离散",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "范数平方",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "范数拆分",
+      "kind": "specific",
+      "theme": "线性代数与内积",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "行列式不变量",
+      "kind": "specific",
+      "theme": "线性代数与内积",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "补集乘积",
+      "kind": "operation",
+      "theme": "不等式与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "覆盖计数",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "调和均值",
+      "kind": "specific",
+      "theme": "不等式与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "调和级数",
+      "kind": "specific",
+      "theme": "生成函数、级数与积分",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "贝祖恒等式",
+      "kind": "knowledge",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "负幂",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "超递增构造",
+      "kind": "specific",
+      "theme": "反证、构造与存在性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "距离平方",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "距离比较",
+      "kind": "specific",
+      "theme": "复数与几何",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "路径计数",
+      "kind": "operation",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "辐角分类",
+      "kind": "specific",
+      "theme": "复数与几何",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "边界锐性",
+      "kind": "specific",
+      "theme": "等号与最优性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "迭代",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "迭代整除",
+      "kind": "specific",
+      "theme": "函数、迭代与值域",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "逐项上界",
+      "kind": "specific",
+      "theme": "局部放缩与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "逐项下界",
+      "kind": "specific",
+      "theme": "局部放缩与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "逐项放缩",
+      "kind": "specific",
+      "theme": "局部放缩与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "递推构造",
+      "kind": "specific",
+      "theme": "归纳、递推与离散",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "通分",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "通分平方和",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "部分和",
+      "kind": "specific",
+      "theme": "生成函数、级数与积分",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "酉三角化",
+      "kind": "specific",
+      "theme": "复数与几何",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "配对",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "重心坐标",
+      "kind": "specific",
+      "theme": "复数与几何",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "重数",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "镜像距离",
+      "kind": "specific",
+      "theme": "复数与几何",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "间隔约束",
+      "kind": "specific",
+      "theme": "归纳、递推与离散",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "阶乘衰减",
+      "kind": "specific",
+      "theme": "生成函数、级数与积分",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "降维",
+      "kind": "specific",
+      "theme": "换元、归一化与平移",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "隐式递推",
+      "kind": "specific",
+      "theme": "归纳、递推与离散",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "集合大小",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "零和配对",
+      "kind": "specific",
+      "theme": "组合、计数与极值",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "非负余项",
+      "kind": "specific",
+      "theme": "代数恒等式与平方结构",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "项数估计",
+      "kind": "specific",
+      "theme": "局部放缩与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "首一约束",
+      "kind": "specific",
+      "theme": "参数、边界与严格性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "首项消去",
+      "kind": "specific",
+      "theme": "多项式、根与单位根",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "驻点分类",
+      "kind": "operation",
+      "theme": "参数、边界与严格性",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "高重接触",
+      "kind": "specific",
+      "theme": "不等式与比较",
+      "aliases": [],
+      "broader": null
+    },
+    {
+      "id": "有限域线性编码",
+      "kind": "specific",
+      "theme": "数论与整除",
+      "aliases": [
+        "有限域线性编码",
+        "有限域上的循环多项式编码"
+      ],
+      "broader": null
+    }
+  ],
+  "raw_tag_to_canonical": {
+    "AM–GM": "AM–GM",
+    "Abel分部求和": "交换求和与裂项",
+    "Bernoulli": "Bernoulli不等式",
+    "Bernstein基": "Bernstein基",
+    "Bessel": "Bessel不等式",
+    "Bessel不等式": "Bessel不等式",
+    "Frobenius范数": "Frobenius范数",
+    "Gram型配对": "Gram矩阵与正定核",
+    "Gram矩阵": "Gram矩阵与正定核",
+    "Hermite插值": "Hermite插值",
+    "Hölder": "Hölder",
+    "Lagrange插值": "Lagrange插值",
+    "Laurent多项式": "Laurent多项式",
+    "Liouville函数": "Liouville函数",
+    "Möbius分式": "Möbius分式",
+    "Newton不等式": "Newton不等式",
+    "Rolle定理": "介值定理与Rolle",
+    "Schur": "Schur不等式",
+    "Schur上三角": "Schur上三角",
+    "Schur乘积": "Gram矩阵与正定核",
+    "S与Q": "S与Q",
+    "p+q归纳": "归纳法",
+    "p与r": "p与r",
+    "一阶差递推": "一阶差递推",
+    "三元引理": "三元引理",
+    "三次对称恒等式": "三次对称恒等式",
+    "三次恒等式": "三次恒等式",
+    "三次矩": "三次矩",
+    "三次齐次": "三次齐次",
+    "三角不等式": "三角不等式",
+    "三角交错": "三角交错",
+    "三角形边长": "三角形边长",
+    "三阶主子式": "Gram矩阵与正定核",
+    "三项因子": "三项因子",
+    "上下界": "上下界",
+    "不动点": "不动点",
+    "不可数性": "不可数性",
+    "不可约": "不可约",
+    "不可约多项式": "不可约多项式",
+    "两两和换元": "两两和换元",
+    "两次柯西": "柯西不等式",
+    "两步取等": "等号条件",
+    "严格AM–GM": "AM–GM",
+    "严格上界": "最佳常数与锐性",
+    "严格不等式": "最佳常数与锐性",
+    "严格区间": "严格区间",
+    "严格增长": "最佳常数与锐性",
+    "严格比较": "最佳常数与锐性",
+    "严格等号排除": "严格等号排除",
+    "中国剩余定理": "中国剩余定理",
+    "中心化": "平移与中心化",
+    "临界点重数": "临界点重数",
+    "临界维数": "临界维数",
+    "乘法性强制": "乘法性强制",
+    "乘积估计": "乘积估计",
+    "乘积约束": "乘积约束",
+    "乘积补余": "乘积补余",
+    "乘积集": "乘积集",
+    "二值循环": "二值循环",
+    "二次函数": "二次函数",
+    "二次型": "二次型",
+    "二次多项式": "二次多项式",
+    "二次约束": "二次约束",
+    "二进分组": "二进分组",
+    "二进制整除": "二进制整除",
+    "二项式": "二项式与系数提取",
+    "二项式展开": "二项式与系数提取",
+    "二项式系数": "二项式与系数提取",
+    "二项矩": "二项式与系数提取",
+    "二项系数": "二项式与系数提取",
+    "互反共轭": "互反共轭",
+    "互素整除": "互素整除",
+    "交叉项符号": "交叉项符号",
+    "交换性": "交换性",
+    "交换求和": "交换求和与裂项",
+    "介值定理": "介值定理与Rolle",
+    "代数整数范数": "代数整数范数",
+    "伴随分母": "伴随分母",
+    "伴随矩阵": "Gram矩阵与正定核",
+    "余弦平方和": "余弦平方和",
+    "修订版": "修订版",
+    "倒数变换": "倒数变换",
+    "倒数和": "倒数和",
+    "倒数圆盘": "倒数圆盘",
+    "值域": "值域",
+    "值域差": "值域差",
+    "值域差集": "值域差集",
+    "公共分母": "公共分母",
+    "公共根": "公共根",
+    "共同辅助值": "共同辅助值",
+    "共轭": "共轭",
+    "共轭多项式": "共轭多项式",
+    "内积": "内积",
+    "几何级数": "几何级数",
+    "凸函数中点": "凸性",
+    "凸性": "凸性",
+    "凸性端点控制": "凸性",
+    "凹性": "凸性",
+    "函数不等式": "函数不等式",
+    "函数值生成": "函数值生成",
+    "函数加法公式": "函数加法公式",
+    "函数方程": "函数方程",
+    "分块构造": "分块构造",
+    "分子分母配对": "分子分母配对",
+    "分式柯西": "柯西不等式",
+    "分式线性变换": "分式线性变换",
+    "分支": "分支",
+    "分段": "分段",
+    "分母配平": "分母配平",
+    "刚性": "刚性",
+    "初等对称式": "初等对称式",
+    "初等替代": "初等替代",
+    "前缀和": "前缀和",
+    "前缀方差": "前缀方差",
+    "加强界": "加强界",
+    "加权AM–GM": "AM–GM",
+    "加权柯西": "柯西不等式",
+    "加法子群": "加法子群",
+    "匹配平均": "匹配平均",
+    "区域交集": "区域交集",
+    "区间分割": "区间分割",
+    "区间配对": "区间配对",
+    "半平面": "半平面",
+    "半正定": "Gram矩阵与正定核",
+    "半直线仿射": "半直线仿射",
+    "单位圆": "单位根与单位圆",
+    "单位圆根": "单位根与单位圆",
+    "单位根": "单位根与单位圆",
+    "单位根正交": "单位根与单位圆",
+    "单位根求和": "单位根与单位圆",
+    "单位模": "单位模",
+    "单射": "单射",
+    "单射构造": "单射构造",
+    "单射消去": "单射消去",
+    "单调性": "单调性",
+    "单调权重": "单调权重",
+    "卷积": "卷积",
+    "卷积递推": "卷积递推",
+    "参数分类": "参数分类",
+    "参数区间": "参数区间",
+    "参数排除": "参数排除",
+    "参数最优性": "参数最优性",
+    "参数比较": "参数比较",
+    "参数锁定": "参数锁定",
+    "参照归一化": "参照归一化",
+    "双向夹逼": "双向夹逼",
+    "双指数增长": "双指数增长",
+    "双曲函数": "双曲函数",
+    "双计数": "双重计数与抽屉",
+    "双重AM–GM": "AM–GM",
+    "反例构造": "反证与反例",
+    "反射原理": "反射原理",
+    "反自反多项式": "反自反多项式",
+    "反证": "反证与反例",
+    "取整": "取整",
+    "取等": "等号条件",
+    "可加性": "可加性",
+    "可数分割": "可数分割",
+    "可行域": "可行域",
+    "可逆线性换元": "可逆线性换元",
+    "合同变换": "合同变换",
+    "合法无解版本": "合法无解版本",
+    "同余不变量": "同余不变量",
+    "同号合并": "同号合并",
+    "同时逼近": "同时逼近",
+    "后继闭包": "后继闭包",
+    "向量内积": "向量内积",
+    "向量恒等式": "向量恒等式",
+    "周期": "周期",
+    "周期平移": "平移与中心化",
+    "周期扰动": "周期扰动",
+    "周期点": "周期点",
+    "周期群": "周期群",
+    "和积覆盖": "和积覆盖",
+    "唯一零点": "唯一零点",
+    "商集": "商集",
+    "四次和": "四次和",
+    "因式分解": "因式分解",
+    "固定最小元": "固定最小元",
+    "圆盘": "圆盘",
+    "圆盘展开": "圆盘展开",
+    "圆盘约束": "圆盘约束",
+    "均值比较": "均值比较",
+    "基准向量": "基准向量",
+    "基本对称和": "基本对称和",
+    "增量": "增量",
+    "增量分解": "增量分解",
+    "增长率": "增长率",
+    "复几何": "复几何",
+    "复合": "复合",
+    "复合平方根": "复合平方根",
+    "复合消去": "复合消去",
+    "复合重数": "复合重数",
+    "复向量": "复向量",
+    "复数": "复数",
+    "复数投影": "复数投影",
+    "多项式函数方程": "多项式函数方程",
+    "多项式刚性": "多项式刚性",
+    "多项式方程": "多项式方程",
+    "多项式次数": "多项式次数",
+    "多项式通解": "多项式通解",
+    "大自变量反证": "大自变量反证",
+    "夹逼": "夹逼",
+    "奇偶": "奇偶",
+    "奇偶分解": "奇偶分解",
+    "奇次幂": "奇次幂",
+    "奇素数": "奇素数",
+    "子集双计数": "双重计数与抽屉",
+    "子集平均": "子集平均",
+    "守恒量": "守恒量",
+    "完全乘性": "完全乘性",
+    "实根": "实根",
+    "实虚部分离": "实虚部分离",
+    "实部": "实部",
+    "实部下界": "实部下界",
+    "容斥": "双重计数与抽屉",
+    "对合": "对合",
+    "对数凹性": "对数凹性",
+    "对数导数": "积分与导数",
+    "对数换元": "换元与归一化",
+    "对称化": "对称性",
+    "对称变量": "对称性",
+    "对称性": "对称性",
+    "对称恒等式": "对称性",
+    "对称换元": "对称性",
+    "对称约束": "对称性",
+    "对称配对": "对称性",
+    "对称量": "对称量",
+    "对角消去": "对角消去",
+    "导数": "积分与导数",
+    "尺度互逆": "换元与归一化",
+    "尺度归一": "换元与归一化",
+    "尾和约束": "尾和约束",
+    "局部Jensen方程": "局部Jensen方程",
+    "局部公式": "局部公式",
+    "局部多项式证书": "局部多项式证书",
+    "局部平方余量": "平方结构与配方",
+    "局部有理式比较": "局部有理式比较",
+    "局部有界性": "局部有界性",
+    "差分降次": "差分降次",
+    "差平方": "平方结构与配方",
+    "差式归纳": "差式归纳",
+    "常函数": "常函数",
+    "常数强制": "常数强制",
+    "常数极值": "常数极值",
+    "幂函数": "幂函数",
+    "幂次归约": "幂次归约",
+    "平方余量": "平方结构与配方",
+    "平方分解": "平方结构与配方",
+    "平方判别式": "平方判别式",
+    "平方可积": "平方可积",
+    "平方和": "平方结构与配方",
+    "平方和分解": "平方结构与配方",
+    "平方因子": "平方结构与配方",
+    "平方差": "平方结构与配方",
+    "平方根区间": "平方根区间",
+    "平方迭代": "平方迭代",
+    "平方配方": "平方结构与配方",
+    "平移": "平移与中心化",
+    "平移可加性": "平移与中心化",
+    "平移算子": "平移与中心化",
+    "平衡求和": "平衡求和",
+    "广义二项式": "二项式与系数提取",
+    "序列退化": "序列退化",
+    "张量积": "Gram矩阵与正定核",
+    "归一化": "换元与归一化",
+    "归纳": "归纳法",
+    "循环": "循环",
+    "循环二次型": "循环二次型",
+    "循环平均": "循环平均",
+    "循环边计数": "循环边计数",
+    "总量控制": "总量控制",
+    "截断逆元": "截断逆元",
+    "抽屉": "双重计数与抽屉",
+    "抽屉原理": "双重计数与抽屉",
+    "拉格朗日恒等式": "拉格朗日恒等式",
+    "指数比较": "指数比较",
+    "排序": "排序与有序",
+    "排序估计": "排序与有序",
+    "整数函数方程": "整数函数方程",
+    "整数原像": "整数原像",
+    "整数域": "整数域",
+    "整数根定位": "整数根定位",
+    "整数正域": "整数正域",
+    "整数间距": "整数间距",
+    "整除增长": "整除增长",
+    "整除逆传": "整除逆传",
+    "方差": "方差",
+    "方差分解": "方差分解",
+    "无实根构造": "无实根构造",
+    "星形结构": "星形结构",
+    "曼哈顿距离": "曼哈顿距离",
+    "最佳常数": "最佳常数与锐性",
+    "最大割边数": "最大割边数",
+    "最大模": "最大模",
+    "最大模原理": "最大模原理",
+    "最小值转平均": "最小值转平均",
+    "最小元平移": "平移与中心化",
+    "最小多项式": "最小多项式",
+    "最小整数": "最小整数",
+    "最小间距": "最小间距",
+    "最小间隔": "最小间隔",
+    "有序条件": "排序与有序",
+    "有理式差": "有理式差",
+    "有理数稠密性": "有理数稠密性",
+    "有理阈值": "有理阈值",
+    "有界差分": "有界差分",
+    "有界性": "有界性",
+    "有界迭代": "有界迭代",
+    "有限增量": "有限增量",
+    "有限差分": "有限差分",
+    "有限置换": "有限置换",
+    "望远镜": "交换求和与裂项",
+    "望远镜乘积": "交换求和与裂项",
+    "望远镜核": "交换求和与裂项",
+    "条件交叉项": "条件交叉项",
+    "条件匹配": "条件匹配",
+    "极值构型": "显式构造",
+    "极值构造": "显式构造",
+    "极值验证": "极值验证",
+    "极端数列": "极端数列",
+    "构造": "显式构造",
+    "构造恒等式": "显式构造",
+    "柯西": "柯西不等式",
+    "根位置": "根位置",
+    "根位置排除": "根位置排除",
+    "根式补项": "根式补项",
+    "根模平方和": "根模平方和",
+    "根的矩": "根的矩",
+    "根的重数": "根的重数",
+    "根计数": "根计数",
+    "根集对称": "根集对称",
+    "根集闭包": "根集闭包",
+    "格点": "格点",
+    "概率表示": "概率表示",
+    "模": "模",
+    "模估计": "模估计",
+    "模余类置换": "模余类置换",
+    "模平方恒等式": "模平方恒等式",
+    "模比较排根": "模比较排根",
+    "模长增长": "模长增长",
+    "次数": "次数",
+    "次数奇偶": "次数奇偶",
+    "次数比较": "次数比较",
+    "次数法": "次数法",
+    "次数界": "次数界",
+    "欧拉算子": "欧拉算子",
+    "正交分解": "正交分解",
+    "正交投影": "正交投影",
+    "正交补": "正交补",
+    "正定二次型": "正定二次型",
+    "正定核": "Gram矩阵与正定核",
+    "正性": "正性",
+    "正性归纳": "正性归纳",
+    "正整数": "正整数",
+    "正根计数": "正根计数",
+    "正负分组": "正负分组",
+    "比值单调": "比值单调",
+    "求导计数": "求导计数",
+    "消元": "消元",
+    "消去低次": "消去低次",
+    "消项构造": "消项构造",
+    "混合下界": "混合下界",
+    "渐近最佳常数": "最佳常数与锐性",
+    "满射性": "满射性",
+    "特征根": "特征根",
+    "特殊赋值": "特殊赋值",
+    "状态计数": "状态计数",
+    "球面距离": "球面距离",
+    "生成函数": "生成函数",
+    "生成多项式": "生成函数",
+    "目标分母": "目标分母",
+    "目标反推": "目标反推",
+    "直接展开": "直接展开",
+    "相交边族": "相交边族",
+    "相位归一": "换元与归一化",
+    "离散余弦": "离散余弦",
+    "离散像": "离散像",
+    "离散误差下界": "离散误差下界",
+    "积分": "积分与导数",
+    "积分估计": "积分与导数",
+    "积分构造": "积分构造",
+    "积分核": "积分与导数",
+    "积分表示": "积分表示",
+    "稀疏多项式": "稀疏多项式",
+    "立方因式分解": "立方因式分解",
+    "立方根": "立方根",
+    "端点化": "端点化",
+    "端点取等": "等号条件",
+    "端点差": "端点化",
+    "端点弦": "端点化",
+    "端点控制": "端点化",
+    "符号": "符号",
+    "符号向量": "符号向量",
+    "符号对称": "符号对称",
+    "符号放缩": "符号放缩",
+    "符号计数": "符号计数",
+    "符号锚点": "符号锚点",
+    "等号": "等号条件",
+    "等号不可达": "等号不可达",
+    "等号分类": "等号分类",
+    "等号判别": "等号条件",
+    "等号反推": "等号反推",
+    "等号因子": "等号因子",
+    "等号条件": "等号条件",
+    "等号构造": "等号构造",
+    "等号配权": "等号配权",
+    "等比和": "等比和",
+    "精细余量": "精细余量",
+    "系数": "系数",
+    "系数唯一性": "系数唯一性",
+    "系数实化": "换元与归一化",
+    "系数排列": "系数排列",
+    "系数提取": "系数提取",
+    "系数正性": "系数正性",
+    "系数比较": "系数比较",
+    "素因子指数": "素因子指数",
+    "素数分配": "素数分配",
+    "约束代换": "约束代换",
+    "约束变形": "约束变形",
+    "约束配平": "约束配平",
+    "线性因子": "线性因子",
+    "线性目标": "线性目标",
+    "线性递推": "线性递推",
+    "结式": "结式",
+    "绝对值控制": "绝对值控制",
+    "编码": "编码",
+    "能量单调": "能量单调",
+    "能量图": "能量图",
+    "自由变量": "自由变量",
+    "良序": "良序",
+    "范数平方": "范数平方",
+    "范数拆分": "范数拆分",
+    "行列式不变量": "行列式不变量",
+    "补集乘积": "补集乘积",
+    "裂项": "交换求和与裂项",
+    "覆盖计数": "覆盖计数",
+    "调和均值": "调和均值",
+    "调和级数": "调和级数",
+    "负幂": "负幂",
+    "超递增构造": "超递增构造",
+    "距离平方": "距离平方",
+    "距离比较": "距离比较",
+    "路径计数": "路径计数",
+    "辐角分类": "辐角分类",
+    "边界等号": "等号条件",
+    "边界锐性": "边界锐性",
+    "迭代": "迭代",
+    "迭代整除": "迭代整除",
+    "逐坐标凸性": "凸性",
+    "逐项上界": "逐项上界",
+    "逐项下界": "逐项下界",
+    "逐项放缩": "逐项放缩",
+    "逐项等号": "等号条件",
+    "递推构造": "递推构造",
+    "通分": "通分",
+    "通分平方和": "通分平方和",
+    "部分和": "部分和",
+    "酉三角化": "酉三角化",
+    "配对": "配对",
+    "配方": "平方结构与配方",
+    "重心坐标": "重心坐标",
+    "重数": "重数",
+    "锐性": "最佳常数与锐性",
+    "镜像距离": "镜像距离",
+    "间隔约束": "间隔约束",
+    "阈值归纳": "归纳法",
+    "阶乘衰减": "阶乘衰减",
+    "降维": "降维",
+    "隐式递推": "隐式递推",
+    "集合大小": "集合大小",
+    "零和配对": "零和配对",
+    "非负余项": "非负余项",
+    "项数估计": "项数估计",
+    "首一约束": "首一约束",
+    "首项消去": "首项消去",
+    "驻点分类": "驻点分类",
+    "高重接触": "高重接触",
+    "齐次化": "换元与归一化",
+    "齐次性": "换元与归一化",
+    "等差数列": "等差数列",
+    "最小反例": "最小反例",
+    "舒尔引理": "舒尔引理",
+    "二次剩余": "二次剩余",
+    "威尔逊定理": "威尔逊定理",
+    "匹配": "匹配",
+    "贝祖恒等式": "贝祖恒等式",
+    "平移与中心化": "平移与中心化",
+    "柯西不等式": "柯西不等式",
+    "平方结构与配方": "平方结构与配方",
+    "反证与反例": "反证与反例",
+    "有限域线性编码": "有限域线性编码"
   },
-  {
-   "id": "对称、排序与凸性",
-   "description": "对称化、排序、有序性、凸/凹分析"
+  "stats": {
+    "records": 184,
+    "raw_tag_annotations": 829,
+    "raw_unique_tags": 492,
+    "raw_singleton_tags": 324,
+    "raw_reused_tags": 168,
+    "canonical_unique_tags": 395,
+    "canonical_singleton_tags": 253,
+    "canonical_reused_tags": 142,
+    "canonical_annotations": 816,
+    "theme_count": 16,
+    "themed_tags": 395,
+    "theme_record_annotations": 618
   },
-  {
-   "id": "换元、归一化与平移",
-   "description": "换元、齐次化、归一化、缩放、中心化"
-  },
-  {
-   "id": "代数恒等式与平方结构",
-   "description": "配方、平方差/余量、恒等式与因式结构"
-  },
-  {
-   "id": "函数、迭代与值域",
-   "description": "函数方程/不等式、迭代与复合、周期与值域"
-  },
-  {
-   "id": "多项式、根与单位根",
-   "description": "多项式结构、根/重数、单位根与单位圆"
-  },
-  {
-   "id": "数论与整除",
-   "description": "素数、整除、同余、模、乘法性等"
-  },
-  {
-   "id": "组合、计数与极值",
-   "description": "计数/双计数、抽屉、组合极值、图结构"
-  },
-  {
-   "id": "线性代数与内积",
-   "description": "内积、Gram、正定核、投影、范数与矩阵"
-  },
-  {
-   "id": "复数与几何",
-   "description": "复数模/投影、圆盘、几何距离"
-  },
-  {
-   "id": "生成函数、级数与积分",
-   "description": "生成函数、级数、积分/导数、求和与裂项"
-  },
-  {
-   "id": "归纳、递推与离散",
-   "description": "归纳、递推、离散步长、差分与间隔"
-  },
-  {
-   "id": "反证、构造与存在性",
-   "description": "反证/反例、构造性存在、排除"
-  },
-  {
-   "id": "局部放缩与比较",
-   "description": "局部/逐项放缩、端点化、比较型估计"
-  },
-  {
-   "id": "参数、边界与严格性",
-   "description": "参数、约束、边界与范围控制"
+  "query_aliases": {
+    "共同辅助变量": "共同辅助值",
+    "共同辅助量": "共同辅助值",
+    "公共辅助变量": "共同辅助值",
+    "公共辅助值": "共同辅助值",
+    "分式柯西": "柯西不等式",
+    "加权柯西": "柯西不等式",
+    "两次柯西": "柯西不等式",
+    "加权AM-GM": "AM–GM",
+    "算术几何平均": "AM–GM",
+    "舒尔不等式": "Schur不等式"
   }
- ],
- "nodes": [
-  {
-   "id": "AM–GM",
-   "kind": "knowledge",
-   "theme": "不等式与比较",
-   "aliases": [
-    "AM–GM",
-    "严格AM–GM",
-    "加权AM–GM",
-    "双重AM–GM"
-   ],
-   "broader": null
-  },
-  {
-   "id": "Bernoulli不等式",
-   "kind": "knowledge",
-   "theme": "不等式与比较",
-   "aliases": [
-    "Bernoulli"
-   ],
-   "broader": null
-  },
-  {
-   "id": "Bernstein基",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "Bessel不等式",
-   "kind": "knowledge",
-   "theme": "线性代数与内积",
-   "aliases": [
-    "Bessel",
-    "Bessel不等式"
-   ],
-   "broader": null
-  },
-  {
-   "id": "Frobenius范数",
-   "kind": "specific",
-   "theme": "线性代数与内积",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "Gram矩阵与正定核",
-   "kind": "knowledge",
-   "theme": "线性代数与内积",
-   "aliases": [
-    "Gram型配对",
-    "Gram矩阵",
-    "Schur乘积",
-    "三阶主子式",
-    "伴随矩阵",
-    "半正定",
-    "张量积",
-    "正定核"
-   ],
-   "broader": null
-  },
-  {
-   "id": "Hermite插值",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "Hölder",
-   "kind": "specific",
-   "theme": "不等式与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "Lagrange插值",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "Laurent多项式",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "Liouville函数",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "Möbius分式",
-   "kind": "specific",
-   "theme": "换元、归一化与平移",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "Newton不等式",
-   "kind": "knowledge",
-   "theme": "多项式、根与单位根",
-   "aliases": [
-    "Newton不等式"
-   ],
-   "broader": null
-  },
-  {
-   "id": "Schur上三角",
-   "kind": "specific",
-   "theme": "复数与几何",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "Schur不等式",
-   "kind": "knowledge",
-   "theme": "不等式与比较",
-   "aliases": [
-    "Schur"
-   ],
-   "broader": null
-  },
-  {
-   "id": "S与Q",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "p与r",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "一阶差递推",
-   "kind": "specific",
-   "theme": "归纳、递推与离散",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "三元引理",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "三次对称恒等式",
-   "kind": "specific",
-   "theme": "对称、排序与凸性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "三次恒等式",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "三次矩",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "三次齐次",
-   "kind": "specific",
-   "theme": "换元、归一化与平移",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "三角不等式",
-   "kind": "specific",
-   "theme": "复数与几何",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "三角交错",
-   "kind": "specific",
-   "theme": "复数与几何",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "三角形边长",
-   "kind": "specific",
-   "theme": "复数与几何",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "三项因子",
-   "kind": "specific",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "上下界",
-   "kind": "specific",
-   "theme": "局部放缩与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "不动点",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "不可数性",
-   "kind": "specific",
-   "theme": "反证、构造与存在性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "不可约",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "不可约多项式",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "两两和换元",
-   "kind": "specific",
-   "theme": "换元、归一化与平移",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "严格区间",
-   "kind": "specific",
-   "theme": "参数、边界与严格性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "严格等号排除",
-   "kind": "specific",
-   "theme": "等号与最优性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "中国剩余定理",
-   "kind": "knowledge",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "临界点重数",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "临界维数",
-   "kind": "specific",
-   "theme": "参数、边界与严格性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "乘法性强制",
-   "kind": "specific",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "乘积估计",
-   "kind": "operation",
-   "theme": "不等式与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "乘积约束",
-   "kind": "specific",
-   "theme": "参数、边界与严格性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "乘积补余",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "乘积集",
-   "kind": "specific",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "二值循环",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "二次函数",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "二次剩余",
-   "kind": "object",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "二次型",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "二次多项式",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "二次约束",
-   "kind": "specific",
-   "theme": "参数、边界与严格性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "二进分组",
-   "kind": "specific",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "二进制整除",
-   "kind": "specific",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "二项式与系数提取",
-   "kind": "operation",
-   "theme": "生成函数、级数与积分",
-   "aliases": [
-    "二项式",
-    "二项式展开",
-    "二项式系数",
-    "二项矩",
-    "二项系数",
-    "广义二项式"
-   ],
-   "broader": null
-  },
-  {
-   "id": "互反共轭",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "互素整除",
-   "kind": "specific",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "交叉项符号",
-   "kind": "specific",
-   "theme": "局部放缩与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "交换性",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "交换求和与裂项",
-   "kind": "operation",
-   "theme": "生成函数、级数与积分",
-   "aliases": [
-    "Abel分部求和",
-    "交换求和",
-    "望远镜",
-    "望远镜乘积",
-    "望远镜核",
-    "裂项"
-   ],
-   "broader": null
-  },
-  {
-   "id": "介值定理与Rolle",
-   "kind": "knowledge",
-   "theme": "反证、构造与存在性",
-   "aliases": [
-    "Rolle定理",
-    "介值定理"
-   ],
-   "broader": null
-  },
-  {
-   "id": "代数整数范数",
-   "kind": "specific",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "伴随分母",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "余弦平方和",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "修订版",
-   "kind": "specific",
-   "theme": "参数、边界与严格性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "倒数变换",
-   "kind": "specific",
-   "theme": "换元、归一化与平移",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "倒数和",
-   "kind": "specific",
-   "theme": "不等式与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "倒数圆盘",
-   "kind": "specific",
-   "theme": "复数与几何",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "值域",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "值域差",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "值域差集",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "公共分母",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "公共根",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "共同辅助值",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "共轭",
-   "kind": "knowledge",
-   "theme": "复数与几何",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "共轭多项式",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "内积",
-   "kind": "specific",
-   "theme": "线性代数与内积",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "几何级数",
-   "kind": "knowledge",
-   "theme": "生成函数、级数与积分",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "凸性",
-   "kind": "knowledge",
-   "theme": "对称、排序与凸性",
-   "aliases": [
-    "凸函数中点",
-    "凸性",
-    "凸性端点控制",
-    "凹性",
-    "逐坐标凸性"
-   ],
-   "broader": null
-  },
-  {
-   "id": "函数不等式",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "函数值生成",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "函数加法公式",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "函数方程",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "分块构造",
-   "kind": "specific",
-   "theme": "反证、构造与存在性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "分子分母配对",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "分式线性变换",
-   "kind": "specific",
-   "theme": "换元、归一化与平移",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "分支",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "分段",
-   "kind": "specific",
-   "theme": "参数、边界与严格性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "分母配平",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "刚性",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "初等对称式",
-   "kind": "specific",
-   "theme": "对称、排序与凸性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "初等替代",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "前缀和",
-   "kind": "specific",
-   "theme": "归纳、递推与离散",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "前缀方差",
-   "kind": "specific",
-   "theme": "不等式与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "加强界",
-   "kind": "specific",
-   "theme": "局部放缩与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "加法子群",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "匹配",
-   "kind": "object",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "匹配平均",
-   "kind": "operation",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "区域交集",
-   "kind": "specific",
-   "theme": "反证、构造与存在性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "区间分割",
-   "kind": "specific",
-   "theme": "参数、边界与严格性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "区间配对",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "半平面",
-   "kind": "specific",
-   "theme": "复数与几何",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "半直线仿射",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "单位根与单位圆",
-   "kind": "object",
-   "theme": "多项式、根与单位根",
-   "aliases": [
-    "单位圆",
-    "单位圆根",
-    "单位根",
-    "单位根正交",
-    "单位根求和"
-   ],
-   "broader": null
-  },
-  {
-   "id": "单位模",
-   "kind": "specific",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "单射",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "单射构造",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "单射消去",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "单调性",
-   "kind": "specific",
-   "theme": "局部放缩与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "单调权重",
-   "kind": "specific",
-   "theme": "局部放缩与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "卷积",
-   "kind": "specific",
-   "theme": "生成函数、级数与积分",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "卷积递推",
-   "kind": "specific",
-   "theme": "生成函数、级数与积分",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "参数分类",
-   "kind": "specific",
-   "theme": "参数、边界与严格性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "参数区间",
-   "kind": "specific",
-   "theme": "参数、边界与严格性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "参数排除",
-   "kind": "specific",
-   "theme": "反证、构造与存在性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "参数最优性",
-   "kind": "specific",
-   "theme": "等号与最优性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "参数比较",
-   "kind": "specific",
-   "theme": "局部放缩与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "参数锁定",
-   "kind": "specific",
-   "theme": "参数、边界与严格性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "参照归一化",
-   "kind": "specific",
-   "theme": "换元、归一化与平移",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "双向夹逼",
-   "kind": "specific",
-   "theme": "局部放缩与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "双指数增长",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "双曲函数",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "双重计数与抽屉",
-   "kind": "discovery",
-   "theme": "组合、计数与极值",
-   "aliases": [
-    "双计数",
-    "子集双计数",
-    "容斥",
-    "抽屉",
-    "抽屉原理"
-   ],
-   "broader": null
-  },
-  {
-   "id": "反射原理",
-   "kind": "knowledge",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "反自反多项式",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "反证与反例",
-   "kind": "discovery",
-   "theme": "反证、构造与存在性",
-   "aliases": [
-    "反例构造",
-    "反证"
-   ],
-   "broader": null
-  },
-  {
-   "id": "取整",
-   "kind": "specific",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "可加性",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "可数分割",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "可行域",
-   "kind": "specific",
-   "theme": "反证、构造与存在性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "可逆线性换元",
-   "kind": "specific",
-   "theme": "换元、归一化与平移",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "合同变换",
-   "kind": "operation",
-   "theme": "线性代数与内积",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "合法无解版本",
-   "kind": "specific",
-   "theme": "反证、构造与存在性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "同余不变量",
-   "kind": "operation",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "同号合并",
-   "kind": "specific",
-   "theme": "局部放缩与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "同时逼近",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "后继闭包",
-   "kind": "specific",
-   "theme": "归纳、递推与离散",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "向量内积",
-   "kind": "specific",
-   "theme": "线性代数与内积",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "向量恒等式",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "周期",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "周期扰动",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "周期点",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "周期群",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "和积覆盖",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "唯一零点",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "商集",
-   "kind": "specific",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "四次和",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "因式分解",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "固定最小元",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "圆盘",
-   "kind": "specific",
-   "theme": "复数与几何",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "圆盘展开",
-   "kind": "specific",
-   "theme": "复数与几何",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "圆盘约束",
-   "kind": "specific",
-   "theme": "复数与几何",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "均值比较",
-   "kind": "specific",
-   "theme": "局部放缩与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "基准向量",
-   "kind": "specific",
-   "theme": "线性代数与内积",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "基本对称和",
-   "kind": "specific",
-   "theme": "对称、排序与凸性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "增量",
-   "kind": "specific",
-   "theme": "归纳、递推与离散",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "增量分解",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "增长率",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "复几何",
-   "kind": "specific",
-   "theme": "复数与几何",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "复合",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "复合平方根",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "复合消去",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "复合重数",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "复向量",
-   "kind": "specific",
-   "theme": "线性代数与内积",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "复数",
-   "kind": "specific",
-   "theme": "复数与几何",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "复数投影",
-   "kind": "specific",
-   "theme": "线性代数与内积",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "多项式函数方程",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "多项式刚性",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "多项式方程",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "多项式次数",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "多项式通解",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "大自变量反证",
-   "kind": "specific",
-   "theme": "反证、构造与存在性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "夹逼",
-   "kind": "specific",
-   "theme": "局部放缩与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "奇偶",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "奇偶分解",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "奇次幂",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "奇素数",
-   "kind": "specific",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "威尔逊定理",
-   "kind": "knowledge",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "子集平均",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "守恒量",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "完全乘性",
-   "kind": "specific",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "实根",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "实虚部分离",
-   "kind": "specific",
-   "theme": "复数与几何",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "实部",
-   "kind": "specific",
-   "theme": "复数与几何",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "实部下界",
-   "kind": "specific",
-   "theme": "复数与几何",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "对合",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "对数凹性",
-   "kind": "specific",
-   "theme": "对称、排序与凸性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "对称性",
-   "kind": "operation",
-   "theme": "对称、排序与凸性",
-   "aliases": [
-    "对称化",
-    "对称变量",
-    "对称性",
-    "对称恒等式",
-    "对称换元",
-    "对称约束",
-    "对称配对"
-   ],
-   "broader": null
-  },
-  {
-   "id": "对称量",
-   "kind": "specific",
-   "theme": "对称、排序与凸性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "对角消去",
-   "kind": "operation",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "尾和约束",
-   "kind": "specific",
-   "theme": "参数、边界与严格性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "局部Jensen方程",
-   "kind": "object",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "局部公式",
-   "kind": "specific",
-   "theme": "局部放缩与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "局部多项式证书",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "局部有理式比较",
-   "kind": "specific",
-   "theme": "局部放缩与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "局部有界性",
-   "kind": "specific",
-   "theme": "局部放缩与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "差分降次",
-   "kind": "specific",
-   "theme": "归纳、递推与离散",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "差式归纳",
-   "kind": "specific",
-   "theme": "归纳、递推与离散",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "常函数",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "常数强制",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "常数极值",
-   "kind": "specific",
-   "theme": "等号与最优性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "幂函数",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "幂次归约",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "平方判别式",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "平方可积",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "平方根区间",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "平方结构与配方",
-   "kind": "operation",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [
-    "局部平方余量",
-    "差平方",
-    "平方余量",
-    "平方分解",
-    "平方和",
-    "平方和分解",
-    "平方因子",
-    "平方差",
-    "平方配方",
-    "配方"
-   ],
-   "broader": null
-  },
-  {
-   "id": "平方迭代",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "平移与中心化",
-   "kind": "operation",
-   "theme": "换元、归一化与平移",
-   "aliases": [
-    "中心化",
-    "周期平移",
-    "平移",
-    "平移可加性",
-    "平移算子",
-    "最小元平移"
-   ],
-   "broader": null
-  },
-  {
-   "id": "平衡求和",
-   "kind": "specific",
-   "theme": "生成函数、级数与积分",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "序列退化",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "归纳法",
-   "kind": "operation",
-   "theme": "归纳、递推与离散",
-   "aliases": [
-    "p+q归纳",
-    "归纳",
-    "阈值归纳"
-   ],
-   "broader": null
-  },
-  {
-   "id": "循环",
-   "kind": "specific",
-   "theme": "对称、排序与凸性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "循环二次型",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "循环平均",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "循环边计数",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "总量控制",
-   "kind": "specific",
-   "theme": "局部放缩与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "截断逆元",
-   "kind": "operation",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "拉格朗日恒等式",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "指数比较",
-   "kind": "specific",
-   "theme": "局部放缩与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "换元与归一化",
-   "kind": "operation",
-   "theme": "换元、归一化与平移",
-   "aliases": [
-    "对数换元",
-    "尺度互逆",
-    "尺度归一",
-    "归一化",
-    "相位归一",
-    "系数实化",
-    "齐次化",
-    "齐次性"
-   ],
-   "broader": null
-  },
-  {
-   "id": "排序与有序",
-   "kind": "operation",
-   "theme": "对称、排序与凸性",
-   "aliases": [
-    "排序",
-    "排序估计",
-    "有序条件"
-   ],
-   "broader": null
-  },
-  {
-   "id": "整数函数方程",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "整数原像",
-   "kind": "specific",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "整数域",
-   "kind": "specific",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "整数根定位",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "整数正域",
-   "kind": "specific",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "整数间距",
-   "kind": "specific",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "整除增长",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "整除逆传",
-   "kind": "specific",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "方差",
-   "kind": "specific",
-   "theme": "不等式与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "方差分解",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "无实根构造",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "星形结构",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "显式构造",
-   "kind": "discovery",
-   "theme": "反证、构造与存在性",
-   "aliases": [
-    "极值构型",
-    "极值构造",
-    "构造",
-    "构造恒等式"
-   ],
-   "broader": null
-  },
-  {
-   "id": "曼哈顿距离",
-   "kind": "specific",
-   "theme": "复数与几何",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "最佳常数与锐性",
-   "kind": "obligation",
-   "theme": "等号与最优性",
-   "aliases": [
-    "严格上界",
-    "严格不等式",
-    "严格增长",
-    "严格比较",
-    "最佳常数",
-    "渐近最佳常数",
-    "锐性"
-   ],
-   "broader": null
-  },
-  {
-   "id": "最大割边数",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "最大模",
-   "kind": "specific",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "最大模原理",
-   "kind": "specific",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "最小值转平均",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "最小反例",
-   "kind": "operation",
-   "theme": "归纳、递推与离散",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "最小多项式",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "最小整数",
-   "kind": "specific",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "最小间距",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "最小间隔",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "有理式差",
-   "kind": "specific",
-   "theme": "不等式与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "有理数稠密性",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "有理阈值",
-   "kind": "specific",
-   "theme": "归纳、递推与离散",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "有界差分",
-   "kind": "specific",
-   "theme": "归纳、递推与离散",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "有界性",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "有界迭代",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "有限增量",
-   "kind": "specific",
-   "theme": "归纳、递推与离散",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "有限差分",
-   "kind": "specific",
-   "theme": "归纳、递推与离散",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "有限置换",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "条件交叉项",
-   "kind": "specific",
-   "theme": "参数、边界与严格性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "条件匹配",
-   "kind": "specific",
-   "theme": "参数、边界与严格性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "极值验证",
-   "kind": "specific",
-   "theme": "等号与最优性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "极端数列",
-   "kind": "specific",
-   "theme": "归纳、递推与离散",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "柯西不等式",
-   "kind": "knowledge",
-   "theme": "不等式与比较",
-   "aliases": [
-    "两次柯西",
-    "分式柯西",
-    "加权柯西",
-    "柯西"
-   ],
-   "broader": null
-  },
-  {
-   "id": "根位置",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "根位置排除",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "根式补项",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "根模平方和",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "根的矩",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "根的重数",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "根计数",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "根集对称",
-   "kind": "specific",
-   "theme": "对称、排序与凸性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "根集闭包",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "格点",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "概率表示",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "模",
-   "kind": "specific",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "模估计",
-   "kind": "specific",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "模余类置换",
-   "kind": "specific",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "模平方恒等式",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "模比较排根",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "模长增长",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "次数",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "次数奇偶",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "次数比较",
-   "kind": "specific",
-   "theme": "局部放缩与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "次数法",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "次数界",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "欧拉算子",
-   "kind": "specific",
-   "theme": "生成函数、级数与积分",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "正交分解",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "正交投影",
-   "kind": "specific",
-   "theme": "线性代数与内积",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "正交补",
-   "kind": "specific",
-   "theme": "线性代数与内积",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "正定二次型",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "正性",
-   "kind": "specific",
-   "theme": "参数、边界与严格性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "正性归纳",
-   "kind": "specific",
-   "theme": "归纳、递推与离散",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "正整数",
-   "kind": "specific",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "正根计数",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "正负分组",
-   "kind": "specific",
-   "theme": "局部放缩与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "比值单调",
-   "kind": "specific",
-   "theme": "局部放缩与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "求导计数",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "消元",
-   "kind": "specific",
-   "theme": "换元、归一化与平移",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "消去低次",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "消项构造",
-   "kind": "specific",
-   "theme": "反证、构造与存在性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "混合下界",
-   "kind": "specific",
-   "theme": "局部放缩与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "满射性",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "特征根",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "特殊赋值",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "状态计数",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "球面距离",
-   "kind": "specific",
-   "theme": "复数与几何",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "生成函数",
-   "kind": "knowledge",
-   "theme": "生成函数、级数与积分",
-   "aliases": [
-    "生成函数",
-    "生成多项式"
-   ],
-   "broader": null
-  },
-  {
-   "id": "目标分母",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "目标反推",
-   "kind": "specific",
-   "theme": "等号与最优性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "直接展开",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "相交边族",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "离散余弦",
-   "kind": "specific",
-   "theme": "归纳、递推与离散",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "离散像",
-   "kind": "specific",
-   "theme": "归纳、递推与离散",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "离散误差下界",
-   "kind": "specific",
-   "theme": "归纳、递推与离散",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "积分与导数",
-   "kind": "knowledge",
-   "theme": "生成函数、级数与积分",
-   "aliases": [
-    "对数导数",
-    "导数",
-    "积分",
-    "积分估计",
-    "积分核"
-   ],
-   "broader": null
-  },
-  {
-   "id": "积分构造",
-   "kind": "specific",
-   "theme": "生成函数、级数与积分",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "积分表示",
-   "kind": "specific",
-   "theme": "生成函数、级数与积分",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "稀疏多项式",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "立方因式分解",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "立方根",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "端点化",
-   "kind": "operation",
-   "theme": "局部放缩与比较",
-   "aliases": [
-    "端点化",
-    "端点差",
-    "端点弦",
-    "端点控制"
-   ],
-   "broader": null
-  },
-  {
-   "id": "符号",
-   "kind": "specific",
-   "theme": "局部放缩与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "符号向量",
-   "kind": "specific",
-   "theme": "线性代数与内积",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "符号对称",
-   "kind": "specific",
-   "theme": "对称、排序与凸性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "符号放缩",
-   "kind": "specific",
-   "theme": "局部放缩与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "符号计数",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "符号锚点",
-   "kind": "discovery",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "等号不可达",
-   "kind": "specific",
-   "theme": "等号与最优性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "等号分类",
-   "kind": "specific",
-   "theme": "等号与最优性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "等号反推",
-   "kind": "specific",
-   "theme": "等号与最优性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "等号因子",
-   "kind": "specific",
-   "theme": "等号与最优性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "等号条件",
-   "kind": "obligation",
-   "theme": "等号与最优性",
-   "aliases": [
-    "两步取等",
-    "取等",
-    "端点取等",
-    "等号",
-    "等号判别",
-    "等号条件",
-    "边界等号",
-    "逐项等号"
-   ],
-   "broader": null
-  },
-  {
-   "id": "等号构造",
-   "kind": "specific",
-   "theme": "等号与最优性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "等号配权",
-   "kind": "specific",
-   "theme": "等号与最优性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "等差数列",
-   "kind": "object",
-   "theme": "归纳、递推与离散",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "等比和",
-   "kind": "specific",
-   "theme": "生成函数、级数与积分",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "精细余量",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "系数",
-   "kind": "specific",
-   "theme": "生成函数、级数与积分",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "系数唯一性",
-   "kind": "specific",
-   "theme": "生成函数、级数与积分",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "系数排列",
-   "kind": "specific",
-   "theme": "生成函数、级数与积分",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "系数提取",
-   "kind": "specific",
-   "theme": "生成函数、级数与积分",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "系数正性",
-   "kind": "specific",
-   "theme": "生成函数、级数与积分",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "系数比较",
-   "kind": "specific",
-   "theme": "生成函数、级数与积分",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "素因子指数",
-   "kind": "specific",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "素数分配",
-   "kind": "discovery",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "约束代换",
-   "kind": "specific",
-   "theme": "换元、归一化与平移",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "约束变形",
-   "kind": "specific",
-   "theme": "参数、边界与严格性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "约束配平",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "线性因子",
-   "kind": "specific",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "线性目标",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "线性递推",
-   "kind": "specific",
-   "theme": "归纳、递推与离散",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "结式",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "绝对值控制",
-   "kind": "specific",
-   "theme": "局部放缩与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "编码",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "能量单调",
-   "kind": "specific",
-   "theme": "局部放缩与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "能量图",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "自由变量",
-   "kind": "specific",
-   "theme": "换元、归一化与平移",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "舒尔引理",
-   "kind": "knowledge",
-   "theme": "数论与整除",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "良序",
-   "kind": "specific",
-   "theme": "归纳、递推与离散",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "范数平方",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "范数拆分",
-   "kind": "specific",
-   "theme": "线性代数与内积",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "行列式不变量",
-   "kind": "specific",
-   "theme": "线性代数与内积",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "补集乘积",
-   "kind": "operation",
-   "theme": "不等式与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "覆盖计数",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "调和均值",
-   "kind": "specific",
-   "theme": "不等式与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "调和级数",
-   "kind": "specific",
-   "theme": "生成函数、级数与积分",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "贝祖恒等式",
-   "kind": "knowledge",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "负幂",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "超递增构造",
-   "kind": "specific",
-   "theme": "反证、构造与存在性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "距离平方",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "距离比较",
-   "kind": "specific",
-   "theme": "复数与几何",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "路径计数",
-   "kind": "operation",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "辐角分类",
-   "kind": "specific",
-   "theme": "复数与几何",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "边界锐性",
-   "kind": "specific",
-   "theme": "等号与最优性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "迭代",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "迭代整除",
-   "kind": "specific",
-   "theme": "函数、迭代与值域",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "逐项上界",
-   "kind": "specific",
-   "theme": "局部放缩与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "逐项下界",
-   "kind": "specific",
-   "theme": "局部放缩与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "逐项放缩",
-   "kind": "specific",
-   "theme": "局部放缩与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "递推构造",
-   "kind": "specific",
-   "theme": "归纳、递推与离散",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "通分",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "通分平方和",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "部分和",
-   "kind": "specific",
-   "theme": "生成函数、级数与积分",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "酉三角化",
-   "kind": "specific",
-   "theme": "复数与几何",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "配对",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "重心坐标",
-   "kind": "specific",
-   "theme": "复数与几何",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "重数",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "镜像距离",
-   "kind": "specific",
-   "theme": "复数与几何",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "间隔约束",
-   "kind": "specific",
-   "theme": "归纳、递推与离散",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "阶乘衰减",
-   "kind": "specific",
-   "theme": "生成函数、级数与积分",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "降维",
-   "kind": "specific",
-   "theme": "换元、归一化与平移",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "隐式递推",
-   "kind": "specific",
-   "theme": "归纳、递推与离散",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "集合大小",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "零和配对",
-   "kind": "specific",
-   "theme": "组合、计数与极值",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "非负余项",
-   "kind": "specific",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "项数估计",
-   "kind": "specific",
-   "theme": "局部放缩与比较",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "首一约束",
-   "kind": "specific",
-   "theme": "参数、边界与严格性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "首项消去",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "驻点分类",
-   "kind": "operation",
-   "theme": "参数、边界与严格性",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "高重接触",
-   "kind": "specific",
-   "theme": "不等式与比较",
-   "aliases": [],
-   "broader": null
-  }
- ],
- "raw_tag_to_canonical": {
-  "AM–GM": "AM–GM",
-  "Abel分部求和": "交换求和与裂项",
-  "Bernoulli": "Bernoulli不等式",
-  "Bernstein基": "Bernstein基",
-  "Bessel": "Bessel不等式",
-  "Bessel不等式": "Bessel不等式",
-  "Frobenius范数": "Frobenius范数",
-  "Gram型配对": "Gram矩阵与正定核",
-  "Gram矩阵": "Gram矩阵与正定核",
-  "Hermite插值": "Hermite插值",
-  "Hölder": "Hölder",
-  "Lagrange插值": "Lagrange插值",
-  "Laurent多项式": "Laurent多项式",
-  "Liouville函数": "Liouville函数",
-  "Möbius分式": "Möbius分式",
-  "Newton不等式": "Newton不等式",
-  "Rolle定理": "介值定理与Rolle",
-  "Schur": "Schur不等式",
-  "Schur上三角": "Schur上三角",
-  "Schur乘积": "Gram矩阵与正定核",
-  "S与Q": "S与Q",
-  "p+q归纳": "归纳法",
-  "p与r": "p与r",
-  "一阶差递推": "一阶差递推",
-  "三元引理": "三元引理",
-  "三次对称恒等式": "三次对称恒等式",
-  "三次恒等式": "三次恒等式",
-  "三次矩": "三次矩",
-  "三次齐次": "三次齐次",
-  "三角不等式": "三角不等式",
-  "三角交错": "三角交错",
-  "三角形边长": "三角形边长",
-  "三阶主子式": "Gram矩阵与正定核",
-  "三项因子": "三项因子",
-  "上下界": "上下界",
-  "不动点": "不动点",
-  "不可数性": "不可数性",
-  "不可约": "不可约",
-  "不可约多项式": "不可约多项式",
-  "两两和换元": "两两和换元",
-  "两次柯西": "柯西不等式",
-  "两步取等": "等号条件",
-  "严格AM–GM": "AM–GM",
-  "严格上界": "最佳常数与锐性",
-  "严格不等式": "最佳常数与锐性",
-  "严格区间": "严格区间",
-  "严格增长": "最佳常数与锐性",
-  "严格比较": "最佳常数与锐性",
-  "严格等号排除": "严格等号排除",
-  "中国剩余定理": "中国剩余定理",
-  "中心化": "平移与中心化",
-  "临界点重数": "临界点重数",
-  "临界维数": "临界维数",
-  "乘法性强制": "乘法性强制",
-  "乘积估计": "乘积估计",
-  "乘积约束": "乘积约束",
-  "乘积补余": "乘积补余",
-  "乘积集": "乘积集",
-  "二值循环": "二值循环",
-  "二次函数": "二次函数",
-  "二次型": "二次型",
-  "二次多项式": "二次多项式",
-  "二次约束": "二次约束",
-  "二进分组": "二进分组",
-  "二进制整除": "二进制整除",
-  "二项式": "二项式与系数提取",
-  "二项式展开": "二项式与系数提取",
-  "二项式系数": "二项式与系数提取",
-  "二项矩": "二项式与系数提取",
-  "二项系数": "二项式与系数提取",
-  "互反共轭": "互反共轭",
-  "互素整除": "互素整除",
-  "交叉项符号": "交叉项符号",
-  "交换性": "交换性",
-  "交换求和": "交换求和与裂项",
-  "介值定理": "介值定理与Rolle",
-  "代数整数范数": "代数整数范数",
-  "伴随分母": "伴随分母",
-  "伴随矩阵": "Gram矩阵与正定核",
-  "余弦平方和": "余弦平方和",
-  "修订版": "修订版",
-  "倒数变换": "倒数变换",
-  "倒数和": "倒数和",
-  "倒数圆盘": "倒数圆盘",
-  "值域": "值域",
-  "值域差": "值域差",
-  "值域差集": "值域差集",
-  "公共分母": "公共分母",
-  "公共根": "公共根",
-  "共同辅助值": "共同辅助值",
-  "共轭": "共轭",
-  "共轭多项式": "共轭多项式",
-  "内积": "内积",
-  "几何级数": "几何级数",
-  "凸函数中点": "凸性",
-  "凸性": "凸性",
-  "凸性端点控制": "凸性",
-  "凹性": "凸性",
-  "函数不等式": "函数不等式",
-  "函数值生成": "函数值生成",
-  "函数加法公式": "函数加法公式",
-  "函数方程": "函数方程",
-  "分块构造": "分块构造",
-  "分子分母配对": "分子分母配对",
-  "分式柯西": "柯西不等式",
-  "分式线性变换": "分式线性变换",
-  "分支": "分支",
-  "分段": "分段",
-  "分母配平": "分母配平",
-  "刚性": "刚性",
-  "初等对称式": "初等对称式",
-  "初等替代": "初等替代",
-  "前缀和": "前缀和",
-  "前缀方差": "前缀方差",
-  "加强界": "加强界",
-  "加权AM–GM": "AM–GM",
-  "加权柯西": "柯西不等式",
-  "加法子群": "加法子群",
-  "匹配平均": "匹配平均",
-  "区域交集": "区域交集",
-  "区间分割": "区间分割",
-  "区间配对": "区间配对",
-  "半平面": "半平面",
-  "半正定": "Gram矩阵与正定核",
-  "半直线仿射": "半直线仿射",
-  "单位圆": "单位根与单位圆",
-  "单位圆根": "单位根与单位圆",
-  "单位根": "单位根与单位圆",
-  "单位根正交": "单位根与单位圆",
-  "单位根求和": "单位根与单位圆",
-  "单位模": "单位模",
-  "单射": "单射",
-  "单射构造": "单射构造",
-  "单射消去": "单射消去",
-  "单调性": "单调性",
-  "单调权重": "单调权重",
-  "卷积": "卷积",
-  "卷积递推": "卷积递推",
-  "参数分类": "参数分类",
-  "参数区间": "参数区间",
-  "参数排除": "参数排除",
-  "参数最优性": "参数最优性",
-  "参数比较": "参数比较",
-  "参数锁定": "参数锁定",
-  "参照归一化": "参照归一化",
-  "双向夹逼": "双向夹逼",
-  "双指数增长": "双指数增长",
-  "双曲函数": "双曲函数",
-  "双计数": "双重计数与抽屉",
-  "双重AM–GM": "AM–GM",
-  "反例构造": "反证与反例",
-  "反射原理": "反射原理",
-  "反自反多项式": "反自反多项式",
-  "反证": "反证与反例",
-  "取整": "取整",
-  "取等": "等号条件",
-  "可加性": "可加性",
-  "可数分割": "可数分割",
-  "可行域": "可行域",
-  "可逆线性换元": "可逆线性换元",
-  "合同变换": "合同变换",
-  "合法无解版本": "合法无解版本",
-  "同余不变量": "同余不变量",
-  "同号合并": "同号合并",
-  "同时逼近": "同时逼近",
-  "后继闭包": "后继闭包",
-  "向量内积": "向量内积",
-  "向量恒等式": "向量恒等式",
-  "周期": "周期",
-  "周期平移": "平移与中心化",
-  "周期扰动": "周期扰动",
-  "周期点": "周期点",
-  "周期群": "周期群",
-  "和积覆盖": "和积覆盖",
-  "唯一零点": "唯一零点",
-  "商集": "商集",
-  "四次和": "四次和",
-  "因式分解": "因式分解",
-  "固定最小元": "固定最小元",
-  "圆盘": "圆盘",
-  "圆盘展开": "圆盘展开",
-  "圆盘约束": "圆盘约束",
-  "均值比较": "均值比较",
-  "基准向量": "基准向量",
-  "基本对称和": "基本对称和",
-  "增量": "增量",
-  "增量分解": "增量分解",
-  "增长率": "增长率",
-  "复几何": "复几何",
-  "复合": "复合",
-  "复合平方根": "复合平方根",
-  "复合消去": "复合消去",
-  "复合重数": "复合重数",
-  "复向量": "复向量",
-  "复数": "复数",
-  "复数投影": "复数投影",
-  "多项式函数方程": "多项式函数方程",
-  "多项式刚性": "多项式刚性",
-  "多项式方程": "多项式方程",
-  "多项式次数": "多项式次数",
-  "多项式通解": "多项式通解",
-  "大自变量反证": "大自变量反证",
-  "夹逼": "夹逼",
-  "奇偶": "奇偶",
-  "奇偶分解": "奇偶分解",
-  "奇次幂": "奇次幂",
-  "奇素数": "奇素数",
-  "子集双计数": "双重计数与抽屉",
-  "子集平均": "子集平均",
-  "守恒量": "守恒量",
-  "完全乘性": "完全乘性",
-  "实根": "实根",
-  "实虚部分离": "实虚部分离",
-  "实部": "实部",
-  "实部下界": "实部下界",
-  "容斥": "双重计数与抽屉",
-  "对合": "对合",
-  "对数凹性": "对数凹性",
-  "对数导数": "积分与导数",
-  "对数换元": "换元与归一化",
-  "对称化": "对称性",
-  "对称变量": "对称性",
-  "对称性": "对称性",
-  "对称恒等式": "对称性",
-  "对称换元": "对称性",
-  "对称约束": "对称性",
-  "对称配对": "对称性",
-  "对称量": "对称量",
-  "对角消去": "对角消去",
-  "导数": "积分与导数",
-  "尺度互逆": "换元与归一化",
-  "尺度归一": "换元与归一化",
-  "尾和约束": "尾和约束",
-  "局部Jensen方程": "局部Jensen方程",
-  "局部公式": "局部公式",
-  "局部多项式证书": "局部多项式证书",
-  "局部平方余量": "平方结构与配方",
-  "局部有理式比较": "局部有理式比较",
-  "局部有界性": "局部有界性",
-  "差分降次": "差分降次",
-  "差平方": "平方结构与配方",
-  "差式归纳": "差式归纳",
-  "常函数": "常函数",
-  "常数强制": "常数强制",
-  "常数极值": "常数极值",
-  "幂函数": "幂函数",
-  "幂次归约": "幂次归约",
-  "平方余量": "平方结构与配方",
-  "平方分解": "平方结构与配方",
-  "平方判别式": "平方判别式",
-  "平方可积": "平方可积",
-  "平方和": "平方结构与配方",
-  "平方和分解": "平方结构与配方",
-  "平方因子": "平方结构与配方",
-  "平方差": "平方结构与配方",
-  "平方根区间": "平方根区间",
-  "平方迭代": "平方迭代",
-  "平方配方": "平方结构与配方",
-  "平移": "平移与中心化",
-  "平移可加性": "平移与中心化",
-  "平移算子": "平移与中心化",
-  "平衡求和": "平衡求和",
-  "广义二项式": "二项式与系数提取",
-  "序列退化": "序列退化",
-  "张量积": "Gram矩阵与正定核",
-  "归一化": "换元与归一化",
-  "归纳": "归纳法",
-  "循环": "循环",
-  "循环二次型": "循环二次型",
-  "循环平均": "循环平均",
-  "循环边计数": "循环边计数",
-  "总量控制": "总量控制",
-  "截断逆元": "截断逆元",
-  "抽屉": "双重计数与抽屉",
-  "抽屉原理": "双重计数与抽屉",
-  "拉格朗日恒等式": "拉格朗日恒等式",
-  "指数比较": "指数比较",
-  "排序": "排序与有序",
-  "排序估计": "排序与有序",
-  "整数函数方程": "整数函数方程",
-  "整数原像": "整数原像",
-  "整数域": "整数域",
-  "整数根定位": "整数根定位",
-  "整数正域": "整数正域",
-  "整数间距": "整数间距",
-  "整除增长": "整除增长",
-  "整除逆传": "整除逆传",
-  "方差": "方差",
-  "方差分解": "方差分解",
-  "无实根构造": "无实根构造",
-  "星形结构": "星形结构",
-  "曼哈顿距离": "曼哈顿距离",
-  "最佳常数": "最佳常数与锐性",
-  "最大割边数": "最大割边数",
-  "最大模": "最大模",
-  "最大模原理": "最大模原理",
-  "最小值转平均": "最小值转平均",
-  "最小元平移": "平移与中心化",
-  "最小多项式": "最小多项式",
-  "最小整数": "最小整数",
-  "最小间距": "最小间距",
-  "最小间隔": "最小间隔",
-  "有序条件": "排序与有序",
-  "有理式差": "有理式差",
-  "有理数稠密性": "有理数稠密性",
-  "有理阈值": "有理阈值",
-  "有界差分": "有界差分",
-  "有界性": "有界性",
-  "有界迭代": "有界迭代",
-  "有限增量": "有限增量",
-  "有限差分": "有限差分",
-  "有限置换": "有限置换",
-  "望远镜": "交换求和与裂项",
-  "望远镜乘积": "交换求和与裂项",
-  "望远镜核": "交换求和与裂项",
-  "条件交叉项": "条件交叉项",
-  "条件匹配": "条件匹配",
-  "极值构型": "显式构造",
-  "极值构造": "显式构造",
-  "极值验证": "极值验证",
-  "极端数列": "极端数列",
-  "构造": "显式构造",
-  "构造恒等式": "显式构造",
-  "柯西": "柯西不等式",
-  "根位置": "根位置",
-  "根位置排除": "根位置排除",
-  "根式补项": "根式补项",
-  "根模平方和": "根模平方和",
-  "根的矩": "根的矩",
-  "根的重数": "根的重数",
-  "根计数": "根计数",
-  "根集对称": "根集对称",
-  "根集闭包": "根集闭包",
-  "格点": "格点",
-  "概率表示": "概率表示",
-  "模": "模",
-  "模估计": "模估计",
-  "模余类置换": "模余类置换",
-  "模平方恒等式": "模平方恒等式",
-  "模比较排根": "模比较排根",
-  "模长增长": "模长增长",
-  "次数": "次数",
-  "次数奇偶": "次数奇偶",
-  "次数比较": "次数比较",
-  "次数法": "次数法",
-  "次数界": "次数界",
-  "欧拉算子": "欧拉算子",
-  "正交分解": "正交分解",
-  "正交投影": "正交投影",
-  "正交补": "正交补",
-  "正定二次型": "正定二次型",
-  "正定核": "Gram矩阵与正定核",
-  "正性": "正性",
-  "正性归纳": "正性归纳",
-  "正整数": "正整数",
-  "正根计数": "正根计数",
-  "正负分组": "正负分组",
-  "比值单调": "比值单调",
-  "求导计数": "求导计数",
-  "消元": "消元",
-  "消去低次": "消去低次",
-  "消项构造": "消项构造",
-  "混合下界": "混合下界",
-  "渐近最佳常数": "最佳常数与锐性",
-  "满射性": "满射性",
-  "特征根": "特征根",
-  "特殊赋值": "特殊赋值",
-  "状态计数": "状态计数",
-  "球面距离": "球面距离",
-  "生成函数": "生成函数",
-  "生成多项式": "生成函数",
-  "目标分母": "目标分母",
-  "目标反推": "目标反推",
-  "直接展开": "直接展开",
-  "相交边族": "相交边族",
-  "相位归一": "换元与归一化",
-  "离散余弦": "离散余弦",
-  "离散像": "离散像",
-  "离散误差下界": "离散误差下界",
-  "积分": "积分与导数",
-  "积分估计": "积分与导数",
-  "积分构造": "积分构造",
-  "积分核": "积分与导数",
-  "积分表示": "积分表示",
-  "稀疏多项式": "稀疏多项式",
-  "立方因式分解": "立方因式分解",
-  "立方根": "立方根",
-  "端点化": "端点化",
-  "端点取等": "等号条件",
-  "端点差": "端点化",
-  "端点弦": "端点化",
-  "端点控制": "端点化",
-  "符号": "符号",
-  "符号向量": "符号向量",
-  "符号对称": "符号对称",
-  "符号放缩": "符号放缩",
-  "符号计数": "符号计数",
-  "符号锚点": "符号锚点",
-  "等号": "等号条件",
-  "等号不可达": "等号不可达",
-  "等号分类": "等号分类",
-  "等号判别": "等号条件",
-  "等号反推": "等号反推",
-  "等号因子": "等号因子",
-  "等号条件": "等号条件",
-  "等号构造": "等号构造",
-  "等号配权": "等号配权",
-  "等比和": "等比和",
-  "精细余量": "精细余量",
-  "系数": "系数",
-  "系数唯一性": "系数唯一性",
-  "系数实化": "换元与归一化",
-  "系数排列": "系数排列",
-  "系数提取": "系数提取",
-  "系数正性": "系数正性",
-  "系数比较": "系数比较",
-  "素因子指数": "素因子指数",
-  "素数分配": "素数分配",
-  "约束代换": "约束代换",
-  "约束变形": "约束变形",
-  "约束配平": "约束配平",
-  "线性因子": "线性因子",
-  "线性目标": "线性目标",
-  "线性递推": "线性递推",
-  "结式": "结式",
-  "绝对值控制": "绝对值控制",
-  "编码": "编码",
-  "能量单调": "能量单调",
-  "能量图": "能量图",
-  "自由变量": "自由变量",
-  "良序": "良序",
-  "范数平方": "范数平方",
-  "范数拆分": "范数拆分",
-  "行列式不变量": "行列式不变量",
-  "补集乘积": "补集乘积",
-  "裂项": "交换求和与裂项",
-  "覆盖计数": "覆盖计数",
-  "调和均值": "调和均值",
-  "调和级数": "调和级数",
-  "负幂": "负幂",
-  "超递增构造": "超递增构造",
-  "距离平方": "距离平方",
-  "距离比较": "距离比较",
-  "路径计数": "路径计数",
-  "辐角分类": "辐角分类",
-  "边界等号": "等号条件",
-  "边界锐性": "边界锐性",
-  "迭代": "迭代",
-  "迭代整除": "迭代整除",
-  "逐坐标凸性": "凸性",
-  "逐项上界": "逐项上界",
-  "逐项下界": "逐项下界",
-  "逐项放缩": "逐项放缩",
-  "逐项等号": "等号条件",
-  "递推构造": "递推构造",
-  "通分": "通分",
-  "通分平方和": "通分平方和",
-  "部分和": "部分和",
-  "酉三角化": "酉三角化",
-  "配对": "配对",
-  "配方": "平方结构与配方",
-  "重心坐标": "重心坐标",
-  "重数": "重数",
-  "锐性": "最佳常数与锐性",
-  "镜像距离": "镜像距离",
-  "间隔约束": "间隔约束",
-  "阈值归纳": "归纳法",
-  "阶乘衰减": "阶乘衰减",
-  "降维": "降维",
-  "隐式递推": "隐式递推",
-  "集合大小": "集合大小",
-  "零和配对": "零和配对",
-  "非负余项": "非负余项",
-  "项数估计": "项数估计",
-  "首一约束": "首一约束",
-  "首项消去": "首项消去",
-  "驻点分类": "驻点分类",
-  "高重接触": "高重接触",
-  "齐次化": "换元与归一化",
-  "齐次性": "换元与归一化",
-  "等差数列": "等差数列",
-  "最小反例": "最小反例",
-  "舒尔引理": "舒尔引理",
-  "二次剩余": "二次剩余",
-  "威尔逊定理": "威尔逊定理",
-  "匹配": "匹配",
-  "贝祖恒等式": "贝祖恒等式"
- },
- "stats": {
-  "records": 174,
-  "raw_tag_annotations": 769,
-  "raw_unique_tags": 487,
-  "raw_singleton_tags": 341,
-  "raw_reused_tags": 146,
-  "canonical_unique_tags": 394,
-  "canonical_singleton_tags": 273,
-  "canonical_reused_tags": 121,
-  "canonical_annotations": 756,
-  "theme_count": 16,
-  "themed_tags": 394,
-  "theme_record_annotations": 579
- },
- "query_aliases": {
-  "共同辅助变量": "共同辅助值",
-  "共同辅助量": "共同辅助值",
-  "公共辅助变量": "共同辅助值",
-  "公共辅助值": "共同辅助值",
-  "分式柯西": "柯西不等式",
-  "加权柯西": "柯西不等式",
-  "两次柯西": "柯西不等式",
-  "加权AM-GM": "AM–GM",
-  "算术几何平均": "AM–GM",
-  "舒尔不等式": "Schur不等式"
- }
 }

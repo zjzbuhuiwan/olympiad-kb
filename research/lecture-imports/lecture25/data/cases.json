@@ -10,12 +10,20 @@
     "line_start": 4,
     "line_end": 3,
     "statement_raw": "题目 给定整数n ≥2，在所有首一n 次实系数多项式P(x) 中，求\n\n                                        n+1X\n                                               |P(k)|\n\n                                         k=0\n\n的最小值，并刻画所有取到最小值的多项式。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "设\n\\[\nd_k=\\binom nk-\\binom n{k-1}\\quad(0\\le k\\le n+1),\n\\]\n并约定区间外的二项式系数为0。记\n\\[\nD=\\max_{0\\le k\\le n+1}|d_k|.\n\\]\n\n因为 \\(P\\) 是首一 \\(n\\) 次多项式，任意 \\(t\\) 的 \\(n\\) 阶前向差分均为\n\\[\n\\Delta^nP(t)=n!.\n\\]\n分别在 \\(t=0,1\\) 处展开：\n\\[\nn!=\\sum_{k=0}^{n}(-1)^{n-k}\\binom nkP(k),\n\\]\n\\[\nn!=\\sum_{k=1}^{n+1}(-1)^{n+1-k}\\binom n{k-1}P(k).\n\\]\n相加得到精确的对偶恒等式\n\\[\n\\boxed{2n!=\\sum_{k=0}^{n+1}(-1)^{n-k}d_kP(k).}\\tag{1}\n\\]\n因此\n\\[\n2n!\\le\\sum_{k=0}^{n+1}|d_k|\\,|P(k)|\n\\le D\\sum_{k=0}^{n+1}|P(k)|,\n\\]\n从而\n\\[\n\\sum_{k=0}^{n+1}|P(k)|\\ge\\frac{2n!}{D}.\\tag{2}\n\\]\n\n下面证明下界可达。由于\n\\[\nd_{n+1-k}=-d_k,\n\\]\n可选 \\(p\\) 使 \\(d_p=D>0\\)，并令 \\(q=n+1-p\\)，于是 \\(p<q\\)。取\n\\[\nP_0(x)=\\prod_{\\substack{0\\le j\\le n+1\\\\j\\ne p,q}}(x-j).\n\\]\n这是首一 \\(n\\) 次多项式，且除 \\(p,q\\) 外的所有节点值均为0。直接计算\n\\[\n|P_0(p)|=|P_0(q)|=\\frac{p!\\,q!}{q-p}.\n\\]\n另一方面\n\\[\nD=d_p=\\binom np-\\binom n{p-1}\n=\\frac{n!(q-p)}{p!\\,q!}.\n\\]\n故\n\\[\n\\sum_{k=0}^{n+1}|P_0(k)|\n=2\\frac{p!\\,q!}{q-p}\n=\\frac{2n!}{D}.\n\\]\n所以\n\\[\n\\boxed{\\min_P\\sum_{k=0}^{n+1}|P(k)|\n=\\frac{2n!}{\\displaystyle\\max_{0\\le k\\le n+1}\n\\left|\\binom nk-\\binom n{k-1}\\right|}.}\\tag{3}\n\\]\n\n还可以完整刻画全部极值多项式。令\n\\[\nJ=\\{k:|d_k|=D\\}.\n\\]\n由(1)到(2)的两次不等式取等，当且仅当\n\\[\n\\boxed{\nP(k)=0\\quad(k\\notin J),\\qquad\n(-1)^{n-k}d_kP(k)\\ge0\\quad(k\\in J).\n}\\tag{4}\n\\]\n这既是必要条件，也是充分条件；再加上 \\(P\\) 首一且次数为 \\(n\\)，便得到全部极值多项式。特别地，当 \\(|J|=2\\) 时极值多项式唯一；当 \\(|J|=4\\) 时，(4)给出一个可能含连续多个成员的完整极值族。\n\n为显式确定 \\(D,J\\)，计算\n\\[\nd_{k+1}-d_k\n=\\binom nk\n\\frac{(n-2k)^2-(n+2)}{(k+1)(n-k+1)}.\n\\]\n令\n\\[\nr=\\frac{n-\\sqrt{n+2}}2,\\qquad k_0=\\lfloor r\\rfloor+1.\n\\]\n由上式及 \\(d_{n+1-k}=-d_k\\)，有 \\(D=d_{k_0}\\)。若 \\(r\\notin\\mathbb Z\\)，\n\\[\nJ=\\{k_0,n+1-k_0\\};\n\\]\n若 \\(r\\in\\mathbb Z\\)，\n\\[\nJ=\\{r,r+1,n-r,n+1-r\\}.\n\\]\n其中 \\(r\\in\\mathbb Z\\) 等价于 \\(n+2\\) 是完全平方数。\n\n最后，若节点改为任意连续整数 \\(a,a+1,\\ldots,a+n+1\\)，作平移 \\(Q(x)=P(x+a)\\) 即得到同一最小值与平移后的全部等号构型。",
+    "status": "reviewed_ai",
     "source_text_sha256": "228ed4e81ce2dd5121f42f0750dcd4ad0f9cb048a1d0a7b0a21d26c4622b228b",
-    "tags": [],
+    "tags": [
+      "有限差分",
+      "多项式次数",
+      "常数极值",
+      "等号分类",
+      "极值验证",
+      "差分降次"
+    ],
     "notes": [
-      "讲义标为修订旧题；旧题版本未提供，暂不替换旧档。"
+      "讲义标为修订旧题；旧题版本未提供，暂不替换旧档。",
+      "本轮独立复导并增加参数推广/完整等号或适用边界；原始题面、来源及收录身份未修改。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
     "source_id": "pdf-53c4d25593b08da4a1f6",
@@ -26,7 +34,27 @@
       "代数竞赛四题（2026-11）"
     ],
     "canonical_candidate_id": "algebra-four-202611.001",
-    "document_source": "代数竞赛四题_修订与新题_完整解析.pdf"
+    "document_source": "代数竞赛四题_修订与新题_完整解析.pdf",
+    "review": "v2.27.0 AI独立复导与推广；以原始PDF第2–4页为依据；非独立专家审稿。",
+    "prerequisites": [
+      "首一多项式",
+      "有限差分",
+      "二项式系数",
+      "L1范数"
+    ],
+    "proof_dependencies": [
+      "首一多项式",
+      "有限差分",
+      "二项式系数",
+      "L1范数"
+    ],
+    "proof_origin": "v2.27.0 AI independent re-derivation from the uploaded source PDF; source statement preserved; expert review not completed.",
+    "research_batch": "v2.27.0-342-batch-02",
+    "source_pages_reviewed": [
+      2,
+      3,
+      4
+    ]
   },
   {
     "id": "algebra-four-202611.002",
@@ -39,11 +67,19 @@
     "line_start": 4,
     "line_end": 3,
     "statement_raw": "题目 设n ≥5 为整数，x1, . . . , xn ∈[0, 1]，约定下标模n 取值。求\n\n           Xn\n                         Sn =     (xi −xi+1)2 + (xi −xi+2)2\n                                      i=1\n\n的最大值。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "记\n\\[\nS_{\\alpha,\\beta}\n=\\alpha\\sum_{i=1}^n(x_i-x_{i+1})^2\n+\\beta\\sum_{i=1}^n(x_i-x_{i+2})^2,\n\\qquad \\alpha,\\beta>0,\n\\]\n下标均按模 \\(n\\) 计算。原题对应 \\(\\alpha=\\beta=1\\)。\n\n**第一步：连续变量二值化。**\n固定除 \\(x_i\\) 外的变量，\\(S_{\\alpha,\\beta}\\) 关于 \\(x_i\\) 的二次项系数为 \\(2(\\alpha+\\beta)>0\\)，故它是严格凸函数。在区间 \\([0,1]\\) 上，凸函数的最大值必在端点取得。依次把每个坐标替换为不减小目标值的端点，便可得到一个二值最大点。严格凸性还说明任何最大点的每个坐标都必须属于 \\(\\{0,1\\}\\)。\n\n**第二步：二值循环串的局部计数恒等式。**\n对 \\(x_i\\in\\{0,1\\}\\)，记\n\\[\nA=\\#\\{i:x_i\\ne x_{i+1}\\},\\qquad\nB=\\#\\{i:x_i\\ne x_{i+2}\\}.\n\\]\n原题目标就是 \\(A+B\\)。令 \\(U\\) 为三连同值模式 \\(000,111\\) 的起点数，令 \\(V\\) 为模式 \\(010,101\\) 的起点数。逐个检查三位二进制模式：\n\\[\n2A+B=2(n-U),\\qquad n-B=U+V.\n\\]\n于是\n\\[\n\\boxed{3n-2(A+B)=3U+V.}\\tag{5}\n\\]\n\n若二值循环串非恒定，把它分成 \\(r\\) 个极大同值段，长度为\n\\(\\ell_1,\\ldots,\\ell_r\\)。段数 \\(r\\) 必为偶数，且\n\\[\nU=\\sum_{j=1}^r(\\ell_j-2)_+,\\qquad\nV=\\#\\{j:\\ell_j=1\\},\n\\]\n其中 \\(t_+=\\max(t,0)\\)。特别地\n\\[\nn=2r+U-V.\\tag{6}\n\\]\n\n由(5)，最大化 \\(A+B\\) 等价于最小化 \\(3U+V\\)。若该代价为0，则 \\(U=V=0\\)，所有段长均为2，故 \\(n\\equiv0\\pmod4\\)。若代价为1，只能 \\(U=0,V=1\\)，由(6)得 \\(n\\equiv3\\pmod4\\)。若代价为2，只能 \\(U=0,V=2\\)，故 \\(n\\equiv2\\pmod4\\)。若 \\(n\\equiv1\\pmod4\\)，代价不可能为0、1、2，故至少为3。\n\n这些下界均可达到：\n- \\(n\\equiv0\\pmod4\\)：所有段长取2；\n- \\(n\\equiv1\\pmod4\\)：一个段长取3、其余取2；也可取三个段长为1、其余为2；\n- \\(n\\equiv2\\pmod4\\)：两个段长取1、其余取2；\n- \\(n\\equiv3\\pmod4\\)：一个段长取1、其余取2。\n\n因此原题答案为\n\\[\n\\boxed{\n\\max S_n=\n\\begin{cases}\n\\dfrac{3n}{2},&n\\equiv0\\pmod4,\\\\[2mm]\n\\dfrac{3n-3}{2},&n\\equiv1\\pmod4,\\\\[2mm]\n\\dfrac{3n-2}{2},&n\\equiv2\\pmod4,\\\\[2mm]\n\\dfrac{3n-1}{2},&n\\equiv3\\pmod4.\n\\end{cases}}\\tag{7}\n\\]\n\n**全部等号构型。** 最大点必须是二值循环串。其极大同值段长度按循环排列满足：\n- \\(n\\equiv0\\)：全部为2；\n- \\(n\\equiv1\\)：或者恰有一个3且其余为2，或者恰有三个1且其余为2；\n- \\(n\\equiv2\\)：恰有两个1且其余为2；\n- \\(n\\equiv3\\)：恰有一个1且其余为2。\n段的0、1取值交替；循环旋转及0、1互换均包含在内。\n\n**参数推广：两种距离的加权极值。**\n令\n\\[\na=\\frac\\alpha2+\\beta,\\qquad c=\\beta-\\frac\\alpha2.\n\\]\n由(5)前的两条计数恒等式，\n\\[\nS_{\\alpha,\\beta}\n=na-aU-cV.\\tag{8}\n\\]\n若 \\(\\beta\\le\\alpha/2\\)，由段数为偶数及(6)可得\n\\[\n\\boxed{\n\\max S_{\\alpha,\\beta}=\n\\begin{cases}\n\\alpha n,&n\\text{ 为偶数},\\\\\n\\alpha(n-1)+2\\beta,&n\\text{ 为奇数}.\n\\end{cases}}\\tag{9}\n\\]\n若 \\(\\beta>\\alpha/2\\)，此时 \\(a,c>0\\)。固定偶数段数 \\(r\\)。由(6)，\n\\[\nU=V+n-2r,\\qquad V\\ge\\max(0,2r-n).\n\\]\n代入(8)可得\n\\[\nS_{\\alpha,\\beta}=2ar-2\\beta V.\n\\]\n故固定 \\(r\\) 时取最小可行的 \\(V=\\max(0,2r-n)\\)，于是\n\\[\nS_{\\max}(r)=\n\\begin{cases}\n2ar,&r\\le n/2,\\\\\n\\alpha r+2\\beta(n-r),&r\\ge n/2.\n\\end{cases}\n\\]\n若 \\(\\beta\\le\\alpha/2\\)，两段都随 \\(r\\) 不减，故取最大的偶数段数：偶数 \\(n\\) 时 \\(r=n\\)，奇数 \\(n\\) 时 \\(r=n-1\\)，这就得到(9)。\n若 \\(\\beta>\\alpha/2\\)，左段随 \\(r\\) 增加、右段随 \\(r\\) 减少，因此只需比较最接近 \\(n/2\\) 的两个偶数段数。等价地，固定 \\(r\\) 时最小代价 \\(aU+cV\\) 为\n\\[\n\\begin{cases}\na(n-2r),&r\\le n/2,\\\\\nc(2r-n),&r\\ge n/2.\n\\end{cases}\n\\]\n它在 \\(r\\) 最接近 \\(n/2\\) 的偶数处最小。故令\n\\[\n\\mu_n=\n\\begin{cases}\n0,&n\\equiv0\\pmod4,\\\\\n\\min(a,3c),&n\\equiv1\\pmod4,\\\\\n2\\min(a,c),&n\\equiv2\\pmod4,\\\\\n\\min(3a,c),&n\\equiv3\\pmod4,\n\\end{cases}\n\\]\n则\n\\[\n\\boxed{\\max S_{\\alpha,\\beta}=na-\\mu_n\\qquad(\\beta>\\alpha/2).}\\tag{10}\n\\]\n原题 \\(\\alpha=\\beta=1\\) 是(10)的特例。",
+    "status": "reviewed_ai",
     "source_text_sha256": "18bf1a616dd616e466327fed9b3ec08ad917f4270d7177c6053214d82dfa197c",
-    "tags": [],
-    "notes": [],
+    "tags": [
+      "二值循环",
+      "循环边计数",
+      "循环二次型",
+      "极值验证",
+      "等号分类"
+    ],
+    "notes": [
+      "本轮独立复导并增加参数推广/完整等号或适用边界；原始题面、来源及收录身份未修改。"
+    ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
     "source_id": "pdf-53c4d25593b08da4a1f6",
     "original_source": null,
@@ -53,7 +89,25 @@
       "代数竞赛四题（2026-11）"
     ],
     "canonical_candidate_id": "algebra-four-202611.002",
-    "document_source": "代数竞赛四题_修订与新题_完整解析.pdf"
+    "document_source": "代数竞赛四题_修订与新题_完整解析.pdf",
+    "review": "v2.27.0 AI独立复导与推广；以原始PDF第5–7页为依据；非独立专家审稿。",
+    "prerequisites": [
+      "凸函数在区间上的端点极值",
+      "循环二进制串",
+      "局部模式计数"
+    ],
+    "proof_dependencies": [
+      "凸函数在区间上的端点极值",
+      "循环二进制串",
+      "局部模式计数"
+    ],
+    "proof_origin": "v2.27.0 AI independent re-derivation from the uploaded source PDF; source statement preserved; expert review not completed.",
+    "research_batch": "v2.27.0-342-batch-02",
+    "source_pages_reviewed": [
+      5,
+      6,
+      7
+    ]
   },
   {
     "id": "algebra-four-202611.003",
@@ -66,11 +120,19 @@
     "line_start": 4,
     "line_end": 3,
     "statement_raw": "题目 设p 为奇素数，Fp 为模p 剩余类域，记d 为2 在模p 下的乘法阶，即满足2d ≡1 (mod p)\n的最小正整数。求满足\n\n\n                            f(2x) = f(x) + f(x + 1)    (x ∈Fp)                          (11)\n\n的函数f : Fp →Fp 的个数。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "设 \\(d=\\operatorname{ord}_p(2)\\)。我们先证明一个稍强的结论：对任意非零 \\(h\\in\\mathbb F_p\\)，方程\n\\[\nf(2x)=f(x)+f(x+h)\\qquad(x\\in\\mathbb F_p)\\tag{11}\n\\]\n的解数仍为\n\\[\n\\boxed{p^{(p-1)/d}.}\\tag{12}\n\\]\n原题对应 \\(h=1\\)。\n\n令\n\\[\nR=\\mathbb F_p[X]/(X^p-1),\\qquad\nF(X)=\\sum_{a\\in\\mathbb F_p}f(a)X^a.\n\\]\n在 \\(R\\) 中 \\(X^p=1\\)，故负指数有意义。将(11)乘以 \\(X^{2x}\\) 并对 \\(x\\in\\mathbb F_p\\) 求和；因 \\(x\\mapsto2x\\) 是置换，得到\n\\[\nF(X)=(1+X^{-2h})F(X^2).\\tag{13}\n\\]\n比较 \\(X^a\\) 的系数可反向恢复(11)，故两者等价。\n\n记\n\\[\n\\sigma(H)(X)=H(X^2),\\quad U=1-X^{-2h},\n\\]\n并定义线性算子\n\\[\nE(F)=F-(1+X^{-2h})\\sigma(F),\\qquad G=UF.\n\\]\n直接计算\n\\[\n\\boxed{UE(F)=G-\\sigma(G).}\\tag{14}\n\\]\n\n令 \\(Y=X-1\\)。在特征 \\(p\\) 下\n\\[\nX^p-1=(X-1)^p,\n\\]\n故\n\\[\nR\\cong\\mathbb F_p[Y]/(Y^p).\n\\]\n又因 \\(h\\ne0\\)、\\(p\\) 为奇素数，\n\\[\nU=1-(1+Y)^{-2h}=2hY+O(Y^2)\n\\]\n是 \\(Y\\) 乘以一个可逆元。因此乘法 \\(H\\mapsto UH\\) 的像为 \\(YR\\)，核为\n\\[\n\\ker(H\\mapsto UH)=\\mathbb F_pY^{p-1}.\\tag{15}\n\\]\n\n由(14)，任何满足 \\(E(F)=0\\) 的 \\(F\\) 都给出 \\(G=UF\\in YR\\) 且 \\(\\sigma(G)=G\\)。反过来，任取这样的不变元 \\(G\\)，可选 \\(F_0\\) 使 \\(UF_0=G\\)。由(14)(15)，存在 \\(c\\in\\mathbb F_p\\) 使\n\\[\nE(F_0)=cY^{p-1}.\n\\]\n而\n\\[\n\\sigma(Y)=2Y+Y^2,\\qquad\n\\sigma(Y^{p-1})=2^{p-1}Y^{p-1}=Y^{p-1},\n\\]\n且 \\(1+X^{-2h}\\) 的常数项为2，所以\n\\[\nE(Y^{p-1})=-Y^{p-1}.\n\\]\n于是 \\(F=F_0+cY^{p-1}\\) 满足 \\(E(F)=0\\)。若两个解给出相同的 \\(G\\)，其差为 \\(tY^{p-1}\\)，而 \\(E(tY^{p-1})=-tY^{p-1}\\)，故二者相同。由此得到一一对应：\n\\[\n\\{\\text{原方程的解 }F\\}\n\\longleftrightarrow\n\\{G\\in YR:\\sigma(G)=G\\}.\\tag{16}\n\\]\n\n现在计算右侧不变元空间的维数。由于 \\(2^d\\equiv1\\pmod p\\)，且 \\(X^p=1\\)，有 \\(\\sigma^d=\\mathrm{id}\\)。\n\n若非零不变元 \\(G\\in YR\\) 的最低次项为 \\(aY^k\\)（\\(a\\ne0\\)），则\n\\[\n\\sigma(G)=a(2Y+Y^2)^k+\\cdots\n=a\\,2^kY^k+\\text{高次项}.\n\\]\n故 \\(\\sigma(G)=G\\) 强制\n\\[\n2^k\\equiv1\\pmod p,\\quad\\text{即 }d\\mid k.\\tag{17}\n\\]\n\n反过来，对每个 \\(1\\le k\\le p-1\\) 且 \\(d\\mid k\\)，定义轨道和\n\\[\nH_k=\\sum_{j=0}^{d-1}\\sigma^j(Y^k).\n\\]\n它满足 \\(\\sigma(H_k)=H_k\\)，而其最低次项系数为\n\\[\n\\sum_{j=0}^{d-1}2^{jk}=d\\ne0\\pmod p,\n\\]\n故最低次项恰为 \\(dY^k\\)。这些 \\(H_k\\) 的最低次数互异，因而线性无关。对任意不变元，反复减去适当倍数的 \\(H_k\\) 消去最低项，即可将其表示为这些轨道和的线性组合。因此不变元空间的一组基由 \\(d\\mid k\\)、\\(1\\le k\\le p-1\\) 的 \\(H_k\\) 构成，维数为\n\\[\n\\frac{p-1}{d}.\n\\]\n结合(16)，原方程的解空间也是这个维数的 \\(\\mathbb F_p\\)-线性空间，故解数为 \\(p^{(p-1)/d}\\)。",
+    "status": "reviewed_ai",
     "source_text_sha256": "ce31ec79a31d02390852c716feaac8c3c9b5946af5bf8c53a328084b4a94fad3",
-    "tags": [],
-    "notes": [],
+    "tags": [
+      "函数方程",
+      "同余不变量",
+      "周期群",
+      "有限域线性编码",
+      "多项式次数"
+    ],
+    "notes": [
+      "本轮独立复导并增加参数推广/完整等号或适用边界；原始题面、来源及收录身份未修改。"
+    ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
     "source_id": "pdf-53c4d25593b08da4a1f6",
     "original_source": null,
@@ -80,7 +142,28 @@
       "代数竞赛四题（2026-11）"
     ],
     "canonical_candidate_id": "algebra-four-202611.003",
-    "document_source": "代数竞赛四题_修订与新题_完整解析.pdf"
+    "document_source": "代数竞赛四题_修订与新题_完整解析.pdf",
+    "review": "v2.27.0 AI独立复导与推广；以原始PDF第8–11页为依据；非独立专家审稿。",
+    "prerequisites": [
+      "有限域",
+      "模 p 乘法阶",
+      "循环多项式编码",
+      "线性代数"
+    ],
+    "proof_dependencies": [
+      "有限域",
+      "模 p 乘法阶",
+      "循环多项式编码",
+      "线性代数"
+    ],
+    "proof_origin": "v2.27.0 AI independent re-derivation from the uploaded source PDF; source statement preserved; expert review not completed.",
+    "research_batch": "v2.27.0-342-batch-02",
+    "source_pages_reviewed": [
+      8,
+      9,
+      10,
+      11
+    ]
   },
   {
     "id": "algebra-four-202611.004",
@@ -93,11 +176,20 @@
     "line_start": 4,
     "line_end": 34,
     "statement_raw": "题目 给定整数n ≥4。实数x1, . . . , xn 满足\n\n           Xn    Xn\n                                          xi = 0,        x2i = 1.\n                                      i=1             i=1\n\n求\n               Yn\n                                              (1 + xi)\n                                              i=1\n\n的最大值，并确定等号成立时的全部(x1, . . . , xn)。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "先证明三元引理。若\n\\[\na+b+c=0,\\qquad a^2+b^2+c^2=6t^2,\\quad t\\ge0,\n\\]\n则\n\\[\n\\boxed{abc\\le2t^3,}\\tag{18}\n\\]\n等号当且仅当 \\((a,b,c)\\) 是 \\((2t,-t,-t)\\) 的一个排列。\n\n当 \\(t=0\\) 显然。设 \\(t>0\\)。若 \\(abc\\le0\\)，(18)严格成立。若 \\(abc>0\\)，三个数中恰有一个为正、两个为负。不妨写成\n\\[\n(a,b,c)=(u+v,-u,-v),\\qquad u,v>0.\n\\]\n平方和条件给出\n\\[\nu^2+uv+v^2=3t^2.\n\\]\n令 \\(s=u+v\\)。因 \\(uv\\le s^2/4\\)，\n\\[\n3t^2=s^2-uv\\ge\\frac34s^2,\n\\]\n故 \\(s\\le2t\\)，并且 \\(uv\\le s^2/4\\le t^2\\)。于是\n\\[\nabc=uv(u+v)\\le2t^3.\n\\]\n等号要求 \\(u=v=t\\)，引理得证。\n\n现在回到原题。由\n\\[\nx_i=-\\sum_{j\\ne i}x_j\n\\]\n及柯西不等式，\n\\[\nx_i^2\\le(n-1)\\sum_{j\\ne i}x_j^2=(n-1)(1-x_i^2),\n\\]\n所以\n\\[\n|x_i|\\le\\sqrt{\\frac{n-1}{n}}<1.\n\\]\n故所有 \\(1+x_i>0\\)。可行集是紧集，乘积必能取到最大值。\n\n在任意最大点固定三个坐标 \\(u,v,w\\)，保持它们的和与平方和不变。令\n\\[\nm=\\frac{u+v+w}{3},\\quad\nu=m+a,\\ v=m+b,\\ w=m+c,\n\\]\n则 \\(a+b+c=0\\)。取 \\(t\\ge0\\) 使 \\(a^2+b^2+c^2=6t^2\\)。因为\n\\[\nab+bc+ca=-3t^2,\n\\]\n有\n\\[\n(1+u)(1+v)(1+w)\n=(1+m)^3-3(1+m)t^2+abc.\n\\]\n由三元引理，固定前两矩时，三元乘积的最大值恰在偏差为\n\\((2t,-t,-t)\\) 的排列处取得。这个替换保持全体变量的总和与平方和，因此替换后的整个向量仍满足原约束；前面得到的坐标界继续保证每个因子为正。\n\n所以在总体最大点，任意三个坐标要么全相等，要么由一个较大值和两个相等的较小值组成。若全体坐标中有三个互不相同的值，取这三个坐标便矛盾；故全体至多有两种取值。设两值为 \\(A>B\\)。若 \\(A\\) 至少出现两次，取三元组 \\((A,A,B)\\)，它不可能是引理的等号形状，也矛盾。因此 \\(A\\) 恰出现一次，\\(B\\) 出现 \\(n-1\\) 次。\n\n由约束\n\\[\nA+(n-1)B=0,\\qquad A^2+(n-1)B^2=1\n\\]\n且 \\(A>B\\)，得到\n\\[\nA=\\sqrt{\\frac{n-1}{n}},\\qquad\nB=-\\frac1{\\sqrt{n(n-1)}}.\n\\]\n因此\n\\[\n\\boxed{\n\\max\\prod_{i=1}^n(1+x_i)\n=\n\\left(1+\\sqrt{\\frac{n-1}{n}}\\right)\n\\left(1-\\frac1{\\sqrt{n(n-1)}}\\right)^{n-1}.\n}\\tag{19}\n\\]\n等号当且仅当 \\((x_1,\\ldots,x_n)\\) 是\n\\[\n\\left(\\sqrt{\\frac{n-1}{n}},\n-\\frac1{\\sqrt{n(n-1)}},\\ldots,\n-\\frac1{\\sqrt{n(n-1)}}\\right)\n\\]\n的任意排列。\n\n**两矩乘积极值的一般推广。**\n设 \\(n\\ge3\\)，固定\n\\[\n\\sum x_i=S,\\qquad \\sum x_i^2=Q>\\frac{S^2}{n}.\n\\]\n记\n\\[\nL=\\frac{S-\\sqrt{(n-1)(nQ-S^2)}}n.\n\\]\n由\n\\[\n(S-x_i)^2\\le(n-1)(Q-x_i^2)\n\\]\n可知每个可行坐标均满足 \\(x_i\\ge L\\)。若 \\(c+L>0\\)，则所有因子 \\(c+x_i\\) 在整个可行集上严格为正。\n\n同样固定任意三元组，三元乘积\n\\((c+u)(c+v)(c+w)\\) 在其和与平方和固定时，只随偏差乘积 \\(abc\\) 改变，故仍由三元引理强制“一个大值、两个相等小值”。于是全局最大点仍恰有一个大值、其余 \\(n-1\\) 个值相等。解两矩方程得\n\\[\nA=\\frac{S+\\sqrt{(n-1)(nQ-S^2)}}n,\\qquad\nB=\\frac{S-\\sqrt{(nQ-S^2)/(n-1)}}n.\n\\]\n因此\n\\[\n\\boxed{\\max\\prod_{i=1}^n(c+x_i)=(c+A)(c+B)^{n-1}.}\\tag{20}\n\\]\n条件 \\(c+L>0\\) 是本推广的明确适用边界；若因子可能变号，以上正乘积的局部极值论证不能直接照搬。",
+    "status": "reviewed_ai",
     "source_text_sha256": "705d789e4aaee04bdfa8ae835044fd7aff171e8be8accf56763ee20c2b5ff635",
-    "tags": [],
-    "notes": [],
+    "tags": [
+      "三元引理",
+      "方差分解",
+      "乘积估计",
+      "极值验证",
+      "等号分类",
+      "对称性"
+    ],
+    "notes": [
+      "本轮独立复导并增加参数推广/完整等号或适用边界；原始题面、来源及收录身份未修改。"
+    ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
     "source_id": "pdf-53c4d25593b08da4a1f6",
     "original_source": null,
@@ -107,7 +199,27 @@
       "代数竞赛四题（2026-11）"
     ],
     "canonical_candidate_id": "algebra-four-202611.004",
-    "document_source": "代数竞赛四题_修订与新题_完整解析.pdf"
+    "document_source": "代数竞赛四题_修订与新题_完整解析.pdf",
+    "review": "v2.27.0 AI独立复导与推广；以原始PDF第12–14页为依据；非独立专家审稿。",
+    "prerequisites": [
+      "柯西不等式",
+      "方差分解",
+      "三元对称式",
+      "紧致性"
+    ],
+    "proof_dependencies": [
+      "柯西不等式",
+      "方差分解",
+      "三元对称式",
+      "紧致性"
+    ],
+    "proof_origin": "v2.27.0 AI independent re-derivation from the uploaded source PDF; source statement preserved; expert review not completed.",
+    "research_batch": "v2.27.0-342-batch-02",
+    "source_pages_reviewed": [
+      12,
+      13,
+      14
+    ]
   },
   {
     "id": "algebra100.036",
@@ -1952,8 +2064,8 @@
     "line_start": 28,
     "line_end": 50,
     "statement_raw": "题目．正实数x, y, z 满足5 min{x, y, z} ≥x + y + z。证明\n\n                  1               1               1                3\n                 +         +          ≥                           .\n             (x2 + xy + y2)2   (y2 + yz + z2)2   (z2 + zx + x2)2   (xy + yz + zx)2",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "令\nU=x²+xy+y²，V=y²+yz+z²，W=z²+zx+x²，q=xy+yz+zx。\n由题设，特别有 x+z≤4y。于是\nxz≤(x+z)²/4≤y(x+z)，\n从而\nU+V-W=2y²+y(x+z)-xz>0。\n循环同理，U,V,W 满足严格三角不等式。\n\n因此可定义正数\nA=(U+W-V)/2，B=(U+V-W)/2，C=(V+W-U)/2，\n使 U=A+B，V=B+C，W=C+A。\n\n先证辅助引理：对 A,B,C>0，\n1/(A+B)²+1/(B+C)²+1/(C+A)² ≥ 9/[4(AB+BC+CA)]，             (L)\n等号当且仅当 A=B=C。\n令 Q=AB+BC+CA，P=(A+B)(B+C)(C+A)。将 (L) 两边同乘 4QP²，差为\nD=4Q[(B+C)²(C+A)²+(C+A)²(A+B)²+(A+B)²(B+C)²]-9P²。\n直接展开并按对称项整理，有精确恒等式\nD=Σ_{ {u,v}⊂{A,B,C} } uv(u-v)²(4u²+7uv+4v²)\n +2ABC·H，\n其中\nH=A(A-B)(A-C)+B(B-C)(B-A)+C(C-A)(C-B)。\n不妨设 A≥B≥C，则\nH=(A-B)²(A+B-C)+C(A-C)(B-C)≥0。\n故 D≥0。第一组非负项同时为零只能 A=B=C，故引理及其等号条件成立。\n\n另一方面，直接展开 U,V,W 可得\n2(UV+VW+WU)-(U²+V²+W²)=3q²。\n代入 U=A+B,V=B+C,W=C+A 后，左端又等于 4(AB+BC+CA)。因此\n4(AB+BC+CA)=3q²。\n由辅助引理，\nΣ_cyc 1/U² ≥ 9/[4(AB+BC+CA)] = 3/q²，\n即得原不等式。\n\n等号要求 A=B=C，等价于 U=V=W。又\nU-V=(x-z)(x+y+z)，\n循环同理；因 x+y+z>0，得到 x=y=z。反之 x=y=z 时取等。",
+    "status": "reviewed_ai",
     "source_text_sha256": "a83eb3e50bda2853fa94279639741d171bc0dac9556226b1c18d1f4507d58437",
     "tags": [],
     "notes": [
@@ -1968,7 +2080,20 @@
       "不等式基础真题训练"
     ],
     "canonical_candidate_id": "basic-ineq.209",
-    "document_source": "不等式基础真题训练201-210_深度解析.pdf"
+    "document_source": "不等式基础真题训练201-210_深度解析.pdf",
+    "review": "v2.26.0 AI数学复导，非独立专家审稿；原始题面及页码按归档资料保留。",
+    "prerequisites": [
+      "正变量",
+      "对称多项式",
+      "初等代数"
+    ],
+    "proof_dependencies": [
+      "正变量",
+      "对称多项式",
+      "初等代数"
+    ],
+    "proof_origin": "v2.26.0 AI mathematical re-derivation from archived statement and source pages; independent expert review not completed.",
+    "research_batch": "v2.26.0-342-batch-01"
   },
   {
     "id": "basic-ineq.210",
@@ -1981,8 +2106,8 @@
     "line_start": 51,
     "line_end": 39,
     "statement_raw": "题目．实数x, y, z 满足x + y + z = 0。证明\n\n                           x(x + 2)   y(y + 2)   z(z + 2)\n                       +     +       ≥0,\n                             2x2 + 1    2y2 + 1    2z2 + 1\n\n并指出等号成立条件。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "恒等式\n(2t+1)²/(2t²+1)=1+2t(t+2)/(2t²+1)\n表明原不等式等价于\n(2x+1)²/(2x²+1)+(2y+1)²/(2y²+1)+(2z+1)²/(2z²+1)≥3。       (1)\n\n若 xyz=0，不妨 z=0，则 y=-x。原式左端为\n[x(x+2)+(-x)(-x+2)]/(2x²+1)=2x²/(2x²+1)≥0，\n等号仅在 x=y=z=0。\n\n以下设 xyz≠0。由 x+y+z=0，三个数中必有两个同号。不妨设 yz>0，则 y+z=-x，且\ny²+z²<(y+z)²=x²。\n由柯西不等式，\n(2y+1)²/(2y²+1)+(2z+1)²/(2z²+1)\n≥[2(y+z+1)]²/[2(y²+z²+1)]\n=2(1-x)²/(y²+z²+1)\n≥2(1-x)²/(x²+1)。\n加上 x 项，(1) 左端至少为\n(2x+1)²/(2x²+1)+2(1-x)²/(x²+1)\n=3+2x²(x-1)²/[(2x²+1)(x²+1)]≥3。\n故原不等式成立。\n\n在 xyz≠0 的等号情形，最后余量要求 x=1；此时第一项等于 3，另外两项必须同时为 0，故 y=z=-1/2。恢复对称性，全部等号为\n(0,0,0)，或 (x,y,z) 为 (1,-1/2,-1/2) 的任意排列。\n\n边界检验：该命题不能直接推广到 n≥4 个零和变量。取 n−1 个变量为 -1/2，最后一个为 (n−1)/2，则总和为 0，而\nΣ_{i=1}^n x_i(x_i+2)/(2x_i²+1)\n= n(n−1)(3−n)/[2((n−1)²+2)]<0  (n≥4)。\n特别 n=4 时取 (-1/2,-1/2,-1/2,3/2)，和为 -6/11。",
+    "status": "reviewed_ai",
     "source_text_sha256": "6cb65e6778fb4a93ea216190cbd6894f65421e287e6775a4c5021aa056a0c690",
     "tags": [],
     "notes": [],
@@ -1995,7 +2120,20 @@
       "不等式基础真题训练"
     ],
     "canonical_candidate_id": "basic-ineq.210",
-    "document_source": "不等式基础真题训练201-210_深度解析.pdf"
+    "document_source": "不等式基础真题训练201-210_深度解析.pdf",
+    "review": "v2.26.0 AI数学复导，非独立专家审稿；原始题面及页码按归档资料保留。",
+    "prerequisites": [
+      "零和约束",
+      "柯西不等式",
+      "有理式比较"
+    ],
+    "proof_dependencies": [
+      "零和约束",
+      "柯西不等式",
+      "有理式比较"
+    ],
+    "proof_origin": "v2.26.0 AI mathematical re-derivation from archived statement and source pages; independent expert review not completed.",
+    "research_batch": "v2.26.0-342-batch-01"
   },
   {
     "id": "basic-ineq.211",
@@ -4596,8 +4734,8 @@
     "line_start": 3,
     "line_end": 47,
     "statement_raw": "题目 试确定所有整系数多项式P(x)，使得对所有实数s, t，若P(s), P(t) 均为整数，则P(st) 也\n\n为整数。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "常数情形：若 P(x)=B，则 B∈Z，显然成立。以下设 P 非常数，写成\nP(x)=Σ_{j=0}^d c_jx^j，c_j∈Z，c_d≠0。\n\n令 S={s∈R:P(s)∈Z}。若 s∈S，则对任意整数 k，P(k)∈Z；由题设得 P(sk)∈Z。因此多项式\nR_s(X)=P(sX)=Σ c_js^jX^j\n在所有整数点取整数值。\n\n整数值多项式在幂基底下的系数必为有理数。事实上 Newton 展开给出\nR_s(X)=Σ_{j=0}^d Δ^jR_s(0)·binom(X,j)，\n其中 Δ^jR_s(0)∈Z，而 binom(X,j) 的幂基底系数均为有理数。因此只要 c_j≠0，就有\ns^j∈Q。                                                        (1)\n\n令 g 为所有正次数且系数非零的指数 j 的最大公因数。由 Bézout 等式，g 是这些 j 的整数线性组合。对任意非零 s∈S，由 (1) 得\ns^g=Π_j (s^j)^{u_j}∈Q。\n又因每个出现的正次数 j 都被 g 整除，存在 F∈Z[X] 使\nP(x)=F(x^g)。                                                    (2)\n\n设 F 的次数为 r，首项系数为 A≠0。非常数实多项式的值域包含一个无界半直线，因此在某一方向上，每个充分大的整数 m 都可写成 P(s)=m。除去至多一个 s=0 的情形，令 u=s^g∈Q，则 F(u)=m。\n由有理根定理，u 作为整系数多项式 F(X)-m 的有理根，其最简分母必须整除 A。因此所有这样的 u 都落在固定格点 (1/|A|)Z。\n\n若 r≥2，则由多项式增长，F(u)=m 且 |m|≤X 时必有 |u|=O(X^{1/r})。固定格点 (1/|A|)Z 在该区间内只有 O(X^{1/r}) 个点，每个 u 只对应一个整数 m=F(u)，故至多产生 O(X^{1/r}) 个这样的整数值。但前面已知某一无界半直线上的每个充分大整数都能取得，数量为 Θ(X)，矛盾。因此 r=1。\n\n由 (2)，P(x)=Ax^g+B，其中 A∈Z\\\\{0},B∈Z。若 |A|>1，取 s=|A|^{-1/g}，则\nP(s)=B+A/|A|∈Z，\n但\nP(s²)=B+A/|A|²=B±1/|A|∉Z，\n与题设矛盾。故 A=±1。\n\n最后验证：若 P(x)=B∈Z，显然成立；若 P(x)=±x^g+B（g≥1），则 P(s),P(t)∈Z 意味着 s^g,t^g∈Z，因而 (st)^g=s^gt^g∈Z，故 P(st)∈Z。\n\n全部解为\nP(x)≡B（B∈Z），或 P(x)=±x^g+B（g≥1，B∈Z）。",
+    "status": "reviewed_ai",
     "source_text_sha256": "91793590c218771ad567182ed10cde9494ba1d0bac496cb0205277ef83fc8bb8",
     "tags": [],
     "notes": [],
@@ -4618,6 +4756,21 @@
         "source": "亚太地区数学奥林匹克2018第5题",
         "question_sha256": "f8eef639ee28b1c4d0d95f04acc8b8b1c8aeec2f1a4c223de1fa0f61287f986f"
       }
-    ]
+    ],
+    "review": "v2.26.0 AI数学复导，非独立专家审稿；原始题面及页码按归档资料保留。",
+    "prerequisites": [
+      "整系数多项式",
+      "有限差分",
+      "有理根定理",
+      "多项式增长"
+    ],
+    "proof_dependencies": [
+      "整系数多项式",
+      "有限差分",
+      "有理根定理",
+      "多项式增长"
+    ],
+    "proof_origin": "v2.26.0 AI mathematical re-derivation from archived statement and source pages; independent expert review not completed.",
+    "research_batch": "v2.26.0-342-batch-01"
   }
 ]

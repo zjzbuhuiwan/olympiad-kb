@@ -1,3 +1,24 @@
+## 2.27.1 — 2026-12-25
+
+- 合并 v2.27.0 累积增量（v2.26 六题 + v2.27 四题，以及 proof_ref/索引/统计修复）与本地 v2.26 review 修订/王永喜400题分类与题源层；版本号提升为 2.27.1。
+- 新增同簇 proof_versions、primary_reference 查询、wang400 SQLite 表、跨层 lookup 只读关联、learning_layers、题源 top-5 候选与相似题分组；详见 `docs/content-review-v225-fixes.md`、`docs/content-review-v2271-merge.md`。
+
+## 2.27.0 — 2026-12-25
+
+- 以 v2.25.0 完整离线包为唯一基线，累积纳入并修复 v2.26.0 六题研究层。
+- 修复 discovery proof_ref、taxonomy raw-tag coverage、tag_themes、三套索引及统计。
+- 原342题新增4份AI复导证明、4份数学发现档案及8条四维数学操作。
+- 新增有限域线性编码规范节点；新增有限差分L1极值、循环二值极值、有限域函数方程、两矩乘积极值研究。
+- 详见 `docs/content-review-v227.md`。
+
+## 2.26.0 — 2026-12-25
+
+- 原342题新增6份AI复导证明与6份数学发现档案。
+- 新增12条四维数学操作，更新 lecture24、lecture25 与发现索引。
+- 保留原始收录身份；独立专家审稿仍未完成。
+- 详见 `docs/content-review-v226.md`。
+- 按 v2.25 review 修订：017/005/008/011/021 数学边界与初等补证；proof_versions 同簇/引用主解；SQLite 增加 wang400 暂存表；lookup 跨层只读关联；解法级 learning_layers；SKILL/README 同步。
+
 # v2.25.0 — 数学研究：精确乘积极值、球面度量与 p-adic 核
 
 - 新增7份王永喜题集暂存复导证明及7份数学发现档案，新增17条四维数学操作。

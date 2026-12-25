@@ -1,0 +1,1024 @@
+{
+ "schema": "olympiad-kb/wang400-classification-taxonomy@1",
+ "version": "0.1.0",
+ "baseline": "olympiad-kb v2.25.0",
+ "created": "2026-12-25",
+ "status": "AI-proposed classification layer; draft for human/AI review; not independent expert review",
+ "source_taxonomy": {
+  "path": "research/lecture-imports/discovery/taxonomy.json",
+  "note": "已有 394 个 canonical 标签（16 主题）。本层只复用与400题相关的节点；新提议节点标记 new_proposal，不改动原 taxonomy。"
+ },
+ "dimensions": {
+  "domain": {
+   "name": "数学领域",
+   "description": "题目所属的数学领域；可多选，但必须至少一个。",
+   "multi": true
+  },
+  "structure": {
+   "name": "数学结构",
+   "description": "题面或约束的数学结构特征，不等同于解法。",
+   "multi": true
+  },
+  "method": {
+   "name": "数学方法",
+   "description": "足以命名证明主线的通用数学方法；不是出现过的工具清单。",
+   "multi": true
+  },
+  "operation": {
+   "name": "数学操作",
+   "description": "证明中可复用的具体操作步骤或局部机制。",
+   "multi": true
+  },
+  "problem_type": {
+   "name": "问题类型",
+   "description": "题目要求完成的任务类型。",
+   "multi": true
+  }
+ },
+ "nodes": [
+  {
+   "id": "不等式",
+   "dimension": "domain",
+   "definition": "不等式证明、估计、最值与最佳常数问题。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "数列",
+   "dimension": "domain",
+   "definition": "数列、递推、通项、求和与极限。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "函数",
+   "dimension": "domain",
+   "definition": "函数、映射、函数方程、迭代与值域。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "多项式",
+   "dimension": "domain",
+   "definition": "多项式、根、系数、插值及多项式方程。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "复数",
+   "dimension": "domain",
+   "definition": "复数、模与辐角、单位根、复多项式。",
+   "aliases": [],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "三角",
+   "dimension": "domain",
+   "definition": "三角函数、角度、三角恒等式与三角和。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "数论",
+   "dimension": "domain",
+   "definition": "整除、同余、素数、赋值与整数结构。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "组合",
+   "dimension": "domain",
+   "definition": "计数、图论、极值组合与有限离散结构。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "线性代数",
+   "dimension": "domain",
+   "definition": "向量、内积、矩阵、二次型与特征值。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "几何",
+   "dimension": "domain",
+   "definition": "平面/立体/组合几何与度量关系。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "概率",
+   "dimension": "domain",
+   "definition": "概率、期望与随机化。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "分析",
+   "dimension": "domain",
+   "definition": "微积分、极限、积分与函数分析。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "对称",
+   "dimension": "structure",
+   "definition": "关于变量置换或整体变换的对称性。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "循环",
+   "dimension": "structure",
+   "definition": "下标按循环相邻或循环求和出现。",
+   "aliases": [],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "齐次",
+   "dimension": "structure",
+   "definition": "目标与约束在正数缩放/统一齐次变换下不变。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "条件约束",
+   "dimension": "structure",
+   "definition": "给出等式或不等式约束，供证明中使用。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "求和约束",
+   "dimension": "structure",
+   "definition": "固定总和、总和为参数或需控制总和。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "乘积约束",
+   "dimension": "structure",
+   "definition": "固定/限制乘积，或以乘积为核心表达式。",
+   "aliases": [],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "递推",
+   "dimension": "structure",
+   "definition": "由递推关系、迭代或特征根定义对象。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "前缀和",
+   "dimension": "structure",
+   "definition": "出现前缀和、后缀和或累积量。",
+   "aliases": [],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "差分增量",
+   "dimension": "structure",
+   "definition": "相邻差、增量、二阶差分或增量分解处于核心。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "分式",
+   "dimension": "structure",
+   "definition": "含变量分母的分式结构。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "根式",
+   "dimension": "structure",
+   "definition": "含变量平方根或更高次根式。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "多项式结构",
+   "dimension": "structure",
+   "definition": "多项式、根、系数、插值或多项式恒等式。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "排序有序",
+   "dimension": "structure",
+   "definition": "变量有序、可排序或涉及重排/配对。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "符号正负",
+   "dimension": "structure",
+   "definition": "正负号、符号分组或绝对值分支是结构核心。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "奇偶",
+   "dimension": "structure",
+   "definition": "奇偶性、奇偶分组或奇偶下标。",
+   "aliases": [],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "整数离散",
+   "dimension": "structure",
+   "definition": "整数、取整、格点或离散取值。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "参数化",
+   "dimension": "structure",
+   "definition": "含自由参数或要求求参数的最优值/范围。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "端点边界",
+   "dimension": "structure",
+   "definition": "区间端点、边界情形或极值构型。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "局部邻接",
+   "dimension": "structure",
+   "definition": "相邻项、相邻下标或局部邻近关系。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "图结构",
+   "dimension": "structure",
+   "definition": "图、顶点、边、匹配、团或路径。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "集合子集",
+   "dimension": "structure",
+   "definition": "集合、子集、覆盖或集合族关系。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "矩阵表格",
+   "dimension": "structure",
+   "definition": "矩阵、方阵、表格或网格。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "单位圆三角",
+   "dimension": "structure",
+   "definition": "圆周、角度、三角和或单位根。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "复数模",
+   "dimension": "structure",
+   "definition": "复数、模长、辐角或共轭。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "函数迭代",
+   "dimension": "structure",
+   "definition": "函数复合、迭代、轨道或映射。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "概率期望",
+   "dimension": "structure",
+   "definition": "概率、期望或随机变量。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "绝对值",
+   "dimension": "structure",
+   "definition": "绝对值或距离的非平凡出现。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "AM–GM",
+   "dimension": "method",
+   "definition": "算术—几何平均不等式及其加权/带条件形式。",
+   "aliases": [],
+   "origin": "reused_existing",
+   "reuse_note": "id 来自现有 discovery taxonomy；定义为本分类层的操作化表述。"
+  },
+  {
+   "id": "柯西不等式",
+   "dimension": "method",
+   "definition": "柯西—施瓦茨不等式、Engel 形式、加权内积形式。",
+   "aliases": [],
+   "origin": "reused_existing",
+   "reuse_note": "id 来自现有 discovery taxonomy；定义为本分类层的操作化表述。"
+  },
+  {
+   "id": "Hölder",
+   "dimension": "method",
+   "definition": "Hölder 不等式及其级数形式。",
+   "aliases": [],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "Schur不等式",
+   "dimension": "method",
+   "definition": "Schur 不等式及其差分/齐次形式。",
+   "aliases": [],
+   "origin": "reused_existing",
+   "reuse_note": "id 来自现有 discovery taxonomy；定义为本分类层的操作化表述。"
+  },
+  {
+   "id": "凸性",
+   "dimension": "method",
+   "definition": "Jensen 不等式、切线/弦线或凸性分析。",
+   "aliases": [],
+   "origin": "reused_existing",
+   "reuse_note": "id 来自现有 discovery taxonomy；定义为本分类层的操作化表述。"
+  },
+  {
+   "id": "Bernoulli不等式",
+   "dimension": "method",
+   "definition": "Bernoulli 不等式及相邻比较。",
+   "aliases": [],
+   "origin": "reused_existing",
+   "reuse_note": "id 来自现有 discovery taxonomy；定义为本分类层的操作化表述。"
+  },
+  {
+   "id": "Newton不等式",
+   "dimension": "method",
+   "definition": "Newton 不等式与初等对称式。",
+   "aliases": [],
+   "origin": "reused_existing",
+   "reuse_note": "id 来自现有 discovery taxonomy；定义为本分类层的操作化表述。"
+  },
+  {
+   "id": "排序不等式",
+   "dimension": "method",
+   "definition": "同序/逆序和、重排不等式或排序比较。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "拉格朗日恒等式",
+   "dimension": "method",
+   "definition": "拉格朗日恒等式及对应的平方和改写。",
+   "aliases": [],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "切线法",
+   "dimension": "method",
+   "definition": "用切线、支撑超平面或局部线性化构造界。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "待定系数",
+   "dimension": "method",
+   "definition": "预先设定权重、系数或辅助参数，使等式/取等成立。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "调整法",
+   "dimension": "method",
+   "definition": "平滑化、局部扰动、极值构型调整或压缩。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "局部放缩",
+   "dimension": "method",
+   "definition": "逐项/分片估计并让约束闭合总预算。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "反证法",
+   "dimension": "method",
+   "definition": "反设并制造矛盾，包含最小反例等变体。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "数学归纳法",
+   "dimension": "method",
+   "definition": "对参数或下标归纳。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "构造法",
+   "dimension": "method",
+   "definition": "直接构造取等、极值、反例或辅助对象。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "三角变换",
+   "dimension": "method",
+   "definition": "和差化积、积化和差等三角恒等变形。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "单位根",
+   "dimension": "method",
+   "definition": "单位根滤波、离散 Fourier 变换或单位圆几何。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "生成函数",
+   "dimension": "method",
+   "definition": "生成函数、形式幂级数与卷积。",
+   "aliases": [],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "二次型",
+   "dimension": "method",
+   "definition": "二次型配方、正定/半正定、判别式。",
+   "aliases": [],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "内积与投影",
+   "dimension": "method",
+   "definition": "内积、Gram 矩阵、正交投影、Bessel 型估计。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "数论同余",
+   "dimension": "method",
+   "definition": "模运算、剩余类、阶与二次剩余。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "p-adic赋值",
+   "dimension": "method",
+   "definition": "p-adic 赋值、最大公因数/最小公倍数与整除结构。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "特征根",
+   "dimension": "method",
+   "definition": "线性递推特征根、共轭根方法。",
+   "aliases": [],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "概率方法",
+   "dimension": "method",
+   "definition": "随机变量、期望、概率论证。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "图论方法",
+   "dimension": "method",
+   "definition": "图、二分图、匹配、团、路径。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "双计数",
+   "dimension": "method",
+   "definition": "双重计数或计数恒等式。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "多项式方法",
+   "dimension": "method",
+   "definition": "根与系数、插值、因式定理、多项式恒等式。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "离散极值调整",
+   "dimension": "method",
+   "definition": "离散变量上的调整、交换、压缩。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "均值比较",
+   "dimension": "method",
+   "definition": "幂平均、加权平均、均值单调性。",
+   "aliases": [],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "乘积估计",
+   "dimension": "operation",
+   "definition": "沿用现有 discovery taxonomy 的操作定义。",
+   "aliases": [],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "二项式与系数提取",
+   "dimension": "operation",
+   "definition": "沿用现有 discovery taxonomy 的操作定义。",
+   "aliases": [
+    "二项式",
+    "二项式展开",
+    "二项式系数",
+    "二项矩",
+    "二项系数",
+    "广义二项式"
+   ],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "交换求和与裂项",
+   "dimension": "operation",
+   "definition": "沿用现有 discovery taxonomy 的操作定义。",
+   "aliases": [
+    "Abel分部求和",
+    "交换求和",
+    "望远镜",
+    "望远镜乘积",
+    "望远镜核",
+    "裂项"
+   ],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "匹配平均",
+   "dimension": "operation",
+   "definition": "沿用现有 discovery taxonomy 的操作定义。",
+   "aliases": [],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "合同变换",
+   "dimension": "operation",
+   "definition": "沿用现有 discovery taxonomy 的操作定义。",
+   "aliases": [],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "同余不变量",
+   "dimension": "operation",
+   "definition": "沿用现有 discovery taxonomy 的操作定义。",
+   "aliases": [],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "对称性",
+   "dimension": "operation",
+   "definition": "沿用现有 discovery taxonomy 的操作定义。",
+   "aliases": [
+    "对称化",
+    "对称变量",
+    "对称性",
+    "对称恒等式",
+    "对称换元",
+    "对称约束",
+    "对称配对"
+   ],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "对角消去",
+   "dimension": "operation",
+   "definition": "沿用现有 discovery taxonomy 的操作定义。",
+   "aliases": [],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "平方结构与配方",
+   "dimension": "operation",
+   "definition": "沿用现有 discovery taxonomy 的操作定义。",
+   "aliases": [
+    "局部平方余量",
+    "差平方",
+    "平方余量",
+    "平方分解",
+    "平方和",
+    "平方和分解",
+    "平方因子",
+    "平方差",
+    "平方配方",
+    "配方"
+   ],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "平移与中心化",
+   "dimension": "operation",
+   "definition": "沿用现有 discovery taxonomy 的操作定义。",
+   "aliases": [
+    "中心化",
+    "周期平移",
+    "平移",
+    "平移可加性",
+    "平移算子",
+    "最小元平移"
+   ],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "归纳法",
+   "dimension": "operation",
+   "definition": "沿用现有 discovery taxonomy 的操作定义。",
+   "aliases": [
+    "p+q归纳",
+    "归纳",
+    "阈值归纳"
+   ],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "截断逆元",
+   "dimension": "operation",
+   "definition": "沿用现有 discovery taxonomy 的操作定义。",
+   "aliases": [],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "换元与归一化",
+   "dimension": "operation",
+   "definition": "沿用现有 discovery taxonomy 的操作定义。",
+   "aliases": [
+    "对数换元",
+    "尺度互逆",
+    "尺度归一",
+    "归一化",
+    "相位归一",
+    "系数实化",
+    "齐次化",
+    "齐次性"
+   ],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "排序与有序",
+   "dimension": "operation",
+   "definition": "沿用现有 discovery taxonomy 的操作定义。",
+   "aliases": [
+    "排序",
+    "排序估计",
+    "有序条件"
+   ],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "最小反例",
+   "dimension": "operation",
+   "definition": "沿用现有 discovery taxonomy 的操作定义。",
+   "aliases": [],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "端点化",
+   "dimension": "operation",
+   "definition": "沿用现有 discovery taxonomy 的操作定义。",
+   "aliases": [
+    "端点化",
+    "端点差",
+    "端点弦",
+    "端点控制"
+   ],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "补集乘积",
+   "dimension": "operation",
+   "definition": "沿用现有 discovery taxonomy 的操作定义。",
+   "aliases": [],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "路径计数",
+   "dimension": "operation",
+   "definition": "沿用现有 discovery taxonomy 的操作定义。",
+   "aliases": [],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "驻点分类",
+   "dimension": "operation",
+   "definition": "沿用现有 discovery taxonomy 的操作定义。",
+   "aliases": [],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "约束配平",
+   "dimension": "operation",
+   "definition": "从目标或约束反推权重，使局部贡献的总预算恰好闭合。",
+   "aliases": [],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "目标反推",
+   "dimension": "operation",
+   "definition": "从目标形式逆推所需辅助量或局部界的形式。",
+   "aliases": [],
+   "origin": "reused_existing"
+  },
+  {
+   "id": "降次与消元",
+   "dimension": "operation",
+   "definition": "降次、消元、减少变量或降低问题维度。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "分组与分拆",
+   "dimension": "operation",
+   "definition": "分组、配对、分拆项或按类别分解表达式。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "作差与差分",
+   "dimension": "operation",
+   "definition": "作差、差分、增量或二阶差分处理。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "取整与离散化",
+   "dimension": "operation",
+   "definition": "取整、舍入、离散化或把连续问题转到整数格。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "单位根滤波",
+   "dimension": "operation",
+   "definition": "用单位根/离散 Fourier 消去项或提取系数。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "局部调整与平滑",
+   "dimension": "operation",
+   "definition": "局部调整、平滑化、压缩或极端构型调整。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "概率化与随机化",
+   "dimension": "operation",
+   "definition": "随机化、期望论证或概率方法构造。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "引入辅助量",
+   "dimension": "operation",
+   "definition": "引入新变量、辅助数列、势函数或辅助不等式。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "构造辅助不等式",
+   "dimension": "operation",
+   "definition": "构造切线、弦线、平方证书或可加局部界。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "升降维与变量合并",
+   "dimension": "operation",
+   "definition": "升维/降维、变量合并或对称化。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "截断与分层",
+   "dimension": "operation",
+   "definition": "截断、分层、阈值分组或按高度计数。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "配对与双射",
+   "dimension": "operation",
+   "definition": "配对、双射、重排或索引重映射。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "符号与端点选择",
+   "dimension": "operation",
+   "definition": "按符号、端点或极值位置选择分支。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "证明不等式",
+   "dimension": "problem_type",
+   "definition": "证明给定的不等式或估计。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "求最值",
+   "dimension": "problem_type",
+   "definition": "求最大值、最小值或下界/上界。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "最佳常数",
+   "dimension": "problem_type",
+   "definition": "求最佳常数、锐性、渐近最优性或参数阈值。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "求取值范围",
+   "dimension": "problem_type",
+   "definition": "求参数、变量或集合的取值范围。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "取等条件",
+   "dimension": "problem_type",
+   "definition": "求取等情形、等号条件或极值构型。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "存在性",
+   "dimension": "problem_type",
+   "definition": "证明存在或不存在某对象/构型。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "构造",
+   "dimension": "problem_type",
+   "definition": "要求构造对象或给出构造方法。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "计数",
+   "dimension": "problem_type",
+   "definition": "计数、计数下界或求排列/组合数。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "分类讨论",
+   "dimension": "problem_type",
+   "definition": "分类、刻画所有情形或确定参数分类。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "求值",
+   "dimension": "problem_type",
+   "definition": "求值、化简或计算。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "证明整除",
+   "dimension": "problem_type",
+   "definition": "证明整除、同余或因子结构。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "唯一性",
+   "dimension": "problem_type",
+   "definition": "证明某个对象唯一。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "渐近估计",
+   "dimension": "problem_type",
+   "definition": "渐近、极限或增长阶估计。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  },
+  {
+   "id": "比较大小",
+   "dimension": "problem_type",
+   "definition": "比较两个量的大小。",
+   "aliases": [],
+   "origin": "new_proposal",
+   "review_status": "待审：AI 提议，非既有 canonical 标签"
+  }
+ ],
+ "stats": {
+  "total_nodes": 117,
+  "by_dimension": {
+   "domain": 12,
+   "structure": 27,
+   "method": 30,
+   "operation": 34,
+   "problem_type": 14
+  },
+  "reused_existing": 38,
+  "new_proposal": 79
+ },
+ "notes": [
+  "本文件只是分类层的草案 taxonomy_proposal，不覆盖 research/lecture-imports/discovery/taxonomy.json。",
+  "所有标签均来自对题面/动机/已有研究的 AI 归纳，置信度见 tag_assignments.json；不是独立专家审定。",
+  "数学方法与数学操作分开：方法命名证明工具/定理，操作命名具体的可复用步骤。",
+  "现有 canonical 体系允许修订；合并/拆分决策及原始标签保留在 tag_merge_log.json。"
+ ]
+}

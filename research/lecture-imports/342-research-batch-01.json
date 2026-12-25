@@ -1,0 +1,827 @@
+{
+  "schema": "olympiad-kb/342-research-batch@1",
+  "batch_id": "v2.26.0-342-batch-01",
+  "base_version": "2.25.0",
+  "target_version": "2.26.0",
+  "scope": "original_342_lecture_occurrences",
+  "records": [
+    {
+      "case_id": "lecture24.functional.003",
+      "collection": "lecture24",
+      "canonical_id": "shuzhimi:加试:2259",
+      "source_id": "lecture-40b30d162c7d032c",
+      "title": "APMO 2019 P5：由纤维缩放到正性与平方刚性",
+      "statement": "求所有函数 f:R→R，使任意实数 x,y 满足 f(x²+f(y))=f(f(x))+f(y²)+2f(xy)。",
+      "proof": "记原方程为 P(x,y)。取 P(0,0)，得 f(0)=0；取 P(x,0)，得\nf(f(x))=f(x²).                                                   (1)\n故原式化为\nf(x²+f(y))=f(x²)+f(y²)+2f(xy).                                  (2)\n\n取 y=1，再比较 x 与 -x，得到 f(x)=f(-x)，但后续证明并不依赖偶性。\n\n先建立关键的纤维缩放引理。若 f(a)=f(b)，由 (1) 有\nf(a²)=f(f(a))=f(f(b))=f(b²)。\n在 (2) 中分别取 y=a,b，比较两式，得到\nf(ax)=f(bx)  对所有 x∈R。                                      (3)\n这并非单射性，而是同一函数值的原像在乘法缩放下保持等值。\n\n若存在 a≠0 使 f(a)=0=f(0)，由 (3) 得 f(ax)=0 对所有 x 成立。因 ax 遍历 R，便有 f≡0。因此以下设 f 非零，此时\nf(t)=0 ⇔ t=0。                                                   (4)\n\n(2) 的右端关于 x,y 对称，故\nf(x²+f(y))=f(y²+f(x)).                                           (5)\n假设存在 s 使 f(s)<0。令 t=√(-f(s))>0。由 (5) 取 (x,y)=(t,s)，并用 (4)，得\n0=f(s²+f(t))，故 f(t)=-s²。                                     (6)\n令 r=√(s²+t²)。在 (2) 中分别取 (x,y)=(r,s),(r,t)，利用\nr²+f(s)=s²，r²+f(t)=t²，\n相减后得 f(rs)=f(rt)。再由 (3) 取缩放因子 1/r，得到 f(s)=f(t)。\n结合 f(s)=-t²、f(t)=-s²，推出 s²=t²，因而 f(s)=-s²。\n现在在 (2) 中取 x=y=s，左边为 f(0)=0，右边为 4f(s²)，故 f(s²)=0，与 s≠0 及 (4) 矛盾。\n所以\nf(x)>0  对所有 x≠0。                                           (7)\n\n再证正数中 f(k)=1 只能发生在 k=1。若 k>0 且 f(k)=1，由 (1) 得 f(k²)=f(1)。对 (3) 取 a=k²,b=1，缩放因子 1/k，得 f(1/k)=f(k)=1。因此可将 k 与 1/k 互换，设 k≥1。令 u=√(k²-1)。在 (2) 中取 (u,k)，得到\nf(k²)=f(u²)+f(k²)+2f(uk)，\n所以 f(u²)+2f(uk)=0。由 (4),(7)，f处处非负，故 u=0，k=1。于是\nk>0 且 f(k)=1 ⇒ k=1。                                        (8)\n\n设 m=f(1)>0。若 m≤1，取 u=√(1-m)，在 (2) 中取 (u,1)，得到\nm=f(1-m)+m+2f(u)，故 f(1-m)=0，从而 m=1。\n若 m≥1，由 (1) 得 f(m)=f(f(1))=f(1)=m，再得 f(m²)=m。令 u=√(m²-m)，仍在 (2) 中取 (u,1)，得到\nm=f(m²-m)+m+2f(u)，故 f(m²-m)=0，从而 m=1。\n因此 f(1)=1。\n\n最后，对任意 x≠0，由 (1) 有 f(f(x))=f(x²)。在 (3) 中取 a=f(x), b=x²，缩放因子 1/x²，得到\nf(f(x)/x²)=f(1)=1。\n因 f(x)/x²>0，由 (8) 得 f(x)/x²=1，即 f(x)=x²。x=0 时亦成立。\n\n因此非零解只能是 f(x)=x²。直接代入可验证它成立；f≡0 也显然成立。全部解为\nf≡0 或 f(x)=x²。",
+      "knowledge": [
+        "函数方程",
+        "函数值纤维",
+        "特殊赋值",
+        "唯一零点",
+        "正性",
+        "刚性"
+      ],
+      "prerequisites": [
+        "实数序",
+        "平方根",
+        "函数方程"
+      ],
+      "motivation": "右端包含 f(f(x))、f(y²)、f(xy)，与平方展开式相似；但函数值没有预设非负，不能直接把右端当作非负和。",
+      "obstacle": "主要障碍是函数可能取负值，而且不能预设单射。必须先从相同函数值推出可用的缩放关系，再证明非零解的严格正性。",
+      "operations": [
+        {
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "函数值纤维、复合关系",
+            "operation": "f(a)=f(b) ⇒ f(ax)=f(bx)（对任意实数 x）。",
+            "discovery": "先由 y=0 得 f∘f(x)=f(x²)，再将两个相同函数值分别代入主式，相减消去公共项。",
+            "understanding": "该结论不等于单射；它说明同一函数值的原像在乘法缩放下保持等值。"
+          }
+        },
+        {
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "实数序、平方根、正性",
+            "operation": "假设 f(s)<0，取 t=√(-f(s))、r=√(s²+t²)，构造两个对齐的平方输入。",
+            "discovery": "对称化关系先制造 f(t)=-s²，再由勾股辅助量使两次主式的平方项消去，最终与唯一零点矛盾。",
+            "understanding": "先证明零点唯一，才能由 f(u)=0 推出 u=0；整个证明不需要连续性或可测性。"
+          }
+        }
+      ],
+      "transfer": "遇到复合函数方程时，若能先得到 f(f(x))=f(φ(x))，可尝试研究 f(a)=f(b) 是否诱导 f(at)=f(bt)。这种纤维关系有时比直接证明单射更容易，也更适合后续构造辅助量。",
+      "boundary": "证明依赖 R 的序结构及正数有平方根；没有使用连续性、单射或单调性。归档中的原 PDF 实体未恢复，本轮按保存的完整提取文本复导，公式视觉核对仍待补。",
+      "exploration": "直接假设 f≥0 或 f 单射均缺乏依据；零函数本身也说明不能从题面直接要求单射。负值分支必须先单独排除。",
+      "canonical_tags": [
+        "函数方程",
+        "刚性",
+        "唯一零点",
+        "正性",
+        "特殊赋值"
+      ],
+      "tag_themes": [
+        "函数、迭代与值域",
+        "参数、边界与严格性",
+        "多项式、根与单位根"
+      ],
+      "proof_ref": "lecture24.functional.003.proof.01",
+      "tags": [
+        "函数方程",
+        "特殊赋值",
+        "唯一零点",
+        "刚性",
+        "正性"
+      ]
+    },
+    {
+      "case_id": "lecture24.functional.011",
+      "collection": "lecture24",
+      "canonical_id": "shuzhimi:加试:1439",
+      "source_id": "lecture-71a0e44c4047234e",
+      "title": "IMO Shortlist 2007 N5：整除零纤维与模素数置换",
+      "statement": "求所有满射 f:Z_{>0}→Z_{>0}，使任意正整数 m,n 及任意素数 p 满足 p|f(m+n) ⇔ p|f(m)+f(n)。",
+      "proof": "先证 f(1)=1。若素数 p 整除 f(1)，由题设对 n 作归纳可得 p|f(n) 对所有正整数 n 成立，与满射可取到 1 矛盾。因此 f(1) 没有素因子，只能等于 1。\n\n固定素数 p。由满射，集合 S_p={r≥1:p|f(r)} 非空。令 d=min S_p。由 f(1)=1 知 d≥2。反复使用题设可得 p|f(kd) 对所有 k≥1 成立。\n反过来，若 S_p 中存在不是 d 的倍数的元素，取其中最小者 r。则 r>d，且\np|f(r)=f(d+(r-d)) ⇔ p|f(d)+f(r-d)。\n由于 p|f(r)、p|f(d)，可知 p|f(r-d)，这与 r 的最小性矛盾。因此\np|f(r) ⇔ d|r。                                                   (1)\n\n任取 x,y≥1，取 T=2xd-x>0，则 d|(x+T)。由 (1) 及题设，\nf(x)≡f(y) (mod p)\n⇔ p|f(x)+f(T)\n⇔ p|f(y)+f(T)\n⇔ p|f(y+T)\n⇔ d|(y+T)\n⇔ y≡x (mod d)。                                                  (2)\n所以 f(1),...,f(d) 模 p 两两不同，得 d≤p。另一方面，满射可选 x_j 使 f(x_j)=j（1≤j≤p）；由 (2)，x_1,...,x_p 模 d 两两不同，故 p≤d。于是 d=p，并得到\np|f(r) ⇔ p|r，\nf(x)≡f(y) (mod p) ⇔ x≡y (mod p)。                              (3)\n\n现在归纳证明 f(n)=n。n=1 已证。设对所有 j<n 有 f(j)=j，记 k=f(n)。\n若 k=1，取素数 p|n，由 (3) 得 p|f(n)=1，矛盾，故 k>1。\n若 k>n，取素数 p|(k-n+1)，则 f(n)=k≡n-1=f(n-1) (mod p)。由 (3) 得 n≡n-1 (mod p)，矛盾。\n若 1<k<n，取素数 p|(n-k+1)，则 n≡k-1 (mod p)，由 (3) 得\nk=f(n)≡f(k-1)=k-1 (mod p)，仍矛盾。\n故 k=n。归纳完成，唯一解为 f(n)=n。直接代入可验证。",
+      "knowledge": [
+        "函数方程",
+        "满射性",
+        "同余不变量",
+        "模余类置换",
+        "固定最小元",
+        "良序"
+      ],
+      "prerequisites": [
+        "素数整除",
+        "模运算",
+        "良序原理",
+        "数学归纳法"
+      ],
+      "motivation": "题设比较的是整除性，不是整数相等；应固定一个素数，先研究函数值模 p 的零纤维。",
+      "obstacle": "仅由 p|f(m+n) ⇔ p|f(m)+f(n) 不能推出数值可加。需要把函数值的零纤维识别为输入的倍数集，再恢复全部余类。",
+      "operations": [
+        {
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "最小元、整除纤维、良序",
+            "operation": "对固定素数 p，令 d=min{r≥1:p|f(r)}，证明 p|f(r) ⇔ d|r。",
+            "discovery": "满射先保证零纤维非空；若最小的非 d 倍数也落入零纤维，减去 d 会产生更小元素。",
+            "understanding": "先得到未知模数 d，而不是未经证明地把 d 认作 p。"
+          }
+        },
+        {
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "模余类置换、满射计数、归纳",
+            "operation": "用 T=2xd−x 把 f(x)≡f(y) 转化为 y≡x (mod d)，再用满射比较 d 与 p。",
+            "discovery": "辅助量 T 让 x+T 被 d 整除；输出端 1,...,p 的全部余类出现，迫使 d=p。",
+            "understanding": "模 p 的双向同余关系仍不足以单独推出 f(n)=n；最后还要用相邻整数差值的素因子作归纳。"
+          }
+        }
+      ],
+      "transfer": "遇到“对所有素数的整除等价”且函数满射的题目，可先研究 p|f(n) 的最小正原像，再尝试构造共同辅助量以比较任意两点的模类。",
+      "boundary": "满射性是关键条件。若去掉满射，f(n)=cn（任意正整数 c）都满足整除等价，却通常不是恒等函数。证明还使用所有素数，以便对任意大于 1 的差值选取素因子。",
+      "exploration": "不能把“具有相同素因子”误读为函数值相等；本题的模信息先要通过最小零纤维和满射计数转化为同余双射。",
+      "canonical_tags": [
+        "函数方程",
+        "同余不变量",
+        "固定最小元",
+        "模余类置换",
+        "满射性",
+        "素数分配",
+        "良序"
+      ],
+      "tag_themes": [
+        "函数、迭代与值域",
+        "归纳、递推与离散",
+        "数论与整除",
+        "组合、计数与极值"
+      ],
+      "proof_ref": "lecture24.functional.011.proof.01",
+      "tags": [
+        "函数方程",
+        "满射性",
+        "同余不变量",
+        "模余类置换",
+        "固定最小元",
+        "良序",
+        "素数分配"
+      ]
+    },
+    {
+      "case_id": "lecture24.functional.012",
+      "collection": "lecture24",
+      "canonical_id": "aops:20260823205341902415_17990",
+      "source_id": "lecture-71a0e44c4047234e",
+      "title": "Taiwan TST 2017 R2 P5：零点集合的双反射与平移刚性",
+      "statement": "求所有满射 f:Z→Z，使任意整数 x,y,z 满足 f(xyz+xf(y)+yf(z)+zf(x))=f(x)f(y)f(z)。",
+      "proof": "记 a=f(0)。取 x=y=z=0，得 a=a³，故 a∈{-1,0,1}。\n若 a=0，取 z=0 得 f(xf(y))=0。由满射选 y 使 f(y)=1，便有 f(x)=0 对所有 x 成立，矛盾。\n若 a=-1，取 x=y=0 得 f(-z)=f(z)；取 z=0 得\nf(xf(y)-y)=-f(x)f(y)。\n由满射选 u,v 使 f(u)=1,f(v)=2，于是\nf(x-u)=-f(x)，f(2x-v)=-2f(x)。\n第一式连续使用两次得 f(x+2u)=f(x)。将第二式中的 x 换成 x+u，左端由 2u 周期性不变，右端却变号，故 f(x)=0 对所有 x 成立，矛盾。因此 a=1。\n\n取 z=0，得到核心二元关系\nf(y+xf(y))=f(y)f(x)。                                            (1)\n若 f(u)=1，则 (1) 给 f(x+u)=f(x)，故 u 是 f 的周期。满射整数函数不可能有非零周期（否则值域至多由有限个剩余类决定），所以 1 的原像只有 0。\n若 f(u)=f(v)=-1，由 (1) 得 f(u-x)=f(v-x) 对所有 x 成立，从而 v-u 是 f 的周期，故 u=v。因此 -1 的原像也唯一。设其唯一原像为 t；t≠0。\n在原三元式取 x=y=z=t，得 f(t³-3t)=-1=f(t)，由唯一性知 t³-3t=t，故 t=±2。\n若 f 是解，则 g(x)=f(-x) 也是解且满射，且其 -1 的原像是 -t。因此不妨设 f(2)=-1。\n\n由 (1) 得 f(2-x)=-f(x)，特别 f(1)=0。令 S={s∈Z:f(s)=0}。则\ns∈S ⇒ 2-s∈S。                                                 (2)\n令 k=f(-1)。在原三元式取 (x,y,z)=(-1,s,1)，得到 f(k-s)=0，故\ns∈S ⇒ k-s∈S。                                                   (3)\n两个反射复合为平移，因而 S+(k-2)=S。这里得到的是零点集合的平移不变性，并非 f 本身具有周期。\n\n另一方面，在 (1) 中取 x=1，因 f(1)=0，得\nf(y+f(y))=0  对所有 y∈Z。                                      (4)\n若 h=k-2≠0，满射保证存在 u 使 f(u)=h。由 (4)，u+h∈S；再由 S+h=S 得 u∈S，于是 f(u)=0=h，矛盾。因此 k=2，即 f(-1)=2。\n\n在 (1) 中取 y=-1，得\nf(2x-1)=2f(x)。                                                  (5)\n再在原三元式取 (x,y,z)=(-1,2,t)，得到\nf(1+2f(t))=-2f(t)。\n由满射性，f(t) 可取任意整数 m，故\nf(1+2m)=-2m  对所有 m∈Z。                                     (6)\n令 m=x-1，比较 (5),(6)，得 2f(x)=2-2x，所以 f(x)=1-x。\n若最初 t=-2，对 g(x)=f(-x) 应用同样结论，得到 f(x)=1+x。\n\n最后令 f(x)=1+εx，其中 ε=±1。原式左端的自变量\nT=xyz+x+y+z+ε(xy+yz+zx)，\n直接展开得\nf(T)=1+ε(x+y+z)+(xy+yz+zx)+εxyz\n=(1+εx)(1+εy)(1+εz)。\n两种函数均满射，故全部解为 f(x)=1+x 或 f(x)=1-x。",
+      "knowledge": [
+        "函数方程",
+        "满射性",
+        "周期",
+        "对合",
+        "平移与中心化",
+        "零点集合"
+      ],
+      "prerequisites": [
+        "整数函数方程",
+        "满射性",
+        "集合平移",
+        "对合"
+      ],
+      "motivation": "三元表达式在一个变量取 0 时迅速降为二元关系；满射允许选取函数值为 1、-1、2 的原像，从而制造周期、反射和奇数位公式。",
+      "obstacle": "直接证明 f 单射并不自然。更有效的路线是先证明 ±1 的原像唯一，再研究零点集合在两个反射下的结构。",
+      "operations": [
+        {
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "函数值纤维、周期、满射",
+            "operation": "f(u)=1 使 u 成为周期；f(u)=f(v)=-1 使 v-u 成为周期。",
+            "discovery": "利用满射整数函数无非零周期，分别证明 1 与 -1 的原像唯一。",
+            "understanding": "函数周期导致值域有限；这一步不能替代后续对零点集合的分析。"
+          }
+        },
+        {
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "对合、反射复合、集合平移",
+            "operation": "零点集 S 在 s↦2-s 与 s↦k-s 下不变，故 S+(k-2)=S；再用 y+f(y)∈S 和满射排除非零平移。",
+            "discovery": "两个反射的复合产生平移；满射把任意平移量 h 写成某个函数值 f(u)，从而迫使 u 同时为零点。",
+            "understanding": "只证明了集合 S 的周期，不能错误地说函数 f 有周期；需要额外的零点生成关系。"
+          }
+        }
+      ],
+      "transfer": "当整数域满射函数方程可由退化赋值降为 f(y+xf(y))=f(y)f(x) 时，检查 ±1 的原像能否生成平移或反射；若零点集受两个反射控制，可研究其复合平移。",
+      "boundary": "必须区分函数周期与零点集合周期。满射性既用于排除函数的非零周期，也用于让任意整数平移量成为函数值；少了后者，零点集的周期不必矛盾。",
+      "exploration": "直接从 S+h=S 推断 f 有周期是逻辑错误；正确做法是结合 f(y+f(y))=0，再用满射选择 f(u)=h。",
+      "canonical_tags": [
+        "函数方程",
+        "周期",
+        "唯一零点",
+        "对合",
+        "平移与中心化",
+        "满射性",
+        "特殊赋值"
+      ],
+      "tag_themes": [
+        "函数、迭代与值域",
+        "多项式、根与单位根",
+        "换元、归一化与平移"
+      ],
+      "proof_ref": "lecture24.functional.012.proof.01",
+      "tags": [
+        "函数方程",
+        "满射性",
+        "周期",
+        "对合",
+        "平移与中心化",
+        "特殊赋值",
+        "唯一零点"
+      ]
+    },
+    {
+      "case_id": "basic-ineq.209",
+      "collection": "lecture25",
+      "canonical_id": "basic-ineq.209",
+      "source_id": "pdf-8c20ac7a0ad49c96b780",
+      "title": "第209题：三角形型二次分母与两两和换元",
+      "statement": "x,y,z>0，且 5min{x,y,z}≥x+y+z。证明 1/(x²+xy+y²)²+1/(y²+yz+z²)²+1/(z²+zx+x²)² ≥ 3/(xy+yz+zx)²。",
+      "proof": "令\nU=x²+xy+y²，V=y²+yz+z²，W=z²+zx+x²，q=xy+yz+zx。\n由题设，特别有 x+z≤4y。于是\nxz≤(x+z)²/4≤y(x+z)，\n从而\nU+V-W=2y²+y(x+z)-xz>0。\n循环同理，U,V,W 满足严格三角不等式。\n\n因此可定义正数\nA=(U+W-V)/2，B=(U+V-W)/2，C=(V+W-U)/2，\n使 U=A+B，V=B+C，W=C+A。\n\n先证辅助引理：对 A,B,C>0，\n1/(A+B)²+1/(B+C)²+1/(C+A)² ≥ 9/[4(AB+BC+CA)]，             (L)\n等号当且仅当 A=B=C。\n令 Q=AB+BC+CA，P=(A+B)(B+C)(C+A)。将 (L) 两边同乘 4QP²，差为\nD=4Q[(B+C)²(C+A)²+(C+A)²(A+B)²+(A+B)²(B+C)²]-9P²。\n直接展开并按对称项整理，有精确恒等式\nD=Σ_{ {u,v}⊂{A,B,C} } uv(u-v)²(4u²+7uv+4v²)\n +2ABC·H，\n其中\nH=A(A-B)(A-C)+B(B-C)(B-A)+C(C-A)(C-B)。\n不妨设 A≥B≥C，则\nH=(A-B)²(A+B-C)+C(A-C)(B-C)≥0。\n故 D≥0。第一组非负项同时为零只能 A=B=C，故引理及其等号条件成立。\n\n另一方面，直接展开 U,V,W 可得\n2(UV+VW+WU)-(U²+V²+W²)=3q²。\n代入 U=A+B,V=B+C,W=C+A 后，左端又等于 4(AB+BC+CA)。因此\n4(AB+BC+CA)=3q²。\n由辅助引理，\nΣ_cyc 1/U² ≥ 9/[4(AB+BC+CA)] = 3/q²，\n即得原不等式。\n\n等号要求 A=B=C，等价于 U=V=W。又\nU-V=(x-z)(x+y+z)，\n循环同理；因 x+y+z>0，得到 x=y=z。反之 x=y=z 时取等。",
+      "knowledge": [
+        "两两和换元",
+        "三角形边长",
+        "对称恒等式",
+        "柯西不等式",
+        "等号分类"
+      ],
+      "prerequisites": [
+        "正变量",
+        "对称多项式",
+        "初等代数"
+      ],
+      "motivation": "直接对三个倒数平方使用柯西会丢失分母之间的差异；题设的最小值条件恰好能保证三个二次式满足三角形型关系。",
+      "obstacle": "必须先证明 U,V,W 严格满足三角不等式，才能合法引入 A,B,C>0；辅助分式引理也不能只写“由对称性显然”。",
+      "operations": [
+        {
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "三角形型代换、约束变形",
+            "operation": "由 x+z≤4y 得 xz≤y(x+z)，进而 U+V-W>0，循环得到三条三角不等式。",
+            "discovery": "把原约束转成三个二次分母的两两和表示 U=A+B,V=B+C,W=C+A。",
+            "understanding": "新变量严格为正是后续分式引理成立的必要前提。"
+          }
+        },
+        {
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "对称恒等式、精确非负证书",
+            "operation": "证明 Σ1/(A+B)²≥9/[4(AB+BC+CA)]，并利用 4(AB+BC+CA)=3q²。",
+            "discovery": "共同分母后的差 D 分解为成对平方差项与一个可排序化的非负对称项。",
+            "understanding": "等号先要求 A=B=C，再由 U−V=(x−z)(x+y+z) 反推 x=y=z。"
+          }
+        }
+      ],
+      "transfer": "若三个正二次式 U,V,W 在约束下满足严格三角不等式，可尝试表示为两两和 A+B,B+C,C+A；之后可将复杂分母问题转化为关于 A,B,C 的对称不等式。",
+      "boundary": "最小变量条件只用于保证 U,V,W 的三角形型关系；若不满足，A,B,C 未必为正，辅助引理不能直接套用。原资料提及“伊朗 TST 1996 类题”，本档不据此确认具体赛事出处。",
+      "exploration": "仅用 ΣU 的粗估计会丢失三个分母的结构；本题需要先做三角形型变量分解，再证明对应的锐辅助引理。",
+      "canonical_tags": [
+        "AM–GM",
+        "三角形边长",
+        "两两和换元",
+        "初等对称式",
+        "柯西不等式",
+        "等号分类"
+      ],
+      "tag_themes": [
+        "不等式与比较",
+        "复数与几何",
+        "对称、排序与凸性",
+        "换元、归一化与平移",
+        "等号与最优性"
+      ],
+      "proof_ref": "basic-ineq.209",
+      "tags": [
+        "两两和换元",
+        "三角形边长",
+        "AM–GM",
+        "柯西不等式",
+        "初等对称式",
+        "等号分类"
+      ]
+    },
+    {
+      "case_id": "basic-ineq.210",
+      "collection": "lecture25",
+      "canonical_id": "basic-ineq.210",
+      "source_id": "pdf-8c20ac7a0ad49c96b780",
+      "title": "第210题：零和三元组的同号合并与平方分子",
+      "statement": "x,y,z∈R，x+y+z=0。证明 Σ_cyc x(x+2)/(2x²+1)≥0，并求全部等号条件。",
+      "proof": "恒等式\n(2t+1)²/(2t²+1)=1+2t(t+2)/(2t²+1)\n表明原不等式等价于\n(2x+1)²/(2x²+1)+(2y+1)²/(2y²+1)+(2z+1)²/(2z²+1)≥3。       (1)\n\n若 xyz=0，不妨 z=0，则 y=-x。原式左端为\n[x(x+2)+(-x)(-x+2)]/(2x²+1)=2x²/(2x²+1)≥0，\n等号仅在 x=y=z=0。\n\n以下设 xyz≠0。由 x+y+z=0，三个数中必有两个同号。不妨设 yz>0，则 y+z=-x，且\ny²+z²<(y+z)²=x²。\n由柯西不等式，\n(2y+1)²/(2y²+1)+(2z+1)²/(2z²+1)\n≥[2(y+z+1)]²/[2(y²+z²+1)]\n=2(1-x)²/(y²+z²+1)\n≥2(1-x)²/(x²+1)。\n加上 x 项，(1) 左端至少为\n(2x+1)²/(2x²+1)+2(1-x)²/(x²+1)\n=3+2x²(x-1)²/[(2x²+1)(x²+1)]≥3。\n故原不等式成立。\n\n在 xyz≠0 的等号情形，最后余量要求 x=1；此时第一项等于 3，另外两项必须同时为 0，故 y=z=-1/2。恢复对称性，全部等号为\n(0,0,0)，或 (x,y,z) 为 (1,-1/2,-1/2) 的任意排列。\n\n边界检验：该命题不能直接推广到 n≥4 个零和变量。取 n−1 个变量为 -1/2，最后一个为 (n−1)/2，则总和为 0，而\nΣ_{i=1}^n x_i(x_i+2)/(2x_i²+1)\n= n(n−1)(3−n)/[2((n−1)²+2)]<0  (n≥4)。\n特别 n=4 时取 (-1/2,-1/2,-1/2,3/2)，和为 -6/11。",
+      "knowledge": [
+        "零和配对",
+        "正负分组",
+        "柯西不等式",
+        "平方结构与配方",
+        "等号分类"
+      ],
+      "prerequisites": [
+        "零和约束",
+        "柯西不等式",
+        "有理式比较"
+      ],
+      "motivation": "单项 x(x+2)/(2x²+1) 在 -2<x<0 时为负，不能逐项估计；零和条件保证可以把两个同号变量合并。",
+      "obstacle": "关键不是直接通分，而是先把目标改写为平方分子之和，再利用三元零和必有同号二元组的结构。",
+      "operations": [
+        {
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "平方结构、目标重写",
+            "operation": "把 t(t+2)/(2t²+1) 改写为 ((2t+1)²/(2t²+1)-1)/2。",
+            "discovery": "平方分子与正分母自然适合柯西；目标变为证明三个平方分式之和至少为 3。",
+            "understanding": "这一步把符号不定的原分式变成非负项，便于利用同号变量合并。"
+          }
+        },
+        {
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "零和配对、柯西合并、反例边界",
+            "operation": "选 yz>0 的一对，用柯西合并，再以 y²+z²≤(y+z)²≤x² 控制分母。",
+            "discovery": "同号性保证平方和被和的平方控制，剩余问题降为 x 的单变量非负余量。",
+            "understanding": "三元结构不可省略；n≥4 时给出显式反例族，说明不能机械推广。"
+          }
+        }
+      ],
+      "transfer": "对三元零和有理式，若单项符号不定，可寻找平方分子重写，再选择同号的两项用柯西合并；等号需分开处理变量为零与全非零两类。",
+      "boundary": "三元零和是实质条件；n≥4 的显式反例族已证明该结论不成立。非零等号构型依赖三项中一项先取到单变量余量的零点。",
+      "exploration": "直接对三个原分式分别估计会忽略零和补偿；把“两个同号、一个异号”作为选项后，柯西分母才可由 x²+1 控制。",
+      "canonical_tags": [
+        "反证与反例",
+        "平方结构与配方",
+        "柯西不等式",
+        "正负分组",
+        "等号分类",
+        "零和配对"
+      ],
+      "tag_themes": [
+        "不等式与比较",
+        "代数恒等式与平方结构",
+        "反证、构造与存在性",
+        "局部放缩与比较",
+        "等号与最优性",
+        "组合、计数与极值"
+      ],
+      "proof_ref": "basic-ineq.210",
+      "tags": [
+        "零和配对",
+        "正负分组",
+        "柯西不等式",
+        "平方结构与配方",
+        "等号分类",
+        "反证与反例"
+      ]
+    },
+    {
+      "case_id": "yipai-algebra.100",
+      "collection": "lecture25",
+      "canonical_id": "shuzhimi:加试:2254",
+      "source_id": "pdf-fc8eedf2ff75eba65adb",
+      "title": "易湃代数第100题：乘法封闭的整数值集合迫使单项式刚性",
+      "statement": "确定所有整系数多项式 P(x)，使对任意实数 s,t，只要 P(s),P(t) 都是整数，就有 P(st) 为整数。",
+      "proof": "常数情形：若 P(x)=B，则 B∈Z，显然成立。以下设 P 非常数，写成\nP(x)=Σ_{j=0}^d c_jx^j，c_j∈Z，c_d≠0。\n\n令 S={s∈R:P(s)∈Z}。若 s∈S，则对任意整数 k，P(k)∈Z；由题设得 P(sk)∈Z。因此多项式\nR_s(X)=P(sX)=Σ c_js^jX^j\n在所有整数点取整数值。\n\n整数值多项式在幂基底下的系数必为有理数。事实上 Newton 展开给出\nR_s(X)=Σ_{j=0}^d Δ^jR_s(0)·binom(X,j)，\n其中 Δ^jR_s(0)∈Z，而 binom(X,j) 的幂基底系数均为有理数。因此只要 c_j≠0，就有\ns^j∈Q。                                                        (1)\n\n令 g 为所有正次数且系数非零的指数 j 的最大公因数。由 Bézout 等式，g 是这些 j 的整数线性组合。对任意非零 s∈S，由 (1) 得\ns^g=Π_j (s^j)^{u_j}∈Q。\n又因每个出现的正次数 j 都被 g 整除，存在 F∈Z[X] 使\nP(x)=F(x^g)。                                                    (2)\n\n设 F 的次数为 r，首项系数为 A≠0。非常数实多项式的值域包含一个无界半直线，因此在某一方向上，每个充分大的整数 m 都可写成 P(s)=m。除去至多一个 s=0 的情形，令 u=s^g∈Q，则 F(u)=m。\n由有理根定理，u 作为整系数多项式 F(X)-m 的有理根，其最简分母必须整除 A。因此所有这样的 u 都落在固定格点 (1/|A|)Z。\n\n若 r≥2，则由多项式增长，F(u)=m 且 |m|≤X 时必有 |u|=O(X^{1/r})。固定格点 (1/|A|)Z 在该区间内只有 O(X^{1/r}) 个点，每个 u 只对应一个整数 m=F(u)，故至多产生 O(X^{1/r}) 个这样的整数值。但前面已知某一无界半直线上的每个充分大整数都能取得，数量为 Θ(X)，矛盾。因此 r=1。\n\n由 (2)，P(x)=Ax^g+B，其中 A∈Z\\\\{0},B∈Z。若 |A|>1，取 s=|A|^{-1/g}，则\nP(s)=B+A/|A|∈Z，\n但\nP(s²)=B+A/|A|²=B±1/|A|∉Z，\n与题设矛盾。故 A=±1。\n\n最后验证：若 P(x)=B∈Z，显然成立；若 P(x)=±x^g+B（g≥1），则 P(s),P(t)∈Z 意味着 s^g,t^g∈Z，因而 (st)^g=s^gt^g∈Z，故 P(st)∈Z。\n\n全部解为\nP(x)≡B（B∈Z），或 P(x)=±x^g+B（g≥1，B∈Z）。",
+      "knowledge": [
+        "多项式刚性",
+        "整数值多项式",
+        "Newton展开",
+        "贝祖恒等式",
+        "有理根定理",
+        "格点计数"
+      ],
+      "prerequisites": [
+        "整系数多项式",
+        "有限差分",
+        "有理根定理",
+        "多项式增长"
+      ],
+      "motivation": "整系数多项式在整数点必取整数，因此可把题设中的第二个变量固定为任意整数 k，将二元乘法条件转成 P(sX) 在所有整数点取整数。",
+      "obstacle": "先要从整数值条件控制 P 的各个单项式系数，再把所有指数统一到一个 gcd 次幂；最后还需排除高次 F 以及非单位首项系数。",
+      "operations": [
+        {
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "整数值多项式、Newton展开",
+            "operation": "由 P(s),P(k)∈Z 推出 P(sk)∈Z，对 R_s(X)=P(sX) 作 Newton 展开，得 c_js^j∈Q。",
+            "discovery": "固定一个可取整数值的实数 s，让另一个变量遍历全部整数，获得一整条整数值多项式。",
+            "understanding": "Newton 基底的有限差分系数为整数，因此幂基底系数必为有理数。"
+          }
+        },
+        {
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "贝祖恒等式、有理根定理、格点计数",
+            "operation": "用指数 gcd 得 P=F(x^g)，再用有理根定理把 u=s^g 限制在固定格点，最后计数排除 deg F≥2。",
+            "discovery": "高次多项式在 O(X^{1/r}) 个格点上只能产生 O(X^{1/r}) 个值，不可能覆盖半直线上的 Θ(X) 个整数。",
+            "understanding": "首项系数 |A|>1 再由 s=|A|^{-1/g} 与 s² 的冲突排除；最终只剩 ±x^g+B。"
+          }
+        }
+      ],
+      "transfer": "当整系数多项式的整数值原像集合在乘法下封闭时，先用整数点作为普遍可用的第二输入，再研究缩放多项式的整数值性质；指数 gcd 和有理根格点常能带来刚性。",
+      "boundary": "结论依赖 P∈Z[x]、实数输入以及对所有实数 s,t 的乘法封闭条件。原资料将题目标为 APMO 2018 P5，当前沿用其归档身份记录，未另行核验官方赛事原卷。",
+      "exploration": "只看整数输入会使题设自动成立，无法获得刚性；关键是让一个具有整数函数值的实数 s 与所有整数 k 相乘，从而形成整数值多项式。",
+      "canonical_tags": [
+        "多项式刚性",
+        "多项式次数",
+        "大自变量反证",
+        "整数间距",
+        "有限差分",
+        "格点",
+        "贝祖恒等式"
+      ],
+      "tag_themes": [
+        "反证、构造与存在性",
+        "多项式、根与单位根",
+        "归纳、递推与离散",
+        "数论与整除",
+        "组合、计数与极值"
+      ],
+      "proof_ref": "yipai-algebra.100",
+      "tags": [
+        "多项式刚性",
+        "多项式次数",
+        "贝祖恒等式",
+        "有限差分",
+        "格点",
+        "大自变量反证",
+        "整数间距"
+      ]
+    }
+  ],
+  "discovery_records": [
+    {
+      "id": "discovery.lecture24.functional.003.proof.01",
+      "occurrence_id": "lecture24.functional.003",
+      "canonical_id": "shuzhimi:加试:2259",
+      "proof_ref": "lecture24.functional.003.proof.01",
+      "proof_sha256": "a5d1d2256eb0ada353af1bdfcd1e7d09b15ae78f8b5fcbccfdb43a918c0e4770",
+      "statement_scope": "as_stated",
+      "source_ids": [
+        "lecture-40b30d162c7d032c"
+      ],
+      "title": "APMO 2019 P5：由纤维缩放到正性与平方刚性",
+      "tags": [
+        "函数方程",
+        "特殊赋值",
+        "唯一零点",
+        "刚性",
+        "正性"
+      ],
+      "obstacle": "主要障碍是函数可能取负值，而且不能预设单射。必须先从相同函数值推出可用的缩放关系，再证明非零解的严格正性。",
+      "operations": [
+        {
+          "id": "discovery.lecture24.functional.003.proof.01.op1",
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "函数值纤维、复合关系",
+            "operation": "f(a)=f(b) ⇒ f(ax)=f(bx)（对任意实数 x）。",
+            "discovery": "先由 y=0 得 f∘f(x)=f(x²)，再将两个相同函数值分别代入主式，相减消去公共项。",
+            "understanding": "该结论不等于单射；它说明同一函数值的原像在乘法缩放下保持等值。"
+          }
+        },
+        {
+          "id": "discovery.lecture24.functional.003.proof.01.op2",
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "实数序、平方根、正性",
+            "operation": "假设 f(s)<0，取 t=√(-f(s))、r=√(s²+t²)，构造两个对齐的平方输入。",
+            "discovery": "对称化关系先制造 f(t)=-s²，再由勾股辅助量使两次主式的平方项消去，最终与唯一零点矛盾。",
+            "understanding": "先证明零点唯一，才能由 f(u)=0 推出 u=0；整个证明不需要连续性或可测性。"
+          }
+        }
+      ],
+      "transfer": "遇到复合函数方程时，若能先得到 f(f(x))=f(φ(x))，可尝试研究 f(a)=f(b) 是否诱导 f(at)=f(bt)。这种纤维关系有时比直接证明单射更容易，也更适合后续构造辅助量。",
+      "boundary": "证明依赖 R 的序结构及正数有平方根；没有使用连续性、单射或单调性。归档中的原 PDF 实体未恢复，本轮按保存的完整提取文本复导，公式视觉核对仍待补。",
+      "exploration": "直接假设 f≥0 或 f 单射均缺乏依据；零函数本身也说明不能从题面直接要求单射。负值分支必须先单独排除。",
+      "discovery_status": "AI reconstructed rationale; not historical attribution",
+      "teaching_status": "research hypothesis; no student evidence",
+      "independent_expert_review": false,
+      "canonical_tags": [
+        "函数方程",
+        "刚性",
+        "唯一零点",
+        "正性",
+        "特殊赋值"
+      ],
+      "tag_themes": [
+        "函数、迭代与值域",
+        "参数、边界与严格性",
+        "多项式、根与单位根"
+      ]
+    },
+    {
+      "id": "discovery.lecture24.functional.011.proof.01",
+      "occurrence_id": "lecture24.functional.011",
+      "canonical_id": "shuzhimi:加试:1439",
+      "proof_ref": "lecture24.functional.011.proof.01",
+      "proof_sha256": "34689ec0c11655b9e831136c841ce27aefdf0e0eac6d035d9d4eeabd3dc8ac97",
+      "statement_scope": "as_stated",
+      "source_ids": [
+        "lecture-71a0e44c4047234e"
+      ],
+      "title": "IMO Shortlist 2007 N5：整除零纤维与模素数置换",
+      "tags": [
+        "函数方程",
+        "满射性",
+        "同余不变量",
+        "模余类置换",
+        "固定最小元",
+        "良序",
+        "素数分配"
+      ],
+      "obstacle": "仅由 p|f(m+n) ⇔ p|f(m)+f(n) 不能推出数值可加。需要把函数值的零纤维识别为输入的倍数集，再恢复全部余类。",
+      "operations": [
+        {
+          "id": "discovery.lecture24.functional.011.proof.01.op1",
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "最小元、整除纤维、良序",
+            "operation": "对固定素数 p，令 d=min{r≥1:p|f(r)}，证明 p|f(r) ⇔ d|r。",
+            "discovery": "满射先保证零纤维非空；若最小的非 d 倍数也落入零纤维，减去 d 会产生更小元素。",
+            "understanding": "先得到未知模数 d，而不是未经证明地把 d 认作 p。"
+          }
+        },
+        {
+          "id": "discovery.lecture24.functional.011.proof.01.op2",
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "模余类置换、满射计数、归纳",
+            "operation": "用 T=2xd−x 把 f(x)≡f(y) 转化为 y≡x (mod d)，再用满射比较 d 与 p。",
+            "discovery": "辅助量 T 让 x+T 被 d 整除；输出端 1,...,p 的全部余类出现，迫使 d=p。",
+            "understanding": "模 p 的双向同余关系仍不足以单独推出 f(n)=n；最后还要用相邻整数差值的素因子作归纳。"
+          }
+        }
+      ],
+      "transfer": "遇到“对所有素数的整除等价”且函数满射的题目，可先研究 p|f(n) 的最小正原像，再尝试构造共同辅助量以比较任意两点的模类。",
+      "boundary": "满射性是关键条件。若去掉满射，f(n)=cn（任意正整数 c）都满足整除等价，却通常不是恒等函数。证明还使用所有素数，以便对任意大于 1 的差值选取素因子。",
+      "exploration": "不能把“具有相同素因子”误读为函数值相等；本题的模信息先要通过最小零纤维和满射计数转化为同余双射。",
+      "discovery_status": "AI reconstructed rationale; not historical attribution",
+      "teaching_status": "research hypothesis; no student evidence",
+      "independent_expert_review": false,
+      "canonical_tags": [
+        "函数方程",
+        "同余不变量",
+        "固定最小元",
+        "模余类置换",
+        "满射性",
+        "素数分配",
+        "良序"
+      ],
+      "tag_themes": [
+        "函数、迭代与值域",
+        "归纳、递推与离散",
+        "数论与整除",
+        "组合、计数与极值"
+      ]
+    },
+    {
+      "id": "discovery.lecture24.functional.012.proof.01",
+      "occurrence_id": "lecture24.functional.012",
+      "canonical_id": "aops:20260823205341902415_17990",
+      "proof_ref": "lecture24.functional.012.proof.01",
+      "proof_sha256": "07a27b7857906587e5f57fadf49f45df4f905fa3bbb7ec27b60beffd7403a09d",
+      "statement_scope": "as_stated",
+      "source_ids": [
+        "lecture-71a0e44c4047234e"
+      ],
+      "title": "Taiwan TST 2017 R2 P5：零点集合的双反射与平移刚性",
+      "tags": [
+        "函数方程",
+        "满射性",
+        "周期",
+        "对合",
+        "平移与中心化",
+        "特殊赋值",
+        "唯一零点"
+      ],
+      "obstacle": "直接证明 f 单射并不自然。更有效的路线是先证明 ±1 的原像唯一，再研究零点集合在两个反射下的结构。",
+      "operations": [
+        {
+          "id": "discovery.lecture24.functional.012.proof.01.op1",
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "函数值纤维、周期、满射",
+            "operation": "f(u)=1 使 u 成为周期；f(u)=f(v)=-1 使 v-u 成为周期。",
+            "discovery": "利用满射整数函数无非零周期，分别证明 1 与 -1 的原像唯一。",
+            "understanding": "函数周期导致值域有限；这一步不能替代后续对零点集合的分析。"
+          }
+        },
+        {
+          "id": "discovery.lecture24.functional.012.proof.01.op2",
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "对合、反射复合、集合平移",
+            "operation": "零点集 S 在 s↦2-s 与 s↦k-s 下不变，故 S+(k-2)=S；再用 y+f(y)∈S 和满射排除非零平移。",
+            "discovery": "两个反射的复合产生平移；满射把任意平移量 h 写成某个函数值 f(u)，从而迫使 u 同时为零点。",
+            "understanding": "只证明了集合 S 的周期，不能错误地说函数 f 有周期；需要额外的零点生成关系。"
+          }
+        }
+      ],
+      "transfer": "当整数域满射函数方程可由退化赋值降为 f(y+xf(y))=f(y)f(x) 时，检查 ±1 的原像能否生成平移或反射；若零点集受两个反射控制，可研究其复合平移。",
+      "boundary": "必须区分函数周期与零点集合周期。满射性既用于排除函数的非零周期，也用于让任意整数平移量成为函数值；少了后者，零点集的周期不必矛盾。",
+      "exploration": "直接从 S+h=S 推断 f 有周期是逻辑错误；正确做法是结合 f(y+f(y))=0，再用满射选择 f(u)=h。",
+      "discovery_status": "AI reconstructed rationale; not historical attribution",
+      "teaching_status": "research hypothesis; no student evidence",
+      "independent_expert_review": false,
+      "canonical_tags": [
+        "函数方程",
+        "周期",
+        "唯一零点",
+        "对合",
+        "平移与中心化",
+        "满射性",
+        "特殊赋值"
+      ],
+      "tag_themes": [
+        "函数、迭代与值域",
+        "多项式、根与单位根",
+        "换元、归一化与平移"
+      ]
+    },
+    {
+      "id": "discovery.basic-ineq.209.proof.01",
+      "occurrence_id": "basic-ineq.209",
+      "canonical_id": "basic-ineq.209",
+      "proof_ref": "basic-ineq.209",
+      "proof_sha256": "b8c01f67007f90f4c0683918a305be3c322a7b8a911fd80d39e7db76d203eb41",
+      "statement_scope": "as_stated",
+      "source_ids": [
+        "pdf-8c20ac7a0ad49c96b780"
+      ],
+      "title": "第209题：三角形型二次分母与两两和换元",
+      "tags": [
+        "两两和换元",
+        "三角形边长",
+        "AM–GM",
+        "柯西不等式",
+        "初等对称式",
+        "等号分类"
+      ],
+      "obstacle": "必须先证明 U,V,W 严格满足三角不等式，才能合法引入 A,B,C>0；辅助分式引理也不能只写“由对称性显然”。",
+      "operations": [
+        {
+          "id": "discovery.basic-ineq.209.proof.01.op1",
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "三角形型代换、约束变形",
+            "operation": "由 x+z≤4y 得 xz≤y(x+z)，进而 U+V-W>0，循环得到三条三角不等式。",
+            "discovery": "把原约束转成三个二次分母的两两和表示 U=A+B,V=B+C,W=C+A。",
+            "understanding": "新变量严格为正是后续分式引理成立的必要前提。"
+          }
+        },
+        {
+          "id": "discovery.basic-ineq.209.proof.01.op2",
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "对称恒等式、精确非负证书",
+            "operation": "证明 Σ1/(A+B)²≥9/[4(AB+BC+CA)]，并利用 4(AB+BC+CA)=3q²。",
+            "discovery": "共同分母后的差 D 分解为成对平方差项与一个可排序化的非负对称项。",
+            "understanding": "等号先要求 A=B=C，再由 U−V=(x−z)(x+y+z) 反推 x=y=z。"
+          }
+        }
+      ],
+      "transfer": "若三个正二次式 U,V,W 在约束下满足严格三角不等式，可尝试表示为两两和 A+B,B+C,C+A；之后可将复杂分母问题转化为关于 A,B,C 的对称不等式。",
+      "boundary": "最小变量条件只用于保证 U,V,W 的三角形型关系；若不满足，A,B,C 未必为正，辅助引理不能直接套用。原资料提及“伊朗 TST 1996 类题”，本档不据此确认具体赛事出处。",
+      "exploration": "仅用 ΣU 的粗估计会丢失三个分母的结构；本题需要先做三角形型变量分解，再证明对应的锐辅助引理。",
+      "discovery_status": "AI reconstructed rationale; not historical attribution",
+      "teaching_status": "research hypothesis; no student evidence",
+      "independent_expert_review": false,
+      "canonical_tags": [
+        "AM–GM",
+        "三角形边长",
+        "两两和换元",
+        "初等对称式",
+        "柯西不等式",
+        "等号分类"
+      ],
+      "tag_themes": [
+        "不等式与比较",
+        "复数与几何",
+        "对称、排序与凸性",
+        "换元、归一化与平移",
+        "等号与最优性"
+      ]
+    },
+    {
+      "id": "discovery.basic-ineq.210.proof.01",
+      "occurrence_id": "basic-ineq.210",
+      "canonical_id": "basic-ineq.210",
+      "proof_ref": "basic-ineq.210",
+      "proof_sha256": "5575f33cf8842479075d19a5a2cee97c4dcd24015f5d1f2313104bff97fda0a8",
+      "statement_scope": "as_stated",
+      "source_ids": [
+        "pdf-8c20ac7a0ad49c96b780"
+      ],
+      "title": "第210题：零和三元组的同号合并与平方分子",
+      "tags": [
+        "零和配对",
+        "正负分组",
+        "柯西不等式",
+        "平方结构与配方",
+        "等号分类",
+        "反证与反例"
+      ],
+      "obstacle": "关键不是直接通分，而是先把目标改写为平方分子之和，再利用三元零和必有同号二元组的结构。",
+      "operations": [
+        {
+          "id": "discovery.basic-ineq.210.proof.01.op1",
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "平方结构、目标重写",
+            "operation": "把 t(t+2)/(2t²+1) 改写为 ((2t+1)²/(2t²+1)-1)/2。",
+            "discovery": "平方分子与正分母自然适合柯西；目标变为证明三个平方分式之和至少为 3。",
+            "understanding": "这一步把符号不定的原分式变成非负项，便于利用同号变量合并。"
+          }
+        },
+        {
+          "id": "discovery.basic-ineq.210.proof.01.op2",
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "零和配对、柯西合并、反例边界",
+            "operation": "选 yz>0 的一对，用柯西合并，再以 y²+z²≤(y+z)²≤x² 控制分母。",
+            "discovery": "同号性保证平方和被和的平方控制，剩余问题降为 x 的单变量非负余量。",
+            "understanding": "三元结构不可省略；n≥4 时给出显式反例族，说明不能机械推广。"
+          }
+        }
+      ],
+      "transfer": "对三元零和有理式，若单项符号不定，可寻找平方分子重写，再选择同号的两项用柯西合并；等号需分开处理变量为零与全非零两类。",
+      "boundary": "三元零和是实质条件；n≥4 的显式反例族已证明该结论不成立。非零等号构型依赖三项中一项先取到单变量余量的零点。",
+      "exploration": "直接对三个原分式分别估计会忽略零和补偿；把“两个同号、一个异号”作为选项后，柯西分母才可由 x²+1 控制。",
+      "discovery_status": "AI reconstructed rationale; not historical attribution",
+      "teaching_status": "research hypothesis; no student evidence",
+      "independent_expert_review": false,
+      "canonical_tags": [
+        "反证与反例",
+        "平方结构与配方",
+        "柯西不等式",
+        "正负分组",
+        "等号分类",
+        "零和配对"
+      ],
+      "tag_themes": [
+        "不等式与比较",
+        "代数恒等式与平方结构",
+        "反证、构造与存在性",
+        "局部放缩与比较",
+        "等号与最优性",
+        "组合、计数与极值"
+      ]
+    },
+    {
+      "id": "discovery.yipai-algebra.100.proof.01",
+      "occurrence_id": "yipai-algebra.100",
+      "canonical_id": "shuzhimi:加试:2254",
+      "proof_ref": "yipai-algebra.100",
+      "proof_sha256": "21f9c5888469d16f6f5fdb437192cea9f1b1c26ee597da8b877ede0bcc1112eb",
+      "statement_scope": "as_stated",
+      "source_ids": [
+        "pdf-fc8eedf2ff75eba65adb"
+      ],
+      "title": "易湃代数第100题：乘法封闭的整数值集合迫使单项式刚性",
+      "tags": [
+        "多项式刚性",
+        "多项式次数",
+        "贝祖恒等式",
+        "有限差分",
+        "格点",
+        "大自变量反证",
+        "整数间距"
+      ],
+      "obstacle": "先要从整数值条件控制 P 的各个单项式系数，再把所有指数统一到一个 gcd 次幂；最后还需排除高次 F 以及非单位首项系数。",
+      "operations": [
+        {
+          "id": "discovery.yipai-algebra.100.proof.01.op1",
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "整数值多项式、Newton展开",
+            "operation": "由 P(s),P(k)∈Z 推出 P(sk)∈Z，对 R_s(X)=P(sX) 作 Newton 展开，得 c_js^j∈Q。",
+            "discovery": "固定一个可取整数值的实数 s，让另一个变量遍历全部整数，获得一整条整数值多项式。",
+            "understanding": "Newton 基底的有限差分系数为整数，因此幂基底系数必为有理数。"
+          }
+        },
+        {
+          "id": "discovery.yipai-algebra.100.proof.01.op2",
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "贝祖恒等式、有理根定理、格点计数",
+            "operation": "用指数 gcd 得 P=F(x^g)，再用有理根定理把 u=s^g 限制在固定格点，最后计数排除 deg F≥2。",
+            "discovery": "高次多项式在 O(X^{1/r}) 个格点上只能产生 O(X^{1/r}) 个值，不可能覆盖半直线上的 Θ(X) 个整数。",
+            "understanding": "首项系数 |A|>1 再由 s=|A|^{-1/g} 与 s² 的冲突排除；最终只剩 ±x^g+B。"
+          }
+        }
+      ],
+      "transfer": "当整系数多项式的整数值原像集合在乘法下封闭时，先用整数点作为普遍可用的第二输入，再研究缩放多项式的整数值性质；指数 gcd 和有理根格点常能带来刚性。",
+      "boundary": "结论依赖 P∈Z[x]、实数输入以及对所有实数 s,t 的乘法封闭条件。原资料将题目标为 APMO 2018 P5，当前沿用其归档身份记录，未另行核验官方赛事原卷。",
+      "exploration": "只看整数输入会使题设自动成立，无法获得刚性；关键是让一个具有整数函数值的实数 s 与所有整数 k 相乘，从而形成整数值多项式。",
+      "discovery_status": "AI reconstructed rationale; not historical attribution",
+      "teaching_status": "research hypothesis; no student evidence",
+      "independent_expert_review": false,
+      "canonical_tags": [
+        "多项式刚性",
+        "多项式次数",
+        "大自变量反证",
+        "整数间距",
+        "有限差分",
+        "格点",
+        "贝祖恒等式"
+      ],
+      "tag_themes": [
+        "反证、构造与存在性",
+        "多项式、根与单位根",
+        "归纳、递推与离散",
+        "数论与整除",
+        "组合、计数与极值"
+      ]
+    }
+  ],
+  "review_policy": {
+    "mathematical_review": "AI re-derivation",
+    "independent_expert_review": false,
+    "source_attribution": "Preserve archived source metadata; do not infer official provenance beyond it."
+  }
+}

@@ -75,6 +75,7 @@ def verify(root=paths.REPO_ROOT):
     opids=set()
     for r in research:
         c,p=proofs[r['proof_ref']];check(r['occurrence_id']==c['id'] and r['statement_scope']==p['variant'] and digest(p['proof'])==r['proof_sha256'],'proof version mismatch '+r['id'])
+        check(r.get('statement_sha256')==digest(p['statement']),'statement fingerprint mismatch '+r['id'])
         check(not r['independent_expert_review'] and not p['independent_expert_review'] and bool(p['statement']) and bool(p['proof']),'review status '+r['id'])
         for o in r['operations']:
             check(o['id'] not in opids and set(o['four_dimensions'])=={'knowledge','operation','discovery','understanding'} and all(o['four_dimensions'].values()),'operation '+o['id']);opids.add(o['id'])

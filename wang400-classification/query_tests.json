@@ -1,0 +1,212 @@
+{
+ "schema": "olympiad-kb/wang400-query-tests@1",
+ "baseline": "olympiad-kb v2.25.0",
+ "generated": "2026-12-25",
+ "tool": "wang400-classification/query_classification.py",
+ "queries": [
+  {
+   "name": "不等式-柯西-循环",
+   "description": "AND：domain=不等式，method=柯西不等式，structure=循环",
+   "args": [
+    "--domain",
+    "不等式",
+    "--method",
+    "柯西不等式",
+    "--structure",
+    "循环"
+   ],
+   "expected_count": 11,
+   "returned_count": 11,
+   "pass": true,
+   "purpose": "验证跨维度组合过滤",
+   "sample_occurrence_ids": [
+    "wang400.v1.004",
+    "wang400.v1.009",
+    "wang400.v1.011",
+    "wang400.v1.099",
+    "wang400.v2.025"
+   ]
+  },
+  {
+   "name": "约束配平-待定系数",
+   "description": "AND：operation=约束配平，method=待定系数",
+   "args": [
+    "--operation",
+    "约束配平",
+    "--method",
+    "待定系数"
+   ],
+   "expected_count": 54,
+   "returned_count": 54,
+   "pass": true,
+   "purpose": "验证操作×方法组合",
+   "sample_occurrence_ids": [
+    "wang400.v1.001",
+    "wang400.v1.002",
+    "wang400.v1.007",
+    "wang400.v1.008",
+    "wang400.v1.016"
+   ]
+  },
+  {
+   "name": "最佳常数-单位根",
+   "description": "AND：problem_type=最佳常数，method=单位根",
+   "args": [
+    "--problem-type",
+    "最佳常数",
+    "--method",
+    "单位根"
+   ],
+   "expected_count": 3,
+   "returned_count": 3,
+   "pass": true,
+   "purpose": "小结果集精确检索",
+   "sample_occurrence_ids": [
+    "wang400.v4.016",
+    "wang400.v4.080",
+    "wang400.v4.094"
+   ]
+  },
+  {
+   "name": "整数离散-求最值",
+   "description": "AND：structure=整数离散，problem_type=求最值",
+   "args": [
+    "--structure",
+    "整数离散",
+    "--problem-type",
+    "求最值"
+   ],
+   "expected_count": 41,
+   "returned_count": 41,
+   "pass": true,
+   "purpose": "验证结构×问题类型",
+   "sample_occurrence_ids": [
+    "wang400.v1.002",
+    "wang400.v1.003",
+    "wang400.v1.035",
+    "wang400.v1.044",
+    "wang400.v1.056"
+   ]
+  },
+  {
+   "name": "调整法-对称",
+   "description": "AND：method=调整法，structure=对称",
+   "args": [
+    "--method",
+    "调整法",
+    "--structure",
+    "对称"
+   ],
+   "expected_count": 34,
+   "returned_count": 34,
+   "pass": true,
+   "purpose": "验证方法×结构",
+   "sample_occurrence_ids": [
+    "wang400.v1.026",
+    "wang400.v1.039",
+    "wang400.v1.046",
+    "wang400.v1.078",
+    "wang400.v1.079"
+   ]
+  },
+  {
+   "name": "概率方法",
+   "description": "method=概率方法",
+   "args": [
+    "--method",
+    "概率方法"
+   ],
+   "expected_count": 10,
+   "returned_count": 10,
+   "pass": true,
+   "purpose": "验证小众方法队列可检索",
+   "sample_occurrence_ids": [
+    "wang400.v2.080",
+    "wang400.v2.085",
+    "wang400.v2.086",
+    "wang400.v3.018",
+    "wang400.v3.060"
+   ]
+  },
+  {
+   "name": "取整-数论",
+   "description": "AND：operation=取整与离散化，domain=数论",
+   "args": [
+    "--operation",
+    "取整与离散化",
+    "--domain",
+    "数论"
+   ],
+   "expected_count": 28,
+   "returned_count": 28,
+   "pass": true,
+   "purpose": "验证操作×领域",
+   "sample_occurrence_ids": [
+    "wang400.v1.056",
+    "wang400.v1.062",
+    "wang400.v1.074",
+    "wang400.v1.083",
+    "wang400.v1.088"
+   ]
+  },
+  {
+   "name": "图结构",
+   "description": "structure=图结构",
+   "args": [
+    "--structure",
+    "图结构"
+   ],
+   "expected_count": 10,
+   "returned_count": 10,
+   "pass": true,
+   "purpose": "验证结构单维检索",
+   "sample_occurrence_ids": [
+    "wang400.v1.086",
+    "wang400.v2.045",
+    "wang400.v2.071",
+    "wang400.v2.075",
+    "wang400.v3.037"
+   ]
+  },
+  {
+   "name": "Hölder",
+   "description": "method=Hölder",
+   "args": [
+    "--method",
+    "Hölder"
+   ],
+   "expected_count": 9,
+   "returned_count": 9,
+   "pass": true,
+   "purpose": "验证小众方法可检索",
+   "sample_occurrence_ids": [
+    "wang400.v1.054",
+    "wang400.v1.063",
+    "wang400.v2.017",
+    "wang400.v4.017",
+    "wang400.v4.046"
+   ]
+  },
+  {
+   "name": "复数-最佳常数",
+   "description": "AND：domain=复数，problem_type=最佳常数",
+   "args": [
+    "--domain",
+    "复数",
+    "--problem-type",
+    "最佳常数"
+   ],
+   "expected_count": 4,
+   "returned_count": 4,
+   "pass": true,
+   "purpose": "验证复数域最佳常数",
+   "sample_occurrence_ids": [
+    "wang400.v1.046",
+    "wang400.v3.008",
+    "wang400.v3.074",
+    "wang400.v4.094"
+   ]
+  }
+ ],
+ "all_pass": true
+}

@@ -1,0 +1,256 @@
+"""v2.27 review-fix regression tests (local v2.26.0 revision)."""
+from __future__ import annotations
+
+import copy
+import datetime
+import json
+import sqlite3
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+sys.path.insert(0, str(ROOT / "tools"))
+
+from olympiad_kb import collection_stage, identity, lecture, paths, store, version  # noqa: E402
+import build_release  # noqa: E402
+
+W = ROOT / "research" / "collections" / "wang-inequalities-400"
+
+
+class ReviewMathTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.rows = json.loads((W / "research.json").read_text(encoding="utf-8"))
+        cls.by = {r["occurrence_id"]: r for r in cls.rows}
+
+    def test_017_degenerate_equality_and_005_008_011_021_boundaries(self):
+        r17 = self.by["wang400.v1.017"]["transfer"]
+        self.assertIn("u=1−((1·w)/(w·w))w", r17)
+        self.assertIn("u≠0", r17)
+        self.assertIn("等号当且仅当 a=t u", r17)
+        self.assertIn("u=0", r17)
+        self.assertIn("w=(1,1), a=(1,−1)", r17)
+        self.assertIn("可行空间只有零向量", r17)
+
+        r5 = self.by["wang400.v1.005"]
+        for s in ("I⊂(0,∞)", "t_i,τ∈I", "c>0", "I∩[τ,∞)", "原题 n≥3"):
+            self.assertIn(s, r5["transfer"] + r5["boundary"])
+        r8 = self.by["wang400.v1.008"]
+        self.assertIn("各权重 w_k>0", r8["transfer"])
+        self.assertIn("不能把原书显式下界误称为固定 n 的最佳常数", r8["boundary"])
+        self.assertEqual(len(r8["review_additions"]), 2)
+        add = "\n".join(x["content"] for x in r8["review_additions"])
+        self.assertIn("加权 AM–GM", add)
+        self.assertIn("M_n/L_n→1", add)
+        r11 = self.by["wang400.v1.011"]["transfer"]
+        self.assertIn("0≤c_ij≤1", r11)
+        self.assertIn("至少一个对角元 c_kk=1", r11)
+        self.assertIn("充分特例", r11)
+        r21 = self.by["wang400.v1.021"]
+        for s in ("C_0=0", "p^{−(α+1)}C_{m−1}", "C_m=(1−4^{−m})/3", "严格不可达"):
+            self.assertIn(s, r21["transfer"] + r21["boundary"] + r21["review_additions"][0]["content"])
+
+    def test_statement_fingerprints_bound_to_all_18_proofs(self):
+        cases = json.loads((W / "cases.json").read_text(encoding="utf-8"))
+        proofs = {p["id"]: p for c in cases for p in c["approved_proofs"]}
+        self.assertEqual(len(self.rows), 18)
+        for r in self.rows:
+            p = proofs[r["proof_ref"]]
+            import hashlib
+            self.assertEqual(hashlib.sha256(p["proof"].encode()).hexdigest(), r["proof_sha256"])
+            self.assertEqual(hashlib.sha256(p["statement"].encode()).hexdigest(), r["statement_sha256"])
+
+    def test_statement_mutation_is_detected_even_if_proof_is_unchanged(self):
+        original = collection_stage.load
+
+        def fake(name, root=paths.REPO_ROOT):
+            data = original(name, root)
+            if name == "cases.json" and root == paths.REPO_ROOT:
+                data = copy.deepcopy(data)
+                for c in data:
+                    if c["id"] == "wang400.v1.008":
+                        p = c["approved_proofs"][0]
+                        p["statement"] = p["statement"].replace(">", "≥")
+                        break
+            return data
+
+        with mock.patch.object(collection_stage, "load", side_effect=fake):
+            res = collection_stage.verify(paths.REPO_ROOT)
+        self.assertFalse(res["ok"])
+        self.assertTrue(any("statement fingerprint mismatch" in e for e in res["errors"]))
+
+    def test_learning_layers_separate_minimal_prerequisites_from_optional_theory(self):
+        layers = [r["learning_layers"] for r in self.rows if "learning_layers" in r]
+        self.assertEqual(len(layers), 18)
+        r8 = self.by["wang400.v1.008"]["learning_layers"]
+        self.assertIn("均值不等式", "".join(r8["minimal_prerequisites"]))
+        self.assertNotIn("拉格朗日乘子", "".join(r8["minimal_prerequisites"]))
+        self.assertIn("拉格朗日乘子", "".join(r8["optional_theory"]))
+        self.assertIn("加权 AM–GM", json.dumps(r8["target_operations"], ensure_ascii=False))
+        r17 = self.by["wang400.v1.017"]["learning_layers"]
+        self.assertNotIn("正交投影", "".join(r17["minimal_prerequisites"]))
+        self.assertIn("正交投影", "".join(r17["optional_theory"]))
+        # the other 38 records keep the unverified minimal-prerequisite state explicitly
+        disc = json.loads((ROOT / "research/lecture-imports/discovery/cases.json").read_text(encoding="utf-8"))
+        dl = [d["learning_layers"] for d in disc if "learning_layers" in d]
+        self.assertEqual(len(dl), 22)
+        other = [r["learning_layers"] for r in self.rows
+                 if r["occurrence_id"] not in ("wang400.v1.008", "wang400.v1.017")]
+        self.assertTrue(all(x["minimal_prerequisites"] is None for x in other + dl))
+        self.assertTrue(all("NOT human-verified" in x["review_status"] for x in other + dl))
+
+
+class ReviewProofVersionTests(unittest.TestCase):
+    def test_cluster_alias_sees_same_corrected_version(self):
+        for a, b, scope in (("algebra100.042", "lecture24.algebra100.042", "corrected_theorem"),
+                            ("algebra100.037", "lecture24.algebra100.037", "corrected_non_strict")):
+            va, vb = lecture.proof_versions(a), lecture.proof_versions(b)
+            self.assertEqual(set(va["cluster_occurrence_ids"]), set(vb["cluster_occurrence_ids"]))
+            self.assertEqual({x["proof_id"] for x in va["attached_proofs"]}, {x["proof_id"] for x in vb["attached_proofs"]})
+            self.assertEqual({x["id"] for x in va["statement_versions"]}, {x["id"] for x in vb["statement_versions"]})
+            self.assertTrue(any(x.get("version_scope") == scope for x in va["statement_versions"]))
+            self.assertTrue(any(x.get("variant") == scope for x in va["attached_proofs"]))
+            self.assertTrue(any(x.get("occurrence_id") == a for x in va["occurrences"]))
+            self.assertTrue(any(x.get("occurrence_id") == b for x in va["occurrences"]))
+
+    def test_functional_026_all_version_proofs_are_attached_with_scope(self):
+        v = lecture.proof_versions("lecture24.functional.026")
+        vids = {x["id"] for x in v["statement_versions"]}
+        self.assertIn("lecture24.functional.026.uploaded-exp2", vids)
+        pids = {x["proof_id"] for x in v["attached_proofs"]}
+        self.assertIn("lecture24.functional.026.proof.01", pids)
+        self.assertIn("lecture24.functional.026.uploaded-exp2", pids)
+        self.assertTrue(any(x.get("source_kind") == "statement_version" for x in v["attached_proofs"]))
+        self.assertTrue(any(x.get("source_kind") == "direct" for x in v["attached_proofs"]))
+        self.assertTrue(all(x.get("proof_sha256") for x in v["attached_proofs"]))
+
+    def test_all_16_primary_reference_positions_now_return_proofs_or_explicit_reference(self):
+        via = [x for x in lecture.list_cases(research=True)
+               if x["proof_available"] and not x["default_proof_visible"]]
+        self.assertEqual(len(via), 16)
+        for item in via:
+            v = lecture.proof_versions(item["id"])
+            self.assertTrue(v["attached_proofs"] or v["referenced_proofs"], item["id"])
+            if item.get("primary_reference"):
+                self.assertTrue(v["references"], item["id"])
+        core = lecture.proof_versions("lecture24.inequality_training.134")
+        self.assertTrue(core["referenced_proofs"])
+        self.assertEqual(core["references"][0]["target_kind"], "core_research_case")
+        self.assertIn("target_discovery", core["references"][0])
+        cluster = lecture.proof_versions("lingyu-ineq.082")
+        self.assertIn("basic-ineq.222", cluster["cluster_occurrence_ids"])
+        self.assertTrue(cluster["attached_proofs"])
+
+
+class ReviewLookupTests(unittest.TestCase):
+    def test_all_cross_layer_links_are_visible_from_both_ends_and_are_read_only(self):
+        links = json.loads((ROOT / "research/algebra/inequalities/cross-layer-links.json").read_text(encoding="utf-8"))["links"]
+        self.assertEqual(len(links), 9)
+        for lk in links:
+            for q in (lk["lecture_id"], lk["core_case_id"]):
+                r = identity.lookup(q)
+                hit = [x for x in r.get("cross_layer_links", [])
+                       if x["lecture_id"] == lk["lecture_id"] and x["core_case_id"] == lk["core_case_id"]]
+                self.assertTrue(hit, q)
+                self.assertTrue(hit[0]["read_only"])
+                self.assertFalse(hit[0]["identity_merged"])
+                self.assertIn("evidence", hit[0])
+                self.assertIn("review", hit[0])
+
+    def test_wang400_exact_lookup_returns_redirect_hint_not_identity_merge(self):
+        r = identity.lookup("wang400.v1.021")
+        self.assertEqual(r["total_matches"], 0)
+        self.assertEqual(r["hint"]["kind"], "staged_collection_research_only")
+        self.assertIn("collection case wang400.v1.021", r["hint"]["redirect_command"])
+        self.assertEqual(r["hint"]["title"], "按下标奇偶递归分组")
+
+
+class ReviewSnapshotTests(unittest.TestCase):
+    def test_snapshot_includes_wang400_tables_and_actual_counts(self):
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / "snapshot.sqlite"
+            build_release.build_snapshot(f)
+            db = sqlite3.connect(f)
+            try:
+                self.assertEqual(db.execute("select count(*) from wang400_cases").fetchone()[0], 400)
+                self.assertEqual(db.execute("select count(*) from wang400_research").fetchone()[0], 18)
+                self.assertEqual(db.execute("select count(*) from wang400_links").fetchone()[0], 4)
+                self.assertEqual(db.execute("select count(*) from wang400_issues").fetchone()[0], 4)
+                self.assertEqual(db.execute("select count(*) from lecture_trusted_cases").fetchone()[0], 181)
+                row = db.execute("select title, review_status, data from wang400_cases where id='wang400.v1.021'").fetchone()
+                self.assertEqual(row[0], "按下标奇偶递归分组")
+                self.assertIn("wang400.v1.021", row[2])
+                self.assertIsNotNone(db.execute("select 1 from wang400_cases where id='wang400.v1.036'").fetchone())
+                meta = dict(db.execute("select key,value from meta").fetchall())
+                self.assertEqual(meta["generated"], datetime.date.today().isoformat())
+                counts = json.loads(meta["snapshot_table_counts"])
+                for table, n in counts.items():
+                    self.assertEqual(db.execute(f"select count(*) from {table}").fetchone()[0], n, table)
+                self.assertEqual(counts["wang400_cases"], 400)
+                self.assertEqual(meta["project_counts"], meta["counts"])
+                self.assertIn("research_only", meta["snapshot_scope"])
+                self.assertEqual(db.execute("pragma integrity_check").fetchone()[0], "ok")
+            finally:
+                db.close()
+
+
+class ReviewDocsTests(unittest.TestCase):
+    def test_skill_readme_version_and_key_stats_match_manifest(self):
+        manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
+        self.assertEqual(manifest["version"], version.__version__)
+        ver = version.__version__
+        short = ".".join(ver.split(".")[:2])
+        for rel in ("SKILL.md", "skills/olympiad-kb/SKILL.md"):
+            text = (ROOT / rel).read_text(encoding="utf-8")
+            self.assertIn(f"# Olympiad-KB v{short}", text)
+            self.assertIn(f"当前 {ver}", text)
+            self.assertNotIn("v2.19 · 轻量 Skill 入口", text)
+            self.assertNotIn("应为 2.19.0", text)
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertTrue(readme.startswith(f"# Olympiad-KB v{short}"))
+        self.assertIn(f"当前主线版本：**{ver}**", readme)
+        self.assertIn("## v2.27.1 数据规模", readme)
+        self.assertIn("181（lecture24 97 + lecture25 84）", readme)
+        self.assertIn("**197**（lecture24 104 + lecture25 93）", readme)
+        self.assertIn("**184** 份 / **463** 条四维操作 / **492** 标签 / **19** 份跨题方法", readme)
+
+    def test_skill_matches_manifest_counts_in_its_current_stats_line(self):
+        manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
+        c = manifest["counts"]
+        text = (ROOT / "SKILL.md").read_text(encoding="utf-8")
+        for s in (f"直接证明 {c['lecture_import_trusted_proofs']}", "引用主解 16",
+                  f"默认可见 {c['lecture_import_trusted_proofs'] + 16}",
+                  f"发现档案 {c['lecture_discovery_records']}", f"四维操作 {c['lecture_discovery_operations']}",
+                  f"标签 {c['lecture_discovery_tags']}", f"跨题方法 {c['lecture_discovery_methods']}",
+                  f"王永喜暂存 {c['staged_collection_occurrences']}"):
+            self.assertIn(s, text)
+
+
+class SourceProvenanceV03Tests(unittest.TestCase):
+    def test_top5_source_provenance_counts_and_groups(self):
+        sp = json.loads((ROOT / "wang400-classification/source_provenance.json").read_text(encoding="utf-8"))
+        self.assertEqual(sp["version"], "0.3.0")
+        self.assertEqual(sp["counts"]["candidate_same_statement"], 55)
+        self.assertEqual(sp["counts"]["candidate_statement_difference"], 20)
+        self.assertEqual(sp["counts"]["related_pending"], 120)
+        self.assertEqual(sp["counts"]["unconfirmed"], 205)
+        self.assertEqual(sp["counts"]["candidate_pairs_reviewed"], 2000)
+        self.assertEqual(sum(sp["counts"]["candidate_level_verdicts"].values()), 2000)
+        self.assertEqual(len(sp["items"]), 400)
+        self.assertTrue(all(len(x["reviewed_candidates"]) == 5 for x in sp["items"]))
+        by = {x["occurrence_id"]: x for x in sp["items"]}
+        self.assertEqual(by["wang400.v1.098"]["status"], "candidate_same_statement")
+        self.assertEqual(by["wang400.v3.002"]["status"], "candidate_same_statement")
+        self.assertEqual(by["wang400.v2.018"]["status"], "candidate_statement_difference")
+        grp = json.loads((ROOT / "wang400-classification/source_candidate_groups.json").read_text(encoding="utf-8"))
+        self.assertEqual(grp["counts"], {"same_statement": 78, "same_core_different_statement": 23, "related": 165})
+        for name in ("same_statement_groups", "statement_difference_groups", "related_pending_groups"):
+            self.assertTrue(all(g["members"] for g in grp[name]))
+
+
+if __name__ == "__main__":
+    unittest.main()
