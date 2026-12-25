@@ -9,6 +9,8 @@ PREFIX="research/lecture-imports/"
 D=PREFIX+"discovery/"
 def assets(root=ROOT):
     return load(root,D+"cases.json"),load(root,D+"methods.json"),load(root,D+"tag-index.json")
+def taxonomy_assets(root=ROOT):
+    return load(root,D+"taxonomy.json"),load(root,D+"canonical-tag-index.json"),load(root,D+"tag-theme-index.json")
 def proof_index(root=ROOT):
     out={}
     for batch in ("lecture24","lecture25"):
@@ -47,6 +49,27 @@ def verify(root=ROOT):
             dims=op["four_dimensions"]
             if set(dims)!={"knowledge","operation","discovery","understanding"} or not all(isinstance(v,str) and v.strip() for v in dims.values()): errors.append("incomplete dimensions "+op["id"])
     if actual!=tags: errors.append("tag index mismatch")
+    # v2.17 canonical tags and themes
+    tax,cidx,tidx=taxonomy_assets(root)
+    nodes={n["id"]:n for n in tax["nodes"]}; rawmap=tax["raw_tag_to_canonical"]
+    themes={t["id"] for t in tax["themes"]}
+    if not set(rawmap)=={t for r in records for t in r["tags"]}: errors.append("taxonomy raw tag coverage mismatch")
+    for n in tax["nodes"]:
+        if n.get("theme") not in themes or n.get("kind") not in tax.get("kinds",{}): errors.append("taxonomy node invalid "+n["id"])
+    actual_canon={}; actual_theme={}
+    for r in records:
+        cs=r.get("canonical_tags")
+        if not isinstance(cs,list) or not cs or len(set(cs))!=len(cs): errors.append("invalid canonical_tags "+r["id"]); continue
+        want={rawmap.get(t,t) for t in r["tags"]}
+        if set(cs)!=want: errors.append("canonical tags not derived from raw "+r["id"]); continue
+        for c in cs:
+            if c not in nodes: errors.append("unknown canonical tag "+c)
+            actual_canon.setdefault(c,[]).append(r["id"])
+        ths=r.get("tag_themes"); exp=sorted({nodes[c]["theme"] for c in cs if c in nodes})
+        if ths!=exp: errors.append("tag_themes mismatch "+r["id"])
+        for th in (ths or []): actual_theme.setdefault(th,[]).append(r["id"])
+    if actual_canon!=cidx: errors.append("canonical tag index mismatch")
+    if {k:actual_theme.get(k,[]) for k in themes}!=tidx: errors.append("tag theme index mismatch")
     refs={r["proof_ref"] for r in records}
     methodids=set()
     for m in methods:
@@ -59,7 +82,7 @@ def verify(root=ROOT):
     return {"ok":not errors,"errors":errors,"counts":actual_counts}
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("command",choices=["verify","list","case","tag","methods","versions"])
+    ap.add_argument("command",choices=["verify","list","case","tag","tag-info","theme","taxonomy","methods","versions"])
     ap.add_argument("query",nargs="?",default="")
     a=ap.parse_args()
     if a.command=="verify":
@@ -67,9 +90,24 @@ def main():
         print(json.dumps(result,ensure_ascii=False,indent=2))
         return int(not result["ok"])
     records,methods,tags=assets()
+    if a.command=="taxonomy":
+        tax=load(ROOT,D+"taxonomy.json"); ti=load(ROOT,D+"tag-theme-index.json")
+        print(json.dumps({"themes":[{"id":t["id"],"description":t["description"],"records":len(ti.get(t["id"],[]))} for t in tax["themes"]],"stats":tax["stats"]},ensure_ascii=False,indent=2)); return 0
+    if a.command=="tag-info":
+        tax=load(ROOT,D+"taxonomy.json"); cidx=load(ROOT,D+"canonical-tag-index.json")
+        cid=tax["raw_tag_to_canonical"].get(a.query,a.query)
+        node=next((n for n in tax["nodes"] if n["id"]==cid),None)
+        print(json.dumps({"query":a.query,"canonical":cid,"node":node,"records":cidx.get(cid,[])},ensure_ascii=False,indent=2)); return 0
+    if a.command=="theme":
+        ti=load(ROOT,D+"tag-theme-index.json"); ids=set(ti.get(a.query,[]))
+        result=[{"id":r["id"],"title":r["title"],"canonical_tags":r.get("canonical_tags",[])} for r in records if r["id"] in ids]
+        print(json.dumps({"theme":a.query,"total":len(result),"items":result},ensure_ascii=False,indent=2)); return 0
     if a.command=="list": result=[{k:r[k] for k in ("id","title","statement_scope","tags")} for r in records]
     elif a.command=="case": result=[r for r in records if a.query in (r["id"],r["occurrence_id"],r["canonical_id"],r["proof_ref"])]
-    elif a.command=="tag": result=[r for r in records if r["id"] in tags.get(a.query,[])]
+    elif a.command=="tag":
+        tax=load(ROOT,D+"taxonomy.json"); cidx=load(ROOT,D+"canonical-tag-index.json")
+        cid=tax["raw_tag_to_canonical"].get(a.query,a.query); ids=set(tags.get(a.query,[]))|set(cidx.get(cid,[]))
+        result=[r for r in records if r["id"] in ids]
     elif a.command=="methods": result=[m for m in methods if not a.query or a.query==m["id"]]
     else: result=[v for v in load(ROOT,PREFIX+"lecture25/data/variants.json")+load(ROOT,D+"statement-versions.json") if v.get("status")=="reviewed_ai" and (not a.query or a.query in (v["id"],v["parent_id"]))]
     print(json.dumps(result,ensure_ascii=False,indent=2))

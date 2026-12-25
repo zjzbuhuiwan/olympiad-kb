@@ -1,9 +1,9 @@
 ---
 name: olympiad-kb
-description: 查询 Olympiad-KB v2.5 中学数学竞赛知识库：真题与出处、数之谜评分、通用知识与教学操作、数竞史学代数不等式 115 节方法目录、246 道不等式研究案例（289 条推导）与 9 个数学工具、12 份方法档案；另有 342 个讲义导入候选题号位置（其中 21 条有默认可见 AI 复导证明）。用于撰写/修订/评审竞赛数学解析、比较候选解法、判断先修与认知障碍、设计脚手架、查来源与审核状态时；按需渐进检索，严格区分数学证明、教学假设与学生证据。
+description: 查询 Olympiad-KB v2.17 中学数学竞赛知识库：真题与出处、数之谜评分、通用知识与教学操作、数竞史学代数不等式 115 节方法目录、246 道不等式研究案例（289 条推导）与 9 个数学工具、36 份方法档案；另有 342 个讲义导入候选题号位置（149 条直接证明、165 条默认可用）以及 132 份数学发现研究档案、341 条四维操作、13 份跨题方法档案。用于撰写/修订/评审竞赛数学解析、比较候选解法、判断先修与认知障碍、设计脚手架、查来源与审核状态时；按需渐进检索，严格区分数学证明、教学假设与学生证据。
 ---
 
-# Olympiad-KB v2.5 · 轻量 Skill 入口
+# Olympiad-KB v2.17 · 轻量 Skill 入口
 
 本 Skill 不内嵌数据，只说明如何调用同一个仓库里的知识库。**先确认版本，再按需检索，不要一次加载整个数据目录。**
 
@@ -12,7 +12,7 @@ description: 查询 Olympiad-KB v2.5 中学数学竞赛知识库：真题与出�
 设仓库根目录为 `$S`（含 `manifest.json`、`kb.py` 的目录；本文件在 `$S/skills/olympiad-kb/`）。
 
 ```bash
-cat "$S/manifest.json"        # version（应为 2.5.0）、counts、files 指纹
+cat "$S/manifest.json"        # version（应为 2.17.0）、counts、files 指纹
 python3 "$S/kb.py" validate   # dev：结构/引用（快）
 python3 "$S/kb.py" validate --release   # 发布：counts + 全文件指纹
 python3 "$S/kb.py" stats      # 数据规模
@@ -109,3 +109,43 @@ python3 "$S/tools/build_database.py"    # 从 sources/ 两份原始 DB 重建（
 `python kb.py lecture lookup "凌禹96" --full` 按题集题号反查统一身份；
 `python kb.py lookup 加试:596 --full` 同时联查原有研究与讲义身份。
 `match_scope=corrected_version` 仅说明校勘后的题面与题库一致；`approved_proofs[].variant` 或 `proof_variants` 明确证明针对哪个版本。原始误录不能共享修订版证明。SQLite 的 `lecture_bank_collections` 提供按原题库 source_id 反查所有题集标签的关系视图。
+
+
+## v2.9 来源证据查询
+
+`python kb.py lecture provenance [收录ID或赛事关键词]` 分栏返回本地题库匹配、公开出处证据及相关变式。`lecture lookup` 支持经核对的赛事题号与正式赛/Shortlist别名。相关版本不得自动合并；公开出处没有本地ID时保持 `original_bank_id` 为空。证据记录中 `corrected_version` 仅指校勘后题面。
+
+
+## v2.10 跨库复收录
+
+`lecture provenance` 增加 `corroborating_bank_records`；它证明两库有相同题面，不表示最早赛事归属。互证ID可精确反查同一主档，原始出处、相关变式仍分栏。
+
+
+## v2.12 研究推进与查询补全
+
+`python tools/research_lecture.py verify|list|case <id>|tag <标签>|methods|versions` 读取 132 份数学发现研究档案；`python kb.py lecture source <source_id>`、`lecture page <source_id> <page>`、`lecture text <case_id>` 读取原始讲义；`lecture proof-versions <case_id>` 查看按题面版本绑定的证明适用范围。`lecture list/search` 默认已包含经 `primary_reference` 可用主解的 16 条记录（共165）。所有发现/教学标注均为 AI 研究假设，非独立专家认证。
+
+
+## v2.13 续作
+
+发现档案 90 份（341 条四维操作、464 标签、13 跨题方法）；核心方法档案 24 份、方法关系 65 条。新增 1.1 补项拆项与配权、5.1 拉格朗日恒等式、11.8 奇圈交替破缺与删元、12.5 部分和离散裂项。全部新增研究均为 AI 研究假设。
+
+
+## v2.14 续作
+
+发现档案 104 份（341 条四维操作、464 标签、13 跨题方法）；核心方法档案 28 份、关系 78 条。新增 4.5 依符号调整权重、6.2 切断归纳法、11.4 离散介值法、7.5 合并变量。
+
+
+## v2.15 续作
+
+发现档案 118 份（341 条四维操作、464 标签、13 跨题方法）；核心方法 32 份、关系 90 条。新增 3.2 排序不等式、5.7 配方法、6.1 最简命题归约、9.1 平方去绝对值。
+
+
+## v2.16 续作
+
+发现档案 132 份（341 条四维操作、464 标签、13 跨题方法）；核心方法 36 份、关系 108 条。新增 4.3 系数统一、7.1 缺元求导法、7.4 整体平移与降维、11.1 离散型组合极值。
+
+
+## v2.17 标签治理与调用链
+
+发现层新增 canonical tag（464 raw→371 canonical，23合并组）和16主题。`python tools/research_lecture.py tag-info 分式柯西`、`theme 代数恒等式与平方结构`、`taxonomy`。`kb.py search` 的返回新增 discovery_records / discovery_methods / discovery_tags。所有 taxonomy 为 AI 提议，不是专家审定。

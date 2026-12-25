@@ -166,4 +166,32 @@ def search(query: str, limit: int = 10) -> dict:
     out["lecture_imports"] = {"total": len(_lhits), "items": _lhits[:limit],
                               "note": "讲义导入候选，默认仅 approved_proofs / reviewed_ai；未跨库去重。research 用 kb.py lecture search --research"}
 
+    # --- v2.17 lecture-imports discovery research layer -------------------
+    try:
+        _dd = paths.RESEARCH / "lecture-imports" / "discovery"
+        _recs = json.loads((_dd / "cases.json").read_text(encoding="utf-8"))
+        _meths = json.loads((_dd / "methods.json").read_text(encoding="utf-8"))
+        _tax = json.loads((_dd / "taxonomy.json").read_text(encoding="utf-8"))
+        _cidx = json.loads((_dd / "canonical-tag-index.json").read_text(encoding="utf-8"))
+        _nodes = {n["id"]: n for n in _tax["nodes"]}
+        _qcid = _tax.get("query_aliases", {}).get(query, _tax["raw_tag_to_canonical"].get(query, query))
+        _tag_hits = [n for n in _tax["nodes"] if q in n["id"].casefold() or any(q in a.casefold() for a in n.get("aliases", [])) or n["id"] == _qcid]
+        _ids = {rid for n in _tag_hits for rid in _cidx.get(n["id"], [])}
+        _dr = [r for r in _recs if r["id"] in _ids or q in json.dumps(r, ensure_ascii=False).casefold()]
+        out["discovery_records"] = {"total": len(_dr), "items": [
+            {"id": r["id"], "occurrence_id": r["occurrence_id"], "title": r["title"],
+             "statement_scope": r.get("statement_scope"), "proof_ref": r["proof_ref"],
+             "canonical_tags": r.get("canonical_tags", []), "tag_themes": r.get("tag_themes", [])} for r in _dr[:limit]],
+            "note": "v2.17：discovery research layer; literal/tag/alias recall，不替代证明验证"}
+        _dm = [m for m in _meths if q in json.dumps(m, ensure_ascii=False).casefold()]
+        out["discovery_methods"] = {"total": len(_dm), "items": [
+            {"id": m["id"], "title": m["title"], "case_refs": m.get("case_refs", []),
+             "mechanism": _clip(m.get("mechanism"), 180)} for m in _dm[:limit]]}
+        out["discovery_tags"] = {"total": len(_tag_hits), "items": [
+            {"id": n["id"], "kind": n["kind"], "theme": n["theme"],
+             "records": len(_cidx.get(n["id"], []))} for n in _tag_hits[:limit]],
+            "note": "canonical tags; use kb.py search / research_lecture.py tag-info for aliases"}
+    except Exception as exc:  # pragma: no cover - defensive
+        out["discovery_records"] = {"error": str(exc)}
+
     return out

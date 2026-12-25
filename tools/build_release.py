@@ -53,11 +53,14 @@ def repo_files():
 def build_offline_zip(path: Path):
     prefix = f"Olympiad-KB-v{version.__version__}"
     files = repo_files()
+    # convenience entry point at the archive root: always use the canonical Skill (v2.17)
+    skill = (ROOT / "skills" / "olympiad-kb" / "SKILL.md").read_bytes()
     with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         for rel in files:
-            z.write(ROOT / rel, f"{prefix}/{rel.as_posix()}")
-        # convenience entry point at the archive root (content is the normal Skill)
-        skill = (ROOT / "skills" / "olympiad-kb" / "SKILL.md").read_text(encoding="utf-8")
+            if rel == Path("SKILL.md"):
+                z.writestr(f"{prefix}/SKILL.md", skill)
+            else:
+                z.write(ROOT / rel, f"{prefix}/{rel.as_posix()}")
         if Path("SKILL.md") not in files:
             z.writestr(f"{prefix}/SKILL.md", skill)
     return len(files)

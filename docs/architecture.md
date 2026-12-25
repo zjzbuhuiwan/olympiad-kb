@@ -1,4 +1,4 @@
-# Olympiad-KB v2.16 架构
+# Olympiad-KB v2.17 架构
 
 ## 1. 一句话
 
@@ -259,3 +259,12 @@ python3 kb.py research --help
 - discovery：records 118→132、operations 309→341、tags 422→464（+14 records / +32 ops / +42 tags）。batch9：basic-ineq.167/171/174/176/181/188/208/219、complex-poly-l6.002/009、lingyu-ineq.092、yipai-algebra.081/082/089。
 - 核心方法：method-research 32→36；新增 4.3 系数统一、7.1 缺元求导法、7.4 整体平移与降维、11.1 离散型组合极值；method-relations 90→108；catalog 覆盖36节。
 - validate --release 2.16.0 ok（manifest 503 文件）；research_lecture verify 132 records；88 tests OK。
+
+
+## 17. v2.17.0 标签治理与调用链（2026-12-25）
+
+- 标签：保留 raw 464；canonical 371（23 个合并节点吸收119标签，净省93）；主题16覆盖全部371 canonical与132记录（440 record-theme pairs，每主题14–53条记录）。
+- 新文件：discovery/taxonomy.json、canonical-tag-index.json、tag-theme-index.json；档案新增 canonical_tags/tag_themes。
+- research_lecture CLI：verify 校验 taxonomy；新增 tag-info/theme/taxonomy；tag 支持别名。unified.search 新增 discovery_records/discovery_methods/discovery_tags。
+- 修复：根 SKILL 同步与 build_release 自动使用规范 skill；proof_versions 读 variants（37/42）；038 boundary；073 draft；054 U+0008。
+- validate 2.17.0 ok（manifest 509 files expected）；research_lecture verify ok；97 tests OK。

@@ -3,6 +3,7 @@
 | 文件 | 内容 |
 |---|---|
 | [architecture.md](architecture.md) | v2.1 架构、目录与数据合同、CLI 参考、扩展方式（末尾 §8 为 v2.1 增量） |
+| [content-review-v217.md](content-review-v217.md) | v2.17.0 标签治理与调用链评审响应（2026-12-25） |
 | [content-review-v216.md](content-review-v216.md) | v2.16.0 续作报告（2026-12-25） |
 | [content-review-v215.md](content-review-v215.md) | v2.15.0 续作报告（2026-12-25） |
 | [content-review-v214.md](content-review-v214.md) | v2.14.0 续作报告（2026-12-25） |

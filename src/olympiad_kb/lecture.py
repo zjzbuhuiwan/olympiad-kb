@@ -450,6 +450,12 @@ def proof_versions(case_id):
     disc = _read(ROOT / "discovery" / "cases.json")
     recs = [r for r in disc if r.get("occurrence_id") == case_id or r.get("canonical_id") == case_id]
     versions = [v for v in _read(ROOT / "discovery" / "statement-versions.json") if v.get("parent_id") == case_id]
+    # v2.17: also expose reviewed corrected variants stored in lecture25 variants.json (e.g. algebra100.037/042).
+    variants = [v for v in _read(ROOT / "lecture25" / "data" / "variants.json") if v.get("parent_id") == case_id]
+    for v in variants:
+        if v.get("version_scope") or v.get("statement") or v.get("proof"):
+            versions.append(dict(v, statement_scope=v.get("version_scope") or v.get("status"),
+                                 proof_sha256=hashlib.sha256(v["proof"].encode()).hexdigest() if v.get("proof") else None))
     attached = []
     for bid, b in load_all().items():
         for c in b["cases"]:
@@ -461,6 +467,11 @@ def proof_versions(case_id):
                     if c.get("proof"):
                         attached = [{"proof_id": case_id, "variant": "as_stated" if c.get("status") == "reviewed_ai" else c.get("status"),
                                      "proof_origin": c.get("review")}]
+                for v in variants:
+                    if v.get("proof"):
+                        attached.append({"proof_id": v["id"], "variant": v.get("version_scope") or v.get("status"),
+                                         "proof_origin": v.get("proof_origin"),
+                                         "proof_sha256": hashlib.sha256(v["proof"].encode()).hexdigest()})
                 return {"case_id": case_id, "batch": bid, "discovery_records": recs,
                         "statement_versions": versions, "attached_proofs": attached,
                         "notice": "Only records whose statement_scope/variant matches the requested statement version may be cited; corrected versions are not proofs of the original statement."}

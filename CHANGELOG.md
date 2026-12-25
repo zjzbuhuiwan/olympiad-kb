@@ -1,3 +1,22 @@
+## v2.17.0 — 2026-12-25
+
+评审响应：数学发现层标签的可复用性、合并与调用链（依据 v2.14 独立评审；在 v2.16.0 上实施）。
+
+### Added
+- 标签治理：保留 464 个原始 tags；新增 canonical 371（23 个合并节点吸收 119 个原始标签，净省 93）与 16 个主题；原始 singleton 404→canonical singleton 320；复用标注占比 30.9%→44.2%（253/573）。
+- 新文件：`discovery/taxonomy.json`、`canonical-tag-index.json`、`tag-theme-index.json`；每条发现档案新增 `canonical_tags` 与 `tag_themes`。
+- `tools/research_lecture.py`：verify 校验 taxonomy/canonical/theme；新增 `tag-info`、`theme`、`taxonomy`；`tag` 支持 canonical/别名查询。
+- `unified.search` 新增 `discovery_records`、`discovery_methods`、`discovery_tags`（query alias 例：共同辅助变量→共同辅助值；离散消去证书命中 method）。
+- `docs/content-review-v217.md`。
+
+### Fixed
+- 根目录 `SKILL.md` 与正式 skill 一致；`build_release` 总是用 canonical skill 写 archive 根入口。
+- `lecture.proof_versions` 合并 lecture25 variants：algebra100.042/037 的 statement_versions/attached_proofs 可见 corrected_theorem/corrected_non_strict。
+- 038 boundary：补充四循环平方反例与有限置换平方根判据；073 清理草稿问句；054 清理 3 处 U+0008→\bar。
+
+### Verification
+- validate --release 2.17.0 ok；research_lecture verify ok；97 tests OK（+8 项 v2.17 测试）。
+
 ## v2.16.0 — 2026-12-25
 
 续作推进（v2.15 之后）。

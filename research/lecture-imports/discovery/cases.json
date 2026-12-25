@@ -44,7 +44,17 @@
   "exploration": "直接柯西给倒数和下界，方向不符；本条为结构性排除，不声称曾实际进行失败搜索。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "伴随分母",
+   "Gram矩阵与正定核",
+   "平方结构与配方",
+   "约束配平"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "线性代数与内积"
+  ]
  },
  {
   "id": "discovery.lecture24.functional.041.proof.01",
@@ -91,7 +101,19 @@
   "exploration": "任意选一对变量不是安全操作；以 f(t)=|t|、x=0、y=1,z=−1 检查端点控制即失败。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "凸性",
+   "同号合并",
+   "差式归纳",
+   "降维"
+  ],
+  "tag_themes": [
+   "对称、排序与凸性",
+   "局部放缩与比较",
+   "归纳、递推与离散",
+   "换元、归一化与平移"
+  ]
  },
  {
   "id": "discovery.lingyu-ineq.081",
@@ -138,7 +160,19 @@
   "exploration": "仅估计全长 V_n 无法推出所有加权版本；要保留每个 m 的证书。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "前缀方差",
+   "增量分解",
+   "交换求和与裂项",
+   "单调权重"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "代数恒等式与平方结构",
+   "局部放缩与比较",
+   "生成函数、级数与积分"
+  ]
  },
  {
   "id": "discovery.lecture24.functional.005.proof.01",
@@ -195,7 +229,18 @@
   "exploration": "先猜 f(x)=ax+b 只能产生候选，不能排除非线性解。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "特殊赋值",
+   "消项构造",
+   "不动点",
+   "后继闭包"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "反证、构造与存在性",
+   "归纳、递推与离散"
+  ]
  },
  {
   "id": "discovery.lecture24.functional.026.proof.01",
@@ -242,7 +287,18 @@
   "exploration": "尝试 f(x)=x^r 只是寻找候选；结构证明才排除所有其他乘法函数。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "单射消去",
+   "乘法性强制",
+   "素因子指数",
+   "迭代整除"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "数论与整除",
+   "组合、计数与极值"
+  ]
  },
  {
   "id": "discovery.lecture24.algebra100.046.proof.01",
@@ -289,7 +345,19 @@
   "exploration": "尝试直接消元求 X,Y 没有必要；本题只需控制两种标量。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "平方结构与配方",
+   "守恒量",
+   "能量单调",
+   "隐式递推"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "函数、迭代与值域",
+   "局部放缩与比较",
+   "归纳、递推与离散"
+  ]
  },
  {
   "id": "discovery.lecture24.algebra100.050.proof.01",
@@ -336,7 +404,18 @@
   "exploration": "直接比较 T 的系数无法显出根位置；对数导数保留原根几何。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "积分与导数",
+   "Möbius分式",
+   "单位根与单位圆",
+   "根位置排除"
+  ],
+  "tag_themes": [
+   "多项式、根与单位根",
+   "换元、归一化与平移",
+   "生成函数、级数与积分"
+  ]
  },
  {
   "id": "discovery.yipai-algebra.086",
@@ -383,7 +462,17 @@
   "exploration": "在复变量上直接取 Re 是常见非法捷径。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "共轭多项式",
+   "镜像距离",
+   "半平面",
+   "模比较排根"
+  ],
+  "tag_themes": [
+   "复数与几何",
+   "多项式、根与单位根"
+  ]
  },
  {
   "id": "discovery.lecture24.complex61_80.073.proof.01",
@@ -431,7 +520,19 @@
   "exploration": "逐边 |u−v|²≤2(|u|²+|v|²) 对偶数锐，对奇数无法所有边交替取等。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "最小值转平均",
+   "单位根与单位圆",
+   "循环二次型",
+   "最佳常数与锐性"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "多项式、根与单位根",
+   "等号与最优性",
+   "组合、计数与极值"
+  ]
  },
  {
   "id": "discovery.basic-ineq.222",
@@ -478,7 +579,17 @@
   "exploration": "只证明2可行不等于最佳；a_j=1/j 给比值 2(H_{n+1}−1)/H_n→2。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "柯西不等式",
+   "交换求和与裂项",
+   "最佳常数与锐性"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "生成函数、级数与积分",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.basic-ineq.212",
@@ -525,7 +636,19 @@
   "exploration": "仅使用全和约束会丢掉其他尾和所提供的强信息。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "尾和约束",
+   "柯西不等式",
+   "覆盖计数",
+   "基准向量"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "参数、边界与严格性",
+   "线性代数与内积",
+   "组合、计数与极值"
+  ]
  },
  {
   "id": "discovery.lingyu-ineq.098",
@@ -572,7 +695,19 @@
   "exploration": "先猜交替排列不充分：当 D<0 时全 b 更优。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "凸性",
+   "端点化",
+   "循环边计数",
+   "显式构造"
+  ],
+  "tag_themes": [
+   "反证、构造与存在性",
+   "对称、排序与凸性",
+   "局部放缩与比较",
+   "组合、计数与极值"
+  ]
  },
  {
   "id": "discovery.yipai-algebra.095",
@@ -619,7 +754,19 @@
   "exploration": "不能把“小值点”当作零点。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "Lagrange插值",
+   "整数间距",
+   "阶乘衰减",
+   "首一约束"
+  ],
+  "tag_themes": [
+   "参数、边界与严格性",
+   "多项式、根与单位根",
+   "数论与整除",
+   "生成函数、级数与积分"
+  ]
  },
  {
   "id": "discovery.yipai-algebra.096",
@@ -666,7 +813,18 @@
   "exploration": "逐点拟合不揭示整体不可能性；消去待拟合模型才能得到不依赖 P 的证书。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "有限差分",
+   "消去低次",
+   "离散误差下界",
+   "二项式与系数提取"
+  ],
+  "tag_themes": [
+   "多项式、根与单位根",
+   "归纳、递推与离散",
+   "生成函数、级数与积分"
+  ]
  },
  {
   "id": "discovery.yipai-algebra.097",
@@ -713,7 +871,18 @@
   "exploration": "单向整除无法给出绝对值恒定；需要可逆的整系数关系。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "有限差分",
+   "整除逆传",
+   "根计数",
+   "多项式刚性"
+  ],
+  "tag_themes": [
+   "多项式、根与单位根",
+   "归纳、递推与离散",
+   "数论与整除"
+  ]
  },
  {
   "id": "discovery.complex-poly-l6.005",
@@ -760,7 +929,18 @@
   "exploration": "仅由平方闭包得单位圆盘而非唯一根；第二传播方向是突破。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "多项式函数方程",
+   "根集闭包",
+   "模长增长",
+   "区域交集"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "反证、构造与存在性",
+   "多项式、根与单位根"
+  ]
  },
  {
   "id": "discovery.complex-poly-l6.006",
@@ -807,7 +987,18 @@
   "exploration": "不能直接将两个 d² 次多项式的差仍判为 d² 次。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "次数法",
+   "首项消去",
+   "有限增量",
+   "二项式与系数提取"
+  ],
+  "tag_themes": [
+   "多项式、根与单位根",
+   "归纳、递推与离散",
+   "生成函数、级数与积分"
+  ]
  },
  {
   "id": "discovery.lecture24.inequality_training.135.proof.01",
@@ -854,7 +1045,18 @@
   "exploration": "若仅用对称性直接断言 x=y 最优，逻辑缺环。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "最佳常数与锐性",
+   "对称性",
+   "平方结构与配方",
+   "等号反推"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "对称、排序与凸性",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.lecture24.inequality_training.149.proof.01",
@@ -901,7 +1103,19 @@
   "exploration": "先不机械通分；目标与柯西分子可直接对齐。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "柯西不等式",
+   "目标反推",
+   "对称性",
+   "分母配平"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "代数恒等式与平方结构",
+   "对称、排序与凸性",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.lecture24.complex61_80.068.proof.01",
@@ -949,7 +1163,18 @@
   "exploration": "仅用 |∑z|≤∑|z| 是上界方向；此处须利用实部同向性。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "圆盘展开",
+   "倒数变换",
+   "柯西不等式",
+   "实部下界"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "复数与几何",
+   "换元、归一化与平移"
+  ]
  },
  {
   "id": "discovery.algebra100.037.variant01",
@@ -1007,7 +1232,19 @@
   "exploration": "若直接 B_m/B_{m−1}≤e^{A_m/m²}，会失去等号与目标线性权重。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "生成函数",
+   "卷积递推",
+   "参照归一化",
+   "交换求和与裂项",
+   "修订版"
+  ],
+  "tag_themes": [
+   "参数、边界与严格性",
+   "换元、归一化与平移",
+   "生成函数、级数与积分"
+  ]
  },
  {
   "id": "discovery.algebra100.042.variant01",
@@ -1065,7 +1302,21 @@
   "exploration": "单频 cos(2παx) 即使 α 无理也有周期；双频才是关键。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "平移与中心化",
+   "单位根与单位圆",
+   "有界差分",
+   "反证与反例",
+   "修订版"
+  ],
+  "tag_themes": [
+   "参数、边界与严格性",
+   "反证、构造与存在性",
+   "多项式、根与单位根",
+   "归纳、递推与离散",
+   "换元、归一化与平移"
+  ]
  },
  {
   "id": "discovery.lecture24.functional.026.uploaded-exp2",
@@ -1124,7 +1375,22 @@
   "exploration": "仅靠指数越来越大而不构造固定不变量，可能不能完成矛盾。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "单射消去",
+   "乘法性强制",
+   "素因子指数",
+   "行列式不变量",
+   "整除增长",
+   "合法无解版本"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "反证、构造与存在性",
+   "数论与整除",
+   "线性代数与内积",
+   "组合、计数与极值"
+  ]
  },
  {
   "id": "discovery.lecture24.algebra100.045.proof.01",
@@ -1182,7 +1448,20 @@
   "exploration": "直接展开 σ_k 易陷入高次；Cauchy 或 AM–GM 只给单个 T_k 的界，不能比较相邻项。反例检查：n=3,a=(2,1,1) 可直接算出 T_1>T_2>…；去掉正性 x_i 后 Newton 失效。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "Newton不等式",
+   "基本对称和",
+   "对数凹性",
+   "比值单调",
+   "等号条件"
+  ],
+  "tag_themes": [
+   "多项式、根与单位根",
+   "对称、排序与凸性",
+   "局部放缩与比较",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.lecture24.functional.004.proof.01",
@@ -1240,7 +1519,20 @@
   "exploration": "直接设 f 为线性会漏掉零解与负号分支；一次代入 y=0 可能只得到常数关系；若判别式 <0，不能找到实 x,y。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "函数方程",
+   "唯一零点",
+   "平移与中心化",
+   "和积覆盖",
+   "单射构造"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "多项式、根与单位根",
+   "换元、归一化与平移",
+   "组合、计数与极值"
+  ]
  },
  {
   "id": "discovery.lecture24.functional.024.proof.01",
@@ -1298,7 +1590,20 @@
   "exploration": "尝试线性解 f=kx 会因 x² 项失配；尝试 f=x²/2 恰好使 h 恒等。若没有局部有界，取 h=C 很大可能是反例。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "函数不等式",
+   "换元与归一化",
+   "平方迭代",
+   "局部有界性",
+   "双指数增长"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "函数、迭代与值域",
+   "局部放缩与比较",
+   "换元、归一化与平移"
+  ]
  },
  {
   "id": "discovery.lecture24.functional.031.proof.01",
@@ -1356,7 +1661,20 @@
   "exploration": "只猜 f(n)=n+1 会漏掉那个每四个余类特殊置换的解；若忽略 g^2 的双计数，c=4 得不到。非负整数边界决定 k 只能 0 或 1。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "函数方程",
+   "迭代",
+   "模余类置换",
+   "双重计数与抽屉",
+   "平移与中心化"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "换元、归一化与平移",
+   "数论与整除",
+   "组合、计数与极值"
+  ]
  },
  {
   "id": "discovery.lecture24.functional.036.proof.01",
@@ -1414,7 +1732,19 @@
   "exploration": "线性假设 f(n)=kn+b 可快速得候选，但不能排除非线性扰动；原式里的常数 2014 与 1007 的因子关系 a=2014/2 是关键。若把 2014 换成奇数，参数方程可能无解。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "函数方程",
+   "平移与中心化",
+   "周期扰动",
+   "有界迭代",
+   "参数锁定"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "参数、边界与严格性",
+   "换元、归一化与平移"
+  ]
  },
  {
   "id": "discovery.lecture24.inequality_training.140.proof.01",
@@ -1471,7 +1801,19 @@
   "exploration": "直接用三角不等式 |x−a|≤1+|a| 太松；用 |x−a|≤2 也不够。试 a_i=1 全为正会破坏零和，说明约束在等号构型中也很关键。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "端点化",
+   "凸性",
+   "零和配对",
+   "等号条件"
+  ],
+  "tag_themes": [
+   "对称、排序与凸性",
+   "局部放缩与比较",
+   "等号与最优性",
+   "组合、计数与极值"
+  ]
  },
  {
   "id": "discovery.lecture24.inequality_training.142.proof.01",
@@ -1529,7 +1871,20 @@
   "exploration": "不齐次化会让 c−a 混有尺度；若试图设 a=x c,b=y c 也一样。若只粗略 s≤2，会得 8−5s<0，说明界必须够紧。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "换元与归一化",
+   "对称性",
+   "三次恒等式",
+   "严格区间",
+   "因式分解"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "参数、边界与严格性",
+   "对称、排序与凸性",
+   "换元、归一化与平移"
+  ]
  },
  {
   "id": "discovery.lecture24.inequality_training.199.proof.01",
@@ -1586,7 +1941,18 @@
   "exploration": "若只用 (a_1−a_n)² 而忽略均值偏差，常数可能过大不可达；反之用全体方差估计会太小。等号构造说明 1/(2n) 正好。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "方差分解",
+   "端点化",
+   "最佳常数与锐性",
+   "等号条件"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "局部放缩与比较",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.basic-ineq.190",
@@ -1643,7 +2009,18 @@
   "exploration": "直接对 x²+ x/D 用两项 AM–GM 会在等号点取值不同（2/14 vs 2/7?）需重配；猜想等号点 x=y=z 是读题的第一步，最优唯一性由 P,Q 界给出。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "等号配权",
+   "AM–GM",
+   "平方结构与配方",
+   "极值验证"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "代数恒等式与平方结构",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.basic-ineq.206",
@@ -1701,7 +2078,20 @@
   "exploration": "直接用 uvw/对称量会陷入二次三次混合；因式分解 4∏(1−a)=∑(1−a)(1−b) 是找到的关键。Cauchy 的其他变体无法在未归一化时分母一致。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "三次对称恒等式",
+   "因式分解",
+   "倒数和",
+   "柯西不等式",
+   "等号条件"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "代数恒等式与平方结构",
+   "对称、排序与凸性",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.complex-poly-l6.012",
@@ -1759,7 +2149,19 @@
   "exploration": "不归一直接展开会出现多个未知相位；选 θ=π/2 给不出 bc 项；cosθ=1/√3 才是让配方中平方交叉项最大的临界。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "换元与归一化",
+   "最大模原理",
+   "圆盘约束",
+   "显式构造"
+  ],
+  "tag_themes": [
+   "反证、构造与存在性",
+   "复数与几何",
+   "换元、归一化与平移",
+   "数论与整除"
+  ]
  },
  {
   "id": "discovery.lingyu-ineq.094",
@@ -1817,7 +2219,21 @@
   "exploration": "直接对 n 归纳或通分看不到结构；由 1/(c_i+c_j)=∫e^{-(c_i+c_j)t}dt 是由 Laplace 变换想到的。反例：若 c_i<0积分发散，结论不再显然。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "Gram矩阵与正定核",
+   "积分表示",
+   "柯西不等式",
+   "平方可积",
+   "等号条件"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "代数恒等式与平方结构",
+   "生成函数、级数与积分",
+   "等号与最优性",
+   "线性代数与内积"
+  ]
  },
  {
   "id": "discovery.yipai-algebra.085",
@@ -1875,7 +2291,20 @@
   "exploration": "试求根公式不现实；先观察系数反对称导致 F(1)=0。若 a 超界，θ→0+ 的 G 变号，区间根数不足，说明条件是必要的。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "反自反多项式",
+   "三角交错",
+   "介值定理与Rolle",
+   "单位根与单位圆",
+   "符号计数"
+  ],
+  "tag_themes": [
+   "反证、构造与存在性",
+   "复数与几何",
+   "多项式、根与单位根",
+   "组合、计数与极值"
+  ]
  },
  {
   "id": "discovery.yipai-algebra.091",
@@ -1933,7 +2362,20 @@
   "exploration": "若直接设 f+1=(x−1)^n p 再比较线性系统，计算量大；观察导数需同时有 n−1 阶零是积分构造的入口。也可用 Hermite 插值唯一性理解：H 是 2n−1 次插值多项式。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "Hermite插值",
+   "高重接触",
+   "积分构造",
+   "互素整除",
+   "多项式通解"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "多项式、根与单位根",
+   "数论与整除",
+   "生成函数、级数与积分"
+  ]
  },
  {
   "id": "discovery.lecture24.algebra100.038.proof.01",
@@ -1991,7 +2433,19 @@
   "exploration": "直接平方三项也能试但要处理交叉项 |x−z||z−y| 的系数；乘公共因子去找向量恒等式更省力。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "复向量",
+   "球面距离",
+   "三角不等式",
+   "公共分母",
+   "向量恒等式"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "复数与几何",
+   "线性代数与内积"
+  ]
  },
  {
   "id": "discovery.lecture24.algebra100.052.proof.01",
@@ -2049,7 +2503,19 @@
   "exploration": "直接比较 s_k 的递推可能烦；k² 的平方增长与 D² 的 k² 系数是入口。换权 w_i=u_i 而不是 uniform 正是让 ∑w=1 后再用 Cauchy。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "生成函数",
+   "积分与导数",
+   "柯西不等式",
+   "初等对称式",
+   "欧拉算子"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "对称、排序与凸性",
+   "生成函数、级数与积分"
+  ]
  },
  {
   "id": "discovery.lecture24.functional.007.proof.01",
@@ -2107,7 +2573,19 @@
   "exploration": "若假设 f 线性可得 n=a(a+1) 但需排除非线性周期解；n=0 的周期群解说明线性假设会漏解。同余 f(r)≡−r mod d 是必要修正。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "整数函数方程",
+   "加法子群",
+   "周期",
+   "平移与中心化",
+   "参数分类"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "参数、边界与严格性",
+   "换元、归一化与平移"
+  ]
  },
  {
   "id": "discovery.lecture24.functional.022.proof.01",
@@ -2165,7 +2643,20 @@
   "exploration": "直接取极限 t→∞ 不直接给值；f 可振荡。f(t)>1 时按 m 分段迭代的指数是核心；若 f(t)=1 则不再增长。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "函数不等式",
+   "平方迭代",
+   "区间分割",
+   "有界性",
+   "常数极值"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "函数、迭代与值域",
+   "参数、边界与严格性",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.lecture24.inequality_training.192.proof.01",
@@ -2223,7 +2714,20 @@
   "exploration": "试直接求最小特征值会复杂；把差展开用 Σx_i x_{i+1} 的连边结构。n=4 的 alternating vector 给零空间 (1,−1,1,−1)?? 配方表示平方和，零时 x1+x3=x2+x4。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "循环二次型",
+   "临界维数",
+   "平方结构与配方",
+   "序列退化",
+   "最佳常数与锐性"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "参数、边界与严格性",
+   "等号与最优性",
+   "组合、计数与极值"
+  ]
  },
  {
   "id": "discovery.basic-ineq.162",
@@ -2281,7 +2785,20 @@
   "exploration": "直接 Cauchy 会给 ∑差值平方 ≤? 很难得到 floor(n/2) 精确界；把 1/2∑(Δa)² 视为割边 cost 的 sum 是最大割思路。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "凸性",
+   "端点化",
+   "二值循环",
+   "最大割边数",
+   "等号构造"
+  ],
+  "tag_themes": [
+   "对称、排序与凸性",
+   "局部放缩与比较",
+   "等号与最优性",
+   "组合、计数与极值"
+  ]
  },
  {
   "id": "discovery.basic-ineq.185",
@@ -2339,7 +2856,18 @@
   "exploration": "仅证 ≤5/2 不够；要构造逼近。“两变量模式”不足以让三项比例同时到极值；三尺度序列实现1,1,1/2。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "柯西不等式",
+   "最佳常数与锐性",
+   "极端数列",
+   "等号不可达"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "归纳、递推与离散",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.lingyu-ineq.093",
@@ -2397,7 +2925,20 @@
   "exploration": "原讲义用对数 Jensen；这里不需要。直接对 a_i/S_i 用 AM–GM 会把分母 S_i 留下，必须先做 x_i 换元。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "交换求和与裂项",
+   "AM–GM",
+   "部分和",
+   "等号条件",
+   "初等替代"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "代数恒等式与平方结构",
+   "生成函数、级数与积分",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.lingyu-ineq.099",
@@ -2455,7 +2996,20 @@
   "exploration": "直接对一对用 AM–GM 得不出 n² 级下界；把所有三元组视为“重复抽样”是核心。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "三元引理",
+   "双重计数与抽屉",
+   "柯西不等式",
+   "等号条件",
+   "Schur不等式"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "代数恒等式与平方结构",
+   "等号与最优性",
+   "组合、计数与极值"
+  ]
  },
  {
   "id": "discovery.yipai-algebra.084",
@@ -2513,7 +3067,19 @@
   "exploration": "直接对 Q 乘 z^m 会复杂；做 star 共轭多式才对称。用最大模/辐角容易失去严格性；逐根恒等式是核心。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "互反共轭",
+   "模平方恒等式",
+   "根位置",
+   "最佳常数与锐性",
+   "Laurent多项式"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "多项式、根与单位根",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.complex-poly-l6.013",
@@ -2581,7 +3147,20 @@
   "exploration": "随机删因子容易留下真实符号交叉；用四个一组把A,B差设为2是构造的关键。可能的最小k由计数下界直接猜为2016。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "分块构造",
+   "乘积补余",
+   "公共根",
+   "无实根构造",
+   "交换求和与裂项"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "反证、构造与存在性",
+   "多项式、根与单位根",
+   "生成函数、级数与积分"
+  ]
  },
  {
   "id": "discovery.lecture24.algebra100.014.proof.01",
@@ -2649,7 +3228,19 @@
   "exploration": "直接三角放缩给 |p(ζ)|≤n+1但没有 q^k；缺少的是共轭乘积≥1（结式）的整数性。若 q不是素数，共轭不同 Φ_q 的不可约性会失效。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "单位根与单位圆",
+   "结式",
+   "代数整数范数",
+   "不可约多项式",
+   "指数比较"
+  ],
+  "tag_themes": [
+   "多项式、根与单位根",
+   "局部放缩与比较",
+   "数论与整除"
+  ]
  },
  {
   "id": "discovery.lecture24.functional.016.proof.01",
@@ -2707,7 +3298,18 @@
   "exploration": "尝试 f(x)=kx+b 线性解会直接落入参数方程；但证明不预设可微/连续。关键是把值域包含半线而非解出 f。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "函数方程",
+   "半直线仿射",
+   "值域",
+   "大自变量反证",
+   "参数排除"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "反证、构造与存在性"
+  ]
  },
  {
   "id": "discovery.lecture24.inequality_training.139.proof.01",
@@ -2755,7 +3357,19 @@
   "exploration": "积分估计 ∑1/k≈ln m 也可但达不到所需常数精确；二进块不用微积分。上界每块<1 是临界紧的，所以2^n不够（和<n）。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "调和级数",
+   "二进分组",
+   "项数估计",
+   "部分和",
+   "最小整数"
+  ],
+  "tag_themes": [
+   "局部放缩与比较",
+   "数论与整除",
+   "生成函数、级数与积分"
+  ]
  },
  {
   "id": "discovery.lecture24.complex61_80.062.proof.01",
@@ -2814,7 +3428,21 @@
   "exploration": "直接展开z_i会产生6项，难；先平移均值变量可发现乘积结构与中心平方 sum。二次柯西的 step 是向量 (|X|,√(1−|X|²)) 模1 的 Cauchy。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "复数",
+   "平移与中心化",
+   "柯西不等式",
+   "显式构造",
+   "单位模"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "反证、构造与存在性",
+   "复数与几何",
+   "换元、归一化与平移",
+   "数论与整除"
+  ]
  },
  {
   "id": "discovery.lecture24.functional.035.proof.01",
@@ -2872,7 +3500,19 @@
   "exploration": "直接猜 f(x)=x+c 变形不满足第二式；f(x)=x 是解。用到 f(1/f(1))=1 需要 f(1)≠0（值域正）。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "分式线性变换",
+   "有理阈值",
+   "归纳法",
+   "有理数稠密性",
+   "平移与中心化"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "归纳、递推与离散",
+   "换元、归一化与平移"
+  ]
  },
  {
   "id": "discovery.lecture24.functional.039.proof.01",
@@ -2920,7 +3560,20 @@
   "exploration": "直接构造 f(x)=x,g(x)=0 在局部不满足>1；题中严格>1>直径2/3是临界。若常数改小可能不同。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "可数分割",
+   "离散像",
+   "不可数性",
+   "曼哈顿距离",
+   "反证与反例"
+  ],
+  "tag_themes": [
+   "反证、构造与存在性",
+   "复数与几何",
+   "归纳、递推与离散",
+   "组合、计数与极值"
+  ]
  },
  {
   "id": "discovery.lecture24.inequality_training.141.proof.01",
@@ -2978,7 +3631,20 @@
   "exploration": "直接把 A B 展开很难；分式 A 减去候选 s 会出现平方差，是入口。B 的根号提示先把 √xy 放缩成 x+y。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "三角形边长",
+   "通分平方和",
+   "AM–GM",
+   "柯西不等式",
+   "等号条件"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "代数恒等式与平方结构",
+   "复数与几何",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.lecture24.inequality_training.145.proof.01",
@@ -3036,7 +3702,20 @@
   "exploration": "直接拉格朗日乘子可得对称点但需边界；因式分解是更初等入口。倒数和 1+1/(uv) 的最小化只需 uv 最大1/4。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "立方因式分解",
+   "倒数和",
+   "凸性",
+   "最佳常数与锐性",
+   "等号条件"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "代数恒等式与平方结构",
+   "对称、排序与凸性",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.lecture24.inequality_training.197.proof.01",
@@ -3083,7 +3762,18 @@
   "exploration": "可直接平方换成 (p²−q²)²? 会引入高次；通分分解是关键。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "奇素数",
+   "AM–GM",
+   "最小间隔",
+   "有理式差"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "数论与整除",
+   "组合、计数与极值"
+  ]
  },
  {
   "id": "discovery.lecture24.inequality_training.198.proof.01",
@@ -3130,7 +3820,19 @@
   "exploration": "直接解三个未知数会欠定；选 z 为自由参数可把 x,y 的和与积都写成 z；再用判别式非负得到 z 的区间，进而约束 xy。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "消元",
+   "平方结构与配方",
+   "参数区间",
+   "反证与反例"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "参数、边界与严格性",
+   "反证、构造与存在性",
+   "换元、归一化与平移"
+  ]
  },
  {
   "id": "discovery.basic-ineq.187",
@@ -3188,7 +3890,20 @@
   "exploration": "直接平方可能引入高次，先降 S,Q 再移项，避免根号化复杂。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "降维",
+   "S与Q",
+   "因式分解",
+   "均值比较",
+   "等号条件"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "局部放缩与比较",
+   "换元、归一化与平移",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.basic-ineq.202",
@@ -3246,7 +3961,21 @@
   "exploration": "直接用 a,b,c 会交叉项多；半和坐标正好让 Q+ (Σa)² 成球。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "两两和换元",
+   "条件交叉项",
+   "AM–GM",
+   "等号条件",
+   "平方结构与配方"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "代数恒等式与平方结构",
+   "参数、边界与严格性",
+   "换元、归一化与平移",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.basic-ineq.213",
@@ -3293,7 +4022,18 @@
   "exploration": "直接换入会难；把 y 提取出后是两个二次的差；条件形状 1/(y+k)是让求和替换的关键。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "局部有理式比较",
+   "平方结构与配方",
+   "幂次归约",
+   "等号条件"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "局部放缩与比较",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.basic-ineq.218",
@@ -3350,7 +4090,19 @@
   "exploration": "直接 Cauchy 原分母会产生三次分母；先配方可以把分母中的 (t+1)(t+5) 去掉。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "平方结构与配方",
+   "柯西不等式",
+   "条件匹配",
+   "等号条件"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "代数恒等式与平方结构",
+   "参数、边界与严格性",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.basic-ineq.220",
@@ -3407,7 +4159,18 @@
   "exploration": "直接用 AM–GM/uvw 会给弱界；离散间隙给 Q≥3 essential。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "整数间距",
+   "对称性",
+   "排序与有序",
+   "等号条件"
+  ],
+  "tag_themes": [
+   "对称、排序与凸性",
+   "数论与整除",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.yipai-algebra.088",
@@ -3465,7 +4228,20 @@
   "exploration": "直接构造 f∘g=(fg)?? 不存在; 若 f 本身是平方则允许，但题设两者均非平方。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "复合重数",
+   "平方结构与配方",
+   "次数奇偶",
+   "根的重数",
+   "反证与反例"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "函数、迭代与值域",
+   "反证、构造与存在性",
+   "多项式、根与单位根"
+  ]
  },
  {
   "id": "discovery.lecture24.algebra100.065.proof.01",
@@ -3523,7 +4299,19 @@
   "exploration": "直接对每个 r 配方难；把 |z_i−zj|²−1>0看作超额，并研究阈值边图是入口。三角形不能每条>1由总模平方控制。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "距离平方",
+   "相交边族",
+   "星形结构",
+   "能量图",
+   "复向量"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "线性代数与内积",
+   "组合、计数与极值"
+  ]
  },
  {
   "id": "discovery.lecture24.algebra100.072.proof.01",
@@ -3570,7 +4358,19 @@
   "exploration": "直接把幂和二项式展开很大；找凸函数与积分（梯形/中点）是自然的上界工具。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "凸性",
+   "积分与导数",
+   "幂函数",
+   "区间配对"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "对称、排序与凸性",
+   "生成函数、级数与积分",
+   "组合、计数与极值"
+  ]
  },
  {
   "id": "discovery.lecture24.algebra100.078.proof.01",
@@ -3617,7 +4417,17 @@
   "exploration": "直接证交错和=Σ(−1).../m很可怕；概率容斥是识别分母为大小的启发。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "双重计数与抽屉",
+   "概率表示",
+   "积分与导数",
+   "集合大小"
+  ],
+  "tag_themes": [
+   "生成函数、级数与积分",
+   "组合、计数与极值"
+  ]
  },
  {
   "id": "discovery.lecture24.algebra100.082.proof.01",
@@ -3675,7 +4485,19 @@
   "exploration": "直接展开可能有 Gram 行列式；对u±v的正交化让两个二次投影同时出现。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "正交分解",
+   "Gram矩阵与正定核",
+   "Bessel不等式",
+   "内积",
+   "分段"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "参数、边界与严格性",
+   "线性代数与内积"
+  ]
  },
  {
   "id": "discovery.lecture24.functional.025.proof.01",
@@ -3732,7 +4554,18 @@
   "exploration": "直接猜线性 f=kx+b? 会得 k=0,即常数；但证明不预设。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "可逆线性换元",
+   "自由变量",
+   "上下界",
+   "常函数"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "局部放缩与比较",
+   "换元、归一化与平移"
+  ]
  },
  {
   "id": "discovery.lecture24.functional.032.proof.01",
@@ -3789,7 +4622,17 @@
   "exploration": "观察右侧4xf(y)为平方差；令g=f−x²很自然。f≡0是唯一不产生非零a的例外。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "平方结构与配方",
+   "周期群",
+   "值域差",
+   "函数值生成"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "函数、迭代与值域"
+  ]
  },
  {
   "id": "discovery.lecture24.inequality_training.143.proof.01",
@@ -3836,7 +4679,19 @@
   "exploration": "直接乘开展开五项难；逐因子作权平均露出 x_i^a。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "AM–GM",
+   "乘积约束",
+   "线性因子",
+   "等号条件"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "参数、边界与严格性",
+   "数论与整除",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.lecture24.inequality_training.144.proof.01",
@@ -3883,7 +4738,19 @@
   "exploration": "二项情形143的推广：增加一项只是把权加到 c·1 上；关键是权=系数（和1）。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "AM–GM",
+   "乘积约束",
+   "三项因子",
+   "等号条件"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "参数、边界与严格性",
+   "数论与整除",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.lecture24.inequality_training.146.proof.01",
@@ -3941,7 +4808,21 @@
   "exploration": "直接配方 x²y²+...+xyz−1 难；p,r识别的 p²−3r及三元Schur是其核心。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "Schur不等式",
+   "对称量",
+   "等号条件",
+   "分段",
+   "p与r"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "代数恒等式与平方结构",
+   "参数、边界与严格性",
+   "对称、排序与凸性",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.basic-ineq.203",
@@ -3988,7 +4869,18 @@
   "exploration": "把约束乘xyz变成xy+yz+zx<1；这个形式直接排除(1,1,1)。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "逐项上界",
+   "严格等号排除",
+   "约束变形",
+   "等号条件"
+  ],
+  "tag_themes": [
+   "参数、边界与严格性",
+   "局部放缩与比较",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.yipai-algebra.092",
@@ -4046,7 +4938,20 @@
   "exploration": "直接设P=x? 或线性不可能；次数比21:10让人试复合，但临界重数计数排除。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "临界点重数",
+   "复合重数",
+   "求导计数",
+   "次数比较",
+   "多项式方程"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "多项式、根与单位根",
+   "局部放缩与比较",
+   "组合、计数与极值"
+  ]
  },
  {
   "id": "discovery.complex-poly-l6.008",
@@ -4104,7 +5009,19 @@
   "exploration": "直接猜f=x²；首项系数迭代可能不是1? a_k=a_{k+2}² forcing1 by cycle；b/c平均。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "次数",
+   "循环平均",
+   "系数比较",
+   "多项式方程",
+   "常数强制"
+  ],
+  "tag_themes": [
+   "多项式、根与单位根",
+   "生成函数、级数与积分",
+   "组合、计数与极值"
+  ]
  },
  {
   "id": "discovery.lecture24.functional.001.proof.01",
@@ -4162,7 +5079,19 @@
   "exploration": "若直接猜线性 f=kn+c 可解出但需证明无其他；比较 (a,b),(0,a+b)是核心发现。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "可加性",
+   "特殊赋值",
+   "整数域",
+   "参数比较",
+   "复合消去"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "局部放缩与比较",
+   "数论与整除"
+  ]
  },
  {
   "id": "discovery.lecture24.functional.006.proof.01",
@@ -4220,7 +5149,19 @@
   "exploration": "尝试猜 f(x)=Ax+B/x 可行；偶部来自常数/边界，奇部来自双曲 sinh。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "奇偶分解",
+   "双曲函数",
+   "函数加法公式",
+   "换元与归一化",
+   "增长率"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "函数、迭代与值域",
+   "换元、归一化与平移"
+  ]
  },
  {
   "id": "discovery.lecture24.functional.015.proof.01",
@@ -4277,7 +5218,17 @@
   "exploration": "直接猜二次 f=1−t²/2 需先证唯一；'值域差' 比 '满射' 更易，因为右端线性式满。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "值域差集",
+   "局部公式",
+   "二次函数",
+   "满射性"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "局部放缩与比较"
+  ]
  },
  {
   "id": "discovery.lecture24.functional.018.proof.01",
@@ -4334,7 +5285,19 @@
   "exploration": "若假设 f 线性? f(n)=n 唯一；阈值归纳避免直接找单调性。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "归纳法",
+   "复合",
+   "单调性",
+   "整数正域"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "局部放缩与比较",
+   "归纳、递推与离散",
+   "数论与整除"
+  ]
  },
  {
   "id": "discovery.lecture24.algebra100.007.proof.01",
@@ -4392,7 +5355,19 @@
   "exploration": "直接根与系数(Vieta)高次很难；矩阵范数把 Σ|z_i|² 与 Σ|a_i|² 各放一个范数里。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "Gram矩阵与正定核",
+   "Frobenius范数",
+   "酉三角化",
+   "Schur上三角",
+   "根模平方和"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "复数与几何",
+   "线性代数与内积"
+  ]
  },
  {
   "id": "discovery.lecture24.algebra100.021.proof.01",
@@ -4449,7 +5424,19 @@
   "exploration": "直接 Cauchy 或其他矩只能给约; 归一化后局部多项式1/3−t+4/3t³的平方因子是核心。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "局部多项式证书",
+   "换元与归一化",
+   "三次矩",
+   "绝对值控制"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "多项式、根与单位根",
+   "局部放缩与比较",
+   "换元、归一化与平移"
+  ]
  },
  {
   "id": "discovery.lecture24.algebra100.022.proof.01",
@@ -4506,7 +5493,19 @@
   "exploration": "直接 Cauchy 只会给 AB≥(a·b)²不够；需要把 A² 的对角U 与交叉分开。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "范数拆分",
+   "柯西不等式",
+   "四次和",
+   "交叉项符号"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "代数恒等式与平方结构",
+   "局部放缩与比较",
+   "线性代数与内积"
+  ]
  },
  {
   "id": "discovery.lecture24.algebra100.025.proof.01",
@@ -4563,7 +5562,19 @@
   "exploration": "直接三角恒等式难；改用平方和与单位根。”",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "单位根与单位圆",
+   "余弦平方和",
+   "柯西不等式",
+   "离散余弦"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "代数恒等式与平方结构",
+   "多项式、根与单位根",
+   "归纳、递推与离散"
+  ]
  },
  {
   "id": "discovery.lecture24.algebra100.036.proof.01",
@@ -4620,7 +5631,18 @@
   "exploration": "直接展开和难；两轮AM–GM+生成函数式双计数是核心。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "AM–GM",
+   "子集平均",
+   "双重计数与抽屉",
+   "负幂"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "代数恒等式与平方结构",
+   "组合、计数与极值"
+  ]
  },
  {
   "id": "discovery.lecture24.algebra100.039.proof.01",
@@ -4678,7 +5700,19 @@
   "exploration": "直接估计 |z^{n+1}−1| 下界难；取倒数并以圆盘/辐角分类；Bernoulli让 r^{−n}增长。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "倒数圆盘",
+   "辐角分类",
+   "Bernoulli不等式",
+   "最佳常数与锐性",
+   "复几何"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "复数与几何",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.basic-ineq.204",
@@ -4726,7 +5760,18 @@
   "exploration": "直接特征值或SOS；反推二次型配方。常数7来自 8*(7/2)/4=7。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "二次型",
+   "平方结构与配方",
+   "线性目标",
+   "最佳常数与锐性",
+   "等号条件"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.basic-ineq.205",
@@ -4774,7 +5819,21 @@
   "exploration": "直接逐项放缩难；展开找平方和；固定最小元是常见对称化。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "固定最小元",
+   "AM–GM",
+   "平方结构与配方",
+   "乘积约束",
+   "等号条件"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "代数恒等式与平方结构",
+   "参数、边界与严格性",
+   "等号与最优性",
+   "组合、计数与极值"
+  ]
  },
  {
   "id": "discovery.basic-ineq.211",
@@ -4822,7 +5881,21 @@
   "exploration": "直接逐项放缩难；根号内总和恒等是入口；等号不是自动全等需差式证明。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "凸性",
+   "Hölder",
+   "立方根",
+   "总量控制",
+   "等号分类"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "多项式、根与单位根",
+   "对称、排序与凸性",
+   "局部放缩与比较",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.basic-ineq.215",
@@ -4870,7 +5943,20 @@
   "exploration": "直接 Cauchy 会把 a,b关系混掉；两个AM–GM指数匹配是关键。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "AM–GM",
+   "条件匹配",
+   "倒数和",
+   "正整数",
+   "等号条件"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "参数、边界与严格性",
+   "数论与整除",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.lecture24.algebra100.005.proof.01",
@@ -4927,7 +6013,19 @@
   "exploration": "若只固定i看不知正负；求和成对抵消是核心。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "向量内积",
+   "对称性",
+   "换元与归一化",
+   "平衡求和"
+  ],
+  "tag_themes": [
+   "对称、排序与凸性",
+   "换元、归一化与平移",
+   "生成函数、级数与积分",
+   "线性代数与内积"
+  ]
  },
  {
   "id": "discovery.lecture24.algebra100.006.proof.01",
@@ -4975,7 +6073,19 @@
   "exploration": "直接二次型配方难；积分表示+Gram向量把问题变成一望的平方范数。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "Gram矩阵与正定核",
+   "积分与导数",
+   "递推构造",
+   "范数平方"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "归纳、递推与离散",
+   "生成函数、级数与积分",
+   "线性代数与内积"
+  ]
  },
  {
   "id": "discovery.lecture24.algebra100.009.proof.01",
@@ -5023,7 +6133,13 @@
   "exploration": "直接展开难；Gram-Schur是结构识别。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "Gram矩阵与正定核"
+  ],
+  "tag_themes": [
+   "线性代数与内积"
+  ]
  },
  {
   "id": "discovery.lecture24.algebra100.040.proof.01",
@@ -5070,7 +6186,17 @@
   "exploration": "直接归纳a_n由b_n消元会负号；找λ拆一阶是关键。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "特征根",
+   "一阶差递推",
+   "正性归纳",
+   "线性递推"
+  ],
+  "tag_themes": [
+   "多项式、根与单位根",
+   "归纳、递推与离散"
+  ]
  },
  {
   "id": "discovery.lecture24.algebra100.073.proof.01",
@@ -5105,8 +6231,8 @@
     "id": "discovery.lecture24.algebra100.073.proof.01.op2",
     "role": "support",
     "four_dimensions": {
-     "knowledge": "按系数符号、端点",
-     "operation": "对正内部系数舍去正项；对负系数反向乘不等式。端点a0(1−x)^n+anx^n保留。记A=a0+Σ_{ai<0}(1−i/n)C_ni a_i，B=an+Σ_{ai<0}(i/n)C_ni a_i>0；若a0<0或an<0，题设额外重复计负端点会使A或B更小？ We just state p(x)≥A(1−x)^n+Bx^n>0。",
+     "knowledge": "题设两正系数、端点系数符号",
+     "operation": "题设给 A=a0+Σ_{a_i<0}(1−i/n)C_ni a_i>0 与 B=a_n+Σ_{a_i<0}(i/n)C_ni a_i>0。因两求和中的每一项≤0，直接得 a0>0 与 an>0。对负系数内部项用反向上界，正系数内部项舍去，端点项保留，得 p(x)≥A(1−x)^n+B x^n>0。",
      "discovery": "负系数做上界放大；正内部非负丢弃；端点系数汇总恰为A,B。",
      "understanding": "A,B>0由题设。"
     }
@@ -5114,10 +6240,21 @@
   ],
   "transfer": "Bernstein 形式：内部基 x^i(1−x)^{n−i}≤端点加权和，负系数乘后反向、正系数丢弃，保留两端；给定两正系数条件保证 final positivity。",
   "boundary": "x∈[0,1]；负系数才反向；题设两个不等式的权 (1−i/n),i/n 分别对应base端点；端点负系数贡献需谨慎。",
-  "exploration": "直接求导/判别式复杂；Bernstein基端点凸性把无穷检查变两个线性条件。",
+  "exploration": "直接求导/判别式复杂；Bernstein基的端点加权上界把无穷检查化为两个线性条件。题设求和项≤0直接推出端点系数正。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "Bernstein基",
+   "AM–GM",
+   "符号放缩",
+   "端点化"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "多项式、根与单位根",
+   "局部放缩与比较"
+  ]
  },
  {
   "id": "discovery.lecture24.functional.002.proof.01",
@@ -5174,7 +6311,18 @@
   "exploration": "直接猜f(x)=±x；需证刚性，共同t0是核心。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "可行域",
+   "共同辅助值",
+   "刚性",
+   "平方判别式"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "函数、迭代与值域",
+   "反证、构造与存在性"
+  ]
  },
  {
   "id": "discovery.lecture24.functional.023.proof.01",
@@ -5231,7 +6379,15 @@
   "exploration": "猜幂函数f(x)=x^α会得到指数约束；log变量揭示形式C/t。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "换元与归一化",
+   "双向夹逼"
+  ],
+  "tag_themes": [
+   "局部放缩与比较",
+   "换元、归一化与平移"
+  ]
  },
  {
   "id": "discovery.lecture24.functional.038.proof.01",
@@ -5284,12 +6440,25 @@
     }
    }
   ],
-  "transfer": "迭代根 f²=P：求P²的周期点；f与P交换使f保持周期结构；在2-cycle上f平方应是换位，但二元集任何映射平方不能为换位。",
-  "boundary": "P需有真二周期点；f与P的交换性由f²=P自动；二元集上的平方枚举；实数域。",
-  "exploration": "直接求函数f难；离散周期点（尤其2-cycle）给出有限置换障碍。",
+  "transfer": "迭代根 f²=P：先求 P² 的周期点；f 与 P 交换使 f 保持该有限周期结构；若 P²-不变集上的限制无平方根则矛盾。不能把“有 2-cycle”单独当障碍：四循环的平方恰给两个 2-cycle；应检查完整周期分解或有限置换平方根判据。",
+  "boundary": "不能只说“存在二周期点”。反例：四点集上的 f=(1 2 3 4) 是四循环，则 f²=(1 3)(2 4) 是带有两个二周期的置换，却有平方根 f。本证明依赖更强的结构：P²恰有两个 P-不动点和一对非平凡二周期点{α,β}，且 f 与 P 交换并把 P²-不动点集映入自身，故 f 限制在{α,β}上；二元集任何函数的平方都不可能是换位。一般迁移判据：有限置换有平方根，当且仅当每个偶数长度循环的出现次数为偶数；本题中还要检查 P 的其它周期结构。",
+  "exploration": "直接求函数 f 难；离散周期点给有限置换障碍。但仅存在二周期点不够（f=(1 2 3 4) 给出反例）；真正的障碍是 P²在特定不变集上的作用/周期分解。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "复合平方根",
+   "周期点",
+   "交换性",
+   "有限置换",
+   "反证与反例"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "函数、迭代与值域",
+   "反证、构造与存在性",
+   "组合、计数与极值"
+  ]
  },
  {
   "id": "discovery.lecture24.polynomial.042.proof.01",
@@ -5347,7 +6516,19 @@
   "exploration": "直接判别式难；Rolle稀疏根数作上界，构造给锐性。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "稀疏多项式",
+   "介值定理与Rolle",
+   "正根计数",
+   "符号对称",
+   "显式构造"
+  ],
+  "tag_themes": [
+   "反证、构造与存在性",
+   "多项式、根与单位根",
+   "对称、排序与凸性"
+  ]
  },
  {
   "id": "discovery.lecture24.polynomial.051.proof.01",
@@ -5404,7 +6585,18 @@
   "exploration": "直接找最大重数难；2^m|f(−1)是上界核心，奇异指数集是构造核心。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "整数根定位",
+   "二进制整除",
+   "超递增构造",
+   "重数"
+  ],
+  "tag_themes": [
+   "反证、构造与存在性",
+   "多项式、根与单位根",
+   "数论与整除"
+  ]
  },
  {
   "id": "discovery.lecture24.polynomial.054.proof.01",
@@ -5423,7 +6615,7 @@
    "二次多项式",
    "模"
   ],
-  "obstacle": "0<a<1，f(z)=z²−z+a。任|z|≥1有|z0|=1使|f(z0)|≤|f(z)|。根w全在单位圆内；写z=ru,r≥1，取z0=u；对每根|ru−w|≥|u−w|（平方差=(r−1)(r+1−2Re(u\bar w))≥0），乘两根。",
+  "obstacle": "0<a<1，f(z)=z²−z+a。任|z|≥1有|z0|=1使|f(z0)|≤|f(z)|。根w全在单位圆内；写z=ru,r≥1，取z0=u；对每根|ru−w|≥|u−w|（平方差=(r−1)(r+1−2Re(u\\bar w))≥0），乘两根。",
   "operations": [
    {
     "id": "discovery.lecture24.polynomial.054.proof.01.op1",
@@ -5440,9 +6632,9 @@
     "role": "support",
     "four_dimensions": {
      "knowledge": "距离平方公式、逐因子乘法",
-     "operation": "z=ru,|u|=1,r≥1，z0=u。任根w: |ru−w|²−|u−w|²=(r−1)(r+1−2Re(u\bar w))≥0，因Re≤|w|<1。r>1严格。两根相乘：|f(ru)|=∏|ru−w|≥∏|u−w|=|f(u)|。",
+     "operation": "z=ru,|u|=1,r≥1，z0=u。任根w: |ru−w|²−|u−w|²=(r−1)(r+1−2Re(u\\bar w))≥0，因Re≤|w|<1。r>1严格。两根相乘：|f(ru)|=∏|ru−w|≥∏|u−w|=|f(u)|。",
      "discovery": "对每个根的模长比较；乘起来等于|f|。",
-     "understanding": "r≥1；|w|<1；Re(u \bar w)≤|w|。"
+     "understanding": "r≥1；|w|<1；Re(u \\bar w)≤|w|。"
     }
    }
   ],
@@ -5451,7 +6643,18 @@
   "exploration": "直接展开|f(ru)|难；根因子距离比较一步到位。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "圆盘",
+   "距离比较",
+   "二次多项式",
+   "模"
+  ],
+  "tag_themes": [
+   "复数与几何",
+   "多项式、根与单位根",
+   "数论与整除"
+  ]
  },
  {
   "id": "discovery.basic-ineq.164",
@@ -5508,7 +6711,17 @@
   "exploration": "直接Cauchy只给9/4但看不到余量；通分后差可写正项和。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "通分",
+   "平方结构与配方",
+   "Schur不等式",
+   "精细余量"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "代数恒等式与平方结构"
+  ]
  },
  {
   "id": "discovery.basic-ineq.201",
@@ -5565,7 +6778,17 @@
   "exploration": "直接首项符号不定；参数候选−4从全零来，SOS证书。 ",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "参数最优性",
+   "平方结构与配方",
+   "非负余项",
+   "等号条件"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.lingyu-ineq.085",
@@ -5612,7 +6835,17 @@
   "exploration": "用Bessel/投影几何（常数向量到span a,b）也可；直接展开最快。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "正交投影",
+   "平方结构与配方",
+   "Bessel不等式",
+   "直接展开"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "线性代数与内积"
+  ]
  },
  {
   "id": "discovery.lecture24.algebra100.054.proof.01",
@@ -5670,7 +6903,19 @@
   "exploration": "直接求导乘积复杂；Bernstein权把导数为协方差，方差已知。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "Bernstein基",
+   "积分与导数",
+   "柯西不等式",
+   "二项式与系数提取",
+   "方差"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "多项式、根与单位根",
+   "生成函数、级数与积分"
+  ]
  },
  {
   "id": "discovery.lecture24.algebra100.059.proof.01",
@@ -5728,7 +6973,18 @@
   "exploration": "直接递推a_n可能复杂；生成函数可把卷积变乘积。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "生成函数",
+   "二项式与系数提取",
+   "系数正性",
+   "卷积",
+   "分支"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "生成函数、级数与积分"
+  ]
  },
  {
   "id": "discovery.lecture24.algebra100.064.proof.01",
@@ -5775,7 +7031,17 @@
   "exploration": "直接交替求和不显然正；生成函数简化。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "二项式与系数提取",
+   "系数提取",
+   "正性",
+   "生成函数"
+  ],
+  "tag_themes": [
+   "参数、边界与严格性",
+   "生成函数、级数与积分"
+  ]
  },
  {
   "id": "discovery.lecture24.functional.013.proof.01",
@@ -5833,7 +7099,19 @@
   "exploration": "直接构造f很难；最小轨道元把无限迭代转化为单次关系。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "迭代",
+   "良序",
+   "单射",
+   "奇偶",
+   "对合"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "归纳、递推与离散",
+   "组合、计数与极值"
+  ]
  },
  {
   "id": "discovery.lecture24.functional.037.proof.01",
@@ -5890,7 +7168,18 @@
   "exploration": "直接猜f=n+1；对称性与n=f(m)是关键。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "迭代",
+   "对称性",
+   "最佳常数与锐性",
+   "值域"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "对称、排序与凸性",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.lecture24.polynomial.048.proof.01",
@@ -5937,7 +7226,19 @@
   "exploration": "直接构造a困难；用符号向量+鸽巢保证存在。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "Liouville函数",
+   "双重计数与抽屉",
+   "完全乘性",
+   "符号向量"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "数论与整除",
+   "线性代数与内积",
+   "组合、计数与极值"
+  ]
  },
  {
   "id": "discovery.lecture24.inequality_training.132.proof.01",
@@ -5984,7 +7285,19 @@
   "exploration": "直接找n难；AMGM使右正好平方界。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "平方根区间",
+   "取整",
+   "AM–GM",
+   "显式构造"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "代数恒等式与平方结构",
+   "反证、构造与存在性",
+   "数论与整除"
+  ]
  },
  {
   "id": "discovery.lecture24.inequality_training.191.proof.01",
@@ -6031,7 +7344,18 @@
   "exploration": "直接Cauchy等可能；约束使常数1成为2(a²+b²+c²)是核心。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "约束代换",
+   "平方结构与配方",
+   "分子分母配对",
+   "等号条件"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "换元、归一化与平移",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.lecture24.complex61_80.061.proof.01",
@@ -6088,7 +7412,19 @@
   "exploration": "直接复数代数难；实化+内积几何。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "实虚部分离",
+   "柯西不等式",
+   "正交补",
+   "二次约束"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "参数、边界与严格性",
+   "复数与几何",
+   "线性代数与内积"
+  ]
  },
  {
   "id": "discovery.basic-ineq.161",
@@ -6145,7 +7481,18 @@
   "exploration": "直接每一项平方难；补项让根式合并线性。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "根式补项",
+   "调和均值",
+   "柯西不等式",
+   "等号条件"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "多项式、根与单位根",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.basic-ineq.163",
@@ -6192,7 +7539,17 @@
   "exploration": "直接递推状态爆炸；配对+前缀值域缩到2个。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "前缀和",
+   "状态计数",
+   "双重计数与抽屉",
+   "配对"
+  ],
+  "tag_themes": [
+   "归纳、递推与离散",
+   "组合、计数与极值"
+  ]
  },
  {
   "id": "discovery.basic-ineq.165",
@@ -6239,7 +7596,18 @@
   "exploration": "直接Cauchy可能；目标分母是x+y+z启发补项。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "逐项放缩",
+   "目标分母",
+   "平方结构与配方",
+   "循环"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "对称、排序与凸性",
+   "局部放缩与比较"
+  ]
  },
  {
   "id": "discovery.complex-poly-l6.003",
@@ -6286,7 +7654,18 @@
   "exploration": "直接找模长最大单个？不一定；投影分组是抽屉法。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "复数投影",
+   "正负分组",
+   "加强界",
+   "双重计数与抽屉"
+  ],
+  "tag_themes": [
+   "局部放缩与比较",
+   "线性代数与内积",
+   "组合、计数与极值"
+  ]
  },
  {
   "id": "discovery.lingyu-ineq.080",
@@ -6333,7 +7712,19 @@
   "exploration": "直接按b_i²≥...粗糙；拉格朗日恒等式给精确常数。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "排序与有序",
+   "最小间距",
+   "平移与中心化",
+   "拉格朗日恒等式"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "对称、排序与凸性",
+   "换元、归一化与平移",
+   "组合、计数与极值"
+  ]
  },
  {
   "id": "discovery.basic-ineq.167",
@@ -6380,7 +7771,18 @@
   "exploration": "直接展开三元难；最小元平移把正域变边界并露出平方因子。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "平移与中心化",
+   "平方结构与配方",
+   "边界锐性",
+   "三次齐次"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "换元、归一化与平移",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.basic-ineq.171",
@@ -6427,7 +7829,17 @@
   "exploration": "直接展开立方差；归纳先把新项单独，余下只需二次界。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "归纳法",
+   "间隔约束",
+   "增量",
+   "平方结构与配方"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "归纳、递推与离散"
+  ]
  },
  {
   "id": "discovery.basic-ineq.174",
@@ -6474,7 +7886,17 @@
   "exploration": "题目看似复杂；只用一项有序即可。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "排序与有序",
+   "逐项下界",
+   "最佳常数与锐性"
+  ],
+  "tag_themes": [
+   "对称、排序与凸性",
+   "局部放缩与比较",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.basic-ineq.176",
@@ -6520,7 +7942,15 @@
   "exploration": "直接逐项估可能松；部分分式精确裂项。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "交换求和与裂项",
+   "夹逼"
+  ],
+  "tag_themes": [
+   "局部放缩与比较",
+   "生成函数、级数与积分"
+  ]
  },
  {
   "id": "discovery.basic-ineq.181",
@@ -6566,7 +7996,16 @@
   "exploration": "直接展开配方可看；先猜等号因子提出来更快。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "等号因子",
+   "平方结构与配方",
+   "正定二次型"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.basic-ineq.188",
@@ -6613,7 +8052,18 @@
   "exploration": "直接AM–GM只给T≥3（常数项非6/S）；混下界是技巧。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "混合下界",
+   "AM–GM",
+   "柯西不等式",
+   "等号条件"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "局部放缩与比较",
+   "等号与最优性"
+  ]
  },
  {
   "id": "discovery.basic-ineq.208",
@@ -6660,7 +8110,19 @@
   "exploration": "直接展2011次不现实；比较幂差与差幂。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "奇次幂",
+   "符号",
+   "二项式与系数提取",
+   "对称性"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "对称、排序与凸性",
+   "局部放缩与比较",
+   "生成函数、级数与积分"
+  ]
  },
  {
   "id": "discovery.basic-ineq.219",
@@ -6707,7 +8169,17 @@
   "exploration": "直接计数B/C难；一次编码+单射把不等式变自然。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "单射",
+   "商集",
+   "乘积集",
+   "编码"
+  ],
+  "tag_themes": [
+   "数论与整除",
+   "组合、计数与极值"
+  ]
  },
  {
   "id": "discovery.complex-poly-l6.002",
@@ -6764,7 +8236,19 @@
   "exploration": "先看相邻整数差 |P(k+1)−P(k)| 若>1 则用IVT取中间整数得反例；差分若非常数在多整数无界 → deg≤1；再解线性步长。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "介值定理与Rolle",
+   "差分降次",
+   "整数原像",
+   "多项式次数"
+  ],
+  "tag_themes": [
+   "反证、构造与存在性",
+   "多项式、根与单位根",
+   "归纳、递推与离散",
+   "数论与整除"
+  ]
  },
  {
   "id": "discovery.complex-poly-l6.009",
@@ -6811,7 +8295,18 @@
   "exploration": "直接三角/实部估计界松；精确分母配方给 (1+r²)².",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "圆盘",
+   "实部",
+   "等比和",
+   "模估计"
+  ],
+  "tag_themes": [
+   "复数与几何",
+   "数论与整除",
+   "生成函数、级数与积分"
+  ]
  },
  {
   "id": "discovery.lingyu-ineq.092",
@@ -6868,7 +8363,17 @@
   "exploration": "直接构造三整数难；Dirichlet/鸽巢是经典。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "重心坐标",
+   "双重计数与抽屉",
+   "同时逼近",
+   "格点"
+  ],
+  "tag_themes": [
+   "复数与几何",
+   "组合、计数与极值"
+  ]
  },
  {
   "id": "discovery.yipai-algebra.081",
@@ -6926,7 +8431,19 @@
   "exploration": "直接求根难；系数与根的初等对称+AMGM。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "实根",
+   "系数",
+   "AM–GM",
+   "Newton不等式",
+   "系数排列"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "多项式、根与单位根",
+   "生成函数、级数与积分"
+  ]
  },
  {
   "id": "discovery.yipai-algebra.082",
@@ -6984,7 +8501,21 @@
   "exploration": "直接猜 poly 幂；根矩与对称是入口。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "根集对称",
+   "最大模",
+   "根的矩",
+   "系数唯一性",
+   "函数方程"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "多项式、根与单位根",
+   "对称、排序与凸性",
+   "数论与整除",
+   "生成函数、级数与积分"
+  ]
  },
  {
   "id": "discovery.yipai-algebra.089",
@@ -7031,6 +8562,16 @@
   "exploration": "直接刻画Q很难；把Q映到Q(α)的有限集合。",
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
-  "independent_expert_review": false
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "不可约",
+   "最小多项式",
+   "单射",
+   "次数界"
+  ],
+  "tag_themes": [
+   "多项式、根与单位根",
+   "组合、计数与极值"
+  ]
  }
 ]
