@@ -48,6 +48,7 @@ def collect_counts():
                   "issues": sum(len(b["issues"]) for b in _lb.values()),
                   "variants": sum(len(b["variants"]) for b in _lb.values()),
                   "trusted_proofs": sum(_lecture.visible(c, bid) for bid, b in _lb.items() for c in b["cases"])}
+    _disc = store.read_json(paths.RESEARCH / "lecture-imports" / "discovery" / "manifest.json")["counts"]
     return {
         "knowledge_nodes": len(k),
         "pedagogy_problems": len(p),
@@ -70,6 +71,11 @@ def collect_counts():
         "lecture_import_issues": lec_counts["issues"],
         "lecture_import_variants": lec_counts["variants"],
         "lecture_import_trusted_proofs": lec_counts["trusted_proofs"],
+        "lecture_discovery_records": _disc["research_records"],
+        "lecture_discovery_operations": _disc["operations"],
+        "lecture_discovery_tags": _disc["tags"],
+        "lecture_discovery_methods": _disc["method_profiles"],
+        "lecture_discovery_version_proofs": _disc["new_version_specific_proofs"],
     }
 
 

@@ -1,4 +1,4 @@
-# Olympiad-KB v2.1 架构
+# Olympiad-KB v2.12 架构
 
 ## 1. 一句话
 
@@ -222,3 +222,13 @@ python3 kb.py research --help
 - Release 工作流在每个 `v*` tag 的 Release 同时上传带版本号和固定名称 `Olympiad-KB-latest-offline.zip` / `Olympiad-KB-latest.sqlite` / `SHA256SUMS-latest.txt` 的最新完整离线包别名。
 - `validate.collect_counts()` 新增 `lecture_import_cases` 342、`lecture_import_sources` 38、`lecture_import_issues` 46、`lecture_import_variants` 8、`lecture_import_trusted_proofs` 21；`lecture.verify()` 校验来源 SHA-256、id 唯一、v2.5 页/行文本指纹。
 - 边界：342 是导入题号位置，不是跨库去重后的净新增题数；不按编号/关键词合并；`reviewed_ai`/`approved_proofs` 非独立专家认证；旧主档不被 candidate 覆盖。
+
+
+## 12. v2.12.0 自主研究推进（2026-12-25，用户睡眠期间）
+
+- 数学发现层：`lecture-imports/discovery` records 23→76（75 occurrences / 75 canonical）、operations 50→201、tags 88→279、method_profiles 5→13；53 个新记录覆盖不等式（140/142/199/190/206/094）、函数方程（004/024/031/036）、多项式与复数（045/085/091/complex-poly-l6.012）。新增 8 个跨题方法：equality-config-weight、convex-endpoint-chord、normalization-iteration、zero-set-injectivity、centering-moments、root-rigidity、cyclic-quadratic-extreme、extremal-limit-constant。另含 batch4：141/145/197/198/187/202/213/218/220/035/039/088；batch5：065/072/078/082/025/032/143/144/146/203/092/complex-poly-l6.008。
+- 核心不等式方法：`method-research.json` 12→20；新增第一轮 4.1 切线法、2.4 配权柯西、5.2 阿贝尔变换、3.5 Schur，第二轮 2.1 平方分子、4.2 截线法、5.9 舒尔差分、9.7 示性函数；`method-relations.json` 25→52（新增 27 条 `direct_application`，均有 solution_id）。catalog `method_research_ids` 覆盖 20 节。
+- 工程：新 `proof_available`（primary_reference 递归/主档引用）使默认 `lecture list/search` 149→165；`unified.search` lecture_imports.total 改真总数；新增 `lecture source|page|text|proof-versions`；题集简称 lookup（易湃83 等）；`lecture.verify`/ratings 的 sqlite 连接用 contextlib.closing；`validate.collect_counts` 新增 `lecture_discovery_*`。
+- 测试 88 项通过；`validate --release` ok；manifest 500 文件；全部新增研究 `independent_expert_review=false`，`discovery_status=AI reconstructed rationale; not historical attribution`。
+
+

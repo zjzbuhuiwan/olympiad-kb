@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Lecture import issue / correction record",
+  "description": "A mathematical issue, counterexample or provenance warning attached to a lecture-import occurrence.",
+  "type": "object",
+  "required": ["case_id", "kind", "note"],
+  "additionalProperties": true,
+  "properties": {
+    "case_id": {"type": "string", "minLength": 1},
+    "kind": {"type": "string", "minLength": 1},
+    "note": {"type": "string"},
+    "status": {"type": "string"},
+    "evidence_or_diagnosis": {"type": ["string", "null"]},
+    "source": {"type": "string"},
+    "page_start": {"type": "integer", "minimum": 1},
+    "page_end": {"type": "integer", "minimum": 1},
+    "links": {"type": "array", "items": {"type": "string"}}
+  }
+}

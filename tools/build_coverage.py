@@ -107,7 +107,7 @@ def build():
 
 
 def write_markdown(obj):
-    lines = ["# 代数不等式方法覆盖率（v2.1.0）", "",
+    lines = [f"# 代数不等式方法覆盖率（v{version.__version__}）", "",
              "自动生成，请勿手改；运行 `python3 tools/build_coverage.py` 重新生成。", "",
              f"- 小节：**{obj['totals']['sections']}**；有研究案例：**{obj['totals']['sections_with_research_case']}**",
              f"- 研究案例 {obj['totals']['research_cases']}；推导 {obj['totals']['solutions']}；操作 {obj['totals']['operations']}；工具 {obj['totals']['tools']}；方法档案 {obj['totals']['methods']}；增补 {obj['totals']['supplements']}",

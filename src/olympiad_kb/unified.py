@@ -162,7 +162,7 @@ def search(query: str, limit: int = 10) -> dict:
                                "note": "build/problems.sqlite 不存在；先运行 python3 tools/build_database.py"}
     # --- lecture-import candidates (default view only) -------------------
     from . import lecture as _lecture
-    _lhits = _lecture.search_cases(query, research=False, limit=limit)
+    _lhits = _lecture.search_cases(query, research=False, limit=None)
     out["lecture_imports"] = {"total": len(_lhits), "items": _lhits[:limit],
                               "note": "讲义导入候选，默认仅 approved_proofs / reviewed_ai；未跨库去重。research 用 kb.py lecture search --research"}
 

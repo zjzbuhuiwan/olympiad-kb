@@ -1,96 +1,252 @@
 [
-  {
-    "id": "lecture-method.target-denominator-budget",
-    "title": "从目标反推局部权重与总量预算",
-    "case_refs": [
-      "lecture24.inequality_training.150.proof.01",
-      "lecture24.inequality_training.149.proof.01",
-      "basic-ineq.212",
-      "basic-ineq.222"
-    ],
-    "mechanism": "先写目标对局部证书的总预算要求，再选择配对、柯西权或尾核使总预算闭合。",
-    "distinctions": "150需要倒数上界与伴随向量；149是分式下界；212精确抵消覆盖次数；222用可求尾和的上界核。不能把四题当成同一个公式。",
-    "procedure": [
-      "识别目标的总量尺度与不等号方向",
-      "反推局部权重或伴随分母应满足的总和",
-      "利用题设闭合总预算",
-      "检查等号或渐近锐性"
-    ],
-    "boundary": "权重或分母必须有正确符号；局部界方向须与总目标相容。"
-  },
-  {
-    "id": "lecture-method.local-to-global",
-    "title": "局部增量证书与嵌套求和",
-    "case_refs": [
-      "lingyu-ineq.081",
-      "basic-ineq.212",
-      "basic-ineq.222",
-      "algebra100.037.variant01"
-    ],
-    "mechanism": "将整体量拆成前缀、尾部或递推增长，再以非负权汇总；交换求和揭示真正系数。",
-    "distinctions": "081需要中心最小化和单调权重；212是覆盖计数；222是尾核预算；37控制相对增长率后相乘。",
-    "procedure": [
-      "选取自然的部分量",
-      "证明每一步/每个窗口的局部界",
-      "交换有限和或进行连乘",
-      "验证权重、初值与等号"
-    ],
-    "boundary": "不能从一个全局界自动推得全部前缀界，权重变号时要重证。"
-  },
-  {
-    "id": "lecture-method.region-root-exclusion",
-    "title": "根的位置：符号、反射与闭包",
-    "case_refs": [
-      "lecture24.algebra100.050.proof.01",
-      "yipai-algebra.086",
-      "complex-poly-l6.005"
-    ],
-    "mechanism": "将根位置目标变为在区域外证明某一量非零，或由根传播得到区域交集。",
-    "distinctions": "050使用实部同号的分式和，086使用严格模长比较，L6.005使用有限根集动力闭包和圆盘交点。",
-    "procedure": [
-      "明确禁止零点的区域",
-      "从原根结构构造逐根证书或传播关系",
-      "利用严格性/有限性排除",
-      "处理零多项式、次数与除法条件"
-    ],
-    "boundary": "共轭对称或根集闭包本身均不足以锁定根的位置。"
-  },
-  {
-    "id": "lecture-method.rigidity-invariant",
-    "title": "递推刚性：保持量与强制收缩",
-    "case_refs": [
-      "lecture24.algebra100.046.proof.01",
-      "lecture24.functional.026.proof.01",
-      "lecture24.functional.026.uploaded-exp2",
-      "algebra100.042.variant01"
-    ],
-    "mechanism": "找一个跨步不变量或整除约束，再用独立的单调性、有界性或整数格迫使它达到特殊值。",
-    "distinctions": "046是实数能量界；026指数3是互素整除；指数2是二维面积不变与整除增长；042是有限差分有界性。",
-    "procedure": [
-      "识别更新式中对称或可消去项",
-      "构造跨步不变量/递推量",
-      "寻找正性、有界性或离散性约束",
-      "证明这些约束足以限制原变量"
-    ],
-    "boundary": "实数的任意小量不等于零；整除刚性依赖整数性，能量单调也不等于变量单调。"
-  },
-  {
-    "id": "lecture-method.discrete-annihilator",
-    "title": "有限差分与离散消去证书",
-    "case_refs": [
-      "yipai-algebra.095",
-      "yipai-algebra.096",
-      "yipai-algebra.097",
-      "algebra100.042.variant01"
-    ],
-    "mechanism": "利用能消去低次多项式或重复平移的线性关系，抽取首项、误差、整除或周期信息。",
-    "distinctions": "095用插值最高项而非直接差分，096对比指数和多项式，097利用整数系数逆向传递整除，042以有界性消去高阶差分。",
-    "procedure": [
-      "识别有限维或有限阶结构",
-      "构造具有所需消去性质的线性关系",
-      "将目标量代入并控制余项",
-      "验证次数、整数性和定义域条件"
-    ],
-    "boundary": "等距节点才可直接使用标准二项差分，非等距节点要用差商；有界性与整除性不可混用。"
-  }
+ {
+  "id": "lecture-method.target-denominator-budget",
+  "title": "从目标反推局部权重与总量预算",
+  "case_refs": [
+   "lecture24.inequality_training.150.proof.01",
+   "lecture24.inequality_training.149.proof.01",
+   "basic-ineq.212",
+   "basic-ineq.222"
+  ],
+  "mechanism": "先写目标对局部证书的总预算要求，再选择配对、柯西权或尾核使总预算闭合。",
+  "distinctions": "150需要倒数上界与伴随向量；149是分式下界；212精确抵消覆盖次数；222用可求尾和的上界核。不能把四题当成同一个公式。",
+  "procedure": [
+   "识别目标的总量尺度与不等号方向",
+   "反推局部权重或伴随分母应满足的总和",
+   "利用题设闭合总预算",
+   "检查等号或渐近锐性"
+  ],
+  "boundary": "权重或分母必须有正确符号；局部界方向须与总目标相容。"
+ },
+ {
+  "id": "lecture-method.local-to-global",
+  "title": "局部增量证书与嵌套求和",
+  "case_refs": [
+   "lingyu-ineq.081",
+   "basic-ineq.212",
+   "basic-ineq.222",
+   "algebra100.037.variant01"
+  ],
+  "mechanism": "将整体量拆成前缀、尾部或递推增长，再以非负权汇总；交换求和揭示真正系数。",
+  "distinctions": "081需要中心最小化和单调权重；212是覆盖计数；222是尾核预算；37控制相对增长率后相乘。",
+  "procedure": [
+   "选取自然的部分量",
+   "证明每一步/每个窗口的局部界",
+   "交换有限和或进行连乘",
+   "验证权重、初值与等号"
+  ],
+  "boundary": "不能从一个全局界自动推得全部前缀界，权重变号时要重证。"
+ },
+ {
+  "id": "lecture-method.region-root-exclusion",
+  "title": "根的位置：符号、反射与闭包",
+  "case_refs": [
+   "lecture24.algebra100.050.proof.01",
+   "yipai-algebra.086",
+   "complex-poly-l6.005"
+  ],
+  "mechanism": "将根位置目标变为在区域外证明某一量非零，或由根传播得到区域交集。",
+  "distinctions": "050使用实部同号的分式和，086使用严格模长比较，L6.005使用有限根集动力闭包和圆盘交点。",
+  "procedure": [
+   "明确禁止零点的区域",
+   "从原根结构构造逐根证书或传播关系",
+   "利用严格性/有限性排除",
+   "处理零多项式、次数与除法条件"
+  ],
+  "boundary": "共轭对称或根集闭包本身均不足以锁定根的位置。"
+ },
+ {
+  "id": "lecture-method.rigidity-invariant",
+  "title": "递推刚性：保持量与强制收缩",
+  "case_refs": [
+   "lecture24.algebra100.046.proof.01",
+   "lecture24.functional.026.proof.01",
+   "lecture24.functional.026.uploaded-exp2",
+   "algebra100.042.variant01"
+  ],
+  "mechanism": "找一个跨步不变量或整除约束，再用独立的单调性、有界性或整数格迫使它达到特殊值。",
+  "distinctions": "046是实数能量界；026指数3是互素整除；指数2是二维面积不变与整除增长；042是有限差分有界性。",
+  "procedure": [
+   "识别更新式中对称或可消去项",
+   "构造跨步不变量/递推量",
+   "寻找正性、有界性或离散性约束",
+   "证明这些约束足以限制原变量"
+  ],
+  "boundary": "实数的任意小量不等于零；整除刚性依赖整数性，能量单调也不等于变量单调。"
+ },
+ {
+  "id": "lecture-method.discrete-annihilator",
+  "title": "有限差分与离散消去证书",
+  "case_refs": [
+   "yipai-algebra.095",
+   "yipai-algebra.096",
+   "yipai-algebra.097",
+   "algebra100.042.variant01"
+  ],
+  "mechanism": "利用能消去低次多项式或重复平移的线性关系，抽取首项、误差、整除或周期信息。",
+  "distinctions": "095用插值最高项而非直接差分，096对比指数和多项式，097利用整数系数逆向传递整除，042以有界性消去高阶差分。",
+  "procedure": [
+   "识别有限维或有限阶结构",
+   "构造具有所需消去性质的线性关系",
+   "将目标量代入并控制余项",
+   "验证次数、整数性和定义域条件"
+  ],
+  "boundary": "等距节点才可直接使用标准二项差分，非等距节点要用差商；有界性与整除性不可混用。"
+ },
+ {
+  "id": "lecture-method.equality-config-weight",
+  "title": "等号/极端构型反推权重与配方",
+  "case_refs": [
+   "lecture24.inequality_training.135.proof.01",
+   "lecture24.inequality_training.149.proof.01",
+   "basic-ineq.190",
+   "lecture24.inequality_training.199.proof.01"
+  ],
+  "mechanism": "先求或猜等号/极端构型，再把系数、分母配比或最佳常数设成使该构型取等；随后证明全局界并对等号唯一性收尾。",
+  "distinctions": "135 由等号模型找平方证书；149 由目标反推分母并验等号；190 由对称点反推 AM–GM 三项系数；199 由中间项取中点反推 c_n。四者共享“等号先导”但证书类型不同。",
+  "procedure": [
+   "确定对称性或极端约束下的候选等号构型",
+   "把证书中的自由系数/分母/权设成该点取等",
+   "证明全局界并对差值配方或解方程",
+   "回代确认可达与等号条件"
+  ],
+  "boundary": "等号构型只是启发；必须在整个定义域证明，且分母/AM–GM 项必须为正；等号若不可达则不能反推。"
+ },
+ {
+  "id": "lecture-method.convex-endpoint-chord",
+  "title": "凸性端点控制：弦、端点化与同号合并",
+  "case_refs": [
+   "lecture24.inequality_training.140.proof.01",
+   "lecture24.inequality_training.142.proof.01",
+   "lecture24.inequality_training.199.proof.01",
+   "lingyu-ineq.098",
+   "lecture24.functional.041.proof.01"
+  ],
+  "mechanism": "利用凸函数值在区间内部不超过端点弦，或平方函数在区间两端取极值，把多变量/内部项压成端点量；再让约束或配对把端点项相加。",
+  "distinctions": "140 是 |x−a| 关于 a 的弦；142 用幂函数凸性给 s 上界；199 用二数平方和端点偏差；098 逐坐标将变量推到端点；041 用两内点和等于端点和的凸性。",
+  "procedure": [
+   "确认相关函数在所需区间上的凸性（或平方凸性）",
+   "写端点弦/端点不等式并在给定点检查等号",
+   "代入约束、配对或求和消去一次项",
+   "单独分析等号构型"
+  ],
+  "boundary": "凸性方向决定不等号；区间外不能套；端点构型满足约束才能作为等号；仅共线等浅条件不够。"
+ },
+ {
+  "id": "lecture-method.normalization-iteration",
+  "title": "归一化递推：平方迭代、倍增与模余类",
+  "case_refs": [
+   "lecture24.functional.024.proof.01",
+   "lecture24.functional.031.proof.01",
+   "lecture24.functional.036.proof.01",
+   "lecture24.functional.026.proof.01"
+  ],
+  "mechanism": "把函数方程/不等式化成 h(T(x))≥h(x)^k 或 f^m(n)=n+c 的迭代递推；局部有界、周期或模余类有限性用来排除增长/给出常数方程。",
+  "distinctions": "024 是 h(x/2)≥h(x)^2 的双指数增长；031 是 f^4 平移后在模 c 余类上双计数；036 化为有界周期后用平移漂移；026 是素因子指数倍增的整除迭代。",
+  "procedure": [
+   "取特殊赋值或归一化（除 x²、减线性主部）",
+   "推导迭代/平移关系或二次增长",
+   "在有限模/有界区间使用有界性、正性、模余类计数",
+   "解常数方程并回代验证"
+  ],
+  "boundary": "除以正量、取极限/迭代需要定义域与有界性；模 c 分类需要 m 正整数且置换良定义；不能把局部界当全局。"
+ },
+ {
+  "id": "lecture-method.zero-set-injectivity",
+  "title": "零点集、单射与特殊赋值链",
+  "case_refs": [
+   "lecture24.functional.004.proof.01",
+   "lecture24.functional.005.proof.01",
+   "lecture24.functional.026.proof.01",
+   "lecture24.functional.026.uploaded-exp2"
+  ],
+  "mechanism": "先用特殊 y 找零点/值域或必要条件，把目标化为 f(a)=f(b) ⇒ a=b；再把 f 施加到自身或构造和积/整除数列，得到刚性。",
+  "distinctions": "004 用唯一零点与和积构造证明单射；005 用消项生成不动点；026 由单射得乘法性；026.exp2 用素因子指数行列式排除。",
+  "procedure": [
+   "找 f(0) 或某个特殊值",
+   "用代入制造 f(x+y)=f(xy) 等消去/常数关系",
+   "提取零点集与单射性或值域条件",
+   "利用自迭代/乘性得到刚性并分类"
+  ],
+  "boundary": "零解必须单列；值域、定义域（实数/整数/正有理数）不同不能混用；单射不能只靠有限处取值。"
+ },
+ {
+  "id": "lecture-method.centering-moments",
+  "title": "中心化矩、内积与加权柯西",
+  "case_refs": [
+   "lecture24.algebra100.052.proof.01",
+   "lecture24.complex61_80.062.proof.01",
+   "lingyu-ineq.094",
+   "lingyu-ineq.081",
+   "lingyu-ineq.099"
+  ],
+  "mechanism": "把均值/中心写成 X=Σx_i/n，展开平方和或 Gram 核，交叉项由 Σ(x_i−X)=0 消去；随后用加权约柯西、二维柯西或积分内积把二次型转为非负平方范数。",
+  "distinctions": "081 前缀方差与单调权重；052 对数导数的加权方差；062 复数均值中心化后两次柯西；094 指数核为 L² 内积；099 三元子集双计数后用柯西。",
+  "procedure": [
+   "识别均值、部分平均或核的平均结构",
+   "令中心偏差并利用和为0消交叉项",
+   "把中心平方和（或 Gram 核）写成可积/可加总形式",
+   "用 Cauchy/AM–GM 给平方或内积下界"
+  ],
+  "boundary": "中心化自身不是不等式，需正性/内积正定；复数需用模平方确保实数非负；权需正且归一；均值中心化与平移/镜像的符号要区分。"
+ },
+ {
+  "id": "lecture-method.root-rigidity",
+  "title": "根位置刚性：单位根、互反共轭与符号证书",
+  "case_refs": [
+   "lecture24.algebra100.014.proof.01",
+   "lecture24.algebra100.050.proof.01",
+   "yipai-algebra.084",
+   "yipai-algebra.085",
+   "yipai-algebra.086"
+  ],
+  "mechanism": "利用多项式系数约束/共轭对称得到根在单位圆：整系数单位根用 Φ_q 不可约与结式范数指数矛盾；反自反多项式化三角函数用介值定理数根；互反共轭配对用逐因子模平方比较；对数导数分式给半平面符号证书。",
+  "distinctions": "014 是整系数结式指数比较；050 是对数导数的单位圆符号；086 共轭反射严格模比较；085 反自反三角交错；084 互反共轭逐因子模平方恒等式。",
+  "procedure": [
+   "先识别自反/互反/共轭或整系数单位根结构",
+   "在单位圆上参数化或做星共轭配成多项式/Laurent 多项式",
+   "用模平方恒等式、符号交替+介值定理或 Φ_q 结式整数范数",
+   "数根/排除圆内外，并用次数或边界条件收尾"
+  ],
+  "boundary": "单位根结论需整系数/不可约；反自反/共轭需系数对称；单位圆边界等号需单独处理；复系数须用模平方而非实数比较。"
+ },
+ {
+  "id": "lecture-method.cyclic-quadratic-extreme",
+  "title": "循环/有界二次型的配方、端点化与最大割",
+  "case_refs": [
+   "lecture24.inequality_training.192.proof.01",
+   "basic-ineq.162",
+   "lecture24.inequality_training.199.proof.01",
+   "lingyu-ineq.098"
+  ],
+  "mechanism": "把循环二次型配方成平方和（或找其零空间）决定临界参数；有界区间时逐坐标看凸二次函数，把值推到端点，化到二值循环并数最大割边。",
+  "distinctions": "192 是相邻乘积型 (Σx)²−nΣx_ix_{i+1} 的维数阈值；162 逐坐标端点化+二值最大割；199 方差只用首末两点偏差；098 逐坐标凸性计循环边。",
+  "procedure": [
+   "把目标写成平方和或二次型",
+   "低维配平方/对 n 求半正定阈值",
+   "有界域上逐变量取凸二次的端点",
+   "二值化后用环最大割或边界构型计数，最后回代等号"
+  ],
+  "boundary": "配方/阈值只在指定变量域成立（实数/正数/有界区间要区分）；凸性最大在端点，不是内部；端点化循环迭代需保证不超过原上界；二值最大割的奇偶性不能漏。"
+ },
+ {
+  "id": "lecture-method.extremal-limit-constant",
+  "title": "极端数列、等号构型与最佳常数的锐性",
+  "case_refs": [
+   "basic-ineq.185",
+   "lecture24.inequality_training.135.proof.01",
+   "lecture24.inequality_training.199.proof.01",
+   "basic-ineq.222",
+   "lecture24.inequality_training.142.proof.01"
+  ],
+  "mechanism": "先猜/求等号或极端构型（对称点、边界、单参数跨尺度序列），再反推常数或证书系数；等号不可达时用极限序列证明上确界恰好是最佳常数。",
+  "distinctions": "185 是 (1,t,t²) 三尺度极限，上确界 5/2 不可达；135 用等号模型定位平方证书；199 中间取中点达到；222 尾核渐近最佳；142 用 s 端点界与因式判定。",
+  "procedure": [
+   "猜等号/极端构型或退化边界",
+   "由取等条件反推系数或常数的候选值",
+   "构造等号（可达）或趋近序列（不可达）证明锐性",
+   "检验边界、正性、严格性及是否真正取到"
+  ],
+  "boundary": "‘等号模型’不等于等号一定可达；严格上界可能只有上确界；跨尺度序列需在定义域内且极限合法；要区分固定 n 的最佳常数与一致常数。"
+ }
 ]

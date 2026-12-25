@@ -29,15 +29,19 @@ class LectureImportTests(unittest.TestCase):
     def test_default_gate_and_research_view(self):
         default = lecture.list_cases()
         research = lecture.list_cases(research=True)
-        self.assertEqual(len(default), 149)
+        self.assertEqual(len(default), 165)
         self.assertEqual(len(research), 342)
-        self.assertTrue(all(x["default_proof_visible"] for x in default))
-        self.assertEqual(sum(x["batch"] == "lecture24" for x in default), 72)
-        self.assertEqual(sum(x["batch"] == "lecture25" for x in default), 77)
+        self.assertTrue(all(x["proof_available"] for x in default))
+        self.assertEqual(sum(x["default_proof_visible"] for x in default), 149)
+        self.assertEqual(sum(x["batch"] == "lecture24" for x in default), 79)
+        self.assertEqual(sum(x["batch"] == "lecture25" for x in default), 86)
+        self.assertEqual(sum(x["proof_available"] and not x["default_proof_visible"] for x in default), 16)
         ids = {x["id"] for x in default}
         self.assertNotIn("lecture24.algebra100.001", ids)
         self.assertNotIn("basic-ineq.170", ids)
-        self.assertNotIn("algebra100.038", ids)  # replacement_candidate is not reviewed_ai
+        # 16 records reuse a primary_reference and are now discoverable in the default view.
+        self.assertIn("algebra100.038", ids)
+        self.assertIn("yipai-algebra.083", ids)
 
     def test_search_and_case(self):
         a = lecture.search_cases("抽屉原理")

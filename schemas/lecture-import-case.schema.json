@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Lecture import case (v2.4 lecture24 + v2.5 lecture25 union)",
+  "description": "A lecture-import candidate record. Import IDs are not canonical IDs; status fields gate proof availability.",
+  "type": "object",
+  "required": ["id", "series", "number", "title"],
+  "additionalProperties": true,
+  "properties": {
+    "id": {"type": "string", "minLength": 1},
+    "series": {"type": "string", "minLength": 1},
+    "number": {"type": "integer"},
+    "title": {"type": "string"},
+    "review_status": {"type": "string", "description": "lecture24 status vocabulary"},
+    "status": {"type": "string", "description": "lecture25 status vocabulary"},
+    "review": {"type": ["string", "null"]},
+    "tags": {"type": "array", "items": {"type": "string"}},
+    "collection_tags": {"type": "array", "items": {"type": "string"}},
+    "canonical_candidate_id": {"type": "string"},
+    "primary_reference": {"type": ["string", "null"]},
+    "source_id": {"type": "string"},
+    "source": {"type": "string"},
+    "page_start": {"type": "integer", "minimum": 1},
+    "page_end": {"type": "integer", "minimum": 1},
+    "statement": {"type": ["string", "null"]},
+    "statement_raw": {"type": ["string", "null"]},
+    "proof": {"type": ["string", "null"]},
+    "source_text_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "approved_proofs": {"type": "array", "items": {"type": "object"}},
+    "source_records": {"type": "array", "items": {"type": "object"}},
+    "original_bank_id": {"type": ["string", "null"]},
+    "original_source": {"type": ["string", "null"]},
+    "original_source_status": {"type": "string"},
+    "notes": {"type": "array", "items": {"type": "string"}}
+  },
+  "allOf": [
+    {
+      "if": {"required": ["approved_proofs"], "properties": {"approved_proofs": {"type": "array"}}},
+      "then": {"required": ["review_status"]}
+    },
+    {
+      "if": {"required": ["source_text_sha256"]},
+      "then": {"required": ["source_id", "page_start", "page_end", "line_start", "line_end"]}
+    }
+  ]
+}

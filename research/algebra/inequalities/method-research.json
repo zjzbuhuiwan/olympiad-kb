@@ -1,429 +1,828 @@
 [
-  {
-    "id": "ineq.v19.method.3.7",
+ {
+  "id": "ineq.v19.method.3.7",
+  "section": "3.7",
+  "name": "加权均值",
+  "principle": "x_i>0，w_i≥0，Σw_i=1 时 Σw_ix_i≥∏x_i^{w_i}。零权忽略；正权项全相等取等。",
+  "proof": "由 log 凹性或有理权复制普通 AM–GM 后取极限。",
+  "recognition": "权重与指数、分母系数或目标线性约束相配。",
+  "failure": "权未归一或含负权不能直接套。例如权2,2、x=y=3，未经归一的加权和12小于乘积81。",
+  "case_ids": [
+   "ineq.v11.usamo1974"
+  ],
+  "related_sections": [],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v11.usamo1974",
     "section": "3.7",
-    "name": "加权均值",
-    "principle": "x_i>0，w_i≥0，Σw_i=1 时 Σw_ix_i≥∏x_i^{w_i}。零权忽略；正权项全相等取等。",
-    "proof": "由 log 凹性或有理权复制普通 AM–GM 后取极限。",
-    "recognition": "权重与指数、分母系数或目标线性约束相配。",
-    "failure": "权未归一或含负权不能直接套。例如权2,2、x=y=3，未经归一的加权和12小于乘积81。",
-    "case_ids": [
-      "ineq.v11.usamo1974"
-    ],
-    "related_sections": [],
-    "review": "AI re-derived; not independently reviewed",
-    "teaching": "case-based research hypothesis",
-    "case_relations": [
-      {
-        "case_id": "ineq.v11.usamo1974",
-        "section": "3.7",
-        "relationship": "direct_application",
-        "reason": "现有证明的核心证书与该方法档案原理一致。",
-        "review": "AI proof-level comparison; no independent review",
-        "solution_id": "ineq.v11.usamo1974.s1"
-      }
-    ]
-  },
-  {
-    "id": "ineq.v19.method.3.9",
+    "relationship": "direct_application",
+    "reason": "现有证明的核心证书与该方法档案原理一致。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v11.usamo1974.s1"
+   }
+  ]
+ },
+ {
+  "id": "ineq.v19.method.3.9",
+  "section": "3.9",
+  "name": "范数比较",
+  "principle": "有限向量，0<p<q： (Σ|x_i|^q)^{1/q}≤(Σ|x_i|^p)^{1/p}；非零时等号仅至多一个非零分量。",
+  "proof": "设 t_i=|x_i|/||x||_p≤1，则 Σt_i^q≤Σt_i^p=1；零向量直接处理。",
+  "recognition": "同一列的不同幂和；先归一到 p 次幂和为1。",
+  "failure": "有符号奇次和不是范数；p<1 时不能引用范数三角不等式。",
+  "case_ids": [
+   "ineq.v11.nordic1990",
+   "ineq.v11.imosl2010"
+  ],
+  "related_sections": [],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v11.nordic1990",
     "section": "3.9",
-    "name": "范数比较",
-    "principle": "有限向量，0<p<q： (Σ|x_i|^q)^{1/q}≤(Σ|x_i|^p)^{1/p}；非零时等号仅至多一个非零分量。",
-    "proof": "设 t_i=|x_i|/||x||_p≤1，则 Σt_i^q≤Σt_i^p=1；零向量直接处理。",
-    "recognition": "同一列的不同幂和；先归一到 p 次幂和为1。",
-    "failure": "有符号奇次和不是范数；p<1 时不能引用范数三角不等式。",
-    "case_ids": [
-      "ineq.v11.nordic1990",
-      "ineq.v11.imosl2010"
-    ],
-    "related_sections": [],
-    "review": "AI re-derived; not independently reviewed",
-    "teaching": "case-based research hypothesis",
-    "case_relations": [
-      {
-        "case_id": "ineq.v11.nordic1990",
-        "section": "3.9",
-        "relationship": "direct_application",
-        "reason": "现有证明的核心证书与该方法档案原理一致。",
-        "review": "AI proof-level comparison; no independent review",
-        "solution_id": "ineq.v11.nordic1990.s1"
-      },
-      {
-        "case_id": "ineq.v11.imosl2010",
-        "section": "3.9",
-        "relationship": "direct_application",
-        "reason": "平移后四次幂和与二次幂和比较。",
-        "review": "AI proof-level comparison; no independent review",
-        "solution_id": "ineq.v11.imosl2010.s1"
-      }
-    ]
-  },
-  {
-    "id": "ineq.v19.method.3.10",
+    "relationship": "direct_application",
+    "reason": "现有证明的核心证书与该方法档案原理一致。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v11.nordic1990.s1"
+   },
+   {
+    "case_id": "ineq.v11.imosl2010",
+    "section": "3.9",
+    "relationship": "direct_application",
+    "reason": "平移后四次幂和与二次幂和比较。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v11.imosl2010.s1"
+   }
+  ]
+ },
+ {
+  "id": "ineq.v19.method.3.10",
+  "section": "3.10",
+  "name": "闵可夫斯基",
+  "principle": "欧氏向量 ||Σv_i||₂≤Σ||v_i||₂；取等当且仅当所有非零向量同向。",
+  "proof": "平方展开，用内积柯西逐对估计；等号要求每对非零向量正比例。",
+  "recognition": "根式可识别为长度，分量和受控。",
+  "failure": "仅共线不够，v 与−v抵消；不能把方向条件删去。",
+  "case_ids": [
+   "ineq.v11.korea2008",
+   "ineq.v13.iran2020"
+  ],
+  "related_sections": [
+   "3.9",
+   "10.2"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v11.korea2008",
     "section": "3.10",
-    "name": "闵可夫斯基",
-    "principle": "欧氏向量 ||Σv_i||₂≤Σ||v_i||₂；取等当且仅当所有非零向量同向。",
-    "proof": "平方展开，用内积柯西逐对估计；等号要求每对非零向量正比例。",
-    "recognition": "根式可识别为长度，分量和受控。",
-    "failure": "仅共线不够，v 与−v抵消；不能把方向条件删去。",
-    "case_ids": [
-      "ineq.v11.korea2008",
-      "ineq.v13.iran2020"
-    ],
-    "related_sections": [
-      "3.9",
-      "10.2"
-    ],
-    "review": "AI re-derived; not independently reviewed",
-    "teaching": "case-based research hypothesis",
-    "case_relations": [
-      {
-        "case_id": "ineq.v11.korea2008",
-        "section": "3.10",
-        "relationship": "direct_application",
-        "reason": "现有证明的核心证书与该方法档案原理一致。",
-        "review": "AI proof-level comparison; no independent review",
-        "solution_id": "ineq.v11.korea2008.s1"
-      },
-      {
-        "case_id": "ineq.v13.iran2020",
-        "section": "3.10",
-        "relationship": "alternative_solution",
-        "reason": "直接向量拆分、循环相消。",
-        "review": "AI proof-level comparison; no independent review",
-        "solution_id": "ineq.v13.iran2020.v23.s1"
-      }
-    ]
-  },
-  {
-    "id": "ineq.v19.method.3.11",
+    "relationship": "direct_application",
+    "reason": "现有证明的核心证书与该方法档案原理一致。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v11.korea2008.s1"
+   },
+   {
+    "case_id": "ineq.v13.iran2020",
+    "section": "3.10",
+    "relationship": "alternative_solution",
+    "reason": "直接向量拆分、循环相消。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v13.iran2020.v23.s1"
+   }
+  ]
+ },
+ {
+  "id": "ineq.v19.method.3.11",
+  "section": "3.11",
+  "name": "奥采尔不等式",
+  "principle": "a₀>||a||₂，b₀>||b||₂ 时 (a₀b₀−a·b)²≥(a₀²−||a||²)(b₀²−||b||²)。取等当 a/a₀=b/b₀。",
+  "proof": "令 u=||a||/a₀,v=||b||/b₀<1，归一内积≤uv；(1−uv)²−(1−u²)(1−v²)=(u−v)²。结合柯西等号。",
+  "recognition": "两个正的平方差及内积差，先归一首项。",
+  "failure": "脱离正锥域不能直接使用；取 a₀=b₀=1、a=(2,0)、b=(0,2)，左1而右9。",
+  "case_ids": [
+   "ineq.v11.usatst2004",
+   "ineq.v11.korea2008",
+   "ineq.v14.ctst2018p11"
+  ],
+  "related_sections": [
+   "3.9",
+   "2.1"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v11.usatst2004",
     "section": "3.11",
-    "name": "奥采尔不等式",
-    "principle": "a₀>||a||₂，b₀>||b||₂ 时 (a₀b₀−a·b)²≥(a₀²−||a||²)(b₀²−||b||²)。取等当 a/a₀=b/b₀。",
-    "proof": "令 u=||a||/a₀,v=||b||/b₀<1，归一内积≤uv；(1−uv)²−(1−u²)(1−v²)=(u−v)²。结合柯西等号。",
-    "recognition": "两个正的平方差及内积差，先归一首项。",
-    "failure": "脱离正锥域不能直接使用；取 a₀=b₀=1、a=(2,0)、b=(0,2)，左1而右9。",
-    "case_ids": [
-      "ineq.v11.usatst2004",
-      "ineq.v11.korea2008",
-      "ineq.v14.ctst2018p11"
-    ],
-    "related_sections": [
-      "3.9",
-      "2.1"
-    ],
-    "review": "AI re-derived; not independently reviewed",
-    "teaching": "case-based research hypothesis",
-    "case_relations": [
-      {
-        "case_id": "ineq.v11.usatst2004",
-        "section": "3.11",
-        "relationship": "direct_application",
-        "reason": "归一化正锥内的 Aczel 型不等式用于反证。",
-        "review": "AI proof-level comparison; no independent review",
-        "solution_id": "ineq.v11.usatst2004.s1"
-      },
-      {
-        "case_id": "ineq.v11.korea2008",
-        "section": "3.11",
-        "relationship": "alternative_solution",
-        "reason": "逐对奥采尔开方，汇总为与 Minkowski 相同的总平方界。",
-        "review": "AI proof-level comparison; no independent review",
-        "solution_id": "ineq.v11.korea2008.v23.s1"
-      },
-      {
-        "case_id": "ineq.v14.ctst2018p11",
-        "section": "3.11",
-        "relationship": "auxiliary_application",
-        "reason": "仅四元环引理使用 √((1−u²)(1−v²))≤1−uv；主体为删点归纳。",
-        "review": "AI proof-level comparison; no independent review",
-        "solution_id": "ineq.v14.ctst2018p11.s1"
-      }
-    ]
-  },
-  {
-    "id": "ineq.v19.method.5.10",
+    "relationship": "direct_application",
+    "reason": "归一化正锥内的 Aczel 型不等式用于反证。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v11.usatst2004.s1"
+   },
+   {
+    "case_id": "ineq.v11.korea2008",
+    "section": "3.11",
+    "relationship": "alternative_solution",
+    "reason": "逐对奥采尔开方，汇总为与 Minkowski 相同的总平方界。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v11.korea2008.v23.s1"
+   },
+   {
+    "case_id": "ineq.v14.ctst2018p11",
+    "section": "3.11",
+    "relationship": "auxiliary_application",
+    "reason": "仅四元环引理使用 √((1−u²)(1−v²))≤1−uv；主体为删点归纳。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v14.ctst2018p11.s1"
+   }
+  ]
+ },
+ {
+  "id": "ineq.v19.method.5.10",
+  "section": "5.10",
+  "name": "部分和平方核",
+  "principle": "实数 x_i：Σ_{i,j=1}^n min(i,j)x_ix_j=Σ_{k=1}^n(Σ_{i≥k}x_i)²≥0，等号当且仅当全零。",
+  "proof": "展开尾和平方；更一般 K(i,j)=Σ_{k≤min(i,j)}w_k，w_k≥0，得到加权平方。与9.7阈值计数相关。",
+  "recognition": "系数 min(i,j) 表示两个下标共有的阈值个数。",
+  "failure": "x_i 可有负号，不能随意补交叉项；若增量权重为负则一般不再非负。",
+  "case_ids": [
+   "ineq.v12.simon2018",
+   "ineq.v12.imosl1997q19",
+   "ineq.v12.gaolian2001"
+  ],
+  "related_sections": [
+   "9.7"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v12.simon2018",
     "section": "5.10",
-    "name": "部分和平方核",
-    "principle": "实数 x_i：Σ_{i,j=1}^n min(i,j)x_ix_j=Σ_{k=1}^n(Σ_{i≥k}x_i)²≥0，等号当且仅当全零。",
-    "proof": "展开尾和平方；更一般 K(i,j)=Σ_{k≤min(i,j)}w_k，w_k≥0，得到加权平方。与9.7阈值计数相关。",
-    "recognition": "系数 min(i,j) 表示两个下标共有的阈值个数。",
-    "failure": "x_i 可有负号，不能随意补交叉项；若增量权重为负则一般不再非负。",
-    "case_ids": [
-      "ineq.v12.simon2018",
-      "ineq.v12.imosl1997q19",
-      "ineq.v12.gaolian2001"
-    ],
-    "related_sections": [
-      "9.7"
-    ],
-    "review": "AI re-derived; not independently reviewed",
-    "teaching": "case-based research hypothesis",
-    "case_relations": [
-      {
-        "case_id": "ineq.v12.simon2018",
-        "section": "5.10",
-        "relationship": "direct_application",
-        "reason": "现有证明的核心证书与该方法档案原理一致。",
-        "review": "AI proof-level comparison; no independent review",
-        "solution_id": "ineq.v12.simon2018.s1"
-      },
-      {
-        "case_id": "ineq.v12.imosl1997q19",
-        "section": "5.10",
-        "relationship": "direct_application",
-        "reason": "尾和展开为 min 核后与另一核逐项比较。",
-        "review": "AI proof-level comparison; no independent review",
-        "solution_id": "ineq.v12.imosl1997q19.s1"
-      },
-      {
-        "case_id": "ineq.v12.gaolian2001",
-        "section": "5.10",
-        "relationship": "direct_application",
-        "reason": "现有证明的核心证书与该方法档案原理一致。",
-        "review": "AI proof-level comparison; no independent review",
-        "solution_id": "ineq.v12.gaolian2001.s1"
-      }
-    ]
-  },
-  {
-    "id": "ineq.v19.method.7.2",
+    "relationship": "direct_application",
+    "reason": "现有证明的核心证书与该方法档案原理一致。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v12.simon2018.s1"
+   },
+   {
+    "case_id": "ineq.v12.imosl1997q19",
+    "section": "5.10",
+    "relationship": "direct_application",
+    "reason": "尾和展开为 min 核后与另一核逐项比较。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v12.imosl1997q19.s1"
+   },
+   {
+    "case_id": "ineq.v12.gaolian2001",
+    "section": "5.10",
+    "relationship": "direct_application",
+    "reason": "现有证明的核心证书与该方法档案原理一致。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v12.gaolian2001.s1"
+   }
+  ]
+ },
+ {
+  "id": "ineq.v19.method.7.2",
+  "section": "7.2",
+  "name": "根的位置比较",
+  "principle": "若 G 在包含两根 u,v 的区间严格递增且 G(v)=T，则 G(u)<T ⇔ u<v；递减时反向。",
+  "proof": "严格单调性即保序；若只非减，则严格函数值差仍推出严格次序，但逆命题未必。",
+  "recognition": "两个方程难显式求根，但可比较同一函数在根处的值。",
+  "failure": "先确定共同单调区间，否则 G(t)=t² 在−2与1处不能按大小判断根次序。",
+  "case_ids": [
+   "ineq.v13.usamo1989",
+   "ineq.v14.usamo1993p1"
+  ],
+  "related_sections": [],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v13.usamo1989",
     "section": "7.2",
-    "name": "根的位置比较",
-    "principle": "若 G 在包含两根 u,v 的区间严格递增且 G(v)=T，则 G(u)<T ⇔ u<v；递减时反向。",
-    "proof": "严格单调性即保序；若只非减，则严格函数值差仍推出严格次序，但逆命题未必。",
-    "recognition": "两个方程难显式求根，但可比较同一函数在根处的值。",
-    "failure": "先确定共同单调区间，否则 G(t)=t² 在−2与1处不能按大小判断根次序。",
-    "case_ids": [
-      "ineq.v13.usamo1989",
-      "ineq.v14.usamo1993p1"
-    ],
-    "related_sections": [],
-    "review": "AI re-derived; not independently reviewed",
-    "teaching": "case-based research hypothesis",
-    "case_relations": [
-      {
-        "case_id": "ineq.v13.usamo1989",
-        "section": "7.2",
-        "relationship": "direct_application",
-        "reason": "利用共同单调函数比较根位置。",
-        "review": "AI proof-level comparison; no independent review",
-        "solution_id": "ineq.v13.usamo1989.s1"
-      },
-      {
-        "case_id": "ineq.v14.usamo1993p1",
-        "section": "7.2",
-        "relationship": "direct_application",
-        "reason": "利用共同单调函数比较根位置。",
-        "review": "AI proof-level comparison; no independent review",
-        "solution_id": "ineq.v14.usamo1993p1.s1"
-      }
-    ]
-  },
-  {
-    "id": "ineq.v19.method.8.7",
+    "relationship": "direct_application",
+    "reason": "利用共同单调函数比较根位置。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v13.usamo1989.s1"
+   },
+   {
+    "case_id": "ineq.v14.usamo1993p1",
+    "section": "7.2",
+    "relationship": "direct_application",
+    "reason": "利用共同单调函数比较根位置。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v14.usamo1993p1.s1"
+   }
+  ]
+ },
+ {
+  "id": "ineq.v19.method.8.7",
+  "section": "8.7",
+  "name": "循环分式恒等式",
+  "principle": "a,b,c>0，abc=1 时 Σ_cyc 1/(1+a+ab)=1。多元正数乘积1时，完整循环前缀乘积分母倒数之和为1。",
+  "proof": "三元统一分母1+a+ab，分子1,a,ab；多元令 P₁=1,P_{i+1}=P_i x_i，则分母=(ΣP_j)/P_i。",
+  "recognition": "乘积约束使循环分母可统一。",
+  "failure": "短前缀通常不是恒等1；允许负数时可能分母为0。",
+  "case_ids": [
+   "ineq.v15.russian2004",
+   "ineq.v15.mrj253",
+   "ineq.v1.usamo1997"
+  ],
+  "related_sections": [
+   "8.8"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v15.russian2004",
     "section": "8.7",
-    "name": "循环分式恒等式",
-    "principle": "a,b,c>0，abc=1 时 Σ_cyc 1/(1+a+ab)=1。多元正数乘积1时，完整循环前缀乘积分母倒数之和为1。",
-    "proof": "三元统一分母1+a+ab，分子1,a,ab；多元令 P₁=1,P_{i+1}=P_i x_i，则分母=(ΣP_j)/P_i。",
-    "recognition": "乘积约束使循环分母可统一。",
-    "failure": "短前缀通常不是恒等1；允许负数时可能分母为0。",
-    "case_ids": [
-      "ineq.v15.russian2004",
-      "ineq.v15.mrj253",
-      "ineq.v1.usamo1997"
-    ],
-    "related_sections": [
-      "8.8"
-    ],
-    "review": "AI re-derived; not independently reviewed",
-    "teaching": "case-based research hypothesis",
-    "case_relations": [
-      {
-        "case_id": "ineq.v15.russian2004",
-        "section": "8.7",
-        "relationship": "direct_application",
-        "reason": "现有证明的核心证书与该方法档案原理一致。",
-        "review": "AI proof-level comparison; no independent review",
-        "solution_id": "ineq.v15.russian2004.s1"
-      },
-      {
-        "case_id": "ineq.v15.mrj253",
-        "section": "8.7",
-        "relationship": "direct_application",
-        "reason": "现有证明的核心证书与该方法档案原理一致。",
-        "review": "AI proof-level comparison; no independent review",
-        "solution_id": "ineq.v15.mrj253.s1"
-      },
-      {
-        "case_id": "ineq.v1.usamo1997",
-        "section": "8.7",
-        "relationship": "source_section_only",
-        "reason": "原书出现于本节，证明为立方和因式与共同分母，不使用循环前缀乘积恒等式。",
-        "review": "AI proof-level comparison; no independent review"
-      }
-    ]
-  },
-  {
-    "id": "ineq.v19.method.8.9",
+    "relationship": "direct_application",
+    "reason": "现有证明的核心证书与该方法档案原理一致。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v15.russian2004.s1"
+   },
+   {
+    "case_id": "ineq.v15.mrj253",
+    "section": "8.7",
+    "relationship": "direct_application",
+    "reason": "现有证明的核心证书与该方法档案原理一致。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v15.mrj253.s1"
+   },
+   {
+    "case_id": "ineq.v1.usamo1997",
+    "section": "8.7",
+    "relationship": "source_section_only",
+    "reason": "原书出现于本节，证明为立方和因式与共同分母，不使用循环前缀乘积恒等式。",
+    "review": "AI proof-level comparison; no independent review"
+   }
+  ]
+ },
+ {
+  "id": "ineq.v19.method.8.9",
+  "section": "8.9",
+  "name": "三元交错多项式",
+  "principle": "交错齐次多项式含 Δ=(a−b)(b−c)(c−a)。三次商为常数；四次商为常数倍(a+b+c)。Polish 1952 P3 表达式为四次而非三次，恰为 Δ(a+b+c)。",
+  "proof": "交换相等变量得零，各差因子整除且互素；商对称，次数决定形式，代入(0,1,2)定系数。",
+  "recognition": "交换两变量变号；检查相等超平面与总次数。",
+  "failure": "仅循环对称不必交错；a³+b³+c³不含Δ。",
+  "case_ids": [
+   "ineq.v15.polish1952",
+   "ineq.v15.turkey2022p4"
+  ],
+  "related_sections": [
+   "8.10"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v15.polish1952",
     "section": "8.9",
-    "name": "三元交错多项式",
-    "principle": "交错齐次多项式含 Δ=(a−b)(b−c)(c−a)。三次商为常数；四次商为常数倍(a+b+c)。Polish 1952 P3 表达式为四次而非三次，恰为 Δ(a+b+c)。",
-    "proof": "交换相等变量得零，各差因子整除且互素；商对称，次数决定形式，代入(0,1,2)定系数。",
-    "recognition": "交换两变量变号；检查相等超平面与总次数。",
-    "failure": "仅循环对称不必交错；a³+b³+c³不含Δ。",
-    "case_ids": [
-      "ineq.v15.polish1952",
-      "ineq.v15.turkey2022p4"
-    ],
-    "related_sections": [
-      "8.10"
-    ],
-    "review": "AI re-derived; not independently reviewed",
-    "teaching": "case-based research hypothesis",
-    "case_relations": [
-      {
-        "case_id": "ineq.v15.polish1952",
-        "section": "8.9",
-        "relationship": "direct_application",
-        "reason": "现有证明的核心证书与该方法档案原理一致。",
-        "review": "AI proof-level comparison; no independent review",
-        "solution_id": "ineq.v15.polish1952.s1"
-      },
-      {
-        "case_id": "ineq.v15.turkey2022p4",
-        "section": "8.9",
-        "relationship": "source_section_only",
-        "reason": "共同三次方程、韦达与驻点判根；未使用交错因式。",
-        "review": "AI proof-level comparison; no independent review"
-      }
-    ]
-  },
-  {
-    "id": "ineq.v23.method.1.8",
+    "relationship": "direct_application",
+    "reason": "现有证明的核心证书与该方法档案原理一致。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v15.polish1952.s1"
+   },
+   {
+    "case_id": "ineq.v15.turkey2022p4",
+    "section": "8.9",
+    "relationship": "source_section_only",
+    "reason": "共同三次方程、韦达与驻点判根；未使用交错因式。",
+    "review": "AI proof-level comparison; no independent review"
+   }
+  ]
+ },
+ {
+  "id": "ineq.v23.method.1.8",
+  "section": "1.8",
+  "name": "平方回收法",
+  "principle": "若 T≥0 且展开后 T²≤A+θT²（A≥0,0≤θ<1），则 T≤√[A/(1−θ)]；下界亦可由 T²≥B≥0 获得。",
+  "proof": "移项并开非负平方根。平方展开的目的不是增次数，而是制造可由条件或目标自身控制的交叉项。",
+  "recognition": "目标为正和式，题设控制乘积、二次矩或隔项比值；平方后出现同一目标的平方。",
+  "failure": "T符号不明时不能由 T²≥B 推出 T≥√B；θ≥1 时上界回收无效。等号须追踪每次估计。",
+  "case_ids": [
+   "ineq.v1.cps2012",
+   "ineq.v15.imosl2020a3"
+  ],
+  "related_sections": [],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v1.cps2012",
     "section": "1.8",
-    "name": "平方回收法",
-    "principle": "若 T≥0 且展开后 T²≤A+θT²（A≥0,0≤θ<1），则 T≤√[A/(1−θ)]；下界亦可由 T²≥B≥0 获得。",
-    "proof": "移项并开非负平方根。平方展开的目的不是增次数，而是制造可由条件或目标自身控制的交叉项。",
-    "recognition": "目标为正和式，题设控制乘积、二次矩或隔项比值；平方后出现同一目标的平方。",
-    "failure": "T符号不明时不能由 T²≥B 推出 T≥√B；θ≥1 时上界回收无效。等号须追踪每次估计。",
-    "case_ids": [
-      "ineq.v1.cps2012",
-      "ineq.v15.imosl2020a3"
-    ],
-    "related_sections": [],
-    "review": "AI re-derived; not independently reviewed",
-    "teaching": "case-based research hypothesis",
-    "case_relations": [
-      {
-        "case_id": "ineq.v1.cps2012",
-        "section": "1.8",
-        "relationship": "direct_application",
-        "reason": "展开 T² 后回收 T²/2。",
-        "review": "AI proof-level comparison; no independent review",
-        "solution_id": "ineq.v1.cps2012.s1"
-      },
-      {
-        "case_id": "ineq.v15.imosl2020a3",
-        "section": "1.8",
-        "relationship": "alternative_solution",
-        "reason": "平方后引入 U,V,Q 得下界64。",
-        "review": "AI proof-level comparison; no independent review",
-        "solution_id": "ineq.v15.imosl2020a3.v23.s1"
-      }
-    ]
-  },
-  {
-    "id": "ineq.v23.method.3.12",
+    "relationship": "direct_application",
+    "reason": "展开 T² 后回收 T²/2。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v1.cps2012.s1"
+   },
+   {
+    "case_id": "ineq.v15.imosl2020a3",
+    "section": "1.8",
+    "relationship": "alternative_solution",
+    "reason": "平方后引入 U,V,Q 得下界64。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v15.imosl2020a3.v23.s1"
+   }
+  ]
+ },
+ {
+  "id": "ineq.v23.method.3.12",
+  "section": "3.12",
+  "name": "Bernoulli 乘积补余",
+  "principle": "若 r_i∈[0,1]，则 ∏r_i≥Σr_i−(m−1)，等价于 1−∏r_i≤Σ(1−r_i)。",
+  "proof": "二元式 uv−u−v+1=(1−u)(1−v)≥0，归纳时中间乘积仍在[0,1]。等号当且仅当至多一个 r_i<1。",
+  "recognition": "乘积约束与小数部分、区间变量的和同时出现；保留一个主元后控制其余乘积。",
+  "failure": "超出区间不能无条件使用，如 r_1=2,r_2=0，0<1。",
+  "case_ids": [
+   "ineq.v13.cwmi2018p2",
+   "ineq.v18.rmm2010p2"
+  ],
+  "related_sections": [],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v13.cwmi2018p2",
     "section": "3.12",
-    "name": "Bernoulli 乘积补余",
-    "principle": "若 r_i∈[0,1]，则 ∏r_i≥Σr_i−(m−1)，等价于 1−∏r_i≤Σ(1−r_i)。",
-    "proof": "二元式 uv−u−v+1=(1−u)(1−v)≥0，归纳时中间乘积仍在[0,1]。等号当且仅当至多一个 r_i<1。",
-    "recognition": "乘积约束与小数部分、区间变量的和同时出现；保留一个主元后控制其余乘积。",
-    "failure": "超出区间不能无条件使用，如 r_1=2,r_2=0，0<1。",
-    "case_ids": [
-      "ineq.v13.cwmi2018p2",
-      "ineq.v18.rmm2010p2"
-    ],
-    "related_sections": [],
-    "review": "AI re-derived; not independently reviewed",
-    "teaching": "case-based research hypothesis",
-    "case_relations": [
-      {
-        "case_id": "ineq.v13.cwmi2018p2",
-        "section": "3.12",
-        "relationship": "alternative_solution",
-        "reason": "最大元之外的余数乘积下界。",
-        "review": "AI proof-level comparison; no independent review",
-        "solution_id": "ineq.v13.cwmi2018p2.v23.s1"
-      },
-      {
-        "case_id": "ineq.v18.rmm2010p2",
-        "section": "3.12",
-        "relationship": "auxiliary_application",
-        "reason": "锐性构造中控制平均与乘积差。",
-        "review": "AI proof-level comparison; no independent review",
-        "solution_id": "ineq.v18.rmm2010p2.v23.s1"
-      }
-    ]
-  },
-  {
-    "id": "ineq.v23.method.4.4",
+    "relationship": "alternative_solution",
+    "reason": "最大元之外的余数乘积下界。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v13.cwmi2018p2.v23.s1"
+   },
+   {
+    "case_id": "ineq.v18.rmm2010p2",
+    "section": "3.12",
+    "relationship": "auxiliary_application",
+    "reason": "锐性构造中控制平均与乘积差。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v18.rmm2010p2.v23.s1"
+   }
+  ]
+ },
+ {
+  "id": "ineq.v23.method.4.4",
+  "section": "4.4",
+  "name": "局部多项式证书",
+  "principle": "若题设固定 Σx_i^j（0≤j≤d），且可在每个变量的真实可行域构造 P(x)≤f(x)≤Q(x)，其中 P,Q 次数≤d，则 Σf 的上下界由这些矩确定。",
+  "proof": "逐项求和；等号要求每项局部余量为零且满足原矩约束。IMOSL 2010 A2 用其余三项柯西推出[0,3]，再用两个二次证书夹住四次目标。",
+  "recognition": "目标高次，条件低次矩固定；先从等号候选反推多项式接触点及重根。",
+  "failure": "局部证书不能越出已证区间；共同零点未必满足矩条件，故上界未必锐。",
+  "case_ids": [
+   "ineq.v11.imosl2010"
+  ],
+  "related_sections": [],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v11.imosl2010",
     "section": "4.4",
-    "name": "局部多项式证书",
-    "principle": "若题设固定 Σx_i^j（0≤j≤d），且可在每个变量的真实可行域构造 P(x)≤f(x)≤Q(x)，其中 P,Q 次数≤d，则 Σf 的上下界由这些矩确定。",
-    "proof": "逐项求和；等号要求每项局部余量为零且满足原矩约束。IMOSL 2010 A2 用其余三项柯西推出[0,3]，再用两个二次证书夹住四次目标。",
-    "recognition": "目标高次，条件低次矩固定；先从等号候选反推多项式接触点及重根。",
-    "failure": "局部证书不能越出已证区间；共同零点未必满足矩条件，故上界未必锐。",
-    "case_ids": [
-      "ineq.v11.imosl2010"
-    ],
-    "related_sections": [],
-    "review": "AI re-derived; not independently reviewed",
-    "teaching": "case-based research hypothesis",
-    "case_relations": [
-      {
-        "case_id": "ineq.v11.imosl2010",
-        "section": "4.4",
-        "relationship": "alternative_solution",
-        "reason": "两个局部因式证书，低次矩求和。",
-        "review": "AI proof-level comparison; no independent review",
-        "solution_id": "ineq.v11.imosl2010.v23.s1"
-      }
-    ]
-  },
-  {
-    "id": "ineq.v23.method.7.6",
+    "relationship": "alternative_solution",
+    "reason": "两个局部因式证书，低次矩求和。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v11.imosl2010.v23.s1"
+   }
+  ]
+ },
+ {
+  "id": "ineq.v23.method.7.6",
+  "section": "7.6",
+  "name": "优超与弱主序",
+  "principle": "降序向量 b,c 若所有前缀和 B_m≤C_m，则对递增凸函数 f 有 Σf(b_i)≤Σf(c_i)；若总和相同则不要求 f 递增。",
+  "proof": "对每个阈值 t，Σ(b_i−t)_+=max_m(B_m−mt)≤对应 c 的和。取包含全部分量的区间，在有限分量节点对 f 作分段线性插值；凸性使斜率增量非负，递增性使初始斜率非负。表示为常数+线性项+非负折线核，逐项比较即得。总和相等时线性项抵消。",
+  "recognition": "对称函数和、排序后的前缀约束、集中质量；先确认函数凸区间。",
+  "failure": "弱主序不能用于任意凸函数，如 b=(0),c=(1),f(t)=−t；凸性跨越拐点需分段。",
+  "case_ids": [
+   "ineq.v13.imo1999p2",
+   "ineq.v18.csemo2014p4"
+  ],
+  "related_sections": [],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v13.imo1999p2",
     "section": "7.6",
-    "name": "优超与弱主序",
-    "principle": "降序向量 b,c 若所有前缀和 B_m≤C_m，则对递增凸函数 f 有 Σf(b_i)≤Σf(c_i)；若总和相同则不要求 f 递增。",
-    "proof": "对每个阈值 t，Σ(b_i−t)_+=max_m(B_m−mt)≤对应 c 的和。取包含全部分量的区间，在有限分量节点对 f 作分段线性插值；凸性使斜率增量非负，递增性使初始斜率非负。表示为常数+线性项+非负折线核，逐项比较即得。总和相等时线性项抵消。",
-    "recognition": "对称函数和、排序后的前缀约束、集中质量；先确认函数凸区间。",
-    "failure": "弱主序不能用于任意凸函数，如 b=(0),c=(1),f(t)=−t；凸性跨越拐点需分段。",
-    "case_ids": [
-      "ineq.v13.imo1999p2",
-      "ineq.v18.csemo2014p4"
-    ],
-    "related_sections": [],
-    "review": "AI re-derived; not independently reviewed",
-    "teaching": "case-based research hypothesis",
-    "case_relations": [
-      {
-        "case_id": "ineq.v13.imo1999p2",
-        "section": "7.6",
-        "relationship": "alternative_solution",
-        "reason": "半区间凸性，按最大项是否超过1/2分类。",
-        "review": "AI proof-level comparison; no independent review",
-        "solution_id": "ineq.v13.imo1999p2.v23.s1"
-      },
-      {
-        "case_id": "ineq.v18.csemo2014p4",
-        "section": "7.6",
-        "relationship": "alternative_solution",
-        "reason": "对数前缀比较与递增凸指数函数。",
-        "review": "AI proof-level comparison; no independent review",
-        "solution_id": "ineq.v18.csemo2014p4.v23.s1"
-      }
-    ]
-  }
+    "relationship": "alternative_solution",
+    "reason": "半区间凸性，按最大项是否超过1/2分类。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v13.imo1999p2.v23.s1"
+   },
+   {
+    "case_id": "ineq.v18.csemo2014p4",
+    "section": "7.6",
+    "relationship": "alternative_solution",
+    "reason": "对数前缀比较与递增凸指数函数。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v18.csemo2014p4.v23.s1"
+   }
+  ]
+ },
+ {
+  "id": "ineq.v212.method.4.1",
+  "section": "4.1",
+  "name": "切线法与等号点局部线性化",
+  "principle": "在等号点 t₀ 取 y=f(t) 的切线 L(t)=f(t₀)+f′(t₀)(t−t₀)；若在目标区间上 f−L 保号，则 Σf(x_i) 可用 ΣL 控制。利用约束的 Σ(x_i−t₀)=0，一次偏差消失。",
+  "proof": "对 f−L 保留精确余式：若 f−L≥0 且 t₀ 是给定约束下的等号值，则 Σf(x_i)≥ΣL(x_i)=nf(t₀)+f′(t₀)Σ(x_i−t₀)=nf(t₀)。证全局关键在于因式分解 f−L=(t−t₀)²g(t) 且 g 在目标区间非负。例：russian2003 的 f=(3t−1)/(1−t²),t₀=1/3，取 L(t)=(27/8)(t−1/3)，则 f−L=(3t−1)²(3t+1)/[8(1−t²)]≥0；balkan1984 的 f=t/(2−t),t₀=m，差=2(t−m)²/[(2−t)(2−m)²]≥0。求和后一次偏差为0，得所证下界。反向（上界）则以 f−L≤0 同理。",
+  "recognition": "目标可拆成 Σf(x_i)；约束给 Σx_i 或 Σx_i²；等号构型对称且能先猜出 t₀。分母为二次时切线差常能配成平方；f 的切线系数的分母常由 f(t₀) 直接反推。",
+  "failure": "切线放缩必须在整个目标区间上保号；若 g 变号则局部切线界不能全局使用。例如 f(t)=t²(t−3) 在 t₀=0 的切线是0，而 f 在(0,3)为负、在t>3为正，故不能据此得全局 f≥L。另需检查 t₀ 在定义域内、分母不为0，以及等号条件与约束相容。",
+  "case_ids": [
+   "ineq.v11.russian2003",
+   "ineq.v11.balkan1984",
+   "ineq.v11.iran2021",
+   "ineq.v11.japan1997"
+  ],
+  "related_sections": [
+   "4.2",
+   "4.4"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v11.russian2003",
+    "section": "4.1",
+    "relationship": "direct_application",
+    "reason": "局部切线差 (3t−1)²(3t+1)/[8(1−t²)]≥0，一次偏差求和为0。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v11.russian2003.s2"
+   },
+   {
+    "case_id": "ineq.v11.balkan1984",
+    "section": "4.1",
+    "relationship": "direct_application",
+    "reason": "在 m=1/n 处做局部切线，差为 2(t−m)²/[(2−t)(2−m)²]。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v11.balkan1984.s3"
+   },
+   {
+    "case_id": "ineq.v11.iran2021",
+    "section": "4.1",
+    "relationship": "direct_application",
+    "reason": "在 t=1 处的切线界乘相邻正变量后循环求和。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v11.iran2021.s1"
+   },
+   {
+    "case_id": "ineq.v11.japan1997",
+    "section": "4.1",
+    "relationship": "direct_application",
+    "reason": "归一化后对 1/D(t) 在 t=1 处作切线界，差平方非负。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v11.japan1997.s1"
+   }
+  ]
+ },
+ {
+  "id": "ineq.v212.method.2.4",
+  "section": "2.4",
+  "name": "配权柯西与共享分组",
+  "principle": "对任意正权 w_i， (Σx_i)²≤(Σw_i)(Σx_i²/w_i)。也可写成 (Σx_i)²/(Σw_i)≤Σx_i²/w_i。权的选取使已知二次和、约束或通分后的分母匹配。",
+  "proof": "写 x_i=(x_i/√w_i)·√w_i，直接用柯西得 (Σx_i)²≤(Σw_i)(Σx_i²/w_i)。差的恒等式为 (Σw_i)(Σx_i²/w_i)−(Σx_i)²=Σ_{i<j}(x_iw_j−x_jw_i)²/(w_iw_j)≥0。等号 iff x_i/w_i 为常数；若有些 w_i=0 需单独极限/删除。Turkey 2023 中取共享 A=a²+3d²,B=b²+2c²,U=A+B,V=2A+3B，得 (a+b)²/U≤a²/A+b²/B 与 6(c+d)²/V≤3d²/A+2c²/B；两左项乘积≤1 给原式≥6。CMO 2003 以 ab,cd 为权分组四个平方，展开用单位圆条件及 ab+cd=1 消交叉项。",
+  "recognition": "题面含 (a+b+…)²、多个二次和、乘积约束或分母 ab+cd。已知部分二次总量时，先分组并选权让权和恰好是约束；等式常在海森点或给定条件。",
+  "failure": "权必须为正（零权要单独处理）；任意选取的权只能给一个界，不一定锐。等号需同时满足两组柯西的比例条件与其余不等式；只看单组等号会误判。权与分母不匹配时会出现无法由约束控制的剩余交叉项。",
+  "case_ids": [
+   "ineq.v1.turkey2023",
+   "ineq.v1.cmo2003"
+  ],
+  "related_sections": [
+   "1.1",
+   "2.1",
+   "2.4"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v1.turkey2023",
+    "section": "2.4",
+    "relationship": "direct_application",
+    "reason": "把两平方和拆成共享分组 A=a²+3d²,B=b²+2c²，按 A,B 配权柯西。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v1.turkey2023.s1"
+   },
+   {
+    "case_id": "ineq.v1.cmo2003",
+    "section": "2.4",
+    "relationship": "direct_application",
+    "reason": "以 ab,cd 为权，把四个平方拆成前二/后二两组配权柯西。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v1.cmo2003.s1"
+   }
+  ]
+ },
+ {
+  "id": "ineq.v212.method.5.2",
+  "section": "5.2",
+  "name": "阿贝尔变换与单调权/前缀和",
+  "principle": "设 A_k=Σ_{i≤k}b_i，则 Σ_{i=1}^n b_ic_i=A_nc_n+Σ_{k=1}^{n−1}A_k(c_k−c_{k+1})。若 c 单调（差定号）且 A_k 符号统一，则加权和可由前缀估计控制；反向可把带阶梯权重的和化成差分。",
+  "proof": "由 b_i=A_i−A_{i−1} (A_0=0)，Σ b_ic_i=Σ(A_i−A_{i−1})c_i=A_nc_n+Σ A_i(c_i−c_{i+1})。例如 korea2016 把递减的 a_i 写成 a_i=Σ_{j≥i}(a_j−a_{j+1})（a_{n+1}=0），交换和得 Σa_ib_i=Σ_j(a_j−a_{j+1})B_j≤MΣ_j(a_j−a_{j+1})=MΣa_i。russian2000 中 t_i=x_i¹³−x_i 的前缀和 T_k≥0（t 的符号先正后负，总和0），而 y_k−y_{k+1}<0，故 Σt_i y_i=ΣT_k(y_k−y_{k+1})<0。ctst2017 令 A_k=2⌊kx⌋−(2k−1)x，B_k=k/[(2k−1)⌊kx⌋] 严格递减，只需证前缀ΣA≥0；Abel 求和把原差式化为非负前缀×差分。cwmi2016 取 b_i=a_iS_i，前缀≤S_i²，c_i=Σ_{j≥i}a_j² 的差=a_i²≥0。",
+  "recognition": "出现 Σa_ib_i，其中 a 单调/有阶梯、b 的前缀和可估；或想用差分权重把复杂权重归一到前缀界；序列单调性、符号变化（先正后负）都提示 Abel。",
+  "failure": "若 b_i 不单调，差分不定号则 Abel 恒等式的两项无法逐项判号；前缀和可能为负而符号不统一。边界项 A_nc_n 不能遗漏；使用 `Σa_ib_i≤...` 时需确认非负方向，不能把差分符号忽略。",
+  "case_ids": [
+   "ineq.v12.russian2000",
+   "ineq.v12.korea2016",
+   "ineq.v14.ctst2017p2",
+   "ineq.v11.cwmi2016"
+  ],
+  "related_sections": [
+   "5.3",
+   "5.10"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v12.russian2000",
+    "section": "5.2",
+    "relationship": "direct_application",
+    "reason": "令 t_i=x_i¹³−x_i，前缀 T_k≥0；Abel 恒等式把 Σt_i y_i 转为 ΣT_k(y_k−y_{k+1})，差分负。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v12.russian2000.s1"
+   },
+   {
+    "case_id": "ineq.v12.korea2016",
+    "section": "5.2",
+    "relationship": "direct_application",
+    "reason": "令 a_{n+1}=0，按阶梯差 a_j−a_{j+1} 做 Abel 展开，用 B_j≤Mj 得界。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v12.korea2016.s1"
+   },
+   {
+    "case_id": "ineq.v14.ctst2017p2",
+    "section": "5.2",
+    "relationship": "direct_application",
+    "reason": "差式写 ΣA_kB_k 且 B_k 严格递减，只需前缀 A 非负；Abel 求和把问题化为前缀估计。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v14.ctst2017p2.s1"
+   },
+   {
+    "case_id": "ineq.v11.cwmi2016",
+    "section": "5.2",
+    "relationship": "direct_application",
+    "reason": "取 b_i=a_iS_i（前缀 B_i≤S_i²）、c_i=Σ_{j≥i}a_j² 递减且差=a_i²；Abel 恒等式给上界。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v11.cwmi2016.v23.s1"
+   }
+  ]
+ },
+ {
+  "id": "ineq.v212.method.3.5",
+  "section": "3.5",
+  "name": "Schur 不等式：差式分解与等号",
+  "principle": "对 a,b,c≥0，三次 Schur: Σ_cyc a(a−b)(a−c)≥0；等价 a³+b³+c³+3abc≥Σ_sym a²b。更一般地，Σ a^r(a−b)(a−c)≥0（r>0，非负变量，适当齐次）。等号 a=b=c 或 (t,t,0) 的排列（三次情形）。",
+  "proof": "不妨 a≥b≥c≥0。三次情形恒等式 Σa(a−b)(a−c)=(a−b)²(a+b−c)+c(a−c)(b−c)≥0，因 a+b−c≥0 且 c≥0,(a−c)(b−c)≥0。等号：若 c>0 则需 a=b=c；若 c=0 则 (a−b)²(a+b)=0 给 a=b。四次形式 Σa²(a−b)(a−c)≥0 同理（或把 r 的证明按 a≥b≥c 分类）。应用：IMO2000P2 比值换元 a=x/y 后为 Schur；gaolian2005p2 的分式柯西后出现四次 Σa²(a−b)(a−c)。",
+  "recognition": "对称/循环齐次式在通分或代入换元后出现 Σa(a−b)(a−c) 或 a³+3abc−Σ_sym a²b；等号形状为全等或退化 (t,t,0)；变量非负且次数≥3。也可用 uvw/pqr 转为判别式。",
+  "failure": "变量必须非负；允许负数时失败：a=2,b=1,c=−1 时 Σa(a−b)(a−c)=−2<0。等号条件也不能照搬到有正变量限制或附加条件的情形；变量带约束时需重新检查。",
+  "case_ids": [
+   "ineq.v11.imo2000p2",
+   "ineq.v17.gaolian2005p2"
+  ],
+  "related_sections": [
+   "3.6",
+   "5.8",
+   "5.9"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v11.imo2000p2",
+    "section": "3.5",
+    "relationship": "direct_application",
+    "reason": "令 a=x/y 等，把原式化为三次 Schur 型 Σx(x−y)(x−z)≥0。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v11.imo2000p2.s1"
+   },
+   {
+    "case_id": "ineq.v17.gaolian2005p2",
+    "section": "3.5",
+    "relationship": "direct_application",
+    "reason": "分式柯西后出现 A²−pD=Σa²(a−b)(a−c)，用四次 Schur 型非负性。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v17.gaolian2005p2.v19.s1"
+   }
+  ]
+ },
+ {
+  "id": "ineq.v212.method.2.1",
+  "section": "2.1",
+  "name": "主动选择平方分子与分式柯西",
+  "principle": "分式柯西（Titu）：对 u_i>0，Σu_i²/v_i≥(Σu_i)²/Σv_i。遇到分式时，先乘除以适当因子把分子改写成完全平方（或使分子之和由已知约束控制），分母之和要能简化为单一量。",
+  "proof": "由 Cauchy (Σ(u_i/√v_i)√v_i)²≤(Σu_i²/v_i)(Σv_i) 即得。等号当 u_i/v_i 全相等。例：IMO1995P2 用 abc=1 把 1/(a³(b+c))=(bc)²/[a(b+c)]，q=ab+bc+ca，分子和 q²、分母和 2q，q/2≥3/2。Korea2009 令 x=a/c,y=b/a,z=c/b（xyz=1）得 Σx²/(x+y)≥(Σx)/2≥3/2。Korea2012 的第二解用 (y+√zx+z)²≤(xy+2x²)(y+x+z²/x) 分式柯西成 x²/(xy+xz+z²)。",
+  "recognition": "分子分母次数不平衡（如 1/a³(b+c)）、约束 abc=1、希望 Σ(分子)²/Σ分母；先选 u_i 让 u_i² 与分母可乘成已知量，v_i 用已知总和。",
+  "failure": "u_i,v_i 都要为正；乘除因子必须在整个定义域非零（如 bc=1/a 需 a>0）。选择的分子若不闭合（Σu 或 Σv 不能由约束给出）则只是形式；等号需验证全部条件同时成立。",
+  "case_ids": [
+   "ineq.v1.korea2012",
+   "ineq.v1.imo1995p2",
+   "ineq.v1.korea2009",
+   "ineq.v1.nordic2005",
+   "ineq.v11.balkan1984"
+  ],
+  "related_sections": [
+   "2.2",
+   "2.3",
+   "2.4"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v1.korea2012",
+    "section": "2.1",
+    "relationship": "direct_application",
+    "reason": "把 (2x²+xy)/(...) 的分母乘以 xy+xz+z² 配成平方，两次柯西后分母和=S²。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v1.korea2012.s2"
+   },
+   {
+    "case_id": "ineq.v1.imo1995p2",
+    "section": "2.1",
+    "relationship": "direct_application",
+    "reason": "abc=1 令 1/a=bc，写成 (bc)²/[a(b+c)]，分子和为 q²、分母和为 2q。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v1.imo1995p2.s1"
+   },
+   {
+    "case_id": "ineq.v1.korea2009",
+    "section": "2.1",
+    "relationship": "direct_application",
+    "reason": "比值换元 x=a/c,y=b/a,z=c/b 后化为 Σx²/(x+y)，再用 Titu 与 AM–GM。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v1.korea2009.s1"
+   },
+   {
+    "case_id": "ineq.v1.nordic2005",
+    "section": "2.1",
+    "relationship": "direct_application",
+    "reason": "Σ2a²/(b+c) 的分母写 b+c，分子 2a² 直接让 Titu 给 S²/S=S。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v1.nordic2005.s1"
+   },
+   {
+    "case_id": "ineq.v11.balkan1984",
+    "section": "2.1",
+    "relationship": "direct_application",
+    "reason": "利用 a/(2−a)=2/(2−a)−1 选 (√2a)² 型分子，Titu 给 2n²/(2n−1)−n。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v11.balkan1984.s2"
+   }
+  ]
+ },
+ {
+  "id": "ineq.v212.method.4.2",
+  "section": "4.2",
+  "name": "截线法与端点/重根证书",
+  "principle": "不在等号点作切线，而用穿过两个已知/可猜构型点的直线 L(t)（截线）；若在目标区间 f−L 的符号由双根/端点因式控制，则求和得全局界。截线的两个接触点同时给出等号条件。",
+  "proof": "若 f(t)−L(t)=C·t^α(t−t₁)²(t−t₂)²⋯·g(t) 且 g 在区间保号，即可逐项放缩。Korea2011 在 [0,1]：L=(t+2)/18 过 t=0 与1，差=t(t−1)²/[18(t²−4t+9)]≥0。CWMI2004 的 t≥−1：t³+1−(3/4)t=(t+1)(2t−1)²/4≥0；取 t=−1 和1/2 两个值给出 k 的上下界，证书证明候选成立。USAMO2017 的 t≥0：1/(t³+4)−(1/4−t/12)=t(t+1)(t−2)²/[12(t³+4)]≥0；乘 a_i 求和后原和≥1−(a+c)(b+d)/12≥2/3（(a+c)(b+d)≤4）。",
+  "recognition": "目标是有界区间/[0,∞)上的分离和 Σf(x_i) 与线性约束；等号可能在边界或多个点；差若有两个等高接触点则说明截线而非单点切线。两个见证值常直接锁定未知常数。",
+  "failure": "截线差的符号只在目标区间内成立；超出区间可能变号（f(t)−L(t)）。不能把端点截线当成全局凸性结论；要检查每个使用点是否在定义域内，以及是否有多个区间/分段。若截线穿过区间外的虚构根，则等号构型不可达。",
+  "case_ids": [
+   "ineq.v11.korea2011",
+   "ineq.v11.cwmi2004",
+   "ineq.v11.usamo2017"
+  ],
+  "related_sections": [
+   "4.1",
+   "4.4"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v11.korea2011",
+    "section": "4.2",
+    "relationship": "direct_application",
+    "reason": "f(t)=1/(t²−4t+9) 与端点 (0,1/9),(1,1/6) 的截线 (t+2)/18 差=t(t−1)²/[18D]≥0 (t∈[0,1])。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v11.korea2011.s1"
+   },
+   {
+    "case_id": "ineq.v11.cwmi2004",
+    "section": "4.2",
+    "relationship": "direct_application",
+    "reason": "t³+1/4−3t/4=(t+1)(2t−1)²/4≥0；两端 t=−1,1/2 是双见证，锁定唯一 k。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v11.cwmi2004.s1"
+   },
+   {
+    "case_id": "ineq.v11.usamo2017",
+    "section": "4.2",
+    "relationship": "direct_application",
+    "reason": "t≥0 时 1/(t³+4)−(1/4−t/12)=t(t+1)(t−2)²/[12(t³+4)]≥0，乘 a 循环求和。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v11.usamo2017.s1"
+   }
+  ]
+ },
+ {
+  "id": "ineq.v212.method.5.9",
+  "section": "5.9",
+  "name": "舒尔差分恒等式与差平方边界化",
+  "principle": "循环对称差常可写成 1/2Σ相邻差平方或含因子 (a−b)²(a+b−c) 的 Schur 型恒等式；把二次型转成“差平方/边平方”后，用排序、端点化、最大割或 u²≥u 的离散估计。",
+  "proof": "1/2Σcyc(a_i−a_{i+1})²=Σa_i²−Σa_ia_{i+1}。三次 Schur: Σa(a−b)(a−c)=(a−b)²(a+b−c)+c(a−c)(b−c) (a≥b≥c≥0)。Romania2000：2E=Σ相邻差²，固定其他坐标 E 对单变量凸，最大值在{0,1}ⁿ；二值环的2E=变号边数为偶数≤n，最大⌊n/2⌋。Gaolian2019：2f=a1²+a2²+a2018²+a2019²+Σ_{i=1}^{2017}(a_{i+2}−a_i)²，对差用u²≥u并望远镜。Vietnam2008设最小元平移，Q−P≥0 则 1/d²+d²/P²+2/P≥4/P≥4/Q。CWI2018 把反向边分摊，左端 =Σd_i(1/a_{i+1}−1/a_1)≤(1/(a_1a_n))Σd_i(a_1−a_{i+1})，后和为循环差平方一半。",
+  "recognition": "循环 sum 的交叉项/相邻项；目标含 max-min、排序、整数差；出现 1/2Σ(Δ)² 或希望得到差平方和；极大/极小问题常用极值点二值化/端点化。",
+  "failure": "非环形（有边界端点）时差平方恒等式多出边界项；实数差平方和 min 不能直接离s；u²≥u 只在整数/单位间隔下合法；排序只在对称情形；Schur 需非负变量。",
+  "case_ids": [
+   "ineq.v12.romania2000",
+   "ineq.v12.gaolian2019",
+   "ineq.v12.vietnam2008",
+   "ineq.v12.cmo2011p1",
+   "ineq.v12.cwmi2018"
+  ],
+  "related_sections": [
+   "5.8",
+   "5.10",
+   "8.9"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v12.romania2000",
+    "section": "5.9",
+    "relationship": "direct_application",
+    "reason": "2E=Σ(x_i−x_{i+1})²；逐坐标凸性→端点化，二值环上最大割给 floor(n/2)。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v12.romania2000.s1"
+   },
+   {
+    "case_id": "ineq.v12.gaolian2019",
+    "section": "5.9",
+    "relationship": "direct_application",
+    "reason": "2f=边界项+Σ(a_{i+2}−a_i)²；用 u²≥u 望远镜到边界，再隔板计数。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v12.gaolian2019.s1"
+   },
+   {
+    "case_id": "ineq.v12.vietnam2008",
+    "section": "5.9",
+    "relationship": "direct_application",
+    "reason": "差平方倒数和；设最小元平移到0，Q−P=z(2x+2y−z)≥0，用 1/d²+d²/P²+2/P≥4/P。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v12.vietnam2008.s1"
+   },
+   {
+    "case_id": "ineq.v12.cmo2011p1",
+    "section": "5.9",
+    "relationship": "direct_application",
+    "reason": "2E=Σ相邻差²；偶数割边，奇数用连续三项弱单调删中项不增差平方和。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v12.cmo2011p1.s1"
+   },
+   {
+    "case_id": "ineq.v12.cwmi2018",
+    "section": "5.9",
+    "relationship": "direct_application",
+    "reason": "把反向边分摊并移项，左端≤1/(a1an)Σd_i(a1−a_{i+1}) = 循环差平方和的一半/(a1an)。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v12.cwmi2018.s1"
+   }
+  ]
+ },
+ {
+  "id": "ineq.v212.method.9.7",
+  "section": "9.7",
+  "name": "示性函数、阈值层与 min 核的平方和",
+  "principle": "把 |u−v| 写成阈值 t 的示性函数差之和（整数用 Σ_t，实数用 ∫ dt），把 min(r_i,r_j) 写成层增量之和；交换有限和/积分后计数，复杂距离和化为 (A_t−B_t)² 或平方和。",
+  "proof": "整数 L≤u,v≤U 时 |u−v|=Σ_{t=L}^{U−1}|1_{u>t}−1_{v>t}|；实数用 ∫_R |1_{u>t}−1_{v>t}|dt。令 A_t=#{i:a_i>t},B_t=#{i:b_i>t}；组内距离和 Σ A_t(n−A_t)+ΣB_t(n−B_t)，跨组为 Σ[A_t(n−B_t)+B_t(n−A_t)]，差=Σ(A_t−B_t)²≥0，得 Polish1999。若 r_1≤…≤r_n，令 r_0=0，则 min(r_i,r_j)=Σ_{k≤min(i,j)}(r_k−r_{k−1})；交换得原式=Σ_k(r_k−r_{k−1})(Σ_{i=k}^n a_i)²≥0，得 CSEMO2010（也等于∫_0^∞(Σa_i1_{[0,r_i]})²dt）。",
+  "recognition": "绝对值成对差 |a_i−a_j|、组间交叉距离；min(r_i,r_j) 或阶梯核；ordered weights / rank; 解会变成数阈值计数或平方。",
+  "failure": "必须保留示性函数的两个条件（u>t 与 v>t）；漏掉下标条件会成 |1−1|=0 错式。实数不能直接用有限整数和，要积分或取足够网格；r_i 的增量需非负（单调）；min 核换序时下标≤min(i,j)别漏。",
+  "case_ids": [
+   "ineq.v16.polish1999",
+   "ineq.v16.csemo2010"
+  ],
+  "related_sections": [
+   "5.10",
+   "9.6"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v16.polish1999",
+    "section": "9.7",
+    "relationship": "direct_application",
+    "reason": "|u−v|=Σ_{t=L}^{U−1}|1_{u>t}−1_{v>t}|；组内/跨组距离和相减=Σ(A_t−B_t)²≥0。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v16.polish1999.s1"
+   },
+   {
+    "case_id": "ineq.v16.csemo2010",
+    "section": "9.7",
+    "relationship": "direct_application",
+    "reason": "min(r_i,r_j)=Σ_{k≤min(i,j)}(r_k−r_{k−1})（r排序），交换和得 Σ Δr_k(Σ_{i≥k}a_i)²≥0。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v16.csemo2010.s1"
+   }
+  ]
+ }
 ]

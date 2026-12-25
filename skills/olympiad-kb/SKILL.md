@@ -1,9 +1,9 @@
 ---
 name: olympiad-kb
-description: 查询 Olympiad-KB v2.5 中学数学竞赛知识库：真题与出处、数之谜评分、通用知识与教学操作、数竞史学代数不等式 115 节方法目录、246 道不等式研究案例（289 条推导）与 9 个数学工具、12 份方法档案；另有 342 个讲义导入候选题号位置（其中 21 条有默认可见 AI 复导证明）。用于撰写/修订/评审竞赛数学解析、比较候选解法、判断先修与认知障碍、设计脚手架、查来源与审核状态时；按需渐进检索，严格区分数学证明、教学假设与学生证据。
+description: 查询 Olympiad-KB v2.12 中学数学竞赛知识库：真题与出处、数之谜评分、通用知识与教学操作、数竞史学代数不等式 115 节方法目录、246 道不等式研究案例（289 条推导）与 9 个数学工具、20 份方法档案；另有 342 个讲义导入候选题号位置（149 条直接证明、165 条默认可用）以及 76 份数学发现研究档案、201 条四维操作、13 份跨题方法档案。用于撰写/修订/评审竞赛数学解析、比较候选解法、判断先修与认知障碍、设计脚手架、查来源与审核状态时；按需渐进检索，严格区分数学证明、教学假设与学生证据。
 ---
 
-# Olympiad-KB v2.5 · 轻量 Skill 入口
+# Olympiad-KB v2.12 · 轻量 Skill 入口
 
 本 Skill 不内嵌数据，只说明如何调用同一个仓库里的知识库。**先确认版本，再按需检索，不要一次加载整个数据目录。**
 
@@ -12,7 +12,7 @@ description: 查询 Olympiad-KB v2.5 中学数学竞赛知识库：真题与出�
 设仓库根目录为 `$S`（含 `manifest.json`、`kb.py` 的目录；本文件在 `$S/skills/olympiad-kb/`）。
 
 ```bash
-cat "$S/manifest.json"        # version（应为 2.5.0）、counts、files 指纹
+cat "$S/manifest.json"        # version（应为 2.12.0）、counts、files 指纹
 python3 "$S/kb.py" validate   # dev：结构/引用（快）
 python3 "$S/kb.py" validate --release   # 发布：counts + 全文件指纹
 python3 "$S/kb.py" stats      # 数据规模
@@ -119,3 +119,9 @@ python3 "$S/tools/build_database.py"    # 从 sources/ 两份原始 DB 重建（
 ## v2.10 跨库复收录
 
 `lecture provenance` 增加 `corroborating_bank_records`；它证明两库有相同题面，不表示最早赛事归属。互证ID可精确反查同一主档，原始出处、相关变式仍分栏。
+
+
+## v2.12 研究推进与查询补全
+
+`python tools/research_lecture.py verify|list|case <id>|tag <标签>|methods|versions` 读取 76 份数学发现研究档案；`python kb.py lecture source <source_id>`、`lecture page <source_id> <page>`、`lecture text <case_id>` 读取原始讲义；`lecture proof-versions <case_id>` 查看按题面版本绑定的证明适用范围。`lecture list/search` 默认已包含经 `primary_reference` 可用主解的 16 条记录（共165）。所有发现/教学标注均为 AI 研究假设，非独立专家认证。
+

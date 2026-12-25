@@ -1,3 +1,25 @@
+## v2.12.0 — 2026-12-25
+
+自主研究推进（v2.12 第一轮；全部为 AI 研究整理）。
+
+### Added
+- 数学发现层：`research/lecture-imports/discovery` records 23→**76**（75 occurrences / 75 canonical candidates）、四维操作 50→**201**、方法/结构标签 88→**279**、跨题方法档案 5→**13**、版本级证明 3。
+- 新增 53 份发现档案（batch2–5）：不等式 140/142/199/190/206/094、函数方程 004/024/031/036、多项式复数 045/085/091/complex-poly-l6.012；以及 038/052/007/022/192/162/185/093/099/084/013/014/016/139/062；141/145/198/197/187/202/213/218/220/035/039/088；065/072/078/082/025/032/143/144/146/203/092/complex-poly-l6.008。新增 8 份 discovery 跨题方法：equality-config-weight、convex-endpoint-chord、normalization-iteration、zero-set-injectivity、centering-moments、root-rigidity、cyclic-quadratic-extreme、extremal-limit-constant。
+- 核心不等式方法档案 12→**20**：新增 4.1 切线法、2.4 配权柯西、5.2 阿贝尔变换、3.5 Schur，以及 2.1 平方分子、4.2 截线法、5.9 舒尔差分、9.7 示性函数；`method-relations.json` 25→**52** 条（27 条 direct_application 均带 solution_id）；catalog method_research_ids 覆盖 20 节。`coverage` methods=20。
+- 新查询：`lecture source <source_id>`、`lecture page <source_id> <page>`、`lecture text <case_id>`、`lecture proof-versions <case_id>`；题集简称 lookup（易湃83 等）。
+- 新增讲义 case/issue 两个 JSON Schema；README/architecture/SKILL/coverage 文档版本同步 v2.12。
+- `validate.collect_counts` 新增 lecture_discovery_* 五个计数；manifest 500 文件。
+
+### Fixed
+- `unified.search` 的 `lecture_imports.total` 不再用截断结果计数（先用 full search 再切片）。
+- `lecture list/search` 默认视图纳入经 `primary_reference` 可用的 16 条主解（149→165；按批次 79+86），并区分 `default_proof_visible` / `proof_available`。
+- `lecture.verify` / ratings / test_v19_audit 的 SQLite 连接用 `closing()` 显式关闭。
+- `docs/coverage.md` 标题改用 `version.__version__`；architecture/SKILL/README 更新到 v2.12。
+
+### Verification
+- 88 项测试通过；`kb.py validate --release` ok；`tools/research_lecture.py verify` ok。
+- 新增内容 `independent_expert_review=false`；`discovery_status=AI reconstructed rationale; not historical attribution`；无学生实证。
+- 完整报告：`docs/content-review-v212.md`。
 
 ## v2.11.0 — 数学发现研究专项
 

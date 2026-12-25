@@ -1,5 +1,6 @@
 """Exact lookup of archived ratings. Optionally use a different read-only source."""
 import argparse, collections, json, sys, sqlite3, re
+from contextlib import closing
 from pathlib import Path
 from . import paths
 
@@ -8,7 +9,7 @@ def read(db=None):
     if db is None and not paths.RATINGS_JSONL.exists():
         db = str(paths.SOURCES / "databases" / "shuzhimi.db")
     if db:
-        with sqlite3.connect(Path(db).resolve().as_uri()+'?mode=ro',uri=True) as c:
+        with closing(sqlite3.connect(Path(db).resolve().as_uri()+'?mode=ro',uri=True)) as c:
             c.row_factory=sqlite3.Row
             t="p" if c.execute("select 1 from sqlite_master where type='table' and name='p'").fetchone() else "questions"
             yield from (dict(r) for r in c.execute('select source,source_id,raw_score,calibrated_score,difficulty from '+t+" where bank='数之谜'"))

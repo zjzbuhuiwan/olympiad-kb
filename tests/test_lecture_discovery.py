@@ -7,7 +7,18 @@ class DiscoveryTests(unittest.TestCase):
     def test_integrity(self):
         result=D["verify"](ROOT)
         self.assertTrue(result["ok"],result)
-        self.assertEqual(result["counts"],{"research_records":23,"distinct_occurrences":22,"distinct_canonical_candidates":22,"operations":50,"tags":88,"method_profiles":5,"new_version_specific_proofs":3})
+        self.assertEqual(result["counts"],{"research_records":76,"distinct_occurrences":75,"distinct_canonical_candidates":75,"operations":201,"tags":279,"method_profiles":13,"new_version_specific_proofs":3})
+    def test_v212_batch2_records(self):
+        rows,methods,tags=D["assets"](ROOT)
+        ids={r["id"] for r in rows}
+        self.assertIn("discovery.lecture24.inequality_training.140.proof.01",ids)
+        self.assertIn("discovery.basic-ineq.190",ids)
+        self.assertIn("discovery.yipai-algebra.091",ids)
+        self.assertEqual(len(rows),76)
+        self.assertEqual(len(methods),13)
+        self.assertIn("lecture-method.equality-config-weight",{m["id"] for m in methods})
+        self.assertIn("lecture-method.convex-endpoint-chord",{m["id"] for m in methods})
+        self.assertTrue(all(all(v.strip() for v in op["four_dimensions"].values()) for r in rows for op in r["operations"]))
     def test_separate_fe26_versions(self):
         rows,_,_=D["assets"](ROOT)
         found=[r for r in rows if r["occurrence_id"]=="lecture24.functional.026"]

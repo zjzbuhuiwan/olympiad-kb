@@ -1,4 +1,5 @@
 import unittest,json,pathlib,math,itertools,subprocess,sys,hashlib,sqlite3
+from contextlib import closing
 from fractions import Fraction as F
 R=pathlib.Path(__file__).resolve().parents[1]
 import sys
@@ -72,9 +73,9 @@ class Revision(unittest.TestCase):
    self.assertEqual(sum(min(i+1,j+1)*x[i]*x[j] for i in range(4) for j in range(4)),sum(sum(x[k:])**2 for k in range(4)))
   for a,b in itertools.product([F(1,3),F(1),F(2),F(5)],repeat=2):
    c=1/(a*b);self.assertEqual(1/(1+a+a*b)+1/(1+b+b*c)+1/(1+c+c*a),1)
-  self.assertEqual(len(load('method-research-v19')),12)
+  self.assertEqual(len(load('method-research-v19')),20)
  def test_db(self):
-  with sqlite3.connect(paths.SOURCES/'databases'/'shuzhimi.db') as db:
+  with closing(sqlite3.connect(paths.SOURCES/'databases'/'shuzhimi.db')) as db:
    for cid,sid in [('ineq.v18.gaolian2025p2','加试:843'),('ineq.v11.usamo2017','加试:2648')]:
     l=next(l for l in B[cid]['database_links'] if l['source_id']==sid)
     row=db.execute('select question,raw_score from questions where source_id=?',(sid,)).fetchone()

@@ -16,6 +16,7 @@ import argparse
 import hashlib
 import json
 import sys
+from contextlib import closing
 from pathlib import Path
 
 from . import paths
@@ -55,6 +56,38 @@ def visible(case, batch):
     return case.get("status") == "reviewed_ai"
 
 
+def _proof_index(allb=None):
+    allb = allb if allb is not None else load_all()
+    return {c["id"]: (bid, c) for bid, b in allb.items() for c in b["cases"]}
+
+
+def proof_available(case, batch, by_id=None, _seen=None):
+    """True when the occurrence has a directly visible proof or a verified primary_reference to one.
+
+    The legacy default view only checked direct records, hiding alias records that reuse the
+    same canonical primary proof (v2.9 review 6.2).  This keeps the direct flag separate.
+    """
+    if visible(case, batch):
+        return True
+    ref = case.get("primary_reference")
+    if not ref:
+        return False
+    if ref.startswith("ineq."):
+        from . import store
+        main = next((x for x in store.load_cases() if x["id"] == ref), None)
+        return bool(main and main.get("solutions"))
+    if by_id is None:
+        by_id = _proof_index()
+    hit = by_id.get(ref)
+    if not hit:
+        return False
+    _seen = set() if _seen is None else _seen
+    if case["id"] in _seen or ref in _seen:
+        return False
+    _seen.add(case["id"]); _seen.add(ref)
+    return proof_available(hit[1], hit[0], by_id, _seen)
+
+
 def _status(case, batch):
     return case.get("review_status") if batch == "lecture24" else case.get("status")
 
@@ -63,10 +96,11 @@ def load_identity():
     return _read(ROOT / "identity.json")
 
 
-def summary(case, batch):
+def summary(case, batch, by_id=None):
     s = {"batch": batch, "id": case["id"], "series": case.get("series"), "number": case.get("number"),
          "title": case.get("title"), "status": _status(case, batch),
-         "default_proof_visible": visible(case, batch)}
+         "default_proof_visible": visible(case, batch),
+         "proof_available": proof_available(case, batch, by_id)}
     s.update({k: case.get(k) for k in ("canonical_candidate_id", "original_source", "original_source_status", "original_bank_id", "verified_contest_label", "related_origin_label", "collection_tags", "primary_reference")})
     if batch == "lecture24":
         s["approved_proof_count"] = len(case.get("approved_proofs", []))
@@ -82,6 +116,7 @@ def summary(case, batch):
 
 def list_cases(batch=None, series=None, research=False, limit=None, collection=None):
     batches = load_all()
+    by_id = _proof_index(batches)
     out = []
     for bid in ([batch] if batch else BATCHES):
         for c in batches[bid]["cases"]:
@@ -89,9 +124,9 @@ def list_cases(batch=None, series=None, research=False, limit=None, collection=N
                 continue
             if collection and collection not in c.get("collection_tags", []):
                 continue
-            if not research and not visible(c, bid):
+            if not research and not proof_available(c, bid, by_id):
                 continue
-            out.append(summary(c, bid))
+            out.append(summary(c, bid, by_id))
     if limit is not None:
         out = out[:max(0, int(limit))]
     return out
@@ -100,6 +135,7 @@ def list_cases(batch=None, series=None, research=False, limit=None, collection=N
 def search_cases(query, batch=None, series=None, research=False, limit=None, collection=None):
     q = (query or "").casefold()
     batches = load_all()
+    by_id = _proof_index(batches)
     out = []
     for bid in ([batch] if batch else BATCHES):
         for c in batches[bid]["cases"]:
@@ -107,11 +143,11 @@ def search_cases(query, batch=None, series=None, research=False, limit=None, col
                 continue
             if collection and collection not in c.get("collection_tags", []):
                 continue
-            if not research and not visible(c, bid):
+            if not research and not proof_available(c, bid, by_id):
                 continue
             hay = json.dumps(c, ensure_ascii=False).casefold()
             if q in hay:
-                out.append(summary(c, bid))
+                out.append(summary(c, bid, by_id))
     if limit is not None:
         out = out[:max(0, int(limit))]
     return out
@@ -200,7 +236,7 @@ def verify():
     all_cases = {c["id"]: c for b in load_all().values() for c in b["cases"]}
     import sqlite3
     for bank in ("aops", "shuzhimi"):
-        with sqlite3.connect(paths.REPO_ROOT / "sources" / "databases" / (bank+".db")) as con:
+        with closing(sqlite3.connect(paths.REPO_ROOT / "sources" / "databases" / (bank+".db"))) as con:
             for m in reg["bank_matches"]:
                 if m["bank"] != bank: continue
                 result = con.execute("select question,source from questions where source_id=?", (m["source_id"],)).fetchone()
@@ -209,7 +245,7 @@ def verify():
                 elif all_cases[m["occurrence_id"]].get("original_bank_id") != m["source_id"]:
                     errors.append("case bank link mismatch "+m["occurrence_id"])
     for bank in ("aops", "shuzhimi"):
-        with sqlite3.connect((paths.REPO_ROOT / "sources" / "databases" / (bank+".db")).as_uri()+"?mode=ro", uri=True) as con:
+        with closing(sqlite3.connect((paths.REPO_ROOT / "sources" / "databases" / (bank+".db")).as_uri()+"?mode=ro", uri=True)) as con:
             for e in reg.get("related_bank_origins", []):
                 if e["bank"] != bank: continue
                 row = con.execute("select question,source from questions where source_id=?", (e["source_id"],)).fetchone()
@@ -217,7 +253,7 @@ def verify():
                     hashlib.sha256(row[0].encode()).hexdigest() != e["question_sha256"] or row[1] != e["source"]):
                     errors.append("related bank evidence mismatch "+e["occurrence_id"])
     for bank in ("aops", "shuzhimi"):
-        with sqlite3.connect((paths.REPO_ROOT / "sources" / "databases" / (bank+".db")).as_uri()+"?mode=ro", uri=True) as con:
+        with closing(sqlite3.connect((paths.REPO_ROOT / "sources" / "databases" / (bank+".db")).as_uri()+"?mode=ro", uri=True)) as con:
             for e in reg.get("corroborating_bank_records", []):
                 if e["bank"] != bank: continue
                 row = con.execute("select question,source from questions where source_id=?", (e["source_id"],)).fetchone()
@@ -263,6 +299,22 @@ def verify():
     return {"ok": not errors, "errors": errors, "batches": stats}
 
 
+# Short collection labels used in the v2.9 review (e.g. "易湃83").  These are
+# lookup aliases only; retrieved identities still come from the exact membership table.
+COLLECTION_SHORT_ALIASES = {
+    "易湃代数一百题": ("易湃", "易湃代数", "易湃代数一百题"),
+    "不等式基础真题训练": ("基础训练", "基础不等式", "不等式基础真题训练"),
+    "函数方程专题讲义": ("函数方程", "函数方程专题"),
+    "多项式专题讲义": ("多项式专题", "多项式专题讲义"),
+    "复数与多项式2025版·第六讲": ("复数与多项式第六讲", "复数与多项式2025版第六讲"),
+    "第61–80题讲义": ("第61–80题", "第61-80题"),
+    "20261031不等式专题测试": ("不等式专题测试", "20261031不等式测试"),
+    "20261031代数专题测试": ("代数专题测试", "20261031代数测试"),
+    "代数竞赛四题（2026-11）": ("代数竞赛四题",),
+    "20261107模拟联赛加试": ("模拟联赛加试", "20261107模拟联赛"),
+}
+
+
 def lookup_identity(query, full=False):
     """Exact ID / source / collection-number reverse lookup; no fuzzy identity promotion."""
     reg = load_identity()
@@ -279,6 +331,8 @@ def lookup_identity(query, full=False):
                 ids.add(canonical_by_occ[ev["occurrence_id"]])
     for m in reg["memberships"]:
         aliases = [m["occurrence_id"], m["canonical_id"], f'{m["collection"]}{m["number"]}', f'{m["collection"]} {m["number"]}']
+        for short in COLLECTION_SHORT_ALIASES.get(m["collection"], ()):
+            aliases.extend([f'{short}{m["number"]}', f'{short} {m["number"]}'])
         if q in (str(a).casefold() for a in aliases):
             ids.add(m["canonical_id"])
     allb = load_all()
@@ -324,6 +378,95 @@ def provenance(query=None):
             for key in ("bank_matches", "external_source_evidence", "related_bank_origins", "corroborating_bank_records")}
 
 
+def source_info(source_id):
+    """Original lecture source metadata (lecture24 TeX/PDF or lecture25 PDF)."""
+    for bid, b in load_all().items():
+        for s in b["sources"]:
+            if s["id"] == source_id:
+                out = dict(s); out["batch"] = bid
+                root = ROOT / bid
+                for suffix in (".json", ".tex"):
+                    cand = root / "text" / (source_id + suffix)
+                    if cand.is_file():
+                        out["text_file"] = "text/" + cand.name; break
+                if "pages" not in out and out.get("text_file", "").endswith(".json"):
+                    d = _read(root / out["text_file"]); out["pages"] = len(d.get("pages", []))
+                return out
+    raise ValueError("unknown lecture source: " + str(source_id))
+
+
+def page_text(source_id, page):
+    """Return one page of the original source text extraction (read-only).
+
+    lecture24 paged text uses a list of {page,text} objects; lecture25 uses strings.
+    """
+    s = source_info(source_id); page = int(page)
+    root = ROOT / s["batch"]
+    tp = root / "text" / (source_id + ".json")
+    if not tp.is_file():
+        raise ValueError("source has no paged text: " + source_id)
+    pages = _read(tp).get("pages", [])
+    if not (1 <= page <= len(pages)):
+        raise ValueError("page out of range 1..%d: %s" % (len(pages), page))
+    item = pages[page - 1]
+    txt = item.get("text", "") if isinstance(item, dict) else item
+    return {"source_id": source_id, "batch": s["batch"], "page": page,
+            "pages": len(pages), "text": txt}
+
+
+def case_text(case_id):
+    """Original lecture statement text with its source/page/line locator."""
+    batches = load_all()
+    for bid, b in batches.items():
+        for c in b["cases"]:
+            if c["id"] != case_id:
+                continue
+            if bid == "lecture24":
+                return {"case_id": case_id, "batch": bid,
+                        "source_records": c.get("source_records", []),
+                        "source_ids": sorted({r["source_id"] for r in c.get("source_records", [])}),
+                        "note": "lecture24 statements are exact TeX source excerpts; line locators point into text/source files."}
+            s = next((x for x in b["sources"] if x["id"] == c.get("source_id")), None)
+            if not s:
+                raise ValueError("source missing for " + case_id)
+            pages = _read(ROOT / bid / "text" / (s["id"] + ".json"))["pages"]
+            lines = []
+            for pg in range(c["page_start"], c["page_end"] + 1):
+                ls = pages[pg - 1].splitlines()
+                a = c["line_start"] - 1 if pg == c["page_start"] else 0
+                end_line = c["line_end"] if pg == c["page_end"] else len(ls)
+                lines.extend(ls[a:end_line])
+            return {"case_id": case_id, "batch": bid, "source_id": s["id"],
+                    "page_start": c["page_start"], "page_end": c["page_end"],
+                    "line_start": c["line_start"], "line_end": c["line_end"],
+                    "statement_raw": c.get("statement_raw"), "extracted_text": "\n".join(lines),
+                    "source_text_sha256": c.get("source_text_sha256"),
+                    "note": "PDF text layer is a locator, not a canonical formula transcription; check the original PDF page."}
+    raise ValueError("unknown lecture case: " + str(case_id))
+
+
+def proof_versions(case_id):
+    """Version-level proof applicability view (v2.11 statement versions + proofs)."""
+    disc = _read(ROOT / "discovery" / "cases.json")
+    recs = [r for r in disc if r.get("occurrence_id") == case_id or r.get("canonical_id") == case_id]
+    versions = [v for v in _read(ROOT / "discovery" / "statement-versions.json") if v.get("parent_id") == case_id]
+    attached = []
+    for bid, b in load_all().items():
+        for c in b["cases"]:
+            if c["id"] == case_id:
+                if bid == "lecture24":
+                    attached = [{"proof_id": p["id"], "variant": p.get("variant", "as_stated"),
+                                 "proof_origin": p.get("proof_origin")} for p in c.get("approved_proofs", [])]
+                else:
+                    if c.get("proof"):
+                        attached = [{"proof_id": case_id, "variant": "as_stated" if c.get("status") == "reviewed_ai" else c.get("status"),
+                                     "proof_origin": c.get("review")}]
+                return {"case_id": case_id, "batch": bid, "discovery_records": recs,
+                        "statement_versions": versions, "attached_proofs": attached,
+                        "notice": "Only records whose statement_scope/variant matches the requested statement version may be cited; corrected versions are not proofs of the original statement."}
+    raise ValueError("unknown lecture case: " + str(case_id))
+
+
 def combined_stats():
     m = load_manifest()
     allb = load_all()
@@ -350,6 +493,10 @@ def main(argv=None):
     sub.add_parser("collections")
     p = sub.add_parser("lookup"); p.add_argument("query"); p.add_argument("--full", action="store_true")
     p = sub.add_parser("memberships"); p.add_argument("--collection")
+    p = sub.add_parser("source"); p.add_argument("id")
+    p = sub.add_parser("page"); p.add_argument("id"); p.add_argument("page", type=int)
+    p = sub.add_parser("text"); p.add_argument("id")
+    p = sub.add_parser("proof-versions"); p.add_argument("id")
     a = parser.parse_args(argv if argv is not None else sys.argv[1:])
     try:
         if a.cmd == "stats":
@@ -379,6 +526,14 @@ def main(argv=None):
         elif a.cmd == "collections":
             from collections import Counter
             out = dict(Counter(m["collection"] for m in load_identity()["memberships"]))
+        elif a.cmd == "source":
+            out = source_info(a.id)
+        elif a.cmd == "page":
+            out = page_text(a.id, a.page)
+        elif a.cmd == "text":
+            out = case_text(a.id)
+        elif a.cmd == "proof-versions":
+            out = proof_versions(a.id)
         print(json.dumps(out, ensure_ascii=False, indent=2))
         return 0
     except ValueError as exc:
