@@ -1,5 +1,5 @@
 {
- "version": "1.0",
+ "version": "1.1",
  "created": "2026-12-25",
  "status": "AI-proposed controlled vocabulary; not independently reviewed",
  "note": "原始 record.tags 保留。canonical_tags 是合并同义/近义检索词后的受控词；tag_themes 是更粗的主题层。kind: knowledge/theory, object, operation, discovery, obligation, boundary, specific(未强行归类的叶节点).",
@@ -80,18 +80,6 @@
  ],
  "nodes": [
   {
-   "id": "柯西不等式",
-   "kind": "knowledge",
-   "theme": "不等式与比较",
-   "aliases": [
-    "两次柯西",
-    "分式柯西",
-    "加权柯西",
-    "柯西"
-   ],
-   "broader": null
-  },
-  {
    "id": "AM–GM",
    "kind": "knowledge",
    "theme": "不等式与比较",
@@ -100,82 +88,6 @@
     "严格AM–GM",
     "加权AM–GM",
     "双重AM–GM"
-   ],
-   "broader": null
-  },
-  {
-   "id": "Schur不等式",
-   "kind": "knowledge",
-   "theme": "不等式与比较",
-   "aliases": [
-    "Schur"
-   ],
-   "broader": null
-  },
-  {
-   "id": "凸性",
-   "kind": "knowledge",
-   "theme": "对称、排序与凸性",
-   "aliases": [
-    "凸函数中点",
-    "凸性",
-    "凸性端点控制",
-    "凹性",
-    "逐坐标凸性"
-   ],
-   "broader": null
-  },
-  {
-   "id": "排序与有序",
-   "kind": "operation",
-   "theme": "对称、排序与凸性",
-   "aliases": [
-    "排序",
-    "排序估计",
-    "有序条件"
-   ],
-   "broader": null
-  },
-  {
-   "id": "Newton不等式",
-   "kind": "knowledge",
-   "theme": "多项式、根与单位根",
-   "aliases": [
-    "Newton不等式"
-   ],
-   "broader": null
-  },
-  {
-   "id": "二项式与系数提取",
-   "kind": "operation",
-   "theme": "生成函数、级数与积分",
-   "aliases": [
-    "二项式",
-    "二项式展开",
-    "二项式系数",
-    "二项矩",
-    "二项系数",
-    "广义二项式"
-   ],
-   "broader": null
-  },
-  {
-   "id": "生成函数",
-   "kind": "knowledge",
-   "theme": "生成函数、级数与积分",
-   "aliases": [
-    "生成函数",
-    "生成多项式"
-   ],
-   "broader": null
-  },
-  {
-   "id": "介值定理与Rolle",
-   "kind": "knowledge",
-   "theme": "反证、构造与存在性",
-   "aliases": [
-    "Rolle定理",
-    "介值定理"
    ],
    "broader": null
   },
@@ -189,6 +101,13 @@
    "broader": null
   },
   {
+   "id": "Bernstein基",
+   "kind": "specific",
+   "theme": "多项式、根与单位根",
+   "aliases": [],
+   "broader": null
+  },
+  {
    "id": "Bessel不等式",
    "kind": "knowledge",
    "theme": "线性代数与内积",
@@ -196,6 +115,13 @@
     "Bessel",
     "Bessel不等式"
    ],
+   "broader": null
+  },
+  {
+   "id": "Frobenius范数",
+   "kind": "specific",
+   "theme": "线性代数与内积",
+   "aliases": [],
    "broader": null
   },
   {
@@ -212,212 +138,6 @@
     "张量积",
     "正定核"
    ],
-   "broader": null
-  },
-  {
-   "id": "单位根与单位圆",
-   "kind": "object",
-   "theme": "多项式、根与单位根",
-   "aliases": [
-    "单位圆",
-    "单位圆根",
-    "单位根",
-    "单位根正交",
-    "单位根求和"
-   ],
-   "broader": null
-  },
-  {
-   "id": "等号条件",
-   "kind": "obligation",
-   "theme": "等号与最优性",
-   "aliases": [
-    "两步取等",
-    "取等",
-    "端点取等",
-    "等号",
-    "等号判别",
-    "等号条件",
-    "边界等号",
-    "逐项等号"
-   ],
-   "broader": null
-  },
-  {
-   "id": "最佳常数与锐性",
-   "kind": "obligation",
-   "theme": "等号与最优性",
-   "aliases": [
-    "严格上界",
-    "严格不等式",
-    "严格增长",
-    "严格比较",
-    "最佳常数",
-    "渐近最佳常数",
-    "锐性"
-   ],
-   "broader": null
-  },
-  {
-   "id": "反证与反例",
-   "kind": "discovery",
-   "theme": "反证、构造与存在性",
-   "aliases": [
-    "反例构造",
-    "反证"
-   ],
-   "broader": null
-  },
-  {
-   "id": "归纳法",
-   "kind": "operation",
-   "theme": "归纳、递推与离散",
-   "aliases": [
-    "p+q归纳",
-    "归纳",
-    "阈值归纳"
-   ],
-   "broader": null
-  },
-  {
-   "id": "对称性",
-   "kind": "operation",
-   "theme": "对称、排序与凸性",
-   "aliases": [
-    "对称化",
-    "对称变量",
-    "对称性",
-    "对称恒等式",
-    "对称换元",
-    "对称约束",
-    "对称配对"
-   ],
-   "broader": null
-  },
-  {
-   "id": "平移与中心化",
-   "kind": "operation",
-   "theme": "换元、归一化与平移",
-   "aliases": [
-    "中心化",
-    "周期平移",
-    "平移",
-    "平移可加性",
-    "平移算子",
-    "最小元平移"
-   ],
-   "broader": null
-  },
-  {
-   "id": "平方结构与配方",
-   "kind": "operation",
-   "theme": "代数恒等式与平方结构",
-   "aliases": [
-    "局部平方余量",
-    "差平方",
-    "平方余量",
-    "平方分解",
-    "平方和",
-    "平方和分解",
-    "平方因子",
-    "平方差",
-    "平方配方",
-    "配方"
-   ],
-   "broader": null
-  },
-  {
-   "id": "换元与归一化",
-   "kind": "operation",
-   "theme": "换元、归一化与平移",
-   "aliases": [
-    "对数换元",
-    "尺度互逆",
-    "尺度归一",
-    "归一化",
-    "相位归一",
-    "系数实化",
-    "齐次化",
-    "齐次性"
-   ],
-   "broader": null
-  },
-  {
-   "id": "端点化",
-   "kind": "operation",
-   "theme": "局部放缩与比较",
-   "aliases": [
-    "端点化",
-    "端点差",
-    "端点弦",
-    "端点控制"
-   ],
-   "broader": null
-  },
-  {
-   "id": "双重计数与抽屉",
-   "kind": "discovery",
-   "theme": "组合、计数与极值",
-   "aliases": [
-    "双计数",
-    "子集双计数",
-    "容斥",
-    "抽屉",
-    "抽屉原理"
-   ],
-   "broader": null
-  },
-  {
-   "id": "交换求和与裂项",
-   "kind": "operation",
-   "theme": "生成函数、级数与积分",
-   "aliases": [
-    "Abel分部求和",
-    "交换求和",
-    "望远镜",
-    "望远镜乘积",
-    "望远镜核",
-    "裂项"
-   ],
-   "broader": null
-  },
-  {
-   "id": "积分与导数",
-   "kind": "knowledge",
-   "theme": "生成函数、级数与积分",
-   "aliases": [
-    "对数导数",
-    "导数",
-    "积分",
-    "积分估计",
-    "积分核"
-   ],
-   "broader": null
-  },
-  {
-   "id": "显式构造",
-   "kind": "discovery",
-   "theme": "反证、构造与存在性",
-   "aliases": [
-    "极值构型",
-    "极值构造",
-    "构造",
-    "构造恒等式"
-   ],
-   "broader": null
-  },
-  {
-   "id": "Bernstein基",
-   "kind": "specific",
-   "theme": "多项式、根与单位根",
-   "aliases": [],
-   "broader": null
-  },
-  {
-   "id": "Frobenius范数",
-   "kind": "specific",
-   "theme": "线性代数与内积",
-   "aliases": [],
    "broader": null
   },
   {
@@ -463,10 +183,28 @@
    "broader": null
   },
   {
+   "id": "Newton不等式",
+   "kind": "knowledge",
+   "theme": "多项式、根与单位根",
+   "aliases": [
+    "Newton不等式"
+   ],
+   "broader": null
+  },
+  {
    "id": "Schur上三角",
    "kind": "specific",
    "theme": "复数与几何",
    "aliases": [],
+   "broader": null
+  },
+  {
+   "id": "Schur不等式",
+   "kind": "knowledge",
+   "theme": "不等式与比较",
+   "aliases": [
+    "Schur"
+   ],
    "broader": null
   },
   {
@@ -610,6 +348,13 @@
    "broader": null
   },
   {
+   "id": "中国剩余定理",
+   "kind": "knowledge",
+   "theme": "数论与整除",
+   "aliases": [],
+   "broader": null
+  },
+  {
    "id": "临界点重数",
    "kind": "specific",
    "theme": "多项式、根与单位根",
@@ -701,6 +446,20 @@
    "broader": null
   },
   {
+   "id": "二项式与系数提取",
+   "kind": "operation",
+   "theme": "生成函数、级数与积分",
+   "aliases": [
+    "二项式",
+    "二项式展开",
+    "二项式系数",
+    "二项矩",
+    "二项系数",
+    "广义二项式"
+   ],
+   "broader": null
+  },
+  {
    "id": "互反共轭",
    "kind": "specific",
    "theme": "多项式、根与单位根",
@@ -726,6 +485,30 @@
    "kind": "specific",
    "theme": "函数、迭代与值域",
    "aliases": [],
+   "broader": null
+  },
+  {
+   "id": "交换求和与裂项",
+   "kind": "operation",
+   "theme": "生成函数、级数与积分",
+   "aliases": [
+    "Abel分部求和",
+    "交换求和",
+    "望远镜",
+    "望远镜乘积",
+    "望远镜核",
+    "裂项"
+   ],
+   "broader": null
+  },
+  {
+   "id": "介值定理与Rolle",
+   "kind": "knowledge",
+   "theme": "反证、构造与存在性",
+   "aliases": [
+    "Rolle定理",
+    "介值定理"
+   ],
    "broader": null
   },
   {
@@ -831,6 +614,19 @@
    "kind": "specific",
    "theme": "线性代数与内积",
    "aliases": [],
+   "broader": null
+  },
+  {
+   "id": "凸性",
+   "kind": "knowledge",
+   "theme": "对称、排序与凸性",
+   "aliases": [
+    "凸函数中点",
+    "凸性",
+    "凸性端点控制",
+    "凹性",
+    "逐坐标凸性"
+   ],
    "broader": null
   },
   {
@@ -953,6 +749,13 @@
    "broader": null
   },
   {
+   "id": "匹配平均",
+   "kind": "operation",
+   "theme": "组合、计数与极值",
+   "aliases": [],
+   "broader": null
+  },
+  {
    "id": "区域交集",
    "kind": "specific",
    "theme": "反证、构造与存在性",
@@ -985,6 +788,19 @@
    "kind": "specific",
    "theme": "函数、迭代与值域",
    "aliases": [],
+   "broader": null
+  },
+  {
+   "id": "单位根与单位圆",
+   "kind": "object",
+   "theme": "多项式、根与单位根",
+   "aliases": [
+    "单位圆",
+    "单位圆根",
+    "单位根",
+    "单位根正交",
+    "单位根求和"
+   ],
    "broader": null
   },
   {
@@ -1114,10 +930,33 @@
    "broader": null
   },
   {
+   "id": "双重计数与抽屉",
+   "kind": "discovery",
+   "theme": "组合、计数与极值",
+   "aliases": [
+    "双计数",
+    "子集双计数",
+    "容斥",
+    "抽屉",
+    "抽屉原理"
+   ],
+   "broader": null
+  },
+  {
    "id": "反自反多项式",
    "kind": "specific",
    "theme": "多项式、根与单位根",
    "aliases": [],
+   "broader": null
+  },
+  {
+   "id": "反证与反例",
+   "kind": "discovery",
+   "theme": "反证、构造与存在性",
+   "aliases": [
+    "反例构造",
+    "反证"
+   ],
    "broader": null
   },
   {
@@ -1156,9 +995,23 @@
    "broader": null
   },
   {
+   "id": "合同变换",
+   "kind": "operation",
+   "theme": "线性代数与内积",
+   "aliases": [],
+   "broader": null
+  },
+  {
    "id": "合法无解版本",
    "kind": "specific",
    "theme": "反证、构造与存在性",
+   "aliases": [],
+   "broader": null
+  },
+  {
+   "id": "同余不变量",
+   "kind": "operation",
+   "theme": "数论与整除",
    "aliases": [],
    "broader": null
   },
@@ -1527,9 +1380,31 @@
    "broader": null
   },
   {
+   "id": "对称性",
+   "kind": "operation",
+   "theme": "对称、排序与凸性",
+   "aliases": [
+    "对称化",
+    "对称变量",
+    "对称性",
+    "对称恒等式",
+    "对称换元",
+    "对称约束",
+    "对称配对"
+   ],
+   "broader": null
+  },
+  {
    "id": "对称量",
    "kind": "specific",
    "theme": "对称、排序与凸性",
+   "aliases": [],
+   "broader": null
+  },
+  {
+   "id": "对角消去",
+   "kind": "operation",
+   "theme": "多项式、根与单位根",
    "aliases": [],
    "broader": null
   },
@@ -1639,10 +1514,42 @@
    "broader": null
   },
   {
+   "id": "平方结构与配方",
+   "kind": "operation",
+   "theme": "代数恒等式与平方结构",
+   "aliases": [
+    "局部平方余量",
+    "差平方",
+    "平方余量",
+    "平方分解",
+    "平方和",
+    "平方和分解",
+    "平方因子",
+    "平方差",
+    "平方配方",
+    "配方"
+   ],
+   "broader": null
+  },
+  {
    "id": "平方迭代",
    "kind": "specific",
    "theme": "代数恒等式与平方结构",
    "aliases": [],
+   "broader": null
+  },
+  {
+   "id": "平移与中心化",
+   "kind": "operation",
+   "theme": "换元、归一化与平移",
+   "aliases": [
+    "中心化",
+    "周期平移",
+    "平移",
+    "平移可加性",
+    "平移算子",
+    "最小元平移"
+   ],
    "broader": null
   },
   {
@@ -1657,6 +1564,17 @@
    "kind": "specific",
    "theme": "组合、计数与极值",
    "aliases": [],
+   "broader": null
+  },
+  {
+   "id": "归纳法",
+   "kind": "operation",
+   "theme": "归纳、递推与离散",
+   "aliases": [
+    "p+q归纳",
+    "归纳",
+    "阈值归纳"
+   ],
    "broader": null
   },
   {
@@ -1695,6 +1613,13 @@
    "broader": null
   },
   {
+   "id": "截断逆元",
+   "kind": "operation",
+   "theme": "多项式、根与单位根",
+   "aliases": [],
+   "broader": null
+  },
+  {
    "id": "拉格朗日恒等式",
    "kind": "specific",
    "theme": "代数恒等式与平方结构",
@@ -1706,6 +1631,33 @@
    "kind": "specific",
    "theme": "局部放缩与比较",
    "aliases": [],
+   "broader": null
+  },
+  {
+   "id": "换元与归一化",
+   "kind": "operation",
+   "theme": "换元、归一化与平移",
+   "aliases": [
+    "对数换元",
+    "尺度互逆",
+    "尺度归一",
+    "归一化",
+    "相位归一",
+    "系数实化",
+    "齐次化",
+    "齐次性"
+   ],
+   "broader": null
+  },
+  {
+   "id": "排序与有序",
+   "kind": "operation",
+   "theme": "对称、排序与凸性",
+   "aliases": [
+    "排序",
+    "排序估计",
+    "有序条件"
+   ],
    "broader": null
   },
   {
@@ -1793,10 +1745,37 @@
    "broader": null
   },
   {
+   "id": "显式构造",
+   "kind": "discovery",
+   "theme": "反证、构造与存在性",
+   "aliases": [
+    "极值构型",
+    "极值构造",
+    "构造",
+    "构造恒等式"
+   ],
+   "broader": null
+  },
+  {
    "id": "曼哈顿距离",
    "kind": "specific",
    "theme": "复数与几何",
    "aliases": [],
+   "broader": null
+  },
+  {
+   "id": "最佳常数与锐性",
+   "kind": "obligation",
+   "theme": "等号与最优性",
+   "aliases": [
+    "严格上界",
+    "严格不等式",
+    "严格增长",
+    "严格比较",
+    "最佳常数",
+    "渐近最佳常数",
+    "锐性"
+   ],
    "broader": null
   },
   {
@@ -1944,6 +1923,18 @@
    "kind": "specific",
    "theme": "归纳、递推与离散",
    "aliases": [],
+   "broader": null
+  },
+  {
+   "id": "柯西不等式",
+   "kind": "knowledge",
+   "theme": "不等式与比较",
+   "aliases": [
+    "两次柯西",
+    "分式柯西",
+    "加权柯西",
+    "柯西"
+   ],
    "broader": null
   },
   {
@@ -2248,6 +2239,16 @@
    "broader": null
   },
   {
+   "id": "生成函数",
+   "kind": "knowledge",
+   "theme": "生成函数、级数与积分",
+   "aliases": [
+    "生成函数",
+    "生成多项式"
+   ],
+   "broader": null
+  },
+  {
    "id": "目标分母",
    "kind": "specific",
    "theme": "代数恒等式与平方结构",
@@ -2297,6 +2298,19 @@
    "broader": null
   },
   {
+   "id": "积分与导数",
+   "kind": "knowledge",
+   "theme": "生成函数、级数与积分",
+   "aliases": [
+    "对数导数",
+    "导数",
+    "积分",
+    "积分估计",
+    "积分核"
+   ],
+   "broader": null
+  },
+  {
    "id": "积分构造",
    "kind": "specific",
    "theme": "生成函数、级数与积分",
@@ -2329,6 +2343,18 @@
    "kind": "specific",
    "theme": "多项式、根与单位根",
    "aliases": [],
+   "broader": null
+  },
+  {
+   "id": "端点化",
+   "kind": "operation",
+   "theme": "局部放缩与比较",
+   "aliases": [
+    "端点化",
+    "端点差",
+    "端点弦",
+    "端点控制"
+   ],
    "broader": null
   },
   {
@@ -2392,6 +2418,22 @@
    "kind": "specific",
    "theme": "等号与最优性",
    "aliases": [],
+   "broader": null
+  },
+  {
+   "id": "等号条件",
+   "kind": "obligation",
+   "theme": "等号与最优性",
+   "aliases": [
+    "两步取等",
+    "取等",
+    "端点取等",
+    "等号",
+    "等号判别",
+    "等号条件",
+    "边界等号",
+    "逐项等号"
+   ],
    "broader": null
   },
   {
@@ -2467,6 +2509,13 @@
   {
    "id": "素因子指数",
    "kind": "specific",
+   "theme": "数论与整除",
+   "aliases": [],
+   "broader": null
+  },
+  {
+   "id": "素数分配",
+   "kind": "discovery",
    "theme": "数论与整除",
    "aliases": [],
    "broader": null
@@ -2580,6 +2629,13 @@
    "id": "行列式不变量",
    "kind": "specific",
    "theme": "线性代数与内积",
+   "aliases": [],
+   "broader": null
+  },
+  {
+   "id": "补集乘积",
+   "kind": "operation",
+   "theme": "不等式与比较",
    "aliases": [],
    "broader": null
   },
@@ -2811,6 +2867,13 @@
    "id": "首项消去",
    "kind": "specific",
    "theme": "多项式、根与单位根",
+   "aliases": [],
+   "broader": null
+  },
+  {
+   "id": "驻点分类",
+   "kind": "operation",
+   "theme": "参数、边界与严格性",
    "aliases": [],
    "broader": null
   },
@@ -3286,21 +3349,30 @@
   "首项消去": "首项消去",
   "高重接触": "高重接触",
   "齐次化": "换元与归一化",
-  "齐次性": "换元与归一化"
+  "齐次性": "换元与归一化",
+  "匹配平均": "匹配平均",
+  "补集乘积": "补集乘积",
+  "合同变换": "合同变换",
+  "同余不变量": "同余不变量",
+  "对角消去": "对角消去",
+  "驻点分类": "驻点分类",
+  "截断逆元": "截断逆元",
+  "中国剩余定理": "中国剩余定理",
+  "素数分配": "素数分配"
  },
  "stats": {
-  "records": 132,
-  "raw_tag_annotations": 585,
-  "raw_unique_tags": 464,
-  "raw_singleton_tags": 404,
-  "raw_reused_tags": 60,
-  "canonical_unique_tags": 371,
-  "canonical_singleton_tags": 320,
-  "canonical_reused_tags": 51,
-  "canonical_annotations": 573,
+  "records": 152,
+  "raw_tag_annotations": 673,
+  "raw_unique_tags": 473,
+  "raw_singleton_tags": 363,
+  "raw_reused_tags": 110,
+  "canonical_unique_tags": 380,
+  "canonical_singleton_tags": 290,
+  "canonical_reused_tags": 90,
+  "canonical_annotations": 661,
   "theme_count": 16,
-  "themed_tags": 371,
-  "theme_record_annotations": 440
+  "themed_tags": 380,
+  "theme_record_annotations": 509
  },
  "query_aliases": {
   "共同辅助变量": "共同辅助值",

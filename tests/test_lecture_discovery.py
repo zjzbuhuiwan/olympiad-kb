@@ -7,15 +7,15 @@ class DiscoveryTests(unittest.TestCase):
     def test_integrity(self):
         result=D["verify"](ROOT)
         self.assertTrue(result["ok"],result)
-        self.assertEqual(result["counts"],{"research_records":132,"distinct_occurrences":131,"distinct_canonical_candidates":131,"operations":341,"tags":464,"method_profiles":13,"new_version_specific_proofs":3})
+        self.assertEqual(result["counts"],{"research_records":152,"distinct_occurrences":151,"distinct_canonical_candidates":151,"operations":388,"tags":473,"method_profiles":15,"new_version_specific_proofs":3})
     def test_v212_batch2_records(self):
         rows,methods,tags=D["assets"](ROOT)
         ids={r["id"] for r in rows}
         self.assertIn("discovery.lecture24.inequality_training.140.proof.01",ids)
         self.assertIn("discovery.basic-ineq.190",ids)
         self.assertIn("discovery.yipai-algebra.091",ids)
-        self.assertEqual(len(rows),132)
-        self.assertEqual(len(methods),13)
+        self.assertEqual(len(rows),152)
+        self.assertEqual(len(methods),15)
         self.assertIn("lecture-method.equality-config-weight",{m["id"] for m in methods})
         self.assertIn("lecture-method.convex-endpoint-chord",{m["id"] for m in methods})
         self.assertTrue(all(all(v.strip() for v in op["four_dimensions"].values()) for r in rows for op in r["operations"]))

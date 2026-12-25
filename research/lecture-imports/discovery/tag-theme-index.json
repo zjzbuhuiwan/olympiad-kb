@@ -40,7 +40,18 @@
   "discovery.basic-ineq.167",
   "discovery.basic-ineq.174",
   "discovery.basic-ineq.181",
-  "discovery.basic-ineq.188"
+  "discovery.basic-ineq.188",
+  "discovery.algebra100.099",
+  "discovery.basic-ineq.166",
+  "discovery.basic-ineq.173",
+  "discovery.basic-ineq.175",
+  "discovery.basic-ineq.183",
+  "discovery.basic-ineq.184",
+  "discovery.basic-ineq.186",
+  "discovery.basic-ineq.207",
+  "discovery.lingyu-ineq.076",
+  "discovery.lingyu-ineq.078",
+  "discovery.mock-20261107.002"
  ],
  "不等式与比较": [
   "discovery.lingyu-ineq.081",
@@ -79,7 +90,14 @@
   "discovery.lecture24.complex61_80.061.proof.01",
   "discovery.basic-ineq.161",
   "discovery.basic-ineq.188",
-  "discovery.yipai-algebra.081"
+  "discovery.yipai-algebra.081",
+  "discovery.algebra100.099",
+  "discovery.basic-ineq.173",
+  "discovery.basic-ineq.175",
+  "discovery.basic-ineq.184",
+  "discovery.basic-ineq.207",
+  "discovery.lingyu-ineq.078",
+  "discovery.lingyu-ineq.089"
  ],
  "对称、排序与凸性": [
   "discovery.lecture24.functional.041.proof.01",
@@ -104,7 +122,11 @@
   "discovery.lingyu-ineq.080",
   "discovery.basic-ineq.174",
   "discovery.basic-ineq.208",
-  "discovery.yipai-algebra.082"
+  "discovery.yipai-algebra.082",
+  "discovery.basic-ineq.179",
+  "discovery.basic-ineq.207",
+  "discovery.lingyu-ineq.089",
+  "discovery.yipai-algebra.090"
  ],
  "换元、归一化与平移": [
   "discovery.lecture24.functional.041.proof.01",
@@ -131,7 +153,10 @@
   "discovery.lecture24.functional.023.proof.01",
   "discovery.lecture24.inequality_training.191.proof.01",
   "discovery.lingyu-ineq.080",
-  "discovery.basic-ineq.167"
+  "discovery.basic-ineq.167",
+  "discovery.basic-ineq.180",
+  "discovery.complex-poly-l6.007",
+  "discovery.lingyu-ineq.076"
  ],
  "代数恒等式与平方结构": [
   "discovery.lecture24.inequality_training.150.proof.01",
@@ -186,7 +211,15 @@
   "discovery.basic-ineq.167",
   "discovery.basic-ineq.171",
   "discovery.basic-ineq.181",
-  "discovery.basic-ineq.208"
+  "discovery.basic-ineq.208",
+  "discovery.algebra100.099",
+  "discovery.basic-ineq.175",
+  "discovery.basic-ineq.180",
+  "discovery.basic-ineq.184",
+  "discovery.basic-ineq.186",
+  "discovery.complex-poly-l6.007",
+  "discovery.lingyu-ineq.078",
+  "discovery.lingyu-ineq.089"
  ],
  "函数、迭代与值域": [
   "discovery.lecture24.functional.005.proof.01",
@@ -217,7 +250,10 @@
   "discovery.lecture24.functional.013.proof.01",
   "discovery.lecture24.functional.037.proof.01",
   "discovery.lecture24.polynomial.048.proof.01",
-  "discovery.yipai-algebra.082"
+  "discovery.yipai-algebra.082",
+  "discovery.basic-ineq.177",
+  "discovery.complex-poly-l6.001",
+  "discovery.yipai-algebra.090"
  ],
  "多项式、根与单位根": [
   "discovery.lecture24.algebra100.050.proof.01",
@@ -252,7 +288,11 @@
   "discovery.complex-poly-l6.002",
   "discovery.yipai-algebra.081",
   "discovery.yipai-algebra.082",
-  "discovery.yipai-algebra.089"
+  "discovery.yipai-algebra.089",
+  "discovery.complex-poly-l6.007",
+  "discovery.mock-20261107.002",
+  "discovery.yipai-algebra.090",
+  "discovery.yipai-algebra.098"
  ],
  "数论与整除": [
   "discovery.lecture24.functional.026.proof.01",
@@ -279,7 +319,11 @@
   "discovery.basic-ineq.219",
   "discovery.complex-poly-l6.002",
   "discovery.complex-poly-l6.009",
-  "discovery.yipai-algebra.082"
+  "discovery.yipai-algebra.082",
+  "discovery.basic-ineq.179",
+  "discovery.complex-poly-l6.001",
+  "discovery.complex-poly-l6.004",
+  "discovery.yipai-algebra.098"
  ],
  "组合、计数与极值": [
   "discovery.lecture24.functional.026.proof.01",
@@ -311,7 +355,11 @@
   "discovery.lingyu-ineq.080",
   "discovery.basic-ineq.219",
   "discovery.lingyu-ineq.092",
-  "discovery.yipai-algebra.089"
+  "discovery.yipai-algebra.089",
+  "discovery.algebra100.099",
+  "discovery.basic-ineq.166",
+  "discovery.basic-ineq.173",
+  "discovery.lingyu-ineq.089"
  ],
  "线性代数与内积": [
   "discovery.lecture24.inequality_training.150.proof.01",
@@ -329,7 +377,8 @@
   "discovery.lingyu-ineq.085",
   "discovery.lecture24.polynomial.048.proof.01",
   "discovery.lecture24.complex61_80.061.proof.01",
-  "discovery.complex-poly-l6.003"
+  "discovery.complex-poly-l6.003",
+  "discovery.basic-ineq.180"
  ],
  "复数与几何": [
   "discovery.yipai-algebra.086",
@@ -373,7 +422,10 @@
   "discovery.basic-ineq.208",
   "discovery.complex-poly-l6.009",
   "discovery.yipai-algebra.081",
-  "discovery.yipai-algebra.082"
+  "discovery.yipai-algebra.082",
+  "discovery.basic-ineq.173",
+  "discovery.lingyu-ineq.076",
+  "discovery.yipai-algebra.090"
  ],
  "归纳、递推与离散": [
   "discovery.lecture24.functional.041.proof.01",
@@ -393,7 +445,9 @@
   "discovery.lecture24.functional.013.proof.01",
   "discovery.basic-ineq.163",
   "discovery.basic-ineq.171",
-  "discovery.complex-poly-l6.002"
+  "discovery.complex-poly-l6.002",
+  "discovery.basic-ineq.166",
+  "discovery.basic-ineq.177"
  ],
  "反证、构造与存在性": [
   "discovery.lecture24.functional.005.proof.01",
@@ -414,7 +468,12 @@
   "discovery.lecture24.polynomial.042.proof.01",
   "discovery.lecture24.polynomial.051.proof.01",
   "discovery.lecture24.inequality_training.132.proof.01",
-  "discovery.complex-poly-l6.002"
+  "discovery.complex-poly-l6.002",
+  "discovery.basic-ineq.177",
+  "discovery.basic-ineq.183",
+  "discovery.complex-poly-l6.001",
+  "discovery.complex-poly-l6.004",
+  "discovery.yipai-algebra.098"
  ],
  "局部放缩与比较": [
   "discovery.lecture24.functional.041.proof.01",
@@ -446,7 +505,13 @@
   "discovery.basic-ineq.174",
   "discovery.basic-ineq.176",
   "discovery.basic-ineq.188",
-  "discovery.basic-ineq.208"
+  "discovery.basic-ineq.208",
+  "discovery.basic-ineq.166",
+  "discovery.basic-ineq.177",
+  "discovery.basic-ineq.179",
+  "discovery.basic-ineq.183",
+  "discovery.lingyu-ineq.076",
+  "discovery.lingyu-ineq.089"
  ],
  "参数、边界与严格性": [
   "discovery.basic-ineq.212",
@@ -469,6 +534,10 @@
   "discovery.basic-ineq.205",
   "discovery.basic-ineq.215",
   "discovery.lecture24.algebra100.064.proof.01",
-  "discovery.lecture24.complex61_80.061.proof.01"
+  "discovery.lecture24.complex61_80.061.proof.01",
+  "discovery.basic-ineq.175",
+  "discovery.complex-poly-l6.004",
+  "discovery.lingyu-ineq.078",
+  "discovery.mock-20261107.002"
  ]
 }

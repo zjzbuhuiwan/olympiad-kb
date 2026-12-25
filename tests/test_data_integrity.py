@@ -11,8 +11,8 @@ from olympiad_kb import paths, store, validate, version  # noqa: E402
 
 class DataIntegrityTests(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(version.__version__, "2.19.0")
-        self.assertEqual(store.load_manifest()["version"], "2.19.0")
+        self.assertEqual(version.__version__, "2.20.0")
+        self.assertEqual(store.load_manifest()["version"], "2.20.0")
 
     def test_validate_ok(self):
         result = validate.run("release")
