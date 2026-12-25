@@ -49,7 +49,7 @@ class V23(unittest.TestCase):
   r=read('method-relations.json')
   self.assertEqual([x['case_id'] for x in r if x['section']=='8.9' and x['relationship']=='direct_application'],['ineq.v15.polish1952'])
   self.assertTrue(any(x['case_id']=='ineq.v15.turkey2022p4' and x['relationship']=='source_section_only' for x in r))
-  self.assertEqual(len(read('method-research.json')),24)
+  self.assertEqual(len(read('method-research.json')),28)
  def test_annotations(self):
   ops=[o for c in C.values() for o in c['operations']]
   self.assertEqual(len(ops),723)
@@ -65,9 +65,9 @@ class V23(unittest.TestCase):
    db=sqlite3.connect(f)
    try:
     self.assertEqual(db.execute('select count(*) from problems').fetchone()[0],22798)
-    self.assertEqual(db.execute('select count(*) from inequality_methods').fetchone()[0],24)
+    self.assertEqual(db.execute('select count(*) from inequality_methods').fetchone()[0],28)
     self.assertEqual(db.execute('select count(*) from body_headings').fetchone()[0],824)
-    self.assertEqual(db.execute('select count(*) from inequality_method_relations').fetchone()[0],65)
+    self.assertEqual(db.execute('select count(*) from inequality_method_relations').fetchone()[0],78)
     m=json.loads(db.execute("select data from inequality_methods where id='ineq.v19.method.8.7'").fetchone()[0])
     self.assertEqual(m,next(x for x in read('method-research.json') if x['id']==m['id']))
     self.assertEqual(db.execute('pragma integrity_check').fetchone()[0],'ok')

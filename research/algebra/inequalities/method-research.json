@@ -1021,5 +1021,202 @@
     "solution_id": "ineq.v18.imosl2001a3.s1"
    }
   ]
+ },
+ {
+  "id": "ineq.v212.method.4.5",
+  "section": "4.5",
+  "name": "依符号调整权重与共同标杆",
+  "principle": "若各项 f(t) 的符号随 t 变，不能用固定常数逐项比；选递增权 w(t) 与标杆 t₀，使 f(t)(w(t)−w(t₀))≥0 对全部定义域同号。若 Σf(t)=0（由约束）则 Σf(t)w(t)≥w(t₀)Σf(t)=0；或选基准分母 E 使差为平方非负。",
+  "proof": "基本恒等式：若 g(t)(h(t)−h₀)≥0且Σg(t)=0，则Σg(t)h(t)≥h₀Σg=0。Russian2003: g=3t−1,h=1/(1−t²)在(0,1)增，h₀=h(1/3)；乘 Σ(3a−1)=0。Romania2022: u=(1−t³)/(1+t³),w=(1+t)/(1+t+t²),u(w−2/3)=(t−1)²(2t+1)/[3(1+t³)]≥0且Σu=0。Russian2020: D=ac+2bc+b²,E=(a+b)(b+c),E−D=b(a−c)，(a−c)/D−(a−c)/E=b(a−c)²/(DE)≥0，而Σ(1/(b+c)−1/(a+b))=0。IMO2005P3: E=x³Q，D与E的差为x²(x³−1)²(y²+z²)/(DE)≥0；循环后Σx²−Σ1/x≥Σx²−Σxy≥0。",
+  "recognition": "目标/差式呈 Σ f(t)w(t) 且Σf=0；w单调/可比较；两边符号不同导致不能逐项放缩；看到 (x−1)² 或 (t−1)² 的因子。",
+  "failure": "必须整个定义域 g(t)(h(t)−h₀)≥0；h若单调则直接，若交叉(交叉点)需选t₀为共同标杆。Σg=0是约束推出，不可忘。E的分母要正；russian2020的E−D符号由b(a−c)决定，不可无条件替换。",
+  "case_ids": [
+   "ineq.v1.imo2005p3",
+   "ineq.v11.russian2003",
+   "ineq.v11.romania2022",
+   "ineq.v11.russian2020"
+  ],
+  "related_sections": [
+   "4.1",
+   "4.2",
+   "3.3"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v1.imo2005p3",
+    "section": "4.5",
+    "relationship": "direct_application",
+    "reason": "用E=x³Q作基准分母； (x⁵−x²)/D−(x⁵−x²)/E=x²(x³−1)²(y²+z²)/(DE)≥0；循环后条件 xyz≥1。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v1.imo2005p3.s2"
+   },
+   {
+    "case_id": "ineq.v11.russian2003",
+    "section": "4.5",
+    "relationship": "direct_application",
+    "reason": "取标杆 t₀=1/3,w(t)=1/(1−t²)递增；(3t−1)(w(t)−w(t₀))≥0，Σ(3a−1)=0 → Σ≥0。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v11.russian2003.s3"
+   },
+   {
+    "case_id": "ineq.v11.romania2022",
+    "section": "4.5",
+    "relationship": "direct_application",
+    "reason": "u(t)=(1−t³)/(1+t³)，w(t)=(1+t)/(1+t+t²)，u(w−2/3)=(t−1)²(2t+1)/[3(1+t³)]≥0；Σu=0。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v11.romania2022.s2"
+   },
+   {
+    "case_id": "ineq.v11.russian2020",
+    "section": "4.5",
+    "relationship": "direct_application",
+    "reason": "D=ac+2bc+b²,E=(a+b)(b+c)，E−D=b(a−c)； (a−c)/D−(a−c)/E=b(a−c)²/(DE)≥0，基準分式 telescope 为0。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v11.russian2020.s1"
+   }
+  ]
+ },
+ {
+  "id": "ineq.v212.method.6.2",
+  "section": "6.2",
+  "name": "切断归纳法：选极值/中位边并做回代",
+  "principle": "对参数 n 或区间长强归纳：选取极值/最小项/加权中位边/最早断点，把原问题切成两个规模更小的同型子问题（或减去最小谷）。切断点使两边的系数/权不超过总的一半或使余项非负，然后合并两个归纳界。",
+  "proof": "CTST2010P1: 设 d_i=(−1)^i a_i≥0，偶峰≥奇谷；取最小奇谷 h，提 hΣb 后该谷为0，左右两个偶端区间内 d−h 仍非负且交错有序，分别用强归纳得非负，hΣb≥0。CGMO2025: 按奇偶下标分为u,v，和A,B；差为奇数的贡献AB，同奇偶缩半，F_n=AB+(F(u)+F(v))/2≤AB+(A²+B²)/6=(A+B)²/3−(A−B)²/6。Polish2021: 取第一条前缀和≥S/2的边j；左右总权≤S/2，归纳得两个 f≤S，中边w_j≤S，三段f条件给f(0,n)≤2S。CWMI2017P8: 取最大M=a_k，若k=m为极值特例；内部切两段用强归纳；c_m=m/(2√(m−1))非降，AM–GM与柯西闭合。CTST2017P2: 对m强归纳；在首个断点 r (ry∈Z) 处配对左右不足和，尾段平移成m−r的同型命题；ry≥r+1给 m²y−ry+r+1>0。",
+  "recognition": "目标/条件带 n、区间长、前缀和、2-adic距离等自相似结构；极值、最大元、加权中位、最小谷等切断后两边独立；需要强归纳参数；边界项按 c_m 系数。",
+  "failure": "切断点必须使两子问题留在同一假设类；加权问题要用加权中位（不是普通中位）；归纳系数要匹配（如c_m非降）；奇偶/端点基例要齐全；强归纳不能漏掉被去边界的项。",
+  "case_ids": [
+   "ineq.v13.ctst2010p1",
+   "ineq.v13.cgmo2025",
+   "ineq.v13.polish2021",
+   "ineq.v14.cwmi2017p8",
+   "ineq.v14.ctst2017p2"
+  ],
+  "related_sections": [
+   "6.1",
+   "6.4",
+   "11.4"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v13.ctst2010p1",
+    "section": "6.2",
+    "relationship": "direct_application",
+    "reason": "交替符号转 d_i=(−1)^i a_i≥0，偶峰≥奇谷；取最小奇谷 h，提 hΣb、左右两段强归纳。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v13.ctst2010p1.s1"
+   },
+   {
+    "case_id": "ineq.v13.cgmo2025",
+    "section": "6.2",
+    "relationship": "direct_application",
+    "reason": "按奇偶下标拆为 u,v，和为A,B；F_n=AB+(F(u)+F(v))/2≤AB+(A²+B²)/6=(A+B)²/3−(A−B)²/6。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v13.cgmo2025.s1"
+   },
+   {
+    "case_id": "ineq.v13.polish2021",
+    "section": "6.2",
+    "relationship": "direct_application",
+    "reason": "区间长强归纳；取加权中位边j 使前缀≥S/2，左右边权和≤S/2，各自≤S，三段条件合成。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v13.polish2021.s1"
+   },
+   {
+    "case_id": "ineq.v14.cwmi2017p8",
+    "section": "6.2",
+    "relationship": "direct_application",
+    "reason": "取最大 M=a_k；首项极大/末项/内部切两段；系数 c_m=m/(2√(m−1)) 非降，强归纳。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v14.cwmi2017p8.s1"
+   },
+   {
+    "case_id": "ineq.v14.ctst2017p2",
+    "section": "6.2",
+    "relationship": "direct_application",
+    "reason": "不足用强归纳：取最早断点 r 使 ry 整数；左右不足和配对，尾段平移为长度m−r同型；ry≥r+1收尾；Abel求和。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v14.ctst2017p2.s1"
+   }
+  ]
+ },
+ {
+  "id": "ineq.v212.method.11.4",
+  "section": "11.4",
+  "name": "离散介值法：沿小步长路径寻找近零缺口",
+  "principle": "构造一串离散状态（相邻交换/前缀后缀），让某量 D 从 ≤0 变到 ≥0，而每步变化不超过2 (或 ≤2max xi)。首次跨越的相邻两状态之一满足 |D|≤1。再用 |D|≤1 与跨项乘积估计封口。",
+  "proof": "Baltic2001P14: 排序 x1≤…≤x2n。第一堆初始前n项，用相邻交换 10→01 把标记移到末n项；每步严格增标记位置和（有限终止）。D=s1−s2 从≤0到≥0，每步改变 2(x_{j+1}−x_j)∈[0,2]；首次跨越的至少一个状态 |D|≤1。较小和s1≥n，较大s2≤s1+1 ⇒ s1/s2≥n/(n+1)。CSEMO2014P4: 由xi≤1。前缀S_l、后缀T_l，D_l=S_l−T_l 从−S到S，D_{l+1}−D_l=2x_l≤2，故有切口 |D|≤1。跨段积 S_lT_l≤Σ_{i≤l<j}4^{−(j−i)}<(4/3)(1/3)=4/9；于是 S²=(S_l−T_l)²+4S_lT_l<1+16/9=25/9 ⇒S<5/3。几何列 xi=4^{−|i|}给锐性。",
+  "recognition": "要证一个和/比/乘积的界，条件给出逐项≤1或相邻小差；出现“分成两堆”“切口”“几何约束”；构造路径从负到正、步长≤2。",
+  "failure": "步长必须≤2（否则近零缺口不保证）；起点/终点要异号；切口的跨段乘积要单独界；开/闭和端点、严格性要检查；xi可零时定义域/步长。",
+  "case_ids": [
+   "ineq.v18.baltic2001p14",
+   "ineq.v18.csemo2014p4"
+  ],
+  "related_sections": [
+   "11.3",
+   "11.5",
+   "11.7"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v18.baltic2001p14",
+    "section": "11.4",
+    "relationship": "direct_application",
+    "reason": "排序后前n项作第一堆；经相邻10→01移到末n项，差D由≤0到≥0，每步≤2，首次跨越给|D|≤1；得n/(n+1)≤s1/s2≤1。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v18.baltic2001p14.s1"
+   },
+   {
+    "case_id": "ineq.v18.csemo2014p4",
+    "section": "11.4",
+    "relationship": "direct_application",
+    "reason": "取前缀S_l、后缀T_l；S_l−T_l 由−S到S，每步2x_l≤2，选切口|diff|≤1；跨段乘积<4/9；S²=(diff)²+4ST<25/9。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v18.csemo2014p4.s1"
+   }
+  ]
+ },
+ {
+  "id": "ineq.v212.method.7.5",
+  "section": "7.5",
+  "name": "合并变量：平滑两端与归纳降维",
+  "principle": "对称/多变量不等式把两个变量合并成和（其余保持），若目标在合并方向不减少则极值可压到至多两个非零变量或边界构型；也可用凸性、次可加性把两对和合并，逐步降维。合并方向要与所证不等式同向。",
+  "proof": "IMO1999P2: 目标 F=Σ_{i<j}x_i x_j(x_i²+x_j²)，至少三正项时取最小两正 a≤b，其余和T≥b；把(a,b)换成(0,a+b)增量 ab[3(a+b)T−a²−b²]>0；有限次后至多两正项。两正项记S=x+y,p=xy∈[0,S²/4]：F=p(S²−2p)在该区间非降，最大S⁴/8，取p=S²/4。Romania2016: (a) b,c是a,d的互补凸组合，逐项凸性相加。(b) n=3取同号u,v，另w；u+w,v+w介于w与u+v+w且和相同，故f(u+w)+f(v+w)≤f(w)+f(u+v+w)；再加f(u+v)≤f(u)+f(v)。对n用归纳，合并末两项u,v为u+v，对每个三元组(t_i,u,v)应用基例，f(u+v)系数抵消。",
+  "recognition": "对称多变量极值，等号可能在边界只有两正项；出现 f(u)+f(v)、两两和；凸性/次可加性明显；目标在合并方向可增。",
+  "failure": "合并必须让目标“不变小”（对上界）或按所证方向；若不单调则极值未必在合并点；凸性需全局；等号/定义域边界要检查；归纳中合并项的系数需对齐。",
+  "case_ids": [
+   "ineq.v13.imo1999p2",
+   "ineq.v14.romania2016"
+  ],
+  "related_sections": [
+   "7.4",
+   "7.3",
+   "7.1"
+  ],
+  "review": "AI re-derived; not independently reviewed",
+  "teaching": "case-based research hypothesis",
+  "case_relations": [
+   {
+    "case_id": "ineq.v13.imo1999p2",
+    "section": "7.5",
+    "relationship": "direct_application",
+    "reason": "取最小两正项 a≤b，其余和T≥b；合并(0,a+b)增量=ab[3(a+b)T−a²−b²]>0，化成至多两正项；p=xy∈[0,S²/4]时p(S²−2p)最大S⁴/8。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v13.imo1999p2.s1"
+   },
+   {
+    "case_id": "ineq.v14.romania2016",
+    "section": "7.5",
+    "relationship": "direct_application",
+    "reason": "(a) 互补凸组合相加；(b) n=3取同号u,v及w，凸性给f(u+w)+f(v+w)≤f(w)+f(u+v+w)；再加f(u+v)≤f(u)+f(v)；归纳合并末两项。",
+    "review": "AI proof-level comparison; no independent review",
+    "solution_id": "ineq.v14.romania2016.s1"
+   }
+  ]
  }
 ]

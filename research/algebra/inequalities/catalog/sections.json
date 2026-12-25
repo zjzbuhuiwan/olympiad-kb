@@ -3002,7 +3002,9 @@
   "tool_ids": [],
   "supplementary_case_ids": [],
   "supplement_ids": [],
-  "method_research_ids": []
+  "method_research_ids": [
+   "ineq.v212.method.4.5"
+  ]
  },
  {
   "id": "4.6",
@@ -4485,7 +4487,9 @@
   "tool_ids": [],
   "supplementary_case_ids": [],
   "supplement_ids": [],
-  "method_research_ids": []
+  "method_research_ids": [
+   "ineq.v212.method.6.2"
+  ]
  },
  {
   "id": "6.3",
@@ -5089,7 +5093,9 @@
   "tool_ids": [],
   "supplementary_case_ids": [],
   "supplement_ids": [],
-  "method_research_ids": []
+  "method_research_ids": [
+   "ineq.v212.method.7.5"
+  ]
  },
  {
   "id": "7.6",
@@ -8279,7 +8285,9 @@
   ],
   "supplementary_case_ids": [],
   "supplement_ids": [],
-  "method_research_ids": []
+  "method_research_ids": [
+   "ineq.v212.method.11.4"
+  ]
  },
  {
   "id": "11.5",

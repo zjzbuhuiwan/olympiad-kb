@@ -1,6 +1,6 @@
 {
  "schema": "olympiad-kb/coverage@2.1",
- "version": "2.13.0",
+ "version": "2.14.0",
  "generated": "2026-12-24",
  "definitions": {
   "reference_count": "来源文献中列出的出处标签数（原样，未核验）。",
@@ -18,9 +18,9 @@
   "solutions": 289,
   "operations": 723,
   "tools": 9,
-  "methods": 24,
+  "methods": 28,
   "supplements": 15,
-  "sections_with_methods": 24,
+  "sections_with_methods": 28,
   "independent_math_review_records": 0,
   "student_evidence_records": 0
  },
@@ -66,7 +66,7 @@
    "solutions": 50,
    "operations": 120,
    "tools": 0,
-   "methods": 3,
+   "methods": 4,
    "supplements": 0
   },
   {
@@ -88,7 +88,7 @@
    "solutions": 27,
    "operations": 80,
    "tools": 0,
-   "methods": 0,
+   "methods": 1,
    "supplements": 0
   },
   {
@@ -99,7 +99,7 @@
    "solutions": 42,
    "operations": 105,
    "tools": 0,
-   "methods": 2,
+   "methods": 3,
    "supplements": 0
   },
   {
@@ -143,7 +143,7 @@
    "solutions": 32,
    "operations": 67,
    "tools": 3,
-   "methods": 1,
+   "methods": 2,
    "supplements": 5
   },
   {
@@ -911,7 +911,7 @@
    "detailed_operation_count": 22,
    "transformation_certificates": 0,
    "tool_count": 0,
-   "method_research_count": 0,
+   "method_research_count": 1,
    "supplement_count": 0,
    "supplementary_case_count": 0,
    "independent_math_review_count": 0,
@@ -1325,7 +1325,7 @@
    "detailed_operation_count": 16,
    "transformation_certificates": 5,
    "tool_count": 0,
-   "method_research_count": 0,
+   "method_research_count": 1,
    "supplement_count": 0,
    "supplementary_case_count": 0,
    "independent_math_review_count": 0,
@@ -1509,7 +1509,7 @@
    "detailed_operation_count": 7,
    "transformation_certificates": 2,
    "tool_count": 0,
-   "method_research_count": 0,
+   "method_research_count": 1,
    "supplement_count": 0,
    "supplementary_case_count": 0,
    "independent_math_review_count": 0,
@@ -2406,7 +2406,7 @@
    "detailed_operation_count": 8,
    "transformation_certificates": 3,
    "tool_count": 1,
-   "method_research_count": 0,
+   "method_research_count": 1,
    "supplement_count": 0,
    "supplementary_case_count": 0,
    "independent_math_review_count": 0,

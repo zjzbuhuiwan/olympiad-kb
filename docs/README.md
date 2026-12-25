@@ -3,6 +3,7 @@
 | 文件 | 内容 |
 |---|---|
 | [architecture.md](architecture.md) | v2.1 架构、目录与数据合同、CLI 参考、扩展方式（末尾 §8 为 v2.1 增量） |
+| [content-review-v214.md](content-review-v214.md) | v2.14.0 续作报告（2026-12-25） |
 | [content-review-v213.md](content-review-v213.md) | v2.13.0 续作报告（2026-12-25） |
 | [content-review-v212.md](content-review-v212.md) | v2.12.0 自主研究推进报告（2026-12-25） |
 | [content-review-v21.md](content-review-v21.md) | v2.1.0 内容审稿报告原文（附应用记录在 `research/algebra/inequalities/audit/content-review-v21-followup.json`） |

@@ -4871,5 +4871,747 @@
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
   "independent_expert_review": false
+ },
+ {
+  "id": "discovery.lecture24.algebra100.005.proof.01",
+  "occurrence_id": "lecture24.algebra100.005",
+  "canonical_id": "lecture24.algebra100.005",
+  "proof_ref": "lecture24.algebra100.005.proof.01",
+  "proof_sha256": "5446064c97fa83d0427ca66c6744b9a7bf58e22f020d49ed7f79eeeda458a47a",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-2774d807bcd8480c"
+  ],
+  "title": "距离立方平衡求和：与 a_i v_i 内积后成对完全抵消",
+  "tags": [
+   "向量内积",
+   "对称配对",
+   "齐次性",
+   "平衡求和"
+  ],
+  "obstacle": "对每个i有 ∑_{j≠i}a_j(v_j−v_i)/||v_j−v_i||³=0；要判断Σ_{i<j}a_i a_j/||v_j−v_i||。把第i条等式与a_i v_i内积后对i求和，每对i<j的贡献合并为−a_i a_j/||v_j−v_i||。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.algebra100.005.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "向量内积、全局求和",
+     "operation": "第i条向量等式与a_i v_i内积，再对i求和；左边=0。",
+     "discovery": "乘以a_i v_i使点积出现(v_j−v_i)内积，再把两种顺序配对。",
+     "understanding": "v_i互异→||...||>0；a_i可实数。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.algebra100.005.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "成对合并、平方差",
+     "operation": "每对i<j的两项贡献：a_i a_j[v_i·(v_j−v_i)+v_j·(v_i−v_j)]/||v_j−v_i||³=−a_i a_j||v_j−v_i||²/||...||³=−a_i a_j/||...||。",
+     "discovery": "合并后分子=v_i·v_j−|v_i|²+v_j·v_i−|v_j|²=−||v_j−v_i||²。",
+     "understanding": "分母同||diff||³；结果=0。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.algebra100.005.proof.01.op3",
+    "role": "routine",
+    "four_dimensions": {
+     "knowledge": "结论",
+     "operation": "0=左总和=Σ_i<j（−a_i a_j/d_ij）⇒Σ a_i a_j/d_ij=0，不可能为正。",
+     "discovery": "符号反向后等于0。",
+     "understanding": "等号恒成立，故答案为0。"
+    }
+   }
+  ],
+  "transfer": "若干逐点向量平衡式：与a_i v_i作内积后对所有i求和，使对称的v_i·v_j项在两方向合并成−||v_i−v_j||²/d³=−1/d；把目标求和读出为左边总和。",
+  "boundary": "v_i互异；分母是||v_j−v_i||³；内积对称；a_i符号任意而结论为0。",
+  "exploration": "若只固定i看不知正负；求和成对抵消是核心。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.lecture24.algebra100.006.proof.01",
+  "occurrence_id": "lecture24.algebra100.006",
+  "canonical_id": "lecture24.algebra100.006",
+  "proof_ref": "lecture24.algebra100.006.proof.01",
+  "proof_sha256": "953faf4b717d7b6e7b1f6531f7538aad20938e656c308792f014b80082e2ed7a",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-2774d807bcd8480c"
+  ],
+  "title": "衰减核 1/(1+|i−j|) 的正定性：递推向量 + 积分",
+  "tags": [
+   "正定核",
+   "Gram矩阵",
+   "积分",
+   "递推构造",
+   "范数平方"
+  ],
+  "obstacle": "要证Σa_i a_j/(1+|i−j|)≥0。把1/(1+m)写成∫_0^1 t^m dt；对固定t用递推 u_k=t u_{k−1}+√(1−t²)e_k 造单位向量，使u_i·u_j=t^{|i−j|}；于是积分中的和为||Σa_i u_i||²。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.algebra100.006.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "积分表示、递推Gram",
+     "operation": "1/(1+|i−j|)=∫_0^1t^{|i−j|}dt。取正交单位e_k，令u_1=e_1,u_k=t u_{k−1}+√(1−t²)e_k。归纳：||u_k||=1且i≤j时u_i·u_j=t^{j−i}。",
+     "discovery": "核只依赖距离|i−j|，是指数核的积分平均；递推每步把旧向量缩t并加正交新方向。",
+     "understanding": "0≤t<1；t=1单独极限。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.algebra100.006.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "范数平方、积分",
+     "operation": "Σa_i a_j t^{|i−j|}=||Σa_i u_i||²≥0。对t∈[0,1]积分得结论；t=1给(Σa_i)²≥0。",
+     "discovery": "对角i=j为1；非对角由上述递推内积。",
+     "understanding": "高维正交基；积分可交换有限和。"
+    }
+   }
+  ],
+  "transfer": "核形如 c^{|i−j|} 或 1/(1+|i−j|)：先写成正弦/指数核的积分；对每个t用正交递推构造Gram实现，核和即范数平方非负。",
+  "boundary": "t∈[0,1)递推；t=1用极限；系数a可任意实数；核须正定。",
+  "exploration": "直接二次型配方难；积分表示+Gram向量把问题变成一望的平方范数。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.lecture24.algebra100.009.proof.01",
+  "occurrence_id": "lecture24.algebra100.009",
+  "canonical_id": "lecture24.algebra100.009",
+  "proof_ref": "lecture24.algebra100.009.proof.01",
+  "proof_sha256": "d9837622e1668bc00f5baba42791e2097f65584e68c7e7ec452c596981379cf3",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-2774d807bcd8480c"
+  ],
+  "title": "Gram 矩阵逐项乘积（Schur 乘积）仍是 Gram：两次半正定",
+  "tags": [
+   "Gram矩阵",
+   "Schur乘积",
+   "半正定",
+   "张量积",
+   "三阶主子式"
+  ],
+  "obstacle": "M=[[1,a,b],...] 与N类似半正定（一、二阶由绝对值≤1，三阶由条件）。M=Gram u_i,N=Gram v_i；逐项乘积M_ijN_ij=w_i·w_j（w_i=u_i⊗v_i），故仍Gram；其行列式展开即目标。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.algebra100.009.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "主子式判据、Gram表示",
+     "operation": "M=[[1,a,b],[a,1,c],[b,c,1]] 的一阶1,二阶1−a²≥0,三阶1+2abc−a²−b²−c²≥0(题设)；N同理。故M,N半正定并可写M_ij=u_i·u_j,N_ij=v_i·v_j。",
+     "discovery": "3×3半正定只需验证所有主子式；条件正是三阶式。",
+     "understanding": "|a|,|b|,|c|,|x|,|y|,|z|≤1。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.algebra100.009.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "张量积、Schur乘积",
+     "operation": "w_i=u_i⊗v_i；w_i·w_j=(u_i·u_j)(v_i·v_j)=M_ijN_ij。于是M∘N为Gram矩阵，半正定；其行列式1+2abcxyz−a²x²−b²y²−c²z²≥0。",
+     "discovery": "Kronecker积内积分解成两内积乘积；3×3 Gram的行列式即目标。",
+     "understanding": "Gram矩阵半正定；行列式非负。"
+    }
+   }
+  ],
+  "transfer": "若两个半正定矩阵有Gram表示，其 Hadamard/Schur 逐项乘积也是Gram：张量积向量；三阶时写出行列式即得 1+2... 型不等式。",
+  "boundary": "需要两矩阵都半正定（三阶主子式需三阶式非负）；张量积维数9；实对称。",
+  "exploration": "直接展开难；Gram-Schur是结构识别。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.lecture24.algebra100.040.proof.01",
+  "occurrence_id": "lecture24.algebra100.040",
+  "canonical_id": "lecture24.algebra100.040",
+  "proof_ref": "lecture24.algebra100.040.proof.01",
+  "proof_sha256": "d2506a57e2031ef219bc654e16b2521132171b546f0e5389f523af9805047076",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-2774d807bcd8480c"
+  ],
+  "title": "一阶差递推：正性从 λ-差的累积传给 a_n",
+  "tags": [
+   "特征根",
+   "一阶差递推",
+   "正性归纳",
+   "线性递推"
+  ],
+  "obstacle": "ax²+bx+c=0两不同正根；b0,b1,bn为正。特征方程 ct²−bt+a=0的两正根λ,μ；令d_n=a_n−λa_{n−1}，从b_n导 d_n=b_n/c+μd_{n−1}>0，再由a_n=λa_{n−1}+d_n归纳。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.algebra100.040.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "特征根、变量差分",
+     "operation": "由方程两实根→ ct²−bt+a=0 的两根λ,μ；系数正且不同→λ,μ>0，λ+μ=b/c,λμ=a/c。令d_n=a_n−λa_{n−1}。",
+     "discovery": "把二阶递推的强制项b_n改写成关于d_n的一阶递推。",
+     "understanding": "a,b,c>0；两不同实根。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.algebra100.040.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "配方递推、正性归纳",
+     "operation": "d_1=(ca_1−ba_0)/c+μa_0=b_1/c+μa_0>0；d_n=b_n/c+μd_{n−1}>0（由归纳）；a_0=b_0/c>0，a_n=λa_{n−1}+d_n>0。",
+     "discovery": "b_n/c=d_n−μd_{n−1}；所有项正。",
+     "understanding": "所有b_n>0；n≥2。"
+    }
+   }
+  ],
+  "transfer": "递推正性：把b_n=a a_{n−2}−b a_{n−1}+c a_n配成特征根λ决定的差 d_n=a_n−λa_{n−1}；一阶递推只含正系数，故 d_n>0。",
+  "boundary": "两实根且正由 a,b,c>0；若复根则此差法不直接；初值a0,b0,b1需正。",
+  "exploration": "直接归纳a_n由b_n消元会负号；找λ拆一阶是关键。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.lecture24.algebra100.073.proof.01",
+  "occurrence_id": "lecture24.algebra100.073",
+  "canonical_id": "lecture24.algebra100.073",
+  "proof_ref": "lecture24.algebra100.073.proof.01",
+  "proof_sha256": "684170865c45dd4f9eb6cc8ce03036433747e466e8930dd79d692fc1c34d0732",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-2774d807bcd8480c"
+  ],
+  "title": "Bernstein 基与端点归约：负系数内部项用加权 AM–GM 移到两端",
+  "tags": [
+   "Bernstein基",
+   "加权AM–GM",
+   "符号放缩",
+   "端点控制"
+  ],
+  "obstacle": "p=ΣC(n,i)a_i x^i(1−x)^{n−i}，给两个关于负系数与权i/n的条件A,B>0，证p>0。对内部项用加权 AM–GM x^i(1−x)^{n−i}≤(1−i/n)(1−x)^n+(i/n)x^n；负系数反号，正内部项舍去，端点项保留，化成A(1−x)^n+Bx^n。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.algebra100.073.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "加权 AM–GM、基估值",
+     "operation": "0≤x≤1,0≤i≤n: x^i(1−x)^{n−i}≤(1−i/n)(1−x)^n+(i/n)x^n（端点直接）。",
+     "discovery": "基函数在指数i处取权（i/n与1−i/n）的加权AMGM端点界；把内部基变到两端。",
+     "understanding": "0≤x≤1；i=0,n端点。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.algebra100.073.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "按系数符号、端点",
+     "operation": "对正内部系数舍去正项；对负系数反向乘不等式。端点a0(1−x)^n+anx^n保留。记A=a0+Σ_{ai<0}(1−i/n)C_ni a_i，B=an+Σ_{ai<0}(i/n)C_ni a_i>0；若a0<0或an<0，题设额外重复计负端点会使A或B更小？ We just state p(x)≥A(1−x)^n+Bx^n>0。",
+     "discovery": "负系数做上界放大；正内部非负丢弃；端点系数汇总恰为A,B。",
+     "understanding": "A,B>0由题设。"
+    }
+   }
+  ],
+  "transfer": "Bernstein 形式：内部基 x^i(1−x)^{n−i}≤端点加权和，负系数乘后反向、正系数丢弃，保留两端；给定两正系数条件保证 final positivity。",
+  "boundary": "x∈[0,1]；负系数才反向；题设两个不等式的权 (1−i/n),i/n 分别对应base端点；端点负系数贡献需谨慎。",
+  "exploration": "直接求导/判别式复杂；Bernstein基端点凸性把无穷检查变两个线性条件。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.lecture24.functional.002.proof.01",
+  "occurrence_id": "lecture24.functional.002",
+  "canonical_id": "lecture24.functional.002",
+  "proof_ref": "lecture24.functional.002.proof.01",
+  "proof_sha256": "56120c974c28832ffc04af9dd90c19a15015d0dc4244de5efb56fcb00be72f4b",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-40b30d162c7d032c"
+  ],
+  "title": "可行域覆盖与公共辅助值：f(s)f(t)=st 的刚性",
+  "tags": [
+   "可行域",
+   "共同辅助值",
+   "刚性",
+   "平方判别式"
+  ],
+  "obstacle": "f(x+y)f(x²−xy+y²)=x³+y³。令s=x+y,t=x²−xy+y²；t=s²/4+3(x−y)²/4≥s²/4，且该区域每个(s,t)可实现；故f(s)f(t)=st。对任意两个非零s1,s2取共同大t让f(t)≠0，比较f(s)/s；s=t=1得c²=1，f(0)=0。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.functional.002.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "可行域、目标化",
+     "operation": "s=x+y,t=x²−xy+y²=s²/4+3(x−y)²/4；t≥s²/4。反之给定s与t≥s²/4，取x−y=±2√((t−s²/4)/3)∈R可实现。RHS x³+y³=(x+y)(x²−xy+y²)=st。故f(s)f(t)=st对所有 t≥s²/4成立。",
+     "discovery": "判别式/配方给二次型t的范围并证满像；x³+y³因式分解出现s,t。",
+     "understanding": "x,y∈R；s任意，t≥s²/4。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.002.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "共同t0、比例常数",
+     "operation": "取任意非零s1,s2，选t0>max(s1²,s2²)/4：f(si)f(t0)=si t0；因t0,s1≠0，f(t0)≠0。故 f(s1)/s1=f(s2)/s2=c（所有非零s）。s=t=1: f(1)²=1→c²=1。s=0,t=1: f(0)f(1)=0 → f(0)=0。",
+     "discovery": "共同辅助值t0消去f(t0)；域覆盖保证t0可实现。",
+     "understanding": "c=±1；f(t0)≠0由t0≠0,RHS非零/乘积）。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.002.proof.01.op3",
+    "role": "routine",
+    "four_dimensions": {
+     "knowledge": "结论",
+     "operation": "f(x)=x 与 f(x)=−x 均满足原式；唯一。",
+     "discovery": "代回验证。",
+     "understanding": "所有实数。"
+    }
+   }
+  ],
+  "transfer": "二元函数方程：把两个自变量变形成(s,t)并确定其可行域；若对任意s,t相同时关系F(s)F(t)=st，取共同辅助值消去一因子得比例，再用特殊值定符号。",
+  "boundary": "需要可行域覆盖证明(s,t可达)；t0要大于两个(si²)/4；f(t0)非零；最后验证两个符号。",
+  "exploration": "直接猜f(x)=±x；需证刚性，共同t0是核心。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.lecture24.functional.023.proof.01",
+  "occurrence_id": "lecture24.functional.023",
+  "canonical_id": "aops:20260823205341857657_12918",
+  "proof_ref": "lecture24.functional.023.proof.01",
+  "proof_sha256": "c9902c14b99aa786fea925d09ba3be80288eec61c79591d24404e5865fadf74d",
+  "statement_scope": "bank_statement_corrected",
+  "source_ids": [
+   "lecture-98b14e2b61cdb392"
+  ],
+  "title": "对数换元后的齐次不等式：1/r 双向夹出 C/t",
+  "tags": [
+   "对数换元",
+   "尺度互逆",
+   "齐次性",
+   "双向夹逼"
+  ],
+  "obstacle": "f:(1,∞)→(1,∞)，f(x^u y^v)≤f(x)^{1/(4u)}f(y)^{1/(4v)}，x,y>1,u,v>0。令g(t)=ln f(e^t)>0，得g(ut+vs)≤g(t)/(4u)+g(s)/(4v)。取s=t,u=v=r/2得g(rt)≤g(t)/r；交换t与rt并以1/r得反向，故等号，g(t)=C/t；代回验证。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.functional.023.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "对数换元、齐次化",
+     "operation": "g(t)=ln f(e^t)>0 (t>0)；x^uy^v=e^{ut+vs}。取对数：g(ut+vs)≤g(t)/(4u)+g(s)/(4v)。",
+     "discovery": "把乘幂变线性；f的乘性界变log的加法界。",
+     "understanding": "x,y>1⇒t,s>0；u,v>0."
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.023.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "取s=t,u=v=r/2、双向夹",
+     "operation": "g(rt)≤g(t)/r。换t→rt且r→1/r：g(t)≤r g(rt) ⇒g(rt)≥g(t)/r。故g(rt)=g(t)/r，即g(t)=C/t。",
+     "discovery": "同一不等式在缩放r与1/r两个方向使用，给等式。",
+     "understanding": "C>0; r>0."
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.023.proof.01.op3",
+    "role": "routine",
+    "four_dimensions": {
+     "knowledge": "replacement验证",
+     "operation": "反代要求1/(ut+vs)≤1/(4ut)+1/(4vs)，等价于(ut−vs)²≥0。故f(x)=exp(C/ln x),C>0均解。",
+     "discovery": "把g代回检查；必要性等式。",
+     "understanding": "C>0; x>1."
+    }
+   }
+  ],
+  "transfer": "f(x^uy^v) 型，取log后成 g(ut+vs)≤...；取s=t,u=v=r/2给缩放不等式 g(rt)≤g(t)/r，再用r↔1/r反向夹出等式。",
+  "boundary": "此条 proof 的 variant 为 bank_statement_corrected（按校勘后题面）；u,v>0、x,y>1；C>0；代入需(ut−vs)²≥0。",
+  "exploration": "猜幂函数f(x)=x^α会得到指数约束；log变量揭示形式C/t。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.lecture24.functional.038.proof.01",
+  "occurrence_id": "lecture24.functional.038",
+  "canonical_id": "aops:20260823205341836862_10498",
+  "proof_ref": "lecture24.functional.038.proof.01",
+  "proof_sha256": "c306c0b010173e222246057b7d53fffd989e41e6a24de3b96bfe162adcc7fbf5",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-d4d7a4a78a1e89de"
+  ],
+  "title": "复合平方根的二周期障碍：交换性把轨道困在二元集",
+  "tags": [
+   "复合平方根",
+   "周期点",
+   "交换性",
+   "有限置换",
+   "反证"
+  ],
+  "obstacle": "是否存在f:R→R使f²=P(x)=x²−1996？P²−x=(x²−x−1996)(x²+x−1995)给两个不动点和一对真正的二周期点α,β。f与P交换，把P²不动点映入自身；f不能把α映到P不动点（否则fα=fβ再推矛盾），所以f在{α,β}上作用，平方不可能等于换位。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.functional.038.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "周期点分解",
+     "operation": "P²(x)−x=(x²−x−1996)(x²+x−1995)。前因子根为P不动点，后因子根为互异非不动二周期点α,β且P(α)=β,P(β)=α。两因子无公共根。",
+     "discovery": "求P² fixed得四实点；两个P-fixed和一对2-cycle。",
+     "understanding": "x²+x−1995? discriminant 1+7980=7981>0."
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.038.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "交换性、不可映到P不动",
+     "operation": "f²=P ⇒ fP=Pf。于是f把P²不动点集映入自身。若f(α)为P不动点，则f(β)=f(Pα)=P(fα)=f(α)，两次应用f得P(β)=P(α)⇒α=β矛盾。",
+     "discovery": "P与f交换；f在P²-fixed set上闭。",
+     "understanding": "f²=P；α,β互异二周期。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.038.proof.01.op3",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "二元集平方不能是换位",
+     "operation": "故f把{α,β}映到自身，f²在该二元集应等于P的限制（交换αβ）。任何二元函数平方：非双射→非双射；双射→置换（id或换位），平方=id。均不可能。",
+     "discovery": "穷举二元映射；与P作用为transposition矛盾。",
+     "understanding": "f:R→R，无此函数。"
+    }
+   }
+  ],
+  "transfer": "迭代根 f²=P：求P²的周期点；f与P交换使f保持周期结构；在2-cycle上f平方应是换位，但二元集任何映射平方不能为换位。",
+  "boundary": "P需有真二周期点；f与P的交换性由f²=P自动；二元集上的平方枚举；实数域。",
+  "exploration": "直接求函数f难；离散周期点（尤其2-cycle）给出有限置换障碍。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.lecture24.polynomial.042.proof.01",
+  "occurrence_id": "lecture24.polynomial.042",
+  "canonical_id": "lecture24.polynomial.042",
+  "proof_ref": "lecture24.polynomial.042.proof.01",
+  "proof_sha256": "a91116bc99846e19e09e9d69e7703bd6c2e88971ce9de81330691819c177081a",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-3973cafc1bc19957"
+  ],
+  "title": "稀疏多项式的正根数引理：t 个非零项至多 t−1 个正根",
+  "tags": [
+   "稀疏多项式",
+   "Rolle定理",
+   "正根计数",
+   "符号对称",
+   "极值构造"
+  ],
+  "obstacle": "七次首一多项式有七个互异实根，问零系数最多？引理：t个非零项的多项式至多t−1个互异正根（去最低次项归纳+求导Rolle）。对P(x),P(−x)分别数正负根；7≤2(t−1)+1 ⇒t≥4 →零≤4；x(x²−1)(x²−4)(x²−9)达到.",
+  "operations": [
+   {
+    "id": "discovery.lecture24.polynomial.042.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "稀疏正根引理、Rolle",
+     "operation": "引理：t个非零项的实多项式至多t−1个互异正根。t=1显然；除最低次幂不改正根（正x），求导恰t−1项，由Rolle归纳。",
+     "discovery": "求导减少一个非零项；根之间至少一个导数根；最低次幂因子在x>0不为0。",
+     "understanding": "t≥1；正根；实多项式。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.polynomial.042.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "P(x)与P(−x)、计数",
+     "operation": "P(x)有≤t−1正根；P(−x)有≤t−1负根；x=0根至多一个。7≤(t−1)+(t−1)+1 ⇒t≥4。七系数中至少3非零⇒零系数至多4。",
+     "discovery": "把负根转成P(−x)的正根；零根单独加1。",
+     "understanding": "7个互异实根；t=非零项数。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.polynomial.042.proof.01.op3",
+    "role": "routine",
+    "four_dimensions": {
+     "knowledge": "构造达到",
+     "operation": "x(x²−1)(x²−4)(x²−9)=x^7−14x^5+49x^3−36x 有7互异实根0,±1,±2,±3，t=4（7系数中4 zero）。故最大零系数4。",
+     "discovery": "验证构造和计数上界相等。",
+     "understanding": "monic degree7."
+    }
+   }
+  ],
+  "transfer": "根数/非零系数权衡：用稀疏正根引理和导数Rolle；项数 t 给正根和负根各t−1，另加0；由目标根数反推最小t。",
+  "boundary": "正根才计；x=0另算；互异根要求；系数可任意实数（构造中）。",
+  "exploration": "直接判别式难；Rolle稀疏根数作上界，构造给锐性。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.lecture24.polynomial.051.proof.01",
+  "occurrence_id": "lecture24.polynomial.051",
+  "canonical_id": "shuzhimi:加试:596",
+  "proof_ref": "lecture24.polynomial.051.proof.01",
+  "proof_sha256": "18b94772c53eb3b29ac8eddbe766d47a6604e6e272a95571c2faa14a1b488fab",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-0c8ae693c596edcc"
+  ],
+  "title": "小系数首一多项式的正根重数：唯一根 1 与 2^m | f(−1) 的界限",
+  "tags": [
+   "整数根定位",
+   "二进制整除",
+   "超递增构造",
+   "重数"
+  ],
+  "obstacle": "首一2020次，其他系数∈{−1,0,1}，无负整数根，求正整数根的总重数最大。|t|≥2由首项支配不可能是根→仅1；若f=(x−1)^m H，f(−1)=(−2)^mH(−1)，绝对值≤2021<2^11 ⇒m≤10；奇数超递增指数构造达10。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.polynomial.051.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "首项支配、整数根",
+     "operation": "对|t|≥2，低次和∑_{i<2020}|t|^i<|t|^2020，故t非根。正整数根只可能1。",
+     "discovery": "Leading coefficient 1 dominates any coefficient magnitude≤1 for |t|≥2.",
+     "understanding": "整数t; t≠−1 due no negative integer root?"
+    }
+   },
+   {
+    "id": "discovery.lecture24.polynomial.051.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "阶乘重数、2进整除",
+     "operation": "1的m重根⇒f=(x−1)^mH,H∈Z[x]。f(−1)=(−2)^mH(−1)；因−1不是根（无负整数根），H(−1)≠0；|f(−1)|≤1+2020=2021<2^11 ⇒m≤10。",
+     "discovery": "整数多项式由monic除法；f(−1)非零整数给2^m整除。",
+     "understanding": "m≥0; H整系数。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.polynomial.051.proof.01.op3",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "超递增指数构造",
+     "operation": "取D=(1,3,5,11,21,43,85,171,341,683)，和1364；F=x^656∏(x^d−1)，deg=2020。D超递增使子集和互异→系数±1/0；x−1因子来自每个共10个→1重数10；−1非根（奇d，(−1)^d−1=−2)；x=0由x^656。",
+     "discovery": "奇数指数让−1处每因子非零；超递增保证无系数合并；656补次数。",
+     "understanding": "d均奇；子集和唯一；deg656+1364=2020."
+    }
+   }
+  ],
+  "transfer": "求整数根总重数：首项支配先定整数根；重数m给 (x−t)^m 整除并派生2^m | f(−1)的大小界；用超递增指数构造稀疏±1系数达到界。",
+  "boundary": "首一、系数小关键；无负整数根保证f(−1)≠0；正整数根才1；2020<2^11。",
+  "exploration": "直接找最大重数难；2^m|f(−1)是上界核心，奇异指数集是构造核心。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.lecture24.polynomial.054.proof.01",
+  "occurrence_id": "lecture24.polynomial.054",
+  "canonical_id": "shuzhimi:加试:174",
+  "proof_ref": "lecture24.polynomial.054.proof.01",
+  "proof_sha256": "e95be72d3c93e0a97428f4f6508f1c7bd66e80452e9a1a8cebd273e7b5b1e364",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-d783705260c91334"
+  ],
+  "title": "单位圆外的距离比较：二次多项式的零点都在圆盘内",
+  "tags": [
+   "圆盘",
+   "距离比较",
+   "二次多项式",
+   "模"
+  ],
+  "obstacle": "0<a<1，f(z)=z²−z+a。任|z|≥1有|z0|=1使|f(z0)|≤|f(z)|。根w全在单位圆内；写z=ru,r≥1，取z0=u；对每根|ru−w|≥|u−w|（平方差=(r−1)(r+1−2Re(u\bar w))≥0），乘两根。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.polynomial.054.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "根位置、模<(1)",
+     "operation": "z²−z+a的两根：若a≤1/4两实根(1±√(1−4a))/2∈(0,1)；a>1/4共轭两根模√a<1。故两零点均在单位开圆盘。",
+     "discovery": "用求根公式/模平方a判断；|w|<1是后面严格关键。",
+     "understanding": "0<a<1；z²−z+a."
+    }
+   },
+   {
+    "id": "discovery.lecture24.polynomial.054.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "距离平方公式、逐因子乘法",
+     "operation": "z=ru,|u|=1,r≥1，z0=u。任根w: |ru−w|²−|u−w|²=(r−1)(r+1−2Re(u\bar w))≥0，因Re≤|w|<1。r>1严格。两根相乘：|f(ru)|=∏|ru−w|≥∏|u−w|=|f(u)|。",
+     "discovery": "对每个根的模长比较；乘起来等于|f|。",
+     "understanding": "r≥1；|w|<1；Re(u \bar w)≤|w|。"
+    }
+   }
+  ],
+  "transfer": "多项式在圆外的模下界：若所有零点在单位圆盘内，写z=ru，径向距离|ru−w|≥|u−w|，边界点u处最小；逐根乘法即可。",
+  "boundary": "roots必须在|w|<1；a∈(0,1)；r>1严格；取z0=u。",
+  "exploration": "直接展开|f(ru)|难；根因子距离比较一步到位。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.basic-ineq.164",
+  "occurrence_id": "basic-ineq.164",
+  "canonical_id": "basic-ineq.164",
+  "proof_ref": "basic-ineq.164",
+  "proof_sha256": "940d3109a9483c826ef9e4a51867049ab22b922257ef567b0d2021a348f87ca9",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "pdf-d2797797a4164f7f77bb"
+  ],
+  "title": "Nesbitt 型 qΣ1/(a+b)² 的精确余量：通分 + Schur 展开",
+  "tags": [
+   "通分",
+   "平方差",
+   "Schur",
+   "精细余量"
+  ],
+  "obstacle": "q=ab+bc+ca,D=(a+b)²(b+c)²(c+a)²；证qΣ1/(a+b)²≥9/4。通分后 D(4qΣ1/(a+b)²−9)=Σ_cyc ab(a−b)²(4a²+7ab+4b²)+2abc Σ_cyc a(a−b)(a−c)（Schur）≥0。",
+  "operations": [
+   {
+    "id": "discovery.basic-ineq.164.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "通分恒等式、展开",
+     "operation": "D(4qΣ1/(a+b)²−9)=Σ_cyc ab(a−b)²(4a²+7ab+4b²)+2abc Σ_cyc a(a−b)(a−c)。",
+     "discovery": "以公共分母D乘4qΣ−9；平方差因子与Schur型项自然出现。",
+     "understanding": "a,b,c>0；D>0."
+    }
+   },
+   {
+    "id": "discovery.basic-ineq.164.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "Schur排序展开",
+     "operation": "第一项逐项非负；第二项括号 Σa(a−b)(a−c)=(a−b)²(a+b−c)+c(a−c)(b−c)（a≥b≥c）≥0。故D(... )≥0。",
+     "discovery": "Schur三元式排序后非负；第一项平方结构。",
+     "understanding": "正数；等号全相等；a≥b≥c."
+    }
+   },
+   {
+    "id": "discovery.basic-ineq.164.op3",
+    "role": "routine",
+    "four_dimensions": {
+     "knowledge": "等号",
+     "operation": "a=b=c取等9/4；第一项零需全等（正数）。",
+     "discovery": "检查等号。",
+     "understanding": "正数."
+    }
+   }
+  ],
+  "transfer": "Nesbitt 精细余量：把差值通分成分子，看能否分解为非负项+Schur；Schur提供三元配对余量。",
+  "boundary": "a,b,c>0（分母）；排序a≥b≥c才能用Schur展开；D>0。",
+  "exploration": "直接Cauchy只给9/4但看不到余量；通分后差可写正项和。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.basic-ineq.201",
+  "occurrence_id": "basic-ineq.201",
+  "canonical_id": "basic-ineq.201",
+  "proof_ref": "basic-ineq.201",
+  "proof_sha256": "d955010cfa4d4f3b0a48906313db7c69daf9899647495916cfcc4caee7a564de",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "pdf-8c20ac7a0ad49c96b780"
+  ],
+  "title": "先找最优参数再配平方：四元 L−2Σa_i a_j 的最小常数 −4",
+  "tags": [
+   "参数最优性",
+   "平方差",
+   "非负余项",
+   "端点取等"
+  ],
+  "obstacle": "求最小k使L=∑_{i<j<l}(1+a_i²)(1+a_j²)(1+a_l²)≥2Σ_{i<j}a_i a_j−k。全零给k≥−4；展开L=4+3Σa_i²+2Σpairs squares+Σtriple squares；而3Σa_i²−2Σpair a_i a_j=Σ_{i<j}(a_i−a_j)²。故L−2Σpair≥4，k=−4。",
+  "operations": [
+   {
+    "id": "discovery.basic-ineq.201.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "取零必要界、展开",
+     "operation": "全a=0: L=4≥−k⇒k≥−4。展开L={4,3Σa²,2Σa²a²,Σtriple}。",
+     "discovery": "参数下界从全0值；L的展开按选择3个因子计数。",
+     "understanding": "四个实数；C(4,3)=4."
+    }
+   },
+   {
+    "id": "discovery.basic-ineq.201.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "平方差恒等式、配平",
+     "operation": "3Σa_i²−2Σ_{i<j}a_i a_j=Σ_{i<j}(a_i−a_j)²≥0，故L−2Σpair=4+Σ差²+2Σpairsquares+Σtriple squares≥4。k=−4可行。",
+     "discovery": "3Σa²−2Σpair 的二次型分解；剩余高阶项非负。",
+     "understanding": "等号需所有差0且高阶项0→全0."
+    }
+   },
+   {
+    "id": "discovery.basic-ineq.201.op3",
+    "role": "routine",
+    "four_dimensions": {
+     "knowledge": "等号/结论",
+     "operation": "kmin=−4，唯一取等a_i=0。",
+     "discovery": "检查等号与必要性符合。",
+     "understanding": "k可负。"
+    }
+   }
+  ],
+  "transfer": "求最小参数：先取特殊值给必要界；展开目标并配成平方差+非负高次项，验证该界可达。",
+  "boundary": "全实数a；k最小；等号需高阶项消；C(4,3)计数。",
+  "exploration": "直接首项符号不定；参数候选−4从全零来，SOS证书。 ",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.lingyu-ineq.085",
+  "occurrence_id": "lingyu-ineq.085",
+  "canonical_id": "aops:20260823205341775801_5065",
+  "proof_ref": "lingyu-ineq.085",
+  "proof_sha256": "bb24a9693f97e07ad29599e13c6b3547692036fa111027d96156bab6af8318cc",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "pdf-5a6b33a37ea2d08e8f61"
+  ],
+  "title": "直接展开 ∑(1−Aa_i−Bb_i)²：正交归一向量和的界",
+  "tags": [
+   "正交投影",
+   "平方和",
+   "Bessel",
+   "直接展开"
+  ],
+  "obstacle": "Σa²=Σb²=1,Σab=0，A=Σa_i,B=Σb_i;证A²+B²≤n。直接展开∑(1−Aa_i−Bb_i)²=n−A²−B²≥0。等号当Aa_i+Bb_i=1全部i；n≥2构造。",
+  "operations": [
+   {
+    "id": "discovery.lingyu-ineq.085.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "直接展开、正交约束",
+     "operation": "Σ(1−Aa_i−Bb_i)²=n−2A²−2B²+A²+B² = n−A²−B² using Σa²=Σb²=1,Σab=0.",
+     "discovery": "把1看作与(a,b)同维的常向量投影：该平方和残差=n−投影长²。",
+     "understanding": "a,b∈R^n; dot0; norm1."
+    }
+   },
+   {
+    "id": "discovery.lingyu-ineq.085.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "非负、结论、等号",
+     "operation": "故A²+B²≤n，等号当所有i:1=Aa_i+Bb_i。n≥2例子a_i=1/√n,b1=1/√2,b2=−1/√2其他0，满足正交归一并A²=n。",
+     "discovery": "平方和≥0给不等式；等号条件线性；构造达到。",
+     "understanding": "n=1无可行正交对（a=±b）."
+    }
+   }
+  ],
+  "transfer": "正交归一 a,b 与其和 A,B：考虑残差 ∑(1−Aa_i−Bb_i)²；展开即n−A²−B²，非负。等价于把常数向量投影到span{a,b}。",
+  "boundary": "需a,b正交归一并 n≥2；A,B为和；n=1无可行数据。",
+  "exploration": "用Bessel/投影几何（常数向量到span a,b）也可；直接展开最快。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
  }
 ]

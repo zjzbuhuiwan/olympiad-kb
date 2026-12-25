@@ -516,5 +516,109 @@
   "reason": "1+s_i≥1+s_{i−1} ⇒ x_i²/(1+s_i)²≤1/(1+s_{i−1})−1/(1+s_i)；和<1；Cauchy ×n 得<√n。",
   "review": "AI proof-level comparison; no independent review",
   "solution_id": "ineq.v18.imosl2001a3.s1"
+ },
+ {
+  "case_id": "ineq.v1.imo2005p3",
+  "section": "4.5",
+  "relationship": "direct_application",
+  "reason": "用E=x³Q作基准分母； (x⁵−x²)/D−(x⁵−x²)/E=x²(x³−1)²(y²+z²)/(DE)≥0；循环后条件 xyz≥1。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v1.imo2005p3.s2"
+ },
+ {
+  "case_id": "ineq.v11.russian2003",
+  "section": "4.5",
+  "relationship": "direct_application",
+  "reason": "取标杆 t₀=1/3,w(t)=1/(1−t²)递增；(3t−1)(w(t)−w(t₀))≥0，Σ(3a−1)=0 → Σ≥0。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v11.russian2003.s3"
+ },
+ {
+  "case_id": "ineq.v11.romania2022",
+  "section": "4.5",
+  "relationship": "direct_application",
+  "reason": "u(t)=(1−t³)/(1+t³)，w(t)=(1+t)/(1+t+t²)，u(w−2/3)=(t−1)²(2t+1)/[3(1+t³)]≥0；Σu=0。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v11.romania2022.s2"
+ },
+ {
+  "case_id": "ineq.v11.russian2020",
+  "section": "4.5",
+  "relationship": "direct_application",
+  "reason": "D=ac+2bc+b²,E=(a+b)(b+c)，E−D=b(a−c)； (a−c)/D−(a−c)/E=b(a−c)²/(DE)≥0，基準分式 telescope 为0。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v11.russian2020.s1"
+ },
+ {
+  "case_id": "ineq.v13.ctst2010p1",
+  "section": "6.2",
+  "relationship": "direct_application",
+  "reason": "交替符号转 d_i=(−1)^i a_i≥0，偶峰≥奇谷；取最小奇谷 h，提 hΣb、左右两段强归纳。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v13.ctst2010p1.s1"
+ },
+ {
+  "case_id": "ineq.v13.cgmo2025",
+  "section": "6.2",
+  "relationship": "direct_application",
+  "reason": "按奇偶下标拆为 u,v，和为A,B；F_n=AB+(F(u)+F(v))/2≤AB+(A²+B²)/6=(A+B)²/3−(A−B)²/6。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v13.cgmo2025.s1"
+ },
+ {
+  "case_id": "ineq.v13.polish2021",
+  "section": "6.2",
+  "relationship": "direct_application",
+  "reason": "区间长强归纳；取加权中位边j 使前缀≥S/2，左右边权和≤S/2，各自≤S，三段条件合成。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v13.polish2021.s1"
+ },
+ {
+  "case_id": "ineq.v14.cwmi2017p8",
+  "section": "6.2",
+  "relationship": "direct_application",
+  "reason": "取最大 M=a_k；首项极大/末项/内部切两段；系数 c_m=m/(2√(m−1)) 非降，强归纳。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v14.cwmi2017p8.s1"
+ },
+ {
+  "case_id": "ineq.v14.ctst2017p2",
+  "section": "6.2",
+  "relationship": "direct_application",
+  "reason": "不足用强归纳：取最早断点 r 使 ry 整数；左右不足和配对，尾段平移为长度m−r同型；ry≥r+1收尾；Abel求和。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v14.ctst2017p2.s1"
+ },
+ {
+  "case_id": "ineq.v18.baltic2001p14",
+  "section": "11.4",
+  "relationship": "direct_application",
+  "reason": "排序后前n项作第一堆；经相邻10→01移到末n项，差D由≤0到≥0，每步≤2，首次跨越给|D|≤1；得n/(n+1)≤s1/s2≤1。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v18.baltic2001p14.s1"
+ },
+ {
+  "case_id": "ineq.v18.csemo2014p4",
+  "section": "11.4",
+  "relationship": "direct_application",
+  "reason": "取前缀S_l、后缀T_l；S_l−T_l 由−S到S，每步2x_l≤2，选切口|diff|≤1；跨段乘积<4/9；S²=(diff)²+4ST<25/9。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v18.csemo2014p4.s1"
+ },
+ {
+  "case_id": "ineq.v13.imo1999p2",
+  "section": "7.5",
+  "relationship": "direct_application",
+  "reason": "取最小两正项 a≤b，其余和T≥b；合并(0,a+b)增量=ab[3(a+b)T−a²−b²]>0，化成至多两正项；p=xy∈[0,S²/4]时p(S²−2p)最大S⁴/8。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v13.imo1999p2.s1"
+ },
+ {
+  "case_id": "ineq.v14.romania2016",
+  "section": "7.5",
+  "relationship": "direct_application",
+  "reason": "(a) 互补凸组合相加；(b) n=3取同号u,v及w，凸性给f(u+w)+f(v+w)≤f(w)+f(u+v+w)；再加f(u+v)≤f(u)+f(v)；归纳合并末两项。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v14.romania2016.s1"
  }
 ]

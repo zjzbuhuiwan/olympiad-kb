@@ -1,4 +1,4 @@
-# Olympiad-KB v2.13 架构
+# Olympiad-KB v2.14 架构
 
 ## 1. 一句话
 
@@ -238,3 +238,10 @@ python3 kb.py research --help
 - 核心方法：method-research 20→24；新增 1.1 补项拆项与配权 AM–GM、5.1 拉格朗日恒等式与成对差平方、11.8 奇圈交替破缺与删元配对、12.5 部分和的离散裂项：单调核与立方差分；method-relations 52→65（13 条 direct_application 带 solution_id）；catalog 覆盖 24 节。
 - 校验：validate --release 2.13.0 ok（manifest 501 文件）；research_lecture verify 90 records；88 tests OK。
 - 报告：docs/content-review-v213.md。
+
+
+## 14. v2.14.0 续作（2026-12-25）
+
+- discovery：records 90→104、operations 239→275、tags 329→377（+14 records / +36 ops / +48 tags）。batch7：algebra100.005/006/009/040/073、functional.002/023/038、polynomial.042/051/054、basic-ineq.164/201、lingyu-ineq.085。
+- 核心方法：method-research 24→28；新增 4.5 依符号调整权重、6.2 切断归纳法、11.4 离散介值法、7.5 合并变量；method-relations 65→78；catalog 覆盖28节。
+- validate --release 2.14.0 ok（manifest 501 文件）；research_lecture verify 104 records；88 tests OK。

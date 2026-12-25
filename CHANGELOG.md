@@ -1,3 +1,16 @@
+## v2.14.0 — 2026-12-25
+
+续作推进（v2.13 之后）。
+
+### Added
+- discovery：records 90→**104**（103 occurrences / 103 canonical candidates）、四维操作 239→**275**、标签 329→**377**、跨题方法 13、版本级证明 3。
+- batch7 新增 14 份发现档案：algebra100.005/006/009/040/073；functional.002/023/038；polynomial.042/051/054；basic-ineq.164/201；lingyu-ineq.085。其中 functional.023 为 bank_statement_corrected。
+- 核心方法档案 24→**28**：新增 4.5 依符号调整权重与共同标杆、6.2 切断归纳法、11.4 离散介值法、7.5 合并变量；`method-relations.json` 65→**78** 条；catalog 覆盖 28 节。
+- 报告：`docs/content-review-v214.md`。
+
+### Verification
+- validate --release 2.14.0 ok（manifest 501 文件指纹）；research_lecture verify ok；88 tests OK。
+
 ## v2.13.0 — 2026-12-25
 
 续作推进（用户指出上一轮提前停止后继续；新增内容均为 AI 研究整理）。
