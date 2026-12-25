@@ -1,3 +1,9 @@
+## 2.32.0 — 2026-12-25
+
+- 归档第三篇深度研究备忘录 `docs/deep-research-followup-03.md`：p-adic 对数周期轮廓、循环群函数方程的轨道计数、Legendre 模 p² 充要性边界。
+- 在三个原记录的 `deep_research_followups` 后追加 `followup-03` 条目，保留旧证明与前两轮补充。
+- 详见 `docs/content-review-v232.md`。
+
 ## 2.31.0 — 2026-12-25
 
 - 归档第二篇深度研究备忘录 `docs/deep-research-followup-02.md`：p-adic 尺度轮廓、差分兼容算子族、Legendre 充要初值条件。

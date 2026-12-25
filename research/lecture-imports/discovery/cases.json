@@ -12394,6 +12394,25 @@
           "差分与核",
           "有限域线性方程"
         ]
+      },
+      {
+        "id": "discovery.algebra-four-202611.003.followup-03.cyclic-group-equation",
+        "title": "任意有限循环指标群上的仿射函数方程与轨道计数",
+        "kind": "finite_cyclic_group_affine_function_equation",
+        "status": "AI follow-up research (third memo); not independent expert review",
+        "source_document": "docs/deep-research-followup-03.md §2",
+        "source": "Olympiad-KB-deep-research-followup-03.md（续篇03，由本地 agent 归档）",
+        "statement": "N≥2；K=F_q为特征ℓ的有限域；h∈(Z/NZ)^×；m满足gcd(m,N)=1且m≠1 in K；b∈Z/NZ。对f:Z/NZ→K，f(mx+b)=Σ_{j=0}^{m−1}f(x+jh)。令φ(x)=mx+b mod N，r(φ)为其循环轨道数。则解空间维数为r(φ)−1，解数为q^{r(φ)−1}。",
+        "proof_outline": "T f(x)=f(x+h), M f(x)=f(mx+b)，有TM=MT^m；原方程Mf=Σ_{j=0}^{m−1}T^j f。作用T−I，g=(T^m−I)f满足Mg=g且Σg=0。h为生成元、gcd(m,N)=1，故T^m−I像为所有零和函数、核为常数函数；每个零和g可恢复f0，误差E=f0(mx+b)−Σ_{j=0}^{m−1}f0(x+jh)满足E(x+h)−E(x)=0，故E常数；加唯一常数C使E+(1−m)C=0（m≠1）。解与φ-不变且总和为零的函数一一对应。轨道常数为c_O，约束Σ_O|O|c_O=0非零：若ℓ∤N显然；若ℓ|N，写N=ℓ^aM并CRT，m≠1 modℓ使ℓ^a分量有唯一不动点，而M分量有轨道长度不被ℓ整除，与不动点配对。故独立约束恰减少1维，得到dim=r(φ)−1。",
+        "finite_field_special_case": "N=p、K=F_p、h=1时φ有唯一不动点，其余p−1个元素分为(p−1)/ord_p(m)个等长轨道，r(φ)−1=(p−1)/ord_p(m)，回到p^{(p−1)/d}公式。",
+        "boundary": "h须为Z/NZ单位；gcd(m,N)=1；m≠1（在K中）；K为有限域。它是任意循环指标群版本，不再要求N为素数或m<p。",
+        "verification": "2≤N≤12、ℓ∈{2,3,5,7}，穷举所有满足条件的m,b,h，共4280个有限域线性系统；零空间维数均等于r(φ)−1。",
+        "prerequisites": [
+          "有限循环群",
+          "置换的循环分解",
+          "中国剩余定理",
+          "差分算子"
+        ]
       }
     ]
   },
@@ -12585,6 +12604,25 @@
           "反射不变多项式空间",
           "线性递推的商环",
           "奇偶分解"
+        ]
+      },
+      {
+        "id": "discovery.algebra100.043.followup-03.legendre-modp2-boundary",
+        "title": "Legendre 奇偶子空间与模 p^2 使用边界",
+        "kind": "legendre_iff_criterion_char0_and_modp2_boundary",
+        "status": "AI follow-up research (third memo); not independent expert review",
+        "source_document": "docs/deep-research-followup-03.md §3",
+        "source": "Olympiad-KB-deep-research-followup-03.md（续篇03，由本地 agent 归档）",
+        "statement": "令J_n(t)=P_n^{Leg}(1−2t)=Σ_{k=0}^n(−1)^k C(n,k)C(n+k,k)t^k，J_n(1−t)=(−1)^nJ_n(t)。R∈Z[t]首一2r次且R(1−t)=R(t)，L满足L(RQ)=0对所有Q∈Q[t]，s=t(1−t)。特征零下：L(J_{2k})=0 ∀k≥0 ⇔ L(s^j)=0 (0≤j<r)；L(J_{2k+1})=0 ∀k≥0 ⇔ L((2t−1)s^j)=0 (0≤j<r)。",
+        "proof_outline": "次数<2r的反射偶空间以1,s,…,s^{r−1}为基，奇空间以(2t−1)s^j为基；J_0,J_2,…,J_{2r−2}和J_1,J_3,…,J_{2r−1}各首项非零并分别构成这些空间的基。两组基张成同一子空间给出线性等价。",
+        "mod_p2_boundary": "若只要求模p²，则(15)/(16)的s^j、(2t−1)s^j条件仍是充分条件（递推可消去RQ，余式由这些基的线性组合给出）。要把模p²条件写成有限组Legendre初值的充要条件，还需基变换矩阵mod p²可逆：偶基对角系数binom(4k,2k)（差一个符号），奇基对角系数binom(4k+2,2k+1)/2（差一个符号）。当p>4r−2时这些对角系数与p互素，基变换矩阵mod p²可逆；此时有限组Legendre条件也分别等价于相应的r个初值模p²为零。特征零的充要性不能未经检查直接移用于模p²的环。",
+        "example_r2": "R=s²+cs+d：偶初值U_0=0,U_1=U_2；奇初值2U_1−U_0=0,−2U_3+3U_2−U_1=0。",
+        "verification": "偶/奇多项式基变换的对角系数与模数条件核对通过；r=1..6满列秩。",
+        "prerequisites": [
+          "Legendre 多项式",
+          "反射不变多项式空间",
+          "基变换矩阵可逆性",
+          "模p²环论"
         ]
       }
     ]

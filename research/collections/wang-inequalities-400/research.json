@@ -1433,6 +1433,27 @@
           "递归与精确有理数",
           "Theta 渐近"
         ]
+      },
+      {
+        "id": "wang400.v1.021.followup-03.log-periodic-profile",
+        "title": "归一化缺口收敛到连续的对数周期轮廓",
+        "kind": "continuous_log_periodic_asymptotic_profile",
+        "status": "AI follow-up research (third memo); not independent expert review",
+        "source_document": "docs/deep-research-followup-03.md §1",
+        "source": "Olympiad-KB-deep-research-followup-03.md（续篇03，由本地 agent 归档）",
+        "statement": "β=α+1，ρ=p^{−α}，L=(p−1)/(2(p−ρ))，Δ_n=L−C_n，K=⌊log_p n⌋，θ_n=n/p^K∈[1,p)，q=⌊θ_n⌋，π_n为质量树落到大小q+1叶子的总概率。则 n^βΔ_n=θ_n^β[(1−π_n)Δ_q+π_nΔ_{q+1}]。定义连续轮廓F:[1,p]→R，满足 F(1)=F(p)=L，且 n^{α+1}(L−C_n)=F(θ_n)+o(1)；令Ψ(t)=F(p^t)并周期1延拓，则 n^{α+1}(L−C_n)=Ψ({log_p n})+o(1)。Ψ连续且1周期；它不是单一渐近常数。",
+        "proof_outline": "D_n=D_∞+2ρΔ_n，D_∞=p(1−ρ)/(p−ρ)>0，由Δ_n=O(n^{−β})得D_n=D_∞+O(n^{−β})，故A_hi(N),A_lo(N)=1/p+O(N^{−β})。在第j层（父节点≥p^j）转移分布到均匀的总变差≤C p^{−βj}；与均匀树耦合并求和，得深度K−J节点分布到均匀的总变差≤C p^{−βJ}。对整数节点值π_{N,J}^{(q)}作线性插值得Π_{J,q}和F_J(θ)=θ^β[(1−Π)Δ_q+ΠΔ_{q+1}]。相邻区间在q处均给q^βΔ_q，且F_J(1)=Δ_1、F_J(p)=p^βΔ_p=L；|n^βΔ_n−F_J(θ_n)|≤C_1p^{−βJ}，F_J一致收敛到连续F（Cauchy in sup norm）。",
+        "dense_exact_values": "若θ=a/p^r∈[1,p]（a,r整数），取n=a p^{K−r}，前K−r层等分，Δ_{a p^{K−r}}=(ρ/p)^{K−r}Δ_a，于是F(a/p^r)=a^βΔ_a。这些θ在[1,p]稠密，理论上唯一确定整个连续F。F(1)=L；F((p+1)/p)=((p+1)/p)^β[L−1/(4(p−(p−1)ρ/2))]，其与L的比值≥((p+1)/p)^α（p≥3时B(ρ)≥p/(p+1)；p=2时等价于3(3/2)^α+2^{−α}>4），故F非常数。",
+        "examples": {
+          "p=2,α=1": "F(1)=1/3, F(5/4)=50/123, F(3/2)=3/7, F(7/4)=196/471, F(2)=1/3；均由F(a/2^r)=a^2Δ_a得到。"
+        },
+        "verification": "p=2,3、多组α与多层J：插值轮廓误差随J几何下降；p进有理尺度a/p^r与a^{α+1}Δ_a精确一致。",
+        "prerequisites": [
+          "p-adic 质量树",
+          "总变差耦合",
+          "一致收敛",
+          "对数周期函数"
+        ]
       }
     ]
   }
