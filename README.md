@@ -1,22 +1,34 @@
-# Olympiad-KB v2.12
+# Olympiad-KB v2.13
 
 > 中学奥林匹克数学知识库 · 单一当前版本 · 由 Git 管理历史
 
 Olympiad-KB 是面向数学研究者与 AI Agent 的共同基础：它把**原始资料**、**数学知识**、**专题研究**、**教学研究**与**调用程序**分开维护，所有检索只读。
 
-当前主线版本：**2.12.0**（2026-12-25）。
+当前主线版本：**2.13.0**（2026-12-25）。
 
 > v2.1 并入不等式研究 v1.6–v1.8（第 9–12 章）：研究案例 152 → **246**，方法小节覆盖 72 → **115 / 115**；并新增题目身份联查（`kb.py lookup`）、统一检索增强、覆盖率统计（`kb.py coverage`）与自动 Release 产物。
+>
 > **v2.2** 并入 v1.9 内容审校（第一批）：修订 12 宗案例、11 条目录、89 条出处映射；推导 271 → **275**、操作 702 → **709**、详细标注 624 → **637**；新增 **8 份方法档案**、824 行题头索引与审计清单（`method-research.json`、`audit/`）。
+>
 > **v2.3** 完成 v2.2 审核的 P0/P1：25 处跨节研究（24 案）、14 条新推导、72 条旧操作补全、12 份方法档案、25 条类型化方法关系；推导 275 → **289**、操作 709 → **723**。
+>
 > **v2.4 / v2.5** 并入两批讲义导入候选（`research/lecture-imports/`）：**342 个题号位置**（209 + 133）、38 个来源文件、46 条问题/纠错记录、8 条修订线索；默认可见的 AI 复导证明 **21 条**（12 + 9）。**导入身份未跨库去重，不是 canonical 题号，也不是 342 道净新增真题。**
+>
 > **v2.6** 两批讲义统一标签登记：50 条已核原题库关联、17 条跨档关联；合并前轮复核并新复导 17 条，默认可见主解 66 条。
+>
 > **v2.7** 新复导 32 题，默认可见主解 98 条；新增 13 条原题库关联（其中 4 条仅匹配校勘后版本）；打通题库 ID / 题集题号反查与统一 lookup，新增题面版本差异诊断与身份一致性校验。
+>
 > **v2.8** 新增 26 条 AI 复导主解，默认可见主解 **124** 条（lecture24 50 + lecture25 74）；新增 3 条原题库题面匹配，易湃83与 Algebra 100 Problems 50 合并为同题主档；校验 PDF 绝对值、复共轭及负幂，两条相关题库变式不作强制身份匹配。
+>
 > **v2.9** 来源核对与证明复核：新增 14 条本地题库匹配、9 条公开出处匹配（无本地 ID）、12 条公开证据与 9 条相关版本证据；新增 9 条复核主解，复用 1 条既有主解；默认可见主解 **133**（lecture24 58 + lecture25 75）；新增 `kb.py lecture provenance` 来源查询与来源证据导出。
+>
 > **v2.10** 讲义来源与数学复核：新增 5 条原库匹配、13 条跨库复收录证据、8 条相关变式、11 条新官方文献证据；重新打开核对前版 12 条公开出处；新增 16 条主解（14 + 2）与 1 个明确反例；默认可见主解 **149**（lecture24 72 + lecture25 77）。
+>
 > **v2.11** 数学发现专项：新增 23 份版本级研究档案、50 条四维操作、88 个标签、5 份跨题方法档案、3 份新版本证明（Algebra 100 第37/42修订版、函数方程26上传指数2版）；成立 `research/lecture-imports/discovery/` 与 `tools/research_lecture.py`。
+>
 > **v2.12** 自主研究推进：数学发现档案 23→**76**（四维操作 50→**201**，标签 88→**279**，跨题方法 5→**13**）；核心不等式方法档案 12→**20**（新增 4.1 切线法、2.4 配权柯西、5.2 阿贝尔变换、3.5 Schur、2.1 平方分子、4.2 截线法、5.9 舒尔差分、9.7 示性函数），方法关系 25→**52**；修复 `unified` lecture total、`primary_reference` 默认可见性（149→165）、新增 `lecture source/page/text/proof-versions` 与题集简称 lookup。
+>
+> **v2.13** 续作：数学发现档案 76→**90**（四维操作 201→**239**，标签 279→**329**，跨题方法 13）；核心不等式方法档案 20→**24**（新增 1.1 补项拆项与配权、5.1 拉格朗日恒等式、11.8 奇圈交替破缺与删元配对、12.5 部分和离散裂项），方法关系 52→**65**。
 
 > 注：`v2.7.0` 完整离线包是**累计快照**（含 v2.6 的内容）；独立的 v2.6 最终快照未随包提供，2.6 的增量以报告与汇总计数形式记录在 `docs/content-review-v26.md` 与 lecture manifest 的 `review_v26` 中。
 
@@ -100,7 +112,7 @@ python3 kb.py research stats
 
 同时保留带版本号的资产（如 `Olympiad-KB-v2.5.0-offline.zip`）；最新版页面见 <https://github.com/zjzbuhuiwan/olympiad-kb/releases/latest>。
 
-## v2.12 数据规模
+## v2.13 数据规模
 
 | 内容 | 数量 | 位置 |
 |---|---:|---|
@@ -112,12 +124,12 @@ python3 kb.py research stats
 | 不等式研究案例 | **246**（v1.6 +28 / v1.7 +22 / v1.8 +44） | `research/algebra/inequalities/cases/<id>.json` |
 | 研究推导 / 操作 / 详细标注 | 289 / 723 / 723 | 同上（每题的 `solutions`、`operations`） |
 | 跨题研究专题 | 87 | `.../profiles.json` |
-| 增补记录 / 数学工具 / 方法档案 / 证明依赖试点 | 15 / 9 / 20 / 3 | `.../supplements.json`、`.../tools.json`、`.../method-research.json`、`.../reviews/proof-research-pilot.json` |
+| 增补记录 / 数学工具 / 方法档案 / 证明依赖试点 | 15 / 9 / 24 / 3 | `.../supplements.json`、`.../tools.json`、`.../method-research.json`、`.../reviews/proof-research-pilot.json` |
 | 已覆盖方法小节 | 115 / 115 | `.../catalog/sections.json` 的 `research_case_ids` |
 | 讲义导入候选（lecture24 + lecture25） | **342** 题号位置（209 + 133） / 38 来源 / 80 问题 / 9 修订线索 | `research/lecture-imports/` |
 | 直接存证的主解（`approved_proofs` / `reviewed_ai`） | 149（lecture24 72 + lecture25 77） | `.../lecture-imports/lecture*/data/cases.json` |
 | 默认视图可用讲义主解（含16条 `primary_reference`） | **165**（lecture24 79 + lecture25 86） | 同上（默认 `lecture list`） |
-| 数学发现研究档案（v2.12） | **76** 份（75 收录位置）/ **201** 条四维操作 / **279** 标签 / **13** 份跨题方法 / 3 份新版本证明 | `research/lecture-imports/discovery/` |
+| 数学发现研究档案（v2.13） | **90** 份（89 收录位置）/ **239** 条四维操作 / **329** 标签 / **13** 份跨题方法 / 3 份新版本证明 | `research/lecture-imports/discovery/` |
 | 题目身份簇（identity） | 283（2 个教学↔研究已关联） | `identity/problems.json` |
 | 文献 | 7 份 PDF | `sources/literature/` |
 | 原始数据库 | 2 份（只读） | `sources/databases/` |
@@ -132,7 +144,7 @@ python3 kb.py research stats
 4. **一题一文件。** 246 道研究题各占 `cases/<稳定 ID>.json`，多人/多 Agent 可以并行修改而不冲突；统一索引由程序自动构建（`cases/index.json` 只记录顺序与 ID）。
 5. **目录合并维护。** 115 节方法目录把 v0.6 的来源字段与 v1.5 的研究字段合并成一份 `sections.json`，不再各自维护两套。
 6. **证据分层。** 数学证明、教学假设、学生实证与审核状态分开存放，不互相替代。
-7. **版本由 Git 管理。** 重要节点用 tag / GitHub Release 标记；历史需要时用 `git checkout <tag>` 查看。v2.12.0 的变更见 [CHANGELOG.md](CHANGELOG.md) 与 [docs/migration-v2.md](docs/migration-v2.md)。
+7. **版本由 Git 管理。** 重要节点用 tag / GitHub Release 标记；历史需要时用 `git checkout <tag>` 查看。v2.13.0 的变更见 [CHANGELOG.md](CHANGELOG.md) 与 [docs/migration-v2.md](docs/migration-v2.md)。
 8. **跨模块身份索引。** `identity/problems.json` 把教学题 ID、研究案例 ID 与题库 source_id 聚成同题簇，用户可用任意一种 ID 或规范化标题 `kb.py lookup` 一次联查。
 9. **自动发行。** 打 tag 后 GitHub Actions 生成并上传 `Olympiad-KB-v<version>-offline.zip`、`.sqlite` 快照与 `SHA256SUMS.txt` 到 Release。
 10. **Skill 按需读取。** `skills/olympiad-kb/SKILL.md` 只是轻量入口，不内嵌数据。
@@ -166,6 +178,7 @@ manifest.json  →  kb.py validate  (CI 中执行)
 
 ## 版本历史
 
+- **v2.13.0** (2026-12-25) — 续作：discovery 76→90 档案 / 201→239 四维操作 / 279→329 标签；核心不等式方法档案 20→24、关系 52→65（新增 1.1/5.1/11.8/12.5）。
 - **v2.12.0** (2026-12-25) — 自主研究推进：discovery 23→76 档案 / 50→201 四维操作 / 88→279 标签 / 5→13 跨题方法；核心不等式方法档案 12→20、关系 25→52；修复 unified total、primary_reference 默认可见性（149→165）、新增 source/page/text/proof-versions 与简称 lookup。
 - **v2.11.0** (2026-12-24) — 数学发现专项：新增 23 份版本级研究档案、50 条四维操作、88 个标签、5 份跨题方法档案、3 份新版本证明（Algebra 100 第37/42修订版、函数方程26上传指数2版）；新增 discovery/ 与 `tools/research_lecture.py`。
 - **v2.10.0** (2026-12-24) — 讲义来源与数学复核：新增 5 条原库匹配、13 条跨库复收录证据、8 条相关变式、11 条新官方文献证据；重新打开核对前版 12 条公开出处；新增 16 条主解（14 + 2）与 1 个明确反例；默认可见主解 149（72 + 77）。

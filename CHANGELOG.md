@@ -1,3 +1,17 @@
+## v2.13.0 — 2026-12-25
+
+续作推进（用户指出上一轮提前停止后继续；新增内容均为 AI 研究整理）。
+
+### Added
+- 数学发现层：records 76→**90**（89 occurrences / 89 canonical candidates）、四维操作 201→**239**、方法/结构标签 279→**329**、跨题方法档案仍为 13、版本级证明 3。
+- 新增 batch6 的 14 份发现档案：functional.001/006/015/018；algebra100.007/021/022/025/036/039；basic-ineq.204/205/211/215。新增 38 条四维操作、50 个新标签。
+- 核心不等式方法档案 20→**24**：新增 1.1 补项拆项与配权 AM–GM、5.1 拉格朗日恒等式与成对差平方、11.8 奇圈交替破缺与删元配对、12.5 部分和的离散裂项：单调核与立方差分；`method-relations.json` 52→**65**（13 条 direct_application 均带 solution_id）；catalog 覆盖 24 节。
+- 修复 v2.12.0 CHANGELOG 中早期残留的 37/92 旧计数，统一为 76/201/279/13；文档版本推进 v2.13。
+
+### Verification
+- `kb.py validate --release` ok（2.13.0，manifest 500 文件）；`tools/research_lecture.py verify` ok（90/239/329/13）；88 项测试通过。
+- 报告：`docs/content-review-v213.md`。全部新增研究 `independent_expert_review=false`、无学生实证。
+
 ## v2.12.0 — 2026-12-25
 
 自主研究推进（v2.12 第一轮；全部为 AI 研究整理）。

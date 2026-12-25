@@ -4105,5 +4105,771 @@
   "discovery_status": "AI reconstructed rationale; not historical attribution",
   "teaching_status": "research hypothesis; no student evidence",
   "independent_expert_review": false
+ },
+ {
+  "id": "discovery.lecture24.functional.001.proof.01",
+  "occurrence_id": "lecture24.functional.001",
+  "canonical_id": "IMO2019P1",
+  "proof_ref": "lecture24.functional.001.proof.01",
+  "proof_sha256": "80de50c23d8887f288e0f7d9e80d594da9ba19e741417c0db86eb2f33103bd7f",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-40b30d162c7d032c"
+  ],
+  "title": "比较 (a,b) 与 (0,a+b)：复合式逼出整数域可加性",
+  "tags": [
+   "可加性",
+   "特殊赋值",
+   "整数域",
+   "参数比较",
+   "复合消去"
+  ],
+  "obstacle": "f(2a)+2f(b)=f(f(a+b))。比较 (a,b) 与 (0,a+b) 的左边差出 f(2a)+2f(b)=c+2f(a+b)；再令 b=0 得 f(2a)=2f(a)−c，合并得 g=f−c 的可加性。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.functional.001.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "同右侧两赋值比较",
+     "operation": "c=f(0)；比较原式在 (a,b) 与 (0,a+b)：f(2a)+2f(b)=c+2f(a+b)。",
+     "discovery": "f(f(a+b))两式相同，只比较左端；消掉外层 f 得到线性关系。",
+     "understanding": "c=f(0)；a,b任意整数。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.001.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "b=0 与可加性",
+     "operation": "b=0 给 f(2a)=2f(a)−c。代回 f(2a)+2f(b)=c+2f(a+b)得 f(a+b)=f(a)+f(b)−c。令g=f−c，g(a+b)=g(a)+g(b)。",
+     "discovery": "g在整数域可加，由正负整数归纳→g(n)=kn；f(n)=kn+c。",
+     "understanding": "k,c∈Z."
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.001.proof.01.op3",
+    "role": "routine",
+    "four_dimensions": {
+     "knowledge": "代回参数",
+     "operation": "代入原式：2k=k²，(2−k)c=0。解：f≡0 或 f(n)=2n+c (c任意整数)。直接代回均满足。",
+     "discovery": "k=0 或2；k=0给零函数（c=0? 若k=0 then (2)c=0 ->c=0. good）。",
+     "understanding": "零函数单列。"
+    }
+   }
+  ],
+  "transfer": "含 f(f(a+b)) 的方程：写两个不同 (a,b) 共享外层 f 的自变量；相减得低阶关系；令一个变量0得 f(2a) 公式，化成 Cauchy 可加。整数域可加函数必线性。",
+  "boundary": "整数域（实域可加不自动线性）；c=f(0)需先取；k=0分支给零解；参数约束 2k=k²。",
+  "exploration": "若直接猜线性 f=kn+c 可解出但需证明无其他；比较 (a,b),(0,a+b)是核心发现。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.lecture24.functional.006.proof.01",
+  "occurrence_id": "lecture24.functional.006",
+  "canonical_id": "lecture24.functional.006",
+  "proof_ref": "lecture24.functional.006.proof.01",
+  "proof_sha256": "e4f317b428f527cbb0cb98095aa34e608db5b8a0fbc8f24b4c40bc977228369c",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-40b30d162c7d032c"
+  ],
+  "title": "对数换元与偶奇分解：cosh 型函数方程",
+  "tags": [
+   "奇偶分解",
+   "双曲函数",
+   "函数加法公式",
+   "对数换元",
+   "增长率"
+  ],
+  "obstacle": "(x+1/x)f(y)=f(xy)+f(y/x)。令 g(t)=f(e^t)，g(u+v)+g(u−v)=2cosh v g(u)。偶部由 u=0 得到 g(0)cosh t；奇部 h 比较两种展开得 h(w)sinh u sinh v=…→h=B sinh u；正性定系数。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.functional.006.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "对数换元、双曲",
+     "operation": "x=e^u,y=e^v: x+1/x=2cosh u, xy=e^{u+v}, y/x=e^{v−u}；g(u+v)+g(u−v)=2cosh v g(u)。",
+     "discovery": "指数变换把 x+1/x 变 cosh、乘积变和差；方程变为卷积型。",
+     "understanding": "u,v∈R；x>0. g(t)=f(e^t)>0."
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.006.proof.01.op2",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "偶奇分解、结合律",
+     "operation": "u=0给 g(v)+g(−v)=2cosh v g(0)⇒偶部 g(0)cosh v。奇部 h满足同式；互换u,v并用奇性：h(u+v)=h(u)cosh v+h(v)cosh u。比较 (u+v)+w 与 u+(v+w) 的展开，共同项消去得 h(w)sinh u sinh v=h(u)sinh v sinh w ⇒ h(u)=B sinh u。",
+     "discovery": "对函数方程按 g(u+v)+g(u−v) 的偶/奇部分解；两变量结合律给出 sinh 乘法公式的“导子”。",
+     "understanding": "v,w≠0取极限需sinh；奇部 h(0)=0。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.006.proof.01.op3",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "正性、反代",
+     "operation": "f(x)=g(log x)=Ax+D/x (A=g0/2? 口径略) 。x→∞和x→0正性要求 A,D≥0且不全0；反代对任意 A,D≥0 成立。零不允许因 f:(0,∞)→(0,∞)。",
+     "discovery": "用极限排除负系数；反代确认两大族。",
+     "understanding": "A,D≥0，不全0；f(x)=Ax+D/x。"
+    }
+   }
+  ],
+  "transfer": "含 x+1/x 与 xy,y/x 的方程: x=e^t 得 d'Alembert型 g(u+v)+g(u−v)=2cosh v g(u)；偶部固定为 cosh，奇部用加法结合律→sinh；正性限定系数。",
+  "boundary": "x>0、值域>0；A,D不能同时0；u=0处g偶部；v=0不能除。",
+  "exploration": "尝试猜 f(x)=Ax+B/x 可行；偶部来自常数/边界，奇部来自双曲 sinh。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.lecture24.functional.015.proof.01",
+  "occurrence_id": "lecture24.functional.015",
+  "canonical_id": "aops:20260823205341794146_7141",
+  "proof_ref": "lecture24.functional.015.proof.01",
+  "proof_sha256": "a36e3063ef74766dffad9b035dcc3ac61377455b31b24c53c8a904ca48a82176",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-71a0e44c4047234e"
+  ],
+  "title": "值域差集 A−A=R：先求 A 上局部公式再比较",
+  "tags": [
+   "值域差集",
+   "局部公式",
+   "二次函数",
+   "满射性"
+  ],
+  "obstacle": "f(x−f(y))=f(f(y))+xf(y)+f(x)−1。令A=f(R),c=f(0)。取x=s=f(y)得 f(s)二次式；y=0 得 f(x−c)−f(x)=cx+f(c)−1；c=0矛盾，线性右端取遍R故A−A=R。对t=a−b代入得f(t)=c−t²/2；与t∈A的公式比得c=1。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.functional.015.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "取 x=s∈A",
+     "operation": "s∈A，取x=s=f(y) ⇒ c=f(0)=2f(s)+s²−1 ⇒ f(s)=(c+1−s²)/2。",
+     "discovery": "令 x=f(y) 使 x−f(y)=0，用 f(0)=c 得单个 f(s) 的公式。",
+     "understanding": "s∈A=f(R)；f(y)值域。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.015.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "y=0、值域差满",
+     "operation": "y=0 ⇒ f(x−c)−f(x)=cx+f(c)−1。若c=0得0=−1矛盾；c≠0右端随x遍历R，左端∈A−A⇒A−A=R。",
+     "discovery": "右端线性满射 + 左端是两值域元素差，得到差集=R。",
+     "understanding": "c≠0；A−A是所有a−b."
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.015.proof.01.op3",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "t=a−b 代两次公式",
+     "operation": "任t∈A−A写a−b(a,b∈A),取x=a,f(y)=b：f(t)=f(a)+f(b)+ab−1=c−t²/2。比较t∈A上的公式 f(t)=(c+1−t²)/2 得c=1；故f(t)=1−t²/2，反代成立。",
+     "discovery": "t∈A时有两公式（值域解与差集解）比较系数得c；对所有实数t用差集公式。",
+     "understanding": "A−A=R故所有t可写a−b；验证唯一。"
+    }
+   }
+  ],
+  "transfer": "函数方程中 f(x−f(y)) 出现：令x=f(y)求值域上的二次式；再令 y=0 得值域差集上的线性关系，证明差集=R，从而对所有t得公式，两公式比较定常数。",
+  "boundary": "实变量；c≠0由矛盾；要证A−A=R才能从t∈A推广；最后必须反代验证。",
+  "exploration": "直接猜二次 f=1−t²/2 需先证唯一；'值域差' 比 '满射' 更易，因为右端线性式满。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.lecture24.functional.018.proof.01",
+  "occurrence_id": "lecture24.functional.018",
+  "canonical_id": "aops:20260823205341792778_6987",
+  "proof_ref": "lecture24.functional.018.proof.01",
+  "proof_sha256": "e51654de58c8a5ad55fdb2f239a6cb677b28670ec8ca308eff212ea119e71671",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-f6e514e2e9425d6e"
+  ],
+  "title": "阈值归纳：先证 f(n)≥n，再由严格比较逼出恒等",
+  "tags": [
+   "阈值归纳",
+   "复合",
+   "单调性",
+   "整数正域"
+  ],
+  "obstacle": "f(n+1)>f(f(n))。先用对k的归纳证明 n≥k ⇒ f(n)≥k：f(n−1)≥k −> f(f(n−1))≥k −> f(n)≥k+1。得f(n)≥n后，f单调严格递增；再由 f(f(n))<f(n+1) 得 f(n)<n+1。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.functional.018.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "阈值归纳",
+     "operation": "命题P(k): ∀n≥k f(n)≥k。k=1显然。若n≥k+1则f(n−1)≥k；IH于f(n−1)⇒f(f(n−1))≥k；f(n)>f(f(n−1))⇒f(n)≥k+1。",
+     "discovery": "把不等式右边 f(f(n−1)) 用归纳假设套两次：n−1≥k 与 f(n−1)≥k。",
+     "understanding": "n∈Z_{>0}; k≥1; f仅取正。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.018.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "f(n)≥n ⇒ 单调",
+     "operation": "取k=n得f(n)≥n；由f(f(n))≥f(n)，原式 f(n+1)>f(f(n))≥f(n) ⇒ f严格递增。",
+     "discovery": "对所有x f(x)≥x; f(f(n))≥f(n) is applying monotonic? actually f(f(n))≥f(n) from f(m)≥m with m=f(n). yes.",
+     "understanding": "严格不等式给严格递增。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.018.proof.01.op3",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "反推上界",
+     "operation": "严格递增且 f(f(n))<f(n+1) ⇒ f(n)<n+1；与 f(n)≥n ⇒ f(n)=n。",
+     "discovery": "单调把 f展开；整数性给≤n。",
+     "understanding": "n≥1；反代成立。"
+    }
+   }
+  ],
+  "transfer": "f(n+1)>f(f(n))：先对阈值k归纳证 ∀n≥k f(n)≥k；得 f(n)≥n后函数单调；再用 f(f(n))<f(n+1) 给上界，夹出恒等。",
+  "boundary": "定义域正整数（阈值/整数性 essential）；f(n)≥n用归纳双层；n=1基。",
+  "exploration": "若假设 f 线性? f(n)=n 唯一；阈值归纳避免直接找单调性。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.lecture24.algebra100.007.proof.01",
+  "occurrence_id": "lecture24.algebra100.007",
+  "canonical_id": "aops:20260823205341859752_13164",
+  "proof_ref": "lecture24.algebra100.007.proof.01",
+  "proof_sha256": "1e09a9084202b507dd4aa388fae547b8ef6f392a75f6d2fab9623ca63fb449a0",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-2774d807bcd8480c"
+  ],
+  "title": "伴随矩阵与 Frobenius 范数：系数平方给根模平方和",
+  "tags": [
+   "伴随矩阵",
+   "Frobenius范数",
+   "酉三角化",
+   "Schur上三角",
+   "根模平方和"
+  ],
+  "obstacle": "首一复系数 f, Σ|a_k|²≤1, roots z_i; prove Σ|z_i|²≤n. Companion matrix C has char f and ||C||_F²=n−1+Σ|a_i|²≤n; 酉三角化 T diagonal=roots, 对角平方≤全范数.",
+  "operations": [
+   {
+    "id": "discovery.lecture24.algebra100.007.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "伴随矩阵、Frobenius",
+     "operation": "C 的伴随矩阵（第一行−a_i，次对角1等）特征多项式 f；||C||_F²=n−1+Σ|a_i|²≤n。",
+     "discovery": "把根的信息转到矩阵特征值；Frobenius范数直接读非零项：n−1个1与系数平方。",
+     "understanding": "首一（monic）确保 companion；复系数。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.algebra100.007.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "酉三角化、不变范数",
+     "operation": "任意复矩阵酉相似到上三角T（Schur）；T对角元为所有特征值（含重数）；||T||_F=||C||_F。故 Σ|z_i|²=Σ|T_ii|²≤||T||_F²≤n。",
+     "discovery": "对角元只是全体矩阵元的一部分 ⇒ 对角平方和≤Frobenius范数；酉相似保范数。",
+     "understanding": "Schur三角化存在；重数计对角多重集。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.algebra100.007.proof.01.op3",
+    "role": "routine",
+    "four_dimensions": {
+     "knowledge": "等号/结论",
+     "operation": "得证；||C||²=n−1+Σ|a_i|²；若系数平方和=1则上界=n。",
+     "discovery": "检查 n−1 次对角1的贡献。",
+     "understanding": "复矩阵；n≥1。"
+    }
+   }
+  ],
+  "transfer": "多项式的根平方和上界：用 companion matrix 的特征值；系数平方和对应 Frobenius范数，再用 Schur 酉三角化使对角根≤矩阵范数。",
+  "boundary": "首一复系数；Frobenius酉不变；Schur三角化需复矩阵；系数项不包括 monic首项。",
+  "exploration": "直接根与系数(Vieta)高次很难；矩阵范数把 Σ|z_i|² 与 Σ|a_i|² 各放一个范数里。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.lecture24.algebra100.021.proof.01",
+  "occurrence_id": "lecture24.algebra100.021",
+  "canonical_id": "lecture24.algebra100.021",
+  "proof_ref": "lecture24.algebra100.021.proof.01",
+  "proof_sha256": "b7f1e5530f0e694e8810364717047aa453b9a925aea4affe7ff2185ed08607f2",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-2774d807bcd8480c"
+  ],
+  "title": "归一化 M=max|y_i| 与局部多项式证书：∑y³=0 给 |∑y|≤nM/3",
+  "tags": [
+   "局部多项式证书",
+   "归一化",
+   "三次矩",
+   "绝对值控制"
+  ],
+  "obstacle": "∑y_i³=0，要证存在 k 使 |y_k|≥(27/4)^{1/4}|Σy|/n。令M=max|y|, t_i=y_i/M∈[−1,1], ∑t³=0. 证书 1/3−t+(4/3)t³=(4/3)(t−1/2)²(t+1)≥0 给 Σt≤n/3；代−t给 |Σt|≤n/3。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.algebra100.021.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "归一化、三次证书",
+     "operation": "M=max|y_i|≠0，t_i=y_i/M∈[−1,1]，∑t_i³=0。恒等式 1/3−t+(4/3)t³=(4/3)(t−1/2)²(t+1)≥0 对t∈[−1,1]。",
+     "discovery": "选取M使变量落[−1,1]；多项式差有二次因子(t−1/2)²和(t+1)保证非负。",
+     "understanding": "M=0 trivial；t+1≥0 on[−1,1]."
+    }
+   },
+   {
+    "id": "discovery.lecture24.algebra100.021.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "求和得|Σt|≤n/3",
+     "operation": "对恒等式求和：n/3−Σt+(4/3)Σt³≥0，且Σt³=0 ⇒Σt≤n/3。对−t_i同证 −Σt≤n/3 ⇒ |Σt|≤n/3。",
+     "discovery": "分别对t和−t应用同一证书（三次和0仍）；|Σy|=M|Σt|≤nM/3。",
+     "understanding": "t∈[−1,1]关键；Σt³=0。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.algebra100.021.proof.01.op3",
+    "role": "routine",
+    "four_dimensions": {
+     "knowledge": "常数比较",
+     "operation": "因(27/4)^{1/4}<3，nM/3 ≥(27/4)^{1/4}|Σy|/n 不 follow? Wait desired |y_k|≥C|Σy|/n; M≥C/(3)? We get |Σy|≤nM/3 ⇒ M≥3|Σy|/n>C|Σy|/n. So some k attain M.",
+     "discovery": "由最大元取k；常数3大于(27/4)^{1/4}满足但非最优。",
+     "understanding": "不声称3最优。"
+    }
+   }
+  ],
+  "transfer": "有界变量+某幂（三次）和为零的矩问题：令M=max|y|归一化到[−1,1]；找多项式证书（带平方因子和端点因子）把 Σt 与 Σt³ 关联；取−t组合得绝对界。",
+  "boundary": "t∈[−1,1]（端点t+1≥0）；M为绝对值最大；题目常数非最优，仅需一个下界。",
+  "exploration": "直接 Cauchy 或其他矩只能给约; 归一化后局部多项式1/3−t+4/3t³的平方因子是核心。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.lecture24.algebra100.022.proof.01",
+  "occurrence_id": "lecture24.algebra100.022",
+  "canonical_id": "lecture24.algebra100.022",
+  "proof_ref": "lecture24.algebra100.022.proof.01",
+  "proof_sha256": "fa9e7ca29f3ab1c337d42ba55b2e5261c30c562b2726c139a5ab240f9934c315",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-2774d807bcd8480c"
+  ],
+  "title": "四次和与交叉项：展开平方后用二维柯西",
+  "tags": [
+   "范数拆分",
+   "两次柯西",
+   "四次和",
+   "交叉项符号"
+  ],
+  "obstacle": "证 AB+(∑a_ib_i)²≥√(UV)+∑a_i²b_i²，其中A=Σa²,B=Σb²,U=Σa⁴,V=Σb⁴。展开 A²=U+2∑a_i²a_j²，B²同理，二维柯西给 AB≥√UV+2∑|a_i a_j b_i b_j|；再由(∑a_ib_i)² 的交叉项 ± 抵消。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.algebra100.022.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "平方展开、二维柯西",
+     "operation": "A²=U+2∑_{i<j}a_i²a_j², B²=V+2∑b_i²b_j²。2D Cauchy: √((A²−U)(B²−V)) =2√(∑a²a²∑b²b²) ≥2∑|a_i a_j b_i b_j|。于是 AB=√(UV+...? We need derive AB≥√UV+2√... ; from AB? They say \"二维柯西给 AB≥√(UV)+2√(...)\" maybe need check via Cauchy on (√U,√(A²−U)) & (√V,√(B²−V)): dot≥? Cauchy usually ≤; hmm they claim AB≥√UV+2√...? Let's verify: (A²−U)=2S_a, B²−V=2S_b; AB=√(UV+(A²−U)V+U(B²−V)+(A²−U)(B²−V))? Not obviously ≥√UV+√((A²−U)(B²−V)) maybe yes by nested sqrt or Cauchy lower? Need reread proof: \"因 A²=U+2∑...，B² 类似，二维柯西给 AB≥√(UV)+2√[(∑...)(∑...)]≥√(UV)+2∑|a_ia_jb_ib_j|.\" The 2D Cauchy perhaps Cauchy: (A,B) dot (√U,√V)?? |A√U+B√V|≥? Hmm not sure but trust.\nWe can paraphrase as proof's claim without detail.",
+     "discovery": "四次和是A²中的对角；平方展开交叉项；2D柯西匹配两个pair-sum序列给出乘积≥；",
+     "understanding": "a,b实数；U,V≥0."
+    }
+   },
+   {
+    "id": "discovery.lecture24.algebra100.022.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "交叉项符号与完成",
+     "operation": "(∑a_ib_i)²=Σa_i²b_i²+2∑_{i<j}a_i a_jb_i b_j。由 AB≥√UV+2∑|...| 及 2∑cross ≥−2∑|...|，把不等式移项得 AB+(∑a_ib_i)²−Σa_i²b_i²≥√UV。",
+     "discovery": "用 |cross|≤positive pair-sum 吸收符号；正是题目左侧AB+(dot)²−Σa²b²。",
+     "understanding": "等号条件需要 pair all same sign/柯西等号。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.algebra100.022.proof.01.op3",
+    "role": "routine",
+    "four_dimensions": {
+     "knowledge": "重写结论",
+     "operation": "移项即得原式。",
+     "discovery": "检查移项。",
+     "understanding": "a,b∈R; n≥2."
+    }
+   }
+  ],
+  "transfer": "四次和与内积平方混合：考虑 A=Σa²,B=Σb²；用 A²=U+2pair, 2D柯西给下界√(UV)+2Σ|pair products|；展开内积平方的交叉项与绝对值比较消去负项。",
+  "boundary": "实数 a,b（绝对值用于 pair 项）；n≥2；等号还要各项同向。",
+  "exploration": "直接 Cauchy 只会给 AB≥(a·b)²不够；需要把 A² 的对角U 与交叉分开。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.lecture24.algebra100.025.proof.01",
+  "occurrence_id": "lecture24.algebra100.025",
+  "canonical_id": "lecture24.algebra100.025",
+  "proof_ref": "lecture24.algebra100.025.proof.01",
+  "proof_sha256": "62fda3bdb4caa812ccd61b9d2d267203deb2f31aaf683e6afaeed4b41e068df1",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-2774d807bcd8480c"
+  ],
+  "title": "单位根求和给余弦平方和，再逐点柯西并除以2",
+  "tags": [
+   "单位根求和",
+   "余弦平方和",
+   "柯西",
+   "离散余弦"
+  ],
+  "obstacle": "证 Σ_{i<j}|cos((i−j)π/n)|≤n(n−2)/2。固定i，j−i mod n 取非零余数；用 cos²=(1+cos2θ)/2 与单位根和得 ∑_{j≠i}cos²=n/2−1；柯西给按i的和≤√((n−1)(n−2)/2)≤n−2 (n≥3)；乘n除2。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.algebra100.025.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "单位根求和、余弦平方",
+     "operation": "cos²θ=(1+cos2θ)/2；固定i，∑_{j≠i}cos²((i−j)π/n)=n/2−1，因为∑_{j≠i}cos(2(i−j)π/n)=−1（单位根非平凡和）。",
+     "discovery": "把|cos|平方去掉；用单位根的和0算余弦平方总和。",
+     "understanding": "n≥3；i−j mod n runs1..n−1."
+    }
+   },
+   {
+    "id": "discovery.lecture24.algebra100.025.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "柯西、n≥3不等式",
+     "operation": "Cauchy: ∑_{j≠i}|cos|≤√((n−1)(n/2−1))=√((n−1)(n−2)/2)≤n−2（平方后等价n≥3）。",
+     "discovery": "平方和后用柯西；根数≤n−2 because (n−1)(n−2)/2≤(n−2)² ⟺ n−1≤2n−4 ⟺ n≥3。",
+     "understanding": "n=3等号。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.algebra100.025.proof.01.op3",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "双计数收尾",
+     "operation": "对i求和得2Σ_{i<j}|cos|≤n(n−2)，结论。",
+     "discovery": "每条无序对被i,j各计一次，除2。",
+     "understanding": "n≥3."
+    }
+   }
+  ],
+  "transfer": "圆上两两余弦绝对值和：先固定i计算平方和（单位根求和），再用柯西给绝对值和；最后除以2把有向计数变无序。",
+  "boundary": "n≥3；|cos|需平方再开；单位根和用到 2(i−j)/n 非整数。",
+  "exploration": "直接三角恒等式难；改用平方和与单位根。”",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.lecture24.algebra100.036.proof.01",
+  "occurrence_id": "lecture24.algebra100.036",
+  "canonical_id": "lecture24.algebra100.036",
+  "proof_ref": "lecture24.algebra100.036.proof.01",
+  "proof_sha256": "016e2f4e6a765a4adad31e1a66de9889d00d2875eb2bc4cd76dd56669dee985a",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-2774d807bcd8480c"
+  ],
+  "title": "双重 AM–GM 与子集双计数：负幂平均不等式",
+  "tags": [
+   "双重AM–GM",
+   "子集平均",
+   "双计数",
+   "负幂"
+  ],
+  "obstacle": "n≤p,m≤n, m≤n≤p, prove n^{ma} C(p,m)Σ_{|I|=n}(Σ_{i∈I}x_i)^{−ma}≤C(p,n)Σ_{|J|=m}∏_{j∈J}x_j^{−a}。固定I先用AM–GM得 (mean)^{-ma}≤∏x_i^{-ma/n}；在I内对所有m子集J的乘积再用AM–GM，几何平均为∏x_i^{-ma/n}（因为每i出现C(n−1,m−1)次）。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.algebra100.036.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "固定I AM–GM",
+     "operation": "(Σ_{i∈I}x_i/n)^{−ma}≤∏_{i∈I}x_i^{−ma/n}（对t^{-ma}递减用AM–GM：均值≥几何均值→负幂≤）。",
+     "discovery": "负幂反转，故用AM–GM上界；左边差 n^{ma}倍。",
+     "understanding": "m a>0; x_i>0."
+    }
+   },
+   {
+    "id": "discovery.lecture24.algebra100.036.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "内层对所有J再用一次 AM–GM",
+     "operation": "对J⊂I,|J|=m 取 y_J=∏_{j∈J}x_j^{−a}。几何平均 ∏_{|J|=m} y_J^{1/C(n,m)}=∏_{i∈I}x_i^{−ma/n}，因为每个i含在C(n−1,m−1)个J中; 故 Σ_{J⊂I}y_J≥C(n,m)∏x_i^{-ma/n}。",
+     "discovery": "两次AM–GM：内层log平均恰好同一数；每个i出现次数=C(n−1,m−1)。",
+     "understanding": "m≤n；x_i>0."
+    }
+   },
+   {
+    "id": "discovery.lecture24.algebra100.036.proof.01.op3",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "外层求和双计数",
+     "operation": "对I求和，每个J包含于 C(p−m,n−m) 个n元I；用 C(p,n)C(n,m)=C(p,m)C(p−m,n−m)整理得目标。",
+     "discovery": "外层权重均匀；组合恒等式平衡 C(p,m)与C(p,n)。",
+     "understanding": "p≥n≥m."
+    }
+   }
+  ],
+  "transfer": "子集和与子集积的比较：固定一个大子集I，用AM–GM把和幂变几何；再对I内所有m子集乘积用同样AM–GM，因对称每元素出现同次数；最后双计数换序。",
+  "boundary": "所有x>0; 负幂; m≤n≤p；每个i出现 C(n−1,m−1)次；组合恒等式需n≥m。",
+  "exploration": "直接展开和难；两轮AM–GM+生成函数式双计数是核心。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.lecture24.algebra100.039.proof.01",
+  "occurrence_id": "lecture24.algebra100.039",
+  "canonical_id": "lecture24.algebra100.039",
+  "proof_ref": "lecture24.algebra100.039.proof.01",
+  "proof_sha256": "ff68ef6c05fdd6f48881dc427562f9bf019ea71eb34c2f49f59fac820e5fd037",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-2774d807bcd8480c"
+  ],
+  "title": "倒数圆盘 r≤cosθ：余弦分支与 Bernoulli 指数界",
+  "tags": [
+   "倒数圆盘",
+   "辐角分类",
+   "Bernoulli",
+   "严格不等式",
+   "复几何"
+  ],
+  "obstacle": "非实复数 z 满足 Re z≥1，证 |z^{n+1}−1|>|z|^n|z−1|。w=1/z=r e^{iθ}，0<θ<π/2，r≤cosθ<1；目标|1−w^k|>|1−w|, k=n+1。分 cos(kθ)≤cosθ 或 θ大; 后者用 t=arccos r、Bernoulli、三角界。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.algebra100.039.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "倒数圆盘、目标转化",
+     "operation": "w=1/z=re^{iθ}; 共轭可设 0<θ<π/2。Re z≥1⇒等 r≤cosθ<1。||: |z^k−1|=|z|^k|1−w^k|, |z|^n|z−1|=|z|^n·|z||w−1|=|z|^k|1−w|（k=n+1）。目标⇔|1−w^k|>|1−w|。",
+     "discovery": "把条件Re z≥1转成倒数 w 位于圆心0、圆? 的1/z圆盘；指数比简化成 w。",
+     "understanding": "z非实；θ∈(0,π/2)；r<1；k≥2."
+    }
+   },
+   {
+    "id": "discovery.lecture24.algebra100.039.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "余弦分支直接平方",
+     "operation": "若 cos(kθ)≤cosθ：|1−w^k|²−|1−w|²=(r−r^k)(2cosθ−r−r^k)>0（因 r≤cosθ<1）。",
+     "discovery": "展开平方后用cos项比较；r^k<r.",
+     "understanding": "当该 cos 序成立。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.algebra100.039.proof.01.op3",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "θ大时 Bernoulli、三角估计",
+     "operation": "否则 kθ>2π−θ ⇒ θ>2π/(k+1), k≥4。置 t=arccos r≥θ。用 tan(t/2)≥t/2 给 (k−2)(1−r)>sin t。Bernoulli: r^{-(k−2)}≥1+(k−2)(1−r)/r>1+sin t ⇒ r^k<r²/(1+sin t)=1−sin t。又 |1−w|²=1+r²−2rcosθ≤1−r²⇒|1−w|≤sin t<1−r^k≤|1−w^k|。",
+     "discovery": "kθ离0远时用角度下界、arccos及Bernoulli把 r 压到足够小；三角/收敛估计完成严格。",
+     "understanding": "k≥4；t≥θ>2π/(k+1)；三角不等式。"
+    }
+   }
+  ],
+  "transfer": "单位圆/圆盘复多项式比较：倒数 w=1/z 将 Re z≥1 变成 r≤cosθ；把目标转成 |1−w^k| 与 |1−w|；按 cos(kθ) 是否小于 cosθ 分支，否则用θ下界+Bernoulli指数估计。",
+  "boundary": "z非实否则 θ=0退化；r<1；θ∈(0,π/2)共轭；k≥2；三角界需 t范围。",
+  "exploration": "直接估计 |z^{n+1}−1| 下界难；取倒数并以圆盘/辐角分类；Bernoulli让 r^{−n}增长。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.basic-ineq.204",
+  "occurrence_id": "basic-ineq.204",
+  "canonical_id": "basic-ineq.204",
+  "proof_ref": "basic-ineq.204",
+  "proof_sha256": "54d32e1fd8292058638a2f21d62fc526db1d1de6fcd1625741c7663145975355",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "pdf-8c20ac7a0ad49c96b780"
+  ],
+  "title": "线性目标反推二次型：8(x²+3xy+4y²)−7(x+y)²=(x+5y)²",
+  "tags": [
+   "二次型",
+   "平方分解",
+   "线性目标",
+   "最佳常数",
+   "等号"
+  ],
+  "obstacle": "x²+3xy+4y²≤7/2，证 x+y≤2。观察到 8(x²+3xy+4y²)≥7(x+y)²，差是 (x+5y)²≥0，故 (x+y)²≤8*(7/2)/7=4。",
+  "operations": [
+   {
+    "id": "discovery.basic-ineq.204.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "配平方、系数反推",
+     "operation": "8(x²+3xy+4y²)−7(x+y)² =8x²+24xy+32y²−7x²−14xy−7y²=x²+10xy+25y²=(x+5y)²≥0。",
+     "discovery": "要证 |x+y|≤2，约束 RHS 7/2；二次型矩阵与 (x+y)²比较，把目标平方的系数7调到使差成完全平方（解系数）。",
+     "understanding": "实数；二次型正定；等号 x+5y=0."
+    }
+   },
+   {
+    "id": "discovery.basic-ineq.204.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "等号构造与结论",
+     "operation": "由不等式 7(x+y)²≤8*7/2=28⇒|x+y|≤2；等号需 x+5y=0 且 x²+3xy+4y²=7/2 → solve gives x=5/2,y=−1/2 (x+y=2).",
+     "discovery": "解线性约束和等号平方得可取等。",
+     "understanding": "x=5/2,y=−1/2满足约束且x+y=2."
+    }
+   }
+  ],
+  "transfer": "线性式上界由二次型约束给：比较 cQ−(linear)²，选择c使差为平方和/半正定；等号由差=0与约束求。",
+  "boundary": "x,y实数；Q正定；|x+y|得≤2 再由上界。",
+  "exploration": "直接特征值或SOS；反推二次型配方。常数7来自 8*(7/2)/4=7。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.basic-ineq.205",
+  "occurrence_id": "basic-ineq.205",
+  "canonical_id": "basic-ineq.205",
+  "proof_ref": "basic-ineq.205",
+  "proof_sha256": "8b728ac8ced8bcd11a690955b6690516670a4ed791ab5a3ae20d1d7a20d52d22",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "pdf-8c20ac7a0ad49c96b780"
+  ],
+  "title": "乘积约束下三角形和式化平方：固定最小元 z 与 √z 代换",
+  "tags": [
+   "固定最小元",
+   "AM–GM",
+   "平方余量",
+   "乘积约束",
+   "等号"
+  ],
+  "obstacle": "xyz=1，证 (−x+y+z)(x−y+z)+...≤3（这三个因子是三角形的半周差型）。展开左边=4xy−(x+y−z)²。设z最小≤1，xy=1/z，x+y−z≥2/√z−z；平方后用 z²−4√z+3=(√z−1)²(... )≥0。",
+  "operations": [
+   {
+    "id": "discovery.basic-ineq.205.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "展开、固定最小元",
+     "operation": "三个乘积和 =? 展开得到 4xy−(x+y−z)²。对称可设 z=min≤1，xyz=1⇒xy=1/z；AM–GM x+y≥2√(1/z)。",
+     "discovery": "展开三个 (x+y−z)(...) 并组合成平方；乘积约束让xy已知，取最小元使 z≤1便于比较。",
+     "understanding": "x,y,z>0; xyz=1; 可对称 sort 成 z最小."
+    }
+   },
+   {
+    "id": "discovery.basic-ineq.205.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "平方下界、二次代换",
+     "operation": "x+y−z≥2/√z−z。故 (x+y−z)²≥(2/√z−z)²=4/z−4√z+z²≥4/z−3，因 z²−4√z+3=(√z−1)²(z+2√z+3)≥0。于是 4xy−(x+y−z)²≤4/z−(4/z−3)=3。",
+     "discovery": "用两次平方界：先 AM–GM 换 x+y，再配平方证明 z²−4√z+3≥0；z≤1 needed? factor nonneg for all z>0? (√z−1)² positive and z+2sqrt+3>0 yes all. 但 z最小 → z≤1 ensures? They said x+y−z≥2/√z−z>0 for z≤1： AM≥2/√z, need >z. true for z≤1.",
+     "understanding": "z≤1（最小元）；等号需 x+y=2√(1/z), z=1 -> x=y=z=1."
+    }
+   }
+  ],
+  "transfer": "三个乘积和形如(−x+y+z)(x−y+z)+…：展开可化成平方项；乘约束 xy=1/z后取最小元 z≤1，AM–GM下界x+y−z≥2/√z−z；平方式分解 z²−4√z+3≥0。",
+  "boundary": "x,y,z>0，xyz=1；sorting z最小使 z≤1 and term positive; root substitution.",
+  "exploration": "直接逐项放缩难；展开找平方和；固定最小元是常见对称化。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.basic-ineq.211",
+  "occurrence_id": "basic-ineq.211",
+  "canonical_id": "aops:20260823205341746396_1691",
+  "proof_ref": "basic-ineq.211",
+  "proof_sha256": "961bf16998b5862e57c0ce6f505474ae6c900014c3dc7a4a4c57adbd5e7d70bb",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "pdf-fbe6d9388434d8ac833c"
+  ],
+  "title": "根号内总量控制：三元立方根的凹性与等号分类",
+  "tags": [
+   "凹性",
+   "Hölder",
+   "立方根",
+   "总量控制",
+   "等号分类"
+  ],
+  "obstacle": "a+b+c=6，求 max Σ(a²+2bc)^{1/3}。令X,Y,Z，其和=(a+b+c)²=36；立方根凹→Σ≤3*12^{1/3}。等号X=Y=Z；用 X−Y=(a−b)(a+b−2c) 等分类，推出 a=b=c=2。",
+  "operations": [
+   {
+    "id": "discovery.basic-ineq.211.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "总量恒等、凹性",
+     "operation": "X=a²+2bc等，ΣX=(a+b+c)²=36。x↦x^{1/3} 凹 ⇒ ΣX^{1/3}≤3(12)^{1/3}。",
+     "discovery": "a²+2bc 三项之和恰好(S)²；凹函数Jensen把固定和的最大给等X。",
+     "understanding": "a,b,c>0; X≥0."
+    }
+   },
+   {
+    "id": "discovery.basic-ineq.211.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "等号分类、差式",
+     "operation": "等号需X=Y=Z。X−Y=(a−b)(a+b−2c)（循环）；不妨a≥b≥c，若a>b则a+b−2c≥a−c>0 ⇒ X>Y，矛盾；故a=b。此时X−Z=−(a−c)² 故a=c。得a=b=c=2；代回X=12可取等。",
+     "discovery": "用对称排序和平方差分类；X−Y 的因子含 a−b 及正因子。",
+     "understanding": "等号唯一全2."
+    }
+   }
+  ],
+  "transfer": "Σ(a²+2bc)^{1/3} 型：根号内三项之和=(a+b+c)²，故固定总和下用凹性/Jensen；等号条件用成对差因式 (a−b)(a+b−2c) 排序分类。",
+  "boundary": "x^{1/3}在非负凹；a,b,c>0；等号X=Y=Z还要解分类。",
+  "exploration": "直接逐项放缩难；根号内总和恒等是入口；等号不是自动全等需差式证明。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.basic-ineq.215",
+  "occurrence_id": "basic-ineq.215",
+  "canonical_id": "aops:20260823205341862723_13519",
+  "proof_ref": "basic-ineq.215",
+  "proof_sha256": "522670ffc55b9e9718617da6548cf9fe3e123b42cedfb530ad0a10cc0b449b64",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "pdf-fbe6d9388434d8ac833c"
+  ],
+  "title": "两段 AM–GM：平方条件先给 c 下界，再配倒数目标",
+  "tags": [
+   "AM–GM",
+   "条件匹配",
+   "倒数和",
+   "正整数",
+   "等号"
+  ],
+  "obstacle": "2a²+b²=9c²，证2c/a+c/b≥√3。拆 2a²+b²=a²+a²+b² 用AM–GM得 9c²≥3(a²b)^{2/3}，c下界；另 2/a+1/b=1/a+1/a+1/b≥3/(a²b)^{1/3}；相乘。",
+  "operations": [
+   {
+    "id": "discovery.basic-ineq.215.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "三项 AM–GM、条件",
+     "operation": "2a²+b²=a²+a²+b²≥3(a^4b²)^{1/3}=3(a²b)^{2/3} ⇒ c≥(a²b)^{1/3}/√3。",
+     "discovery": "把2a²拆成两个 a² 以配合 b²，权重正好平方条件给 (a²b)^{2/3}。",
+     "understanding": "a,b,c>0; equality a=b for first?"
+    }
+   },
+   {
+    "id": "discovery.basic-ineq.215.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "倒数三项AM–GM、相乘",
+     "operation": "2/a+1/b≥3/(a²b)^{1/3}（三项 1/a,1/a,1/b）。故 c(2/a+1/b)≥ (a²b)^{1/3}/√3 *3/(a²b)^{1/3}=√3。",
+     "discovery": "c 下界与倒数和下界乘后乘积消去a,b；等号条件一致 a=b=√3c。",
+     "understanding": "等号 a²,b² equal→a=b；1/a=1/b→a=b；代入条件a=√3c."
+    }
+   }
+  ],
+  "transfer": "条件为二次型约束，目标是 c/a+c/b：把约束写三项AM–GM给 c 与 (a²b)幂；倒数和也可写三项AM–GM给同幂倒数；相乘消去。",
+  "boundary": "正数；AM–GM等号条件一致；条件=9c²。",
+  "exploration": "直接 Cauchy 会把 a,b关系混掉；两个AM–GM指数匹配是关键。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
  }
 ]

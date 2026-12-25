@@ -82,7 +82,7 @@ class CLITests(unittest.TestCase):
         self.assertEqual(st["operations"], 723)
         self.assertEqual(st["profiles"], 87)
         self.assertEqual(st["tools"], 9)
-        self.assertEqual(st["methods"], 20)
+        self.assertEqual(st["methods"], 24)
         self.assertEqual(st["body_headings"], 824)
         self.assertEqual(st["pending_cross_section"], 0)
         self.assertEqual(st["supplementary_records"], 15)
@@ -187,7 +187,7 @@ class CLITests(unittest.TestCase):
 
     def test_stats_command(self):
         st = self.jcli("stats")
-        self.assertEqual(st["version"], "2.12.0")
+        self.assertEqual(st["version"], "2.13.0")
 
 
 if __name__ == "__main__":

@@ -412,5 +412,109 @@
   "reason": "min(r_i,r_j)=Σ_{k≤min(i,j)}(r_k−r_{k−1})（r排序），交换和得 Σ Δr_k(Σ_{i≥k}a_i)²≥0。",
   "review": "AI proof-level comparison; no independent review",
   "solution_id": "ineq.v16.csemo2010.s1"
+ },
+ {
+  "case_id": "ineq.v1.pol2001",
+  "section": "1.1",
+  "relationship": "direct_application",
+  "reason": "x_i^i 与 i−1 个 1 作 AM–GM 得 x_i^i+i−1≥i x_i；i=1恒等。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v1.pol2001.s1"
+ },
+ {
+  "case_id": "ineq.v1.pol1995",
+  "section": "1.1",
+  "relationship": "direct_application",
+  "reason": "x_i^i 与 i 个 1/x_i 乘积1 → 和≥i+1，除i后条件 Σ1/x_i=n。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v1.pol1995.s1"
+ },
+ {
+  "case_id": "ineq.v1.imosl1998a3",
+  "section": "1.1",
+  "relationship": "direct_application",
+  "reason": "每项配 (1+y)/8,(1+z)/8，三项积 x³/64 → 和≥3x/4；循环后移项。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v1.imosl1998a3.s1"
+ },
+ {
+  "case_id": "ineq.v1.imo2012p2",
+  "section": "1.1",
+  "relationship": "direct_application",
+  "reason": "把1拆成 k−1 个 1/(k−1)，AM–GM 得 (1+a_k)^k≥k^k a_k/(k−1)^{k−1}；连乘望远镜。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v1.imo2012p2.s1"
+ },
+ {
+  "case_id": "ineq.v1.pol2024",
+  "section": "1.1",
+  "relationship": "direct_application",
+  "reason": "a⁵/x⁴ 与4个x的 AM–GM 得≥5a−4x；b⁴/y³≥4b−3y；c³/z²≥3c−2z；代线性条件。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v1.pol2024.s1"
+ },
+ {
+  "case_id": "ineq.v12.imosl1974q4",
+  "section": "5.1",
+  "relationship": "direct_application",
+  "reason": "排序后 min gap d：Σ_{i<j}(a_j−a_i)²≥50d²；Lagrange =5Σa²−(Σa)²≤5 → d²≤1/10。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v12.imosl1974q4.s1"
+ },
+ {
+  "case_id": "ineq.v12.imosl2006a4",
+  "section": "5.1",
+  "relationship": "direct_application",
+  "reason": "4ab/(a+b)=a+b−(a−b)²/(a+b)，D=Σ差²=(n−1)S²−2nT；差式=1/4Σ差²(1/(a_i+a_j)−1/S)≥0。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v12.imosl2006a4.s1"
+ },
+ {
+  "case_id": "ineq.v12.imo2003p5",
+  "section": "5.1",
+  "relationship": "direct_application",
+  "reason": "中心化 Σx=0 后 Σ_{i,j}|xi−xj|=2Σ(2i−n−1)x_i；Cauchy 与 Lagrange Σ_{i,j}(xi−xj)²=2nΣxi² 相乘。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v12.imo2003p5.s1"
+ },
+ {
+  "case_id": "ineq.v18.egmo2016p1",
+  "section": "11.8",
+  "relationship": "direct_application",
+  "reason": "奇圈相邻差符号不能全严格交替 → 存在连续单调 a≤b≤c；则一侧平方和≤2bc，分别得结论。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v18.egmo2016p1.s1"
+ },
+ {
+  "case_id": "ineq.v18.russian2009p8",
+  "section": "11.8",
+  "relationship": "direct_application",
+  "reason": "11 奇圈差非零→有连续单调 a<b<c；由差/和条件得 c≥80；删c配成5对原相邻和≥100，总≥580并构造。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v18.russian2009p8.s1"
+ },
+ {
+  "case_id": "ineq.v18.putnam1996b3",
+  "section": "11.8",
+  "relationship": "direct_application",
+  "reason": "删n并把邻点x,y相连，增量≤n²−2；归纳上界；再插入j到j−2,j−1之间达到。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v18.putnam1996b3.s1"
+ },
+ {
+  "case_id": "ineq.v18.imosl2021a5",
+  "section": "12.5",
+  "relationship": "direct_application",
+  "reason": "u=s_{k−1},v=s_k,a=v−u: u/(1−a)≤v；a u²/(1−a)≤a uv<a(u²+uv+v²)/3=(v³−u³)/3；裂项<1/3。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v18.imosl2021a5.s1"
+ },
+ {
+  "case_id": "ineq.v18.imosl2001a3",
+  "section": "12.5",
+  "relationship": "direct_application",
+  "reason": "1+s_i≥1+s_{i−1} ⇒ x_i²/(1+s_i)²≤1/(1+s_{i−1})−1/(1+s_i)；和<1；Cauchy ×n 得<√n。",
+  "review": "AI proof-level comparison; no independent review",
+  "solution_id": "ineq.v18.imosl2001a3.s1"
  }
 ]
