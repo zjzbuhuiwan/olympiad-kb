@@ -9828,5 +9828,728 @@
    "多项式、根与单位根",
    "数论与整除"
   ]
+ },
+ {
+  "id": "discovery.lecture24.functional.009.proof.01",
+  "occurrence_id": "lecture24.functional.009",
+  "canonical_id": "shuzhimi:加试:2650",
+  "proof_ref": "lecture24.functional.009.proof.01",
+  "proof_sha256": "84018845fc5d3a76c3be41c93310ba68363fc530865c40331c3be0b3b08de1b6",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-11df8e1da2aa24c6"
+  ],
+  "title": "乘积约束的份额坐标与正性正则化",
+  "tags": [
+   "对称换元",
+   "正性",
+   "有界性",
+   "局部Jensen方程"
+  ],
+  "obstacle": "直接解出 z 仍留下三个非线性输入；即便得到中点式，也不能无条件在实数上断言仿射。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.functional.009.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "比值参数化、齐次归一化",
+     "operation": "x=a/b,y=b/c,z=c/a；令 g(s)=f(1/s−1)。",
+     "discovery": "x+1/y=(a+c)/b，分母 b 对应总量中的一份；加1再取倒数就得到归一化份额。",
+     "understanding": "两方向都可实现，因此是在正单纯形上等价改写，而不是只得到必要条件。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.009.proof.01.op2",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "中点Jensen、有界函数",
+     "operation": "比较同一总和的两种拆分；通过倍增估计证明连续。",
+     "discovery": "第三项完全相同可消去；值域正性提供中点方程需要的正则性。",
+     "understanding": "有界性是由正性和总和推出的，不需要假定 f 连续。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.009.proof.01.op3",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "仿射函数端点",
+     "operation": "g(s)=1−2g((1−s)/2)，再比较 s→0,1 的极限。",
+     "discovery": "先只在半区间研究，再用互补份额回传；参数端点无需严格正。",
+     "understanding": "开区间不含端点，故 λ=−1/2、1 都可取。"
+    }
+   }
+  ],
+  "transfer": "对 m≥3 的正份额和式 ∑g(s_i)=C，固定其余 m−2 项可得任意 u,v∈(0,1/2) 的中点式。若 g>0，则 0<g<C，局部仿射再由 g(s)=C−(m−1)g((1−s)/(m−1)) 延拓，故 g(s)=λs+(C−λ)/m，C>0 时 −C/(m−1)≤λ≤C。",
+  "boundary": "实数域若删除正性且无其他正则条件，非线性加性函数 A 限制到区间后，g(s)=A(s)+(1−A(1))/3 仍满足固定和式；m=2 只有互补关系，不能逼出中点式。",
+  "exploration": "不把试探 1/(1+t) 当唯一解；常值与仿射组合均存在。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "对称性",
+   "正性",
+   "有界性",
+   "局部Jensen方程"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "参数、边界与严格性",
+   "对称、排序与凸性"
+  ]
+ },
+ {
+  "id": "discovery.lecture24.functional.010.proof.01",
+  "occurrence_id": "lecture24.functional.010",
+  "canonical_id": "lecture24.functional.010",
+  "proof_ref": "lecture24.functional.010.proof.01",
+  "proof_sha256": "90447f62429aa1a1b15db336c469feb5eb05a62386eaabba2c97ca78145efcc3",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-11df8e1da2aa24c6"
+  ],
+  "title": "有理份额上的有限插值刚性",
+  "tags": [
+   "对称恒等式",
+   "局部Jensen方程",
+   "有限差分"
+  ],
+  "obstacle": "没有正值或有界性，不能沿用实数中点式的连续性论证。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.functional.010.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "通分、双射",
+     "operation": "用 s=1/(1+2x) 将三次约束精确化为份额和1。",
+     "discovery": "三次项与一次项并存，试展开三个一次因子的积；二次项在分式和中恰消去。",
+     "understanding": "分母恒正，逆变换给所有合法有理份额。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.010.proof.01.op2",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "等距插值、二阶差分",
+     "operation": "在任意有理端点间等分 N 份，逐点中点式使 g(t_j) 成等差数列。",
+     "discovery": "有理内点的相对位置是有理数，有限等分即可命中，不必取极限。",
+     "understanding": "通过扩大端点区间，任意三点共线；不使用有界性。"
+    }
+   }
+  ],
+  "transfer": "与函数方程9共享单纯形机制；在 Q 上 m≥3 的固定和式也仅需有限等分，得到 g(s)=λs+(C−λ)/m，λ 可为任意实数。",
+  "boundary": "若换成实数域且无正则条件，稠密的有理插值点不足以约束无理点。没有正值假设就不能限制 λ。",
+  "exploration": "避免把有限网格插值误说成通过稠密性自动延拓。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "对称性",
+   "局部Jensen方程",
+   "有限差分"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "对称、排序与凸性",
+   "归纳、递推与离散"
+  ]
+ },
+ {
+  "id": "discovery.lecture24.functional.014.proof.01",
+  "occurrence_id": "lecture24.functional.014",
+  "canonical_id": "shuzhimi:加试:3135",
+  "proof_ref": "lecture24.functional.014.proof.01",
+  "proof_sha256": "94d1d567b2f8e13d15743b242abc6d5308b29133bb0cba3b6b834527cbd78199",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-71a0e44c4047234e"
+  ],
+  "title": "平移增量相消与连续差值扩张周期群",
+  "tags": [
+   "周期群",
+   "周期扰动",
+   "差分降次",
+   "值域差集"
+  ],
+  "obstacle": "只得到带固定增量的平移，不等于已经得到周期；稠密周期也不能无连续性地推出常值。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.functional.014.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "平移、加法子群",
+     "operation": "A(y)=f(y)+y^n；f(t+A(y))−f(t)=−c/2，故 A(y+h)−A(y) 是周期。",
+     "discovery": "两个 x 输入的差与 x 无关，先让差本身充当参数；相同增量可相消。",
+     "understanding": "先区分拟周期与真周期，再用 A(0)=c 获得已知平移。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.014.proof.01.op2",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "多项式差分、介值定理",
+     "operation": "c≠0 时生成 (y+c)^n−y^n−c/2；c=0 时对非零周期 u 生成 (y+u)^n−y^n。",
+     "discovery": "对参数也做同一种平移，使未知 f 的差成为常数，留下已知非线性项。",
+     "understanding": "非常数连续差分的值域包含区间；区间生成整个加法群，无需 f 连续。"
+    }
+   }
+  ],
+  "transfer": "将 y^n 换成 h(y)，若 h:R→R 连续、h(0)=0，且对每个 u≠0 差分 h(y+u)−h(y) 非常数，同一证明给唯一两类解 0 与 −h。例 h(y)=exp(y)−1。",
+  "boundary": "仅有非线性不够：若 h 有非零周期或某平移差恒定，关键区间可能不存在。n=1 时 f(y)=⌊y⌋−y 是额外解：f(0)=0，A(y)=⌊y⌋ 是整数周期，且 f(A(y))=0。",
+  "exploration": "周期群稠密不够，例如 Q 的示性函数有稠密周期群 Q 却不恒定；本题需要非退化区间。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "周期群",
+   "周期扰动",
+   "差分降次",
+   "值域差集"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "归纳、递推与离散"
+  ]
+ },
+ {
+  "id": "discovery.lecture24.functional.017.proof.01",
+  "occurrence_id": "lecture24.functional.017",
+  "canonical_id": "shuzhimi:加试:1306",
+  "proof_ref": "lecture24.functional.017.proof.01",
+  "proof_sha256": "1ac4573931a1c41fc926bd52d85e50766c3015db98c74d822d06737055f33805",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-71a0e44c4047234e"
+  ],
+  "title": "共同等值类的尾段刚性及完整解族",
+  "tags": [
+   "值域",
+   "迭代",
+   "单射消去",
+   "后继闭包"
+  ],
+  "obstacle": "全局单射并非必要且可能不成立；值域有序但未必覆盖全部正整数。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.functional.017.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "正整数最小值、迭代",
+     "operation": "从 f 的最小值沿 g 迭代，得到无缺口的值域尾段。",
+     "discovery": "两式不是定义自变量的后继，而是定义函数值的后继，故先研究值域而非输入。",
+     "understanding": "最小值的存在依赖正整数良序。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.017.proof.01.op2",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "等值关系、单射消去",
+     "operation": "f 与 g 有共同纤维，且在各自值域中每个纤维至多有一个代表。",
+     "discovery": "复合式可将值域上的相等逆传到原像，得到局部而非全局单射。",
+     "understanding": "比较两个最小值并排除跨两步跳跃，锁定 f(a)=g(a)=a+1。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.017.proof.01.op3",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "归纳、参数化",
+     "operation": "尾段上都是后继；前缀可取任意共同值≥a，至少一个取 a。",
+     "discovery": "回传原式不要求前缀输入有序；从必要性抽出全部自由度。",
+     "understanding": "a 是最小输出，不是随意选的阈值，因此 a=1 不可行；a≥2 且前缀取到 a。"
+    }
+   }
+  ],
+  "transfer": "完整解族可用于反驳误证全局单射：取 a=3，f=g，f(1)=f(2)=3，n≥3 时 f(n)=n+1。",
+  "boundary": "若定义域改为 Z，无最小值，尾段论证不再成立；f(n)=n+r,g(n)=n+s 的复合式在常数平移模型中只容许 r=s=1，但不足以证明一般情形。",
+  "exploration": "题目只要求相等；完整解族是独立追加研究，不以无根据的全域单射作为中间结论。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "值域",
+   "迭代",
+   "单射消去",
+   "后继闭包"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "归纳、递推与离散",
+   "组合、计数与极值"
+  ]
+ },
+ {
+  "id": "discovery.lecture24.functional.027.proof.01",
+  "occurrence_id": "lecture24.functional.027",
+  "canonical_id": "shuzhimi:加试:1355",
+  "proof_ref": "lecture24.functional.027.proof.01",
+  "proof_sha256": "9185f42d710091c69c4484cd7a10b4b50715b412d343e84188fbbdff450b681d",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-557fc8994f5bb9f8"
+  ],
+  "title": "对称碰撞生成任意高次幂约束",
+  "tags": [
+   "特殊赋值",
+   "对称性",
+   "平方迭代",
+   "迭代整除"
+  ],
+  "obstacle": "原式未给乘法性，直接把 f(x²f(y)²) 拆开没有依据。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.functional.027.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "对称赋值、消元",
+     "operation": "交换 (f(a),b) 与 (f(b),a) 形成同一输入，提取 f(f(t))²/f(t)=C。",
+     "discovery": "左端两个平方因子具有完全相同的指数，主动构造碰撞。",
+     "understanding": "正性允许除法，C 无需提前猜为1。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.027.proof.01.op2",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "素数赋值、反复开方",
+     "operation": "f(t)/C 是任意 2^m 次有理幂，故各素数赋值皆为0。",
+     "discovery": "先用 C 归一化，把迭代变成纯平方链；固定初始值而不断增强整除约束。",
+     "understanding": "与指数2版函数方程26的整数向量机制相关，但这里直接逐坐标整除即可。"
+    }
+   }
+  ],
+  "transfer": "更一般地，整数 r≥2 时，f(x^r f(y)^r)=f(x)^r f(y) 在正有理数上的唯一解仍为1：碰撞得 f(f(t))^r=C f(t)，取 p 赋值 u_j=v_p(f^{∘j}(t)), c=v_p(C)，则 r u_{j+1}=c+u_j，故 (r−1)u_j−c=r((r−1)u_{j+1}−c)；迭代整除迫使 (r−1)u_1=c，f 的所有值相同，再代入。",
+  "boundary": "在正实数上，一般 r≥2 时 f(x)=x^(1/r) 是非恒定解：两边均为 x f(y)。故有理域刚性不可省略。",
+  "exploration": "不把指数幂记号与函数迭代混淆；在一般 r 下 C 未必具有有理 (r−1) 次根，使用整数赋值避免此问题。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "特殊赋值",
+   "对称性",
+   "平方迭代",
+   "迭代整除"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "函数、迭代与值域",
+   "对称、排序与凸性"
+  ]
+ },
+ {
+  "id": "discovery.lecture24.functional.028.proof.01",
+  "occurrence_id": "lecture24.functional.028",
+  "canonical_id": "shuzhimi:加试:2336",
+  "proof_ref": "lecture24.functional.028.proof.01",
+  "proof_sha256": "a367ca894ebc6e7494d83696796b663c90c4d682f2a34f272acf092d1487aa22",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-557fc8994f5bb9f8"
+  ],
+  "title": "平方差有限性经纤维传播形成全域禁区",
+  "tags": [
+   "平方差",
+   "抽屉原理",
+   "同余不变量",
+   "值域"
+  ],
+  "obstacle": "由不单射只能立即得到一条输入序列上的有限值域，尚不能推出全局矛盾。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.functional.028.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "平方差因式分解、抽屉",
+     "operation": "固定差 a−b 限制 U,V；无穷输入中存在重复值 m。",
+     "discovery": "选择 y=s²−c 让两个等值输入同时触发平方谓词。",
+     "understanding": "固定非零平方差有有限个正整数解；这一步只给子序列信息。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.028.proof.01.op2",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "平方间距、对称等价",
+     "operation": "利用固定偏移 s²+D 为平方无穷次必 D=0，得到两条完整常值序列。",
+     "discovery": "把已有的重复值作为新输入的配平方补量，再交换角色。",
+     "understanding": "此处依赖无穷多个不同的 s，而不是某一对平方。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.028.proof.01.op3",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "模4、区间避让",
+     "operation": "全域 f(z)≤M 或 f(z)≡m+2；构造 w 同时避开小值与固定剩余类。",
+     "discovery": "奇数与4倍数可以用相邻或隔一平方差实现，剩余类2由模4永久禁止。",
+     "understanding": "有限初段的禁止靠长间隙，整个剩余类的禁止靠同余，两个条件同时实现。"
+    }
+   }
+  ],
+  "transfer": "抽象谓词关系 f(x)+y∈S ⇔ x+f(y)∈S：若 S⊂Z_{>0} 无穷且 S 与每个非零平移的交集有限，则不单射可产生两条平移 S 上的常值公式。后续仍需研究 S−S 的大数覆盖和避让能力；平方集合恰有模4结构。",
+  "boundary": "换成任意集合 S 不能直接得单射。例如 S 为偶数集，令 f(n)=1（奇 n）或2（偶 n），两侧的偶性判断均等价于 x+y 为偶数，但 f 不单射。",
+  "exploration": "不要从一条无穷常值子序列直接断言全域常值。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "平方结构与配方",
+   "双重计数与抽屉",
+   "同余不变量",
+   "值域"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "函数、迭代与值域",
+   "数论与整除",
+   "组合、计数与极值"
+  ]
+ },
+ {
+  "id": "discovery.lecture24.functional.034.proof.01",
+  "occurrence_id": "lecture24.functional.034",
+  "canonical_id": "shuzhimi:加试:1271",
+  "proof_ref": "lecture24.functional.034.proof.01",
+  "proof_sha256": "1138f31abf114f01a1f1f0d95dd18348d984af3f60c7b089124c6e6ce5488ca5",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-d4d7a4a78a1e89de"
+  ],
+  "title": "参数化输入的无碰撞性强迫单调",
+  "tags": [
+   "单调性",
+   "单射消去",
+   "特殊赋值",
+   "正性"
+  ],
+  "obstacle": "题目不假设连续、单调或单射。必须从方程中制造可检验的单射对象。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.functional.034.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "参数化单射",
+     "operation": "固定 y，证明 Φ_y(x)=x+yf(x) 单射；若 f 下降则解出正参数制造碰撞。",
+     "discovery": "原式右侧输入恰为点 (x,f(x)) 的正系数线性投影，下降的两点总能重合。",
+     "understanding": "证明的是所有扰动映射单射，不是 f 自身单射；后者甚至与常值答案冲突。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.034.proof.01.op2",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "单调夹逼、区间链",
+     "operation": "f(y)≥2；交换变量得 f(x+yf(x))≥f(2x)，以小 y 夹逼任意相近点。",
+     "discovery": "不取 f 在 x 的极限，改选 x 略小于比较点，绕过跳跃不连续。",
+     "understanding": "局部相等用比值小于2的有限链传成全域相等。"
+    }
+   }
+  ],
+  "transfer": "将2替换为 K>1，同证 Φ_y 单射、f≥K、f(x+yf(x))≥f(Kx)；任取 s<t<Ks，选 t/K≤x<s 及小 y，得相等，最终唯一解 f≡K。",
+  "boundary": "K=1 时出现非恒定解 f(x)=1+cx (c>0)，因为 f(x+yf(x))=(1+cx)(1+cy)。故扩张因子严格大于1是这条常值证明的本质。",
+  "exploration": "若直接令 y→0 并写 f(x+yf(x))→f(x)，未经证明；用有限参数选择避免连续性假设。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "单调性",
+   "单射消去",
+   "特殊赋值",
+   "正性"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "参数、边界与严格性",
+   "局部放缩与比较",
+   "组合、计数与极值"
+  ]
+ },
+ {
+  "id": "discovery.lecture24.polynomial.043.proof.01",
+  "occurrence_id": "lecture24.polynomial.043",
+  "canonical_id": "lecture24.polynomial.043",
+  "proof_ref": "lecture24.polynomial.043.proof.01",
+  "proof_sha256": "229bdf087111adde227bf63a32a33647e4cc1400112956f259daaa7b6220ce3a",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-3973cafc1bc19957"
+  ],
+  "title": "实部符号保留与几何尾预算",
+  "tags": [
+   "系数正性",
+   "根位置排除",
+   "几何级数",
+   "模比较排根"
+  ],
+  "obstacle": "直接估计全部低阶项的模，所得上界约为2，不能抵消首项至少1的事实。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.polynomial.043.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "复数实部、倒数",
+     "operation": "除以 α^n，保留 a_n+a_{n−1}Re(1/α)≥a_n。",
+     "discovery": "右半平面信息可让第一低阶项成为同向贡献，不能把它放入抵消预算。",
+     "understanding": "Re(1/α)=Re α/|α|²；a_{n−1} 非负是关键。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.polynomial.043.proof.01.op2",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "几何级数",
+     "operation": "尾项从 j=2 起，严格小于 M/[R(R−1)]。",
+     "discovery": "舍弃第一低阶项后，几何尾预算降一个 R 倍，刚好越过首项下界。",
+     "understanding": "有限和比无限和严格小，给闭半径的排除。"
+    }
+   }
+  ],
+  "transfer": "若首项 a_n≥A>0，0≤a_j≤M (M>0)，则 Re α≥0 的根满足 |α|<R0=(1+√(1+4M/A))/2，因为 R0(R0−1)=M/A。原题 A=1,M=2 给 R0=2；这是充分排除界，未声称一般最优。",
+  "boundary": "若 a_{n−1} 可为负则实部保留失败；例如 f(z)=z²−2z 的根2在右半平面。也可用同一证明扩大原题到闭右半平面。",
+  "exploration": "不把一般系数界误称为最佳根半径；改进界的最优性需另外构造。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "系数正性",
+   "根位置排除",
+   "几何级数",
+   "模比较排根"
+  ],
+  "tag_themes": [
+   "多项式、根与单位根",
+   "生成函数、级数与积分"
+  ]
+ },
+ {
+  "id": "discovery.lecture24.polynomial.045.proof.01",
+  "occurrence_id": "lecture24.polynomial.045",
+  "canonical_id": "lecture24.polynomial.045",
+  "proof_ref": "lecture24.polynomial.045.proof.01",
+  "proof_sha256": "142c71974b6b7613a3a15d8f69294056361f5227c4ee00fc694bc511df787325",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-3973cafc1bc19957"
+  ],
+  "title": "振荡主体的符号锚点与扰动包络",
+  "tags": [
+   "二项式展开",
+   "实根",
+   "根计数",
+   "符号锚点"
+  ],
+  "obstacle": "已知主体余弦有 n 次振荡，但添加修正项可能移动或消灭零点，必须控制符号而非仅计算主体的根。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.polynomial.045.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "二项式、复数极形式",
+     "operation": "x=−t²；偶数项和为 Re(1+it)^(2n)=(1+t²)^n cos(2nθ)。",
+     "discovery": "偶数二项系数提示虚数代换，将系数结构转化为相位振荡。",
+     "understanding": "归一化正因子不改变符号，θ 与负实 x 一一对应。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.polynomial.045.proof.01.op2",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "一元极值、介值定理",
+     "operation": "u=cos2θ，扰动模≤(n/2)(1−u²)|u|^(n−2)<1。",
+     "discovery": "不追踪扰动后的零点，而在主体达到 ±1 的点控制符号。",
+     "understanding": "最后锚点 θ=π/2 对应无穷远，必须改为有限点；次数 n 封闭根数。"
+    }
+   }
+  ],
+  "transfer": "把修正系数2n改为 B∈R，充分条件为 |B|<2n (n/(n−2))^((n−2)/2)，因为归一化扰动最大值为 |B|/(2n)·((n−2)/n)^((n−2)/2)。在此范围仍有 n 个互异负实根。更一般地，只需在 n+1 个有序符号锚点保持交替符号，不必要求全区间扰动小。",
+  "boundary": "所给 B 范围是统一包络得到的充分条件，未证明必要性；n=2 时修正项的极值形式需单独处理。仅有小系数不保证所有实根稳定，尤其重根。",
+  "exploration": "直接在主体零点检查符号往往无信息；选择主体极值点比选择零点更稳健。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "二项式与系数提取",
+   "实根",
+   "根计数",
+   "符号锚点"
+  ],
+  "tag_themes": [
+   "多项式、根与单位根",
+   "生成函数、级数与积分"
+  ]
+ },
+ {
+  "id": "discovery.lecture24.polynomial.047.proof.01",
+  "occurrence_id": "lecture24.polynomial.047",
+  "canonical_id": "lecture24.polynomial.047",
+  "proof_ref": "lecture24.polynomial.047.proof.01",
+  "proof_sha256": "b86585a63e4a39113e8da58d8b1fdc7818a409b9b2694ee74e71c9c772632873",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-3973cafc1bc19957"
+  ],
+  "title": "共轭探针的乘积与 Cassini 区域",
+  "tags": [
+   "共轭",
+   "根位置",
+   "模平方恒等式",
+   "乘积估计"
+  ],
+  "obstacle": "目标含两个坐标平方组合，单个 P(i) 的模长仅直接控制到 i 的距离，不能直接得到目标区域。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.polynomial.047.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "复数模、配方",
+     "operation": "将目标改写为 |α−i||α+i|<1。",
+     "discovery": "两个二次因子相差 4b，联想到共轭点 i 与 −i 的距离。",
+     "understanding": "这是距离乘积区域而非两个圆盘的交集。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.polynomial.047.proof.01.op2",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "根式分解、实系数共轭",
+     "operation": "P(−i)=conj P(i)；将两点取值相乘，再按同一根重组。",
+     "discovery": "目标是每个根的两个探针距离，先对探针乘积，再交换乘积次序。",
+     "understanding": "首一条件排除首项系数带来的比例因子；若总乘积小于1，至少一个根的因子小于1。"
+    }
+   }
+  ],
+  "transfer": "设 P 首一 n 次，Q(z)=∏_{k=1}^m(z−β_k) 首一，则 ∏_{k=1}^m |P(β_k)|=∏_{j=1}^n |Q(α_j)|。所以 min_j |Q(α_j)|≤(∏|P(β_k)|)^(1/n)。本题 Q=z²+1，实系数把两个探针压缩成一次观测。也可用非首一 P 时除以 |lc(P)|^m。",
+  "boundary": "没有实系数时，仅 |P(i)|<1 不足以推出同一 Cassini 区域。例如 P(z)=z−(i+0.9)，其 |P(i)|=0.9，而 |(i+0.9)²+1|>1。",
+  "exploration": "不是“P(i) 小则每个根都接近 i”；结论只保证至少一个根。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "共轭",
+   "根位置",
+   "模平方恒等式",
+   "乘积估计"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "代数恒等式与平方结构",
+   "复数与几何",
+   "多项式、根与单位根"
+  ]
+ },
+ {
+  "id": "discovery.lecture24.polynomial.055.proof.01",
+  "occurrence_id": "lecture24.polynomial.055",
+  "canonical_id": "shuzhimi:加试:639",
+  "proof_ref": "lecture24.polynomial.055.proof.01",
+  "proof_sha256": "394658b1bcc08d2d88d396f567161baf6ed8418e395126a9f9b22ddb9ed3022a",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-d783705260c91334"
+  ],
+  "title": "系数算子转译为半直线路径及反射计数",
+  "tags": [
+   "线性递推",
+   "反射原理",
+   "二项式系数",
+   "路径计数"
+  ],
+  "obstacle": "展开递推多项式的所有系数并不经济；必须识别 T 对单项式的局部作用和常数项处的边界。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.polynomial.055.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "线性算子、系数递推",
+     "operation": "T(x^j) 对应高度 j 向 j±1；j=0 时只允许向上。",
+     "discovery": "把次数看成状态，把加减一次看成边，初始单项式是单个起点。",
+     "understanding": "系数是路径计数，常数项是返回路径；边界不能忽略。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.polynomial.055.proof.01.op2",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "组合双射、反射原理",
+     "operation": "首次触及 −1 的前缀翻转，坏返回路径变成终点2的任意路径。",
+     "discovery": "先数无约束路径，再用首次违规时刻消除边界约束。",
+     "understanding": "终点2的路径一定经过1，逆映射唯一。"
+    }
+   }
+  ],
+  "transfer": "整个系数可求：j≥0 且 n−j 为非负偶数时，令 d=(n−j)/2，则 [x^j]P_n=C(n,d)−C(n,d−1)，否则为0。反射后的终点为 j+2，故坏路径恰对应 d−1 个下步。进一步常数项生成函数 C(t)=∑P_{2m}(0)t^m 满足 C=1+tC²（非空路径按首次返回分成两段）。",
+  "boundary": "反射计数依赖等权 ±1 步及单侧吸收边界；若下步权重依赖高度，反射可能不保权。题面系数式的低次情形按其线性算子约定理解。",
+  "exploration": "仅据前几项猜 Catalan 数不能证明递推；算子在常数项处的例外恰是非负边界。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "线性递推",
+   "反射原理",
+   "二项式与系数提取",
+   "路径计数"
+  ],
+  "tag_themes": [
+   "归纳、递推与离散",
+   "生成函数、级数与积分",
+   "组合、计数与极值"
+  ]
+ },
+ {
+  "id": "discovery.lecture24.polynomial.057.proof.01",
+  "occurrence_id": "lecture24.polynomial.057",
+  "canonical_id": "lecture24.polynomial.057",
+  "proof_ref": "lecture24.polynomial.057.proof.01",
+  "proof_sha256": "d41cb64968a5551d36919986bf18f76982b3c5e056cad69219de4c3c39329dc3",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-d783705260c91334"
+  ],
+  "title": "首次回归周期与素数下标的局部障碍",
+  "tags": [
+   "周期点",
+   "周期",
+   "同余不变量",
+   "迭代"
+  ],
+  "obstacle": "整数迭代增长可能极快，无法通过 x_n 的大小直接研究公因子。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.polynomial.057.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "模素数迭代、首次返回",
+     "operation": "p|x_n ⇒ 2≤t_p≤p 且 t_p|n。",
+     "discovery": "整除 x_n 等价于模 p 回到初态；转向有限状态系统而不是整数大小。",
+     "understanding": "P(0)=1 排除长度1；确定性使回归时刻恰为首次回归的倍数。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.polynomial.057.proof.01.op2",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "素数下标、反证",
+     "operation": "取 q 素数且 q+c 合数，p|q+c ⇒ p<q；t_p|q 且 t_p≥2，故 t_p=q。",
+     "discovery": "使 n 自身为素数可迫使非平凡周期等于 n，而 n+c 合数保证潜在公因子更小。",
+     "understanding": "若所有大素数都保持加 c 后为素数，沿等差链至 q0(1+c) 矛盾，不需狄利克雷定理。"
+    }
+   }
+  ],
+  "transfer": "证明也适用于 c=1（同样的素数链论证），以及任何 P(0)=±1；更一般地，若 P(0)=a≠0，且能选无穷素数 q 使 q+c 合数并 gcd(q+c,a)=1，则所有潜在公因子都不能产生周期1，证明不变。",
+  "boundary": "c=0 不可直接推广：P(x)=x+1 时 x_n=n，gcd(n,n)=n。P(0)=0 时 x_n 恒0，c>1 无解；因此初态非固定性不能省略。",
+  "exploration": "不把“存在一次回归”误当任意有限轨道都从0开始周期；只有实际返回0时才有该结论。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "周期点",
+   "周期",
+   "同余不变量",
+   "迭代"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "数论与整除"
+  ]
  }
 ]

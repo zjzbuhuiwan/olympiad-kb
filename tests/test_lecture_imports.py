@@ -13,9 +13,9 @@ class LectureImportTests(unittest.TestCase):
     def test_combined_manifest_counts(self):
         st = lecture.combined_stats()
         self.assertEqual(st["totals"], {"cases": 342, "sources": 38, "issues": 80,
-                                         "variants": 9, "trusted_proofs": 149})
+                                         "variants": 9, "trusted_proofs": 161})
         self.assertEqual(st["batches"]["lecture24"]["cases"], 209)
-        self.assertEqual(st["batches"]["lecture24"]["trusted_proofs"], 72)
+        self.assertEqual(st["batches"]["lecture24"]["trusted_proofs"], 84)
         self.assertEqual(st["batches"]["lecture25"]["cases"], 133)
         self.assertEqual(st["batches"]["lecture25"]["trusted_proofs"], 77)
         self.assertEqual(st["batches"]["lecture25"]["variants"], 9)
@@ -29,11 +29,11 @@ class LectureImportTests(unittest.TestCase):
     def test_default_gate_and_research_view(self):
         default = lecture.list_cases()
         research = lecture.list_cases(research=True)
-        self.assertEqual(len(default), 165)
+        self.assertEqual(len(default), 177)
         self.assertEqual(len(research), 342)
         self.assertTrue(all(x["proof_available"] for x in default))
-        self.assertEqual(sum(x["default_proof_visible"] for x in default), 149)
-        self.assertEqual(sum(x["batch"] == "lecture24" for x in default), 79)
+        self.assertEqual(sum(x["default_proof_visible"] for x in default), 161)
+        self.assertEqual(sum(x["batch"] == "lecture24" for x in default), 91)
         self.assertEqual(sum(x["batch"] == "lecture25" for x in default), 86)
         self.assertEqual(sum(x["proof_available"] and not x["default_proof_visible"] for x in default), 16)
         ids = {x["id"] for x in default}
@@ -78,7 +78,7 @@ class LectureImportTests(unittest.TestCase):
                 n = db.execute("select count(*) from lecture_cases where batch='lecture25'").fetchone()[0]
                 self.assertEqual(n, 133)
                 self.assertEqual(db.execute("select count(*) from lecture_bank_matches").fetchone()[0], 85)
-                self.assertEqual(db.execute("select count(*) from lecture_trusted_cases").fetchone()[0], 149)
+                self.assertEqual(db.execute("select count(*) from lecture_trusted_cases").fetchone()[0], 161)
                 self.assertEqual(db.execute("select count(*) from lecture_external_source_evidence").fetchone()[0], 23)
                 self.assertEqual(db.execute("select count(*) from lecture_related_bank_origins").fetchone()[0], 17)
                 self.assertEqual(db.execute("select count(*) from lecture_corroborating_bank_records").fetchone()[0], 13)
