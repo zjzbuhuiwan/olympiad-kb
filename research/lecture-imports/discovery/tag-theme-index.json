@@ -68,7 +68,9 @@
     "discovery.basic-ineq.210.proof.01",
     "discovery.algebra-four-202611.002",
     "discovery.algebra-four-202611.004",
-    "discovery.complex-poly-l6.010"
+    "discovery.complex-poly-l6.010",
+    "discovery.algebra100.098",
+    "discovery.yipai-algebra.094"
   ],
   "线性代数与内积": [
     "discovery.lecture24.inequality_training.150.proof.01",
@@ -87,7 +89,8 @@
     "discovery.lecture24.polynomial.048.proof.01",
     "discovery.lecture24.complex61_80.061.proof.01",
     "discovery.complex-poly-l6.003",
-    "discovery.basic-ineq.180"
+    "discovery.basic-ineq.180",
+    "discovery.yipai-algebra.094"
   ],
   "对称、排序与凸性": [
     "discovery.lecture24.functional.041.proof.01",
@@ -123,7 +126,10 @@
     "discovery.basic-ineq.209.proof.01",
     "discovery.algebra-four-202611.004",
     "discovery.algebra100.043",
-    "discovery.complex-poly-l6.011"
+    "discovery.complex-poly-l6.011",
+    "discovery.algebra100.041",
+    "discovery.algebra100.098",
+    "discovery.lingyu-ineq.084"
   ],
   "局部放缩与比较": [
     "discovery.lecture24.functional.041.proof.01",
@@ -164,7 +170,10 @@
     "discovery.lingyu-ineq.089",
     "discovery.lecture24.functional.034.proof.01",
     "discovery.lecture24.polynomial.056.proof.01",
-    "discovery.basic-ineq.210.proof.01"
+    "discovery.basic-ineq.210.proof.01",
+    "discovery.algebra100.041",
+    "discovery.algebra100.098",
+    "discovery.lingyu-ineq.084"
   ],
   "归纳、递推与离散": [
     "discovery.lecture24.functional.041.proof.01",
@@ -287,7 +296,10 @@
     "discovery.lecture24.polynomial.058.proof.01",
     "discovery.basic-ineq.209.proof.01",
     "discovery.basic-ineq.210.proof.01",
-    "discovery.algebra-four-202611.004"
+    "discovery.algebra-four-202611.004",
+    "discovery.algebra100.041",
+    "discovery.lingyu-ineq.084",
+    "discovery.yipai-algebra.094"
   ],
   "生成函数、级数与积分": [
     "discovery.lingyu-ineq.081",
@@ -324,7 +336,8 @@
     "discovery.lecture24.polynomial.055.proof.01",
     "discovery.lecture24.polynomial.058.proof.01",
     "discovery.lecture24.functional.008.proof.01",
-    "discovery.algebra100.043"
+    "discovery.algebra100.043",
+    "discovery.algebra100.100"
   ],
   "函数、迭代与值域": [
     "discovery.lecture24.functional.005.proof.01",
@@ -548,7 +561,9 @@
     "discovery.yipai-algebra.100.proof.01",
     "discovery.algebra-four-202611.001",
     "discovery.algebra-four-202611.003",
-    "discovery.complex-poly-l6.010"
+    "discovery.complex-poly-l6.010",
+    "discovery.algebra100.100",
+    "discovery.yipai-algebra.094"
   ],
   "复数与几何": [
     "discovery.yipai-algebra.086",
@@ -632,7 +647,10 @@
     "discovery.algebra-four-202611.002",
     "discovery.algebra-four-202611.004",
     "discovery.complex-poly-l6.010",
-    "discovery.complex-poly-l6.011"
+    "discovery.complex-poly-l6.011",
+    "discovery.algebra100.041",
+    "discovery.algebra100.098",
+    "discovery.lingyu-ineq.084"
   ],
   "参数、边界与严格性": [
     "discovery.basic-ineq.212",
@@ -662,6 +680,8 @@
     "discovery.mock-20261107.002",
     "discovery.lecture24.functional.009.proof.01",
     "discovery.lecture24.functional.034.proof.01",
-    "discovery.lecture24.functional.003.proof.01"
+    "discovery.lecture24.functional.003.proof.01",
+    "discovery.algebra100.098",
+    "discovery.algebra100.100"
   ]
 }

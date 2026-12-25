@@ -1007,7 +1007,7 @@
       "target_operations": [
         {
           "operation_id": "wang400.v1.008.review-addendum.elementary-asymptotic",
-          "operation": "对 k≥3 把 1 分为 k−2 份、把 a_k 分为两份用 AM–GM，得到 (1+a_k)^k ≥ k^k(k−2)^{k−2} a_k²/4；k=2 单独保留精确差；代入 a_k=2/(k−2) 与 a_2=(n−2)!/2^{n−2} 比较误差。"
+          "operation": "对 k≥3 把 1 分为 k−2 份、把 a_k 分为两份用 AM–GM，得到 (1+a_k)^k ≥ k^k a_k²/[4(k−2)^{k−2}]；k=2 单独保留精确差；代入 a_k=2/(k−2) 与 a_2=(n−2)!/2^{n−2} 比较误差。"
         },
         {
           "operation_id": "wang400.v1.008.review-addendum.weighted-amgm-fixed-dim",
@@ -1026,7 +1026,17 @@
       ],
       "route_note": "原书主解只用分组 AM–GM 与等号条件；拉格朗日/对数凸性是精确极小值的进阶解释，不是最低先修。",
       "source_basis": "v2.25 review — knowledge/prerequisites same list; learning_layers added without deleting legacy tags"
-    }
+    },
+    "review_corrections": [
+      {
+        "review": "Olympiad-KB-v2.28.1-review.md §2C",
+        "date": "2026-12-25",
+        "field": "learning_layers.target_operations[0].operation",
+        "from": "k^k(k−2)^{k−2} a_k²/4",
+        "to": "k^k a_k²/[4(k−2)^{k−2}]",
+        "note": "AM–GM 的正确式；k=4,a_k=1 给出 16≥16（原误写给出16≥256）。"
+      }
+    ]
   },
   {
     "id": "discovery.wang400.v1.011.proof.01",
@@ -1318,8 +1328,8 @@
         }
       }
     ],
-    "transfer": "把 p=2 的二进赋值推广为任意素数 p、α>0：权重 p^{−α v_p(j−i)}，统一最佳常数为 C_{p,α}=p^α(p−1)/[2(p^{α+1}−1)]。进一步，当 n=p^m 时精确最佳常数为 C_m=p^α(p−1)/[2(p^{α+1}−1)](1−p^{−m(α+1)})，由递推 C_m=(p−1)/(2p)+p^{−(α+1)}C_{m−1}（C_0=0）得到；p=2,α=1 时 C_m=(1−4^{−m})/3。",
-    "boundary": "p 为素数、α>0、x_i≥0。n=p^m 时等号构型为各类质量相等且类内等权；其他有限 n 可补零到某个 p^m，故总质量非零时统一常数严格不可达。结论不声称任意长度的精确最优值已知。",
+    "transfer": "把 p=2 的二进赋值推广为任意素数 p、α>0：权重 p^{−α v_p(j−i)}，统一最佳常数为 C_{p,α}=p^α(p−1)/[2(p^{α+1}−1)]。进一步，当 n=p^m 时精确最佳常数为 C_m=p^α(p−1)/[2(p^{α+1}−1)](1−p^{−m(α+1)})，由递推 C_m=(p−1)/(2p)+p^{−(α+1)}C_{m−1}（C_0=0）得到；p=2,α=1 时 C_m=(1−4^{−m})/3。 一般长度 n 的精确值由按模 p 类别长度的递推给出（见 review_additions）。",
+    "boundary": "p 为素数、α>0、x_i≥0。n=p^m 时等号构型为各类质量相等且类内等权；其他有限 n 可补零到某个 p^m，故总质量非零时统一常数严格不可达。任意有限长度 n 的精确最优值现由 review_additions.arbitrary-length 的类长递推给出（n=3 为2/7，唯一最优(2,3,2)/7；均匀向量5/18不是最优）；不声称存在统一闭式。",
     "exploration": "若只用 x_ix_j≤(x_i²+x_j²)/2，会抹掉赋值核的层级结构；应按模 p 递归拆分。",
     "discovery_status": "AI reconstructed rationale; not historical attribution",
     "teaching_status": "research hypothesis; no student evidence",
@@ -1331,6 +1341,29 @@
         "status": "AI review supplement (not independent expert review)",
         "title": "n=p^m 时的精确最佳常数（递归证明要点）",
         "content": "评审给出的递归推导：n=p^m 时按模 p 分组，每类恰有 p^{m−1} 项，类内用 C_{m−1}，类间用各类总质量的平方和下界。由于 p^{−α} C_{m−1}<1/2，各类质量相等且类内等权时达到上界。因此 C_m=(p−1)/(2p)+p^{−(α+1)}C_{m−1}，解得 C_m=p^α(p−1)/[2(p^{α+1}−1)](1−p^{−m(α+1)})；原题 p=2,α=1 即 (1−4^{−m})/3。"
+      },
+      {
+        "id": "wang400.v1.021.review-addendum.arbitrary-length",
+        "kind": "arbitrary_length_exact_recursion",
+        "status": "AI review supplement (v2.28.1 review; not independent expert review)",
+        "title": "任意长度 n 的精确递推与唯一最优构型",
+        "method": "按模 p 的类别长度递推 + 柯西",
+        "minimal_prerequisites": [
+          "非负实数质量",
+          "AM–GM/柯西",
+          "递归",
+          "p-adic 赋值"
+        ],
+        "proof_scope": "p 为素数、α>0、r=p^{−α}，总质量为1、总质量非零时按比例放大",
+        "content": "对总质量为1的非负向量定义 C(n)=max Σ_{i<j} r^{v_p(j−i)} x_i x_j（r=p^{−α}）。C(1)=0；n≥2时按下标模p分为非空类，类长度 n_s，类质量 A_s。若 n=ap+b，则 b 类长 a+1，其余 p−b 类长 a，忽略长度0的类。令 D_s=1−2rC(n_s)，H=Σ_s D_s^{-1}。则 C(n)=1/2(1−1/H)，最优类质量 A_s=D_s^{-1}/H。证明：类内重编号后为连续整数段，类内权重多因子 r，类间权重为1。固定类质量并用类内最优构型，值化为 1/2(1−Σ_s D_s A_s²)（用 ΣA_s=1）；C(k)≤1/2 故 D_s≥1−r>0，柯西给出 ΣD_s A_s²≥1/H，等号当且仅当 D_s A_s 相等。所有非空类分得正质量后逐层递归到单点，得到唯一归一化最优向量。原题 p=2,α=1,n=3 时两类长2和1，C(3)=2/7，最优向量(2,3,2)/7；均匀向量只给5/18<2/7。n=p^m 时各类等长，递推退化为原闭式 C_m=(1−4^{−m})/3（p=2,α=1）。",
+        "examples": {
+          "n=2": "1/4",
+          "n=3": "2/7",
+          "n=4": "5/16",
+          "n=8": "21/64",
+          "limit": "1/3"
+        },
+        "verification_note": "评审报告用有理数对 1≤n≤32、四种素数和每个素数三种衰减参数逐项代回构造值与素数幂特例。"
       }
     ],
     "review_resolution": [

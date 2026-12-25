@@ -34,16 +34,16 @@ class V217TagTaxonomyTests(unittest.TestCase):
 
     def test_merge_statistics(self):
         s = self.tax["stats"]
-        self.assertEqual(s["raw_unique_tags"], 496)
-        self.assertEqual(s["raw_singleton_tags"], 324)
-        self.assertEqual(s["canonical_unique_tags"], 397)
-        self.assertEqual(s["canonical_singleton_tags"], 251)
-        self.assertEqual(s["canonical_reused_tags"], 146)
-        self.assertEqual(s["canonical_annotations"], 834)
+        self.assertEqual(s["raw_unique_tags"], 502)
+        self.assertEqual(s["raw_singleton_tags"], 322)
+        self.assertEqual(s["canonical_unique_tags"], 402)
+        self.assertEqual(s["canonical_singleton_tags"], 248)
+        self.assertEqual(s["canonical_reused_tags"], 154)
+        self.assertEqual(s["canonical_annotations"], 859)
         self.assertEqual(s["theme_count"], 16)
-        self.assertEqual(s["theme_record_annotations"], 633)
-        self.assertEqual(len(self.tax["nodes"]), 397)
-        self.assertEqual(len(self.raw), 496)
+        self.assertEqual(s["theme_record_annotations"], 653)
+        self.assertEqual(len(self.tax["nodes"]), 402)
+        self.assertEqual(len(self.raw), 502)
 
     def test_known_synonym_merges_improve_reuse(self):
         self.assertEqual(self.raw["柯西"], "柯西不等式")
@@ -66,7 +66,7 @@ class V217TagTaxonomyTests(unittest.TestCase):
         self.assertEqual(len(self.tax["themes"]), 16)
         self.assertEqual({t["id"] for t in self.tax["themes"]}, set(self.tidx))
         self.assertTrue(all(len(ids) >= 14 for ids in self.tidx.values()))
-        self.assertEqual(sum(len(v) for v in self.tidx.values()), 633)
+        self.assertEqual(sum(len(v) for v in self.tidx.values()), 653)
         self.assertGreater(len(self.tidx["代数恒等式与平方结构"]), 40)
 
     def test_cli_alias_and_theme_queries(self):

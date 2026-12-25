@@ -11837,7 +11837,7 @@
     "occurrence_id": "lecture24.functional.011",
     "canonical_id": "shuzhimi:加试:1439",
     "proof_ref": "lecture24.functional.011.proof.01",
-    "proof_sha256": "34689ec0c11655b9e831136c841ce27aefdf0e0eac6d035d9d4eeabd3dc8ac97",
+    "proof_sha256": "c0c75e24f97f855192a02e14a56674b8a6c932fd4ac3c8c5e65217da3cf8ce26",
     "statement_scope": "as_stated",
     "source_ids": [
       "lecture-71a0e44c4047234e"
@@ -12336,7 +12336,28 @@
     "exploration": "直接做 p×p 矩阵消元虽能得到小 p 的答案，却无法解释乘法阶 d；直接从 G=G(X²) 计数则会漏掉 F 到 G 的唯一提升证明。",
     "discovery_status": "AI reconstructed rationale; not historical attribution",
     "teaching_status": "research hypothesis; no student evidence",
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "review_additions": [
+      {
+        "id": "discovery.algebra-four-202611.003.review-addendum.first-difference",
+        "kind": "elementary_alternative_proof_and_generalization",
+        "status": "AI review supplement (v2.28.1 review; not independent expert review)",
+        "title": "一次差分消去中间项：初等证明与 m 元推广",
+        "method": "一次差分",
+        "minimal_prerequisites": [
+          "模 p 运算",
+          "有限域乘法阶",
+          "循环与计数",
+          "差分"
+        ],
+        "proof_scope": "h∈F_p^×：f(2x)=f(x)+f(x+h)；以及 2≤m≤p−1：f(mx)=Σ_{j=0}^{m−1}f(x+jh)",
+        "content": "令 g(x)=f(x+2h)−f(x)。把原式 x 换成 x+h 后与原式相减，得 g(2x)=g(x)。又因平移是置换，Σ_x g(x)=0。非零元素在倍增下分为 (p−1)/d 个长度为 d 的循环，每个循环的 g 值任选 p 种，零点的值由总和为零唯一确定，所以共有 p^{(p−1)/d} 个可能的 g。反过来，因为 2h≠0，从0出发依次加2h遍历整个域；任选初值并按 f(x+2h)=f(x)+g(x) 递推，总和为零保证闭合一致，所得函数只差一个常数。令 E(x)=f(2x)−f(x)−f(x+h)，则 E(x+h)−E(x)=g(2x)−g(x)=0，故 E 为常数 c；把 f 换成 f+c 恰好消去误差，且调整唯一。因此解数为 p^{(p−1)/d}。推广：对 2≤m≤p−1 的 f(mx)=Σ_{j=0}^{m−1}f(x+jh)，取 g(x)=f(x+mh)−f(x) 同样得 g(mx)=g(x)；倍增映射的轨道数改为 (p−1)/ord_p(m)，反向递推后误差仍为常数 c，给 f 加 c/(m−1) 即消去误差，解数为 p^{(p−1)/ord_p(m)}。",
+        "verification_note": "评审报告对 p=3,5,7,11,13,17,19 的全部上述 m 与非零 h 共812组参数做独立高斯消元，核维数吻合。"
+      }
+    ],
+    "review_correction_notes": [
+      "保留原群代数证明；新增路线只作可选的初等对照。"
+    ]
   },
   {
     "id": "discovery.algebra-four-202611.004",
@@ -12456,11 +12477,29 @@
       }
     ],
     "transfer": "对带有二阶递推权重的有限和，先把权重看作线性泛函 L(t^k)=U_k，再模掉递推特征多项式；若系数多项式在一个仿射对合下对称，余式系数常会受到强制关系。",
-    "boundary": "原命题 p≡1 (mod4) 使用Fibonacci数；p≡3 (mod4)时相同证明对应Lucas数。推广只覆盖满足相应初值条件的递推序列；不声称任意初值均为零。分母16^k要求p为奇素数。",
+    "boundary": "原命题 p≡1 (mod4) 使用Fibonacci数；p≡3 (mod4)时相同证明对应Lucas数。推广只覆盖满足相应初值条件的递推序列；不声称任意初值均为零。分母16^k要求p为奇素数。 v2.28.1 review 补充：特征多项式 t²−t−b 对任意整数 b 保持 t↦1−t 对称，旧证明结构可保留；初值条件见 review_additions.general-b。",
     "exploration": "不能将有理数系数多项式的同余当作整数同余而不说明分母可逆；这里 p 为奇数且 k≤m，所有分母均与p互素。还需先证明 k>m 的项确实为0模p²。",
     "discovery_status": "AI reconstructed rationale; not historical attribution",
     "teaching_status": "research hypothesis; no student evidence",
-    "independent_expert_review": false
+    "independent_expert_review": false,
+    "review_additions": [
+      {
+        "id": "discovery.algebra100.043.review-addendum.general-b",
+        "kind": "generalization_arbitrary_recurrence_coefficient",
+        "status": "AI review supplement (v2.28.1 review; not independent expert review)",
+        "title": "把递推系数推广到任意整数 b：特征多项式仍关于 t↦1−t 对称",
+        "method": "递推商环 + 反射对合 + Fibonacci/Lucas 线性泛函",
+        "minimal_prerequisites": [
+          "二项式系数模 p",
+          "二阶线性递推",
+          "多项式同余/余式",
+          "反射 t↦1−t"
+        ],
+        "proof_scope": "整数 b；U_{k+2}=U_{k+1}+bU_k；p≡1(mod4)且U_0=0，或p≡3(mod4)且U_0=2U_1",
+        "content": "对任意整数 b，令整数序列满足 U_{k+2}=U_{k+1}+bU_k。令 m=(p−1)/2。k>m 时 C(2k,k) 被 p 整除，平方后模p²为0。k≤m 时将相邻项比值 (2j−1)²/(4j²) 的分子改为同余的 (2j−1)²−p² 并连乘，得到整数系数 d_k=(−1)^k C(m,k)C(m+k,k)。令 P(t)=Σ_{k=0}^m d_k t^k=[h^m](t+h)^m(1−t−h)^m。将h换为−h得 P(1−t)=(−1)^m P(t)。对任意整数b，t²−t−b 在 t↦1−t 下不变，故P除以该递推多项式所得余式 ut+v 满足 u(1−t)+v=(−1)^m(ut+v)；m偶时u=0，m奇时u+2v=0。线性泛函 L(t^k)=U_k 由递推关系消去所有 t²−t−b 倍式，故 L(P)=uU_1+vU_0=0。结合权重模 p² 的同余即得结论。初值条件：p≡1(mod4)且U_0=0，或p≡3(mod4)且U_0=2U_1。",
+        "verification_note": "评审报告对3至97的24个奇素数及 −4≤b≤4 共216组，按相应初值直接求和核对通过。"
+      }
+    ]
   },
   {
     "id": "discovery.algebra100.044",
@@ -12636,6 +12675,311 @@
     "transfer": "对由有限阶旋转与收缩组成的仿射半群，可取收缩固定点的旋转轨道，再把初始点轨道一并纳入凸包，得到精确上确界。若最大点可有限达到，严格不等式版本可能只有下确界而没有最小常数。",
     "boundary": "原题 λ∈(0,1)；λ=0或1时内部性/收缩性失效。推广到一般 q 次单位根时，精确上确界由固定点轨道与初始点轨道共同决定；严格版本须另查是否由有限轨道达到。",
     "exploration": "不能把 T_i 当成绕原点旋转；它是绕固定点 (1+i)/2 的90°旋转。也不能只用收缩固定点轨道而忽略初始点轨道，后者对一般旋转阶数可能贡献更大的有限可达值。",
+    "discovery_status": "AI reconstructed rationale; not historical attribution",
+    "teaching_status": "research hypothesis; no student evidence",
+    "independent_expert_review": false
+  },
+  {
+    "id": "discovery.algebra100.041",
+    "occurrence_id": "algebra100.041",
+    "canonical_id": "lecture24.algebra100.041",
+    "proof_ref": "algebra100.041",
+    "proof_sha256": "ed9e2b10a12586b50b072fa1d46fc86fb9e7d4c422f193c0d6f8443b6248a3fb",
+    "statement_scope": "as_stated",
+    "source_ids": [
+      "pdf-ddfdb1d409c34a537f10"
+    ],
+    "title": "反向 Hölder 的配对比值锐界：把两列振幅压缩为一个区间",
+    "tags": [
+      "柯西不等式",
+      "凸性",
+      "配对比值区间",
+      "参数最优性",
+      "均值比较"
+    ],
+    "canonical_tags": [
+      "凸性",
+      "参数最优性",
+      "均值比较",
+      "柯西不等式",
+      "配对比值区间"
+    ],
+    "tag_themes": [
+      "不等式与比较",
+      "对称、排序与凸性",
+      "局部放缩与比较",
+      "等号与最优性"
+    ],
+    "obstacle": "分别控制 max a/min a 与 max b/min b 会丢失两列的配对信息；反过来只看配对比值时，必须严格证明端点混合可实现锐性。",
+    "operations": [
+      {
+        "id": "discovery.algebra100.041.proof.01.op1",
+        "role": "breakthrough",
+        "four_dimensions": {
+          "knowledge": "Hölder对偶指数、配对比值",
+          "operation": "令 t_i=a_i^(p−1)/b_i，并以权重 w_i=a_ib_i/Σa_jb_j 把原比值写成 (E t)^(1/p)(E t^(1−q))^(1/q)。",
+          "discovery": "利用 (p−1)q=p，两个幂和都能除以同一个乘积和，化成同一概率分布下的两个矩。",
+          "understanding": "问题只依赖 t_i 的最小最大比 r，而不必分别知道 A、B。"
+        }
+      },
+      {
+        "id": "discovery.algebra100.041.proof.01.op2",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "严格凸函数、端点弦、锐常数",
+          "operation": "用 u^(1−q) 在 [1,r] 上的端点弦控制其期望，再最大化 x^(1/p)(1+c−cx)^(1/q)。",
+          "discovery": "端点弦的内部严格高于曲线；最优平均 x_* 位于区间内部，故两端点混合可同时达到弦界与一元最大值。",
+          "understanding": "由此得到只依赖配对比值范围的最佳常数，并证明它随 r 增大；原题的 A、B 常数是 r≤A^(p−1)B 的推论。"
+        }
+      }
+    ],
+    "transfer": "若两个幂和与同一配对乘积共享权重，可尝试把问题转成一个概率分布的矩乘积；凸函数的端点弦常给出只依赖变量范围的最佳反向 Hölder 常数。",
+    "boundary": "配对比值恒定时 r=1，常数为1。锐性需要至少两个项；单项比值恒为1。原题分别给定 A、B 时，r≤A^(p−1)B，使用完整振幅常数不一定是固定项数下的最优常数。",
+    "exploration": "不能把 Jensen 的方向用反：u^(1−q) 是严格凸函数，故其图像位于端点弦下方。还需区分“配对比值范围问题”的锐常数与“分别固定 A、B 且固定项数”的锐常数。",
+    "discovery_status": "AI reconstructed rationale; not historical attribution",
+    "teaching_status": "research hypothesis; no student evidence",
+    "independent_expert_review": false
+  },
+  {
+    "id": "discovery.algebra100.098",
+    "occurrence_id": "algebra100.098",
+    "canonical_id": "algebra100.098",
+    "proof_ref": "algebra100.098",
+    "proof_sha256": "5d01881daaf97e46d8f1091b5444e99a94eea5539e8152bb8e2bb5d3980afe92",
+    "statement_scope": "as_stated",
+    "source_ids": [
+      "pdf-6fab0f135c3df8e8ab2d"
+    ],
+    "title": "二次量与三次量的共同切线：加权极值与精确缺口",
+    "tags": [
+      "凸性",
+      "公共切线参数",
+      "参数区间",
+      "等号配权",
+      "非负余项"
+    ],
+    "canonical_tags": [
+      "公共切线参数",
+      "凸性",
+      "参数区间",
+      "等号配权",
+      "非负余项"
+    ],
+    "tag_themes": [
+      "代数恒等式与平方结构",
+      "参数、边界与严格性",
+      "对称、排序与凸性",
+      "局部放缩与比较",
+      "等号与最优性"
+    ],
+    "obstacle": "若各区间没有公共交点，逐项切线参数不能统一；源文件中的两对不相交区间已给出明确反例。",
+    "operations": [
+      {
+        "id": "discovery.algebra100.098.proof.01.op1",
+        "role": "breakthrough",
+        "four_dimensions": {
+          "knowledge": "幂函数切线、公共区间交点",
+          "operation": "取共同参数 t∈∩[a_i,b_i]，用 L_t(X)=(3tX−t³)/2，并因式分解 2(L_t(Q_i)−R_i)。",
+          "discovery": "三次表达式恰好分解为 (t−a_i)(b_i−t)(t+a_i+b_i)，其符号由区间包含关系直接控制。",
+          "understanding": "同一条仿射切线能先逐项控制，再与任意概率权重的平均交换。"
+        }
+      },
+      {
+        "id": "discovery.algebra100.098.proof.01.op2",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "精确余量、等号分类",
+          "operation": "将 Q^(3/2)−L_t(Q) 再写成 (√Q−t)²(2√Q+t)/2，得到整体缺口恒等式。",
+          "discovery": "总缺口分解为平均层面的切线缺口和逐对区间缺口两部分。",
+          "understanding": "等号不要求所有端点相等，只要求 Q=t² 且每个正权重区间至少有一个端点等于 t。"
+        }
+      }
+    ],
+    "transfer": "对含有成对二次量与三次量的平均不等式，可寻找一个共享参数，使每个局部点都落在同一条全局支撑直线下；再把切线误差保留为稳定性缺口。",
+    "boundary": "公共交点是本证明的充分条件，不声称是结论成立的必要条件。对闭区间得到弱不等式及完整等号条件；若所有区间严格夹住 t，则结论严格。",
+    "exploration": "不能先逐项用 R_i≤Q_i^(3/2) 再平均，因为 x^(3/2) 的凸性会把上界方向变弱。真正可交换平均的是同一条仿射函数 L_t。",
+    "discovery_status": "AI reconstructed rationale; not historical attribution",
+    "teaching_status": "research hypothesis; no student evidence",
+    "independent_expert_review": false
+  },
+  {
+    "id": "discovery.algebra100.100",
+    "occurrence_id": "algebra100.100",
+    "canonical_id": "algebra100.100",
+    "proof_ref": "algebra100.100",
+    "proof_sha256": "e77b429c32beb0473464aa3df0b6a84324cdb40de112f36a57c5ebd7b229234e",
+    "statement_scope": "as_stated",
+    "source_ids": [
+      "pdf-6fab0f135c3df8e8ab2d"
+    ],
+    "title": "实根区间多项式的导数部分和符号定理",
+    "tags": [
+      "多项式次数",
+      "严格区间",
+      "导数保根",
+      "部分和",
+      "系数提取"
+    ],
+    "canonical_tags": [
+      "严格区间",
+      "多项式次数",
+      "导数保根",
+      "系数提取",
+      "部分和"
+    ],
+    "tag_themes": [
+      "参数、边界与严格性",
+      "多项式、根与单位根",
+      "生成函数、级数与积分"
+    ],
+    "obstacle": "只知道多项式系数正负交替还不足以判断部分和符号；关键是每个线性因子的根严格位于(0,1)，使递推两项同号。",
+    "operations": [
+      {
+        "id": "discovery.algebra100.100.proof.01.op1",
+        "role": "breakthrough",
+        "four_dimensions": {
+          "knowledge": "高阶导数、实根区间保持",
+          "operation": "将 Σ_{k≥n}C(k,n)c_kt^(k−n) 识别为 P^(n)(t)/n!。",
+          "discovery": "原题的二项式权重不是额外组合结构，而是 Taylor 展开中平移系数的导数系数。",
+          "understanding": "实根位于(0,1)的多项式反复求导后，根仍位于(0,1)，因此可对导数直接应用部分和引理。"
+        }
+      },
+      {
+        "id": "discovery.algebra100.100.proof.01.op2",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "系数部分和、因子归纳",
+          "operation": "对 H=∏(A_lt−B_l)、A_l>B_l>0，利用 S_j((At−B)K)=A S_{j−1}(K)−B S_j(K) 归纳证明部分和符号。",
+          "discovery": "相邻两项部分和在乘上线性因子后以相同符号相加；最高位由 H(1)>0 单独封口。",
+          "understanding": "得到任意导数阶数、任意截断位置的统一严格符号定理，而不依赖原题特殊的组合数展开。"
+        }
+      }
+    ],
+    "transfer": "遇到带 C(k,n) 权重的截断系数和，先尝试把它写成 P^(n)/n! 的系数部分和；若原多项式实根集中在一个区间，Rolle 定理可能把复杂求和化为根区间保持问题。",
+    "boundary": "根在开区间(0,1)时结论严格；若允许根落在端点0或1，归纳仍给出弱符号，但部分和可能为0。原题通过 Möbius 变换将 f 的根严格搬到(0,1)。",
+    "exploration": "不必展开所有导数项的子集和；那样会重复计算并遮蔽根位置。真正需要证明的是导数多项式仍满足同一个根区间条件。",
+    "discovery_status": "AI reconstructed rationale; not historical attribution",
+    "teaching_status": "research hypothesis; no student evidence",
+    "independent_expert_review": false
+  },
+  {
+    "id": "discovery.lingyu-ineq.084",
+    "occurrence_id": "lingyu-ineq.084",
+    "canonical_id": "lingyu-ineq.084",
+    "proof_ref": "lingyu-ineq.084",
+    "proof_sha256": "4d2ec1808b46de5b79c20616bba8727311b483f27bb6f6c75e5e42a02644e2a9",
+    "statement_scope": "as_stated",
+    "source_ids": [
+      "pdf-5a6b33a37ea2d08e8f61"
+    ],
+    "title": "固定总和的有限步平滑：参数阈值与低维锐性",
+    "tags": [
+      "有限步均化",
+      "参数比较",
+      "极值验证",
+      "柯西不等式",
+      "Schur不等式"
+    ],
+    "canonical_tags": [
+      "Schur不等式",
+      "参数比较",
+      "有限步均化",
+      "极值验证",
+      "柯西不等式"
+    ],
+    "tag_themes": [
+      "不等式与比较",
+      "对称、排序与凸性",
+      "局部放缩与比较",
+      "等号与最优性"
+    ],
+    "obstacle": "只证明 c=3 的原题不足以说明方法边界；而仅凭柯西所得的阈值也不能宣称最佳，需要另找边界构造。",
+    "operations": [
+      {
+        "id": "discovery.lingyu-ineq.084.proof.01.op1",
+        "role": "breakthrough",
+        "four_dimensions": {
+          "knowledge": "对称多项式、固定和调整",
+          "operation": "将 F_c 写成 P[a+b+ab(T−n+c)]，把固定 a+b 后的变化归结为 ab 的一次系数。",
+          "discovery": "一旦系数为正，替换 (a,b)→(1,a+b−1) 同时保持总和、增加乘积并制造一个新单位变量。",
+          "understanding": "这是一个有限步而非极限均化过程；每步至少增加一个等于1的坐标。"
+        }
+      },
+      {
+        "id": "discovery.lingyu-ineq.084.proof.01.op2",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "参数阈值、边界反例",
+          "operation": "用柯西给出 c≥3−1/(n−1) 的统一充分条件，再用一个变量趋零构造必要下界；n=3 另用 Schur 得到精确阈值。",
+          "discovery": "证明的充分阈值与边界必要阈值之间存在参数缺口，低维 n=2,3 可以完全闭合。",
+          "understanding": "明确区分证明可用的参数范围与真正最佳阈值，避免把有限步方法的充分条件误称为锐常数。"
+        }
+      }
+    ],
+    "transfer": "对固定总和的对称表达式，若固定两数和后关于乘积是一次函数，可设计一对跨越均值的变量进行有限步调整；参数研究应同时给出斜率充分条件与边界必要条件。",
+    "boundary": "n=2 的精确阈值为2，n=3 为9/4。n≥4 本轮只证明 c≥3−1/(n−1) 充分、c≥(n/(n−1))^(n−1) 必要；两者之间的精确临界值仍待研究。",
+    "exploration": "不能对任意 a,b 做均化；必须取 a<1<b。若斜率 T−n+c 不为正，增加 ab 反而可能降低目标。",
+    "discovery_status": "AI reconstructed rationale; not historical attribution",
+    "teaching_status": "research hypothesis; no student evidence",
+    "independent_expert_review": false
+  },
+  {
+    "id": "discovery.yipai-algebra.094",
+    "occurrence_id": "yipai-algebra.094",
+    "canonical_id": "yipai-algebra.094",
+    "proof_ref": "yipai-algebra.094",
+    "proof_sha256": "94bd13635b3f7f5991aa577b3b0a73f27b124d18ac4bd5826fa83411e6390f01",
+    "statement_scope": "as_stated",
+    "source_ids": [
+      "pdf-fc8eedf2ff75eba65adb"
+    ],
+    "title": "插值约束下的加权最小范数：线性泛函的对偶公式",
+    "tags": [
+      "Lagrange插值",
+      "柯西不等式",
+      "二次型",
+      "加权最小范数",
+      "正交投影"
+    ],
+    "canonical_tags": [
+      "Lagrange插值",
+      "二次型",
+      "加权最小范数",
+      "柯西不等式",
+      "正交投影"
+    ],
+    "tag_themes": [
+      "不等式与比较",
+      "代数恒等式与平方结构",
+      "多项式、根与单位根",
+      "线性代数与内积"
+    ],
+    "obstacle": "不能把 n+1 个节点值当成任意自由变量后忘记首一约束；也不能只给 Cauchy 下界而不验证插值构造仍为 n 次首一多项式。",
+    "operations": [
+      {
+        "id": "discovery.yipai-algebra.094.proof.01.op1",
+        "role": "breakthrough",
+        "four_dimensions": {
+          "knowledge": "Lagrange插值、节点值坐标",
+          "operation": "把 P(x_i) 作为坐标，用 Lagrange 基函数最高次项系数 γ_i 将首一条件写成 Σγ_i y_i=1。",
+          "discovery": "节点值是多项式空间的一组坐标，首项系数是该坐标上的一个线性泛函。",
+          "understanding": "原问题等价于在一个仿射超平面上最小化加权欧氏平方范数。"
+        }
+      },
+      {
+        "id": "discovery.yipai-algebra.094.proof.01.op2",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "加权最小范数、对偶范数",
+          "operation": "用加权 Cauchy 得到最小值 1/Σγ_i²/w_i，并取 y_i∝γ_i/w_i 构造达到下界的插值多项式。",
+          "discovery": "等号构造自动满足首一条件，因为插值多项式的最高次项系数正是 Σγ_i y_i。",
+          "understanding": "推广到任意线性泛函及多个线性约束，得到有限维加权最小二乘的矩阵公式。"
+        }
+      }
+    ],
+    "transfer": "对固定线性系数或若干线性泛函约束下的多项式节点值最小化，先用插值把约束转为节点值线性系统，再用加权最小范数/Gram矩阵求精确极值。",
+    "boundary": "节点必须两两不同，权重必须严格为正；若线性约束不独立，需先检查可行性并在约束行空间上取广义逆。复系数版本需将平方改为模平方并使用共轭转置。",
+    "exploration": "插值节点数恰为 n+1 时，节点值坐标完整；若节点多于 n+1，则需先处理过定约束，不能直接套用单个 Lagrange 基函数公式。",
     "discovery_status": "AI reconstructed rationale; not historical attribution",
     "teaching_status": "research hypothesis; no student evidence",
     "independent_expert_review": false

@@ -1,5 +1,5 @@
 {
-  "version": "2.28.0",
+  "version": "2.29.0",
   "created": "2026-12-25",
   "status": "AI-proposed controlled vocabulary; not independently reviewed",
   "note": "原始 record.tags 保留。canonical_tags 是合并同义/近义检索词后的受控词；tag_themes 是更粗的主题层。kind: knowledge/theory, object, operation, discovery, obligation, boundary, specific(未强行归类的叶节点).",
@@ -3013,6 +3013,61 @@
         "仿射不变凸包"
       ],
       "broader": null
+    },
+    {
+      "id": "配对比值区间",
+      "kind": "operation",
+      "theme": "不等式与比较",
+      "aliases": [
+        "配对比值区间",
+        "比值范围锐界",
+        "配对比值的反向 Hölder 界"
+      ],
+      "broader": null
+    },
+    {
+      "id": "公共切线参数",
+      "kind": "operation",
+      "theme": "局部放缩与比较",
+      "aliases": [
+        "公共切线参数",
+        "共同切线",
+        "共用支撑直线"
+      ],
+      "broader": null
+    },
+    {
+      "id": "导数保根",
+      "kind": "operation",
+      "theme": "多项式、根与单位根",
+      "aliases": [
+        "导数保根",
+        "实根区间保持",
+        "Rolle 根区间保持"
+      ],
+      "broader": null
+    },
+    {
+      "id": "有限步均化",
+      "kind": "operation",
+      "theme": "对称、排序与凸性",
+      "aliases": [
+        "有限步均化",
+        "固定和有限步调整",
+        "有限步平滑"
+      ],
+      "broader": null
+    },
+    {
+      "id": "加权最小范数",
+      "kind": "operation",
+      "theme": "线性代数与内积",
+      "aliases": [
+        "加权最小范数",
+        "加权节点最小二乘",
+        "线性泛函的对偶范数"
+      ],
+      "broader": null
     }
   ],
   "raw_tag_to_canonical": {
@@ -3511,21 +3566,27 @@
     "非交换约简": "非交换约简",
     "不变凸集": "不变凸集",
     "二项式与系数提取": "二项式与系数提取",
-    "单位根与单位圆": "单位根与单位圆"
+    "单位根与单位圆": "单位根与单位圆",
+    "配对比值区间": "配对比值区间",
+    "公共切线参数": "公共切线参数",
+    "导数保根": "导数保根",
+    "有限步均化": "有限步均化",
+    "加权最小范数": "加权最小范数",
+    "Schur不等式": "Schur不等式"
   },
   "stats": {
-    "records": 188,
-    "raw_tag_annotations": 847,
-    "raw_unique_tags": 496,
-    "raw_singleton_tags": 324,
-    "raw_reused_tags": 172,
-    "canonical_unique_tags": 397,
-    "canonical_singleton_tags": 251,
-    "canonical_reused_tags": 146,
-    "canonical_annotations": 834,
+    "records": 193,
+    "raw_tag_annotations": 872,
+    "raw_unique_tags": 502,
+    "raw_singleton_tags": 322,
+    "raw_reused_tags": 180,
+    "canonical_unique_tags": 402,
+    "canonical_singleton_tags": 248,
+    "canonical_reused_tags": 154,
+    "canonical_annotations": 859,
     "theme_count": 16,
-    "themed_tags": 397,
-    "theme_record_annotations": 633
+    "themed_tags": 402,
+    "theme_record_annotations": 653
   },
   "query_aliases": {
     "共同辅助变量": "共同辅助值",

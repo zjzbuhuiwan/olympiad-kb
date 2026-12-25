@@ -1579,7 +1579,7 @@
   "cross_collection_links": "cross_collection_links.json (114 candidate links to original 342)",
   "duplicate_clusters": "duplicate_clusters.json (16 candidate clusters, 9 related_not_duplicate pairs)",
   "bank_similarity": "bank_similarity_candidates.json (top 5 local bank candidates per wang400, char-ngram recall)",
-  "source_provenance": "source_provenance.json (v0.3.0: 55 same-statement candidate occurrence, 20 statement-difference, 120 related pending, 205 unconfirmed; 2000 candidate reviews)",
+  "source_provenance": "source_provenance.json (v0.3.1: 54 same-statement candidate occurrence, 21 statement-difference, 120 related pending, 205 unconfirmed; 2000 candidate reviews; v3.037 corrected from review)",
   "source_candidate_groups": "source_candidate_groups.json (same_statement / statement_difference / related_pending groups)",
   "source_review_batches": "work dir: source_review_inputs, source_review_inputs2, source_review_outputs"
  }

@@ -109,5 +109,16 @@
       "pending_review": 25,
       "missing_statement": 2
     }
+  },
+  "review_v229": {
+    "approved_primary_proofs": 93,
+    "issues": 39,
+    "status_counts": {
+      "reviewed_ai": 93,
+      "linked_variant": 9,
+      "false_original": 9,
+      "pending_review": 20,
+      "missing_statement": 2
+    }
   }
 }

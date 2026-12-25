@@ -180,7 +180,7 @@ class ReviewSnapshotTests(unittest.TestCase):
                 self.assertEqual(db.execute("select count(*) from wang400_research").fetchone()[0], 18)
                 self.assertEqual(db.execute("select count(*) from wang400_links").fetchone()[0], 4)
                 self.assertEqual(db.execute("select count(*) from wang400_issues").fetchone()[0], 4)
-                self.assertEqual(db.execute("select count(*) from lecture_trusted_cases").fetchone()[0], 185)
+                self.assertEqual(db.execute("select count(*) from lecture_trusted_cases").fetchone()[0], 190)
                 row = db.execute("select title, review_status, data from wang400_cases where id='wang400.v1.021'").fetchone()
                 self.assertEqual(row[0], "按下标奇偶递归分组")
                 self.assertIn("wang400.v1.021", row[2])
@@ -213,10 +213,10 @@ class ReviewDocsTests(unittest.TestCase):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         self.assertTrue(readme.startswith(f"# Olympiad-KB v{short}"))
         self.assertIn(f"当前主线版本：**{ver}**", readme)
-        self.assertIn("## v2.28.1 数据规模", readme)
-        self.assertIn("185（lecture24 97 + lecture25 88）", readme)
-        self.assertIn("**201**（lecture24 104 + lecture25 97）", readme)
-        self.assertIn("**188** 份 / **471** 条四维操作 / **496** 标签 / **19** 份跨题方法", readme)
+        self.assertIn("## v2.29.1 数据规模", readme)
+        self.assertIn("190（lecture24 97 + lecture25 93）", readme)
+        self.assertIn("**206**（lecture24 104 + lecture25 102）", readme)
+        self.assertIn("**193** 份 / **481** 条四维操作 / **502** 标签 / **19** 份跨题方法", readme)
 
     def test_skill_matches_manifest_counts_in_its_current_stats_line(self):
         manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
@@ -233,9 +233,9 @@ class ReviewDocsTests(unittest.TestCase):
 class SourceProvenanceV03Tests(unittest.TestCase):
     def test_top5_source_provenance_counts_and_groups(self):
         sp = json.loads((ROOT / "wang400-classification/source_provenance.json").read_text(encoding="utf-8"))
-        self.assertEqual(sp["version"], "0.3.0")
-        self.assertEqual(sp["counts"]["candidate_same_statement"], 55)
-        self.assertEqual(sp["counts"]["candidate_statement_difference"], 20)
+        self.assertEqual(sp["version"], "0.3.1")
+        self.assertEqual(sp["counts"]["candidate_same_statement"], 54)
+        self.assertEqual(sp["counts"]["candidate_statement_difference"], 21)
         self.assertEqual(sp["counts"]["related_pending"], 120)
         self.assertEqual(sp["counts"]["unconfirmed"], 205)
         self.assertEqual(sp["counts"]["candidate_pairs_reviewed"], 2000)
@@ -247,9 +247,81 @@ class SourceProvenanceV03Tests(unittest.TestCase):
         self.assertEqual(by["wang400.v3.002"]["status"], "candidate_same_statement")
         self.assertEqual(by["wang400.v2.018"]["status"], "candidate_statement_difference")
         grp = json.loads((ROOT / "wang400-classification/source_candidate_groups.json").read_text(encoding="utf-8"))
-        self.assertEqual(grp["counts"], {"same_statement": 78, "same_core_different_statement": 23, "related": 165})
+        self.assertEqual(grp["counts"], {"same_statement": 77, "same_core_different_statement": 24, "related": 165})
         for name in ("same_statement_groups", "statement_difference_groups", "related_pending_groups"):
             self.assertTrue(all(g["members"] for g in grp[name]))
+
+
+class ReviewV2281Fixes(unittest.TestCase):
+    def test_037_source_candidate_downgraded_with_counterexample(self):
+        sp = json.loads((ROOT / "wang400-classification/source_provenance.json").read_text(encoding="utf-8"))
+        item = next(x for x in sp["items"] if x["occurrence_id"] == "wang400.v3.037")
+        self.assertEqual(item["status"], "candidate_statement_difference")
+        self.assertEqual(item["same_statement_candidates"], [])
+        cand = item["statement_difference_candidates"][0]
+        self.assertEqual(cand["source_id"], "加试:1326")
+        self.assertEqual(cand["verdict"], "same_core_different_statement")
+        self.assertIn("三层", cand["reason"])
+        self.assertIn("两层", cand["reason"])
+        self.assertIn("5>n²=4", cand["reason"])
+        self.assertEqual(item["reviewed_candidates"][0]["verdict"], "same_core_different_statement")
+        grp = json.loads((ROOT / "wang400-classification/source_candidate_groups.json").read_text(encoding="utf-8"))
+        self.assertFalse(any(m["occurrence_id"] == "wang400.v3.037" for g in grp["same_statement_groups"] for m in g["members"]))
+        self.assertTrue(any(m["occurrence_id"] == "wang400.v3.037" for g in grp["statement_difference_groups"] for m in g["members"]))
+
+    def test_functional_011_proof_chain_and_fingerprint_synced(self):
+        import hashlib
+        cs = json.loads((ROOT / "research/lecture-imports/lecture24/data/cases.json").read_text(encoding="utf-8"))
+        c = next(x for x in cs if x["id"] == "lecture24.functional.011")
+        proof = c["approved_proofs"][0]["proof"]
+        old_bad = "f(x)≡f(y) (mod p)\n⇔ p|f(x)+f(T)"
+        self.assertNotIn(old_bad, proof)
+        self.assertIn("故 f(T)≡−f(x) (mod p)", proof)
+        self.assertIn("⇔ p|f(y)+f(T)", proof)
+        self.assertIn("⇔ d|(y+T)", proof)
+        newsha = hashlib.sha256(proof.encode()).hexdigest()
+        dc = json.loads((ROOT / "research/lecture-imports/discovery/cases.json").read_text(encoding="utf-8"))
+        d = next(x for x in dc if x["occurrence_id"] == "lecture24.functional.011")
+        self.assertEqual(d["proof_sha256"], newsha)
+        b01 = json.loads((ROOT / "research/lecture-imports/342-research-batch-01.json").read_text(encoding="utf-8"))
+        r = next(x for x in b01["records"] if x["case_id"] == "lecture24.functional.011")
+        self.assertEqual(r["proof"], proof)
+        self.assertTrue(any(x.get("proof_sha256") == newsha for x in b01.get("discovery_records", [])))
+
+    def test_008_teaching_operation_formula_correct_and_not_cross_multiplied(self):
+        rs = json.loads((ROOT / "research/collections/wang-inequalities-400/research.json").read_text(encoding="utf-8"))
+        r = next(x for x in rs if x["occurrence_id"] == "wang400.v1.008")
+        op = r["learning_layers"]["target_operations"][0]["operation"]
+        self.assertIn("k^k a_k²/[4(k−2)^{k−2}]", op)
+        self.assertNotIn("k^k(k−2)^{k−2} a_k²/4", op)
+
+    def test_review_math_supplements_are_recorded_without_replacing_old_proofs(self):
+        dc = json.loads((ROOT / "research/lecture-imports/discovery/cases.json").read_text(encoding="utf-8"))
+        by = {x["occurrence_id"]: x for x in dc}
+        a = by["algebra-four-202611.003"]
+        self.assertTrue(a["proof_ref"])
+        add = [x for x in a.get("review_additions", []) if "first-difference" in x["id"]]
+        self.assertEqual(len(add), 1)
+        self.assertIn("g(2x)=g(x)", add[0]["content"])
+        self.assertIn("p^{(p−1)/ord_p(m)}", add[0]["content"])
+        b = by["algebra100.043"]
+        add = [x for x in b.get("review_additions", []) if "general-b" in x["id"]]
+        self.assertEqual(len(add), 1)
+        self.assertIn("U_{k+2}=U_{k+1}+bU_k", add[0]["content"])
+        rs = json.loads((ROOT / "research/collections/wang-inequalities-400/research.json").read_text(encoding="utf-8"))
+        w = next(x for x in rs if x["occurrence_id"] == "wang400.v1.021")
+        add = [x for x in w.get("review_additions", []) if "arbitrary-length" in x["id"]]
+        self.assertEqual(len(add), 1)
+        self.assertIn("C(n)=1/2(1−1/H)", add[0]["content"])
+        self.assertIn("(2,3,2)/7", w["boundary"])
+
+
+    def test_classification_validator_runs_as_regular_unit_test(self):
+        import subprocess
+        r = subprocess.run([sys.executable, str(ROOT / "wang400-classification/validate_classification.py")],
+                           capture_output=True, text=True, encoding="utf-8", cwd=ROOT)
+        self.assertEqual(r.returncode, 0, r.stderr[:500])
+        self.assertIn('"ok": true', r.stdout)
 
 
 if __name__ == "__main__":

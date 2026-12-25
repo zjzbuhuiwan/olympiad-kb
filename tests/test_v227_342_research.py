@@ -69,9 +69,9 @@ class V227ResearchTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
         data = json.loads(result.stdout)
         self.assertTrue(data["ok"])
-        self.assertEqual(data["counts"]["research_records"], 188)
-        self.assertEqual(data["counts"]["operations"], 471)
-        self.assertEqual(data["counts"]["tags"], 496)
+        self.assertEqual(data["counts"]["research_records"], 193)
+        self.assertEqual(data["counts"]["operations"], 481)
+        self.assertEqual(data["counts"]["tags"], 502)
 
     def test_v226_lecture25_proof_refs_are_resolvable(self):
         result = subprocess.run(

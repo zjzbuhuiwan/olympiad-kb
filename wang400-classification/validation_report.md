@@ -31,7 +31,7 @@ python -m unittest discover -s tests
   "issues": 43,
   "queue_groups": 14,
   "merge_decisions": 63,
-  "baseline_manifest_files": 571,
+  "baseline_manifest_files": 575,
   "query_tests": 10,
   "source_candidates": 75,
   "related_pending": 120,
@@ -67,19 +67,19 @@ python -m unittest discover -s tests
 | `issue_register.json` | 43 | occurrence 均存在；`original_excerpt`/`issue`/`suggested_clarification` 无空；`original_statement` 与 `cases.json` 原文逐字一致；existing 4 + candidate 39 |
 | `research_queue.json` | 14 队列 | 所有 occurrence 存在；每队列 `count == len(occurrences)`；合计 622 条提及，344 个不同 occurrence |
 | `tag_merge_log.json` | 63 决策 | 所有 `canonical_ids` / `into` 的 dimension+id 均在 taxonomy 中存在 |
-| `source_provenance.json` | v0.3.0，400 items，top-5×400=2000条判定：55 same_statement题 +20 statement_difference +120 related_pending +205 unconfirmed | 每项有候选层面的 verdict+理由；未写回 `original_source` |
-| `source_candidate_groups.json` | same_statement 78组 / statement_difference 23组 / related_pending 165组 | 所有成员 occurrence 合法；不合并 identity |
+| `source_provenance.json` | v0.3.1，400 items，top-5×400=2000条判定：54 same_statement题 +21 statement_difference +120 related_pending +205 unconfirmed | 每项有候选层面的 verdict+理由；未写回 `original_source` |
+| `source_candidate_groups.json` | same_statement 77组 / statement_difference 24组 / related_pending 165组 | 所有成员 occurrence 合法；不合并 identity |
 | `bank_similarity_candidates.json` | 400×top-5 | 每道王卷题有相似题候选（仅召回） |
 
 补充：`cross_collection_links.json` 中只有旧 `links.json` 的 4 条标为 verified（1 条数学等价、3 条 related_mechanism），其余 110 条均 `candidate_unreviewed`；`duplicate_clusters.json` 只提出候选，不执行 identity 合并。v2.26.0 新增 6 条 discovery 记录后，标签重叠召回由 116 条变为 114 条（部分候选因词频权重变化低于阈值而退出）。
 
 ## 4. 基线完整性
 
-- `manifest.json` 中 571 个文件的 sha256 全部与本地文件一致。
-- `python kb.py validate --release`：`ok=true, version=2.28.1, errors=[], warnings=[]`
-- `python -m unittest discover -s tests`：**177 tests OK**
+- `manifest.json` 中 575 个文件的 sha256 全部与本地文件一致。
+- `python kb.py validate --release`：`ok=true, version=2.29.1, errors=[], warnings=[]`
+- `python -m unittest discover -s tests`：**192 tests OK**
 - 新分类层位于 `wang400-classification/` 独立目录；分类层生成时未改 `cases.json`/原题面。后续 v2.25 review 修订只给 `research.json` 增补 review 字段/learning_layers/statement_sha256 与补证，未改原题面。
-- 合并 v2.28.1 后运行了 `tools/update_manifest.py`，本分类层的 20 个文件已纳入本地 manifest 指纹；v2.27.1 已推送 GitHub，v2.28.1 为当前合并版。
+- 合并 v2.29.1 后运行了 `tools/update_manifest.py`，本分类层的 20 个文件已纳入本地 manifest 指纹；v2.27.1、v2.28.1 已推送 GitHub，v2.29.1 为当前合并版。
 - v2.26.0 delta 的 discovery 层有 3 类缺口已在本机修复（lecture25 新 discovery 的 `proof_ref` 后缀、6 条新记录的 `tag_themes`、4 个 raw tag 的 canonical 映射）；详见 `docs/` 外的本地整合记录（见工作区 `wang400-classification-work`）。
 
 ## 5. 组合查询测试（`query_tests.json`，10/10 通过）

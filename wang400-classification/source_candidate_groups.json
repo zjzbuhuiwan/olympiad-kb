@@ -1,12 +1,12 @@
 {
  "schema": "olympiad-kb/wang400-source-candidate-groups@1",
- "version": "0.3.0",
+ "version": "0.3.1",
  "date": "2026-12-25",
  "status": "AI text-comparison candidate groups; not identity merges",
  "notice": "same_statement 是同题面候选；same_core_different_statement 是需并题核对的差异候选；related 是相似/同主题待裁决。没有自动合并 identity，也没有写回 original_source。",
  "counts": {
-  "same_statement": 78,
-  "same_core_different_statement": 23,
+  "same_statement": 77,
+  "same_core_different_statement": 24,
   "related": 165
  },
  "same_statement_groups": [
@@ -21,15 +21,15 @@
      "occurrence_id": "wang400.v2.053",
      "title": "以零误差数列确定增长率",
      "rank": 1,
-     "score": 0.1827,
-     "reason": "候选与王题有相同的y_1、递推定义、任意实数列与任意正整数m的量词，以及同一最小正数λ的不等式。"
+     "reason": "候选与王题有相同的y_1、递推定义、任意实数列与任意正整数m的量词，以及同一最小正数λ的不等式。",
+     "similarity_score": 0.1827
     },
     {
      "occurrence_id": "wang400.v3.096",
      "title": "逐步控制平方和的增长",
      "rank": 2,
-     "score": 0.1794,
-     "reason": "AoPS所录2014 China TST题与第1候选同题，递推定义和不等式完全相同。"
+     "reason": "AoPS所录2014 China TST题与第1候选同题，递推定义和不等式完全相同。",
+     "similarity_score": 0.1794
     }
    ],
    "member_count": 2
@@ -45,15 +45,15 @@
      "occurrence_id": "wang400.v2.053",
      "title": "以零误差数列确定增长率",
      "rank": 2,
-     "score": 0.1811,
-     "reason": "候选与王题在y_i定义和所求λ≤...的估计上完全一致，只是将‘最小正数’写成‘最小实数’，任务相同。"
+     "reason": "候选与王题在y_i定义和所求λ≤...的估计上完全一致，只是将‘最小正数’写成‘最小实数’，任务相同。",
+     "similarity_score": 0.1811
     },
     {
      "occurrence_id": "wang400.v3.096",
      "title": "逐步控制平方和的增长",
      "rank": 1,
-     "score": 0.2436,
-     "reason": "与China TST 2014第4题一致：y_1=x_1，y_{n+1}=x_{n+1}−√(Σ_{i≤n}x_i²)，求最小λ使任意m有(1/m)Σx_i²≤Σ_{i=1}^m λ^{m−i}y_i²。"
+     "reason": "与China TST 2014第4题一致：y_1=x_1，y_{n+1}=x_{n+1}−√(Σ_{i≤n}x_i²)，求最小λ使任意m有(1/m)Σx_i²≤Σ_{i=1}^m λ^{m−i}y_i²。",
+     "similarity_score": 0.2436
     }
    ],
    "member_count": 2
@@ -69,8 +69,8 @@
      "occurrence_id": "wang400.v3.024",
      "title": "平移至零和再分组",
      "rank": 3,
-     "score": 0.0748,
-     "reason": "与上一条及王题相同，是同一不等式中最小实数λ的求解，仅排版和符号写法不同。"
+     "reason": "与上一条及王题相同，是同一不等式中最小实数λ的求解，仅排版和符号写法不同。",
+     "similarity_score": 0.0748
     }
    ],
    "member_count": 1
@@ -86,8 +86,8 @@
      "occurrence_id": "wang400.v4.072",
      "title": "沿下凸折线分配二十个指标",
      "rank": 1,
-     "score": 0.1329,
-     "reason": "候选1的递减性、总和≤300、二十项次可加约束以及求 g(0)+…+g(6000) 最大值均与 Wang 相同。"
+     "reason": "候选1的递减性、总和≤300、二十项次可加约束以及求 g(0)+…+g(6000) 最大值均与 Wang 相同。",
+     "similarity_score": 0.1329
     }
    ],
    "member_count": 1
@@ -103,8 +103,8 @@
      "occurrence_id": "wang400.v2.052",
      "title": "前缀和与后缀和共同配方",
      "rank": 2,
-     "score": 0.2186,
-     "reason": "候选与王题是同一不等式和同一最优常数问题，仅右端∑x_i^2的下标有笔误，不改变数学任务。"
+     "reason": "候选与王题是同一不等式和同一最优常数问题，仅右端∑x_i^2的下标有笔误，不改变数学任务。",
+     "similarity_score": 0.2186
     }
    ],
    "member_count": 1
@@ -120,8 +120,8 @@
      "occurrence_id": "wang400.v4.047",
      "title": "按对角线均匀分配权重",
      "rank": 1,
-     "score": 0.1496,
-     "reason": "候选与王题同为非负a_i、b_j及c_k=max_{i+j=k}a_ib_j的均值不等式，仅把两边同乘维数，条件与结论等价。"
+     "reason": "候选与王题同为非负a_i、b_j及c_k=max_{i+j=k}a_ib_j的均值不等式，仅把两边同乘维数，条件与结论等价。",
+     "similarity_score": 0.1496
     }
    ],
    "member_count": 1
@@ -137,8 +137,8 @@
      "occurrence_id": "wang400.v4.068",
      "title": "轮流选取原点，把各项化为实轴距离",
      "rank": 2,
-     "score": 0.1114,
-     "reason": "候选2与 Wang 有相同的三角不等式条件和相同的四次求和不等式，只是来源页面转写。"
+     "reason": "候选2与 Wang 有相同的三角不等式条件和相同的四次求和不等式，只是来源页面转写。",
+     "similarity_score": 0.1114
     }
    ],
    "member_count": 1
@@ -154,8 +154,8 @@
      "occurrence_id": "wang400.v1.062",
      "title": "把平方拆成逐次增加的代价",
      "rank": 2,
-     "score": 0.1409,
-     "reason": "与王题完全一致：同为对i=0至n的2^i x_i²在非负整数变量和为n下求最小值。"
+     "reason": "与王题完全一致：同为对i=0至n的2^i x_i²在非负整数变量和为n下求最小值。",
+     "similarity_score": 0.1409
     }
    ],
    "member_count": 1
@@ -171,8 +171,8 @@
      "occurrence_id": "wang400.v1.084",
      "title": "用两个公因数的倒数差求和",
      "rank": 1,
-     "score": 0.175,
-     "reason": "与王题完全一致：求n项正整数满足相邻gcd严格递增时倒数和的最大值。"
+     "reason": "与王题完全一致：求n项正整数满足相邻gcd严格递增时倒数和的最大值。",
+     "similarity_score": 0.175
     }
    ],
    "member_count": 1
@@ -188,8 +188,8 @@
      "occurrence_id": "wang400.v2.061",
      "title": "构造正系数的递推关系",
      "rank": 1,
-     "score": 0.0979,
-     "reason": "候选与王题的多项式P(x)=rx^3+qx^2+px+1、r>0恰有一个实根、初值a_0,a_1,a_2及递推完全相同，结论也同为{a_n}中有无穷多个负数。"
+     "reason": "候选与王题的多项式P(x)=rx^3+qx^2+px+1、r>0恰有一个实根、初值a_0,a_1,a_2及递推完全相同，结论也同为{a_n}中有无穷多个负数。",
+     "similarity_score": 0.0979
     }
    ],
    "member_count": 1
@@ -205,8 +205,8 @@
      "occurrence_id": "wang400.v2.090",
      "title": "固定和时把两项平均或推至零",
      "rank": 5,
-     "score": 0.0742,
-     "reason": "候选与王题同为对任意n≥2及正实数a_i满足∑a_i=n时求所有λ>0使∑1/a_i−λ∏1/a_i≤n−λ，量词、常数和表达式完全一致。"
+     "reason": "候选与王题同为对任意n≥2及正实数a_i满足∑a_i=n时求所有λ>0使∑1/a_i−λ∏1/a_i≤n−λ，量词、常数和表达式完全一致。",
+     "similarity_score": 0.0742
     }
    ],
    "member_count": 1
@@ -222,8 +222,8 @@
      "occurrence_id": "wang400.v2.037",
      "title": "固定分母中的一列并集中另一列",
      "rank": 2,
-     "score": 0.1908,
-     "reason": "候选为同一CMO2011第5题的另一录入，条件与目标式完全相同。"
+     "reason": "候选为同一CMO2011第5题的另一录入，条件与目标式完全相同。",
+     "similarity_score": 0.1908
     }
    ],
    "member_count": 1
@@ -239,8 +239,8 @@
      "occurrence_id": "wang400.v2.040",
      "title": "两条下界在同一点相交",
      "rank": 2,
-     "score": 0.1791,
-     "reason": "候选为同一China TST2011题的另一录入，条件与结论一致。"
+     "reason": "候选为同一China TST2011题的另一录入，条件与结论一致。",
+     "similarity_score": 0.1791
     }
    ],
    "member_count": 1
@@ -256,8 +256,8 @@
      "occurrence_id": "wang400.v1.091",
      "title": "分别估计较小数和它的平方",
      "rank": 1,
-     "score": 0.2946,
-     "reason": "与王题一致：a,b>0、n个非负实数和为1，求Σ_{i<j}min{f(x_i),f(x_j)}的最大值。"
+     "reason": "与王题一致：a,b>0、n个非负实数和为1，求Σ_{i<j}min{f(x_i),f(x_j)}的最大值。",
+     "similarity_score": 0.2946
     }
    ],
    "member_count": 1
@@ -273,8 +273,8 @@
      "occurrence_id": "wang400.v4.046",
      "title": "按质量同步切分两列",
      "rank": 1,
-     "score": 0.1966,
-     "reason": "与王题同为有限支撑的非负f、g在整数上定义h(n)=max_k f(n−k)g(k)并证明Σh(n)≥(Σf^p)^{1/p}(Σg^q)^{1/q}，条件与结论完全一致。"
+     "reason": "与王题同为有限支撑的非负f、g在整数上定义h(n)=max_k f(n−k)g(k)并证明Σh(n)≥(Σf^p)^{1/p}(Σg^q)^{1/q}，条件与结论完全一致。",
+     "similarity_score": 0.1966
     }
    ],
    "member_count": 1
@@ -290,8 +290,8 @@
      "occurrence_id": "wang400.v4.099",
      "title": "逐项估计二次型的系数",
      "rank": 2,
-     "score": 0.0802,
-     "reason": "候选2在 n>1、a_i 非负、S_k 定义及待证不等式上与 Wang 相同，仅排版和符号次序不同。"
+     "reason": "候选2在 n>1、a_i 非负、S_k 定义及待证不等式上与 Wang 相同，仅排版和符号次序不同。",
+     "similarity_score": 0.0802
     }
    ],
    "member_count": 1
@@ -307,8 +307,8 @@
      "occurrence_id": "wang400.v1.022",
      "title": "从正弦递推构造比较数列",
      "rank": 1,
-     "score": 0.1497,
-     "reason": "候选与王题完全相同：x_1,…,x_n>0，证明min E≤2cos(π/(n+2))≤max E，其中E={x_1,1/x_1+x_2,…,1/x_{n−1}+x_n,1/x_n}。"
+     "reason": "候选与王题完全相同：x_1,…,x_n>0，证明min E≤2cos(π/(n+2))≤max E，其中E={x_1,1/x_1+x_2,…,1/x_{n−1}+x_n,1/x_n}。",
+     "similarity_score": 0.1497
     }
    ],
    "member_count": 1
@@ -324,8 +324,8 @@
      "occurrence_id": "wang400.v1.046",
      "title": "把复数对称式写成模长的式子",
      "rank": 2,
-     "score": 0.5246,
-     "reason": "候选是AoPS版同一道2016中国TST题，条件、模长平方和与不等式均与王题一致。"
+     "reason": "候选是AoPS版同一道2016中国TST题，条件、模长平方和与不等式均与王题一致。",
+     "similarity_score": 0.5246
     }
    ],
    "member_count": 1
@@ -341,8 +341,8 @@
      "occurrence_id": "wang400.v3.011",
      "title": "先估小数部分的前缀和",
      "rank": 1,
-     "score": 0.1826,
-     "reason": "条件x>1、n为正整数，左边Σ{kx}/⌊kx⌋与右边Σ1/(2k−1)逐项一致，仅记[kx]为取整。"
+     "reason": "条件x>1、n为正整数，左边Σ{kx}/⌊kx⌋与右边Σ1/(2k−1)逐项一致，仅记[kx]为取整。",
+     "similarity_score": 0.1826
     }
    ],
    "member_count": 1
@@ -358,8 +358,8 @@
      "occurrence_id": "wang400.v4.028",
      "title": "把所有子集条件合成一个加权和",
      "rank": 2,
-     "score": 0.122,
-     "reason": "候选是王题同一CMO2017第6题的另一文本，假设和所求乘积最大值均相同。"
+     "reason": "候选是王题同一CMO2017第6题的另一文本，假设和所求乘积最大值均相同。",
+     "similarity_score": 0.122
     }
    ],
    "member_count": 1
@@ -375,8 +375,8 @@
      "occurrence_id": "wang400.v4.055",
      "title": "按元素与集合的关联对计数",
      "rank": 2,
-     "score": 0.2332,
-     "reason": "候选2的集合大小、双重求和及 1/(mn) 系数均与 Wang 一致，仅表述语言不同。"
+     "reason": "候选2的集合大小、双重求和及 1/(mn) 系数均与 Wang 一致，仅表述语言不同。",
+     "similarity_score": 0.2332
     }
    ],
    "member_count": 1
@@ -392,8 +392,8 @@
      "occurrence_id": "wang400.v4.093",
      "title": "删去最大项后按间隔分组",
      "rank": 1,
-     "score": 0.2554,
-     "reason": "候选1的 n≥4k、正实数条件、循环下标和分式和上界的最小 λ 与 Wang 完全一致。"
+     "reason": "候选1的 n≥4k、正实数条件、循环下标和分式和上界的最小 λ 与 Wang 完全一致。",
+     "similarity_score": 0.2554
     }
    ],
    "member_count": 1
@@ -409,8 +409,8 @@
      "occurrence_id": "wang400.v1.064",
      "title": "为三项递推选取有界权数",
      "rank": 1,
-     "score": 0.1294,
-     "reason": "与王题完全一致：n>1且a1=a_{n−1}=0的实数序列满足|a0|−|an|≤Σ|a_i−ka_{i+1}−a_{i+2}|。"
+     "reason": "与王题完全一致：n>1且a1=a_{n−1}=0的实数序列满足|a0|−|an|≤Σ|a_i−ka_{i+1}−a_{i+2}|。",
+     "similarity_score": 0.1294
     }
    ],
    "member_count": 1
@@ -426,8 +426,8 @@
      "occurrence_id": "wang400.v3.016",
      "title": "用半圆的分割计数",
      "rank": 1,
-     "score": 0.1954,
-     "reason": "n为正偶数、a_i≥0且和为1，目标Σ_{i<j}min{(i−j)²,(n+i−j)²}a_i a_j完全相同，仅指标写法等价。"
+     "reason": "n为正偶数、a_i≥0且和为1，目标Σ_{i<j}min{(i−j)²,(n+i−j)²}a_i a_j完全相同，仅指标写法等价。",
+     "similarity_score": 0.1954
     }
    ],
    "member_count": 1
@@ -443,8 +443,8 @@
      "occurrence_id": "wang400.v4.009",
      "title": "用区间重叠表示折线",
      "rank": 1,
-     "score": 0.1944,
-     "reason": "与王题同为对任意实数x_1,…,x_n证明Σ√|x_i−x_j|≤Σ√|x_i+x_j|，假设与结论相同。"
+     "reason": "与王题同为对任意实数x_1,…,x_n证明Σ√|x_i−x_j|≤Σ√|x_i+x_j|，假设与结论相同。",
+     "similarity_score": 0.1944
     }
    ],
    "member_count": 1
@@ -460,8 +460,8 @@
      "occurrence_id": "wang400.v4.010",
      "title": "让相邻均值的比值相消",
      "rank": 2,
-     "score": 0.1514,
-     "reason": "候选是王题同一IMO短名单2004代数第7题的另一文本，定义、假设和不等式均相同。"
+     "reason": "候选是王题同一IMO短名单2004代数第7题的另一文本，定义、假设和不等式均相同。",
+     "similarity_score": 0.1514
     }
    ],
    "member_count": 1
@@ -477,8 +477,8 @@
      "occurrence_id": "wang400.v3.093",
      "title": "给相邻分母配一个可消去的项",
      "rank": 3,
-     "score": 0.0868,
-     "reason": "AoPS所录2016 IMO Shortlist题与第1候选同题，待求最佳a及条件完全一致。"
+     "reason": "AoPS所录2016 IMO Shortlist题与第1候选同题，待求最佳a及条件完全一致。",
+     "similarity_score": 0.0868
     }
    ],
    "member_count": 1
@@ -494,8 +494,8 @@
      "occurrence_id": "wang400.v4.005",
      "title": "把奇偶序列分成短段",
      "rank": 1,
-     "score": 0.2691,
-     "reason": "与王题同为给定连分数表示的无理数并证明前N个下取整中至少一半为偶数，假设与结论均一致。"
+     "reason": "与王题同为给定连分数表示的无理数并证明前N个下取整中至少一半为偶数，假设与结论均一致。",
+     "similarity_score": 0.2691
     }
    ],
    "member_count": 1
@@ -511,8 +511,8 @@
      "occurrence_id": "wang400.v4.001",
      "title": "从相邻分数的分母入手",
      "rank": 1,
-     "score": 0.3496,
-     "reason": "与王题同为法里分数序列中q_{i−1}+q_i+q_{i+1}的最小值问题，假设与所求结论完全一致。"
+     "reason": "与王题同为法里分数序列中q_{i−1}+q_i+q_{i+1}的最小值问题，假设与所求结论完全一致。",
+     "similarity_score": 0.3496
     }
    ],
    "member_count": 1
@@ -528,8 +528,8 @@
      "occurrence_id": "wang400.v1.097",
      "title": "逐次分离一个完全平方",
      "rank": 1,
-     "score": 0.1286,
-     "reason": "与王题完全一致：实数a_i,b_i与正实数c_i的双重对称分式不等式。"
+     "reason": "与王题完全一致：实数a_i,b_i与正实数c_i的双重对称分式不等式。",
+     "similarity_score": 0.1286
     }
    ],
    "member_count": 1
@@ -545,8 +545,8 @@
      "occurrence_id": "wang400.v4.007",
      "title": "把模长变化与转角分开",
      "rank": 2,
-     "score": 0.1294,
-     "reason": "候选是王题同一中国TST2005题的另一文本，条件与Σ|a_j|≤3的结论相同。"
+     "reason": "候选是王题同一中国TST2005题的另一文本，条件与Σ|a_j|≤3的结论相同。",
+     "similarity_score": 0.1294
     }
    ],
    "member_count": 1
@@ -562,8 +562,8 @@
      "occurrence_id": "wang400.v2.068",
      "title": "给每个数字分配固定分值",
      "rank": 2,
-     "score": 0.308,
-     "reason": "候选是王题的同一表述，三组均为1至6的排列且求同一六项乘积和的最小值。"
+     "reason": "候选是王题的同一表述，三组均为1至6的排列且求同一六项乘积和的最小值。",
+     "similarity_score": 0.308
     }
    ],
    "member_count": 1
@@ -579,8 +579,8 @@
      "occurrence_id": "wang400.v3.068",
      "title": "根号下的增量",
      "rank": 2,
-     "score": 0.0848,
-     "reason": "AoPS所录China TST 2008题与第1候选为同一题，条件与结论相同（n≥3及a_n≡M为录入差异，所求M一致）。"
+     "reason": "AoPS所录China TST 2008题与第1候选为同一题，条件与结论相同（n≥3及a_n≡M为录入差异，所求M一致）。",
+     "similarity_score": 0.0848
     }
    ],
    "member_count": 1
@@ -596,8 +596,8 @@
      "occurrence_id": "wang400.v2.084",
      "title": "用前缀和表达任意子集",
      "rank": 3,
-     "score": 0.0503,
-     "reason": "候选与王题同为对任意非空S⊆{1,...,n}证明(∑_{i∈S}a_i)^2≤∑_{1≤i≤j≤n}(a_i+...+a_j)^2，条件和结论完全一致。"
+     "reason": "候选与王题同为对任意非空S⊆{1,...,n}证明(∑_{i∈S}a_i)^2≤∑_{1≤i≤j≤n}(a_i+...+a_j)^2，条件和结论完全一致。",
+     "similarity_score": 0.0503
     }
    ],
    "member_count": 1
@@ -613,8 +613,8 @@
      "occurrence_id": "wang400.v3.067",
      "title": "把余下长度分给相邻增量",
      "rank": 1,
-     "score": 0.0491,
-     "reason": "与Romania TST 2006题一致：0=a_0≤…≤a_n=1且2a_k≤a_{k−1}+a_{k+1}，q≥p≥0，证(p+1)Σa_k^p≥(q+1)Σa_k^q。"
+     "reason": "与Romania TST 2006题一致：0=a_0≤…≤a_n=1且2a_k≤a_{k−1}+a_{k+1}，q≥p≥0，证(p+1)Σa_k^p≥(q+1)Σa_k^q。",
+     "similarity_score": 0.0491
     }
    ],
    "member_count": 1
@@ -630,8 +630,8 @@
      "occurrence_id": "wang400.v3.052",
      "title": "倒数变换与差商",
      "rank": 1,
-     "score": 0.0639,
-     "reason": "与Russian TST 2022题一致：n≥3，x递减且在某k处跨过0，求证Σ_{i≤k}x_i^{n−2}∏_{j≠i}1/(x_i−x_j)≥0。"
+     "reason": "与Russian TST 2022题一致：n≥3，x递减且在某k处跨过0，求证Σ_{i≤k}x_i^{n−2}∏_{j≠i}1/(x_i−x_j)≥0。",
+     "similarity_score": 0.0639
     }
    ],
    "member_count": 1
@@ -647,8 +647,8 @@
      "occurrence_id": "wang400.v4.033",
      "title": "余弦二次方程的另一个根",
      "rank": 2,
-     "score": 0.0646,
-     "reason": "候选与王题假设完全相同，并断言唯一取值为θ=π/6，等价于求王题中θ的所有可能值。"
+     "reason": "候选与王题假设完全相同，并断言唯一取值为θ=π/6，等价于求王题中θ的所有可能值。",
+     "similarity_score": 0.0646
     }
    ],
    "member_count": 1
@@ -664,8 +664,8 @@
      "occurrence_id": "wang400.v4.009",
      "title": "用区间重叠表示折线",
      "rank": 3,
-     "score": 0.1488,
-     "reason": "候选是王题同一IMO2021第2题的另一文本，条件与平方根绝对值和的结论完全一致。"
+     "reason": "候选是王题同一IMO2021第2题的另一文本，条件与平方根绝对值和的结论完全一致。",
+     "similarity_score": 0.1488
     }
    ],
    "member_count": 1
@@ -681,25 +681,8 @@
      "occurrence_id": "wang400.v4.010",
      "title": "让相邻均值的比值相消",
      "rank": 1,
-     "score": 0.2192,
-     "reason": "与王题在正数a_i、A_k为前k项算术平均、g_n与G_n为相应几何平均及结论n(G_n/A_n)^{1/n}+g_n/G_n≤n+1上完全一致。"
-    }
-   ],
-   "member_count": 1
-  },
-  {
-   "source_id": "加试:1326",
-   "source": "IMOSL代数2013第4题",
-   "contest": "IMOSL",
-   "year": 2013,
-   "number": 4,
-   "members": [
-    {
-     "occurrence_id": "wang400.v3.037",
-     "title": "把超过基准的方格连成边",
-     "rank": 1,
-     "score": 0.0823,
-     "reason": "假设完全一致（递增、≤a_1+n、a_{a_i}≤n+i−1、下标模n），候选所证a_1+…+a_n≤n²即王题最大值，取a_i=n可达。"
+     "reason": "与王题在正数a_i、A_k为前k项算术平均、g_n与G_n为相应几何平均及结论n(G_n/A_n)^{1/n}+g_n/G_n≤n+1上完全一致。",
+     "similarity_score": 0.2192
     }
    ],
    "member_count": 1
@@ -715,8 +698,8 @@
      "occurrence_id": "wang400.v2.033",
      "title": "在每个间隙切开数列",
      "rank": 1,
-     "score": 0.2109,
-     "reason": "候选IMOSL2015 A3与王题的n、x_i∈[−1,1]范围及Σ(s−r−n)x_rx_s最大值完全一致。"
+     "reason": "候选IMOSL2015 A3与王题的n、x_i∈[−1,1]范围及Σ(s−r−n)x_rx_s最大值完全一致。",
+     "similarity_score": 0.2109
     }
    ],
    "member_count": 1
@@ -732,8 +715,8 @@
      "occurrence_id": "wang400.v3.093",
      "title": "给相邻分母配一个可消去的项",
      "rank": 1,
-     "score": 0.1845,
-     "reason": "与IMO SL 2016 A8一致：对任意n及0=x_0<x_1<…<x_n，Σ1/(x_k−x_{k−1})≥aΣ(k+1)/x_k的最佳a。"
+     "reason": "与IMO SL 2016 A8一致：对任意n及0=x_0<x_1<…<x_n，Σ1/(x_k−x_{k−1})≥aΣ(k+1)/x_k的最佳a。",
+     "similarity_score": 0.1845
     }
    ],
    "member_count": 1
@@ -749,8 +732,8 @@
      "occurrence_id": "wang400.v1.062",
      "title": "把平方拆成逐次增加的代价",
      "rank": 1,
-     "score": 0.4357,
-     "reason": "与王题完全一致：x0至xn为非负整数、和为n，求Σ2^i x_i²的最小值。"
+     "reason": "与王题完全一致：x0至xn为非负整数、和为n，求Σ2^i x_i²的最小值。",
+     "similarity_score": 0.4357
     }
    ],
    "member_count": 1
@@ -766,8 +749,8 @@
      "occurrence_id": "wang400.v1.031",
      "title": "找出与倒数同序的权",
      "rank": 1,
-     "score": 0.1782,
-     "reason": "候选与王题同为n≥2、x_i>0、∑x_i=1，求证(∑1/(1−x_i))(∑_{i<j}x_ix_j)≤n/2，完全一致。"
+     "reason": "候选与王题同为n≥2、x_i>0、∑x_i=1，求证(∑1/(1−x_i))(∑_{i<j}x_ix_j)≤n/2，完全一致。",
+     "similarity_score": 0.1782
     }
    ],
    "member_count": 1
@@ -783,8 +766,8 @@
      "occurrence_id": "wang400.v2.089",
      "title": "只考察立方体的顶点",
      "rank": 1,
-     "score": 0.362,
-     "reason": "候选与王题同为给定正整数n、对任意n个函数f_i:[0,1]→R存在x_i∈[0,1]使|∑f_i(x_i)−∏x_i|≥c的最大常数问题，量词和表达式完全一致。"
+     "reason": "候选与王题同为给定正整数n、对任意n个函数f_i:[0,1]→R存在x_i∈[0,1]使|∑f_i(x_i)−∏x_i|≥c的最大常数问题，量词和表达式完全一致。",
+     "similarity_score": 0.362
     }
    ],
    "member_count": 1
@@ -800,8 +783,8 @@
      "occurrence_id": "wang400.v4.029",
      "title": "用行列变差分别控制每个格子",
      "rank": 1,
-     "score": 0.1362,
-     "reason": "与王题同为边界为零的整数阵列上水平与竖直变差和不少于|a_{ij}|的d次幂和开d次方的最小正d，条件与结论一致。"
+     "reason": "与王题同为边界为零的整数阵列上水平与竖直变差和不少于|a_{ij}|的d次幂和开d次方的最小正d，条件与结论一致。",
+     "similarity_score": 0.1362
     }
    ],
    "member_count": 1
@@ -817,8 +800,8 @@
      "occurrence_id": "wang400.v3.002",
      "title": "从末项倒推紧约束",
      "rank": 5,
-     "score": 0.0906,
-     "reason": "与王题完全相同：都是2010个正实数满足任意i<j时a_i a_j≤i+j，求a_1…a_2010的最大值。"
+     "reason": "与王题完全相同：都是2010个正实数满足任意i<j时a_i a_j≤i+j，求a_1…a_2010的最大值。",
+     "similarity_score": 0.0906
     }
    ],
    "member_count": 1
@@ -834,8 +817,8 @@
      "occurrence_id": "wang400.v3.080",
      "title": "把降序零和数列拆成台阶",
      "rank": 1,
-     "score": 0.0973,
-     "reason": "与USAMO 2020第6题一致：x,y递减、零和、平方和均为1，证Σ(x_i y_i−x_i y_{n+1−i})≥2/√(n−1)（王录的2/√n−1按根号整体理解为同一式）。"
+     "reason": "与USAMO 2020第6题一致：x,y递减、零和、平方和均为1，证Σ(x_i y_i−x_i y_{n+1−i})≥2/√(n−1)（王录的2/√n−1按根号整体理解为同一式）。",
+     "similarity_score": 0.0973
     }
    ],
    "member_count": 1
@@ -851,8 +834,8 @@
      "occurrence_id": "wang400.v4.072",
      "title": "沿下凸折线分配二十个指标",
      "rank": 2,
-     "score": 0.1312,
-     "reason": "候选2与 Wang 的约束和目标函数完全相同，是同一题的中文版本。"
+     "reason": "候选2与 Wang 的约束和目标函数完全相同，是同一题的中文版本。",
+     "similarity_score": 0.1312
     }
    ],
    "member_count": 1
@@ -868,8 +851,8 @@
      "occurrence_id": "wang400.v1.084",
      "title": "用两个公因数的倒数差求和",
      "rank": 4,
-     "score": 0.0812,
-     "reason": "与王题完全一致：n≥2个正整数使相邻gcd严格递增，求倒数和的最大值；这是第一轮aops同题的另一种来源文本。"
+     "reason": "与王题完全一致：n≥2个正整数使相邻gcd严格递增，求倒数和的最大值；这是第一轮aops同题的另一种来源文本。",
+     "similarity_score": 0.0812
     }
    ],
    "member_count": 1
@@ -885,8 +868,8 @@
      "occurrence_id": "wang400.v4.007",
      "title": "把模长变化与转角分开",
      "rank": 1,
-     "score": 0.2646,
-     "reason": "与王题在复数a_j、任一非空子集I的乘积条件及结论Σ|a_j|≤3上完全一致。"
+     "reason": "与王题在复数a_j、任一非空子集I的乘积条件及结论Σ|a_j|≤3上完全一致。",
+     "similarity_score": 0.2646
     }
    ],
    "member_count": 1
@@ -902,8 +885,8 @@
      "occurrence_id": "wang400.v2.068",
      "title": "给每个数字分配固定分值",
      "rank": 1,
-     "score": 0.3737,
-     "reason": "候选与王题都是三组1至6的排列使∑_{i=1}^6 a_ib_ic_i最小，条件、目标和范围完全相同。"
+     "reason": "候选与王题都是三组1至6的排列使∑_{i=1}^6 a_ib_ic_i最小，条件、目标和范围完全相同。",
+     "similarity_score": 0.3737
     }
    ],
    "member_count": 1
@@ -919,8 +902,8 @@
      "occurrence_id": "wang400.v2.044",
      "title": "两项分别与均值相切",
      "rank": 1,
-     "score": 0.161,
-     "reason": "候选China TST2006第8题与王题的正实数和为1及(Σ√x_i)(Σ1/√(1+x_i))≤n²/√(n+1)完全一致。"
+     "reason": "候选China TST2006第8题与王题的正实数和为1及(Σ√x_i)(Σ1/√(1+x_i))≤n²/√(n+1)完全一致。",
+     "similarity_score": 0.161
     }
    ],
    "member_count": 1
@@ -936,8 +919,8 @@
      "occurrence_id": "wang400.v2.066",
      "title": "从共轭根得到乘法阶",
      "rank": 1,
-     "score": 0.3685,
-     "reason": "候选的初值x_1=2、x_2=12、递推x_{n+2}=6x_{n+1}−x_n、p为奇质数、q为x_p的奇质因子及结论q≥2p−1均与王题一致。"
+     "reason": "候选的初值x_1=2、x_2=12、递推x_{n+2}=6x_{n+1}−x_n、p为奇质数、q为x_p的奇质因子及结论q≥2p−1均与王题一致。",
+     "similarity_score": 0.3685
     }
    ],
    "member_count": 1
@@ -953,8 +936,8 @@
      "occurrence_id": "wang400.v3.068",
      "title": "根号下的增量",
      "rank": 1,
-     "score": 0.1633,
-     "reason": "与China TST 2008第24题一致：求最大M使任意n存在正数列a,b，满足Σb_k=1、2b_k≥b_{k−1}+b_{k+1}、a_k²≤1+Σ_{i≤k}a_i b_i、a_n=M。"
+     "reason": "与China TST 2008第24题一致：求最大M使任意n存在正数列a,b，满足Σb_k=1、2b_k≥b_{k−1}+b_{k+1}、a_k²≤1+Σ_{i≤k}a_i b_i、a_n=M。",
+     "similarity_score": 0.1633
     }
    ],
    "member_count": 1
@@ -970,8 +953,8 @@
      "occurrence_id": "wang400.v2.090",
      "title": "固定和时把两项平均或推至零",
      "rank": 2,
-     "score": 0.1021,
-     "reason": "候选与王题在量词、∑a_i=n、目标∑1/a_i−λ∏1/a_i≤n−λ及求所有正实数λ上完全一致。"
+     "reason": "候选与王题在量词、∑a_i=n、目标∑1/a_i−λ∏1/a_i≤n−λ及求所有正实数λ上完全一致。",
+     "similarity_score": 0.1021
     }
    ],
    "member_count": 1
@@ -987,8 +970,8 @@
      "occurrence_id": "wang400.v2.040",
      "title": "两条下界在同一点相交",
      "rank": 1,
-     "score": 0.3366,
-     "reason": "候选China TST2011第12题与王题的两条n次和与乘积的不等式及所求最大λ完全一致。"
+     "reason": "候选China TST2011第12题与王题的两条n次和与乘积的不等式及所求最大λ完全一致。",
+     "similarity_score": 0.3366
     }
    ],
    "member_count": 1
@@ -1004,8 +987,8 @@
      "occurrence_id": "wang400.v4.099",
      "title": "逐项估计二次型的系数",
      "rank": 1,
-     "score": 0.3065,
-     "reason": "候选1的 S_k=Σ C(k,i)a_i、左边两个偏差项及 4/45 常数均与 Wang 一致，是同一题。"
+     "reason": "候选1的 S_k=Σ C(k,i)a_i、左边两个偏差项及 4/45 常数均与 Wang 一致，是同一题。",
+     "similarity_score": 0.3065
     }
    ],
    "member_count": 1
@@ -1021,8 +1004,8 @@
      "occurrence_id": "wang400.v1.046",
      "title": "把复数对称式写成模长的式子",
      "rank": 1,
-     "score": 0.6144,
-     "reason": "候选与王题同为对所有|z_i|<1且z_1+z_2+z_3=0的复数求使|z_1z_2+z_2z_3+z_3z_1|²+|z_1z_2z_3|²<λ成立的最小实数λ，完全一致。"
+     "reason": "候选与王题同为对所有|z_i|<1且z_1+z_2+z_3=0的复数求使|z_1z_2+z_2z_3+z_3z_1|²+|z_1z_2z_3|²<λ成立的最小实数λ，完全一致。",
+     "similarity_score": 0.6144
     }
    ],
    "member_count": 1
@@ -1038,8 +1021,8 @@
      "occurrence_id": "wang400.v3.011",
      "title": "先估小数部分的前缀和",
      "rank": 2,
-     "score": 0.0849,
-     "reason": "与王题同为对x>1及正整数n证明Σ{kx}/[kx]<Σ1/(2k−1)，完全一致。"
+     "reason": "与王题同为对x>1及正整数n证明Σ{kx}/[kx]<Σ1/(2k−1)，完全一致。",
+     "similarity_score": 0.0849
     }
    ],
    "member_count": 1
@@ -1055,8 +1038,8 @@
      "occurrence_id": "wang400.v4.093",
      "title": "删去最大项后按间隔分组",
      "rank": 2,
-     "score": 0.2439,
-     "reason": "候选2同样求给定 n,k 下该循环分式和的最优上界常数 λ，仅下标按模 n 的写法不同。"
+     "reason": "候选2同样求给定 n,k 下该循环分式和的最优上界常数 λ，仅下标按模 n 的写法不同。",
+     "similarity_score": 0.2439
     }
    ],
    "member_count": 1
@@ -1072,8 +1055,8 @@
      "occurrence_id": "wang400.v3.016",
      "title": "用半圆的分割计数",
      "rank": 2,
-     "score": 0.1634,
-     "reason": "与王题同为给定正偶数n、非负a_i和为1时求Σmin{(j−i)²,(n−j+i)²}a_i a_j的最大值，完全一致。"
+     "reason": "与王题同为给定正偶数n、非负a_i和为1时求Σmin{(j−i)²,(n−j+i)²}a_i a_j的最大值，完全一致。",
+     "similarity_score": 0.1634
     }
    ],
    "member_count": 1
@@ -1089,8 +1072,8 @@
      "occurrence_id": "wang400.v4.055",
      "title": "按元素与集合的关联对计数",
      "rank": 1,
-     "score": 0.3882,
-     "reason": "候选1在符号、下标范围和常数上与 Wang 完全一致，是同一恒等任务。"
+     "reason": "候选1在符号、下标范围和常数上与 Wang 完全一致，是同一恒等任务。",
+     "similarity_score": 0.3882
     }
    ],
    "member_count": 1
@@ -1106,8 +1089,8 @@
      "occurrence_id": "wang400.v1.076",
      "title": "把相邻贡献合并成立方差的和",
      "rank": 1,
-     "score": 0.1349,
-     "reason": "与王题完全一致：x_i∈[−1,1]、模60循环，求Σx_i²(x_{i+1}−x_{i−1})的最大值。"
+     "reason": "与王题完全一致：x_i∈[−1,1]、模60循环，求Σx_i²(x_{i+1}−x_{i−1})的最大值。",
+     "similarity_score": 0.1349
     }
    ],
    "member_count": 1
@@ -1123,8 +1106,8 @@
      "occurrence_id": "wang400.v3.024",
      "title": "平移至零和再分组",
      "rank": 2,
-     "score": 0.0924,
-     "reason": "条件与目标完全相同：对任意实数a_1…a_n及b，求使λΣ√|a_i−b|+√(n|Σa_i|)≥Σ√|a_i|的最小λ。"
+     "reason": "条件与目标完全相同：对任意实数a_1…a_n及b，求使λΣ√|a_i−b|+√(n|Σa_i|)≥Σ√|a_i|的最小λ。",
+     "similarity_score": 0.0924
     }
    ],
    "member_count": 1
@@ -1140,8 +1123,8 @@
      "occurrence_id": "wang400.v4.068",
      "title": "轮流选取原点，把各项化为实轴距离",
      "rank": 1,
-     "score": 0.1321,
-     "reason": "候选1的 n≥3、a_ij≥0、三角可加条件及 floor(n²/4) 系数都与 Wang 一致，是同一题。"
+     "reason": "候选1的 n≥3、a_ij≥0、三角可加条件及 floor(n²/4) 系数都与 Wang 一致，是同一题。",
+     "similarity_score": 0.1321
     }
    ],
    "member_count": 1
@@ -1157,8 +1140,8 @@
      "occurrence_id": "wang400.v1.098",
      "title": "按平方整数部分的奇偶性分组",
      "rank": 5,
-     "score": 0.0619,
-     "reason": "与王题完全一致：n≥2个实数，求2Σ_{i<j}[x_i x_j]−(n−1)Σ[x_i²]的最大值。"
+     "reason": "与王题完全一致：n≥2个实数，求2Σ_{i<j}[x_i x_j]−(n−1)Σ[x_i²]的最大值。",
+     "similarity_score": 0.0619
     }
    ],
    "member_count": 1
@@ -1174,8 +1157,8 @@
      "occurrence_id": "wang400.v1.021",
      "title": "按下标奇偶递归分组",
      "rank": 1,
-     "score": 0.0604,
-     "reason": "候选与王题同为n≥2、x_i≥0且∑_{1≤i<j≤n}x_ix_j/2^{ν₂(j−i)}≤(1/3)(∑x_i)²，仅排版和ν₂记号写法不同。"
+     "reason": "候选与王题同为n≥2、x_i≥0且∑_{1≤i<j≤n}x_ix_j/2^{ν₂(j−i)}≤(1/3)(∑x_i)²，仅排版和ν₂记号写法不同。",
+     "similarity_score": 0.0604
     }
    ],
    "member_count": 1
@@ -1191,8 +1174,8 @@
      "occurrence_id": "wang400.v1.072",
      "title": "每次选取与部分和相反的方向",
      "rank": 2,
-     "score": 0.0617,
-     "reason": "与王题完全一致：n≥2、实数a_i，可选ε_i∈{1,−1}使(Σa_i)²+(Σε_i a_i)²≤(n+1)Σa_i²。"
+     "reason": "与王题完全一致：n≥2、实数a_i，可选ε_i∈{1,−1}使(Σa_i)²+(Σε_i a_i)²≤(n+1)Σa_i²。",
+     "similarity_score": 0.0617
     }
    ],
    "member_count": 1
@@ -1208,8 +1191,8 @@
      "occurrence_id": "wang400.v1.025",
      "title": "把各项的增幅移到同一基数上",
      "rank": 2,
-     "score": 0.0882,
-     "reason": "候选与王题相同：a_i,b_i,A,B>0，a_i≤b_i及a_i≤A，∏b_i/a_i≤B/A，求证∏(b_i+1)/(a_i+1)≤(B+1)/(A+1)，仅改写为繁分式排版。"
+     "reason": "候选与王题相同：a_i,b_i,A,B>0，a_i≤b_i及a_i≤A，∏b_i/a_i≤B/A，求证∏(b_i+1)/(a_i+1)≤(B+1)/(A+1)，仅改写为繁分式排版。",
+     "similarity_score": 0.0882
     }
    ],
    "member_count": 1
@@ -1225,8 +1208,8 @@
      "occurrence_id": "wang400.v1.081",
      "title": "隔项差的平方与不相邻的跳点",
      "rank": 1,
-     "score": 0.2842,
-     "reason": "与王题完全一致：1=a1≤…≤a2019=99的整数列，求f=Σa_i²−Σa_i a_{i+2}的最小值及取等数组个数。"
+     "reason": "与王题完全一致：1=a1≤…≤a2019=99的整数列，求f=Σa_i²−Σa_i a_{i+2}的最小值及取等数组个数。",
+     "similarity_score": 0.2842
     }
    ],
    "member_count": 1
@@ -1242,8 +1225,8 @@
      "occurrence_id": "wang400.v4.019",
      "title": "先拉平各列，再将行和推向端点",
      "rank": 1,
-     "score": 0.2965,
-     "reason": "与王题同为在2023×2023方格填[1,1+10^{-4}]中的数并求列和乘积与行和乘积之比的最大值，条件与目标一致。"
+     "reason": "与王题同为在2023×2023方格填[1,1+10^{-4}]中的数并求列和乘积与行和乘积之比的最大值，条件与目标一致。",
+     "similarity_score": 0.2965
     }
    ],
    "member_count": 1
@@ -1259,8 +1242,8 @@
      "occurrence_id": "wang400.v1.093",
      "title": "看半整数附近的区间如何被放大",
      "rank": 1,
-     "score": 0.5084,
-     "reason": "与王题完全一致：给定正整数r，求最大C使存在公比r的等比数列满足所有项到最近整数距离≥C。"
+     "reason": "与王题完全一致：给定正整数r，求最大C使存在公比r的等比数列满足所有项到最近整数距离≥C。",
+     "similarity_score": 0.5084
     }
    ],
    "member_count": 1
@@ -1276,8 +1259,8 @@
      "occurrence_id": "wang400.v2.037",
      "title": "固定分母中的一列并集中另一列",
      "rank": 1,
-     "score": 0.2565,
-     "reason": "候选CMO2011第5题与王题的n≥4、a_i,b_i非负、Σa_i=Σb_i>0及目标分式完全一致。"
+     "reason": "候选CMO2011第5题与王题的n≥4、a_i,b_i非负、Σa_i=Σb_i>0及目标分式完全一致。",
+     "similarity_score": 0.2565
     }
    ],
    "member_count": 1
@@ -1293,8 +1276,8 @@
      "occurrence_id": "wang400.v1.091",
      "title": "分别估计较小数和它的平方",
      "rank": 2,
-     "score": 0.26,
-     "reason": "与王题完全一致：给定a,b>0与整数n≥2，非负实数和为1，求Σ_{i<j}min{(x_i+a)(x_i+b),(x_j+a)(x_j+b)}的最大值。"
+     "reason": "与王题完全一致：给定a,b>0与整数n≥2，非负实数和为1，求Σ_{i<j}min{(x_i+a)(x_i+b),(x_j+a)(x_j+b)}的最大值。",
+     "similarity_score": 0.26
     }
    ],
    "member_count": 1
@@ -1310,8 +1293,8 @@
      "occurrence_id": "wang400.v1.040",
      "title": "用实部控制互为倒数的两数",
      "rank": 1,
-     "score": 0.2107,
-     "reason": "候选与王题同为r∈(0,1)、|z_k−1|≤r，求证|∑z_k||∑1/z_k|≥n²(1−r²)，完全一致。"
+     "reason": "候选与王题同为r∈(0,1)、|z_k−1|≤r，求证|∑z_k||∑1/z_k|≥n²(1−r²)，完全一致。",
+     "similarity_score": 0.2107
     }
    ],
    "member_count": 1
@@ -1327,8 +1310,8 @@
      "occurrence_id": "wang400.v4.028",
      "title": "把所有子集条件合成一个加权和",
      "rank": 1,
-     "score": 0.3653,
-     "reason": "与王题在n>k、a_i∈(k−1,k)、任意k元子集的线性和约束及最大化∏x_i上完全一致。"
+     "reason": "与王题在n>k、a_i∈(k−1,k)、任意k元子集的线性和约束及最大化∏x_i上完全一致。",
+     "similarity_score": 0.3653
     }
    ],
    "member_count": 1
@@ -1344,8 +1327,8 @@
      "occurrence_id": "wang400.v2.052",
      "title": "前缀和与后缀和共同配方",
      "rank": 1,
-     "score": 0.2331,
-     "reason": "候选与王题同为求使二次型不等式对任意正整数n及任意实数x_i恒成立的最大常数C，系数、求和上下限及求和对完全一致。"
+     "reason": "候选与王题同为求使二次型不等式对任意正整数n及任意实数x_i恒成立的最大常数C，系数、求和上下限及求和对完全一致。",
+     "similarity_score": 0.2331
     }
    ],
    "member_count": 1
@@ -1363,15 +1346,15 @@
      "occurrence_id": "wang400.v2.074",
      "title": "把大小配对的偏差折算为路程",
      "rank": 1,
-     "score": 0.2068,
-     "reason": "候选与王题同为10个两两不同正整数在循环下标下最小化∑a_ka_{k+1}，但候选总和为1995而王题为100，且候选仅写‘自然数’、王题明确为‘正整数’。"
+     "reason": "候选与王题同为10个两两不同正整数在循环下标下最小化∑a_ka_{k+1}，但候选总和为1995而王题为100，且候选仅写‘自然数’、王题明确为‘正整数’。",
+     "similarity_score": 0.2068
     },
     {
      "occurrence_id": "wang400.v3.059",
      "title": "先固定最大项与最小项",
      "rank": 1,
-     "score": 0.1291,
-     "reason": "同为固定总和下对环状相邻积和求极值，但该题为10个两两不同自然数和1995且只求最小值，本题为100个非增非负整数和2024并兼求最大值，参数与条件不同。"
+     "reason": "同为固定总和下对环状相邻积和求极值，但该题为10个两两不同自然数和1995且只求最小值，本题为100个非增非负整数和2024并兼求最大值，参数与条件不同。",
+     "similarity_score": 0.1291
     }
    ],
    "member_count": 2
@@ -1387,15 +1370,15 @@
      "occurrence_id": "wang400.v1.010",
      "title": "把质量集中在相邻位置",
      "rank": 2,
-     "score": 0.1346,
-     "reason": "两者都研究相邻乘积和∑x_ix_{i+1}的极值，但候选要求x_i≥0、总和为p且只求非循环前n−1项和的最大值；王题允许x_i≥−1、总和为0并同时求最大、最小值。"
+     "reason": "两者都研究相邻乘积和∑x_ix_{i+1}的极值，但候选要求x_i≥0、总和为p且只求非循环前n−1项和的最大值；王题允许x_i≥−1、总和为0并同时求最大、最小值。",
+     "similarity_score": 0.1346
     },
     {
      "occurrence_id": "wang400.v1.015",
      "title": "把三项条件乘以中间项",
      "rank": 4,
-     "score": 0.1202,
-     "reason": "两者都在x_i≥0下最大化相邻乘积和∑x_ix_{i+1}，但候选满足总和x_1+…+x_n=p且只取i=1,…,n−1的路径和，王题固定n=100、取循环和并满足每个x_i+x_{i+1}+x_{i+2}≤1。"
+     "reason": "两者都在x_i≥0下最大化相邻乘积和∑x_ix_{i+1}，但候选满足总和x_1+…+x_n=p且只取i=1,…,n−1的路径和，王题固定n=100、取循环和并满足每个x_i+x_{i+1}+x_{i+2}≤1。",
+     "similarity_score": 0.1202
     }
    ],
    "member_count": 2
@@ -1411,8 +1394,8 @@
      "occurrence_id": "wang400.v4.015",
      "title": "用符号平均控制绝对值",
      "rank": 2,
-     "score": 0.1229,
-     "reason": "候选与王题同为三元{±1}系数和符号优化，但候选下界是n²/3而王题是n²/2，仅常数不同。"
+     "reason": "候选与王题同为三元{±1}系数和符号优化，但候选下界是n²/3而王题是n²/2，仅常数不同。",
+     "similarity_score": 0.1229
     }
    ],
    "member_count": 1
@@ -1428,8 +1411,8 @@
      "occurrence_id": "wang400.v2.048",
      "title": "用单元素集合核对方向",
      "rank": 1,
-     "score": 0.0965,
-     "reason": "候选China TST2009为2XYΣ|x_i−y_j|≥X²Σ|y_j−y_l|+Y²Σ|x_i−x_k|，王稿写成反向的≤，方向相反（m=1,n=2,x=1,y=(1/2,1/2)时王稿不成立）。"
+     "reason": "候选China TST2009为2XYΣ|x_i−y_j|≥X²Σ|y_j−y_l|+Y²Σ|x_i−x_k|，王稿写成反向的≤，方向相反（m=1,n=2,x=1,y=(1/2,1/2)时王稿不成立）。",
+     "similarity_score": 0.0965
     }
    ],
    "member_count": 1
@@ -1445,8 +1428,8 @@
      "occurrence_id": "wang400.v2.049",
      "title": "先检查符号，再讨论循环三次和",
      "rank": 1,
-     "score": 0.4462,
-     "reason": "候选China TST2017要求n≥4且x_i非负，王稿只写n≥3且未限定符号，缺少非负性与n≥4条件。"
+     "reason": "候选China TST2017要求n≥4且x_i非负，王稿只写n≥3且未限定符号，缺少非负性与n≥4条件。",
+     "similarity_score": 0.4462
     }
    ],
    "member_count": 1
@@ -1462,8 +1445,8 @@
      "occurrence_id": "wang400.v4.058",
      "title": "将三段增量放在同一条弦的两侧",
      "rank": 2,
-     "score": 0.441,
-     "reason": "两者都求使六元幂和不等式成立的 n，但候选2限定 n 为整数且要求 a 为六个数中的最大值，Wang 求实数 n 且只要求 a>max(x,y,z)，结论域与假设均不同。"
+     "reason": "两者都求使六元幂和不等式成立的 n，但候选2限定 n 为整数且要求 a 为六个数中的最大值，Wang 求实数 n 且只要求 a>max(x,y,z)，结论域与假设均不同。",
+     "similarity_score": 0.441
     }
    ],
    "member_count": 1
@@ -1479,8 +1462,8 @@
      "occurrence_id": "wang400.v1.033",
      "title": "用一个大数和一个小数分别试探",
      "rank": 1,
-     "score": 0.0839,
-     "reason": "候选对每个n求最小阈值ρ(n)，使乘积为1时∑1/x_i≤∑x_i^r对所有r≥ρ(n)成立；王题只问一个实数r且省略了最优势阈值及对所有更大指数均成立的要求，r与n的依赖和量词不同。"
+     "reason": "候选对每个n求最小阈值ρ(n)，使乘积为1时∑1/x_i≤∑x_i^r对所有r≥ρ(n)成立；王题只问一个实数r且省略了最优势阈值及对所有更大指数均成立的要求，r与n的依赖和量词不同。",
+     "similarity_score": 0.0839
     }
    ],
    "member_count": 1
@@ -1496,8 +1479,8 @@
      "occurrence_id": "wang400.v2.027",
      "title": "分段估计重心",
      "rank": 1,
-     "score": 0.0961,
-     "reason": "候选CMO2002与王题条件与结论相同，仅候选要求a_1>0而王稿允许a_1≥0，零边界条件不同。"
+     "reason": "候选CMO2002与王题条件与结论相同，仅候选要求a_1>0而王稿允许a_1≥0，零边界条件不同。",
+     "similarity_score": 0.0961
     }
    ],
    "member_count": 1
@@ -1513,8 +1496,8 @@
      "occurrence_id": "wang400.v3.039",
      "title": "极小项与中位数的邻接",
      "rank": 1,
-     "score": 0.0981,
-     "reason": "核心同为对1…100的排列取连续三项中位数集合的元素和最小化，但候选未声明下标循环，按字面只取1≤i≤98，不含跨越首尾的三项，与王题的下标循环条件不同。"
+     "reason": "核心同为对1…100的排列取连续三项中位数集合的元素和最小化，但候选未声明下标循环，按字面只取1≤i≤98，不含跨越首尾的三项，与王题的下标循环条件不同。",
+     "similarity_score": 0.0981
     }
    ],
    "member_count": 1
@@ -1530,8 +1513,8 @@
      "occurrence_id": "wang400.v1.008",
      "title": "指数相差二的连锁约分",
      "rank": 1,
-     "score": 0.1652,
-     "reason": "候选为n≥3且∏_{k=2}^n(1+a_k)^k>n^n，王题为n≥2且同左端大于n^n(n−1)^{n−1}/4^{n−1}；指数结构相同，但n的范围和右端常数不同。"
+     "reason": "候选为n≥3且∏_{k=2}^n(1+a_k)^k>n^n，王题为n≥2且同左端大于n^n(n−1)^{n−1}/4^{n−1}；指数结构相同，但n的范围和右端常数不同。",
+     "similarity_score": 0.1652
     }
    ],
    "member_count": 1
@@ -1547,8 +1530,8 @@
      "occurrence_id": "wang400.v4.059",
      "title": "先求倒数幂级数的系数符号",
      "rank": 2,
-     "score": 0.0748,
-     "reason": "候选2恰是 Wang 在 K=1 时的卷积递推 Σa_{n−k}/(k+1)=0 及 a_n>0 的结论，Wang 则对任意正整数 K 证明 K 重卷积版本，参数 K 更一般。"
+     "reason": "候选2恰是 Wang 在 K=1 时的卷积递推 Σa_{n−k}/(k+1)=0 及 a_n>0 的结论，Wang 则对任意正整数 K 证明 K 重卷积版本，参数 K 更一般。",
+     "similarity_score": 0.0748
     }
    ],
    "member_count": 1
@@ -1564,8 +1547,8 @@
      "occurrence_id": "wang400.v2.025",
      "title": "拆成两种内积再合并",
      "rank": 3,
-     "score": 0.1367,
-     "reason": "同为Σa_i²=1下估计循环Σa_i²a_{i+1}，但候选给严格界12/25，王稿给≤√2/3，常数不同。"
+     "reason": "同为Σa_i²=1下估计循环Σa_i²a_{i+1}，但候选给严格界12/25，王稿给≤√2/3，常数不同。",
+     "similarity_score": 0.1367
     }
    ],
    "member_count": 1
@@ -1581,8 +1564,25 @@
      "occurrence_id": "wang400.v1.015",
      "title": "把三项条件乘以中间项",
      "rank": 1,
-     "score": 0.4936,
-     "reason": "两者都以x_i≥0和x_i+x_{i+1}+x_{i+2}≤1（循环）为前提且n=100，但候选最大化跨一项的∑x_ix_{i+2}，王题最大化真正相邻的∑x_ix_{i+1}，目标指标偏移不同。"
+     "reason": "两者都以x_i≥0和x_i+x_{i+1}+x_{i+2}≤1（循环）为前提且n=100，但候选最大化跨一项的∑x_ix_{i+2}，王题最大化真正相邻的∑x_ix_{i+1}，目标指标偏移不同。",
+     "similarity_score": 0.4936
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "source_id": "加试:1326",
+   "source": "IMOSL代数2013第4题",
+   "contest": "IMOSL",
+   "year": 2013,
+   "number": 4,
+   "members": [
+    {
+     "occurrence_id": "wang400.v3.037",
+     "title": "把超过基准的方格连成边",
+     "rank": 1,
+     "reason": "题面不同：王卷的迭代条件是 a_{a_{a_i}}≤n+i−1（三层迭代），候选 IMOSL 2013 A4 是 a_{a_i}≤n+i−1（两层迭代）。反例 n=2,(a1,a2)=(2,3) 满足王题且和为5>n²=4，但不满足候选的两层迭代；王题最大值也不是 n²，而是 n²+⌊n²/4⌋。因此是字面相似、方法相关的负样本，不能判为同题面。",
+     "similarity_score": 0.0823
     }
    ],
    "member_count": 1
@@ -1598,8 +1598,8 @@
      "occurrence_id": "wang400.v2.018",
      "title": "把有序对分成对角与非对角",
      "rank": 1,
-     "score": 0.2988,
-     "reason": "候选(USAMO2024)与王题同为l-大子集族、同一二次型下求最大c，仅候选要求n>2而王稿写n≥2，n=2边界条件不同。"
+     "reason": "候选(USAMO2024)与王题同为l-大子集族、同一二次型下求最大c，仅候选要求n>2而王稿写n≥2，n=2边界条件不同。",
+     "similarity_score": 0.2988
     }
    ],
    "member_count": 1
@@ -1615,8 +1615,8 @@
      "occurrence_id": "wang400.v1.027",
      "title": "单独保留一个非正因子",
      "rank": 1,
-     "score": 0.116,
-     "reason": "候选固定三个变量x,y,z，王题对任意n个不全为正的实数x_1,…,x_n求同一最小k；不等式的结构相同，但变量维数从3推广到了任意n。"
+     "reason": "候选固定三个变量x,y,z，王题对任意n个不全为正的实数x_1,…,x_n求同一最小k；不等式的结构相同，但变量维数从3推广到了任意n。",
+     "similarity_score": 0.116
     }
    ],
    "member_count": 1
@@ -1632,8 +1632,8 @@
      "occurrence_id": "wang400.v2.048",
      "title": "用单元素集合核对方向",
      "rank": 2,
-     "score": 0.0657,
-     "reason": "候选中国TST2009第3题为同一China TST2009题，方向是RHS≤LHS，与王稿所写方向相反。"
+     "reason": "候选中国TST2009第3题为同一China TST2009题，方向是RHS≤LHS，与王稿所写方向相反。",
+     "similarity_score": 0.0657
     }
    ],
    "member_count": 1
@@ -1649,8 +1649,8 @@
      "occurrence_id": "wang400.v2.049",
      "title": "先检查符号，再讨论循环三次和",
      "rank": 2,
-     "score": 0.3765,
-     "reason": "候选中国TST2017第13题与r1同题，要求n≥4与非负，而王稿缺这两条（仅n≥3）。"
+     "reason": "候选中国TST2017第13题与r1同题，要求n≥4与非负，而王稿缺这两条（仅n≥3）。",
+     "similarity_score": 0.3765
     }
    ],
    "member_count": 1
@@ -1666,8 +1666,8 @@
      "occurrence_id": "wang400.v4.058",
      "title": "将三段增量放在同一条弦的两侧",
      "rank": 1,
-     "score": 0.511,
-     "reason": "候选1的三个等式/大小条件与结论均同 Wang，但只求所有整数 n，Wang 求所有实数 n，结论的取值域不同。"
+     "reason": "候选1的三个等式/大小条件与结论均同 Wang，但只求所有整数 n，Wang 求所有实数 n，结论的取值域不同。",
+     "similarity_score": 0.511
     }
    ],
    "member_count": 1
@@ -1683,8 +1683,8 @@
      "occurrence_id": "wang400.v1.075",
      "title": "寻找能首尾相接的最优相邻对",
      "rank": 1,
-     "score": 0.1073,
-     "reason": "核心是同一循环相邻差分最值，但候选为x_i²且差为x_{i+1}−x_{i−1}并只求最大值，王题为x_i³且差为x_{i−1}−x_{i+1}并问最值，指数与结论范围不同。"
+     "reason": "核心是同一循环相邻差分最值，但候选为x_i²且差为x_{i+1}−x_{i−1}并只求最大值，王题为x_i³且差为x_{i−1}−x_{i+1}并问最值，指数与结论范围不同。",
+     "similarity_score": 0.1073
     }
    ],
    "member_count": 1
@@ -1700,8 +1700,8 @@
      "occurrence_id": "wang400.v4.015",
      "title": "用符号平均控制绝对值",
      "rank": 1,
-     "score": 0.155,
-     "reason": "候选同求三元{±1}乘积和的绝对值下界且核心方法相同，但候选结论为>n²/3，王题写成>n²/2，常数不同。"
+     "reason": "候选同求三元{±1}乘积和的绝对值下界且核心方法相同，但候选结论为>n²/3，王题写成>n²/2，常数不同。",
+     "similarity_score": 0.155
     }
    ],
    "member_count": 1
@@ -1717,8 +1717,8 @@
      "occurrence_id": "wang400.v2.091",
      "title": "用平方增量补足四次方差",
      "rank": 1,
-     "score": 0.1052,
-     "reason": "候选与王题都属于端点0=x_0<...<x_n=1的右端点加权黎曼和的最优统一下界问题，但候选用x_k^2且只求常数c，王题用x_k^3且结论为1/4+λ/n。"
+     "reason": "候选与王题都属于端点0=x_0<...<x_n=1的右端点加权黎曼和的最优统一下界问题，但候选用x_k^2且只求常数c，王题用x_k^3且结论为1/4+λ/n。",
+     "similarity_score": 0.1052
     }
    ],
    "member_count": 1
@@ -1734,8 +1734,8 @@
      "occurrence_id": "wang400.v1.068",
      "title": "按因子符号分类后配方",
      "rank": 1,
-     "score": 0.1767,
-     "reason": "核心任务与条件式相同，但王题额外声明a1至a2016均大于0；候选只说实数，2015条递推只强制前2015项为正而a2016可负或零，可行域条件不完全相同。"
+     "reason": "核心任务与条件式相同，但王题额外声明a1至a2016均大于0；候选只说实数，2015条递推只强制前2015项为正而a2016可负或零，可行域条件不完全相同。",
+     "similarity_score": 0.1767
     }
    ],
    "member_count": 1
@@ -1751,8 +1751,8 @@
      "occurrence_id": "wang400.v4.024",
      "title": "倒序作差，解出可行的整数分布",
      "rank": 1,
-     "score": 0.0662,
-     "reason": "候选与王题同属单调至k后归零的非负整数分布矩最优化，但候选固定Σa=100、Σja=2022并最小化Σj²a，王题固定Σa=27、Σja=2682、Σj²a=266428而最小化Σj³a，常数、矩次与目标均不同。"
+     "reason": "候选与王题同属单调至k后归零的非负整数分布矩最优化，但候选固定Σa=100、Σja=2022并最小化Σj²a，王题固定Σa=27、Σja=2682、Σj²a=266428而最小化Σj³a，常数、矩次与目标均不同。",
+     "similarity_score": 0.0662
     }
    ],
    "member_count": 1
@@ -1770,57 +1770,57 @@
      "occurrence_id": "wang400.v2.038",
      "title": "交叠四项给出第二条界",
      "rank": 1,
-     "score": 0.2704,
-     "reason": "候选IMOSL2010 A3同为循环x_i+x_{i+1}+x_{i+2}约束下的相邻乘积极值，但变量数、常数与目标函数均不同。"
+     "reason": "候选IMOSL2010 A3同为循环x_i+x_{i+1}+x_{i+2}约束下的相邻乘积极值，但变量数、常数与目标函数均不同。",
+     "similarity_score": 0.2704
     },
     {
      "occurrence_id": "wang400.v2.050",
      "title": "环上距离不超过二的团",
      "rank": 1,
-     "score": 0.2724,
-     "reason": "候选IMOSL2010 A3同用循环三项乘积，但在x_i+x_{i+1}+x_{i+2}≤1下求Σx_ix_{i+2}最大值，与王题不同。"
+     "reason": "候选IMOSL2010 A3同用循环三项乘积，但在x_i+x_{i+1}+x_{i+2}≤1下求Σx_ix_{i+2}最大值，与王题不同。",
+     "similarity_score": 0.2724
     },
     {
      "occurrence_id": "wang400.v2.057",
      "title": "在局部低点换一条切线",
      "rank": 3,
-     "score": 0.049,
-     "reason": "两者都含循环下标和连续三项约束，但候选固定100项、条件x_i+x_{i+1}+x_{i+2}≤1且最大化∑x_ix_{i+2}，王题目标为∑1/(x_i+|x_{i+1}−x_{i+2}|)。"
+     "reason": "两者都含循环下标和连续三项约束，但候选固定100项、条件x_i+x_{i+1}+x_{i+2}≤1且最大化∑x_ix_{i+2}，王题目标为∑1/(x_i+|x_{i+1}−x_{i+2}|)。",
+     "similarity_score": 0.049
     },
     {
      "occurrence_id": "wang400.v2.071",
      "title": "在后两项中固定一种选择",
      "rank": 2,
-     "score": 0.15,
-     "reason": "两者都是循环下标下非负变量的二次型最值，但候选固定100项、约束每三个连续和为≤1且最大化∑x_ix_{i+2}，王题约束总和为1且目标含max。"
+     "reason": "两者都是循环下标下非负变量的二次型最值，但候选固定100项、约束每三个连续和为≤1且最大化∑x_ix_{i+2}，王题约束总和为1且目标含max。",
+     "similarity_score": 0.15
     },
     {
      "occurrence_id": "wang400.v2.080",
      "title": "用前缀和取整分离三项约束",
      "rank": 1,
-     "score": 0.1701,
-     "reason": "两者都含每三个连续变量和不超过1的非负约束，但候选固定100项并循环约束、目标是二次型∑x_ix_{i+2}，王题是n+1项一条链、目标为带二项式系数的线和∑C(n,i)x_i。"
+     "reason": "两者都含每三个连续变量和不超过1的非负约束，但候选固定100项并循环约束、目标是二次型∑x_ix_{i+2}，王题是n+1项一条链、目标为带二项式系数的线和∑C(n,i)x_i。",
+     "similarity_score": 0.1701
     },
     {
      "occurrence_id": "wang400.v4.004",
      "title": "将不相连的两处质量合并",
      "rank": 2,
-     "score": 0.0937,
-     "reason": "候选也研究非负循环序列的距离二乘积和Σx_i x_{i+2}，但附加任意三个连续项和≤1并只求该和的最大值，与王题的AB极值不同。"
+     "reason": "候选也研究非负循环序列的距离二乘积和Σx_i x_{i+2}，但附加任意三个连续项和≤1并只求该和的最大值，与王题的AB极值不同。",
+     "similarity_score": 0.0937
     },
     {
      "occurrence_id": "wang400.v4.031",
      "title": "按二次特征的正负分组",
      "rank": 5,
-     "score": 0.0285,
-     "reason": "候选也在非负实数之和为1的约束下优化相邻间隔乘积Σx_ix_{i+2}，但另设三连和≤1且仅研究长度100，与王题S_{k,p}不同。"
+     "reason": "候选也在非负实数之和为1的约束下优化相邻间隔乘积Σx_ix_{i+2}，但另设三连和≤1且仅研究长度100，与王题S_{k,p}不同。",
+     "similarity_score": 0.0285
     },
     {
      "occurrence_id": "wang400.v4.054",
      "title": "循环相关量的有限余弦展开",
      "rank": 1,
-     "score": 0.142,
-     "reason": "两者都研究100元循环序列的 ∑x_i x_{i+2}，但 Wang 在 ∑x_i²=1、∑x_i x_{i+1}=r 下求下界或最小值，候选1在非负及连续三项和≤1下求最大值，条件和目标不同。"
+     "reason": "两者都研究100元循环序列的 ∑x_i x_{i+2}，但 Wang 在 ∑x_i²=1、∑x_i x_{i+1}=r 下求下界或最小值，候选1在非负及连续三项和≤1下求最大值，条件和目标不同。",
+     "similarity_score": 0.142
     }
    ],
    "member_count": 8
@@ -1836,57 +1836,57 @@
      "occurrence_id": "wang400.v1.035",
      "title": "先固定整数部分的和",
      "rank": 3,
-     "score": 0.0645,
-     "reason": "两者都使用到最近整数的距离‖x‖，但候选求f(x)=min{‖x‖,‖ax‖}的最大值，王题在∑x_i=n及xi∈[0,1]下求四个求和量之积的最大值。"
+     "reason": "两者都使用到最近整数的距离‖x‖，但候选求f(x)=min{‖x‖,‖ax‖}的最大值，王题在∑x_i=n及xi∈[0,1]下求四个求和量之积的最大值。",
+     "similarity_score": 0.0645
     },
     {
      "occurrence_id": "wang400.v1.042",
      "title": "把到整数的距离换成缺量",
      "rank": 2,
-     "score": 0.0713,
-     "reason": "两者都使用到最近整数的距离‖x‖，但候选求f(x)=min{‖x‖,‖ax‖}的最大值，王题是循环相邻分数乘积和的最大值。"
+     "reason": "两者都使用到最近整数的距离‖x‖，但候选求f(x)=min{‖x‖,‖ax‖}的最大值，王题是循环相邻分数乘积和的最大值。",
+     "similarity_score": 0.0713
     },
     {
      "occurrence_id": "wang400.v1.088",
      "title": "在单位区间扣去禁止区间",
      "rank": 3,
-     "score": 0.0784,
-     "reason": "候选同用距离函数并求最大值，但仅比较||x||与||ax||的较小者，不是王题对2026个给定系数的同时下界。"
+     "reason": "候选同用距离函数并求最大值，但仅比较||x||与||ax||的较小者，不是王题对2026个给定系数的同时下界。",
+     "similarity_score": 0.0784
     },
     {
      "occurrence_id": "wang400.v1.093",
      "title": "看半整数附近的区间如何被放大",
      "rank": 5,
-     "score": 0.0945,
-     "reason": "候选同样以到最近整数距离函数为核心，但候选求单个x的min{||x||,||ax||}的最大值，王题求公比r的等比数列所有项距离的一致下界。"
+     "reason": "候选同样以到最近整数距离函数为核心，但候选求单个x的min{||x||,||ax||}的最大值，王题求公比r的等比数列所有项距离的一致下界。",
+     "similarity_score": 0.0945
     },
     {
      "occurrence_id": "wang400.v2.059",
      "title": "用一条直线控制两种距离",
      "rank": 2,
-     "score": 0.0847,
-     "reason": "两者都研究‖x‖型量并求极值，但候选求min{‖x‖,‖ax‖}的最大值，王题求两和式乘积的最优常数。"
+     "reason": "两者都研究‖x‖型量并求极值，但候选求min{‖x‖,‖ax‖}的最大值，王题求两和式乘积的最优常数。",
+     "similarity_score": 0.0847
     },
     {
      "occurrence_id": "wang400.v2.073",
      "title": "分离整数部分与小数部分",
      "rank": 1,
-     "score": 0.0496,
-     "reason": "两者都用到最近整数距离‖·‖并求最优界，但候选求f(x)=min{‖x‖,‖ax‖}的最大值，王题是在整数和小数部分单调的数列上估计带权的距离和。"
+     "reason": "两者都用到最近整数距离‖·‖并求最优界，但候选求f(x)=min{‖x‖,‖ax‖}的最大值，王题是在整数和小数部分单调的数列上估计带权的距离和。",
+     "similarity_score": 0.0496
     },
     {
      "occurrence_id": "wang400.v2.081",
      "title": "单位圆周上的等间隔点",
      "rank": 4,
-     "score": 0.0621,
-     "reason": "两者都以‖·‖为到最近整数距离并求最优界，但候选求f(x)=min{‖x‖,‖ax‖}的最大值，王题求小数部分互异实数集的∑1/‖x_i−x_j‖下界常数。"
+     "reason": "两者都以‖·‖为到最近整数距离并求最优界，但候选求f(x)=min{‖x‖,‖ax‖}的最大值，王题求小数部分互异实数集的∑1/‖x_i−x_j‖下界常数。",
+     "similarity_score": 0.0621
     },
     {
      "occurrence_id": "wang400.v3.047",
      "title": "倍增后的折返",
      "rank": 2,
-     "score": 0.0787,
-     "reason": "候选求f(x)=min{||x||,||ax||}的最大值，同为最近整数距离与整数倍乘法主题，但与倍增轨道折返区间问题不同。"
+     "reason": "候选求f(x)=min{||x||,||ax||}的最大值，同为最近整数距离与整数倍乘法主题，但与倍增轨道折返区间问题不同。",
+     "similarity_score": 0.0787
     }
    ],
    "member_count": 8
@@ -1902,50 +1902,50 @@
      "occurrence_id": "wang400.v1.035",
      "title": "先固定整数部分的和",
      "rank": 5,
-     "score": 0.057,
-     "reason": "两者都用到最近整数距离‖x‖，但候选求使公比为r的等比数列满足‖a_n‖≥C的最大C，王题在∑x_k≤n下求四个求和量之积的最大值。"
+     "reason": "两者都用到最近整数距离‖x‖，但候选求使公比为r的等比数列满足‖a_n‖≥C的最大C，王题在∑x_k≤n下求四个求和量之积的最大值。",
+     "similarity_score": 0.057
     },
     {
      "occurrence_id": "wang400.v1.042",
      "title": "把到整数的距离换成缺量",
      "rank": 4,
-     "score": 0.063,
-     "reason": "两者都使用到最近整数的距离‖x‖，但候选求公比为r的等比数列使‖a_n‖≥C的最大C，王题在x_i∈[0,1]、和为n−1下求循环分数乘积和的最大值。"
+     "reason": "两者都使用到最近整数的距离‖x‖，但候选求公比为r的等比数列使‖a_n‖≥C的最大C，王题在x_i∈[0,1]、和为n−1下求循环分数乘积和的最大值。",
+     "similarity_score": 0.063
     },
     {
      "occurrence_id": "wang400.v1.088",
      "title": "在单位区间扣去禁止区间",
      "rank": 2,
-     "score": 0.0784,
-     "reason": "候选也求使所有项到最近整数距离≥C的最大常数，但候选是公比为r的等比数列而王题固定2026个不同系数让正x同时逼近。"
+     "reason": "候选也求使所有项到最近整数距离≥C的最大常数，但候选是公比为r的等比数列而王题固定2026个不同系数让正x同时逼近。",
+     "similarity_score": 0.0784
     },
     {
      "occurrence_id": "wang400.v2.059",
      "title": "用一条直线控制两种距离",
      "rank": 1,
-     "score": 0.0907,
-     "reason": "两者都以到最近整数的距离‖·‖为核心并求最优常数，但候选是等比数列所有项同时远离整数，王题是(∑‖a_k‖^2)(∑‖1/a_k‖)的统一上界。"
+     "reason": "两者都以到最近整数的距离‖·‖为核心并求最优常数，但候选是等比数列所有项同时远离整数，王题是(∑‖a_k‖^2)(∑‖1/a_k‖)的统一上界。",
+     "similarity_score": 0.0907
     },
     {
      "occurrence_id": "wang400.v2.073",
      "title": "分离整数部分与小数部分",
      "rank": 2,
-     "score": 0.0438,
-     "reason": "两者都以‖·‖为工具，但候选考察公比为整数r的等比数列各项到最近整数距离的统一下界，王题考察满足总和及单调条件的有限数列加权和。"
+     "reason": "两者都以‖·‖为工具，但候选考察公比为整数r的等比数列各项到最近整数距离的统一下界，王题考察满足总和及单调条件的有限数列加权和。",
+     "similarity_score": 0.0438
     },
     {
      "occurrence_id": "wang400.v2.081",
      "title": "单位圆周上的等间隔点",
      "rank": 1,
-     "score": 0.0736,
-     "reason": "两者都以到最近整数的距离为研究对象并求最优常数，但候选考察公比为r的等比数列全部项离整数的距离下界，王题考察小数部分互异的有限实数集的倒距离和。"
+     "reason": "两者都以到最近整数的距离为研究对象并求最优常数，但候选考察公比为r的等比数列全部项离整数的距离下界，王题考察小数部分互异的有限实数集的倒距离和。",
+     "similarity_score": 0.0736
     },
     {
      "occurrence_id": "wang400.v3.047",
      "title": "倍增后的折返",
      "rank": 1,
-     "score": 0.1008,
-     "reason": "候选研究是否存在实数等比数列使||a_n||对所有n有统一下界并求最大常数，同属到最近整数距离的动态研究，但无“倍增折返命中[0,C]或1/3,1/5”的条件。"
+     "reason": "候选研究是否存在实数等比数列使||a_n||对所有n有统一下界并求最大常数，同属到最近整数距离的动态研究，但无“倍增折返命中[0,C]或1/3,1/5”的条件。",
+     "similarity_score": 0.1008
     }
    ],
    "member_count": 7
@@ -1961,43 +1961,43 @@
      "occurrence_id": "wang400.v1.006",
      "title": "相邻两项一奇一偶",
      "rank": 2,
-     "score": 0.0738,
-     "reason": "两者都是相邻乘积和的最大化，但候选为∑_{i=1}^{n−1}x_ix_{i+1}、x_i≥0且和为p，王题为∑x_i³x_{i+1}³、平方和为1且变量为实数，次数、范数和项数均不同。"
+     "reason": "两者都是相邻乘积和的最大化，但候选为∑_{i=1}^{n−1}x_ix_{i+1}、x_i≥0且和为p，王题为∑x_i³x_{i+1}³、平方和为1且变量为实数，次数、范数和项数均不同。",
+     "similarity_score": 0.0738
     },
     {
      "occurrence_id": "wang400.v1.042",
      "title": "把到整数的距离换成缺量",
      "rank": 1,
-     "score": 0.0842,
-     "reason": "两者都研究在总和固定时相邻乘积型之和的最大值，但候选为∑_{i=1}^{n−1}x_ix_{i+1}、x_i≥0且和为p，王题为循环的∑(‖x_i‖‖x_{i+1}‖)/(x_ix_{i+1})且x_i∈[0,1]、和为n−1。"
+     "reason": "两者都研究在总和固定时相邻乘积型之和的最大值，但候选为∑_{i=1}^{n−1}x_ix_{i+1}、x_i≥0且和为p，王题为循环的∑(‖x_i‖‖x_{i+1}‖)/(x_ix_{i+1})且x_i∈[0,1]、和为n−1。",
+     "similarity_score": 0.0842
     },
     {
      "occurrence_id": "wang400.v1.075",
      "title": "寻找能首尾相接的最优相邻对",
      "rank": 2,
-     "score": 0.0499,
-     "reason": "候选同为循环非负变量相邻乘积之和的最值，但无[-1,1]约束且无差分加权，与王题不同。"
+     "reason": "候选同为循环非负变量相邻乘积之和的最值，但无[-1,1]约束且无差分加权，与王题不同。",
+     "similarity_score": 0.0499
     },
     {
      "occurrence_id": "wang400.v1.076",
      "title": "把相邻贡献合并成立方差的和",
      "rank": 2,
-     "score": 0.0604,
-     "reason": "候选同为循环非负变量相邻乘积和的最大值，但无[-1,1]约束且无差分加权，与王题不同。"
+     "reason": "候选同为循环非负变量相邻乘积和的最大值，但无[-1,1]约束且无差分加权，与王题不同。",
+     "similarity_score": 0.0604
     },
     {
      "occurrence_id": "wang400.v2.051",
      "title": "把相邻项嵌入奇偶乘积",
      "rank": 1,
-     "score": 0.0822,
-     "reason": "同属在总和约束下求相邻乘积和的最值问题，但候选取非负变元、约束为和等于p且目标为∑x_ix_{i+1}，王题为平方和为1、目标为∑x_i^3x_{i+1}^3。"
+     "reason": "同属在总和约束下求相邻乘积和的最值问题，但候选取非负变元、约束为和等于p且目标为∑x_ix_{i+1}，王题为平方和为1、目标为∑x_i^3x_{i+1}^3。",
+     "similarity_score": 0.0822
     },
     {
      "occurrence_id": "wang400.v2.093",
      "title": "将中位数按高度分层",
      "rank": 2,
-     "score": 0.0915,
-     "reason": "两者都涉及非负实数、固定总和及相邻乘积型目标，但候选求总和为p时∑x_ix_{i+1}的最大值，王题求中点平方和归一化时∑x_i的可能值。"
+     "reason": "两者都涉及非负实数、固定总和及相邻乘积型目标，但候选求总和为p时∑x_ix_{i+1}的最大值，王题求中点平方和归一化时∑x_i的可能值。",
+     "similarity_score": 0.0915
     }
    ],
    "member_count": 6
@@ -2013,36 +2013,36 @@
      "occurrence_id": "wang400.v3.074",
      "title": "给相邻差的系数去均值",
      "rank": 2,
-     "score": 0.1534,
-     "reason": "AoPS所录2014 China TST题与第1候选相同，仍为Σ|z_k|²≥λ min|z_{k+1}−z_k|²，与本题不同。"
+     "reason": "AoPS所录2014 China TST题与第1候选相同，仍为Σ|z_k|²≥λ min|z_{k+1}−z_k|²，与本题不同。",
+     "similarity_score": 0.1534
     },
     {
      "occurrence_id": "wang400.v3.083",
      "title": "最小覆盖圆的半径",
      "rank": 1,
-     "score": 0.1127,
-     "reason": "2014 China TST第17题同为复数模长与相邻差的循环不等式，但求Σ|z_k|²≥λ min|z_{k+1}−z_k|²的λ且无零和条件，与本题Σz_k=0、Σ|z_k|²=1下min max|z_i−z_j|不同。"
+     "reason": "2014 China TST第17题同为复数模长与相邻差的循环不等式，但求Σ|z_k|²≥λ min|z_{k+1}−z_k|²的λ且无零和条件，与本题Σz_k=0、Σ|z_k|²=1下min max|z_i−z_j|不同。",
+     "similarity_score": 0.1127
     },
     {
      "occurrence_id": "wang400.v4.038",
      "title": "把基本对称式化为圆盘内的乘积",
      "rank": 5,
-     "score": 0.027,
-     "reason": "候选是复数模长和的二次型与相邻差最小值之比的最优常数λ(n)，与王题基本对称和的模偏差估计同属复变量模不等式但任务不同。"
+     "reason": "候选是复数模长和的二次型与相邻差最小值之比的最优常数λ(n)，与王题基本对称和的模偏差估计同属复变量模不等式但任务不同。",
+     "similarity_score": 0.027
     },
     {
      "occurrence_id": "wang400.v4.070",
      "title": "极值时单位圆上必有两点重合",
      "rank": 3,
-     "score": 0.0694,
-     "reason": "两者都是 n 个复数的循环二次型最优常数问题，但候选3将 ∑|z_{k+1}−z_k|² 的最小值与 ∑|z_k|² 比较，Wang 比较二阶差分 ∑|z_{k+1}−z_k+z_{k−1}|² 的整个和，具体不等式不同。"
+     "reason": "两者都是 n 个复数的循环二次型最优常数问题，但候选3将 ∑|z_{k+1}−z_k|² 的最小值与 ∑|z_k|² 比较，Wang 比较二阶差分 ∑|z_{k+1}−z_k+z_{k−1}|² 的整个和，具体不等式不同。",
+     "similarity_score": 0.0694
     },
     {
      "occurrence_id": "wang400.v4.094",
      "title": "把循环移位化为乘法",
      "rank": 2,
-     "score": 0.1468,
-     "reason": "候选2与候选1同为求 Σ|z_k|²≥λ min|z_{k+1}−z_k|² 的最大常数，和 Wang 的二阶差分和最优 λ 不是同一不等式，但属于同一类循环复数模平方估计。"
+     "reason": "候选2与候选1同为求 Σ|z_k|²≥λ min|z_{k+1}−z_k|² 的最大常数，和 Wang 的二阶差分和最优 λ 不是同一不等式，但属于同一类循环复数模平方估计。",
+     "similarity_score": 0.1468
     }
    ],
    "member_count": 5
@@ -2058,36 +2058,36 @@
      "occurrence_id": "wang400.v1.057",
      "title": "用带权均值把幂换成相邻积",
      "rank": 4,
-     "score": 0.1234,
-     "reason": "同为循环非负变量的分式不等式，但候选用最小值a控制(1+x_i)/(1+x_{i+1})的和，王题在Σx_i≥max{n,Σx_i x_{i+1}}下证另一不等式。"
+     "reason": "同为循环非负变量的分式不等式，但候选用最小值a控制(1+x_i)/(1+x_{i+1})的和，王题在Σx_i≥max{n,Σx_i x_{i+1}}下证另一不等式。",
+     "similarity_score": 0.1234
     },
     {
      "occurrence_id": "wang400.v1.063",
      "title": "差的平方与乘积配成和的平方",
      "rank": 2,
-     "score": 0.1422,
-     "reason": "同为循环相邻变量的代数不等式，但候选为含最小值的比值和上界，与王题的相邻差乘积加乘积项不同。"
+     "reason": "同为循环相邻变量的代数不等式，但候选为含最小值的比值和上界，与王题的相邻差乘积加乘积项不同。",
+     "similarity_score": 0.1422
     },
     {
      "occurrence_id": "wang400.v1.075",
      "title": "寻找能首尾相接的最优相邻对",
      "rank": 4,
-     "score": 0.035,
-     "reason": "同为循环非负变量的分式和不等式，但候选证(1+x_i)/(1+x_{i+1})之和的上界，王题求x_i³(x_{i−1}−x_{i+1})之和的最值。"
+     "reason": "同为循环非负变量的分式和不等式，但候选证(1+x_i)/(1+x_{i+1})之和的上界，王题求x_i³(x_{i−1}−x_{i+1})之和的最值。",
+     "similarity_score": 0.035
     },
     {
      "occurrence_id": "wang400.v2.071",
      "title": "在后两项中固定一种选择",
      "rank": 4,
-     "score": 0.1128,
-     "reason": "两者都是非负实数的循环相邻项有理或其他表达式不等式，但候选对非负x_i证明∑(1+x_i)/(1+x_{i+1})≤n+(1/(1+a)^2)∑(x_i−a)^2，王题在x_i和为1时最大化∑x_i max(x_{i+1},x_{i+2})。"
+     "reason": "两者都是非负实数的循环相邻项有理或其他表达式不等式，但候选对非负x_i证明∑(1+x_i)/(1+x_{i+1})≤n+(1/(1+a)^2)∑(x_i−a)^2，王题在x_i和为1时最大化∑x_i max(x_{i+1},x_{i+2})。",
+     "similarity_score": 0.1128
     },
     {
      "occurrence_id": "wang400.v2.088",
      "title": "用相邻边分摊超过六分之一的部分",
      "rank": 4,
-     "score": 0.0905,
-     "reason": "两者都是非负实数循环相邻项的分式不等式，但候选对任意n、a=min x_i证明∑(1+x_i)/(1+x_{i+1})≤n+∑(x_i−a)^2/(1+a)^2，王题对正实数x_i和为1证明∑x_ix_{i+1}/(1−(x_i−x_{i+1})^2)≤1/3。"
+     "reason": "两者都是非负实数循环相邻项的分式不等式，但候选对任意n、a=min x_i证明∑(1+x_i)/(1+x_{i+1})≤n+∑(x_i−a)^2/(1+a)^2，王题对正实数x_i和为1证明∑x_ix_{i+1}/(1−(x_i−x_{i+1})^2)≤1/3。",
+     "similarity_score": 0.0905
     }
    ],
    "member_count": 5
@@ -2103,29 +2103,29 @@
      "occurrence_id": "wang400.v1.015",
      "title": "把三项条件乘以中间项",
      "rank": 5,
-     "score": 0.1134,
-     "reason": "两者都在循环非负变量上研究相邻项型极值，但候选在总和为1下最小化max_i(x_i+√(x_{i+1}x_{i+2}))，王题在x_i+x_{i+1}+x_{i+2}≤1下最大化∑x_ix_{i+1}。"
+     "reason": "两者都在循环非负变量上研究相邻项型极值，但候选在总和为1下最小化max_i(x_i+√(x_{i+1}x_{i+2}))，王题在x_i+x_{i+1}+x_{i+2}≤1下最大化∑x_ix_{i+1}。",
+     "similarity_score": 0.1134
     },
     {
      "occurrence_id": "wang400.v2.071",
      "title": "在后两项中固定一种选择",
      "rank": 1,
-     "score": 0.1926,
-     "reason": "两者都在非负x_i和为1的循环约束下研究含x_i及后继两项的极值，但候选求max_i{x_i+√(x_{i+1}x_{i+2})}的最小值且n≥3，王题求∑x_i max(x_{i+1},x_{i+2})的最大值且n≥2。"
+     "reason": "两者都在非负x_i和为1的循环约束下研究含x_i及后继两项的极值，但候选求max_i{x_i+√(x_{i+1}x_{i+2})}的最小值且n≥3，王题求∑x_i max(x_{i+1},x_{i+2})的最大值且n≥2。",
+     "similarity_score": 0.1926
     },
     {
      "occurrence_id": "wang400.v2.080",
      "title": "用前缀和取整分离三项约束",
      "rank": 4,
-     "score": 0.096,
-     "reason": "两者都在非负变量的循环三项结构下求极值，但候选给定n≥3、x_i和为1并最小化max_i{x_i+√(x_{i+1}x_{i+2})}，王题在一条链的三项和≤1下最大化∑C(n,i)x_i。"
+     "reason": "两者都在非负变量的循环三项结构下求极值，但候选给定n≥3、x_i和为1并最小化max_i{x_i+√(x_{i+1}x_{i+2})}，王题在一条链的三项和≤1下最大化∑C(n,i)x_i。",
+     "similarity_score": 0.096
     },
     {
      "occurrence_id": "wang400.v3.033",
      "title": "相邻两项和的比",
      "rank": 5,
-     "score": 0.0698,
-     "reason": "候选同在正/非负x_i的循环三项表达式x_i,x_{i+1},x_{i+2}上作极值，但候选在Σx_i=1下最小化max_i(x_i+√(x_{i+1}x_{i+2}))，王题证Σx_i/(x_{i+1}+x_{i+2})>5n/12。"
+     "reason": "候选同在正/非负x_i的循环三项表达式x_i,x_{i+1},x_{i+2}上作极值，但候选在Σx_i=1下最小化max_i(x_i+√(x_{i+1}x_{i+2}))，王题证Σx_i/(x_{i+1}+x_{i+2})>5n/12。",
+     "similarity_score": 0.0698
     }
    ],
    "member_count": 4
@@ -2141,22 +2141,22 @@
      "occurrence_id": "wang400.v2.010",
      "title": "平移最小项并保留最大项的余量",
      "rank": 1,
-     "score": 0.1112,
-     "reason": "候选CMO2011是循环型Σa_i²−Σa_ia_{i+1}≤⌊n/2⌋(M−m)²的极差估计，与王题同题材但不等式不同。"
+     "reason": "候选CMO2011是循环型Σa_i²−Σa_ia_{i+1}≤⌊n/2⌋(M−m)²的极差估计，与王题同题材但不等式不同。",
+     "similarity_score": 0.1112
     },
     {
      "occurrence_id": "wang400.v3.063",
      "title": "把超限的边接成一条路",
      "rank": 4,
-     "score": 0.0619,
-     "reason": "CMO 2011同为循环相邻乘积a_i a_{i+1}的二次不等式，但它证Σa_i²−Σa_i a_{i+1}≤⌊n/2⌋(M−m)²，与本题求阈值C控制乘积>C的边数不同。"
+     "reason": "CMO 2011同为循环相邻乘积a_i a_{i+1}的二次不等式，但它证Σa_i²−Σa_i a_{i+1}≤⌊n/2⌋(M−m)²，与本题求阈值C控制乘积>C的边数不同。",
+     "similarity_score": 0.0619
     },
     {
      "occurrence_id": "wang400.v4.044",
      "title": "保留首尾两数，中间各项均分",
      "rank": 2,
-     "score": 0.0575,
-     "reason": "候选也涉及循环相邻乘积与Σa_i²，但证明Σa_i²−Σa_ia_{i+1}≤⌊n/2⌋(M−m)²，与王题的乘积型几何平均不等式不同。"
+     "reason": "候选也涉及循环相邻乘积与Σa_i²，但证明Σa_i²−Σa_ia_{i+1}≤⌊n/2⌋(M−m)²，与王题的乘积型几何平均不等式不同。",
+     "similarity_score": 0.0575
     }
    ],
    "member_count": 3
@@ -2172,22 +2172,22 @@
      "occurrence_id": "wang400.v1.054",
      "title": "让两个因子共用同一个和",
      "rank": 5,
-     "score": 0.0376,
-     "reason": "同为n个非负数的对称齐次最值问题，但候选引入a_i,b_i两组变量求平方比上界，王题求(Σa_i)^3Σ1/(S+a_i^3)的最大值。"
+     "reason": "同为n个非负数的对称齐次最值问题，但候选引入a_i,b_i两组变量求平方比上界，王题求(Σa_i)^3Σ1/(S+a_i^3)的最大值。",
+     "similarity_score": 0.0376
     },
     {
      "occurrence_id": "wang400.v3.015",
      "title": "先比较前缀和",
      "rank": 5,
-     "score": 0.0473,
-     "reason": "候选同为含两列a_i,b_i及和、平方和的齐次对称式估计，但候选在非负、和相等下求比值最大，王题在两组都递减为正时比较Σa_i b_i与平方和。"
+     "reason": "候选同为含两列a_i,b_i及和、平方和的齐次对称式估计，但候选在非负、和相等下求比值最大，王题在两组都递减为正时比较Σa_i b_i与平方和。",
+     "similarity_score": 0.0473
     },
     {
      "occurrence_id": "wang400.v4.043",
      "title": "按共同高度分层",
      "rank": 2,
-     "score": 0.0576,
-     "reason": "候选比较Σa_i(a_i+b_i)与Σb_i(a_i+b_i)的比值最大，与王题带max(a_1,b_1)和Σa_ib_i/(a_i+b_i)的乘积上界不同。"
+     "reason": "候选比较Σa_i(a_i+b_i)与Σb_i(a_i+b_i)的比值最大，与王题带max(a_1,b_1)和Σa_ib_i/(a_i+b_i)的乘积上界不同。",
+     "similarity_score": 0.0576
     }
    ],
    "member_count": 3
@@ -2203,22 +2203,22 @@
      "occurrence_id": "wang400.v2.095",
      "title": "把每个复数配到最近的三次单位根",
      "rank": 4,
-     "score": 0.0444,
-     "reason": "两者都是和为零的复数及其对称三次量或立方模长的估计，但候选对三个|z_i|<1且和0的复数求|z_1z_2+z_2z_3+z_3z_1|^2+|z_1z_2z_3|^2的一致上界，王题对2023个和0的复数求∑|z_i^3−1|的最小值。"
+     "reason": "两者都是和为零的复数及其对称三次量或立方模长的估计，但候选对三个|z_i|<1且和0的复数求|z_1z_2+z_2z_3+z_3z_1|^2+|z_1z_2z_3|^2的一致上界，王题对2023个和0的复数求∑|z_i^3−1|的最小值。",
+     "similarity_score": 0.0444
     },
     {
      "occurrence_id": "wang400.v3.009",
      "title": "把对角线上的结论逐个推广",
      "rank": 5,
-     "score": 0.0603,
-     "reason": "候选同为|z_i|<1内复数的对称式模长不等式，但只取z_1+z_2+z_3=0并用|σ_2|²+|σ_3|²的上界λ，与王题一般的σ_1和σ_n的模不等式不同。"
+     "reason": "候选同为|z_i|<1内复数的对称式模长不等式，但只取z_1+z_2+z_3=0并用|σ_2|²+|σ_3|²的上界λ，与王题一般的σ_1和σ_n的模不等式不同。",
+     "similarity_score": 0.0603
     },
     {
      "occurrence_id": "wang400.v4.070",
      "title": "极值时单位圆上必有两点重合",
      "rank": 4,
-     "score": 0.0694,
-     "reason": "两者都在复数和为零、模长受限的条件下研究低阶对称多项式的模的极值，但候选4对三个 |z_i|<1 的复数求使 |e2|²+|e3|²<λ 的最小 λ，Wang 对五个单位复数求 |Σz_i²| 的最大值，变量个数、约束和目标量均不同。"
+     "reason": "两者都在复数和为零、模长受限的条件下研究低阶对称多项式的模的极值，但候选4对三个 |z_i|<1 的复数求使 |e2|²+|e3|²<λ 的最小 λ，Wang 对五个单位复数求 |Σz_i²| 的最大值，变量个数、约束和目标量均不同。",
+     "similarity_score": 0.0694
     }
    ],
    "member_count": 3
@@ -2234,22 +2234,22 @@
      "occurrence_id": "wang400.v1.095",
      "title": "把第三项以后的权重统一降到三",
      "rank": 3,
-     "score": 0.1133,
-     "reason": "候选与第1条同为含Σ_{i<j}a_i a_j的对称分式上界，与王题非负实数对的乘积约束求线性加权最小值不同。"
+     "reason": "候选与第1条同为含Σ_{i<j}a_i a_j的对称分式上界，与王题非负实数对的乘积约束求线性加权最小值不同。",
+     "similarity_score": 0.1133
     },
     {
      "occurrence_id": "wang400.v2.060",
      "title": "先减去均值，再估计每个平方差",
      "rank": 5,
-     "score": 0.0386,
-     "reason": "两者都是正实数的对称齐次和式不等式，但候选对∑_{i<j}a_ia_j/(a_i+a_j)给出上界，王题对含a_i^2a_j^2(a_i−a_j)^2的加权和求最优λ。"
+     "reason": "两者都是正实数的对称齐次和式不等式，但候选对∑_{i<j}a_ia_j/(a_i+a_j)给出上界，王题对含a_i^2a_j^2(a_i−a_j)^2的加权和求最优λ。",
+     "similarity_score": 0.0386
     },
     {
      "occurrence_id": "wang400.v3.040",
      "title": "合并最小的两项",
      "rank": 2,
-     "score": 0.1341,
-     "reason": "候选与第1条是同一ISL2006不等式（英文版），与王题共享两两a_i a_j型对称式主题但不是同一个最值。"
+     "reason": "候选与第1条是同一ISL2006不等式（英文版），与王题共享两两a_i a_j型对称式主题但不是同一个最值。",
+     "similarity_score": 0.1341
     }
    ],
    "member_count": 3
@@ -2265,22 +2265,22 @@
      "occurrence_id": "wang400.v1.095",
      "title": "把第三项以后的权重统一降到三",
      "rank": 1,
-     "score": 0.1291,
-     "reason": "候选同为含Σ_{i<j}a_i a_j的和与乘积型不等式，但候选为正实数分式上界，与王题在Σa_i a_j=1下最小化Σi a_i不同。"
+     "reason": "候选同为含Σ_{i<j}a_i a_j的和与乘积型不等式，但候选为正实数分式上界，与王题在Σa_i a_j=1下最小化Σi a_i不同。",
+     "similarity_score": 0.1291
     },
     {
      "occurrence_id": "wang400.v3.040",
      "title": "合并最小的两项",
      "rank": 1,
-     "score": 0.1971,
-     "reason": "候选同为对非负或正a_i的两两乘积a_i a_j型齐次对称不等式，但候选证Σa_i a_j/(a_i+a_j)的阶n上界，与求Σa_i a_j(a_i+a_j)(a_i³+a_j³)最大值不同。"
+     "reason": "候选同为对非负或正a_i的两两乘积a_i a_j型齐次对称不等式，但候选证Σa_i a_j/(a_i+a_j)的阶n上界，与求Σa_i a_j(a_i+a_j)(a_i³+a_j³)最大值不同。",
+     "similarity_score": 0.1971
     },
     {
      "occurrence_id": "wang400.v4.066",
      "title": "用同号项吸收异号项",
      "rank": 2,
-     "score": 0.0988,
-     "reason": "两者都是关于不同正实数的两两分式 a_i a_j 之和的估计，但候选2为 ∑a_i a_j/(a_i+a_j) 的上界，Wang 为 ∑(1−a_i a_j/(a_i−a_j))² 的下界，表达式和结论均不同。"
+     "reason": "两者都是关于不同正实数的两两分式 a_i a_j 之和的估计，但候选2为 ∑a_i a_j/(a_i+a_j) 的上界，Wang 为 ∑(1−a_i a_j/(a_i−a_j))² 的下界，表达式和结论均不同。",
+     "similarity_score": 0.0988
     }
    ],
    "member_count": 3
@@ -2296,22 +2296,22 @@
      "occurrence_id": "wang400.v3.074",
      "title": "给相邻差的系数去均值",
      "rank": 1,
-     "score": 0.1682,
-     "reason": "中国TST2014第17题同为循环复数列相邻差与模长平方的不等式，但其结论是Σ|z_k|²≥λ min|z_{k+1}−z_k|²且无零和条件，与本题λ max|z_k|²≤Σ|z_{k+1}−z_k|²不同。"
+     "reason": "中国TST2014第17题同为循环复数列相邻差与模长平方的不等式，但其结论是Σ|z_k|²≥λ min|z_{k+1}−z_k|²且无零和条件，与本题λ max|z_k|²≤Σ|z_{k+1}−z_k|²不同。",
+     "similarity_score": 0.1682
     },
     {
      "occurrence_id": "wang400.v3.083",
      "title": "最小覆盖圆的半径",
      "rank": 2,
-     "score": 0.1127,
-     "reason": "中国TST2014第17题与第1候选同题，仍是Σ|z_k|²≥λ min|z_{k+1}−z_k|²，与本题不同。"
+     "reason": "中国TST2014第17题与第1候选同题，仍是Σ|z_k|²≥λ min|z_{k+1}−z_k|²，与本题不同。",
+     "similarity_score": 0.1127
     },
     {
      "occurrence_id": "wang400.v4.094",
      "title": "把循环移位化为乘法",
      "rank": 1,
-     "score": 0.1753,
-     "reason": "两者都是循环复向量的 ∑|z_k|² 与差分平方和之最优常数问题，但候选1比较 min_k |z_{k+1}−z_k|²，Wang 比较二阶循环差分 ∑|z_{k+1}−z_k+z_{k−1}|² 的整体和，结论类型也不同。"
+     "reason": "两者都是循环复向量的 ∑|z_k|² 与差分平方和之最优常数问题，但候选1比较 min_k |z_{k+1}−z_k|²，Wang 比较二阶循环差分 ∑|z_{k+1}−z_k+z_{k−1}|² 的整体和，结论类型也不同。",
+     "similarity_score": 0.1753
     }
    ],
    "member_count": 3
@@ -2327,22 +2327,22 @@
      "occurrence_id": "wang400.v1.043",
      "title": "用下一项的盈余补足缺口",
      "rank": 4,
-     "score": 0.142,
-     "reason": "两者都是正循环数列的分式和不等式，但候选在总和为1下证明∑x_i/(x_{i+1}−x_{i+1}³)≥n³/(n²−1)，王题证明∑x_i+∑|x_i−1|/x_{i+1}≥n。"
+     "reason": "两者都是正循环数列的分式和不等式，但候选在总和为1下证明∑x_i/(x_{i+1}−x_{i+1}³)≥n³/(n²−1)，王题证明∑x_i+∑|x_i−1|/x_{i+1}≥n。",
+     "similarity_score": 0.142
     },
     {
      "occurrence_id": "wang400.v1.057",
      "title": "用带权均值把幂换成相邻积",
      "rank": 1,
-     "score": 0.2016,
-     "reason": "同为循环正变量的分式不等式，但候选在Σx=1下证Σx_i/(x_{i+1}−x_{i+1}³)≥n³/(n²−1)，约束和目标式均与王题不同。"
+     "reason": "同为循环正变量的分式不等式，但候选在Σx=1下证Σx_i/(x_{i+1}−x_{i+1}³)≥n³/(n²−1)，约束和目标式均与王题不同。",
+     "similarity_score": 0.2016
     },
     {
      "occurrence_id": "wang400.v2.088",
      "title": "用相邻边分摊超过六分之一的部分",
      "rank": 2,
-     "score": 0.101,
-     "reason": "两者都是正实数x_i和为1、下标循环时的分式和不等式，但候选求∑x_i/(x_{i+1}−x_{i+1}^3)的下界n^3/(n^2−1)，王题求∑x_ix_{i+1}/(1−(x_i−x_{i+1})^2)≤1/3的上界。"
+     "reason": "两者都是正实数x_i和为1、下标循环时的分式和不等式，但候选求∑x_i/(x_{i+1}−x_{i+1}^3)的下界n^3/(n^2−1)，王题求∑x_ix_{i+1}/(1−(x_i−x_{i+1})^2)≤1/3的上界。",
+     "similarity_score": 0.101
     }
    ],
    "member_count": 3
@@ -2358,22 +2358,22 @@
      "occurrence_id": "wang400.v1.006",
      "title": "相邻两项一奇一偶",
      "rank": 3,
-     "score": 0.0738,
-     "reason": "两者都涉及循环相邻乘积和的最大化，但候选为∑[a_i(1−a_{i+1})]^(1/6)且a_i∈(0,1)，王题为∑x_i³x_{i+1}³且平方和固定，目标与约束不同。"
+     "reason": "两者都涉及循环相邻乘积和的最大化，但候选为∑[a_i(1−a_{i+1})]^(1/6)且a_i∈(0,1)，王题为∑x_i³x_{i+1}³且平方和固定，目标与约束不同。",
+     "similarity_score": 0.0738
     },
     {
      "occurrence_id": "wang400.v1.042",
      "title": "把到整数的距离换成缺量",
      "rank": 3,
-     "score": 0.0676,
-     "reason": "两者都是循环相邻乘积型之和的最大化，但候选为∑[a_i(1−a_{i+1})]^(1/6)且a_i∈(0,1)，王题是n≥4、x_i∈[0,1]、和为n−1时∑(‖x_i‖‖x_{i+1}‖)/(x_ix_{i+1})的最大值。"
+     "reason": "两者都是循环相邻乘积型之和的最大化，但候选为∑[a_i(1−a_{i+1})]^(1/6)且a_i∈(0,1)，王题是n≥4、x_i∈[0,1]、和为n−1时∑(‖x_i‖‖x_{i+1}‖)/(x_ix_{i+1})的最大值。",
+     "similarity_score": 0.0676
     },
     {
      "occurrence_id": "wang400.v2.051",
      "title": "把相邻项嵌入奇偶乘积",
      "rank": 2,
-     "score": 0.0822,
-     "reason": "两者都是循环相邻乘积型表达式的最大值问题，但候选为0<a_i<1时∑[a_i(1−a_{i+1})]^{1/6}且首尾相接，王题为平方和约束下∑x_i^3x_{i+1}^3且只到2020。"
+     "reason": "两者都是循环相邻乘积型表达式的最大值问题，但候选为0<a_i<1时∑[a_i(1−a_{i+1})]^{1/6}且首尾相接，王题为平方和约束下∑x_i^3x_{i+1}^3且只到2020。",
+     "similarity_score": 0.0822
     }
    ],
    "member_count": 3
@@ -2389,22 +2389,22 @@
      "occurrence_id": "wang400.v3.010",
      "title": "消去均值和选择交替符号",
      "rank": 5,
-     "score": 0.0589,
-     "reason": "候选同为和归一后的方差与对称和混合不等式，但候选为e_2²≤λe_3+(1/n)Σ(x_i−x_j)²的渐近最佳λ，王题为λ(n)(Σx_i²)³≥(Σ|x_{i+1}−x_i|)²Σ_{i<j}(x_i−x_j)²，目标与次数均不同。"
+     "reason": "候选同为和归一后的方差与对称和混合不等式，但候选为e_2²≤λe_3+(1/n)Σ(x_i−x_j)²的渐近最佳λ，王题为λ(n)(Σx_i²)³≥(Σ|x_{i+1}−x_i|)²Σ_{i<j}(x_i−x_j)²，目标与次数均不同。",
+     "similarity_score": 0.0589
     },
     {
      "occurrence_id": "wang400.v4.004",
      "title": "将不相连的两处质量合并",
      "rank": 1,
-     "score": 0.0963,
-     "reason": "候选同以和为1的非负实数为对象，讨论二三次对称和的λ型不等式，但表达式与AB的极值问题不同。"
+     "reason": "候选同以和为1的非负实数为对象，讨论二三次对称和的λ型不等式，但表达式与AB的极值问题不同。",
+     "similarity_score": 0.0963
     },
     {
      "occurrence_id": "wang400.v4.014",
      "title": "把三次式归结为一个大数和若干相等小数",
      "rank": 3,
-     "score": 0.0956,
-     "reason": "候选也研究非负和1变量的对称三次和不等式，但与王题的平方和为1条件和固定系数不同。"
+     "reason": "候选也研究非负和1变量的对称三次和不等式，但与王题的平方和为1条件和固定系数不同。",
+     "similarity_score": 0.0956
     }
    ],
    "member_count": 3
@@ -2420,15 +2420,15 @@
      "occurrence_id": "wang400.v3.016",
      "title": "用半圆的分割计数",
      "rank": 3,
-     "score": 0.0801,
-     "reason": "候选也是在和为1的非负a_i上最大化加权对和Σw_{ij}a_i a_j，但权重是整除关系且项数固定为300，与王题的循环距离权不同。"
+     "reason": "候选也是在和为1的非负a_i上最大化加权对和Σw_{ij}a_i a_j，但权重是整除关系且项数固定为300，与王题的循环距离权不同。",
+     "similarity_score": 0.0801
     },
     {
      "occurrence_id": "wang400.v3.046",
      "title": "由两项之间的微调确定支集",
      "rank": 2,
-     "score": 0.1611,
-     "reason": "候选也是固定和1下非负变量的齐次二次型最大问题，但规模为300、权重为整除关系且指标不同，与指数权(3/2)^{i+j}不同。"
+     "reason": "候选也是固定和1下非负变量的齐次二次型最大问题，但规模为300、权重为整除关系且指标不同，与指数权(3/2)^{i+j}不同。",
+     "similarity_score": 0.1611
     }
    ],
    "member_count": 2
@@ -2444,15 +2444,15 @@
      "occurrence_id": "wang400.v4.057",
      "title": "先用柯西分离出相邻比悬殊的情形",
      "rank": 3,
-     "score": 0.163,
-     "reason": "两者都含相邻和乘积 (a1+a2)…(a_{n−1}+a_n) 并除以 prod a_i，但候选3把 Wang 的循环和式换成含 (1+a1) 与 (a_n+3^{n+1}) 的乘积最小值问题，不是同一表达式。"
+     "reason": "两者都含相邻和乘积 (a1+a2)…(a_{n−1}+a_n) 并除以 prod a_i，但候选3把 Wang 的循环和式换成含 (1+a1) 与 (a_n+3^{n+1}) 的乘积最小值问题，不是同一表达式。",
+     "similarity_score": 0.163
     },
     {
      "occurrence_id": "wang400.v4.097",
      "title": "由取等权重的差构造正弦数列",
      "rank": 2,
-     "score": 0.0914,
-     "reason": "两者都是含 (a1+a2)…(a_{n−1}+a_n) 的乘积除以 prod a_i 的最优估计，但候选2把 Wang 的最后因子 a1+…+a_n 换成 (1+a1)(a_n+3^{n+1}) 并要求最小值，约束和目标不同。"
+     "reason": "两者都是含 (a1+a2)…(a_{n−1}+a_n) 的乘积除以 prod a_i 的最优估计，但候选2把 Wang 的最后因子 a1+…+a_n 换成 (1+a1)(a_n+3^{n+1}) 并要求最小值，约束和目标不同。",
+     "similarity_score": 0.0914
     }
    ],
    "member_count": 2
@@ -2468,15 +2468,15 @@
      "occurrence_id": "wang400.v1.085",
      "title": "用共同倍数把最小公倍数反转",
      "rank": 3,
-     "score": 0.0673,
-     "reason": "候选同以最小公倍数和最大公约数为对象，但求满足lcm等式的整数对而非确保某对min倍数的最大常数。"
+     "reason": "候选同以最小公倍数和最大公约数为对象，但求满足lcm等式的整数对而非确保某对min倍数的最大常数。",
+     "similarity_score": 0.0673
     },
     {
      "occurrence_id": "wang400.v3.086",
      "title": "按公因子的出现位置计数",
      "rank": 5,
-     "score": 0.0527,
-     "reason": "Czech-Polish-Slovak Junior 2015同涉及gcd与lcm，但它求满足a+b+gcd(a,b)²=lcm(a,b)=2lcm(a−1,b)的正整数对，与本题的λ-不等式不同。"
+     "reason": "Czech-Polish-Slovak Junior 2015同涉及gcd与lcm，但它求满足a+b+gcd(a,b)²=lcm(a,b)=2lcm(a−1,b)的正整数对，与本题的λ-不等式不同。",
+     "similarity_score": 0.0527
     }
    ],
    "member_count": 2
@@ -2492,15 +2492,15 @@
      "occurrence_id": "wang400.v3.067",
      "title": "把余下长度分给相邻增量",
      "rank": 4,
-     "score": 0.0299,
-     "reason": "IMO Longlist 1976同为离散二阶差分的估计：它证|a_{k−1}−2a_k+a_{k+1}|≤1时|a_k|≤k(n+1−k)/2，与本题凹凸性下幂和不等式不同。"
+     "reason": "IMO Longlist 1976同为离散二阶差分的估计：它证|a_{k−1}−2a_k+a_{k+1}|≤1时|a_k|≤k(n+1−k)/2，与本题凹凸性下幂和不等式不同。",
+     "similarity_score": 0.0299
     },
     {
      "occurrence_id": "wang400.v4.099",
      "title": "逐项估计二次型的系数",
      "rank": 5,
-     "score": 0.0454,
-     "reason": "两者都估计由二阶差分算子联系的实数列，但候选5在端点 a0=a_{n+1}=0 且 |a_{k−1}−2a_k+a_{k+1}|≤1 下证 |a_k|≤k(n+1−k)/2，Wang 对 a_i 的二项式变换 S_k 证平方偏差界，任务不同。"
+     "reason": "两者都估计由二阶差分算子联系的实数列，但候选5在端点 a0=a_{n+1}=0 且 |a_{k−1}−2a_k+a_{k+1}|≤1 下证 |a_k|≤k(n+1−k)/2，Wang 对 a_i 的二项式变换 S_k 证平方偏差界，任务不同。",
+     "similarity_score": 0.0454
     }
    ],
    "member_count": 2
@@ -2516,15 +2516,15 @@
      "occurrence_id": "wang400.v2.054",
      "title": "用最大项控制所有差",
      "rank": 2,
-     "score": 0.0959,
-     "reason": "两者都是在非负变量和固定时的对称三次配对和最值问题，但候选用x_i+x_j而王题用|x_i−x_j|，目标函数不同。"
+     "reason": "两者都是在非负变量和固定时的对称三次配对和最值问题，但候选用x_i+x_j而王题用|x_i−x_j|，目标函数不同。",
+     "similarity_score": 0.0959
     },
     {
      "occurrence_id": "wang400.v3.004",
      "title": "从对称和中抽出一项",
      "rank": 4,
-     "score": 0.098,
-     "reason": "候选同为非负x_i的对称和极值题，但候选在Σx_i=1下最大化Σ_{i<j}x_ix_j(x_i+x_j)，王题在Σ_{i<j}x_ix_j=1下最小化Σ1/(s−x_i)。"
+     "reason": "候选同为非负x_i的对称和极值题，但候选在Σx_i=1下最大化Σ_{i<j}x_ix_j(x_i+x_j)，王题在Σ_{i<j}x_ix_j=1下最小化Σ1/(s−x_i)。",
+     "similarity_score": 0.098
     }
    ],
    "member_count": 2
@@ -2540,15 +2540,15 @@
      "occurrence_id": "wang400.v2.037",
      "title": "固定分母中的一列并集中另一列",
      "rank": 5,
-     "score": 0.0764,
-     "reason": "候选同用Σa_i=Σb_i及含a_i,b_i的对称分式，但候选是整数的存在性与近似，王题是比值最大值。"
+     "reason": "候选同用Σa_i=Σb_i及含a_i,b_i的对称分式，但候选是整数的存在性与近似，王题是比值最大值。",
+     "similarity_score": 0.0764
     },
     {
      "occurrence_id": "wang400.v4.043",
      "title": "按共同高度分层",
      "rank": 3,
-     "score": 0.0455,
-     "reason": "候选讨论互异正整数向量满足Σa=Σb时Σ(a_i−b_i)/(a_i+b_i)接近n−1，与王题同用该比值的和但优化目标不同。"
+     "reason": "候选讨论互异正整数向量满足Σa=Σb时Σ(a_i−b_i)/(a_i+b_i)接近n−1，与王题同用该比值的和但优化目标不同。",
+     "similarity_score": 0.0455
     }
    ],
    "member_count": 2
@@ -2564,15 +2564,15 @@
      "occurrence_id": "wang400.v1.076",
      "title": "把相邻贡献合并成立方差的和",
      "rank": 5,
-     "score": 0.0436,
-     "reason": "候选是相邻二次型Σx_i²+Σx_i x_{i+1}归一后单个变量绝对值的最大值，王题是循环相邻三次差分和的最大值，均为相邻乘积型实数列最优化但目标不同。"
+     "reason": "候选是相邻二次型Σx_i²+Σx_i x_{i+1}归一后单个变量绝对值的最大值，王题是循环相邻三次差分和的最大值，均为相邻乘积型实数列最优化但目标不同。",
+     "similarity_score": 0.0436
     },
     {
      "occurrence_id": "wang400.v2.093",
      "title": "将中位数按高度分层",
      "rank": 1,
-     "score": 0.0991,
-     "reason": "两者都研究实数列在循环或相邻二次型归一化条件下的极值，但候选约束∑x_i^2+∑x_ix_{i+1}=1并求各|x_k|的最大值，王题约束局部中位数的平方和为1并求∑x_i的取值。"
+     "reason": "两者都研究实数列在循环或相邻二次型归一化条件下的极值，但候选约束∑x_i^2+∑x_ix_{i+1}=1并求各|x_k|的最大值，王题约束局部中位数的平方和为1并求∑x_i的取值。",
+     "similarity_score": 0.0991
     }
    ],
    "member_count": 2
@@ -2588,15 +2588,15 @@
      "occurrence_id": "wang400.v1.021",
      "title": "按下标奇偶递归分组",
      "rank": 5,
-     "score": 0.049,
-     "reason": "两者都涉及非负x_i、和为1时对称成对和的估计，但候选估计(∑_{i<j}x_ix_j)²并引入三重和与差平方项来求λ，王题用2^{−ν₂(j−i)}加权成对和≤(1/3)(∑x_i)²。"
+     "reason": "两者都涉及非负x_i、和为1时对称成对和的估计，但候选估计(∑_{i<j}x_ix_j)²并引入三重和与差平方项来求λ，王题用2^{−ν₂(j−i)}加权成对和≤(1/3)(∑x_i)²。",
+     "similarity_score": 0.049
     },
     {
      "occurrence_id": "wang400.v4.014",
      "title": "把三次式归结为一个大数和若干相等小数",
      "rank": 2,
-     "score": 0.111,
-     "reason": "候选也研究对称三次和的不等式，但采用非负和1及λ型条件，而王题设平方和为1且系数固定。"
+     "reason": "候选也研究对称三次和的不等式，但采用非负和1及λ型条件，而王题设平方和为1且系数固定。",
+     "similarity_score": 0.111
     }
    ],
    "member_count": 2
@@ -2612,15 +2612,15 @@
      "occurrence_id": "wang400.v1.095",
      "title": "把第三项以后的权重统一降到三",
      "rank": 4,
-     "score": 0.1133,
-     "reason": "候选与王题都含两两乘积和Σa_i a_j并研究其界，但候选对正实数证a_i a_j/(a_i+a_j)的和上界，王题在Σ_{i<j}a_i a_j=1下最小化Σi a_i。"
+     "reason": "候选与王题都含两两乘积和Σa_i a_j并研究其界，但候选对正实数证a_i a_j/(a_i+a_j)的和上界，王题在Σ_{i<j}a_i a_j=1下最小化Σi a_i。",
+     "similarity_score": 0.1133
     },
     {
      "occurrence_id": "wang400.v3.040",
      "title": "合并最小的两项",
      "rank": 3,
-     "score": 0.1341,
-     "reason": "候选与第1条同题（新加坡TST版），同为两两a_i a_j分式和的对称不等式，与王题目标式及常数不同。"
+     "reason": "候选与第1条同题（新加坡TST版），同为两两a_i a_j分式和的对称不等式，与王题目标式及常数不同。",
+     "similarity_score": 0.1341
     }
    ],
    "member_count": 2
@@ -2636,15 +2636,15 @@
      "occurrence_id": "wang400.v1.054",
      "title": "让两个因子共用同一个和",
      "rank": 2,
-     "score": 0.0555,
-     "reason": "同为条件下正实数的乘积型不等式，但候选约束和为1且为幂与倒数乘积的下界，王题是立方和与分式和乘积的上界。"
+     "reason": "同为条件下正实数的乘积型不等式，但候选约束和为1且为幂与倒数乘积的下界，王题是立方和与分式和乘积的上界。",
+     "similarity_score": 0.0555
     },
     {
      "occurrence_id": "wang400.v1.090",
      "title": "固定两项之和后考察它们的积",
      "rank": 2,
-     "score": 0.0656,
-     "reason": "候选同为正变量乘积型不等式，但候选在Σa=1下证(a_i^k+1/a_i^k)的乘积下界，与王题Σa=n下乘积乘倒数和的上界不同。"
+     "reason": "候选同为正变量乘积型不等式，但候选在Σa=1下证(a_i^k+1/a_i^k)的乘积下界，与王题Σa=n下乘积乘倒数和的上界不同。",
+     "similarity_score": 0.0656
     }
    ],
    "member_count": 2
@@ -2660,15 +2660,15 @@
      "occurrence_id": "wang400.v2.011",
      "title": "在加权前缀和处截断",
      "rank": 4,
-     "score": 0.0575,
-     "reason": "候选同为利用部分和与最大项估计实数序列的平衡型结论，但结论与权值不同。"
+     "reason": "候选同为利用部分和与最大项估计实数序列的平衡型结论，但结论与权值不同。",
+     "similarity_score": 0.0575
     },
     {
      "occurrence_id": "wang400.v3.049",
      "title": "截断倒数权重",
      "rank": 1,
-     "score": 0.1609,
-     "reason": "候选同为用项的大小|a_k|或前缀和来比较全体a_i之和的实数列估计，但候选证明存在切分使两边和之差≤|a_k|，与加权前缀和N及(Σa_i)²≤2MN不同。"
+     "reason": "候选同为用项的大小|a_k|或前缀和来比较全体a_i之和的实数列估计，但候选证明存在切分使两边和之差≤|a_k|，与加权前缀和N及(Σa_i)²≤2MN不同。",
+     "similarity_score": 0.1609
     }
    ],
    "member_count": 2
@@ -2684,15 +2684,15 @@
      "occurrence_id": "wang400.v1.060",
      "title": "先取最小三项，再作分式代换",
      "rank": 2,
-     "score": 0.1606,
-     "reason": "同为乘积约束下含1+a_i因子的不等式，但候选为a2至an的带权乘积下界且少一个变量，王题则是和式下界。"
+     "reason": "同为乘积约束下含1+a_i因子的不等式，但候选为a2至an的带权乘积下界且少一个变量，王题则是和式下界。",
+     "similarity_score": 0.1606
     },
     {
      "occurrence_id": "wang400.v4.082",
      "title": "固定最大项后逐对调平",
      "rank": 5,
-     "score": 0.047,
-     "reason": "两者都是正实数乘积为1时的对称不等式，但候选5证 ∏_{i=1}^n(1+a_i)^i>n^n，Wang 证含 a_i 的根式分式和≤1/2，结论和函数均不同。"
+     "reason": "两者都是正实数乘积为1时的对称不等式，但候选5证 ∏_{i=1}^n(1+a_i)^i>n^n，Wang 证含 a_i 的根式分式和≤1/2，结论和函数均不同。",
+     "similarity_score": 0.047
     }
    ],
    "member_count": 2
@@ -2708,15 +2708,15 @@
      "occurrence_id": "wang400.v2.091",
      "title": "用平方增量补足四次方差",
      "rank": 2,
-     "score": 0.0912,
-     "reason": "两者都是对满足0=x_0<x_1<...<x_n的实数分点估计加权增值和的最优常数，但候选是∑1/(x_i−x_{i−1})≥a∑(i+1)/x_i，王题是三次加权和的下界。"
+     "reason": "两者都是对满足0=x_0<x_1<...<x_n的实数分点估计加权增值和的最优常数，但候选是∑1/(x_i−x_{i−1})≥a∑(i+1)/x_i，王题是三次加权和的下界。",
+     "similarity_score": 0.0912
     },
     {
      "occurrence_id": "wang400.v4.017",
      "title": "按立方差安排消项",
      "rank": 1,
-     "score": 0.1517,
-     "reason": "候选同问对所有0=x_0<x_1<…<x_n成立的递增网格型最优常数，但采用Σ1/(x_i−x_{i−1})≥aΣ(i+1)/x_i的形式，与王题含(k+1)^{3/2}√(x_k²−x_{k−1}²)的不等式不同。"
+     "reason": "候选同问对所有0=x_0<x_1<…<x_n成立的递增网格型最优常数，但采用Σ1/(x_i−x_{i−1})≥aΣ(i+1)/x_i的形式，与王题含(k+1)^{3/2}√(x_k²−x_{k−1}²)的不等式不同。",
+     "similarity_score": 0.1517
     }
    ],
    "member_count": 2
@@ -2732,15 +2732,15 @@
      "occurrence_id": "wang400.v1.067",
      "title": "用相邻尾和的立方差求和",
      "rank": 3,
-     "score": 0.0935,
-     "reason": "同为和为1的正实数两两乘积型不等式，但候选为分式和与相邻积之和的乘积上界，不是王题的平方加权对和上界。"
+     "reason": "同为和为1的正实数两两乘积型不等式，但候选为分式和与相邻积之和的乘积上界，不是王题的平方加权对和上界。",
+     "similarity_score": 0.0935
     },
     {
      "occurrence_id": "wang400.v4.012",
      "title": "通分后按基本对称式比较",
      "rank": 3,
-     "score": 0.073,
-     "reason": "候选是归一化正数的另一分式乘积上界(Σ1/(1−x_i))(Σ_{i<j}x_ix_j)≤n/2，与王题不同。"
+     "reason": "候选是归一化正数的另一分式乘积上界(Σ1/(1−x_i))(Σ_{i<j}x_ix_j)≤n/2，与王题不同。",
+     "similarity_score": 0.073
     }
    ],
    "member_count": 2
@@ -2756,15 +2756,15 @@
      "occurrence_id": "wang400.v1.020",
      "title": "同时保留相邻两数的和与差",
      "rank": 1,
-     "score": 0.1998,
-     "reason": "两者都是正循环列的相邻项之和型不等式，但候选是单调正数列的∑a_i/a_{i+1}−n界，王题在总和为1下证明∑a_ia_{i+1}/[1−(a_i−a_{i+1})²]≤1/2。"
+     "reason": "两者都是正循环列的相邻项之和型不等式，但候选是单调正数列的∑a_i/a_{i+1}−n界，王题在总和为1下证明∑a_ia_{i+1}/[1−(a_i−a_{i+1})²]≤1/2。",
+     "similarity_score": 0.1998
     },
     {
      "occurrence_id": "wang400.v1.099",
      "title": "在均分点两侧分别使用柯西不等式",
      "rank": 2,
-     "score": 0.159,
-     "reason": "同为循环相邻变量的比值不等式且和为正，但候选已排序且证Σa_i/a_{i+1}−n的上界，与王题乘积下界不同。"
+     "reason": "同为循环相邻变量的比值不等式且和为正，但候选已排序且证Σa_i/a_{i+1}−n的上界，与王题乘积下界不同。",
+     "similarity_score": 0.159
     }
    ],
    "member_count": 2
@@ -2780,15 +2780,15 @@
      "occurrence_id": "wang400.v1.057",
      "title": "用带权均值把幂换成相邻积",
      "rank": 2,
-     "score": 0.1958,
-     "reason": "候选也考察循环相邻乘积的极值，但为奇数项非负向量的全局最小值与最大值比较，与王题的约束和幂式不同。"
+     "reason": "候选也考察循环相邻乘积的极值，但为奇数项非负向量的全局最小值与最大值比较，与王题的约束和幂式不同。",
+     "similarity_score": 0.1958
     },
     {
      "occurrence_id": "wang400.v2.088",
      "title": "用相邻边分摊超过六分之一的部分",
      "rank": 5,
-     "score": 0.0902,
-     "reason": "两者都是非负实数循环相邻项的不等式，但候选对奇数n证明min_i(x_i^2+x_{i+1}^2)≤max_i(2x_ix_{i+1})，王题对和为1的正实数证明相邻乘积分式和的上界。"
+     "reason": "两者都是非负实数循环相邻项的不等式，但候选对奇数n证明min_i(x_i^2+x_{i+1}^2)≤max_i(2x_ix_{i+1})，王题对和为1的正实数证明相邻乘积分式和的上界。",
+     "similarity_score": 0.0902
     }
    ],
    "member_count": 2
@@ -2804,15 +2804,15 @@
      "occurrence_id": "wang400.v3.084",
      "title": "相邻集合只改动一个元素",
      "rank": 1,
-     "score": 0.18,
-     "reason": "女子2010第1题同为循环排列子集族上求相邻集合指标和，但其族为2n个不同非空子集、指标为|A_i∩A_{i+1}|/(|A_i||A_{i+1}|)，与本题取全部2^n个子集且指标为|A_i∩A_{i+1}||A_i∪A_{i+1}|不同。"
+     "reason": "女子2010第1题同为循环排列子集族上求相邻集合指标和，但其族为2n个不同非空子集、指标为|A_i∩A_{i+1}|/(|A_i||A_{i+1}|)，与本题取全部2^n个子集且指标为|A_i∩A_{i+1}||A_i∪A_{i+1}|不同。",
+     "similarity_score": 0.18
     },
     {
      "occurrence_id": "wang400.v4.055",
      "title": "按元素与集合的关联对计数",
      "rank": 5,
-     "score": 0.0807,
-     "reason": "两者都用子集交与子集大小之比来证不等式，但候选5对2n个不同非空子集求循环和 Σ|Ai∩Ai+1|/(|Ai||Ai+1|) 的最大值，Wang 是全体有序对的加权和的下界，任务不同。"
+     "reason": "两者都用子集交与子集大小之比来证不等式，但候选5对2n个不同非空子集求循环和 Σ|Ai∩Ai+1|/(|Ai||Ai+1|) 的最大值，Wang 是全体有序对的加权和的下界，任务不同。",
+     "similarity_score": 0.0807
     }
    ],
    "member_count": 2
@@ -2828,15 +2828,15 @@
      "occurrence_id": "wang400.v1.060",
      "title": "先取最小三项，再作分式代换",
      "rank": 4,
-     "score": 0.1258,
-     "reason": "同为n个非负实数的主对称式最值，但候选在Σa_i=1下求Σa_i²+√Πa_i的最大值，王题在Πa_i=1下证分式和≥3。"
+     "reason": "同为n个非负实数的主对称式最值，但候选在Σa_i=1下求Σa_i²+√Πa_i的最大值，王题在Πa_i=1下证分式和≥3。",
+     "similarity_score": 0.1258
     },
     {
      "occurrence_id": "wang400.v3.013",
      "title": "按正负项的个数分类",
      "rank": 4,
-     "score": 0.0622,
-     "reason": "候选同属归一化非负变量的平方和型极值题，但候选在Σa_i=1下最大化Σa_i²+√(a_1…a_n)，王题在零和及a_j(a_i+a_k)≥−1下最大化Σa_i²。"
+     "reason": "候选同属归一化非负变量的平方和型极值题，但候选在Σa_i=1下最大化Σa_i²+√(a_1…a_n)，王题在零和及a_j(a_i+a_k)≥−1下最大化Σa_i²。",
+     "similarity_score": 0.0622
     }
    ],
    "member_count": 2
@@ -2852,15 +2852,15 @@
      "occurrence_id": "wang400.v1.060",
      "title": "先取最小三项，再作分式代换",
      "rank": 1,
-     "score": 0.1635,
-     "reason": "同为n与正实数的分式不等式，但候选在Σa=1下证相邻积之和乘循环分式之和的下界，与王题乘积为1时单变量项和不同。"
+     "reason": "同为n与正实数的分式不等式，但候选在Σa=1下证相邻积之和乘循环分式之和的下界，与王题乘积为1时单变量项和不同。",
+     "similarity_score": 0.1635
     },
     {
      "occurrence_id": "wang400.v4.057",
      "title": "先用柯西分离出相邻比悬殊的情形",
      "rank": 2,
-     "score": 0.1723,
-     "reason": "两者都是正实数的循环相邻项分式不等式，但候选2在 sum a_i=1 下证 (sum a_i a_{i+1})(sum a_i/(a_{i+1}²+a_{i+1}))≥n/(n+1)，与 Wang 的左端及下界不同。"
+     "reason": "两者都是正实数的循环相邻项分式不等式，但候选2在 sum a_i=1 下证 (sum a_i a_{i+1})(sum a_i/(a_{i+1}²+a_{i+1}))≥n/(n+1)，与 Wang 的左端及下界不同。",
+     "similarity_score": 0.1723
     }
    ],
    "member_count": 2
@@ -2876,15 +2876,15 @@
      "occurrence_id": "wang400.v1.052",
      "title": "展开到二次项就够了",
      "rank": 3,
-     "score": 0.1239,
-     "reason": "同为涉及乘积与幂和的最优常数型对称不等式，但候选的约束和结论式均与王题不同。"
+     "reason": "同为涉及乘积与幂和的最优常数型对称不等式，但候选的约束和结论式均与王题不同。",
+     "similarity_score": 0.1239
     },
     {
      "occurrence_id": "wang400.v1.063",
      "title": "差的平方与乘积配成和的平方",
      "rank": 1,
-     "score": 0.1592,
-     "reason": "同为含乘积项的循环正实数最优常数问题，但候选为幂和与乘积之比，约束及目标式与王题不同。"
+     "reason": "同为含乘积项的循环正实数最优常数问题，但候选为幂和与乘积之比，约束及目标式与王题不同。",
+     "similarity_score": 0.1592
     }
    ],
    "member_count": 2
@@ -2900,15 +2900,15 @@
      "occurrence_id": "wang400.v1.067",
      "title": "用相邻尾和的立方差求和",
      "rank": 1,
-     "score": 0.1415,
-     "reason": "同为和为1的非负变量三次型最值，但候选目标是循环相邻三数乘积，王题是非相邻无序对的x_i²x_j和。"
+     "reason": "同为和为1的非负变量三次型最值，但候选目标是循环相邻三数乘积，王题是非相邻无序对的x_i²x_j和。",
+     "similarity_score": 0.1415
     },
     {
      "occurrence_id": "wang400.v2.075",
      "title": "数两个位置的公共邻点",
      "rank": 2,
-     "score": 0.0641,
-     "reason": "两者都是非负变量和为1时循环齐次对称和式的极值问题，但候选最大化∑x_ix_{i+1}x_{i+2}，王题估计带Legendre符号系数的∑_{i<j}((i−j)/p)x_ix_j。"
+     "reason": "两者都是非负变量和为1时循环齐次对称和式的极值问题，但候选最大化∑x_ix_{i+1}x_{i+2}，王题估计带Legendre符号系数的∑_{i<j}((i−j)/p)x_ix_j。",
+     "similarity_score": 0.0641
     }
    ],
    "member_count": 2
@@ -2924,15 +2924,15 @@
      "occurrence_id": "wang400.v2.057",
      "title": "在局部低点换一条切线",
      "rank": 1,
-     "score": 0.0858,
-     "reason": "两者都是正偶数n的循环最值问题，但候选在a_i≥0、∑a_i=1下最大化带循环距离平方权重的最小值配对和，王题在x_i∈[0,2]下最小化∑1/(x_i+|x_{i+1}−x_{i+2}|)。"
+     "reason": "两者都是正偶数n的循环最值问题，但候选在a_i≥0、∑a_i=1下最大化带循环距离平方权重的最小值配对和，王题在x_i∈[0,2]下最小化∑1/(x_i+|x_{i+1}−x_{i+2}|)。",
+     "similarity_score": 0.0858
     },
     {
      "occurrence_id": "wang400.v3.046",
      "title": "由两项之间的微调确定支集",
      "rank": 1,
-     "score": 0.2102,
-     "reason": "候选同为在非负a_i和为1的单纯形上最大化两两加权二次型a_i a_j，但权重是循环距离平方的min，而非(3/2)^{i+j}，且参数为一般正偶数n。"
+     "reason": "候选同为在非负a_i和为1的单纯形上最大化两两加权二次型a_i a_j，但权重是循环距离平方的min，而非(3/2)^{i+j}，且参数为一般正偶数n。",
+     "similarity_score": 0.2102
     }
    ],
    "member_count": 2
@@ -2948,15 +2948,15 @@
      "occurrence_id": "wang400.v1.010",
      "title": "把质量集中在相邻位置",
      "rank": 1,
-     "score": 0.1446,
-     "reason": "两者都求二次型的最值，但候选在带权交叉项构成的二次约束下求∑x_i的最值且x_i≥0，王题在∑x_i=0、x_i≥−1下求循环二次型∑x_ix_{i+1}的最值。"
+     "reason": "两者都求二次型的最值，但候选在带权交叉项构成的二次约束下求∑x_i的最值且x_i≥0，王题在∑x_i=0、x_i≥−1下求循环二次型∑x_ix_{i+1}的最值。",
+     "similarity_score": 0.1446
     },
     {
      "occurrence_id": "wang400.v1.012",
      "title": "正负两组各自分配平方和",
      "rank": 1,
-     "score": 0.1204,
-     "reason": "两者都在二次约束下求线性统计量的最值，但候选是带权交叉项的二次型等于1且x_i≥0，王题是∑a_i=0、∑a_i²=1下求∑|a_i|和max a_i的最值。"
+     "reason": "两者都在二次约束下求线性统计量的最值，但候选是带权交叉项的二次型等于1且x_i≥0，王题是∑a_i=0、∑a_i²=1下求∑|a_i|和max a_i的最值。",
+     "similarity_score": 0.1204
     }
    ],
    "member_count": 2
@@ -2972,15 +2972,15 @@
      "occurrence_id": "wang400.v2.010",
      "title": "平移最小项并保留最大项的余量",
      "rank": 2,
-     "score": 0.0805,
-     "reason": "候选CMO2011与r1同题，同样只共享循环二次型和M,m的题材，不是王题。"
+     "reason": "候选CMO2011与r1同题，同样只共享循环二次型和M,m的题材，不是王题。",
+     "similarity_score": 0.0805
     },
     {
      "occurrence_id": "wang400.v4.044",
      "title": "保留首尾两数，中间各项均分",
      "rank": 3,
-     "score": 0.0575,
-     "reason": "候选同样研究Σa_i²−Σa_ia_{i+1}的界，与王题的循环相邻乘积几何平均不等式不同。"
+     "reason": "候选同样研究Σa_i²−Σa_ia_{i+1}的界，与王题的循环相邻乘积几何平均不等式不同。",
+     "similarity_score": 0.0575
     }
    ],
    "member_count": 2
@@ -2996,8 +2996,8 @@
      "occurrence_id": "wang400.v2.009",
      "title": "相邻增量的奇偶分组",
      "rank": 5,
-     "score": 0.0411,
-     "reason": "候选同为单调非负长序列上的加权平方和二次型估计，但系数、约束与结论均不同。"
+     "reason": "候选同为单调非负长序列上的加权平方和二次型估计，但系数、约束与结论均不同。",
+     "similarity_score": 0.0411
     }
    ],
    "member_count": 1
@@ -3013,8 +3013,8 @@
      "occurrence_id": "wang400.v3.017",
      "title": "前缀和与四分之一圆",
      "rank": 4,
-     "score": 0.0558,
-     "reason": "候选与王题同为对任意n及序列求二次型的最佳常数，但候选是Σ(n−|i−j|)x_ix_j≥cΣx_i²的对实数最佳c，王题是(Σa_i²)(Σmax(i,j)a_ia_j)≥c(Σa_i)^4对正实数最佳c。"
+     "reason": "候选与王题同为对任意n及序列求二次型的最佳常数，但候选是Σ(n−|i−j|)x_ix_j≥cΣx_i²的对实数最佳c，王题是(Σa_i²)(Σmax(i,j)a_ia_j)≥c(Σa_i)^4对正实数最佳c。",
+     "similarity_score": 0.0558
     }
    ],
    "member_count": 1
@@ -3030,8 +3030,8 @@
      "occurrence_id": "wang400.v4.017",
      "title": "按立方差安排消项",
      "rank": 4,
-     "score": 0.0657,
-     "reason": "候选也是实数序列相邻差幂和的最优常数λ问题，但对象是经b_k=a_k+max(a_{k+1},a_{k+2})变换后的循环差且指数为2024，与王题加权平方根差估计不同。"
+     "reason": "候选也是实数序列相邻差幂和的最优常数λ问题，但对象是经b_k=a_k+max(a_{k+1},a_{k+2})变换后的循环差且指数为2024，与王题加权平方根差估计不同。",
+     "similarity_score": 0.0657
     }
    ],
    "member_count": 1
@@ -3047,8 +3047,8 @@
      "occurrence_id": "wang400.v1.089",
      "title": "用小数部分总和的整性",
      "rank": 1,
-     "score": 0.0615,
-     "reason": "候选同样研究对象为非整数正实数、涉及倒数和与取整选择，但候选在倒数和为1下选择整数b_i使倒数和≤C，与王题小数部分除以x_i的上下界不同。"
+     "reason": "候选同样研究对象为非整数正实数、涉及倒数和与取整选择，但候选在倒数和为1下选择整数b_i使倒数和≤C，与王题小数部分除以x_i的上下界不同。",
+     "similarity_score": 0.0615
     }
    ],
    "member_count": 1
@@ -3064,8 +3064,8 @@
      "occurrence_id": "wang400.v2.095",
      "title": "把每个复数配到最近的三次单位根",
      "rank": 2,
-     "score": 0.0444,
-     "reason": "两者都涉及复数与三次单位根或方程z^2+z+1=0的根，但候选是圆周上六点满足加权线性关系后证明等边三角形与距离等式，王题是零和约束下求∑|z_i^3−1|的最小值。"
+     "reason": "两者都涉及复数与三次单位根或方程z^2+z+1=0的根，但候选是圆周上六点满足加权线性关系后证明等边三角形与距离等式，王题是零和约束下求∑|z_i^3−1|的最小值。",
+     "similarity_score": 0.0444
     }
    ],
    "member_count": 1
@@ -3081,8 +3081,8 @@
      "occurrence_id": "wang400.v1.078",
      "title": "将五个数逐个推到区间两端",
      "rank": 3,
-     "score": 0.1434,
-     "reason": "同为四正数满足和与平方和约束时的倒数和最值，但候选为固定19和91求最大值，与王题五变量区间乘积不等式的结论不同。"
+     "reason": "同为四正数满足和与平方和约束时的倒数和最值，但候选为固定19和91求最大值，与王题五变量区间乘积不等式的结论不同。",
+     "similarity_score": 0.1434
     }
    ],
    "member_count": 1
@@ -3098,8 +3098,8 @@
      "occurrence_id": "wang400.v2.079",
      "title": "最大时集中，最小时补齐",
      "rank": 4,
-     "score": 0.0694,
-     "reason": "两者都是在多个线性约束下优化二次型的极值问题，但候选对递减、和0且平方和n(n−1)的n个实数求x_1+x_2的最值，王题对a_i∈[0,1]、b_i≥i且总和2023的两组变量求平方和的最值。"
+     "reason": "两者都是在多个线性约束下优化二次型的极值问题，但候选对递减、和0且平方和n(n−1)的n个实数求x_1+x_2的最值，王题对a_i∈[0,1]、b_i≥i且总和2023的两组变量求平方和的最值。",
+     "similarity_score": 0.0694
     }
    ],
    "member_count": 1
@@ -3115,8 +3115,8 @@
      "occurrence_id": "wang400.v1.003",
      "title": "把整性用在最小的两个数上",
      "rank": 5,
-     "score": 0.2027,
-     "reason": "两者都涉及正整数的倒数和条件并求x+y+z的最大值，但候选限定x,y,z为连续整数且条件是倒数和>1/45，王题条件是xyz=n(x+y+z)且不要求连续。"
+     "reason": "两者都涉及正整数的倒数和条件并求x+y+z的最大值，但候选限定x,y,z为连续整数且条件是倒数和>1/45，王题条件是xyz=n(x+y+z)且不要求连续。",
+     "similarity_score": 0.2027
     }
    ],
    "member_count": 1
@@ -3132,8 +3132,8 @@
      "occurrence_id": "wang400.v4.090",
      "title": "用弦线控制两个幂和",
      "rank": 5,
-     "score": 0.0299,
-     "reason": "两者都是 p,q 共轭时的 Hölder 型范数不等式，但候选5对有限支集 f,g 的最大卷积 h 证 Σh≥(Σf^p)^{1/p}(Σg^q)^{1/q}，Wang 对正数列 a_i,b_i 的乘积给带极值比 A,B 的上界，运算和方向不同。"
+     "reason": "两者都是 p,q 共轭时的 Hölder 型范数不等式，但候选5对有限支集 f,g 的最大卷积 h 证 Σh≥(Σf^p)^{1/p}(Σg^q)^{1/q}，Wang 对正数列 a_i,b_i 的乘积给带极值比 A,B 的上界，运算和方向不同。",
+     "similarity_score": 0.0299
     }
    ],
    "member_count": 1
@@ -3149,8 +3149,8 @@
      "occurrence_id": "wang400.v4.068",
      "title": "轮流选取原点，把各项化为实轴距离",
      "rank": 3,
-     "score": 0.1114,
-     "reason": "候选3也使用三角阵列及 a_ij+a_jk≤a_ik≤a_ij+a_jk+1，并额外研究稳定阵列由行和唯一确定；Wang 只用下半不等式证四次矩不等式，目标和条件均不同。"
+     "reason": "候选3也使用三角阵列及 a_ij+a_jk≤a_ik≤a_ij+a_jk+1，并额外研究稳定阵列由行和唯一确定；Wang 只用下半不等式证四次矩不等式，目标和条件均不同。",
+     "similarity_score": 0.1114
     }
    ],
    "member_count": 1
@@ -3166,8 +3166,8 @@
      "occurrence_id": "wang400.v4.014",
      "title": "把三次式归结为一个大数和若干相等小数",
      "rank": 4,
-     "score": 0.0783,
-     "reason": "候选也在平方和固定下研究三次对称和与三角形成立条件的阈值，但平方和为24、维数为17并含一次项Σa_i，与王题n元立方和的固定系数上界不同。"
+     "reason": "候选也在平方和固定下研究三次对称和与三角形成立条件的阈值，但平方和为24、维数为17并含一次项Σa_i，与王题n元立方和的固定系数上界不同。",
+     "similarity_score": 0.0783
     }
    ],
    "member_count": 1
@@ -3183,8 +3183,8 @@
      "occurrence_id": "wang400.v1.078",
      "title": "将五个数逐个推到区间两端",
      "rank": 5,
-     "score": 0.1074,
-     "reason": "同为四个正数的幂和与倒数和比较的最优指数问题，但候选乘积为1且求使Σa^x≥Σ1/a成立的最小x，王题五变量受上下界约束证乘积类型上界。"
+     "reason": "同为四个正数的幂和与倒数和比较的最优指数问题，但候选乘积为1且求使Σa^x≥Σ1/a成立的最小x，王题五变量受上下界约束证乘积类型上界。",
+     "similarity_score": 0.1074
     }
    ],
    "member_count": 1
@@ -3200,8 +3200,8 @@
      "occurrence_id": "wang400.v4.027",
      "title": "按加权几何平均分两种情形",
      "rank": 4,
-     "score": 0.0798,
-     "reason": "候选也含参数k与a_i^k的幂权优化，但以a_1≥…≥a_n、Σa_i=1及c前缀和≤m^k为约束最大化Σc_i a_i^k，与王题乘积极1的循环分式和不同。"
+     "reason": "候选也含参数k与a_i^k的幂权优化，但以a_1≥…≥a_n、Σa_i=1及c前缀和≤m^k为约束最大化Σc_i a_i^k，与王题乘积极1的循环分式和不同。",
+     "similarity_score": 0.0798
     }
    ],
    "member_count": 1
@@ -3217,8 +3217,8 @@
      "occurrence_id": "wang400.v4.011",
      "title": "把幂平均的差写成正权矩",
      "rank": 5,
-     "score": 0.0309,
-     "reason": "候选也研究平方偏差型矩的界，但对象是二项变换S_k及其离均差平方和并给4/45(S_n−S0)²上界，与王题加权幂矩乘积不等式不同。"
+     "reason": "候选也研究平方偏差型矩的界，但对象是二项变换S_k及其离均差平方和并给4/45(S_n−S0)²上界，与王题加权幂矩乘积不等式不同。",
+     "similarity_score": 0.0309
     }
    ],
    "member_count": 1
@@ -3234,8 +3234,8 @@
      "occurrence_id": "wang400.v1.007",
      "title": "让前缀和逐个消去",
      "rank": 1,
-     "score": 0.1204,
-     "reason": "两者都以正数及其前缀乘积/前缀和构造不等式，但候选在乘积为1时证明含前缀乘积的分式和下界，王题是最小化前缀和之积除以√(a_1…a_n)。"
+     "reason": "两者都以正数及其前缀乘积/前缀和构造不等式，但候选在乘积为1时证明含前缀乘积的分式和下界，王题是最小化前缀和之积除以√(a_1…a_n)。",
+     "similarity_score": 0.1204
     }
    ],
    "member_count": 1
@@ -3251,8 +3251,8 @@
      "occurrence_id": "wang400.v4.056",
      "title": "用两个大子集的交集过渡",
      "rank": 4,
-     "score": 0.0288,
-     "reason": "两者都涉及子集的算术平均值，但候选4统计平均值落在某个 x_j 附近的子集并证明至少有 2^{n−3} 个，Wang 对全体 k 子集比较算术均值的几何平均与几何均值的平均，任务不同。"
+     "reason": "两者都涉及子集的算术平均值，但候选4统计平均值落在某个 x_j 附近的子集并证明至少有 2^{n−3} 个，Wang 对全体 k 子集比较算术均值的几何平均与几何均值的平均，任务不同。",
+     "similarity_score": 0.0288
     }
    ],
    "member_count": 1
@@ -3268,8 +3268,8 @@
      "occurrence_id": "wang400.v4.085",
      "title": "将导数写成两个离均差的乘积和",
      "rank": 4,
-     "score": 0.03,
-     "reason": "两者都研究含 x^n 与 (1−x)^n 且分母含 x(1−x) 的表达式，但候选4求商 (1−x^n−(1−x)^n)/(x(1−x)^n+(1−x)x^n) 在(0,1)上的最大值，Wang 对一般 Bernstein 多项式系数证导数平方界，任务不同。"
+     "reason": "两者都研究含 x^n 与 (1−x)^n 且分母含 x(1−x) 的表达式，但候选4求商 (1−x^n−(1−x)^n)/(x(1−x)^n+(1−x)x^n) 在(0,1)上的最大值，Wang 对一般 Bernstein 多项式系数证导数平方界，任务不同。",
+     "similarity_score": 0.03
     }
    ],
    "member_count": 1
@@ -3285,8 +3285,8 @@
      "occurrence_id": "wang400.v2.063",
      "title": "固定首项，缩放余项",
      "rank": 1,
-     "score": 0.1243,
-     "reason": "两者都考察正变量下若干‘平方除以尾部之和’的最优常数，但候选是固定[a,b]区间内循环x_i^2/x_{i+1}和的最大值，王题是存在性和∑x_i^2/(x_i+...+x_n)的统一上界。"
+     "reason": "两者都考察正变量下若干‘平方除以尾部之和’的最优常数，但候选是固定[a,b]区间内循环x_i^2/x_{i+1}和的最大值，王题是存在性和∑x_i^2/(x_i+...+x_n)的统一上界。",
+     "similarity_score": 0.1243
     }
    ],
    "member_count": 1
@@ -3302,8 +3302,8 @@
      "occurrence_id": "wang400.v1.016",
      "title": "用最大坐标消去一组变量",
      "rank": 2,
-     "score": 0.0627,
-     "reason": "两者都在非负变量和为1时最大化循环多线性型，但候选只求∑x_ix_{i+1}x_{i+2}的最大值，王题还含任意非负权重a_i的线性项∑a_ix_i和乘积项C∏x_i。"
+     "reason": "两者都在非负变量和为1时最大化循环多线性型，但候选只求∑x_ix_{i+1}x_{i+2}的最大值，王题还含任意非负权重a_i的线性项∑a_ix_i和乘积项C∏x_i。",
+     "similarity_score": 0.0627
     }
    ],
    "member_count": 1
@@ -3319,8 +3319,8 @@
      "occurrence_id": "wang400.v4.069",
      "title": "相邻单位根处的变号",
      "rank": 1,
-     "score": 0.1089,
-     "reason": "两者都证明某个具体系数多项式的全部或大量根位于单位圆上，但候选1的权重为 C(n,k)λ^{k(n−k)}，Wang 的系数为 Legendre 符号(k/p)，是不同多项式及不同根数结论。"
+     "reason": "两者都证明某个具体系数多项式的全部或大量根位于单位圆上，但候选1的权重为 C(n,k)λ^{k(n−k)}，Wang 的系数为 Legendre 符号(k/p)，是不同多项式及不同根数结论。",
+     "similarity_score": 0.1089
     }
    ],
    "member_count": 1
@@ -3336,8 +3336,8 @@
      "occurrence_id": "wang400.v1.085",
      "title": "用共同倍数把最小公倍数反转",
      "rank": 4,
-     "score": 0.0647,
-     "reason": "候选也以n个不同正整数的子集最小公倍数比较为对象，但要求对两两相交的给定集合族构造使内部lcm大于补集lcm，与王题保证某对lcm≥c min不同。"
+     "reason": "候选也以n个不同正整数的子集最小公倍数比较为对象，但要求对两两相交的给定集合族构造使内部lcm大于补集lcm，与王题保证某对lcm≥c min不同。",
+     "similarity_score": 0.0647
     }
    ],
    "member_count": 1
@@ -3353,8 +3353,8 @@
      "occurrence_id": "wang400.v4.069",
      "title": "相邻单位根处的变号",
      "rank": 4,
-     "score": 0.0873,
-     "reason": "两者都是研究整系数多项式的单位根型因式或单位圆上根的多寡，但候选4证 (X^{2^n−1}−1)/(X−1)−X^n 有形如 X^p+1 的因式并讨论 n=7 的整数系数因式，Wang 证 Legendre 符号多项式至少 (p−1)/2 个模1根，任务不同。"
+     "reason": "两者都是研究整系数多项式的单位根型因式或单位圆上根的多寡，但候选4证 (X^{2^n−1}−1)/(X−1)−X^n 有形如 X^p+1 的因式并讨论 n=7 的整数系数因式，Wang 证 Legendre 符号多项式至少 (p−1)/2 个模1根，任务不同。",
+     "similarity_score": 0.0873
     }
    ],
    "member_count": 1
@@ -3370,8 +3370,8 @@
      "occurrence_id": "wang400.v3.046",
      "title": "由两项之间的微调确定支集",
      "rank": 3,
-     "score": 0.1484,
-     "reason": "候选是n为正偶数时循环距离平方权重的二次型最大问题（与第1条同题），和王题指数权重二次型同属一类但并非同一权重族。"
+     "reason": "候选是n为正偶数时循环距离平方权重的二次型最大问题（与第1条同题），和王题指数权重二次型同属一类但并非同一权重族。",
+     "similarity_score": 0.1484
     }
    ],
    "member_count": 1
@@ -3387,8 +3387,8 @@
      "occurrence_id": "wang400.v2.096",
      "title": "在差的分解中引入共轭",
      "rank": 3,
-     "score": 0.0618,
-     "reason": "两者都是复数的模长不等式，但候选在|x|^2+|y|^2+|z|^2=1下证明|x^3+y^3+z^3−3xyz|≤1，王题证明带归一化因子的d(x,y)满足三角不等式。"
+     "reason": "两者都是复数的模长不等式，但候选在|x|^2+|y|^2+|z|^2=1下证明|x^3+y^3+z^3−3xyz|≤1，王题证明带归一化因子的d(x,y)满足三角不等式。",
+     "similarity_score": 0.0618
     }
    ],
    "member_count": 1
@@ -3404,8 +3404,8 @@
      "occurrence_id": "wang400.v1.090",
      "title": "固定两项之和后考察它们的积",
      "rank": 3,
-     "score": 0.0507,
-     "reason": "候选同为和为2n的正变量乘积与部分乘积的对称不等式，但候选结论为部分乘积和≤全乘积，与王题乘积乘倒数和≤3不同。"
+     "reason": "候选同为和为2n的正变量乘积与部分乘积的对称不等式，但候选结论为部分乘积和≤全乘积，与王题乘积乘倒数和≤3不同。",
+     "similarity_score": 0.0507
     }
    ],
    "member_count": 1
@@ -3421,8 +3421,8 @@
      "occurrence_id": "wang400.v1.007",
      "title": "让前缀和逐个消去",
      "rank": 5,
-     "score": 0.1182,
-     "reason": "两者都以a_i前缀和为核心，但候选在总和2^n−1下最小化∑a_i/(1+a_1+…+a_{i−1})，王题最小化∏(1+a_1+…+a_i)/√(a_1…a_n)，目标结构不同。"
+     "reason": "两者都以a_i前缀和为核心，但候选在总和2^n−1下最小化∑a_i/(1+a_1+…+a_{i−1})，王题最小化∏(1+a_1+…+a_i)/√(a_1…a_n)，目标结构不同。",
+     "similarity_score": 0.1182
     }
    ],
    "member_count": 1
@@ -3438,8 +3438,8 @@
      "occurrence_id": "wang400.v2.058",
      "title": "把最小值核写成尾和平方",
      "rank": 1,
-     "score": 0.0464,
-     "reason": "两者都涉及由max{a_i,a_j}或max/min比构成的特殊核矩阵，但候选只问max核矩阵的秩等于不同a_i的个数，王题是关于min/max核的二次型归一化后逐坐标上界。"
+     "reason": "两者都涉及由max{a_i,a_j}或max/min比构成的特殊核矩阵，但候选只问max核矩阵的秩等于不同a_i的个数，王题是关于min/max核的二次型归一化后逐坐标上界。",
+     "similarity_score": 0.0464
     }
    ],
    "member_count": 1
@@ -3455,8 +3455,8 @@
      "occurrence_id": "wang400.v3.050",
      "title": "超可加性与前缀总和",
      "rank": 4,
-     "score": 0.0583,
-     "reason": "候选与王题同为研究a_{i+j}与a_i+a_j之间的大小关系（候选为a_{i+j}≤a_i+a_j的次可加性，王题为反向的i+j≤n时a_i+a_j≤a_{i+j}），但候选证明Σa_k/k≥a_n，王题求∏a_i/(Σa_i)^n的最大值，条件方向与结论都不同。"
+     "reason": "候选与王题同为研究a_{i+j}与a_i+a_j之间的大小关系（候选为a_{i+j}≤a_i+a_j的次可加性，王题为反向的i+j≤n时a_i+a_j≤a_{i+j}），但候选证明Σa_k/k≥a_n，王题求∏a_i/(Σa_i)^n的最大值，条件方向与结论都不同。",
+     "similarity_score": 0.0583
     }
    ],
    "member_count": 1
@@ -3472,8 +3472,8 @@
      "occurrence_id": "wang400.v1.007",
      "title": "让前缀和逐个消去",
      "rank": 4,
-     "score": 0.1187,
-     "reason": "两者都使用变量与其余变量之和的分式结构，但候选在正实数和1下证明∑a_i/(1+∑其他a_j)≥n/(2n−1)，王题最小化前缀和乘积除以√∏a_i。"
+     "reason": "两者都使用变量与其余变量之和的分式结构，但候选在正实数和1下证明∑a_i/(1+∑其他a_j)≥n/(2n−1)，王题最小化前缀和乘积除以√∏a_i。",
+     "similarity_score": 0.1187
     }
    ],
    "member_count": 1
@@ -3489,8 +3489,8 @@
      "occurrence_id": "wang400.v1.078",
      "title": "将五个数逐个推到区间两端",
      "rank": 4,
-     "score": 0.1352,
-     "reason": "同为含1/(a_i+1)型倒数和与两两乘积和的代数不等式，但候选四个非负变量并以倒数和为3，王题五个正数在区间约束下控制总和乘倒数和。"
+     "reason": "同为含1/(a_i+1)型倒数和与两两乘积和的代数不等式，但候选四个非负变量并以倒数和为3，王题五个正数在区间约束下控制总和乘倒数和。",
+     "similarity_score": 0.1352
     }
    ],
    "member_count": 1
@@ -3506,8 +3506,8 @@
      "occurrence_id": "wang400.v2.058",
      "title": "把最小值核写成尾和平方",
      "rank": 2,
-     "score": 0.0425,
-     "reason": "两者都是实变量的对称核二次型问题，但候选断言核1/(i+j−1)的二次型非负，王题在核min(a_i,a_j)/max(a_i,a_j)和归一化条件下证明各x_i^2上界。"
+     "reason": "两者都是实变量的对称核二次型问题，但候选断言核1/(i+j−1)的二次型非负，王题在核min(a_i,a_j)/max(a_i,a_j)和归一化条件下证明各x_i^2上界。",
+     "similarity_score": 0.0425
     }
    ],
    "member_count": 1
@@ -3523,8 +3523,8 @@
      "occurrence_id": "wang400.v1.017",
      "title": "减去条件的适当倍数",
      "rank": 5,
-     "score": 0.0804,
-     "reason": "两者都在实数和为零时研究相邻乘积型二次式，但候选求使路径和∑_{i=1}^{n−1}a_ia_{i+1}≤0恒成立的整数n，王题在∑ia_i=0下求(∑a_i)²≤λ∑a_i²的最优λ。"
+     "reason": "两者都在实数和为零时研究相邻乘积型二次式，但候选求使路径和∑_{i=1}^{n−1}a_ia_{i+1}≤0恒成立的整数n，王题在∑ia_i=0下求(∑a_i)²≤λ∑a_i²的最优λ。",
+     "similarity_score": 0.0804
     }
    ],
    "member_count": 1
@@ -3540,8 +3540,8 @@
      "occurrence_id": "wang400.v1.030",
      "title": "把部分和的余量也写成递推",
      "rank": 4,
-     "score": 0.1169,
-     "reason": "两者都研究递推数列项的性质，但候选的整数列定义为a_{n+1}为部分和的最大质因数并求a_{100}，王题是二阶线性递推的部分和上界。"
+     "reason": "两者都研究递推数列项的性质，但候选的整数列定义为a_{n+1}为部分和的最大质因数并求a_{100}，王题是二阶线性递推的部分和上界。",
+     "similarity_score": 0.1169
     }
    ],
    "member_count": 1
@@ -3557,8 +3557,8 @@
      "occurrence_id": "wang400.v4.076",
      "title": "用奇偶性限制相邻元素的间隔",
      "rank": 5,
-     "score": 0.03,
-     "reason": "两者都研究把正整数表示为受限加数之和的分拆计数，但候选5的是 2 的幂分拆函数 f(n) 并证 f(2^n) 的双指数界，Wang 对一般无限集 D 研究 P(D,n) 最终为偶数时 |D(x)| 的下界，任务不同。"
+     "reason": "两者都研究把正整数表示为受限加数之和的分拆计数，但候选5的是 2 的幂分拆函数 f(n) 并证 f(2^n) 的双指数界，Wang 对一般无限集 D 研究 P(D,n) 最终为偶数时 |D(x)| 的下界，任务不同。",
+     "similarity_score": 0.03
     }
    ],
    "member_count": 1
@@ -3574,8 +3574,8 @@
      "occurrence_id": "wang400.v2.054",
      "title": "用最大项控制所有差",
      "rank": 1,
-     "score": 0.0959,
-     "reason": "两者都是非负实数的对称配对不等式，但候选估计∑x_ix_j(x_i^2+x_j^2)并求最小四次齐次常数，王题估计∑x_ix_j|x_i−x_j|并给出4/27的三次界。"
+     "reason": "两者都是非负实数的对称配对不等式，但候选估计∑x_ix_j(x_i^2+x_j^2)并求最小四次齐次常数，王题估计∑x_ix_j|x_i−x_j|并给出4/27的三次界。",
+     "similarity_score": 0.0959
     }
    ],
    "member_count": 1
@@ -3591,8 +3591,8 @@
      "occurrence_id": "wang400.v3.058",
      "title": "正和数对必相交",
      "rank": 5,
-     "score": 0.0513,
-     "reason": "IMO 2021第2题与本题同含两两和的绝对值比较：它证ΣΣ√|x_i−x_j|≤ΣΣ√|x_i+x_j|，与本题在四元约束下求Σ|a_i+a_j|最大值不同。"
+     "reason": "IMO 2021第2题与本题同含两两和的绝对值比较：它证ΣΣ√|x_i−x_j|≤ΣΣ√|x_i+x_j|，与本题在四元约束下求Σ|a_i+a_j|最大值不同。",
+     "similarity_score": 0.0513
     }
    ],
    "member_count": 1
@@ -3608,8 +3608,8 @@
      "occurrence_id": "wang400.v1.086",
      "title": "五个方向中找两条不共端点的边",
      "rank": 4,
-     "score": 0.1366,
-     "reason": "候选同用a²+b²、c²+d²与ac+bd的恒等结构，但结论是xy−z²=1时两平方和的表示存在性而非实数不等式。"
+     "reason": "候选同用a²+b²、c²+d²与ac+bd的恒等结构，但结论是xy−z²=1时两平方和的表示存在性而非实数不等式。",
+     "similarity_score": 0.1366
     }
    ],
    "member_count": 1
@@ -3625,8 +3625,8 @@
      "occurrence_id": "wang400.v2.049",
      "title": "先检查符号，再讨论循环三次和",
      "rank": 4,
-     "score": 0.2361,
-     "reason": "候选同为循环三次乘积型不等式Σx_i²/(x_i²+x_{i+1}x_{i+2})≤n−1，但形式与王题不同。"
+     "reason": "候选同为循环三次乘积型不等式Σx_i²/(x_i²+x_{i+1}x_{i+2})≤n−1，但形式与王题不同。",
+     "similarity_score": 0.2361
     }
    ],
    "member_count": 1
@@ -3642,8 +3642,8 @@
      "occurrence_id": "wang400.v4.013",
      "title": "两次使用零和数列的四次矩界",
      "rank": 5,
-     "score": 0.0197,
-     "reason": "候选同样在平方和约束下最大化四次齐次对称和，但对象是Σ_{u<v}(a_u+a_v)^4而非王题双随机矩阵的交替差四次和。"
+     "reason": "候选同样在平方和约束下最大化四次齐次对称和，但对象是Σ_{u<v}(a_u+a_v)^4而非王题双随机矩阵的交替差四次和。",
+     "similarity_score": 0.0197
     }
    ],
    "member_count": 1
@@ -3659,8 +3659,8 @@
      "occurrence_id": "wang400.v1.008",
      "title": "指数相差二的连锁约分",
      "rank": 5,
-     "score": 0.0971,
-     "reason": "两者都在a_i>0且∏a_i=1下给∏(1+a_i)型下界，但候选是无权的∏(1+a_i)≥2^n，王题是带权∏_{k=2}^n(1+a_k)^k>n^n(n−1)^{n−1}/4^{n−1}，指数与常数不同。"
+     "reason": "两者都在a_i>0且∏a_i=1下给∏(1+a_i)型下界，但候选是无权的∏(1+a_i)≥2^n，王题是带权∏_{k=2}^n(1+a_k)^k>n^n(n−1)^{n−1}/4^{n−1}，指数与常数不同。",
+     "similarity_score": 0.0971
     }
    ],
    "member_count": 1
@@ -3676,8 +3676,8 @@
      "occurrence_id": "wang400.v4.017",
      "title": "按立方差安排消项",
      "rank": 2,
-     "score": 0.0978,
-     "reason": "候选同问对所有严格递增的0=x_0<…<x_n的最优常数，但结论为Σ1/(x_i−x_{i−1})≥aΣ(i+1)/x_i，与王题的目标式不同。"
+     "reason": "候选同问对所有严格递增的0=x_0<…<x_n的最优常数，但结论为Σ1/(x_i−x_{i−1})≥aΣ(i+1)/x_i，与王题的目标式不同。",
+     "similarity_score": 0.0978
     }
    ],
    "member_count": 1
@@ -3693,8 +3693,8 @@
      "occurrence_id": "wang400.v4.048",
      "title": "按前缀平方和调整估计",
      "rank": 5,
-     "score": 0.0652,
-     "reason": "候选也讨论非递增正实数列的连续项和，但把索引分成k个集合使最小块和与最小加权尾和比较，与王题带平方根前缀平方和的表达式不同。"
+     "reason": "候选也讨论非递增正实数列的连续项和，但把索引分成k个集合使最小块和与最小加权尾和比较，与王题带平方根前缀平方和的表达式不同。",
+     "similarity_score": 0.0652
     }
    ],
    "member_count": 1
@@ -3710,8 +3710,8 @@
      "occurrence_id": "wang400.v4.003",
      "title": "循环相关和的对称性",
      "rank": 2,
-     "score": 0.0696,
-     "reason": "候选也以循环连续和的零条件确定可能的窗口长度，但任务是判定实数列是否全零而非求S1Sn的最大值，属相关不同题。"
+     "reason": "候选也以循环连续和的零条件确定可能的窗口长度，但任务是判定实数列是否全零而非求S1Sn的最大值，属相关不同题。",
+     "similarity_score": 0.0696
     }
    ],
    "member_count": 1
@@ -3727,8 +3727,8 @@
      "occurrence_id": "wang400.v4.032",
      "title": "半整数处的舍入方向",
      "rank": 1,
-     "score": 0.1115,
-     "reason": "候选也采用小数部分为1/2时向下取整的最近整数函数f，但求使f(na)+f(nb)+f(nc)=n对所有整数n成立的有理数三元组，并非王题的二次型最大值。"
+     "reason": "候选也采用小数部分为1/2时向下取整的最近整数函数f，但求使f(na)+f(nb)+f(nc)=n对所有整数n成立的有理数三元组，并非王题的二次型最大值。",
+     "similarity_score": 0.1115
     }
    ],
    "member_count": 1
@@ -3744,8 +3744,8 @@
      "occurrence_id": "wang400.v4.040",
      "title": "四点化为三点的周边乘积",
      "rank": 4,
-     "score": 0.0859,
-     "reason": "候选也研究单位圆上多个复数的模与和|z_i+z_j|，但条件为三个模1复数的倒数和等式及锐角三角形必等边，与王题四复数的距离乘积上界不同。"
+     "reason": "候选也研究单位圆上多个复数的模与和|z_i+z_j|，但条件为三个模1复数的倒数和等式及锐角三角形必等边，与王题四复数的距离乘积上界不同。",
+     "similarity_score": 0.0859
     }
    ],
    "member_count": 1
@@ -3761,8 +3761,8 @@
      "occurrence_id": "wang400.v4.003",
      "title": "循环相关和的对称性",
      "rank": 5,
-     "score": 0.0604,
-     "reason": "候选也研究实数序列两两乘积和的界，但条件为Σx=0、Σx²=1并证明存在x_ix_j≤−1/n，与王题和为1及S1Sn最大值不同。"
+     "reason": "候选也研究实数序列两两乘积和的界，但条件为Σx=0、Σx²=1并证明存在x_ix_j≤−1/n，与王题和为1及S1Sn最大值不同。",
+     "similarity_score": 0.0604
     }
    ],
    "member_count": 1
@@ -3778,8 +3778,8 @@
      "occurrence_id": "wang400.v4.071",
      "title": "按最大函数值截断递推",
      "rank": 5,
-     "score": 0.0578,
-     "reason": "两者都含映射的二重复合 f(f(x)) 并给不等式或下界，但候选5在 R+ 上由 f(f(x))+x=f(2x) 证 f(x)≥x，Wang 在有限集上由 f(f(x))+f(x)≥301+x 求 Σf(x) 的最小值，任务不同。"
+     "reason": "两者都含映射的二重复合 f(f(x)) 并给不等式或下界，但候选5在 R+ 上由 f(f(x))+x=f(2x) 证 f(x)≥x，Wang 在有限集上由 f(f(x))+f(x)≥301+x 求 Σf(x) 的最小值，任务不同。",
+     "similarity_score": 0.0578
     }
    ],
    "member_count": 1
@@ -3795,8 +3795,8 @@
      "occurrence_id": "wang400.v2.066",
      "title": "从共轭根得到乘法阶",
      "rank": 2,
-     "score": 0.0948,
-     "reason": "两者都是二阶线性递推数列的算术性质探究，但候选改为x_1=2、x_2=7、x_{n+1}=4x_n−x_{n−1}并问数列是否含完全平方数，未涉及x_p的质因子下界。"
+     "reason": "两者都是二阶线性递推数列的算术性质探究，但候选改为x_1=2、x_2=7、x_{n+1}=4x_n−x_{n−1}并问数列是否含完全平方数，未涉及x_p的质因子下界。",
+     "similarity_score": 0.0948
     }
    ],
    "member_count": 1
@@ -3812,8 +3812,8 @@
      "occurrence_id": "wang400.v4.098",
      "title": "用等差权余弦和留下一个平方",
      "rank": 4,
-     "score": 0.06,
-     "reason": "两者都是含 cos(kx) 型项、系数随 k 衰减的三角和，但候选4取几何权 1/2^{k−1} 和相位 a_k，并由两个零点推出其差为 π 的整数倍，Wang 取 1/k 权且证 f(x)>0，权重与结论均不同。"
+     "reason": "两者都是含 cos(kx) 型项、系数随 k 衰减的三角和，但候选4取几何权 1/2^{k−1} 和相位 a_k，并由两个零点推出其差为 π 的整数倍，Wang 取 1/k 权且证 f(x)>0，权重与结论均不同。",
+     "similarity_score": 0.06
     }
    ],
    "member_count": 1
@@ -3829,8 +3829,8 @@
      "occurrence_id": "wang400.v3.060",
      "title": "随机平移到整数格",
      "rank": 1,
-     "score": 0.0873,
-     "reason": "同用x_i+y_i=1的互补条件，但该题证(1−∏x_i)^m+∏(1−y_i^m)>1，与本题求Σmin{|x_i+y_j|,|x_j+y_i|}最小值不同。"
+     "reason": "同用x_i+y_i=1的互补条件，但该题证(1−∏x_i)^m+∏(1−y_i^m)>1，与本题求Σmin{|x_i+y_j|,|x_j+y_i|}最小值不同。",
+     "similarity_score": 0.0873
     }
    ],
    "member_count": 1
@@ -3846,8 +3846,8 @@
      "occurrence_id": "wang400.v2.049",
      "title": "先检查符号，再讨论循环三次和",
      "rank": 5,
-     "score": 0.216,
-     "reason": "候选同为循环连续乘积和的问题（±1的四项积和为零），但对象与结论与王题不同。"
+     "reason": "候选同为循环连续乘积和的问题（±1的四项积和为零），但对象与结论与王题不同。",
+     "similarity_score": 0.216
     }
    ],
    "member_count": 1
@@ -3863,8 +3863,8 @@
      "occurrence_id": "wang400.v4.012",
      "title": "通分后按基本对称式比较",
      "rank": 4,
-     "score": 0.0727,
-     "reason": "候选也是正数x_i之和为1时的分式求和不等式，但讨论Σx_i/(√前缀√后缀)介于1和π/2之间，与王题乘积为1及Σ(1+Σx)/(1+nx_i)≥Σx_i不同。"
+     "reason": "候选也是正数x_i之和为1时的分式求和不等式，但讨论Σx_i/(√前缀√后缀)介于1和π/2之间，与王题乘积为1及Σ(1+Σx)/(1+nx_i)≥Σx_i不同。",
+     "similarity_score": 0.0727
     }
    ],
    "member_count": 1
@@ -3880,8 +3880,8 @@
      "occurrence_id": "wang400.v1.064",
      "title": "为三项递推选取有界权数",
      "rank": 4,
-     "score": 0.0586,
-     "reason": "同为实数列的相邻差型不等式，但候选由零和与最大项平方求相邻差平方和下界，王题用三项递推误差的绝对值和控制端点差。"
+     "reason": "同为实数列的相邻差型不等式，但候选由零和与最大项平方求相邻差平方和下界，王题用三项递推误差的绝对值和控制端点差。",
+     "similarity_score": 0.0586
     }
    ],
    "member_count": 1
@@ -3897,8 +3897,8 @@
      "occurrence_id": "wang400.v2.016",
      "title": "找两列格点的最近距离",
      "rank": 5,
-     "score": 0.0605,
-     "reason": "候选同为实数取整与整数平移的误差控制不等式，但候选是单数列方差界，王题是二线性形式的联合逼近。"
+     "reason": "候选同为实数取整与整数平移的误差控制不等式，但候选是单数列方差界，王题是二线性形式的联合逼近。",
+     "similarity_score": 0.0605
     }
    ],
    "member_count": 1
@@ -3914,8 +3914,8 @@
      "occurrence_id": "wang400.v4.040",
      "title": "四点化为三点的周边乘积",
      "rank": 5,
-     "score": 0.0859,
-     "reason": "候选也是模长不超过1的复数间距离的模不等式，讨论三次方程根w_1,w_2与z_j的距离不超过1，与王题四点两两距离乘积上界不同。"
+     "reason": "候选也是模长不超过1的复数间距离的模不等式，讨论三次方程根w_1,w_2与z_j的距离不超过1，与王题四点两两距离乘积上界不同。",
+     "similarity_score": 0.0859
     }
    ],
    "member_count": 1
@@ -3931,8 +3931,8 @@
      "occurrence_id": "wang400.v4.043",
      "title": "按共同高度分层",
      "rank": 1,
-     "score": 0.0665,
-     "reason": "候选也围绕核ab/(a+b)证明(Σa)(Σb)≥(Σ(a+b))(Σab/(a+b))，与王题含平方项、排序与平衡条件的λ_n极值不同。"
+     "reason": "候选也围绕核ab/(a+b)证明(Σa)(Σb)≥(Σ(a+b))(Σab/(a+b))，与王题含平方项、排序与平衡条件的λ_n极值不同。",
+     "similarity_score": 0.0665
     }
    ],
    "member_count": 1
@@ -3948,8 +3948,8 @@
      "occurrence_id": "wang400.v2.094",
      "title": "先证明两个复数的不等式",
      "rank": 2,
-     "score": 0.0364,
-     "reason": "两者都是复数模长不等式的证明，但候选在逐符号和比较条件下推出∑|z_i|^2≤∑|w_i|^2，王题涉及|1+z_k|与|1+z_iz_j|及∑|z_k|的比较。"
+     "reason": "两者都是复数模长不等式的证明，但候选在逐符号和比较条件下推出∑|z_i|^2≤∑|w_i|^2，王题涉及|1+z_k|与|1+z_iz_j|及∑|z_k|的比较。",
+     "similarity_score": 0.0364
     }
    ],
    "member_count": 1
@@ -3965,8 +3965,8 @@
      "occurrence_id": "wang400.v1.080",
      "title": "用连接两端的直线控制平方",
      "rank": 2,
-     "score": 0.0762,
-     "reason": "同为非负实数满足线性矩约束的最优化，但候选固定四个变量的三条矩方程并证明各变量≤2，与王题n变量两条约束下Σi²x_i最大不同。"
+     "reason": "同为非负实数满足线性矩约束的最优化，但候选固定四个变量的三条矩方程并证明各变量≤2，与王题n变量两条约束下Σi²x_i最大不同。",
+     "similarity_score": 0.0762
     }
    ],
    "member_count": 1
@@ -3982,8 +3982,8 @@
      "occurrence_id": "wang400.v1.061",
      "title": "按无平方因子的约数计数",
      "rank": 1,
-     "score": 0.1371,
-     "reason": "候选沿用不同质因子个数w(n)的定义，但结论是相邻三项严格递增的无穷组存在性，与王题的区间和比较不同。"
+     "reason": "候选沿用不同质因子个数w(n)的定义，但结论是相邻三项严格递增的无穷组存在性，与王题的区间和比较不同。",
+     "similarity_score": 0.1371
     }
    ],
    "member_count": 1
@@ -3999,8 +3999,8 @@
      "occurrence_id": "wang400.v2.074",
      "title": "把大小配对的偏差折算为路程",
      "rank": 2,
-     "score": 0.1214,
-     "reason": "两者都是10个正变量循环相邻比值或乘积的最值问题，但候选求正实数a_i下∑⌊7a_i/(a_i+a_{i+1})⌋的最小值，王题只对互异正整数求和为100时的相邻乘积和最小化。"
+     "reason": "两者都是10个正变量循环相邻比值或乘积的最值问题，但候选求正实数a_i下∑⌊7a_i/(a_i+a_{i+1})⌋的最小值，王题只对互异正整数求和为100时的相邻乘积和最小化。",
+     "similarity_score": 0.1214
     }
    ],
    "member_count": 1
@@ -4016,8 +4016,8 @@
      "occurrence_id": "wang400.v4.009",
      "title": "用区间重叠表示折线",
      "rank": 2,
-     "score": 0.157,
-     "reason": "候选也研究两两和|x_i+x_j|的和，但结论是它不小于nΣ|x_i|，与王题平方根距离和的比较不同。"
+     "reason": "候选也研究两两和|x_i+x_j|的和，但结论是它不小于nΣ|x_i|，与王题平方根距离和的比较不同。",
+     "similarity_score": 0.157
     }
    ],
    "member_count": 1
@@ -4033,8 +4033,8 @@
      "occurrence_id": "wang400.v4.076",
      "title": "用奇偶性限制相邻元素的间隔",
      "rank": 1,
-     "score": 0.0505,
-     "reason": "两者都计数正整数按指定加数的分解数，但候选1计奇数之和的有序表示个数，Wang 的 P(D,n) 是集合 D 的不计次序分拆并研究其终段为偶数的限制，任务与结论不同。"
+     "reason": "两者都计数正整数按指定加数的分解数，但候选1计奇数之和的有序表示个数，Wang 的 P(D,n) 是集合 D 的不计次序分拆并研究其终段为偶数的限制，任务与结论不同。",
+     "similarity_score": 0.0505
     }
    ],
    "member_count": 1
@@ -4050,8 +4050,8 @@
      "occurrence_id": "wang400.v2.068",
      "title": "给每个数字分配固定分值",
      "rank": 5,
-     "score": 0.0831,
-     "reason": "两者都研究排列的点态乘积a_ib_i，但候选对两列1至2016的排列证明存在不同下标使a_ib_i−a_jb_j被2017整除，王题对三列1至6的排列最小化∑a_ib_ic_i。"
+     "reason": "两者都研究排列的点态乘积a_ib_i，但候选对两列1至2016的排列证明存在不同下标使a_ib_i−a_jb_j被2017整除，王题对三列1至6的排列最小化∑a_ib_ic_i。",
+     "similarity_score": 0.0831
     }
    ],
    "member_count": 1
@@ -4067,8 +4067,8 @@
      "occurrence_id": "wang400.v4.057",
      "title": "先用柯西分离出相邻比悬殊的情形",
      "rank": 5,
-     "score": 0.146,
-     "reason": "两者都是正实数循环相邻分母和的最优下界，但候选5在 sum a_i=1 下证 Σa_i²/(a_i+a_{i+1})≥1/2，Wang 证的是 Σa_i/(a_i+a_{i+1}) 由总和及几何平均给出的下界，左端指数与结论不同。"
+     "reason": "两者都是正实数循环相邻分母和的最优下界，但候选5在 sum a_i=1 下证 Σa_i²/(a_i+a_{i+1})≥1/2，Wang 证的是 Σa_i/(a_i+a_{i+1}) 由总和及几何平均给出的下界，左端指数与结论不同。",
+     "similarity_score": 0.146
     }
    ],
    "member_count": 1
@@ -4084,8 +4084,8 @@
      "occurrence_id": "wang400.v2.093",
      "title": "将中位数按高度分层",
      "rank": 4,
-     "score": 0.0841,
-     "reason": "两者都研究正实数在平方和归一化下的循环和式界，但候选在∑x_i^2=1/n下证明∑x_i+∑1/(x_ix_{i+1})≥n^3+1，王题在中位数平方和∑m_i^2=1下求∑x_i的可能值。"
+     "reason": "两者都研究正实数在平方和归一化下的循环和式界，但候选在∑x_i^2=1/n下证明∑x_i+∑1/(x_ix_{i+1})≥n^3+1，王题在中位数平方和∑m_i^2=1下求∑x_i的可能值。",
+     "similarity_score": 0.0841
     }
    ],
    "member_count": 1
@@ -4101,8 +4101,8 @@
      "occurrence_id": "wang400.v4.031",
      "title": "按二次特征的正负分组",
      "rank": 4,
-     "score": 0.0285,
-     "reason": "候选也在非负实数总和为1的单形上优化两两乘积量，但是在圆周排列上最大化最小最大相邻乘积的博弈，与王题带勒让德符号的k次基本乘积和不同。"
+     "reason": "候选也在非负实数总和为1的单形上优化两两乘积量，但是在圆周排列上最大化最小最大相邻乘积的博弈，与王题带勒让德符号的k次基本乘积和不同。",
+     "similarity_score": 0.0285
     }
    ],
    "member_count": 1
@@ -4118,8 +4118,8 @@
      "occurrence_id": "wang400.v1.082",
      "title": "先逼整数余量等于一",
      "rank": 5,
-     "score": 0.1103,
-     "reason": "候选在五个和为零且两两差≤1的实数上证明平方和≤6/5，王题在整数平方和减4k²为正下最小化k²D，二者同为平方和与差值控制的矩估计但条件与结论不同。"
+     "reason": "候选在五个和为零且两两差≤1的实数上证明平方和≤6/5，王题在整数平方和减4k²为正下最小化k²D，二者同为平方和与差值控制的矩估计但条件与结论不同。",
+     "similarity_score": 0.1103
     }
    ],
    "member_count": 1
@@ -4135,8 +4135,8 @@
      "occurrence_id": "wang400.v2.085",
      "title": "在半周长附近找一段连续弧",
      "rank": 3,
-     "score": 0.091,
-     "reason": "两者都是对正数选择符号±1并证明相应不等式，但候选要求∑ε_ix_i^2≥(∑ε_ix_i)^2，王题要求|∑ε_ia_i|≤∑a_i^2/∑a_i。"
+     "reason": "两者都是对正数选择符号±1并证明相应不等式，但候选要求∑ε_ix_i^2≥(∑ε_ix_i)^2，王题要求|∑ε_ia_i|≤∑a_i^2/∑a_i。",
+     "similarity_score": 0.091
     }
    ],
    "member_count": 1
@@ -4152,8 +4152,8 @@
      "occurrence_id": "wang400.v4.009",
      "title": "用区间重叠表示折线",
      "rank": 4,
-     "score": 0.1283,
-     "reason": "候选也求和不同指标的|x_i+x_j|，给出Σ_{i<j}|x_i+x_j|≥(n−2)/2Σ|x_i|，与王题平方根距离和的比较相关但目标和不同。"
+     "reason": "候选也求和不同指标的|x_i+x_j|，给出Σ_{i<j}|x_i+x_j|≥(n−2)/2Σ|x_i|，与王题平方根距离和的比较相关但目标和不同。",
+     "similarity_score": 0.1283
     }
    ],
    "member_count": 1
@@ -4169,8 +4169,8 @@
      "occurrence_id": "wang400.v1.020",
      "title": "同时保留相邻两数的和与差",
      "rank": 4,
-     "score": 0.1309,
-     "reason": "两者都是正循环数列的相邻项分式不等式，但候选证明∑a_{i+1}/a_i≥∑√((a_{i+1}²+1)/(a_i²+1))，王题在总和为1下证明∑a_ia_{i+1}/[1−(a_i−a_{i+1})²]≤1/2。"
+     "reason": "两者都是正循环数列的相邻项分式不等式，但候选证明∑a_{i+1}/a_i≥∑√((a_{i+1}²+1)/(a_i²+1))，王题在总和为1下证明∑a_ia_{i+1}/[1−(a_i−a_{i+1})²]≤1/2。",
+     "similarity_score": 0.1309
     }
    ],
    "member_count": 1
@@ -4186,8 +4186,8 @@
      "occurrence_id": "wang400.v1.086",
      "title": "五个方向中找两条不共端点的边",
      "rank": 5,
-     "score": 0.1163,
-     "reason": "候选同样研究ac+bd与a²+b²、c²+d²的关系，但为整除条件下的gcd>1数论命题，不是王题的实数平方和下界。"
+     "reason": "候选同样研究ac+bd与a²+b²、c²+d²的关系，但为整除条件下的gcd>1数论命题，不是王题的实数平方和下界。",
+     "similarity_score": 0.1163
     }
    ],
    "member_count": 1
@@ -4203,8 +4203,8 @@
      "occurrence_id": "wang400.v3.066",
      "title": "负数先推到下界",
      "rank": 4,
-     "score": 0.0219,
-     "reason": "Saudi Arabia JBMO TST 2019同是含Σ1/a_i²的极值问题：它在a²+b²+c²=1下最小化Σ1/a²−2Σa³/abc，与本题在Σa_i=n及下界条件下证Σ1/a_i²≥n不同。"
+     "reason": "Saudi Arabia JBMO TST 2019同是含Σ1/a_i²的极值问题：它在a²+b²+c²=1下最小化Σ1/a²−2Σa³/abc，与本题在Σa_i=n及下界条件下证Σ1/a_i²≥n不同。",
+     "similarity_score": 0.0219
     }
    ],
    "member_count": 1
@@ -4220,8 +4220,8 @@
      "occurrence_id": "wang400.v2.074",
      "title": "把大小配对的偏差折算为路程",
      "rank": 3,
-     "score": 0.1196,
-     "reason": "两者都是8或10个实变量的循环相邻乘积二次型不等式，但候选对8个实数证明∑(a_i^2+a_ia_{i+2})≥∑(a_ia_{i+1}+a_ia_{i+3})，王题对10个互异正整数最小化∑a_ka_{k+1}。"
+     "reason": "两者都是8或10个实变量的循环相邻乘积二次型不等式，但候选对8个实数证明∑(a_i^2+a_ia_{i+2})≥∑(a_ia_{i+1}+a_ia_{i+3})，王题对10个互异正整数最小化∑a_ka_{k+1}。",
+     "similarity_score": 0.1196
     }
    ],
    "member_count": 1
@@ -4237,8 +4237,8 @@
      "occurrence_id": "wang400.v1.074",
      "title": "在前三个正整数处取零",
      "rank": 2,
-     "score": 0.0692,
-     "reason": "两者都是n个非负整数满足和与平方和约束的矩问题，但候选的平方和等式与找n的结论不同于王题固定三阶矩求零个数下界。"
+     "reason": "两者都是n个非负整数满足和与平方和约束的矩问题，但候选的平方和等式与找n的结论不同于王题固定三阶矩求零个数下界。",
+     "similarity_score": 0.0692
     }
    ],
    "member_count": 1
@@ -4254,8 +4254,8 @@
      "occurrence_id": "wang400.v4.037",
      "title": "相邻弦的分部求和",
      "rank": 5,
-     "score": 0.0177,
-     "reason": "候选是有限三角和Σ_{k=0}^{1273}1/(1+tan^{2548}(kπ/2548))的精确计算，虽同属三角函数和但与王题的复指数部分和模估计不同。"
+     "reason": "候选是有限三角和Σ_{k=0}^{1273}1/(1+tan^{2548}(kπ/2548))的精确计算，虽同属三角函数和但与王题的复指数部分和模估计不同。",
+     "similarity_score": 0.0177
     }
    ],
    "member_count": 1
@@ -4271,8 +4271,8 @@
      "occurrence_id": "wang400.v4.097",
      "title": "由取等权重的差构造正弦数列",
      "rank": 5,
-     "score": 0.08,
-     "reason": "候选5的递推中正好出现乘积 (a1+a2)…(a_{n−1}+a_n)，与 Wang 分母为 prod a_i 的相邻和乘积同源，但候选5是整数递推并统计 a_n+2018 为平方的指标个数，不是同一不等式任务。"
+     "reason": "候选5的递推中正好出现乘积 (a1+a2)…(a_{n−1}+a_n)，与 Wang 分母为 prod a_i 的相邻和乘积同源，但候选5是整数递推并统计 a_n+2018 为平方的指标个数，不是同一不等式任务。",
+     "similarity_score": 0.08
     }
    ],
    "member_count": 1
@@ -4288,8 +4288,8 @@
      "occurrence_id": "wang400.v1.030",
      "title": "把部分和的余量也写成递推",
      "rank": 3,
-     "score": 0.1178,
-     "reason": "两者都是递推数列的增长估计，但候选是含⌊√a_n⌋的一阶递推并求平方时刻，王题是含参数的第二阶线性递推并给出部分和上界。"
+     "reason": "两者都是递推数列的增长估计，但候选是含⌊√a_n⌋的一阶递推并求平方时刻，王题是含参数的第二阶线性递推并给出部分和上界。",
+     "similarity_score": 0.1178
     }
    ],
    "member_count": 1
@@ -4305,8 +4305,8 @@
      "occurrence_id": "wang400.v4.056",
      "title": "用两个大子集的交集过渡",
      "rank": 2,
-     "score": 0.0344,
-     "reason": "两者都在子集的算术平均与几何平均之间建立关系，但候选2限制任意两张卡片的算术平均须等于若干卡片的几何平均并问何时迫使全部相等，与 Wang 的全体 k 子集均值不等式不同。"
+     "reason": "两者都在子集的算术平均与几何平均之间建立关系，但候选2限制任意两张卡片的算术平均须等于若干卡片的几何平均并问何时迫使全部相等，与 Wang 的全体 k 子集均值不等式不同。",
+     "similarity_score": 0.0344
     }
    ],
    "member_count": 1
@@ -4322,8 +4322,8 @@
      "occurrence_id": "wang400.v2.056",
      "title": "次可加性控制前缀平均",
      "rank": 1,
-     "score": 0.0817,
-     "reason": "两者都研究非负数列的次可加型条件，但候选为系数2的a_{m+n}≤2a_m+2a_n并另加二进尺度上界以证有界，王题为严格的a_{m+n}≤a_m+a_n并给出调和加权下界。"
+     "reason": "两者都研究非负数列的次可加型条件，但候选为系数2的a_{m+n}≤2a_m+2a_n并另加二进尺度上界以证有界，王题为严格的a_{m+n}≤a_m+a_n并给出调和加权下界。",
+     "similarity_score": 0.0817
     }
    ],
    "member_count": 1
@@ -4339,8 +4339,8 @@
      "occurrence_id": "wang400.v1.030",
      "title": "把部分和的余量也写成递推",
      "rank": 2,
-     "score": 0.1235,
-     "reason": "两者都是递推数列的渐近上界问题，但候选是a_{n+1}=a_n+a_n^{1/n}并估计a_n，王题是a_{n+2}=xa_{n+1}+ya_n并估计∑a_i。"
+     "reason": "两者都是递推数列的渐近上界问题，但候选是a_{n+1}=a_n+a_n^{1/n}并估计a_n，王题是a_{n+2}=xa_{n+1}+ya_n并估计∑a_i。",
+     "similarity_score": 0.1235
     }
    ],
    "member_count": 1
@@ -4356,8 +4356,8 @@
      "occurrence_id": "wang400.v4.043",
      "title": "按共同高度分层",
      "rank": 4,
-     "score": 0.0431,
-     "reason": "候选也研究两组非负数列a_i,b_i的加权平衡约束，但给定Σ(a_i+b_i)=1、Σi(a_i−b_i)=0、Σi²(a_i+b_i)=10证明max{a_k,b_k}≤10/(10+k²)，与王题的λ_n乘积上界不同。"
+     "reason": "候选也研究两组非负数列a_i,b_i的加权平衡约束，但给定Σ(a_i+b_i)=1、Σi(a_i−b_i)=0、Σi²(a_i+b_i)=10证明max{a_k,b_k}≤10/(10+k²)，与王题的λ_n乘积上界不同。",
+     "similarity_score": 0.0431
     }
    ],
    "member_count": 1
@@ -4373,8 +4373,8 @@
      "occurrence_id": "wang400.v3.051",
      "title": "按绝对值的高度计数",
      "rank": 2,
-     "score": 0.0544,
-     "reason": "同为零和实数列的配对不等式，但该题以|a_i−a_j|≥1配对并证Σa_i a_j<0，与本题a_i+a_j≥0配对求Σ|a_i−a_j|最大值不同。"
+     "reason": "同为零和实数列的配对不等式，但该题以|a_i−a_j|≥1配对并证Σa_i a_j<0，与本题a_i+a_j≥0配对求Σ|a_i−a_j|最大值不同。",
+     "similarity_score": 0.0544
     }
    ],
    "member_count": 1
@@ -4390,8 +4390,8 @@
      "occurrence_id": "wang400.v3.084",
      "title": "相邻集合只改动一个元素",
      "rank": 4,
-     "score": 0.0997,
-     "reason": "西部2011第3题同样把{1..n}的全部2^n个子集循环排列为A_1,…,A_{2^n}，但它要求相邻基数差1并求Σ(−1)^iS(A_i)的可能值，与本题求Σ|A_i∩A_{i+1}||A_i∪A_{i+1}|最大不同。"
+     "reason": "西部2011第3题同样把{1..n}的全部2^n个子集循环排列为A_1,…,A_{2^n}，但它要求相邻基数差1并求Σ(−1)^iS(A_i)的可能值，与本题求Σ|A_i∩A_{i+1}||A_i∪A_{i+1}|最大不同。",
+     "similarity_score": 0.0997
     }
    ],
    "member_count": 1
@@ -4407,8 +4407,8 @@
      "occurrence_id": "wang400.v2.008",
      "title": "把加一次指数看成一次花费",
      "rank": 5,
-     "score": 0.0659,
-     "reason": "候选与王题同为Σx_i=n下非负整数分配的加权可分离凸目标极小化，但权系数与代价函数不同。"
+     "reason": "候选与王题同为Σx_i=n下非负整数分配的加权可分离凸目标极小化，但权系数与代价函数不同。",
+     "similarity_score": 0.0659
     }
    ],
    "member_count": 1
@@ -4424,8 +4424,8 @@
      "occurrence_id": "wang400.v2.059",
      "title": "用一条直线控制两种距离",
      "rank": 3,
-     "score": 0.046,
-     "reason": "候选也使用到最近整数的距离并讨论其取值的加和恒等式，但任务是寻找奇素数p和k使三项距离和为1，与王题的最优上界不同。"
+     "reason": "候选也使用到最近整数的距离并讨论其取值的加和恒等式，但任务是寻找奇素数p和k使三项距离和为1，与王题的最优上界不同。",
+     "similarity_score": 0.046
     }
    ],
    "member_count": 1
@@ -4441,8 +4441,8 @@
      "occurrence_id": "wang400.v3.051",
      "title": "按绝对值的高度计数",
      "rank": 4,
-     "score": 0.0473,
-     "reason": "西部2014第6题与本题同为n≥2、Σx_i=0、|x_i|≤1的零和数列，但该题求max min_i|x_i−x_{i+1}|，本题却按a_i+a_j≥0配对求Σ|a_i−a_j|最大值，核心目标不同。"
+     "reason": "西部2014第6题与本题同为n≥2、Σx_i=0、|x_i|≤1的零和数列，但该题求max min_i|x_i−x_{i+1}|，本题却按a_i+a_j≥0配对求Σ|a_i−a_j|最大值，核心目标不同。",
+     "similarity_score": 0.0473
     }
    ],
    "member_count": 1
@@ -4458,8 +4458,8 @@
      "occurrence_id": "wang400.v3.019",
      "title": "以绝对值最小的项为参照",
      "rank": 3,
-     "score": 0.1216,
-     "reason": "候选同为实数上带任意成对和线性下界的极值题，但下界带(−1)^{i+j}符号、无零和条件，目标为加权和Σi x_i而非Σx_i²。"
+     "reason": "候选同为实数上带任意成对和线性下界的极值题，但下界带(−1)^{i+j}符号、无零和条件，目标为加权和Σi x_i而非Σx_i²。",
+     "similarity_score": 0.1216
     }
    ],
    "member_count": 1
@@ -4475,8 +4475,8 @@
      "occurrence_id": "wang400.v1.023",
      "title": "先看均分能否满足限制",
      "rank": 4,
-     "score": 0.0749,
-     "reason": "两者都对非负数列施加带指标i的相邻和约束并求极值，但候选令max{a_{i−1}+a_i,a_i+a_{i+1}}≥i并最小化总和，王题令i+j≤n时a_i+a_j≤i+j并最大化a_1…a_n/(∑a_i)^n。"
+     "reason": "两者都对非负数列施加带指标i的相邻和约束并求极值，但候选令max{a_{i−1}+a_i,a_i+a_{i+1}}≥i并最小化总和，王题令i+j≤n时a_i+a_j≤i+j并最大化a_1…a_n/(∑a_i)^n。",
+     "similarity_score": 0.0749
     }
    ],
    "member_count": 1
@@ -4492,8 +4492,8 @@
      "occurrence_id": "wang400.v1.094",
      "title": "平分两项时比较乘积的增量",
      "rank": 5,
-     "score": 0.03,
-     "reason": "同为n个实数在平方和约束下的对称不等式，但候选由Σa_i²=n证Σ_{i<j}1/(n−a_i a_j)≤n/2，王题由Σa_i=n证乘积乘平方和≤n。"
+     "reason": "同为n个实数在平方和约束下的对称不等式，但候选由Σa_i²=n证Σ_{i<j}1/(n−a_i a_j)≤n/2，王题由Σa_i=n证乘积乘平方和≤n。",
+     "similarity_score": 0.03
     }
    ],
    "member_count": 1
@@ -4509,8 +4509,8 @@
      "occurrence_id": "wang400.v4.067",
      "title": "将对称位置的乘积逐项作差",
      "rank": 1,
-     "score": 0.17,
-     "reason": "两者都研究边界为零的 (n+1)×(n+1) 网格上的离散梯度估计，但候选1求使 L1 梯度和控制 ∑|a_ij|^d 的最小正指数 d，Wang 证 a_ij^4 之和由纵横差的和控制，不等式不同。"
+     "reason": "两者都研究边界为零的 (n+1)×(n+1) 网格上的离散梯度估计，但候选1求使 L1 梯度和控制 ∑|a_ij|^d 的最小正指数 d，Wang 证 a_ij^4 之和由纵横差的和控制，不等式不同。",
+     "similarity_score": 0.17
     }
    ],
    "member_count": 1
@@ -4526,8 +4526,8 @@
      "occurrence_id": "wang400.v1.053",
      "title": "将平方分母化作倒数差",
      "rank": 4,
-     "score": 0.0859,
-     "reason": "同为n个正实数的分式和不等式，但候选是带权(2/(1+a_i))^{2^i}之和与乘积倒数的下界，王题是平方根和与前缀和之比的上界。"
+     "reason": "同为n个正实数的分式和不等式，但候选是带权(2/(1+a_i))^{2^i}之和与乘积倒数的下界，王题是平方根和与前缀和之比的上界。",
+     "similarity_score": 0.0859
     }
    ],
    "member_count": 1
@@ -4543,8 +4543,8 @@
      "occurrence_id": "wang400.v1.097",
      "title": "逐次分离一个完全平方",
      "rank": 4,
-     "score": 0.0641,
-     "reason": "候选是两实数列的min型双重对称和不等式，王题是两个实数列的双重二次分式矩阵不等式，同属双序列双重和估计但结构不同。"
+     "reason": "候选是两实数列的min型双重对称和不等式，王题是两个实数列的双重二次分式矩阵不等式，同属双序列双重和估计但结构不同。",
+     "similarity_score": 0.0641
     }
    ],
    "member_count": 1
@@ -4560,8 +4560,8 @@
      "occurrence_id": "wang400.v4.036",
      "title": "把每一对的差额分给第三个数",
      "rank": 5,
-     "score": 0.0578,
-     "reason": "候选也研究正实数列的和Σa_i与倒数和Σ1/a_i之间的定量关系，但给出乘积上界推出最大项≤4最小项，与王题的二次倒数分式和不同。"
+     "reason": "候选也研究正实数列的和Σa_i与倒数和Σ1/a_i之间的定量关系，但给出乘积上界推出最大项≤4最小项，与王题的二次倒数分式和不同。",
+     "similarity_score": 0.0578
     }
    ],
    "member_count": 1
@@ -4577,8 +4577,8 @@
      "occurrence_id": "wang400.v4.055",
      "title": "按元素与集合的关联对计数",
      "rank": 4,
-     "score": 0.0807,
-     "reason": "两者都是关于子集族交集大小的二次和不等式，但候选4在 l-大子集上求加权量 Σx_i x_j|Ai∩Aj|²/(|Ai||Aj|) 的最优下界常数 c，Wang 证不带权且另一个核的显式下界，目标和表达式不同。"
+     "reason": "两者都是关于子集族交集大小的二次和不等式，但候选4在 l-大子集上求加权量 Σx_i x_j|Ai∩Aj|²/(|Ai||Aj|) 的最优下界常数 c，Wang 证不带权且另一个核的显式下界，目标和表达式不同。",
+     "similarity_score": 0.0807
     }
    ],
    "member_count": 1
@@ -4594,8 +4594,8 @@
      "occurrence_id": "wang400.v1.071",
      "title": "让右侧按下标逐项抵消",
      "rank": 4,
-     "score": 0.0569,
-     "reason": "同为对任意实数列成立的最优常数型二次型不等式，但候选比较a_i与循环相邻均值b_i,c_i的平方偏差，王题是单调正数列的逐项差分和不等式。"
+     "reason": "同为对任意实数列成立的最优常数型二次型不等式，但候选比较a_i与循环相邻均值b_i,c_i的平方偏差，王题是单调正数列的逐项差分和不等式。",
+     "similarity_score": 0.0569
     }
    ],
    "member_count": 1
@@ -4611,8 +4611,8 @@
      "occurrence_id": "wang400.v2.083",
      "title": "相邻求和保持比值单调",
      "rank": 4,
-     "score": 0.0501,
-     "reason": "两者都研究正项数列的对数凸性或相邻乘积与平方的比较，但候选由含八次幂的递推差值判断数列何时单调递减，王题由x_n^2≥x_{n+1}x_{n−1}证明二项卷积Z_n保持该性质。"
+     "reason": "两者都研究正项数列的对数凸性或相邻乘积与平方的比较，但候选由含八次幂的递推差值判断数列何时单调递减，王题由x_n^2≥x_{n+1}x_{n−1}证明二项卷积Z_n保持该性质。",
+     "similarity_score": 0.0501
     }
    ],
    "member_count": 1
@@ -4628,8 +4628,8 @@
      "occurrence_id": "wang400.v1.061",
      "title": "按无平方因子的约数计数",
      "rank": 2,
-     "score": 0.1232,
-     "reason": "候选为计重数的质因子数Ω的区间奇偶存在性，同属质因子计数函数但非同一定义与命题。"
+     "reason": "候选为计重数的质因子数Ω的区间奇偶存在性，同属质因子计数函数但非同一定义与命题。",
+     "similarity_score": 0.1232
     }
    ],
    "member_count": 1
@@ -4645,8 +4645,8 @@
      "occurrence_id": "wang400.v4.012",
      "title": "通分后按基本对称式比较",
      "rank": 2,
-     "score": 0.0899,
-     "reason": "候选也是正数归一化后的对称分式不等式，但要求(Σ√x_i)(Σ1/√(1+x_i))≤n²/√(n+1)，与王题的Σ(1+Σx)/(1+nx_i)≥Σx_i不同。"
+     "reason": "候选也是正数归一化后的对称分式不等式，但要求(Σ√x_i)(Σ1/√(1+x_i))≤n²/√(n+1)，与王题的Σ(1+Σx)/(1+nx_i)≥Σx_i不同。",
+     "similarity_score": 0.0899
     }
    ],
    "member_count": 1
@@ -4662,8 +4662,8 @@
      "occurrence_id": "wang400.v1.078",
      "title": "将五个数逐个推到区间两端",
      "rank": 2,
-     "score": 0.1519,
-     "reason": "同为含倒数和与正变量和的代数不等式，但候选四个变量满足乘积为1且有9/(a+b+c+d)项，与王题五变量区间约束不同。"
+     "reason": "同为含倒数和与正变量和的代数不等式，但候选四个变量满足乘积为1且有9/(a+b+c+d)项，与王题五变量区间约束不同。",
+     "similarity_score": 0.1519
     }
    ],
    "member_count": 1
@@ -4679,8 +4679,8 @@
      "occurrence_id": "wang400.v1.007",
      "title": "让前缀和逐个消去",
      "rank": 2,
-     "score": 0.1204,
-     "reason": "两者都利用带(1+a_1)…(1+a_i)前缀乘积的分式结构，但候选是相邻消去型分式和的上界，王题是乘积型目标的最小值。"
+     "reason": "两者都利用带(1+a_1)…(1+a_i)前缀乘积的分式结构，但候选是相邻消去型分式和的上界，王题是乘积型目标的最小值。",
+     "similarity_score": 0.1204
     }
    ],
    "member_count": 1
@@ -4696,8 +4696,8 @@
      "occurrence_id": "wang400.v1.084",
      "title": "用两个公因数的倒数差求和",
      "rank": 3,
-     "score": 0.0858,
-     "reason": "候选也以正整数与最大公约数为核心，但研究互素变量的A−a_i与d_iD_i乘积最小值，与王题相邻gcd严格递增时的倒数和最大值不同。"
+     "reason": "候选也以正整数与最大公约数为核心，但研究互素变量的A−a_i与d_iD_i乘积最小值，与王题相邻gcd严格递增时的倒数和最大值不同。",
+     "similarity_score": 0.0858
     }
    ],
    "member_count": 1
@@ -4713,8 +4713,8 @@
      "occurrence_id": "wang400.v1.061",
      "title": "按无平方因子的约数计数",
      "rank": 4,
-     "score": 0.1177,
-     "reason": "候选用相同的ω(n)定义证其前N个k次幂平均的上界，与王题的2^{ω(n)}区间和比较不同。"
+     "reason": "候选用相同的ω(n)定义证其前N个k次幂平均的上界，与王题的2^{ω(n)}区间和比较不同。",
+     "similarity_score": 0.1177
     }
    ],
    "member_count": 1
@@ -4730,8 +4730,8 @@
      "occurrence_id": "wang400.v4.076",
      "title": "用奇偶性限制相邻元素的间隔",
      "rank": 3,
-     "score": 0.0408,
-     "reason": "候选3的 P(n) 是通常的正整数无序分拆函数并问差分等式，Wang 的 P(D,n) 是限定分拆集合 D 的计数并研究其偶数性条件，范围和结论不同。"
+     "reason": "候选3的 P(n) 是通常的正整数无序分拆函数并问差分等式，Wang 的 P(D,n) 是限定分拆集合 D 的计数并研究其偶数性条件，范围和结论不同。",
+     "similarity_score": 0.0408
     }
    ],
    "member_count": 1
@@ -4747,8 +4747,8 @@
      "occurrence_id": "wang400.v2.096",
      "title": "在差的分解中引入共轭",
      "rank": 4,
-     "score": 0.0618,
-     "reason": "两者都是复数的模长不等式，但候选在|x|^2+|y|^2+|z|^2=1下证明|x^3+y^3+z^3−3xyz|≤1，王题证明带归一化因子的d(x,y)满足三角不等式。"
+     "reason": "两者都是复数的模长不等式，但候选在|x|^2+|y|^2+|z|^2=1下证明|x^3+y^3+z^3−3xyz|≤1，王题证明带归一化因子的d(x,y)满足三角不等式。",
+     "similarity_score": 0.0618
     }
    ],
    "member_count": 1
@@ -4764,8 +4764,8 @@
      "occurrence_id": "wang400.v3.002",
      "title": "从末项倒推紧约束",
      "rank": 2,
-     "score": 0.1114,
-     "reason": "同属正项数列受乘积型约束时的极值题，但候选的约束是a_i≥1/i和相邻乘积≤1，目标是加权和Σi a_i，并非本在全体i<j的乘积约束a_i a_j≤i+j下求总乘积的最大值。"
+     "reason": "同属正项数列受乘积型约束时的极值题，但候选的约束是a_i≥1/i和相邻乘积≤1，目标是加权和Σi a_i，并非本在全体i<j的乘积约束a_i a_j≤i+j下求总乘积的最大值。",
+     "similarity_score": 0.1114
     }
    ],
    "member_count": 1
@@ -4781,8 +4781,8 @@
      "occurrence_id": "wang400.v4.013",
      "title": "两次使用零和数列的四次矩界",
      "rank": 1,
-     "score": 0.0277,
-     "reason": "候选也以双随机矩阵为对象，但研究保留150个元素后的行和与列和阈值，与王题的四阶差量极值不同。"
+     "reason": "候选也以双随机矩阵为对象，但研究保留150个元素后的行和与列和阈值，与王题的四阶差量极值不同。",
+     "similarity_score": 0.0277
     }
    ],
    "member_count": 1
@@ -4798,8 +4798,8 @@
      "occurrence_id": "wang400.v1.082",
      "title": "先逼整数余量等于一",
      "rank": 1,
-     "score": 0.1213,
-     "reason": "同为五个互异实数、和与平方和含k的矩不等式，但候选证k²≥25/3而非求k²D的最小值。"
+     "reason": "同为五个互异实数、和与平方和含k的矩不等式，但候选证k²≥25/3而非求k²D的最小值。",
+     "similarity_score": 0.1213
     }
    ],
    "member_count": 1
@@ -4815,8 +4815,8 @@
      "occurrence_id": "wang400.v1.082",
      "title": "先逼整数余量等于一",
      "rank": 2,
-     "score": 0.1188,
-     "reason": "候选是正实数前三个幂和与k的约束下证存在两项差大于1，同属矩不等式但条件与结论同王题不同。"
+     "reason": "候选是正实数前三个幂和与k的约束下证存在两项差大于1，同属矩不等式但条件与结论同王题不同。",
+     "similarity_score": 0.1188
     }
    ],
    "member_count": 1
@@ -4832,8 +4832,8 @@
      "occurrence_id": "wang400.v4.017",
      "title": "按立方差安排消项",
      "rank": 3,
-     "score": 0.0801,
-     "reason": "候选也是对递增数列求最优常数的极值不等式，但目标为Σx_k²(x_k−x_{k−1})>c并另设x_n=1，与王题不同。"
+     "reason": "候选也是对递增数列求最优常数的极值不等式，但目标为Σx_k²(x_k−x_{k−1})>c并另设x_n=1，与王题不同。",
+     "similarity_score": 0.0801
     }
    ],
    "member_count": 1
@@ -4849,8 +4849,8 @@
      "occurrence_id": "wang400.v4.092",
      "title": "模素数考察复合多项式",
      "rank": 1,
-     "score": 0.0859,
-     "reason": "两者都由 P∘P 和 P∘P∘P 同时具有某性质来推 P 有该性质，但候选1的性质是三次复合后均在实轴严格单调，Wang 的条件和结论是二、三次复合的整系数性，任务不同。"
+     "reason": "两者都由 P∘P 和 P∘P∘P 同时具有某性质来推 P 有该性质，但候选1的性质是三次复合后均在实轴严格单调，Wang 的条件和结论是二、三次复合的整系数性，任务不同。",
+     "similarity_score": 0.0859
     }
    ],
    "member_count": 1
@@ -4866,8 +4866,8 @@
      "occurrence_id": "wang400.v1.015",
      "title": "把三项条件乘以中间项",
      "rank": 2,
-     "score": 0.1425,
-     "reason": "两者都研究循环非负变量的乘积型目标，但候选固定n=11并最大化交替二项/三项和的乘积，王题在n=100、三项和约束下最大化相邻乘积之和。"
+     "reason": "两者都研究循环非负变量的乘积型目标，但候选固定n=11并最大化交替二项/三项和的乘积，王题在n=100、三项和约束下最大化相邻乘积之和。",
+     "similarity_score": 0.1425
     }
    ],
    "member_count": 1
@@ -4883,8 +4883,8 @@
      "occurrence_id": "wang400.v1.057",
      "title": "用带权均值把幂换成相邻积",
      "rank": 3,
-     "score": 0.1263,
-     "reason": "候选同为循环分式最值问题，但目标为含三项相邻变量的分式和且约束为Σx=n，与王题不同。"
+     "reason": "候选同为循环分式最值问题，但目标为含三项相邻变量的分式和且约束为Σx=n，与王题不同。",
+     "similarity_score": 0.1263
     }
    ],
    "member_count": 1
@@ -4900,8 +4900,8 @@
      "occurrence_id": "wang400.v1.030",
      "title": "把部分和的余量也写成递推",
      "rank": 5,
-     "score": 0.1169,
-     "reason": "两者都研究递推实数数列，但候选是非线性递推a_{n+1}=(a_n²+(−1)^n)/a_{n−1}并证明相邻平方和是项，王题是二阶线性递推的部分和估计。"
+     "reason": "两者都研究递推实数数列，但候选是非线性递推a_{n+1}=(a_n²+(−1)^n)/a_{n−1}并证明相邻平方和是项，王题是二阶线性递推的部分和估计。",
+     "similarity_score": 0.1169
     }
    ],
    "member_count": 1
@@ -4917,8 +4917,8 @@
      "occurrence_id": "wang400.v1.086",
      "title": "五个方向中找两条不共端点的边",
      "rank": 3,
-     "score": 0.1736,
-     "reason": "候选同含a²+b²与ac+bd的双线性结构，但结论是模奇素数p的整除恰一而非实数平方和下界。"
+     "reason": "候选同含a²+b²与ac+bd的双线性结构，但结论是模奇素数p的整除恰一而非实数平方和下界。",
+     "similarity_score": 0.1736
     }
    ],
    "member_count": 1
@@ -4934,8 +4934,8 @@
      "occurrence_id": "wang400.v1.030",
      "title": "把部分和的余量也写成递推",
      "rank": 1,
-     "score": 0.1333,
-     "reason": "两者都研究递推实数列的符号或界，但候选是非线性递推a_{n+1}²+3a_na_{n+2}=2a_{n+1}(a_n+a_{n+2})并估计单个数1/√(2n+1)，王题是二阶线性递推并估计前n项和。"
+     "reason": "两者都研究递推实数列的符号或界，但候选是非线性递推a_{n+1}²+3a_na_{n+2}=2a_{n+1}(a_n+a_{n+2})并估计单个数1/√(2n+1)，王题是二阶线性递推并估计前n项和。",
+     "similarity_score": 0.1333
     }
    ],
    "member_count": 1
@@ -4951,8 +4951,8 @@
      "occurrence_id": "wang400.v1.077",
      "title": "用两个端点控制两种加权和",
      "rank": 1,
-     "score": 0.0862,
-     "reason": "候选也是权重和为1的非负实数加权平均型不等式，但涉及两组任意正实数与相对熵项，与王题两个加权和的乘积最值不同。"
+     "reason": "候选也是权重和为1的非负实数加权平均型不等式，但涉及两组任意正实数与相对熵项，与王题两个加权和的乘积最值不同。",
+     "similarity_score": 0.0862
     }
    ],
    "member_count": 1
@@ -4968,8 +4968,8 @@
      "occurrence_id": "wang400.v3.085",
      "title": "连续三次取整逼近",
      "rank": 5,
-     "score": 0.0506,
-     "reason": "东南2020第15题同为递增整数序列的相邻间隙问题：它证无平方因子数有无限多个间隙a_{n+1}−a_n=2020，与本题三k次幂和序列的间隙上界<8k a_n^{(1−1/k)³}不同。"
+     "reason": "东南2020第15题同为递增整数序列的相邻间隙问题：它证无平方因子数有无限多个间隙a_{n+1}−a_n=2020，与本题三k次幂和序列的间隙上界<8k a_n^{(1−1/k)³}不同。",
+     "similarity_score": 0.0506
     }
    ],
    "member_count": 1
@@ -4985,8 +4985,8 @@
      "occurrence_id": "wang400.v4.066",
      "title": "用同号项吸收异号项",
      "rank": 4,
-     "score": 0.0917,
-     "reason": "两者都是两两不同正实数的对称有理不等式且分母含差，但候选4只对三个变量证明 (ab+bc+ca)/((a+b)(b+c)(c+a))<1/7(1/|a−b|+1/|b−c|+1/|c−a|)，Wang 对 n 个变量证平方和的下界，任务不同。"
+     "reason": "两者都是两两不同正实数的对称有理不等式且分母含差，但候选4只对三个变量证明 (ab+bc+ca)/((a+b)(b+c)(c+a))<1/7(1/|a−b|+1/|b−c|+1/|c−a|)，Wang 对 n 个变量证平方和的下界，任务不同。",
+     "similarity_score": 0.0917
     }
    ],
    "member_count": 1
@@ -5002,8 +5002,8 @@
      "occurrence_id": "wang400.v3.015",
      "title": "先比较前缀和",
      "rank": 4,
-     "score": 0.0494,
-     "reason": "候选同为单调递减正数列上的平方和/倒数和型不等式，但候选是(Σ1/a_i)²≥Σk(2k−1)/Σ_{j≤k}a_j²，王题是两列单调数列的双线性下界。"
+     "reason": "候选同为单调递减正数列上的平方和/倒数和型不等式，但候选是(Σ1/a_i)²≥Σk(2k−1)/Σ_{j≤k}a_j²，王题是两列单调数列的双线性下界。",
+     "similarity_score": 0.0494
     }
    ],
    "member_count": 1
@@ -5019,8 +5019,8 @@
      "occurrence_id": "wang400.v1.055",
      "title": "用每组三数中的中间项补足",
      "rank": 5,
-     "score": 0.1183,
-     "reason": "同为圆周循环变量的局部min/max加权和最优化，但候选是100名考生的相邻三人激励值之和，王题是n个非负数的三元max和与min和之积。"
+     "reason": "同为圆周循环变量的局部min/max加权和最优化，但候选是100名考生的相邻三人激励值之和，王题是n个非负数的三元max和与min和之积。",
+     "similarity_score": 0.1183
     }
    ],
    "member_count": 1
@@ -5036,8 +5036,8 @@
      "occurrence_id": "wang400.v2.081",
      "title": "单位圆周上的等间隔点",
      "rank": 5,
-     "score": 0.0579,
-     "reason": "两者都用最近整数距离并研究乘子作用下的距离下界，但候选对互异互质a_i≤m证明存在i使‖a_ix‖≥[2/(m(m+1))]‖x‖，王题对小数部分互异x_i证明∑_{i<j}1/‖x_i−x_j‖≥Cn^2。"
+     "reason": "两者都用最近整数距离并研究乘子作用下的距离下界，但候选对互异互质a_i≤m证明存在i使‖a_ix‖≥[2/(m(m+1))]‖x‖，王题对小数部分互异x_i证明∑_{i<j}1/‖x_i−x_j‖≥Cn^2。",
+     "similarity_score": 0.0579
     }
    ],
    "member_count": 1
@@ -5053,8 +5053,8 @@
      "occurrence_id": "wang400.v4.012",
      "title": "通分后按基本对称式比较",
      "rank": 5,
-     "score": 0.0718,
-     "reason": "候选也含分式1/(1+x_i)型约束，但设非负x_1,…,x_5满足Σ1/(1+x_i)=1并证Σx_i/(4+x_i²)≤1，与王题不同。"
+     "reason": "候选也含分式1/(1+x_i)型约束，但设非负x_1,…,x_5满足Σ1/(1+x_i)=1并证Σx_i/(4+x_i²)≤1，与王题不同。",
+     "similarity_score": 0.0718
     }
    ],
    "member_count": 1
@@ -5070,8 +5070,8 @@
      "occurrence_id": "wang400.v3.073",
      "title": "比较每个下标所受的权",
      "rank": 1,
-     "score": 0.0599,
-     "reason": "CMO2008第3题同为两单调数列在配平加权和Σix_i=Σiy_i下的不等式，但结论是Σ[iα]x_i≥Σ[iα]y_i，与本题全部非空子集上比的求和≤2n−1不同。"
+     "reason": "CMO2008第3题同为两单调数列在配平加权和Σix_i=Σiy_i下的不等式，但结论是Σ[iα]x_i≥Σ[iα]y_i，与本题全部非空子集上比的求和≤2n−1不同。",
+     "similarity_score": 0.0599
     }
    ],
    "member_count": 1
@@ -5087,8 +5087,8 @@
      "occurrence_id": "wang400.v4.038",
      "title": "把基本对称式化为圆盘内的乘积",
      "rank": 1,
-     "score": 0.0689,
-     "reason": "候选同为复数模长与z_i到1的偏差型对称估计，但结论是|Σz_i||Σ1/z_i|≥n²(1−r²)，与王题基本对称和的偏差界不同。"
+     "reason": "候选同为复数模长与z_i到1的偏差型对称估计，但结论是|Σz_i||Σ1/z_i|≥n²(1−r²)，与王题基本对称和的偏差界不同。",
+     "similarity_score": 0.0689
     }
    ],
    "member_count": 1
@@ -5104,11 +5104,12 @@
      "occurrence_id": "wang400.v2.059",
      "title": "用一条直线控制两种距离",
      "rank": 4,
-     "score": 0.046,
-     "reason": "两者都使用到最近整数的距离‖·‖并求最优距离参数，但候选在平面中最大化四点两两小数距离的最小值，王题在正实数列上求(∑‖a_k‖^2)(∑‖1/a_k‖)的统一上界。"
+     "reason": "两者都使用到最近整数的距离‖·‖并求最优距离参数，但候选在平面中最大化四点两两小数距离的最小值，王题在正实数列上求(∑‖a_k‖^2)(∑‖1/a_k‖)的统一上界。",
+     "similarity_score": 0.046
     }
    ],
    "member_count": 1
   }
- ]
+ ],
+ "last_review_correction": "v2.28.1 review §2A: v3.037 moved from same_statement to statement_difference."
 }

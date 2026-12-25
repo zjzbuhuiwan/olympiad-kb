@@ -389,12 +389,20 @@
     "line_start": 4,
     "line_end": 3,
     "statement_raw": "题目  设𝑎𝑖, 𝑏𝑖> 0 (1 ≤𝑖≤𝑛)，𝐴= max 𝑎𝑖/ min 𝑎𝑖, 𝐵= max 𝑏𝑖/ min 𝑏𝑖。已知𝑝>\n1, 1/𝑝+ 1/𝑞= 1，求证\n\n                      1/𝑝            1/𝑞\n                                𝐴𝑝𝐵𝑞−1\n    (∑ 𝑎𝑝𝑖) (∑ 𝑏𝑞𝑖)  ≤ 𝑝1/𝑝𝑞1/𝑞(𝐵𝐴𝑝−𝐴)1/𝑞(𝐴𝐵𝑞−𝐵)1/𝑝∑ 𝑎𝑖𝑏𝑖.                    𝑖                   𝑖                                                                           𝑖\n\n当𝐴= 𝐵= 1 时原系数为0/0。此时两列各自为常数，左端恰等于∑𝑖𝑎𝑖𝑏𝑖，可将系数补定义为1。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "令\n\\[\nt_i=\\frac{a_i^{p-1}}{b_i},\\qquad\nm=\\min_i t_i,\\quad M=\\max_i t_i,\\quad r=\\frac Mm\\ge1.\n\\]\n若 \\(r=1\\)，则 \\(b_i=a_i^{p-1}/m\\)，从而\n\\[\n\\frac{(\\sum a_i^p)^{1/p}(\\sum b_i^q)^{1/q}}{\\sum a_ib_i}=1.\n\\]\n以下设 \\(r>1\\)，并记\n\\[\nc=\\frac{1-r^{1-q}}{r-1}>0.\n\\]\n\n**第一步：把两列数变成一个概率分布。**\n令\n\\[\nw_i=\\frac{a_ib_i}{\\sum_j a_jb_j},\\qquad\nu_i=\\frac{t_i}{m}\\in[1,r].\n\\]\n因为 \\((p-1)q=p\\)，有\n\\[\na_i^p=a_ib_it_i,\\qquad\nb_i^q=a_ib_it_i^{1-q}.\n\\]\n又因 \\(1/p+(1-q)/q=0\\)，原比值恰等于\n\\[\n\\left(\\sum_iw_iu_i\\right)^{1/p}\n\\left(\\sum_iw_iu_i^{1-q}\\right)^{1/q}.\\tag{1}\n\\]\n\n**第二步：用端点弦控制负幂。**\n函数 \\(f(u)=u^{1-q}\\) 在 \\((0,\\infty)\\) 上严格凸。连接\n\\((1,1)\\) 与 \\((r,r^{1-q})\\) 的弦为\n\\[\n\\ell(u)=1-c(u-1)=1+c-cu.\n\\]\n故对 \\(1\\le u\\le r\\)，有\n\\[\nu^{1-q}\\le1+c-cu,\n\\]\n且当 \\(1<u<r\\) 时严格小于。令 \\(x=\\sum_iw_iu_i\\)，则由(1)\n\\[\n\\frac{(\\sum a_i^p)^{1/p}(\\sum b_i^q)^{1/q}}{\\sum a_ib_i}\n\\le\n\\phi(x):=x^{1/p}(1+c-cx)^{1/q},\n\\quad 1\\le x\\le r.\\tag{2}\n\\]\n\n**第三步：精确最大化一元函数。**\n求导得\n\\[\n\\frac{\\phi'(x)}{\\phi(x)}\n=\\frac1{px}-\\frac{c}{q(1+c-cx)}.\n\\]\n唯一临界点为\n\\[\nx_*=\\frac{1+c}{pc}.\n\\]\n它严格位于 \\((1,r)\\)：左侧由 \\(c<q-1=1/(p-1)\\) 得到；右侧等价于\n\\[\n(p-1)r^q-pr+1>0,\n\\]\n而该式在 \\(r=1\\) 时为0，导数为\n\\(p(r^{q-1}-1)>0\\)。因此 \\(x_*\\) 是区间内唯一最大点。利用\n\\[\n1+c-cx_*=\\frac{c x_*}{q-1}=\\frac{pcx_*}{q},\n\\]\n得到\n\\[\n\\boxed{\nK_{p,q}(r)=\\max_{1\\le x\\le r}\\phi(x)\n=\\frac{1+c}{p^{1/p}q^{1/q}c^{1/p}},\n\\qquad c=\\frac{1-r^{1-q}}{r-1}.\n}\\tag{3}\n\\]\n结合(2)，得到更精细的反向 Hölder 不等式\n\\[\n\\boxed{\n(\\sum a_i^p)^{1/p}(\\sum b_i^q)^{1/q}\n\\le K_{p,q}\\!\\left(\n\\frac{\\max_i(a_i^{p-1}/b_i)}\n{\\min_i(a_i^{p-1}/b_i)}\n\\right)\\sum a_ib_i.\n}\\tag{4}\n\\]\n\n**第四步：锐性及与原题常数的关系。**\n严格凸性说明弦估计只在 \\(u=1,r\\) 两端取等；而 \\(\\phi\\) 在内部 \\(x_*\\) 取最大值。取端点分布\n\\[\nu_i\\in\\{1,r\\},\\qquad\n\\sum_iw_iu_i=x_*,\n\\]\n即可同时使两步取等。因为 \\(x_*\\in(1,r)\\)，两类端点都可取正权重。对任意给定正权重 \\(w_i\\)，可解\n\\[\na_i=(w_i m u_i)^{1/p},\\qquad b_i=\\frac{w_i}{a_i},\n\\]\n从而实现 \\(a_ib_i=w_i\\sum_j a_jb_j\\) 的指定比例及\n\\(a_i^{p-1}/b_i=mu_i\\)。故(4)对任意项数 \\(n\\ge2\\) 都是最佳的；\\(n=1\\) 时比值恒为1。\n\n函数\n\\[\nc(r)=\\frac{1-r^{1-q}}{r-1}\n=\\frac1{r-1}\\int_1^r(q-1)t^{-q}\\,dt\n\\]\n随 \\(r\\) 严格递减，而 \\(K\\) 随 \\(c\\in(0,q-1)\\) 严格递减，所以 \\(K_{p,q}(r)\\) 随 \\(r\\) 严格递增。若\n\\[\nA=\\frac{\\max a_i}{\\min a_i},\\qquad\nB=\\frac{\\max b_i}{\\min b_i},\n\\]\n则\n\\[\n\\frac{\\max_i(a_i^{p-1}/b_i)}\n{\\min_i(a_i^{p-1}/b_i)}\n\\le A^{p-1}B.\n\\]\n代入(3)，并利用 \\(q-1=1/(p-1)\\)，可化为原题常数\n\\[\nK_{p,q}(A^{p-1}B)\n=\n\\frac{A^pB^q-1}\n{p^{1/p}q^{1/q}(BA^p-A)^{1/q}(AB^q-B)^{1/p}}.\n\\]\n因此原题的长常数来自“配对比值 \\(a_i^{p-1}/b_i\\) 的最大最小比”，而不只是两列各自的振幅。",
+    "status": "reviewed_ai",
     "source_text_sha256": "9d0638f16f5a4554ce9663dc832af60e7cd09894795553639e496e83711101b8",
-    "tags": [],
+    "tags": [
+      "柯西不等式",
+      "凸性",
+      "配对比值区间",
+      "参数最优性",
+      "均值比较"
+    ],
     "notes": [
-      "上一批代数100题1–89存在同编号记录；需按完整题面核对，暂不计为净新增。"
+      "上一批代数100题1–89存在同编号记录；需按完整题面核对，暂不计为净新增。",
+      "本轮已核对原始PDF并完成独立复导、推广及适用边界研究；未修改原题面和来源身份。",
+      "与 lecture24.algebra100.041 的原始题面实质相同；保留两个来源 occurrence，数学发现通过 canonical_id 关联。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
     "source_id": "pdf-ddfdb1d409c34a537f10",
@@ -405,7 +413,28 @@
       "Algebra 100 Problems"
     ],
     "canonical_candidate_id": "lecture24.algebra100.041",
-    "document_source": "Algebra100Problems_41-45题解析_教学修订版.pdf"
+    "document_source": "Algebra100Problems_41-45题解析_教学修订版.pdf",
+    "review": "v2.29.0 AI独立复导；已核对原始PDF第3–6页；非独立专家审稿。",
+    "prerequisites": [
+      "Hölder不等式",
+      "凸函数弦估计",
+      "概率权重",
+      "一元极值"
+    ],
+    "proof_dependencies": [
+      "Hölder不等式",
+      "凸函数弦估计",
+      "概率权重",
+      "一元极值"
+    ],
+    "proof_origin": "v2.29.0 AI independent re-derivation from archived source PDF pages; independent expert review not completed.",
+    "research_batch": "v2.29.0-342-batch-04",
+    "source_pages_reviewed": [
+      3,
+      4,
+      5,
+      6
+    ]
   },
   {
     "id": "algebra100.042",
@@ -646,11 +675,19 @@
     "line_start": 5,
     "line_end": 4,
     "statement_raw": "题目设ai, bj 是正实数，且对任意正整数i, j 恒有ai < bj，求证\n         v           v\n         u    n         u    n         X                  X         u                      u                       1                                                1         t                      t3                                                             (ak + bk)akbk.                                (a2k + akbk + b2k) ≥                    3n                     2n\n                          k=1                        k=1",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "对每一对正数 \\(0<a_i\\le b_i\\)，定义\n\\[\nQ_i=\\frac{a_i^2+a_ib_i+b_i^2}{3},\\qquad\nR_i=\\frac{a_ib_i(a_i+b_i)}2.\n\\]\n设 \\(\\lambda_i\\ge0\\)、\\(\\sum_i\\lambda_i=1\\)，并记\n\\[\nQ=\\sum_i\\lambda_iQ_i,\\qquad R=\\sum_i\\lambda_iR_i.\n\\]\n假设所有区间 \\([a_i,b_i]\\) 有公共交点，即存在\n\\[\nt\\in\\bigcap_i[a_i,b_i].\n\\]\n\n**第一步：构造对所有数对同时有效的切线。**\n令\n\\[\nL_t(X)=\\frac{3tX-t^3}{2}.\n\\]\n直接因式分解得\n\\[\n\\boxed{\n2(L_t(Q_i)-R_i)\n=(t-a_i)(b_i-t)(t+a_i+b_i)\\ge0.\n}\\tag{1}\n\\]\n这里同一个 \\(t\\) 对每一对数都有效。加权求和后\n\\[\nR\\le L_t(Q).\n\\]\n\n**第二步：切线永远不高于 \\(X^{3/2}\\)。**\n令 \\(u=\\sqrt Q\\)。有精确恒等式\n\\[\n\\boxed{\n2Q^{3/2}-(3tQ-t^3)\n=(\\sqrt Q-t)^2(2\\sqrt Q+t)\\ge0.\n}\\tag{2}\n\\]\n由(1)、(2)得到\n\\[\n\\boxed{R\\le Q^{3/2}.}\n\\]\n这证明了原题的加权版本；原题取 \\(\\lambda_i=1/n\\)。若所有 \\(a_i<t<b_i\\)，则(1)严格，故 \\(R<Q^{3/2}\\)。\n\n**第三步：保留全部缺口并刻画等号。**\n合并(1)、(2)：\n\\[\n\\boxed{\n2(Q^{3/2}-R)\n=(\\sqrt Q-t)^2(2\\sqrt Q+t)\n+\\sum_i\\lambda_i(t-a_i)(b_i-t)(t+a_i+b_i).\n}\\tag{3}\n\\]\n因此在闭区间条件下取等，当且仅当\n\\[\nQ=t^2,\\qquad\nt\\in\\{a_i,b_i\\}\\quad\n\\text{对每个 }\\lambda_i>0\\text{ 的指标成立}.\n\\]\n注意，这不要求所有 \\(a_i,b_i\\) 都相等；不同区间只需在同一个 \\(t\\) 处相接。\n\n**适用边界。**\n公共交点条件是本证明的共同切线证书，不是单纯的逐对条件 \\(a_i\\le b_i\\) 的自动推论。例如取两对\n\\[\n(a_1,b_1)=(1,4),\\qquad(a_2,b_2)=(5,8),\n\\]\n等权时 \\(Q=25,\\ R=135>125=Q^{3/2}\\)，所以没有公共交点时结论确实可能失败。",
+    "status": "reviewed_ai",
     "source_text_sha256": "c43188394887e9bd0933197b7926ef71015dac65ff36c87fc831986f196d3de3",
-    "tags": [],
-    "notes": [],
+    "tags": [
+      "凸性",
+      "公共切线参数",
+      "参数区间",
+      "等号配权",
+      "非负余项"
+    ],
+    "notes": [
+      "本轮已核对原始PDF并完成独立复导、推广及适用边界研究；未修改原题面和来源身份。"
+    ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
     "source_id": "pdf-6fab0f135c3df8e8ab2d",
     "original_source": null,
@@ -660,7 +697,26 @@
       "Algebra 100 Problems"
     ],
     "canonical_candidate_id": "algebra100.098",
-    "document_source": "Algebra_96-100.pdf"
+    "document_source": "Algebra_96-100.pdf",
+    "review": "v2.29.0 AI独立复导；已核对原始PDF第6–7页；非独立专家审稿。",
+    "prerequisites": [
+      "切线法",
+      "凸函数",
+      "加权平均",
+      "三元对称式"
+    ],
+    "proof_dependencies": [
+      "切线法",
+      "凸函数",
+      "加权平均",
+      "三元对称式"
+    ],
+    "proof_origin": "v2.29.0 AI independent re-derivation from archived source PDF pages; independent expert review not completed.",
+    "research_batch": "v2.29.0-342-batch-04",
+    "source_pages_reviewed": [
+      6,
+      7
+    ]
   },
   {
     "id": "algebra100.099",
@@ -707,11 +763,19 @@
     "line_start": 5,
     "line_end": 69,
     "statement_raw": "题目设实系数多项式f(x) = a0 + a1x + · · · + amxm 的所有根都在(0, 1) 内，且(−1)mam > 0。\n求证，对任意非负整数n, p，只要n + p < m，就有\n\n                      m−p−1X    Xm X                                  k                h  m −h\n                (−1)p+1      (−1)k        ah     (−1)j        > 0.\n                             n                           i       j\n                        k=n           h=0   i+j=k\n\n内层对非负整数i, j 求和。约定二项式系数的下标超过上标时取零。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "记\n\\[\nP(t)=\\sum_{k=0}^{m}c_kt^k\n=(1+t)^mf\\!\\left(\\frac{1-t}{1+t}\\right).\n\\]\n若 \\(r_1,\\ldots,r_m\\in(0,1)\\) 是 \\(f\\) 的根（按重数计），则\n\\[\nP(t)=(-1)^ma_m\\prod_{\\ell=1}^{m}\n\\bigl((1+r_\\ell)t-(1-r_\\ell)\\bigr).\n\\]\n由 \\((-1)^ma_m>0\\)，\\(P\\) 是首项系数为正、全部根位于 \\((0,1)\\) 的实根多项式。\n\n**核心引理：根在(0,1)内的多项式，其系数部分和交替变号。**\n设\n\\[\nH(t)=\\prod_{\\ell=1}^{d}(A_\\ell t-B_\\ell),\n\\qquad A_\\ell>B_\\ell>0,\n\\]\n并令 \\(S_j(H)\\) 表示从常数项到 \\(t^j\\) 项的系数和，约定 \\(S_{-1}=0\\)。则\n\\[\n\\boxed{(-1)^{d-j}S_j(H)>0\\quad(0\\le j\\le d).}\\tag{1}\n\\]\n证明用归纳法。设 \\(H=(At-B)K\\)，其中 \\(K\\) 次数为 \\(d-1\\)。对 \\(j<d\\)，\n\\[\nS_j(H)=A S_{j-1}(K)-B S_j(K).\n\\]\n由归纳假设，右边两项（非零时）都具有符号 \\((-1)^{d-j}\\)，故其和严格具有该符号。对 \\(j=d\\)，\n\\[\nS_d(H)=H(1)=\\prod_\\ell(A_\\ell-B_\\ell)>0.\n\\]\n引理得证。\n\n**关键简化：组合数权重其实就是高阶导数。**\n令\n\\[\nQ(t)=\\frac{P^{(n)}(t)}{n!}\n=\\sum_{k=n}^{m}\\binom{k}{n}c_kt^{k-n}.\n\\]\n由于实根多项式的导数仍然实根分离，且全部根仍在 \\((0,1)\\) 内，\\(Q\\) 是次数 \\(d=m-n\\)、首项系数为正、全部根位于 \\((0,1)\\) 的多项式。\n\n取\n\\[\nj=d-p-1=m-n-p-1\\ge0.\n\\]\n那么\n\\[\nS_j(Q)=\\sum_{k=n}^{m-p-1}\\binom{k}{n}c_k.\n\\]\n由引理(1)，\n\\[\n\\boxed{\n(-1)^{p+1}\n\\sum_{k=n}^{m-p-1}\\binom{k}{n}c_k>0.\n}\\tag{2}\n\\]\n另一方面，由二项式展开，\n\\[\nc_k=(-1)^k\\sum_{h=0}^{m}a_h\n\\sum_{i+j=k}(-1)^j\n\\binom hi\\binom{m-h}{j}.\n\\]\n所以(2)恰好就是原题所要求的表达式，命题得证。\n\n**独立一般定理。**\n对任意首项系数为正、全部根位于 \\((0,1)\\) 的实系数 \\(m\\) 次多项式 \\(P(t)=\\sum c_kt^k\\)，任意整数 \\(0\\le n<m\\)、\\(0\\le j\\le m-n\\)，均有\n\\[\n\\boxed{\n(-1)^{m-n-j}\n\\sum_{k=n}^{n+j}\\binom{k}{n}c_k>0.\n}\n\\]\n这不依赖原题中特殊的 Möbius 变换。原题只是先通过该变换把 \\(f\\) 的根搬到 \\((0,1)\\)，再应用一般定理。\n\n若允许根落在闭区间 \\([0,1]\\)，同一归纳证明给出弱不等式；严格性可能因端点根而消失。",
+    "status": "reviewed_ai",
     "source_text_sha256": "4e5de7d0eaa24cb627f7a0c95f79ba9ff1c2f8244afb842ec8235034af7899d4",
-    "tags": [],
-    "notes": [],
+    "tags": [
+      "多项式次数",
+      "严格区间",
+      "导数保根",
+      "部分和",
+      "系数提取"
+    ],
+    "notes": [
+      "本轮已核对原始PDF并完成独立复导、推广及适用边界研究；未修改原题面和来源身份。"
+    ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
     "source_id": "pdf-6fab0f135c3df8e8ab2d",
     "original_source": null,
@@ -721,7 +785,27 @@
       "Algebra 100 Problems"
     ],
     "canonical_candidate_id": "algebra100.100",
-    "document_source": "Algebra_96-100.pdf"
+    "document_source": "Algebra_96-100.pdf",
+    "review": "v2.29.0 AI独立复导；已核对原始PDF第10–12页；非独立专家审稿。",
+    "prerequisites": [
+      "实根多项式",
+      "Rolle定理",
+      "高阶导数",
+      "系数部分和"
+    ],
+    "proof_dependencies": [
+      "实根多项式",
+      "Rolle定理",
+      "高阶导数",
+      "系数部分和"
+    ],
+    "proof_origin": "v2.29.0 AI independent re-derivation from archived source PDF pages; independent expert review not completed.",
+    "research_batch": "v2.29.0-342-batch-04",
+    "source_pages_reviewed": [
+      10,
+      11,
+      12
+    ]
   },
   {
     "id": "basic-ineq.161",
@@ -3456,11 +3540,19 @@
     "line_start": 4,
     "line_end": 3,
     "statement_raw": "题目.  设x1, . . . , xn > 0，且∑ni=1 xi = n。证明\n                        (             )\n                                     1         1\n                             x1 · · · xn   + · · · +  −n + 3  ≤3.\n                                      x1       xn",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "对参数 \\(c\\in\\mathbb R\\)，记\n\\[\nF_c(x_1,\\ldots,x_n)\n=\\left(\\prod_{i=1}^nx_i\\right)\n\\left(\\sum_{i=1}^n\\frac1{x_i}-n+c\\right),\n\\qquad x_i>0,\\quad\\sum_i x_i=n.\n\\]\n原题对应 \\(c=3\\)。\n\n**第一步：固定两数之和，找出乘积的系数。**\n若变量不全为1，可取 \\(0<a<1<b\\)，其余变量记为 \\(u_1,\\ldots,u_{n-2}\\)，并令\n\\[\nP=\\prod_j u_j,\\qquad T=\\sum_j\\frac1{u_j}.\n\\]\n直接展开得\n\\[\nF_c=P\\bigl[a+b+ab(T-n+c)\\bigr].\\tag{1}\n\\]\n所以固定 \\(a+b\\) 时，\\(F_c\\) 关于 \\(ab\\) 是一次函数，斜率为 \\(P(T-n+c)\\)。\n\n**第二步：确定一个保证斜率非负的参数范围。**\n当 \\(n\\ge3\\) 时，\n\\[\n\\sum_j u_j=n-a-b<n-1.\n\\]\n由柯西不等式，\n\\[\nT\\ge\\frac{(n-2)^2}{\\sum_j u_j}\n>\\frac{(n-2)^2}{n-1}.\n\\]\n因此只要\n\\[\n\\boxed{c\\ge 3-\\frac1{n-1},}\\tag{2}\n\\]\n就有 \\(T-n+c>0\\)。当 \\(n=2\\) 时，空和 \\(T=0\\)，只需 \\(c\\ge2\\)。\n\n**第三步：有限步调整，而不是连续取极限。**\n保持 \\(a+b\\) 不变，作替换\n\\[\n(a,b)\\longmapsto(1,a+b-1).\n\\]\n新变量为正，且\n\\[\n(a+b-1)-ab=(1-a)(b-1)>0.\n\\]\n由(1)、(2)，每一步都使 \\(F_c\\) 不减；同时至少增加一个等于1的变量，原有的1不被改变。因此至多经过 \\(n\\) 步，就到达全1构型。于是\n\\[\n\\boxed{F_c\\le F_c(1,\\ldots,1)=c\n\\quad\\text{若 }n\\ge3,\\ c\\ge3-\\frac1{n-1}.}\n\\]\n\\(n=2,c\\ge2\\) 时，直接有\n\\[\nF_c=2+(c-2)x_1x_2\\le2+(c-2)=c.\n\\]\n\\(n=1\\) 时恒有 \\(F_c=c\\)。\n\n**第四步：必要下界与两个低维的精确阈值。**\n令\n\\[\nc_n=\\left(\\frac n{n-1}\\right)^{n-1}.\n\\]\n若 \\(c<c_n\\)，取\n\\[\nx_1=\\varepsilon,\\qquad\nx_2=\\cdots=x_n=\\frac{n-\\varepsilon}{n-1},\n\\]\n并令 \\(\\varepsilon\\to0^+\\)，则\n\\[\nF_c(x_1,\\ldots,x_n)\\longrightarrow c_n>c.\n\\]\n故任何使 \\(F_c\\le c\\) 对所有正数成立的参数都必须满足 \\(c\\ge c_n\\)。\n\n对 \\(n=2\\)，精确阈值为2。对 \\(n=3\\)，精确阈值为 \\(9/4\\)：此时\n\\[\nF_c=xy+yz+zx+(c-3)xyz.\n\\]\n由 \\(x+y+z=3\\) 的 Schur 不等式，\n\\[\n9+3xyz\\ge4(xy+yz+zx),\n\\]\n故 \\(F_{9/4}\\le9/4\\)。再利用 \\(xyz\\le1\\)，可推出所有 \\(c\\ge9/4\\) 均有 \\(F_c\\le c\\)；而前述边界构造说明更小的 \\(c\\) 不行。\n\n**尚未解决的参数问题。**\n对 \\(n\\ge4\\)，本轮得到必要条件\n\\[\nc\\ge\\left(\\frac n{n-1}\\right)^{n-1}\n\\]\n和充分条件\n\\[\nc\\ge3-\\frac1{n-1}.\n\\]\n两者之间的精确临界值尚未确定。不能把有限步调整的充分条件误称为最佳参数。",
+    "status": "reviewed_ai",
     "source_text_sha256": "1dc80c3925200c7b3a31ee377acede6a76fca1901938a987e7579afd6e20993c",
-    "tags": [],
-    "notes": [],
+    "tags": [
+      "有限步均化",
+      "参数比较",
+      "极值验证",
+      "柯西不等式",
+      "Schur不等式"
+    ],
+    "notes": [
+      "本轮已核对原始PDF并完成独立复导、推广及适用边界研究；未修改原题面和来源身份。"
+    ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
     "source_id": "pdf-5a6b33a37ea2d08e8f61",
     "original_source": null,
@@ -3470,7 +3562,25 @@
       "凌禹"
     ],
     "canonical_candidate_id": "lingyu-ineq.084",
-    "document_source": "lingyu81_85_revised.pdf"
+    "document_source": "lingyu81_85_revised.pdf",
+    "review": "v2.29.0 AI独立复导；已核对原始PDF第5–5页；非独立专家审稿。",
+    "prerequisites": [
+      "对称多项式",
+      "固定和调整",
+      "柯西不等式",
+      "Schur不等式"
+    ],
+    "proof_dependencies": [
+      "对称多项式",
+      "固定和调整",
+      "柯西不等式",
+      "Schur不等式"
+    ],
+    "proof_origin": "v2.29.0 AI independent re-derivation from archived source PDF pages; independent expert review not completed.",
+    "research_batch": "v2.29.0-342-batch-04",
+    "source_pages_reviewed": [
+      5
+    ]
   },
   {
     "id": "lingyu-ineq.085",
@@ -4640,11 +4750,19 @@
     "line_start": 3,
     "line_end": 2,
     "statement_raw": "题目 设n 是给定的正整数，p(x) 为首一的n 次实系数多项式，求\n                             n+1                   )2          ∑            i2( p(i2)\n                                            (i + 1)2(i + 2)2 · · · (i + n + 1)2\n                                  i=1\n\n的最小可能值。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "设 \\(x_0,\\ldots,x_n\\) 是互异实数，\\(w_i>0\\)，并令\n\\[\nL_i(x)=\\prod_{j\\ne i}\\frac{x-x_j}{x_i-x_j}\n\\]\n为 Lagrange 基函数。记\n\\[\n\\gamma_i=\\frac1{\\prod_{j\\ne i}(x_i-x_j)},\n\\]\n即 \\(L_i(x)\\) 的 \\(x^n\\) 系数。\n\n**第一步：首一条件变成节点值的线性约束。**\n令 \\(y_i=P(x_i)\\)。由插值公式\n\\[\nP(x)=\\sum_{i=0}^{n}y_iL_i(x).\n\\]\n比较 \\(x^n\\) 系数，若 \\(P\\) 首一，则\n\\[\n\\boxed{\\sum_{i=0}^{n}\\gamma_i y_i=1.}\\tag{1}\n\\]\n\n**第二步：加权 Cauchy 给出精确下界。**\n\\[\n1=\\left(\\sum_i\\gamma_i y_i\\right)^2\n\\le\n\\left(\\sum_iw_iy_i^2\\right)\n\\left(\\sum_i\\frac{\\gamma_i^2}{w_i}\\right).\n\\]\n所以\n\\[\n\\boxed{\n\\min_{\\substack{\\deg P=n\\\\P\\text{首一}}}\n\\sum_{i=0}^{n}w_iP(x_i)^2\n=\n\\left(\\sum_{i=0}^{n}\\frac{\\gamma_i^2}{w_i}\\right)^{-1}.\n}\\tag{2}\n\\]\n\n**第三步：证明下界确实达到。**\n令\n\\[\nS=\\sum_i\\frac{\\gamma_i^2}{w_i},\\qquad\ny_i=\\frac{\\gamma_i}{w_iS}.\n\\]\n则 \\(\\sum_i\\gamma_i y_i=1\\)，且加权 Cauchy 取等。通过节点 \\(x_i\\) 和函数值 \\(y_i\\) 存在唯一次数不超过 \\(n\\) 的插值多项式；由(1)，其首项系数为1，故它确为首一 \\(n\\) 次多项式。于是(2)是最小值而非仅仅下确界。\n\n**更一般的线性泛函版本。**\n令 \\(\\Lambda\\) 是次数不超过 \\(n\\) 的多项式空间上的任意非零实线性泛函，并记\n\\[\n\\eta_i=\\Lambda(L_i).\n\\]\n在约束 \\(\\Lambda(P)=A\\) 下，同一证明给出\n\\[\n\\boxed{\n\\min_{\\Lambda(P)=A}\n\\sum_iw_iP(x_i)^2\n=\n\\frac{A^2}{\\displaystyle\\sum_i\\eta_i^2/w_i}.\n}\\tag{3}\n\\]\n因此不仅首项系数，任意一个线性系数条件都可以转化为加权节点值的最小二乘问题。\n\n若有多个线性约束 \\(Cy=b\\)，则相应的有限维加权最小范数公式为\n\\[\n\\min_{Cy=b}y^{\\mathsf T}Wy\n=b^{\\mathsf T}(CW^{-1}C^{\\mathsf T})^{-1}b,\n\\]\n其中 \\(W=\\operatorname{diag}(w_i)\\)，并要求约束矩阵满行秩。\n\n**回到原题。**\n取节点 \\(x_i=i^2\\)（\\(1\\le i\\le n+1\\)）及\n\\[\nw_i=\\frac{i^2}{(i+1)^2\\cdots(i+n+1)^2}.\n\\]\n原题中\n\\[\n\\sum_{i=1}^{n+1}\\frac{\\gamma_i^2}{w_i}\n=\\frac{4(2n)!}{(n!)^4},\n\\]\n故\n\\[\n\\boxed{\n\\min\\sum_{i=1}^{n+1}\n\\frac{i^2P(i^2)^2}{(i+1)^2\\cdots(i+n+1)^2}\n=\\frac{(n!)^4}{4(2n)!}.\n}\n\\]\n这与原题一致。它与此前连续整数节点上的 L1 极值研究不同：这里是节点值的加权 L2 最小化，核心是线性泛函的对偶范数。",
+    "status": "reviewed_ai",
     "source_text_sha256": "58fb72851fc2664465e9cd5cc1d35cb4f4acd718ea29d15dc9f2dc4df2764c3e",
-    "tags": [],
-    "notes": [],
+    "tags": [
+      "Lagrange插值",
+      "柯西不等式",
+      "二次型",
+      "加权最小范数",
+      "正交投影"
+    ],
+    "notes": [
+      "本轮已核对原始PDF并完成独立复导、推广及适用边界研究；未修改原题面和来源身份。"
+    ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
     "source_id": "pdf-fc8eedf2ff75eba65adb",
     "original_source": null,
@@ -4654,7 +4772,27 @@
       "易湃代数一百题"
     ],
     "canonical_candidate_id": "yipai-algebra.094",
-    "document_source": "易湃代数第91-100题_深度解析.pdf"
+    "document_source": "易湃代数第91-100题_深度解析.pdf",
+    "review": "v2.29.0 AI独立复导；已核对原始PDF第10–12页；非独立专家审稿。",
+    "prerequisites": [
+      "Lagrange插值",
+      "加权Cauchy–Schwarz",
+      "线性泛函",
+      "二次型"
+    ],
+    "proof_dependencies": [
+      "Lagrange插值",
+      "加权Cauchy–Schwarz",
+      "线性泛函",
+      "二次型"
+    ],
+    "proof_origin": "v2.29.0 AI independent re-derivation from archived source PDF pages; independent expert review not completed.",
+    "research_batch": "v2.29.0-342-batch-04",
+    "source_pages_reviewed": [
+      10,
+      11,
+      12
+    ]
   },
   {
     "id": "yipai-algebra.095",
