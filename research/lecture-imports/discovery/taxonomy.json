@@ -1,5 +1,5 @@
 {
-  "version": "2.27.0",
+  "version": "2.28.0",
   "created": "2026-12-25",
   "status": "AI-proposed controlled vocabulary; not independently reviewed",
   "note": "原始 record.tags 保留。canonical_tags 是合并同义/近义检索词后的受控词；tag_themes 是更粗的主题层。kind: knowledge/theory, object, operation, discovery, obligation, boundary, specific(未强行归类的叶节点).",
@@ -2991,6 +2991,28 @@
         "有限域上的循环多项式编码"
       ],
       "broader": null
+    },
+    {
+      "id": "非交换约简",
+      "kind": "operation",
+      "theme": "组合、计数与极值",
+      "aliases": [
+        "非交换约简",
+        "交替词约简",
+        "对合生成元约简"
+      ],
+      "broader": null
+    },
+    {
+      "id": "不变凸集",
+      "kind": "operation",
+      "theme": "复数与几何",
+      "aliases": [
+        "不变凸集",
+        "凸不变区域",
+        "仿射不变凸包"
+      ],
+      "broader": null
     }
   ],
   "raw_tag_to_canonical": {
@@ -3485,21 +3507,25 @@
     "柯西不等式": "柯西不等式",
     "平方结构与配方": "平方结构与配方",
     "反证与反例": "反证与反例",
-    "有限域线性编码": "有限域线性编码"
+    "有限域线性编码": "有限域线性编码",
+    "非交换约简": "非交换约简",
+    "不变凸集": "不变凸集",
+    "二项式与系数提取": "二项式与系数提取",
+    "单位根与单位圆": "单位根与单位圆"
   },
   "stats": {
-    "records": 184,
-    "raw_tag_annotations": 829,
-    "raw_unique_tags": 492,
+    "records": 188,
+    "raw_tag_annotations": 847,
+    "raw_unique_tags": 496,
     "raw_singleton_tags": 324,
-    "raw_reused_tags": 168,
-    "canonical_unique_tags": 395,
-    "canonical_singleton_tags": 253,
-    "canonical_reused_tags": 142,
-    "canonical_annotations": 816,
+    "raw_reused_tags": 172,
+    "canonical_unique_tags": 397,
+    "canonical_singleton_tags": 251,
+    "canonical_reused_tags": 146,
+    "canonical_annotations": 834,
     "theme_count": 16,
-    "themed_tags": 395,
-    "theme_record_annotations": 618
+    "themed_tags": 397,
+    "theme_record_annotations": 633
   },
   "query_aliases": {
     "共同辅助变量": "共同辅助值",

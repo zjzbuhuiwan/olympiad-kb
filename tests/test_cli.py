@@ -187,7 +187,7 @@ class CLITests(unittest.TestCase):
 
     def test_stats_command(self):
         st = self.jcli("stats")
-        self.assertEqual(st["version"], "2.27.1")
+        self.assertEqual(st["version"], "2.28.1")
 
 
 if __name__ == "__main__":

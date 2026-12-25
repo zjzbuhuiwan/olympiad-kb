@@ -13,8 +13,8 @@ from olympiad_kb import lecture, unified  # noqa: E402
 class V212EngineeringTests(unittest.TestCase):
     def test_primary_reference_proof_available(self):
         d = lecture.list_cases()
-        self.assertEqual(len(d), 197)
-        self.assertEqual(sum(x["default_proof_visible"] for x in d), 181)
+        self.assertEqual(len(d), 201)
+        self.assertEqual(sum(x["default_proof_visible"] for x in d), 185)
         via_ref = [x for x in d if x["proof_available"] and not x["default_proof_visible"]]
         self.assertEqual(len(via_ref), 16)
         self.assertIn("yipai-algebra.083", {x["id"] for x in via_ref})

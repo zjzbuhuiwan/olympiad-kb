@@ -1,12 +1,12 @@
 {
   "schema": "olympiad-kb/lecture-discovery@1",
-  "version": "2.24.0",
+  "version": "2.28.0",
   "counts": {
-    "research_records": 184,
-    "distinct_occurrences": 183,
-    "distinct_canonical_candidates": 183,
-    "operations": 463,
-    "tags": 492,
+    "research_records": 188,
+    "distinct_occurrences": 187,
+    "distinct_canonical_candidates": 187,
+    "operations": 471,
+    "tags": 496,
     "method_profiles": 19,
     "new_version_specific_proofs": 3
   },

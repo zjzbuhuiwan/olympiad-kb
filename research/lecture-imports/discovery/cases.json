@@ -12400,5 +12400,244 @@
     "discovery_status": "AI reconstructed rationale; not historical attribution",
     "teaching_status": "research hypothesis; no student evidence",
     "independent_expert_review": false
+  },
+  {
+    "id": "discovery.algebra100.043",
+    "occurrence_id": "algebra100.043",
+    "canonical_id": "lecture24.algebra100.043",
+    "proof_ref": "algebra100.043",
+    "proof_sha256": "900e7d2b0034fddfe73b3418f7cea86dc0953cd8e620e6edbd4c5f577c7b5968",
+    "statement_scope": "as_stated",
+    "source_ids": [
+      "pdf-ddfdb1d409c34a537f10"
+    ],
+    "title": "组合数同余与 Fibonacci/Lucas 递推：对称余式消去",
+    "tags": [
+      "二项式与系数提取",
+      "同余不变量",
+      "系数提取",
+      "线性递推",
+      "对称性"
+    ],
+    "canonical_tags": [
+      "二项式与系数提取",
+      "同余不变量",
+      "对称性",
+      "系数提取",
+      "线性递推"
+    ],
+    "tag_themes": [
+      "对称、排序与凸性",
+      "归纳、递推与离散",
+      "数论与整除",
+      "生成函数、级数与积分"
+    ],
+    "obstacle": "只验证 p=5 的数值抵消无法解释一般 p；直接展开长和也无法看出递推消去。必须同时使用模p²整数替换与多项式对称性。",
+    "operations": [
+      {
+        "id": "discovery.algebra100.043.proof.01.op1",
+        "role": "breakthrough",
+        "four_dimensions": {
+          "knowledge": "模p²同余、中央二项式系数",
+          "operation": "将相邻系数比值 (2j−1)²/(4j²) 的分子改成 (2j−1)²−p²，得到 d_k=(−1)^k C(m,k)C(m+k,k)。",
+          "discovery": "p=2m+1使差平方精确分解为4(j−m−1)(j+m)，累乘后自动形成两个组合数。",
+          "understanding": "高指标 k>m 的中央二项式系数已被 p² 整除，因此只需构造前 m+1 项的整数代表。"
+        }
+      },
+      {
+        "id": "discovery.algebra100.043.proof.01.op2",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "系数提取、商环余式、线性递推",
+          "operation": "用 [h^m](t+h)^m(1−t−h)^m 表示系数多项式，再利用 t↦1−t 的对称性控制模 t²−t−1 的余式。",
+          "discovery": "Fibonacci递推使线性泛函 annihilate t²−t−1 的所有倍数；对称性则把余式的一次项系数强制为零或与常数项配平。",
+          "understanding": "m偶数对应Fibonacci初值(0,1)，m奇数对应Lucas初值(2,1)；这是同一余式机制的两种奇偶分支。"
+        }
+      }
+    ],
+    "transfer": "对带有二阶递推权重的有限和，先把权重看作线性泛函 L(t^k)=U_k，再模掉递推特征多项式；若系数多项式在一个仿射对合下对称，余式系数常会受到强制关系。",
+    "boundary": "原命题 p≡1 (mod4) 使用Fibonacci数；p≡3 (mod4)时相同证明对应Lucas数。推广只覆盖满足相应初值条件的递推序列；不声称任意初值均为零。分母16^k要求p为奇素数。",
+    "exploration": "不能将有理数系数多项式的同余当作整数同余而不说明分母可逆；这里 p 为奇数且 k≤m，所有分母均与p互素。还需先证明 k>m 的项确实为0模p²。",
+    "discovery_status": "AI reconstructed rationale; not historical attribution",
+    "teaching_status": "research hypothesis; no student evidence",
+    "independent_expert_review": false
+  },
+  {
+    "id": "discovery.algebra100.044",
+    "occurrence_id": "algebra100.044",
+    "canonical_id": "lecture24.algebra100.044",
+    "proof_ref": "algebra100.044",
+    "proof_sha256": "b4a34c8aa5389fd245400d35ac46e2d166b7a0188a4bd07566cdd99a44997004",
+    "statement_scope": "as_stated",
+    "source_ids": [
+      "pdf-ddfdb1d409c34a537f10"
+    ],
+    "title": "非交换约简与路径计数：二面体群上的恒等元系数",
+    "tags": [
+      "路径计数",
+      "线性递推",
+      "非交换约简"
+    ],
+    "canonical_tags": [
+      "线性递推",
+      "路径计数",
+      "非交换约简"
+    ],
+    "tag_themes": [
+      "归纳、递推与离散",
+      "组合、计数与极值"
+    ],
+    "obstacle": "仅记约简字长度会丢失首字母信息；必须用带符号的位置编码，才能把两种右乘操作变成相邻位置交换。",
+    "operations": [
+      {
+        "id": "discovery.algebra100.044.proof.01.op1",
+        "role": "breakthrough",
+        "four_dimensions": {
+          "knowledge": "非交换群约简、无限二面体群",
+          "operation": "将空字与交替约简字编码为整数位置，右乘x、y分别交换两套相邻位置对。",
+          "discovery": "因为两个生成元均为对合，任何约简字必交替；首字母和长度足以唯一确定它。",
+          "understanding": "这是自由积 C₂*C₂ 的标准约简形式；额外群关系会改变常数项，必须明确题目只允许两条消去规则。"
+        }
+      },
+      {
+        "id": "discovery.algebra100.044.proof.01.op2",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "路径计数、Pascal递推",
+          "operation": "把配对位置的共同系数放在中点，得到每步向左右邻点求和的路径递推。",
+          "discovery": "交替因子串的恒等元系数变成从半整数起点到终点的简单随机游走计数。",
+          "understanding": "2n−1步净左移1，故左步数为n，得到 C(2n−1,n)；连续同字母段可先用(1+x)^s=2^(s−1)(1+x)压缩。"
+        }
+      }
+    ],
+    "transfer": "在由对合生成且约简形式受限的非交换代数中，可把约简词映射到格点，再把乘法转为局部转移矩阵或路径计数。对带连续重复因子的表达式，先按最大同字母段压缩。",
+    "boundary": "结论依赖没有额外关系；若再加入 (xy)^m=1 等关系，交替字可能进一步约简，路径计数公式会改变。推广式(3)对任意由x,y组成的因子串成立，r为最大连续同字母段数。",
+    "exploration": "不能把x,y当成可交换变量，也不能只按选中x和y的数量计数；例如xyyx与xyxy字母数相同但约简结果不同。",
+    "discovery_status": "AI reconstructed rationale; not historical attribution",
+    "teaching_status": "research hypothesis; no student evidence",
+    "independent_expert_review": false
+  },
+  {
+    "id": "discovery.complex-poly-l6.010",
+    "occurrence_id": "complex-poly-l6.010",
+    "canonical_id": "complex-poly-l6.010",
+    "proof_ref": "complex-poly-l6.010",
+    "proof_sha256": "705f3d0f5cabca021c165ab59e7c7367d18962202f78d48050cbf829020c2ea0",
+    "statement_scope": "as_stated",
+    "source_ids": [
+      "pdf-d887fa11882303a1b46a"
+    ],
+    "title": "三次单位根的最近根舍入与 Eisenstein 格点下界",
+    "tags": [
+      "单位根与单位圆",
+      "复几何",
+      "格点",
+      "距离平方",
+      "极值验证"
+    ],
+    "canonical_tags": [
+      "单位根与单位圆",
+      "复几何",
+      "极值验证",
+      "格点",
+      "距离平方"
+    ],
+    "tag_themes": [
+      "代数恒等式与平方结构",
+      "复数与几何",
+      "多项式、根与单位根",
+      "等号与最优性",
+      "组合、计数与极值"
+    ],
+    "obstacle": "仅用三角不等式估计 Σz_j³ 无法利用 Σz_j=0；必须先逐项选根，使总和约束转移到离散根和。",
+    "operations": [
+      {
+        "id": "discovery.complex-poly-l6.010.proof.01.op1",
+        "role": "breakthrough",
+        "four_dimensions": {
+          "knowledge": "单位根、Voronoi扇区、复数模长",
+          "operation": "对每个 z 取最近的三次单位根 ζ，旋转 w=z/ζ，使 |arg w|≤π/3，并证明 |1+w+w²|≥1。",
+          "discovery": "三次单位根的最近根区域恰是角宽120°的扇区，余因子在该扇区内具有可直接展开的正余量。",
+          "understanding": "由 z³−1=(z−ζ)(z²+ζz+ζ²)，得到 |z³−1|≥|z−ζ|。"
+        }
+      },
+      {
+        "id": "discovery.complex-poly-l6.010.proof.01.op2",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "Eisenstein整数、格点最短距离",
+          "operation": "将根和写成 (a−c)+(b−c)ω，其模平方为正整数 a²−ab+b²。",
+          "discovery": "项数 N≡1 (mod3)迫使根和非零；三角格点的非零点距原点至少1。",
+          "understanding": "连续优化被分成逐点舍入误差与离散格点距离两部分，构造由q组完整根三元组加一个0达到1。"
+        }
+      }
+    ],
+    "transfer": "当 F(z) 的零点形成有限对称集合时，可尝试证明 |F(z)| 控制 z 到最近零点的距离，再用离散零点和的格点或计数约束获得全局下界。",
+    "boundary": "本轮精确求解 N≡1 (mod3) 的最小值为1；N≡0时最小值0。对 N≡2，格点论证仅给出下界1，尚未确定精确最小值。",
+    "exploration": "非零代数整数不总是具有模长至少1；这里能得出最短距离1，是因为 Eisenstein 整数的共轭模平方 a²−ab+b² 本身就是正整数。",
+    "discovery_status": "AI reconstructed rationale; not historical attribution",
+    "teaching_status": "research hypothesis; no student evidence",
+    "independent_expert_review": false
+  },
+  {
+    "id": "discovery.complex-poly-l6.011",
+    "occurrence_id": "complex-poly-l6.011",
+    "canonical_id": "complex-poly-l6.011",
+    "proof_ref": "complex-poly-l6.011",
+    "proof_sha256": "5c8d17e6f3475008e601cd5bc8eec469722566fd47764ce302b6773722c6b9f7",
+    "statement_scope": "as_stated",
+    "source_ids": [
+      "pdf-d887fa11882303a1b46a"
+    ],
+    "title": "旋转与收缩的仿射半群：不变凸包与精确上确界",
+    "tags": [
+      "复几何",
+      "凸性",
+      "周期群",
+      "极值验证",
+      "不变凸集"
+    ],
+    "canonical_tags": [
+      "不变凸集",
+      "凸性",
+      "周期群",
+      "复几何",
+      "极值验证"
+    ],
+    "tag_themes": [
+      "函数、迭代与值域",
+      "复数与几何",
+      "对称、排序与凸性",
+      "等号与最优性"
+    ],
+    "obstacle": "仅证明正方形不变只能得到闭上界；题目要求每个有限 n 都严格小于 C，因此还要证明初始值在内部且映射保持内部。",
+    "operations": [
+      {
+        "id": "discovery.complex-poly-l6.011.proof.01.op1",
+        "role": "breakthrough",
+        "four_dimensions": {
+          "knowledge": "仿射动力系统、凸不变集",
+          "operation": "将部分和写成 T_{q2}∘...∘T_{qn}(1)，其中 T_i(w)=1+iw、T_λ(w)=1+λw。",
+          "discovery": "收缩映射的固定点与旋转映射的有限轨道共同生成一个正方形。",
+          "understanding": "旋转轮换正方形顶点；收缩是向一个顶点的凸组合，故正方形不变。"
+        }
+      },
+      {
+        "id": "discovery.complex-poly-l6.011.proof.01.op2",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "凸组合、严格极值、渐近锐性",
+          "operation": "证明初始值1位于正方形内部，比较四顶点模长，并用先旋转再连续收缩的数列逼近最远顶点。",
+          "discovery": "不变集给上界，特殊轨道给逼近下界；内部性负责把闭区域的≤提升为有限n时的严格<。",
+          "understanding": "严格不等式与最小常数并不矛盾：最远顶点只能渐近逼近，不能在有限步骤到达。"
+        }
+      }
+    ],
+    "transfer": "对由有限阶旋转与收缩组成的仿射半群，可取收缩固定点的旋转轨道，再把初始点轨道一并纳入凸包，得到精确上确界。若最大点可有限达到，严格不等式版本可能只有下确界而没有最小常数。",
+    "boundary": "原题 λ∈(0,1)；λ=0或1时内部性/收缩性失效。推广到一般 q 次单位根时，精确上确界由固定点轨道与初始点轨道共同决定；严格版本须另查是否由有限轨道达到。",
+    "exploration": "不能把 T_i 当成绕原点旋转；它是绕固定点 (1+i)/2 的90°旋转。也不能只用收缩固定点轨道而忽略初始点轨道，后者对一般旋转阶数可能贡献更大的有限可达值。",
+    "discovery_status": "AI reconstructed rationale; not historical attribution",
+    "teaching_status": "research hypothesis; no student evidence",
+    "independent_expert_review": false
   }
 ]

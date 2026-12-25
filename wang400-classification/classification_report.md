@@ -1,9 +1,9 @@
 # 王永喜代数不等式400题 · 分类层报告（v0.1.0 草案）
 
-- 分类数据快照：`olympiad-kb v2.25.0`（v2.26.0 未改动王永喜400题数据；当前本地集成版本为 v2.26.0）
+- 分类数据快照：`olympiad-kb v2.25.0`；分类层生成后未改王永喜400题原始题面数据，当前本地集成版本为 **v2.28.1**
 - 范围：`research/collections/wang-inequalities-400/` 的 400 个收录位置（`wang400.v1.001` … `wang400.v4.100`）
 - 性质：AI 提议的结构化分类层，**不是独立专家审稿**；所有标签、置信度和证据均需后续复核
-- 本层没有修改 `cases.json` / `research.json` / 原始 PDF / `identity/problems.json` / 既有 taxonomy；也没有删除或合并任何 occurrence
+- 本层生成时没有修改 `cases.json` / 原始 PDF / 既有 taxonomy；也没有删除或合并任何 occurrence（后续 review 修订见本目录 validation report 与 docs/）
 
 ## 1. 输入盘点
 
@@ -14,9 +14,9 @@
 | 已有 AI 复导主解（research.json） | 18 条（18 题） |
 | 已有 issue | 4 条（`issues.json`） |
 | 已有数学等价/机制关联 | 4 条（`links.json`） |
-| 原 342 题 lecture-imports | 342 个 occurrence；其中 183 个有 discovery 记录（184 条，v2.27.1） |
+| 原 342 题 lecture-imports | 342 个 occurrence；其中 187 个有 discovery 记录（188 条，v2.28.1） |
 
-分类层在 v2.25.0 生成；集成 v2.26.0 后，本目录已随本地 manifest 重新计算指纹（当前 manifest 567 个文件条目，包含本分类层 20 个文件）。分类层未修改王永喜400题的任何原始记录。
+分类层在 v2.25.0 生成；合并 v2.28.1 后，本目录已随本地 manifest 重新计算指纹（当前 manifest 571 个文件条目，包含本分类层 20 个文件）。分类层未修改王永喜400题的原始题面。
 
 ## 2. 五维标签体系
 
