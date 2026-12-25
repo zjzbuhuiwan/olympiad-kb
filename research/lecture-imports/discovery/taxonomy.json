@@ -1,5 +1,5 @@
 {
- "version": "2.21.0",
+ "version": "2.24.0",
  "created": "2026-12-25",
  "status": "AI-proposed controlled vocabulary; not independently reviewed",
  "note": "原始 record.tags 保留。canonical_tags 是合并同义/近义检索词后的受控词；tag_themes 是更粗的主题层。kind: knowledge/theory, object, operation, discovery, obligation, boundary, specific(未强行归类的叶节点).",
@@ -418,6 +418,13 @@
    "broader": null
   },
   {
+   "id": "二次剩余",
+   "kind": "object",
+   "theme": "数论与整除",
+   "aliases": [],
+   "broader": null
+  },
+  {
    "id": "二次型",
    "kind": "specific",
    "theme": "代数恒等式与平方结构",
@@ -766,6 +773,13 @@
    "id": "加法子群",
    "kind": "specific",
    "theme": "函数、迭代与值域",
+   "aliases": [],
+   "broader": null
+  },
+  {
+   "id": "匹配",
+   "kind": "object",
+   "theme": "组合、计数与极值",
    "aliases": [],
    "broader": null
   },
@@ -1345,6 +1359,13 @@
    "broader": null
   },
   {
+   "id": "威尔逊定理",
+   "kind": "knowledge",
+   "theme": "数论与整除",
+   "aliases": [],
+   "broader": null
+  },
+  {
    "id": "子集平均",
    "kind": "specific",
    "theme": "组合、计数与极值",
@@ -1838,6 +1859,13 @@
    "id": "最小值转平均",
    "kind": "specific",
    "theme": "组合、计数与极值",
+   "aliases": [],
+   "broader": null
+  },
+  {
+   "id": "最小反例",
+   "kind": "operation",
+   "theme": "归纳、递推与离散",
    "aliases": [],
    "broader": null
   },
@@ -2493,6 +2521,13 @@
    "broader": null
   },
   {
+   "id": "等差数列",
+   "kind": "object",
+   "theme": "归纳、递推与离散",
+   "aliases": [],
+   "broader": null
+  },
+  {
    "id": "等比和",
    "kind": "specific",
    "theme": "生成函数、级数与积分",
@@ -2647,6 +2682,13 @@
    "broader": null
   },
   {
+   "id": "舒尔引理",
+   "kind": "knowledge",
+   "theme": "数论与整除",
+   "aliases": [],
+   "broader": null
+  },
+  {
    "id": "良序",
    "kind": "specific",
    "theme": "归纳、递推与离散",
@@ -2699,6 +2741,13 @@
    "id": "调和级数",
    "kind": "specific",
    "theme": "生成函数、级数与积分",
+   "aliases": [],
+   "broader": null
+  },
+  {
+   "id": "贝祖恒等式",
+   "kind": "knowledge",
+   "theme": "多项式、根与单位根",
    "aliases": [],
    "broader": null
   },
@@ -3414,21 +3463,28 @@
   "驻点分类": "驻点分类",
   "高重接触": "高重接触",
   "齐次化": "换元与归一化",
-  "齐次性": "换元与归一化"
+  "齐次性": "换元与归一化",
+  "等差数列": "等差数列",
+  "最小反例": "最小反例",
+  "舒尔引理": "舒尔引理",
+  "二次剩余": "二次剩余",
+  "威尔逊定理": "威尔逊定理",
+  "匹配": "匹配",
+  "贝祖恒等式": "贝祖恒等式"
  },
  "stats": {
-  "records": 164,
-  "raw_tag_annotations": 720,
-  "raw_unique_tags": 480,
-  "raw_singleton_tags": 348,
-  "raw_reused_tags": 132,
-  "canonical_unique_tags": 387,
-  "canonical_singleton_tags": 279,
-  "canonical_reused_tags": 108,
-  "canonical_annotations": 708,
+  "records": 174,
+  "raw_tag_annotations": 769,
+  "raw_unique_tags": 487,
+  "raw_singleton_tags": 341,
+  "raw_reused_tags": 146,
+  "canonical_unique_tags": 394,
+  "canonical_singleton_tags": 273,
+  "canonical_reused_tags": 121,
+  "canonical_annotations": 756,
   "theme_count": 16,
-  "themed_tags": 387,
-  "theme_record_annotations": 544
+  "themed_tags": 394,
+  "theme_record_annotations": 579
  },
  "query_aliases": {
   "共同辅助变量": "共同辅助值",

@@ -10551,5 +10551,687 @@
    "函数、迭代与值域",
    "数论与整除"
   ]
+ },
+ {
+  "id": "discovery.lecture24.functional.029.proof.01",
+  "occurrence_id": "lecture24.functional.029",
+  "canonical_id": "shuzhimi:加试:1367",
+  "proof_ref": "lecture24.functional.029.proof.01",
+  "proof_sha256": "f4f3d92ebbe8ad67d949b802123847536aafd1e45531a46cf0faf211335f55b5",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-557fc8994f5bb9f8"
+  ],
+  "title": "有限原像的双端点与公共步长",
+  "tags": [
+   "整数原像",
+   "平移",
+   "素因子指数",
+   "归纳",
+   "等差数列"
+  ],
+  "obstacle": "有限原像不是全局单射；需要由有限性制造可比较的两端，再把不等式变成无限重复。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.functional.029.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "素因子赋值、强归纳",
+     "operation": "取 f(t)=p^(v_p(t)+1)，按 p 是否整除 x,y 分支。",
+     "discovery": "外层输入的模 p 类别由 y 决定，公共 p 因子允许缩小规模。",
+     "understanding": "对负整数用 |t| 的赋值；零值单独定义。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.029.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "平移、有限集合极值",
+     "operation": "f(f(x+ky)+y)=f(f(x)+y)；令 y=a−f(x) 与 b−f(x)。",
+     "discovery": "把外层输入精确移到有限原像的两端，由端点反推出内层值的双向界。",
+     "understanding": "k 可为任意整数；不需要函数单调。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.029.proof.01.op3",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "公共倍数、等差数列",
+     "operation": "f(x+k(a−v)(b−v))=v；非端点值具有无限原像。",
+     "discovery": "两个相反不等式需要在同一输入处叠合，故取公共步长。",
+     "understanding": "每个稀有值必须是自身原像的端点，且是不动点。"
+    }
+   }
+  ],
+  "transfer": "构造由 p=2 推广至任意素数 p；更一般地用任意整数底数 b≥2 的最大整除幂 v_b(t)，同一证明成立，因为 v_b(bt)=1+v_b(t)。唯一性还给出每个非稀有且不属于 {a,b} 的值的一个显式无限等差原像子集。",
+  "boundary": "端点依赖 Z 的序结构；若仅知原像无限或在实数域缺少离散性，不可照搬有限端点论证。",
+  "exploration": "恒等函数并非解；构造不以求全部函数为目的。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "整数原像",
+   "平移与中心化",
+   "素因子指数",
+   "归纳法",
+   "等差数列"
+  ],
+  "tag_themes": [
+   "归纳、递推与离散",
+   "换元、归一化与平移",
+   "数论与整除"
+  ]
+ },
+ {
+  "id": "discovery.lecture24.functional.030.proof.01",
+  "occurrence_id": "lecture24.functional.030",
+  "canonical_id": "shuzhimi:加试:1321",
+  "proof_ref": "lecture24.functional.030.proof.01",
+  "proof_sha256": "d0b546f3acf63de2bd39dab9d6269a2b5595dc5a25dac755a9eea96a29872fae",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-557fc8994f5bb9f8"
+  ],
+  "title": "最短跳跃链与轨道密度矛盾",
+  "tags": [
+   "迭代",
+   "单射消去",
+   "最小反例",
+   "抽屉原理",
+   "双计数"
+  ],
+  "obstacle": "迭代次数约束不意味着单步增量有界；需要构造保持时间与数值比率的辅助链。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.functional.030.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "轨道、最小性",
+     "operation": "g(n)=n+Bk_n=f^{Ak_n}(n)；碰撞时消去 A k_v 步。",
+     "discovery": "最短合法跳跃是避免两条链合流的证书。",
+     "understanding": "必须先证明轨道互异，不能假定全局 f 单射。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.030.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "良序、仿射不变量",
+     "operation": "n−(B/A)r(n) 在每条 g 链上恒定。",
+     "discovery": "把迭代序号与数值放在同一个线性尺度。",
+     "understanding": "若有限条链，前 N+1 个点只可占 M+(B/A)N 个位置。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.030.proof.01.op3",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "截面计数、抽屉",
+     "operation": "若 k_n≤K，首次越过 M 的落点仅有 BK 个。",
+     "discovery": "不直接数全轨道，改数各条链穿越同一截面的次数。",
+     "understanding": "链不交且无界才可保证每条链贡献不同落点。"
+    }
+   }
+  ],
+  "transfer": "推广到 A>B≥1 的固定整数时间—位移比，且每条轨道都出现任意大的最短跳跃；有限上界 K 会限制链数至 BK。",
+  "boundary": "A=B 时 f(n)=n+1 即 k_n=1，说明严格效率差 B/A<1 不可删除。这里未断言 A<B 的完整分类。",
+  "exploration": "把 g(n)>n 误读成 g 保序是不必要的；证明只用单射与每条箭头的数值增加。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "迭代",
+   "单射消去",
+   "最小反例",
+   "双重计数与抽屉"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "归纳、递推与离散",
+   "组合、计数与极值"
+  ]
+ },
+ {
+  "id": "discovery.lecture24.functional.033.proof.01",
+  "occurrence_id": "lecture24.functional.033",
+  "canonical_id": "shuzhimi:加试:2376",
+  "proof_ref": "lecture24.functional.033.proof.01",
+  "proof_sha256": "1db62eaed98b333b0ac3bb1d27970952dd104c40a15d4e901285a2de365723d7",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-d4d7a4a78a1e89de"
+  ],
+  "title": "局部染色可加与四点强制倍数",
+  "tags": [
+   "抽屉原理",
+   "最小反例",
+   "同余不变量",
+   "可加性",
+   "构造"
+  ],
+  "obstacle": "同色限制作用于数对而非所有输入；必须先找到不依赖具体染色的有限强制配置。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.functional.033.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "两色约束、倍数公式",
+     "operation": "在 n,2n,3n,4n 上穷尽同色配对，推出 f(3n)=3f(n)。",
+     "discovery": "选择各对和落在3n、4n、5n、6n，使已知倍数关系能消去未知值。",
+     "understanding": "只有从 2f(3n)=6f(n) 消去2需目标群无2-挠元。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.033.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "最小反例、对称拆分",
+     "operation": "u=(a−3)/2,v=(a+3)/2；u+v=a，a+u、a+v均为3乘更小输入。",
+     "discovery": "先要求 u+v=a，再让 a+u、a+v 同时可被3整除且 u,v<a。",
+     "understanding": "a>3 排除零或负输入；每种同色情况都覆盖。"
+    }
+   }
+  ],
+  "transfer": "两色刚性可推广到任意无2-挠元的阿贝尔群值域，结论仍为 f(n)=n f(1)，无需正性或整数值。三色模3构造反映同类加法只需满足 r→2r 的闭包。",
+  "boundary": "有2-挠元时本证的消去步骤失效，未分类该情形。三色反例要求值域存在合适非零元素。",
+  "exploration": "只证明倍增关系不足以确定函数：任意奇数部分可先自由赋值再沿2倍链延拓。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "双重计数与抽屉",
+   "最小反例",
+   "同余不变量",
+   "可加性",
+   "显式构造"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "反证、构造与存在性",
+   "归纳、递推与离散",
+   "数论与整除",
+   "组合、计数与极值"
+  ]
+ },
+ {
+  "id": "discovery.lecture24.polynomial.044.proof.01",
+  "occurrence_id": "lecture24.polynomial.044",
+  "canonical_id": "lecture24.polynomial.044",
+  "proof_ref": "lecture24.polynomial.044.proof.01",
+  "proof_sha256": "7187ae1786fd0a055b3dded3c1a6bd929330ce8fe9d45b9e27a5fbfe80ea8839",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-3973cafc1bc19957"
+  ],
+  "title": "相切圆盘与乘积层集的严格排除",
+  "tags": [
+   "圆盘",
+   "模比较排根",
+   "根位置",
+   "乘积估计"
+  ],
+  "obstacle": "根方程给的是整体乘积，目标却是最后一个因子的模；需要把整体外部区域转为所有局部因子的同向比较。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.polynomial.044.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "复数模、嵌套圆盘",
+     "operation": "|z+r|²−r²=|z|²+2r Re z；D_r⊆D_R。",
+     "discovery": "圆盘同在0点相切，反设在最大圆盘外即同时排除所有小圆盘。",
+     "understanding": "若 Re z<0 且 r<R，差值严格增加。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.polynomial.044.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "消去假根、严格性",
+     "operation": "P(0)=F'(0)>0；非零根满足乘积等式。",
+     "discovery": "先去掉共同切点，才能把逐项弱比较升级为严格乘积矛盾。",
+     "understanding": "若所有半径相同，非平凡单位根给边界反例。"
+    }
+   }
+  ],
+  "transfer": "允许任意正半径及重数，只要至少两个半径不同。甚至对 ∏|z+r_j|≤∏r_j 的任意非零点，也有相同严格圆盘包含。",
+  "boundary": "半径为正、公共切点与中心共线是嵌套依据。不同圆心方向不能直接替换。",
+  "exploration": "分式的分母 z 不是额外根；不能只研究 F(z)=F(0) 而忽略 z=0。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "圆盘",
+   "模比较排根",
+   "根位置",
+   "乘积估计"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "复数与几何",
+   "多项式、根与单位根"
+  ]
+ },
+ {
+  "id": "discovery.lecture24.polynomial.049.proof.01",
+  "occurrence_id": "lecture24.polynomial.049",
+  "canonical_id": "lecture24.polynomial.049",
+  "proof_ref": "lecture24.polynomial.049.proof.01",
+  "proof_sha256": "d4213a2babb38be58f10bb901a28491a49f7a6a279ced67b48caf566afd91186",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-0c8ae693c596edcc"
+  ],
+  "title": "阶乘素因子窗口与舒尔剥离",
+  "tags": [
+   "素因子指数",
+   "同余不变量",
+   "因式分解",
+   "根的重数",
+   "舒尔引理"
+  ],
+  "obstacle": "阶乘比多项式增长快无法保证整除；本质是某个大素数尚未进入阶乘的窗口。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.polynomial.049.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "模根代表元、阶乘赋值",
+     "operation": "r∈[−h,q−h−1]，q|f(r) ⇒ r<M。",
+     "discovery": "选择与阶乘截止 n+h 精确匹配的代表区间，固定允许模根的位置。",
+     "understanding": "使用非标准代表元是必要的，否则 h≠0 时可能漏掉边界根。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.polynomial.049.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "舒尔引理、整数因式分解",
+     "operation": "无穷多 q|G(a)（a∈固定有限 E）迫使某 G(a)=0。",
+     "discovery": "把有限位置约束通过无穷素数转换成精确整数零点；对每个剩余因子重用。",
+     "understanding": "不能仅证 f 有一个根就宣布完全分裂。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.polynomial.049.proof.01.op3",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "素数赋值、重数检测",
+     "operation": "令 n=q+a，v_q((n+h)!^s)=s。",
+     "discovery": "将线性因子的值精确变成一个大素数，单独测试其重数容量。",
+     "understanding": "充分性必须为常数 c 保留不被线性因子消耗的固定小阶乘。"
+    }
+   }
+  ],
+  "transfer": "得到整个移位阶乘幂族 f(n)|(n+h)!^s 的完整分类。固定有限模根集合 + 舒尔引理还可独立用于任意整系数多项式完全分裂的判定。",
+  "boundary": "要求对所有充分大 n 成立；仅沿子序列的整除条件无法覆盖完整模代表窗口。s=0 不在此定理范围。",
+  "exploration": "大小比较不控制素因子，(n−1)^2 在 n=q+1 即是反例。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "素因子指数",
+   "同余不变量",
+   "因式分解",
+   "根的重数",
+   "舒尔引理"
+  ],
+  "tag_themes": [
+   "代数恒等式与平方结构",
+   "多项式、根与单位根",
+   "数论与整除"
+  ]
+ },
+ {
+  "id": "discovery.lecture24.polynomial.050.proof.01",
+  "occurrence_id": "lecture24.polynomial.050",
+  "canonical_id": "lecture24.polynomial.050",
+  "proof_ref": "lecture24.polynomial.050.proof.01",
+  "proof_sha256": "54566c1e8b5b896db99ea4009ebbb08e7caa197b6e30672127f79f9f76cf58c9",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-0c8ae693c596edcc"
+  ],
+  "title": "共轭乘积与模根覆盖及提升",
+  "tags": [
+   "共轭",
+   "二次剩余",
+   "威尔逊定理",
+   "同余不变量",
+   "素因子指数"
+  ],
+  "obstacle": "复数取值与平方整除不是未知系数问题；全部根已由次数锁定，整除取决于连续区间的模覆盖。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.polynomial.050.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "因式分解、共轭",
+     "operation": "f(i)f(−i)=∏(k²+1)。",
+     "discovery": "把复数特殊点乘积改写为整数局部因子。",
+     "understanding": "p=2 的平方整除必须模4单独分析。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.polynomial.050.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "费马小定理、威尔逊定理",
+     "operation": "p≡1(mod4) ⇔ −1为平方；两个根 ±r。",
+     "discovery": "长度 p−1 恰覆盖除了一个余类的所有余类。",
+     "understanding": "取 t=1 遗漏0，两个非零根都保留。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.polynomial.050.proof.01.op3",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "模 p² 提升",
+     "operation": "(r0+pj)²+1≡p(C+2r0j) mod p²。",
+     "discovery": "如果只有一个命中因子，需要把两次赋值集中在它身上。",
+     "understanding": "奇素数且根非零保证线性同余唯一解。"
+    }
+   }
+  ],
+  "transfer": "给出所有连续区间起点的模 p² 判定：遗漏非根自动成立；遗漏根时恰一个提升类成立。进一步可用相同线性提升控制更高幂。",
+  "boundary": "p=2 不满足可逆导数条件；一般探针多项式有重模根时提升不唯一或不存在。",
+  "exploration": "不能把 p²|乘积误解成必有两个 p 因子；单一因子也可能含 p²。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "共轭",
+   "二次剩余",
+   "威尔逊定理",
+   "同余不变量",
+   "素因子指数"
+  ],
+  "tag_themes": [
+   "复数与几何",
+   "数论与整除"
+  ]
+ },
+ {
+  "id": "discovery.lecture24.polynomial.058.proof.01",
+  "occurrence_id": "lecture24.polynomial.058",
+  "canonical_id": "aops:20260823205341762814_3589",
+  "proof_ref": "lecture24.polynomial.058.proof.01",
+  "proof_sha256": "75a962fba9250c7bd6e8c71c07c644ebcd8057ebb129bc5b8df1895935dcb520",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-d783705260c91334"
+  ],
+  "title": "匹配系数与双分组柯西的精确刚性",
+  "tags": [
+   "系数比较",
+   "匹配",
+   "柯西",
+   "线性递推",
+   "等号分类"
+  ],
+  "obstacle": "不能只说高次系数不相等；需把两个高阶系数变成对相邻指标的精确约束。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.polynomial.058.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "路径匹配、递推",
+     "operation": "P_r 的 x^{r−2j} 系数是 j 个不相邻指标的权重积之和。",
+     "discovery": "每次选 c_i P_{i−1} 消耗两个次数单位，因此对应路径的一条边且不能相邻。",
+     "understanding": "c_0 不参与，因为 P_{−1}=0。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.polynomial.058.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "系数消元",
+     "operation": "S=nc，S²/n=R+2E+2A。",
+     "discovery": "比较仅两个高次系数就可消掉未知平移常数。",
+     "understanding": "n≥2 保证两次比较有意义。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.polynomial.058.proof.01.op3",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "错位分组柯西、等号",
+     "operation": "S²/n≤R+E；恒等式逼 E=A=0，第一分组取等逼 c_1=S/n=0。",
+     "discovery": "两套分组各覆盖一类相邻边，平均后恰好每边贡献一次。",
+     "understanding": "原题只需 A>0，但精确等号进一步推出所有相关系数为零。"
+    }
+   }
+  ],
+  "transfer": "原题推广成 n≥2 时的完整恒等式分类；并获得任意阶系数的加权路径匹配解释，可与 v2.21 第55题的路径计数对照：一个计数无相邻边，另一个计数非负步行。",
+  "boundary": "非负性用于 E,A≥0 和 S=0 后逐项归零；n=1 时 P_2=x²+c_1，恒等式对 c=c_1 成立，不满足上述分类。",
+  "exploration": "不把匹配生成式当作非负步行生成式，两种路径对象不同。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "系数比较",
+   "匹配",
+   "柯西不等式",
+   "线性递推",
+   "等号分类"
+  ],
+  "tag_themes": [
+   "不等式与比较",
+   "归纳、递推与离散",
+   "生成函数、级数与积分",
+   "等号与最优性",
+   "组合、计数与极值"
+  ]
+ },
+ {
+  "id": "discovery.lecture24.polynomial.059.proof.01",
+  "occurrence_id": "lecture24.polynomial.059",
+  "canonical_id": "lecture24.polynomial.059",
+  "proof_ref": "lecture24.polynomial.059.proof.01",
+  "proof_sha256": "d510882919322eb9534000fe7e282862596c6545e58775a223b3bd1e6fbdb90c",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-d783705260c91334"
+  ],
+  "title": "复周期的次数证书与模素数转移",
+  "tags": [
+   "迭代",
+   "周期点",
+   "舒尔引理",
+   "根的重数",
+   "贝祖恒等式"
+  ],
+  "obstacle": "有限域周期限制易得，真正难点是证明任意高次整系数多项式在某个大素数模下出现非平凡短周期。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.polynomial.059.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "模素数、迭代周期",
+     "operation": "m→m+p 保持输入余类而改变迭代次数；周期 t|p。",
+     "discovery": "让模数同时作为迭代指数平移量，得到周期的整除证书。",
+     "understanding": "仅在已进入循环的点可直接使用最小周期。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.polynomial.059.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "次数与局部展开",
+     "operation": "对大素数 ℓ，固定点重数≤d，总数≤d²<d^ℓ。",
+     "discovery": "不显式求周期点，比较不动点能消耗的根重数与全部次数。",
+     "understanding": "选择 ℓ 避开乘子为非平凡 ℓ 阶单位根的情况；λ=1 单独处理。"
+    }
+   },
+   {
+    "id": "discovery.lecture24.polynomial.059.proof.01.op3",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "舒尔引理、贝祖恒等式",
+     "operation": "G|P^ℓ−x，UG+V(P−x)=D；选 p>ℓ,p∤D 有 G(r)=0。",
+     "discovery": "舒尔提供无穷多模根，贝祖排除退化为不动点的坏素数。",
+     "understanding": "只需保留素数阶 ℓ 的非固定性；复周期点不必是整数。"
+    }
+   }
+  ],
+  "transfer": "独立结论：任意次数≥2 的整系数 P，对所有充分大的素数 ℓ（避开有限个乘子例外），存在无穷多素数 p>ℓ，使 P mod p 有恰为 ℓ 的周期。与第49题共用舒尔的无限素因子桥梁，但本题靠贝祖隔离退化，而第49题靠固定有限模根窗口逼出整数因子。",
+  "boundary": "这里的 ℓ 是素数；合数周期必须额外排除所有真因子周期。不能把模 p 有周期误解为每个点从起始就周期。",
+  "exploration": "有限小素数的试验不能排除高次多项式；可能人为选择系数使这些小模数上表现为常值。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "迭代",
+   "周期点",
+   "舒尔引理",
+   "根的重数",
+   "贝祖恒等式"
+  ],
+  "tag_themes": [
+   "函数、迭代与值域",
+   "多项式、根与单位根",
+   "数论与整除"
+  ]
+ },
+ {
+  "id": "discovery.lecture24.functional.008.proof.01",
+  "occurrence_id": "lecture24.functional.008",
+  "canonical_id": "shuzhimi:加试:3280",
+  "proof_ref": "lecture24.functional.008.proof.01",
+  "proof_sha256": "1ff97841522502b6d3722a4aa33661d3b0a3193a71c0cef4c52a5aa34d673ead",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-11df8e1da2aa24c6"
+  ],
+  "title": "有理步长对齐与最高差分系数",
+  "tags": [
+   "有限差分",
+   "格点",
+   "系数比较",
+   "平移",
+   "等差数列"
+  ],
+  "obstacle": "局部二阶差分只锁定各余类上的最高系数，不能将不同格点的线性和常数项混同。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.functional.008.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "特殊赋值",
+     "operation": "y=0 锁定 f(0),f(1/2)；y=1/2 产生常二阶差分",
+     "discovery": "两个自变量变成对称平移",
+     "understanding": "常值解先排除"
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.008.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "有理格点",
+     "operation": "取 x=kq/2，使 xy 与 x−y 的步长同时可控",
+     "discovery": "以目标有理数分母对齐所有步长",
+     "understanding": "不能用有理稠密性替代连续性"
+    }
+   },
+   {
+    "id": "discovery.lecture24.functional.008.proof.01.op3",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "系数比较",
+     "operation": "两边为 k 的二次多项式，比较 k²",
+     "discovery": "只需要共同最高次项，不必消除低次项",
+     "understanding": "无限整数 k 保证多项式恒等"
+    }
+   }
+  ],
+  "transfer": "任意有限个有理斜率可用同一整数格点参数对齐；从差分信息抽取全局代数关系。",
+  "boundary": "实数中无公度斜率不一定可同时对齐；若 D=0，二次系数比较没有信息。",
+  "exploration": "仅有半整数步长二阶差分不足以判定全局二次函数：任意 1/2 周期函数加到二次函数上仍满足差分。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "有限差分",
+   "格点",
+   "系数比较",
+   "平移与中心化",
+   "等差数列"
+  ],
+  "tag_themes": [
+   "归纳、递推与离散",
+   "换元、归一化与平移",
+   "生成函数、级数与积分",
+   "组合、计数与极值"
+  ]
+ },
+ {
+  "id": "discovery.lecture24.polynomial.056.proof.01",
+  "occurrence_id": "lecture24.polynomial.056",
+  "canonical_id": "shuzhimi:加试:1085",
+  "proof_ref": "lecture24.polynomial.056.proof.01",
+  "proof_sha256": "a9a5bfb2516c78489ffc41c0145bf57648feb0bfcfe4cfc6c0db2156b7144d6f",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "lecture-d783705260c91334"
+  ],
+  "title": "滑动窗口消元与有限局部模式的全局刚性",
+  "tags": [
+   "消项构造",
+   "单调性",
+   "抽屉原理",
+   "有界差分",
+   "等差数列"
+  ],
+  "obstacle": "窗口乘积只控制整体，需先由离散良序建立单调性，再把有界差提升为多项式恒等式。",
+  "operations": [
+   {
+    "id": "discovery.lecture24.polynomial.056.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "滑动窗口比值",
+     "operation": "相邻两式相除只剩首尾因子",
+     "discovery": "共享 k−1 个因子，优先比较相邻方程",
+     "understanding": "正整数保证除法与最小下降终点合法"
+    }
+   },
+   {
+    "id": "discovery.lecture24.polynomial.056.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "首一增长预算",
+     "operation": "P(a_n)≤a_n^{k−1}(a_n+C)",
+     "discovery": "首一项与窗口的 k−1 个最小因子抵消",
+     "understanding": "实系数也可取正系数部分的和作上界"
+    }
+   },
+   {
+    "id": "discovery.lecture24.polynomial.056.proof.01.op3",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "有限模式与根",
+     "operation": "无限重复差向量给 P(x)=∏(x+e_j)，首差由最小根绝对值唯一确定",
+     "discovery": "局部模式的无限重复可变成全局恒等",
+     "understanding": "严格递增保证无限个不同输入；再向前唯一恢复"
+    }
+   }
+  ],
+  "transfer": "将 P 的系数非负整数条件放宽至实系数首一且在正整数上严格递增。非恒定情形仍然强制等差和完整因式分解。",
+  "boundary": "若数列改为实数，下降终点最小性及有限差模式均可能失效；若 P 不严格递增，无法倒推常值。",
+  "exploration": "只证明最终等差尚不够；向前追溯需要递推单值性。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false,
+  "canonical_tags": [
+   "消项构造",
+   "单调性",
+   "双重计数与抽屉",
+   "有界差分",
+   "等差数列"
+  ],
+  "tag_themes": [
+   "反证、构造与存在性",
+   "局部放缩与比较",
+   "归纳、递推与离散",
+   "组合、计数与极值"
+  ]
  }
 ]

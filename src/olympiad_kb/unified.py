@@ -50,6 +50,9 @@ def search(query: str, limit: int = 10) -> dict:
     out = {"query": query, "limit": limit,
            "notice": "字面检索的召回结果；不是数学分类、正确性认证或穷尽性声明。"}
 
+    from . import collection_stage
+    out["staged_collection_candidates"] = collection_stage.search(query, limit)
+
     # --- identity index: knows every alias / module id ---------------------
     from . import identity
     ids, id_total = identity.find(query, limit=limit)

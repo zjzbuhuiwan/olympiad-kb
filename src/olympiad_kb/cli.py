@@ -25,6 +25,7 @@ GROUPS = {
     "inequality": "olympiad_kb.inequality",
     "research": "olympiad_kb.research",
     "lecture": "olympiad_kb.lecture",
+    "collection": "olympiad_kb.collection_stage",
 }
 
 HELP = """Olympiad-KB {version} — unified read-only CLI
@@ -40,6 +41,7 @@ Groups:
              compare / transformation / supplements / proof-research / history / crosswalk /
              bank-read / bank-search / verify-db / methods / method-cases / audit
   lecture    讲义导入候选（v2.4/v2.5）：stats / verify / list / search / case / review / variants
+  collection 新题集暂存层：stats / verify / list / search / case / page
   search     跨板块统一检索：python3 kb.py search "柯西" [--limit N]
   lookup     跨模块题目身份联查：python3 kb.py lookup 加试:1025 [--full]
   coverage   知识覆盖率统计：python3 kb.py coverage [--section ID]

@@ -11,8 +11,8 @@ from olympiad_kb import paths, store, validate, version  # noqa: E402
 
 class DataIntegrityTests(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(version.__version__, "2.21.0")
-        self.assertEqual(store.load_manifest()["version"], "2.21.0")
+        self.assertEqual(version.__version__, "2.24.0")
+        self.assertEqual(store.load_manifest()["version"], "2.24.0")
 
     def test_validate_ok(self):
         result = validate.run("release")
@@ -27,7 +27,7 @@ class DataIntegrityTests(unittest.TestCase):
     def test_sources_are_read_only_and_fingerprinted(self):
         sm = store.load_sources_manifest()
         self.assertEqual(len(sm["databases"]), 2)
-        self.assertEqual(len(sm["literature"]), 7)
+        self.assertEqual(len(sm["literature"]), 8)
         self.assertEqual({d["id"] for d in sm["databases"]}, {"aops", "shuzhimi"})
         for group in ("databases", "literature"):
             for item in sm[group]:

@@ -3795,10 +3795,33 @@
     "text_fidelity": "pdf_text_layer_non_authoritative"
    }
   ],
-  "review_status": "pending",
-  "retrieval_scope": "research_only",
+  "review_status": "AI_rederived_complete",
+  "retrieval_scope": "trusted_proof",
   "official_identity_status": "bank_statement_matched_not_official_scan",
-  "approved_proofs": [],
+  "approved_proofs": [
+   {
+    "id": "lecture24.functional.008.proof.01",
+    "statement": "求 f:Q→Q，使对任意 x,y∈Q，4f(x)f(y)+1/2=f(2xy+1/2)+f(x−y)。",
+    "proof": "令 c=f(0)。取 y=0，得 (1−4c)f(x)=1/2−f(1/2)。若 f 常值 c，则 4c²−2c+1/2=4(c−1/4)²+1/4=0，不可能。因此 c=1/4，f(1/2)=1/2。取 y=1/2，得 f(x+1/2)−2f(x)+f(x−1/2)=1/2。\n对每个 t∈Q，数列 f(t+k/2)−k²/4 的二阶差分为零，所以为 k 的一次多项式（双向递推覆盖所有整数 k）。特别地，L∈(1/2)Z 时，f(t+kL) 关于 k 的二次系数为 L²，允许 L=0。任取 y=p/q，p∈Z,q∈Z>0，令 x=kq/2。原方程成为 4f(kq/2)f(p/q)+1/2=f(pk+1/2)+f(kq/2−p/q)。三条格点的步长都属于(1/2)Z；比较 k² 系数得 q² f(p/q)=p²+q²/4，故 f(y)=y²+1/4。直接展开 (2xy+1/2)²+(x−y)²=4(x²+1/4)(y²+1/4)，验证解。\n推广引理：若定义在 Q 上的函数 F 满足 Δ_h²F(t)=D（中心差分），h∈Q 非零，则对任意有限多个有理斜率 α_j 与截距 β_j，可选非零有理 L 使 α_j L∈hZ（取分母最小公倍数乘 h）。沿 k↦F(β_j+kα_jL)，最高二次系数均为 D(α_jL/h)²/2。故若 Σ b_j F(β_j+α_j x)=常数对所有 x∈Q 成立，则 D≠0 时必须 Σ b_j α_j²=0。b_j 可为固定实数，故值域可放宽至R。该引理只控制最高次项，不宣称全域是同一二次式。",
+    "variant": "as_stated",
+    "knowledge": [
+     "特殊赋值",
+     "有理格点",
+     "系数比较"
+    ],
+    "prerequisites": [
+     "特殊赋值",
+     "有理格点",
+     "系数比较"
+    ],
+    "review_status": "AI_rederived_complete",
+    "independent_expert_review": false,
+    "proof_origin": "v2.24 AI mathematical rederivation from archived source text; extensions are new research, not source attribution",
+    "source_ids": [
+     "lecture-11df8e1da2aa24c6"
+    ]
+   }
+  ],
   "original_source": "中国TST2019第5题",
   "original_bank_id": "加试:3280",
   "original_source_status": "bank_statement_matched",
@@ -5087,10 +5110,33 @@
     "text_fidelity": "pdf_text_layer_non_authoritative"
    }
   ],
-  "review_status": "pending",
-  "retrieval_scope": "research_only",
+  "review_status": "AI_rederived_complete",
+  "retrieval_scope": "trusted_proof",
   "official_identity_status": "bank_statement_matched_not_official_scan",
-  "approved_proofs": [],
+  "approved_proofs": [
+   {
+    "id": "lecture24.functional.029.proof.01",
+    "statement": "f:Z→Z，f(f(x+y)+y)=f(f(x)+y)。称非空有限原像对应的值为稀有值。证明存在有稀有值的解，且任何解至多有一个稀有值。",
+    "proof": "存在性：任取素数 p，定义 f(0)=0，t≠0 时 f(t)=p^(v_p(t)+1)。有 f(pt)=p f(t)，且所有值均被 p 整除。若 p∤y，则两外层输入均不被 p 整除，外层值均为 p；若 p|y 但 p∤x，则 f(x+y)=f(x)=p。若 p 同时整除 x,y，写 x=pu,y=pv，原式两边分别为 p f(f(u+v)+v)、p f(f(u)+v)，对 |x|+|y| 强归纳（零对直接成立）即证。0 的原像仅为 {0}。\n唯一性：固定 y，原式沿 x+ky 反复应用，得 f(f(x+ky)+y)=f(f(x)+y) 对所有整数 k 成立（负 k 亦可反向应用）。设稀有值 ν 的原像端点为 a=min Xν、b=max Xν。令 v=f(x)，分别取 y=a−v、b−v，得到 f(x+k(a−v))≥v、f(x+k(b−v))≤v。取公共步长 (a−v)(b−v)，两式合并得 f(x+k(a−v)(b−v))=v 对所有 k 成立。若 v≠a,b，这条等差数列无限，故 v 不稀有。因此所有稀有值属于 {a,b}。特别 ν∈{a,b}，由 f(a)=f(b)=ν 得 f(ν)=ν。对任意另一稀有值 μ 应用同一论证知 f(μ)=μ，同时 μ∈{a,b}，故 μ=ν。",
+    "variant": "as_stated",
+    "knowledge": [
+     "素因子赋值、强归纳",
+     "平移、有限集合极值",
+     "公共倍数、等差数列"
+    ],
+    "prerequisites": [
+     "素因子赋值、强归纳",
+     "平移、有限集合极值",
+     "公共倍数、等差数列"
+    ],
+    "review_status": "AI_rederived_complete",
+    "independent_expert_review": false,
+    "proof_origin": "v2.22 mathematical re-derivation from archived lecture statement and proof; AI review",
+    "source_ids": [
+     "lecture-557fc8994f5bb9f8"
+    ]
+   }
+  ],
   "original_source": "IMOSL代数2019第7题",
   "original_bank_id": "加试:1367",
   "original_source_status": "bank_statement_matched",
@@ -5149,10 +5195,33 @@
     "text_fidelity": "pdf_text_layer_non_authoritative"
    }
   ],
-  "review_status": "pending",
-  "retrieval_scope": "research_only",
+  "review_status": "AI_rederived_complete",
+  "retrieval_scope": "trusted_proof",
   "official_identity_status": "bank_statement_matched_not_official_scan",
-  "approved_proofs": [],
+  "approved_proofs": [
+   {
+    "id": "lecture24.functional.030.proof.01",
+    "statement": "f:Z_{>0}→Z_{>0}，每个 n 存在 k≥1 使 f^{2k}(n)=n+k；设 k_n 是最小这样的 k。证明 k_n 无界。",
+    "proof": "证明更一般的情形：取整数 A>B≥1，每个 n 存在 k≥1 使 f^{Ak}(n)=n+Bk。设 k_n 最小。从1出发的轨道 S 对 n↦n+Bk_n 封闭，故无界；若重复即最终周期而有限，故轨道互异。定义 g(n)=n+Bk_n。若 g(u)=g(v)，u<v，则 k_u>k_v，且 v=u+B(k_u−k_v)。在互异轨道上消去 A k_v 次迭代，得 f^{A(k_u−k_v)}(u)=v，违反最小性。因此 g 单射且 g(n)>n。每个点反向追溯前驱时严格下降，必终止；故 S 分为互不相交的无限链，起点集 T=S\\g(S)。\n令 r(n) 为 n 的轨道序号。每次 g 跳跃令 r 增加 A k_n、n 增加 B k_n，故链起点 t 满足 n=t+(B/A)(r(n)−r(t))。若 T 有限，取最大起点 M，前 N+1 个轨道点均不超过 M+(B/A)N，与它们互异及 B/A<1 矛盾。故 T 无限。\n假设轨道上的 k_n≤K，则任取 BK+1 条链，令 M 为其最大起点；每条链首次跨过 M 的点属于 {M+1,…,M+BK}，但链不相交，矛盾。因此每条从任意初值出发的轨道上，k_n 都无界。取 A=2,B=1 即原命题。",
+    "variant": "as_stated",
+    "knowledge": [
+     "轨道、最小性",
+     "良序、仿射不变量",
+     "截面计数、抽屉"
+    ],
+    "prerequisites": [
+     "轨道、最小性",
+     "良序、仿射不变量",
+     "截面计数、抽屉"
+    ],
+    "review_status": "AI_rederived_complete",
+    "independent_expert_review": false,
+    "proof_origin": "v2.22 mathematical re-derivation from archived lecture statement and proof; AI review",
+    "source_ids": [
+     "lecture-557fc8994f5bb9f8"
+    ]
+   }
+  ],
   "original_source": "IMOSL代数2012第6题",
   "original_bank_id": "加试:1321",
   "original_source_status": "bank_statement_matched",
@@ -5358,10 +5427,31 @@
     "text_fidelity": "pdf_text_layer_non_authoritative"
    }
   ],
-  "review_status": "pending",
-  "retrieval_scope": "research_only",
+  "review_status": "AI_rederived_complete",
+  "retrieval_scope": "trusted_proof",
   "official_identity_status": "bank_statement_matched_not_official_scan",
-  "approved_proofs": [],
+  "approved_proofs": [
+   {
+    "id": "lecture24.functional.033.proof.01",
+    "statement": "将正整数染成 k 色，f:Z_{>0}→Z_{>0} 在同色数对上可加、但不全局可加。求最小 k。",
+    "proof": "三色足够：按模3染色，定义 3|n 时 f(n)=2n，否则 f(n)=n。同余类 0 加自身仍为0，1加1为2，2加2为1，故同色可加；f(3)=6≠f(1)+f(2)=3。\n两色不够：自身同色给 f(2n)=2f(n)、f(4n)=4f(n)、f(6n)=2f(3n)。记 d=f(n)。若 n 与2n同色，由3n得 f(3n)=3d；若 n 与3n同色，由4n得同一结论；若2n与4n同色，由6n得2f(3n)=6d。否则 n 与2n、3n异色，2n与4n异色，故 n,4n同色且2n,3n同色，比较5n的两种拆分得5d=2d+f(3n)。故 f(3n)=3f(n) 恒成立。\n若 f(a)≠a f(1)，取最小 a，则 a>3 且为奇数。令 u=(a−3)/2、v=(a+3)/2，均为正整数且小于 a。三点 a,u,v 至少一对同色。若 u,v 同色，则由 u+v=a 得矛盾；若 a,u 同色，则 a+u=3(a−1)/2，由三倍公式及 (a−1)/2<a 得 f(a)=a f(1)；a,v 同色同理，a+v=3(a+1)/2。故 f(n)=n f(1)，全局可加，矛盾。答案3。",
+    "variant": "as_stated",
+    "knowledge": [
+     "两色约束、倍数公式",
+     "最小反例、对称拆分"
+    ],
+    "prerequisites": [
+     "两色约束、倍数公式",
+     "最小反例、对称拆分"
+    ],
+    "review_status": "AI_rederived_complete",
+    "independent_expert_review": false,
+    "proof_origin": "v2.22 mathematical re-derivation from archived lecture statement and proof; AI review",
+    "source_ids": [
+     "lecture-d4d7a4a78a1e89de"
+    ]
+   }
+  ],
   "original_source": "欧洲女子数学奥林匹克2017第2题",
   "original_bank_id": "加试:2376",
   "original_source_status": "bank_statement_matched",
@@ -6040,10 +6130,31 @@
     "text_fidelity": "pdf_text_layer_non_authoritative"
    }
   ],
-  "review_status": "pending",
-  "retrieval_scope": "research_only",
+  "review_status": "AI_rederived_complete",
+  "retrieval_scope": "trusted_proof",
   "official_identity_status": "unverified",
-  "approved_proofs": [],
+  "approved_proofs": [
+   {
+    "id": "lecture24.polynomial.044.proof.01",
+    "statement": "设 P(z)=((z+1)…(z+2024)−2024!)/z（按多项式延拓），证明每个根 z 满足 |z+2024|<2024。",
+    "proof": "一般设 m≥2、r_j>0，R=max r_j，且至少一个 r_j<R。令 F(z)=∏(z+r_j)，P(z)=(F(z)−F(0))/z。由于 P(0)=F(0)∑1/r_j>0，根 z≠0，且 ∏|z+r_j|=∏r_j。若 |z+R|≥R，则 |z|²+2R Re z≥0。若 Re z≥0，所有 |z|²+2r_j Re z>0；若 Re z<0，则 |z|²+2r_j Re z≥|z|²+2R Re z≥0，并在 r_j<R 时严格。故每个 |z+r_j|≥r_j 且至少一个严格，乘积矛盾。取 r_j=j 得原题。\n若所有 r_j=R，则 P(z)=((z+R)^m−R^m)/z，所有根 z=R(ω−1)（ω^m=1,ω≠1）均在边界，故严格性确需存在较小的 r_j。",
+    "variant": "as_stated",
+    "knowledge": [
+     "复数模、嵌套圆盘",
+     "消去假根、严格性"
+    ],
+    "prerequisites": [
+     "复数模、嵌套圆盘",
+     "消去假根、严格性"
+    ],
+    "review_status": "AI_rederived_complete",
+    "independent_expert_review": false,
+    "proof_origin": "v2.22 mathematical re-derivation from archived lecture statement and proof; AI review",
+    "source_ids": [
+     "lecture-3973cafc1bc19957"
+    ]
+   }
+  ],
   "original_source": null,
   "original_bank_id": null,
   "original_source_status": "unconfirmed",
@@ -6290,10 +6401,33 @@
     "text_fidelity": "pdf_text_layer_non_authoritative"
    }
   ],
-  "review_status": "pending",
-  "retrieval_scope": "research_only",
+  "review_status": "AI_rederived_complete",
+  "retrieval_scope": "trusted_proof",
   "official_identity_status": "unverified",
-  "approved_proofs": [],
+  "approved_proofs": [
+   {
+    "id": "lecture24.polynomial.049.proof.01",
+    "statement": "求所有 f∈Z[x]，使 f(n)|n! 对充分大的正整数 n 成立。",
+    "proof": "证明推广：固定整数 h 及整数 s≥1，要求 f(n)|(n+h)!^s 对充分大 n 成立。答案为 f(x)=c∏(x−a)^{e_a}，c∈Z\\{0}，有限个互异整数 a≥−h，1≤e_a≤s（允许空积）。\n必要性：取 M 足够大，使 M+h≥0 且条件对 n≥M 成立。对素数 q>M+|h|+1，每个模 q 的根取其唯一代表 r∈[−h,q−h−1]。若 r≥M，则 0≤r+h<q，而 q|f(r)|(r+h)!^s 矛盾。因此模根均来自固定有限集合 E={−h,…,M−1}。\n舒尔引理：任意非常值 G∈Z[x] 的非零整数取值拥有无穷多素因子。若只有有限集合，令其乘积 Q，取 G(u)=C≠0。整系数差整除输入差，故 G(u+CQt)/C=1+QtH_t（H_t∈Z）。当 |t| 足够大，商的绝对值大于1，却与 Q 互素，其素因子是新素数，矛盾。\n若 G 是 f 的非常值整系数因子，舒尔引理给无穷多大素数 q 使 G 有模根；这些根也为 f 的模根，故 q 整除某个 G(a), a∈E。若这些值均非零，则其固定非零乘积仅有有限素因子，矛盾。因此 G 有 E 中的整数根，可用首一线性因子在 Z[x] 中剥离。重复至常数，得上述分解。若某根 a 的重数 e>s，取足够大素数 q 并令 n=q+a，则 q^e|f(n)，但 q≤n+h=q+a+h<2q 且 n+h<q²，故 v_q((n+h)!^s)=s，矛盾。\n充分性：选 B≥1 使 |c| | (B!)^s。对足够大 n，所有互异的 n−a 均介于 B+1 与 n+h 之间。因 e_a≤s，分别从 s 份阶乘中取这些因子，且留下完整的 s 份 B!，足够提供 c。故整除成立。原题 h=0,s=1，答案为非零整常数乘互异非负整数根的线性因子。",
+    "variant": "as_stated",
+    "knowledge": [
+     "模根代表元、阶乘赋值",
+     "舒尔引理、整数因式分解",
+     "素数赋值、重数检测"
+    ],
+    "prerequisites": [
+     "模根代表元、阶乘赋值",
+     "舒尔引理、整数因式分解",
+     "素数赋值、重数检测"
+    ],
+    "review_status": "AI_rederived_complete",
+    "independent_expert_review": false,
+    "proof_origin": "v2.22 mathematical re-derivation from archived lecture statement and proof; AI review",
+    "source_ids": [
+     "lecture-0c8ae693c596edcc"
+    ]
+   }
+  ],
   "original_source": null,
   "original_bank_id": null,
   "original_source_status": "unconfirmed",
@@ -6329,10 +6463,33 @@
     "text_fidelity": "pdf_text_layer_non_authoritative"
    }
   ],
-  "review_status": "pending",
-  "retrieval_scope": "research_only",
+  "review_status": "AI_rederived_complete",
+  "retrieval_scope": "trusted_proof",
   "official_identity_status": "unverified",
-  "approved_proofs": [],
+  "approved_proofs": [
+   {
+    "id": "lecture24.polynomial.050.proof.01",
+    "statement": "求素数 p，使存在首一整系数 p−1 次多项式，有 p−1 个连续正整数根且 p²|f(i)f(−i)。",
+    "proof": "设根为 t,…,t+p−2，则 f(i)f(−i)=∏_{k=t}^{t+p−2}(k²+1)∈Z。p=2 时只有一因子，平方模4为0或1，故不可能。奇素数 p 若整除该积，存在 k²≡−1(mod p)，费马小定理给 (−1)^((p−1)/2)=1，故 p≡1(mod4)。\n反之 p≡1(mod4)，由威尔逊定理和配对 j,p−j，r=((p−1)/2)! 满足 r²≡−1(mod p)。r,−r 是两个不同非零余类。取 t=1，区间覆盖全部非零余类，两个不同因子各提供 p，故 p²整除。答案 p≡1(mod4)。\n进一步分类任意长度 p−1 的连续根区间：它恰遗漏一个模 p 余类。若遗漏的不是 ±r，则两根都出现，自动有 p² 整除；若遗漏其中一个，则唯一命中的 k 必须满足 k²+1≡0(mod p²)。对给定 k mod p，写 k=r0+pj，r0²+1=pC，则条件恰为 C+2r0 j≡0(mod p)，因 p∤2r0 有唯一提升。因此当固定 t mod p 且恰遗漏一根时，在 t,t+p,…,t+(p−1)p 这 p 种整体平移中恰有一种满足 p² 整除。",
+    "variant": "as_stated",
+    "knowledge": [
+     "因式分解、共轭",
+     "费马小定理、威尔逊定理",
+     "模 p² 提升"
+    ],
+    "prerequisites": [
+     "因式分解、共轭",
+     "费马小定理、威尔逊定理",
+     "模 p² 提升"
+    ],
+    "review_status": "AI_rederived_complete",
+    "independent_expert_review": false,
+    "proof_origin": "v2.22 mathematical re-derivation from archived lecture statement and proof; AI review",
+    "source_ids": [
+     "lecture-0c8ae693c596edcc"
+    ]
+   }
+  ],
   "original_source": null,
   "original_bank_id": null,
   "original_source_status": "unconfirmed",
@@ -6641,10 +6798,33 @@
     "text_fidelity": "pdf_text_layer_non_authoritative"
    }
   ],
-  "review_status": "pending",
-  "retrieval_scope": "research_only",
+  "review_status": "AI_rederived_complete",
+  "retrieval_scope": "trusted_proof",
   "official_identity_status": "bank_statement_matched_not_official_scan",
-  "approved_proofs": [],
+  "approved_proofs": [
+   {
+    "id": "lecture24.polynomial.056.proof.01",
+    "statement": "整数 k≥2。分类正整数数列 a_n，使存在首一 k 次、非首项系数为非负整数的 P，满足 P(a_n)=∏_{j=1}^k a_{n+j}。",
+    "proof": "所有解为 a_n=b+(n−1)d，b≥1,d≥0 为整数；取 P(x)=∏_{j=1}^k(x+jd) 验证充分性。\n必要性同时在更弱条件下证明：只要求 P 为实系数首一 k 次多项式，且在正整数上严格递增。相邻窗口相除，得 P(a_{n+1})/P(a_n)=a_{n+k+1}/a_{n+1}（函数值由原式严格正）。若有下降，取下降终点最小的一次 a_{n+1}=v<a_n，则 a_{n+k+1}<v；中途必出现终点更小的下降，矛盾。故数列非减。\n若有相邻相等 v，则比值式给 a_{n+k+1}=v，中间均为v，故 P(v)=v^k。连续窗口递推可向后推出所有后续项为v（已知 k−1 个因子和 P(v) 唯一求最后一项）；向前则用 P(a_{n−1})=v^k=P(v)，由在正整数上严格递增推出 a_{n−1}=v，重复即全常值。原非负系数条件下 P(v)=v^k 还意味着 P=x^k；推广条件下只需 P(b)=b^k。\n否则严格递增并趋∞。令 C=max(1,Σ_{i=0}^{k−1}max(c_i,0))，对 x≥1 有 P(x)≤x^k+Cx^{k−1}。又 P(a_n)≥a_n^{k−1}a_{n+k}，故 1≤a_{n+j}−a_n≤C (1≤j≤k)。各差为整数，只有有限种窗口向量。任一出现无穷次的首差 d，存在窗口差向量 (d,e_2,…,e_k) 无穷次出现，故 P(x)=∏(x+e_j)（无穷多个不同 a_n，e_1=d）。由于 d 为这些正偏移的最小值，即 P 的负整数根绝对值的最小值，任意出现无穷次的首差都相同。首差取值有限，因此最终恒等于 d，进一步 P(x)=∏_{j=1}^k(x+jd)。\n向前追溯：若从 n 起均等差，则 P(a_{n−1})=∏_{j=0}^{k−1}(a_n+jd)=Q(a_n)，其中 Q(t)=∏_{j=0}^{k−1}(t+jd)，且 P(a_{n−1})=Q(a_{n−1}+d)。Q 在正数上严格递增，故 a_{n−1}=a_n−d；归纳至首项。推广证明完成。",
+    "variant": "as_stated",
+    "knowledge": [
+     "滑动窗口比值",
+     "首一增长预算",
+     "有限模式与根"
+    ],
+    "prerequisites": [
+     "滑动窗口比值",
+     "首一增长预算",
+     "有限模式与根"
+    ],
+    "review_status": "AI_rederived_complete",
+    "independent_expert_review": false,
+    "proof_origin": "v2.24 AI mathematical rederivation from archived source text; extensions are new research, not source attribution",
+    "source_ids": [
+     "lecture-d783705260c91334"
+    ]
+   }
+  ],
   "original_source": "IMO2023第3题",
   "original_bank_id": "加试:1085",
   "original_source_status": "bank_statement_matched",
@@ -6738,10 +6918,33 @@
     "text_fidelity": "pdf_text_layer_non_authoritative"
    }
   ],
-  "review_status": "pending",
-  "retrieval_scope": "research_only",
+  "review_status": "AI_rederived_complete",
+  "retrieval_scope": "trusted_proof",
   "official_identity_status": "bank_statement_matched_not_official_scan",
-  "approved_proofs": [],
+  "approved_proofs": [
+   {
+    "id": "lecture24.polynomial.058.proof.01",
+    "statement": "c_i≥0,c_2017>0；P_{−1}=0,P_0=1,P_{r+1}=xP_r+c_rP_{r−1}。证明不存在 n>2017,c∈R 使 P_{2n}(x)=P_n(x²+c)。",
+    "proof": "P_r 首一且只含与 r 同奇偶的幂。记 A_r=[x^{r−2}]P_r、B_r=[x^{r−4}]P_r，负次数系数视零。递推给 A_r=∑_{i=1}^{r−1}c_i、B_r=∑_{1≤i<j≤r−1,j−i≥2}c_i c_j（由 A_{r+1}=A_r+c_r、B_{r+1}=B_r+c_r A_{r−1} 在相应次数存在时归纳）。设 n≥2 且等式成立，S=∑_{1}^{2n−1}c_i,R=∑c_i²,E=∑_{1}^{2n−2}c_i c_{i+1},A=∑_{1}^{n−1}c_i。比较 x^{2n−2} 得 S=nc；比较 x^{2n−4} 得 (S²−R)/2−E=binom(n,2)c²+A，即 S²/n=R+2E+2A。\n把 S 分成 n 组：c_1,(c_2+c_3),…,(c_{2n−2}+c_{2n−1})；另一次为 (c_1+c_2),…,(c_{2n−3}+c_{2n−2}),c_{2n−1}。各用柯西后平均，得 S²/n≤R+E。因 E,A≥0，必须 E=A=0 且两次柯西均取等。第一分组取等要求 c_1=S/n；而 n≥2 时 c_1≤A=0，故 S=0。由非负性，c_1=…=c_{2n−1}=0，且 c=0。反过来若这些系数均为零，则 P_{2n}=x^{2n},P_n=x^n，c=0 确实成立。故 n≥2 的完整分类是全部相关 c_i=0 且 c=0；原题 c_2017>0 且 n>2017，当然矛盾。\n更一般的系数式：P_r(x)=∑_M x^{r−2|M|}∏_{i∈M}c_i，其中 M 遍历 {1,…,r−1} 的无相邻子集（含空集）。按是否包含最后一个指标 r−1 分解，正好得到原递推，故归纳成立。",
+    "variant": "as_stated",
+    "knowledge": [
+     "路径匹配、递推",
+     "系数消元",
+     "错位分组柯西、等号"
+    ],
+    "prerequisites": [
+     "路径匹配、递推",
+     "系数消元",
+     "错位分组柯西、等号"
+    ],
+    "review_status": "AI_rederived_complete",
+    "independent_expert_review": false,
+    "proof_origin": "v2.22 mathematical re-derivation from archived lecture statement and proof; AI review",
+    "source_ids": [
+     "lecture-d783705260c91334"
+    ]
+   }
+  ],
   "original_source": "2017 Contests | 2017 Iran Team Selection Test | AoPS Yearly Contest Collections",
   "original_bank_id": "aops:20260823205341762814_3589",
   "original_source_status": "bank_statement_matched",
@@ -6776,10 +6979,33 @@
     "text_fidelity": "pdf_text_layer_non_authoritative"
    }
   ],
-  "review_status": "pending",
-  "retrieval_scope": "research_only",
+  "review_status": "AI_rederived_complete",
+  "retrieval_scope": "trusted_proof",
   "official_identity_status": "unverified",
-  "approved_proofs": [],
+  "approved_proofs": [
+   {
+    "id": "lecture24.polynomial.059.proof.01",
+    "statement": "求 P∈Z[x]，对任意正整数 m,n 有 m+n|P^{m}(n)−P^{n}(m)，上标表示迭代次数。",
+    "proof": "固定素数 p，设 r 为 P mod p 的一个周期点，最小周期 t。取正整数 n≡r(mod p)，m≡−n(mod p)。分别对 (m,n),(m+p,n) 应用整除条件：P^m(n)≡P^n(m)≡P^n(m+p)≡P^{m+p}(n) mod p。因 n 已在周期上，t|p，故每个模 p 的周期长度仅可能1或p。\n若 d=deg P≥2，证明存在素数 ℓ≥3 的复周期。设 P(x)−x 的不同根为 α_i（至多 d 个），乘子 λ_i=P'(α_i)。选足够大素数 ℓ，使每个 λ_i≠1 均满足 λ_i^ℓ≠1（只需排除有限个素数阶）。若 λ_i≠1，则 α_i 在 P^ℓ(x)−x 中为单根；若 λ_i=1，则局部展开 P(α_i+u)=α_i+u+C u^h+O(u^{h+1})，2≤h≤d,C≠0，迭代归纳给 P^j(α_i+u)=α_i+u+jC u^h+O(u^{h+1})，故重数仍为 h≤d。所有不动点贡献总重数≤d²，而 P^ℓ(x)−x 次数 d^ℓ>d²，因此有非不动点根 α，其最小周期为素数 ℓ。\n取 α 的本原整系数最小多项式 G，由高斯引理 G|P^ℓ(x)−x（在 Z[x]），且 gcd_Q[x](G,P−x)=1。贝祖等式清分母得 U G+V(P−x)=D≠0，U,V∈Z[x],D∈Z。舒尔引理（证明：若非常值 G 的非零整数值的素因子只有有限集合，令乘积 Q，取 G(u)=C≠0，则 G(u+CQt)/C 为模 Q 同余1且可任意大绝对值的整数，必有新素因子）给无穷多 p 使 G 有模根。选 p>ℓ 且 p∤D，根 r 满足 P^ℓ(r)=r、P(r)≠r mod p，故周期 ℓ，矛盾。\n常值 P 显然成立。若 P=ax+b,a≠0 且 a≠1，取 p∤a(a−1)，模 p 平移至唯一不动点后为 y↦ay，任意非零 y 的周期是 a 的乘法阶 t>1 且 t|p−1，与 t|p 矛盾。因此 a=1。P=x+b 时差为 (1−b)(n−m)，取 m=1 得 n+1|2(1−b) 对任意 n，故 b=1。反之 P=x+1 两迭代均为 m+n。答案：所有整数常值及 P=x+1。",
+    "variant": "as_stated",
+    "knowledge": [
+     "模素数、迭代周期",
+     "次数与局部展开",
+     "舒尔引理、贝祖恒等式"
+    ],
+    "prerequisites": [
+     "模素数、迭代周期",
+     "次数与局部展开",
+     "舒尔引理、贝祖恒等式"
+    ],
+    "review_status": "AI_rederived_complete",
+    "independent_expert_review": false,
+    "proof_origin": "v2.22 mathematical re-derivation from archived lecture statement and proof; AI review",
+    "source_ids": [
+     "lecture-d783705260c91334"
+    ]
+   }
+  ],
   "original_source": null,
   "original_bank_id": null,
   "original_source_status": "unconfirmed",

@@ -49,7 +49,10 @@ def collect_counts():
                   "variants": sum(len(b["variants"]) for b in _lb.values()),
                   "trusted_proofs": sum(_lecture.visible(c, bid) for bid, b in _lb.items() for c in b["cases"])}
     _disc = store.read_json(paths.RESEARCH / "lecture-imports" / "discovery" / "manifest.json")["counts"]
+    from . import collection_stage
+    staged = collection_stage.stats()
     return {
+        **{"staged_collection_" + k: v for k,v in staged.items()},
         "knowledge_nodes": len(k),
         "pedagogy_problems": len(p),
         "pedagogy_solutions": len(s),
@@ -267,6 +270,11 @@ def run(mode: str = "dev"):
     _dv = _discovery_verify(paths.REPO_ROOT)
     if not _dv["ok"]:
         errors.extend("lecture discovery: " + e for e in _dv["errors"][:20])
+
+    from . import collection_stage
+    _cv = collection_stage.verify()
+    if not _cv["ok"]:
+        errors.extend("staged collection: " + e for e in _cv["errors"][:20])
 
     # ---- main tree cleanliness (both modes, cheap) ----------------------
     legacy_like = []

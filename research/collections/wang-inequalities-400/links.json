@@ -1,0 +1,36 @@
+[
+ {
+  "id": "wang400.link.036",
+  "source_occurrence": "wang400.v1.036",
+  "target_occurrence": "basic-ineq.222",
+  "relationship": "equivalent_via_bijective_substitution",
+  "source_statement": "a_i>0, Σ_{k=1}^n k/(Σ_{i≤k}a_i)≤2Σ 1/a_i",
+  "target_statement": "正数 a_1,…,a_n，证明 ∑_{k=1}^n k/(∑_{j=1}^k 1/a_j)≤2∑a_j，并讨论常数2能否降低。",
+  "substitution": "令旧档变量 b_i=1/a_i；正实数域上的逐项倒数为双射，两个不等式逐项完全相同。旧档另外要求讨论常数2的锐性。",
+  "target_proof_sha256": "74efb0992c3829c5a20fe0d43c365dc3f56f81a2fd6852a8831b7b4cb02cf95e",
+  "proof_reuse": "现有主解比原书多给锐性：取 a_i=i 时比值 2(H_{n+1}−1)/H_n→2。无需另增同一证明。",
+  "identity_status": "mathematical_equivalence_verified; collection affiliation pending identity merge",
+  "original_source_claim": null
+ },
+ {
+  "id": "wang400.link.006",
+  "source_occurrence": "wang400.v1.006",
+  "target_occurrence": "lingyu-ineq.089",
+  "relationship": "related_mechanism_not_same_problem",
+  "evidence": "两者都用奇偶组平方预算控制相邻边贡献；新题目标为路径对称三次积，旧题为偶循环中的 a_i² a_{i+1}，后者还需移位平方证书。"
+ },
+ {
+  "id": "wang400.link.010",
+  "source_occurrence": "wang400.v1.010",
+  "target_occurrence": "lingyu-ineq.089",
+  "relationship": "related_mechanism_not_same_problem",
+  "evidence": "两题均研究相邻积在非负质量约束下的极值；此题以非邻接线性压缩推广到最大团，凌禹89使用二分图容量和平方证书；不作同题归并。"
+ },
+ {
+  "id": "wang400.link.015",
+  "source_occurrence": "wang400.v1.015",
+  "target_occurrence": "lingyu-ineq.089",
+  "relationship": "related_mechanism_not_same_problem",
+  "evidence": "共同利用相邻图的双计数与平方差，但本题使用正则图闭邻域容量，凌禹89的局部表达式及约束不同。"
+ }
+]

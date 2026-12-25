@@ -1,74 +1,85 @@
 [
-  {
-    "filename": "数竞史学之代数不等式20261011.pdf",
-    "domain": "algebra_inequalities",
-    "role": "earlier_compact_edition",
-    "pdf_pages": 141,
-    "chapter_count": 12,
-    "heading_count": 115,
-    "metadata_creation_date": "D:20261011181714+08'00'",
-    "text_extraction": "embedded_text_available",
-    "notes": "目录/章节标题可读取；内容采纳时仍保留原文件页码与版本身份。",
-    "package_path": "literature/数竞史学之代数不等式20261011.pdf"
-  },
-  {
-    "filename": "代数不等式校对用稿.pdf",
-    "domain": "algebra_inequalities",
-    "role": "expanded_proofing_draft",
-    "pdf_pages": 627,
-    "chapter_count": 12,
-    "heading_count": 115,
-    "metadata_creation_date": "D:20261115091610+08'00'",
-    "text_extraction": "embedded_text_available",
-    "notes": "目录/章节标题可读取；内容采纳时仍保留原文件页码与版本身份。",
-    "package_path": "literature/代数不等式校对用稿.pdf"
-  },
-  {
-    "filename": "数竞史学之组合操作20261109.pdf",
-    "domain": "combinatorial_operations",
-    "role": "adjacent_reference_volume",
-    "pdf_pages": 161,
-    "chapter_count": 5,
-    "heading_count": 125,
-    "metadata_creation_date": "D:20261109133100+08'00'",
-    "text_extraction": "embedded_text_available",
-    "notes": "目录/章节标题可读取；内容采纳时仍保留原文件页码与版本身份。",
-    "package_path": "literature/数竞史学之组合操作20261109.pdf"
-  },
-  {
-    "filename": "数竞史学之函数方程20261109.pdf",
-    "domain": "functional_equations",
-    "role": "adjacent_reference_volume",
-    "pdf_pages": 124,
-    "chapter_count": 15,
-    "heading_count": 91,
-    "metadata_creation_date": "D:20261109064816+08'00'",
-    "text_extraction": "embedded_text_available",
-    "notes": "目录/章节标题可读取；内容采纳时仍保留原文件页码与版本身份。",
-    "package_path": "literature/数竞史学之函数方程20261109.pdf"
-  },
-  {
-    "filename": "数竞史学之图论20261030.pdf",
-    "domain": "graph_theory",
-    "role": "adjacent_reference_volume",
-    "pdf_pages": 112,
-    "chapter_count": 8,
-    "heading_count": 80,
-    "metadata_creation_date": "D:20261030183226+08'00'",
-    "text_extraction": "embedded_text_available",
-    "notes": "目录/章节标题可读取；内容采纳时仍保留原文件页码与版本身份。",
-    "package_path": "literature/数竞史学之图论20261030.pdf"
-  },
-  {
-    "filename": "数竞史学之集合20261021.pdf",
-    "domain": "set_theory",
-    "role": "adjacent_reference_volume",
-    "pdf_pages": 119,
-    "chapter_count": 7,
-    "heading_count": 150,
-    "metadata_creation_date": "D:20261021184628+08'00'",
-    "text_extraction": "embedded_text_available",
-    "notes": "目录/章节标题可读取；内容采纳时仍保留原文件页码与版本身份。",
-    "package_path": "literature/数竞史学之集合20261021.pdf"
-  }
+ {
+  "filename": "数竞史学之代数不等式20261011.pdf",
+  "domain": "algebra_inequalities",
+  "role": "earlier_compact_edition",
+  "pdf_pages": 141,
+  "chapter_count": 12,
+  "heading_count": 115,
+  "metadata_creation_date": "D:20261011181714+08'00'",
+  "text_extraction": "embedded_text_available",
+  "notes": "目录/章节标题可读取；内容采纳时仍保留原文件页码与版本身份。",
+  "package_path": "literature/数竞史学之代数不等式20261011.pdf"
+ },
+ {
+  "filename": "代数不等式校对用稿.pdf",
+  "domain": "algebra_inequalities",
+  "role": "expanded_proofing_draft",
+  "pdf_pages": 627,
+  "chapter_count": 12,
+  "heading_count": 115,
+  "metadata_creation_date": "D:20261115091610+08'00'",
+  "text_extraction": "embedded_text_available",
+  "notes": "目录/章节标题可读取；内容采纳时仍保留原文件页码与版本身份。",
+  "package_path": "literature/代数不等式校对用稿.pdf"
+ },
+ {
+  "filename": "数竞史学之组合操作20261109.pdf",
+  "domain": "combinatorial_operations",
+  "role": "adjacent_reference_volume",
+  "pdf_pages": 161,
+  "chapter_count": 5,
+  "heading_count": 125,
+  "metadata_creation_date": "D:20261109133100+08'00'",
+  "text_extraction": "embedded_text_available",
+  "notes": "目录/章节标题可读取；内容采纳时仍保留原文件页码与版本身份。",
+  "package_path": "literature/数竞史学之组合操作20261109.pdf"
+ },
+ {
+  "filename": "数竞史学之函数方程20261109.pdf",
+  "domain": "functional_equations",
+  "role": "adjacent_reference_volume",
+  "pdf_pages": 124,
+  "chapter_count": 15,
+  "heading_count": 91,
+  "metadata_creation_date": "D:20261109064816+08'00'",
+  "text_extraction": "embedded_text_available",
+  "notes": "目录/章节标题可读取；内容采纳时仍保留原文件页码与版本身份。",
+  "package_path": "literature/数竞史学之函数方程20261109.pdf"
+ },
+ {
+  "filename": "数竞史学之图论20261030.pdf",
+  "domain": "graph_theory",
+  "role": "adjacent_reference_volume",
+  "pdf_pages": 112,
+  "chapter_count": 8,
+  "heading_count": 80,
+  "metadata_creation_date": "D:20261030183226+08'00'",
+  "text_extraction": "embedded_text_available",
+  "notes": "目录/章节标题可读取；内容采纳时仍保留原文件页码与版本身份。",
+  "package_path": "literature/数竞史学之图论20261030.pdf"
+ },
+ {
+  "filename": "数竞史学之集合20261021.pdf",
+  "domain": "set_theory",
+  "role": "adjacent_reference_volume",
+  "pdf_pages": 119,
+  "chapter_count": 7,
+  "heading_count": 150,
+  "metadata_creation_date": "D:20261021184628+08'00'",
+  "text_extraction": "embedded_text_available",
+  "notes": "目录/章节标题可读取；内容采纳时仍保留原文件页码与版本身份。",
+  "package_path": "literature/数竞史学之集合20261021.pdf"
+ },
+ {
+  "filename": "00 王永喜代数不等式400题详解·合订本(1).pdf",
+  "domain": "algebra_inequalities",
+  "role": "staged_problem_collection",
+  "pdf_pages": 242,
+  "chapter_count": 4,
+  "heading_count": 400,
+  "text_extraction": "embedded_text_available",
+  "notes": "逐题收录位置，题源待核，PDF公式原页为准。",
+  "package_path": "literature/wang-inequalities-400.pdf"
+ }
 ]

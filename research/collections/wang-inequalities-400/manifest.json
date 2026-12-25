@@ -1,0 +1,46 @@
+{
+ "schema": "olympiad-kb/staged-collection@1",
+ "version": "2.24.0",
+ "collection": "王永喜代数不等式400题详解·合订本",
+ "source_id": "wang400:4e50f7270c25f66c",
+ "original_filename": "00 王永喜代数不等式400题详解·合订本(1).pdf",
+ "source_path": "sources/literature/wang-inequalities-400.pdf",
+ "sha256": "4e50f7270c25f66cc7fd80a1af7d1ecfbb559b544976bd1c469897383f36522f",
+ "bytes": 1372340,
+ "pdf_pages": 242,
+ "volumes": [
+  {
+   "id": "v1",
+   "title": "联赛一",
+   "index_page": 2
+  },
+  {
+   "id": "v2",
+   "title": "联赛二",
+   "index_page": 50
+  },
+  {
+   "id": "v3",
+   "title": "联赛三四",
+   "index_page": 105
+  },
+  {
+   "id": "v4",
+   "title": "CMO 与 CTST",
+   "index_page": 156
+  }
+ ],
+ "counts": {
+  "occurrences": 400,
+  "pages": 242,
+  "source_files": 1,
+  "reviewed_staged_proofs": 11,
+  "research_records": 11,
+  "operations": 26,
+  "equivalent_proof_references": 1,
+  "related_mechanism_links": 3,
+  "issues": 4,
+  "pending_occurrences": 388
+ },
+ "policy": "题集收录位置不是canonical题目；原始赛事出处待逐题核对。原文思路与证明仅供研究；人工/AI复导且身份合并后才进入主证明检索。"
+}

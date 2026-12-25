@@ -1,0 +1,565 @@
+[
+ {
+  "id": "discovery.wang400.v1.001.proof.01",
+  "occurrence_id": "wang400.v1.001",
+  "canonical_id": null,
+  "proof_ref": "wang400.v1.001.proof.01",
+  "proof_sha256": "2c17322aefe98ba646c42a9367f5c4570e8e7a4afb7ee1d1a2339d7206a2699b",
+  "statement_scope": "clarified_domain",
+  "source_ids": [
+   "wang400:4e50f7270c25f66c"
+  ],
+  "title": "从加权消零到平方余量的精确证书",
+  "tags": [
+   "平方余量",
+   "约束配平",
+   "目标反推",
+   "等号分类"
+  ],
+  "obstacle": "倒数和上界不能直接由分式柯西得到；要构造逐项差，并让其一次部分由题设精确控制。",
+  "operations": [
+   {
+    "id": "discovery.wang400.v1.001.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "分式恒等式",
+     "operation": "以 Σa_i/S=1 配平右端；S−t−x_i=a_i−t。",
+     "discovery": "先比较每项与 a_i/S，而非用统一常数逐项放缩。",
+     "understanding": "每项差可能有正负，不能单独断言非负。"
+    }
+   },
+   {
+    "id": "discovery.wang400.v1.001.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "平方余量",
+     "operation": "将 1/(t+x_i)=1/S+(a_i−t)/(S(t+x_i)) 代入。",
+     "discovery": "将已知的加权和 Σ(a_i−t)x_i 从差式中剥离，剩下平方和。",
+     "understanding": "等号同时要求一次部分为零和所有正权平方为零。"
+    }
+   }
+  ],
+  "transfer": "允许原约束从等式放宽为 Σa_i x_i≥tΣx_i，并允许任意 t>0；同一平方证书成立。",
+  "boundary": "n≥2，a_i>0 与 t>0 保障所有分母及权重；条件为充分条件，不声称必要。",
+  "exploration": "若直接把 1/(1+x_i) 与 a_i/S 逐项比较，部分项的方向错误。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.wang400.v1.002.proof.01",
+  "occurrence_id": "wang400.v1.002",
+  "canonical_id": null,
+  "proof_ref": "wang400.v1.002.proof.01",
+  "proof_sha256": "9a1ff87bdab025bd89213db5afb147342f27fafd4d2db9b576edb97b48c2050f",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "wang400:4e50f7270c25f66c"
+  ],
+  "title": "离散函数的全局仿射支撑与精确取等",
+  "tags": [
+   "端点控制",
+   "等号构造",
+   "最优常数"
+  ],
+  "obstacle": "小数部分不单调且不凸；不能把√x的凹性直接转给{√x}。",
+  "operations": [
+   {
+    "id": "discovery.wang400.v1.002.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "仿射上界",
+     "operation": "通过(2,{√2})、(3,{√3})作直线 L，并核查整数1及≥4。",
+     "discovery": "总量平均落在2、3之间，候选最优分布提示支撑线。",
+     "understanding": "对整数域成立；实数域不能直接使用此直线。"
+    }
+   },
+   {
+    "id": "discovery.wang400.v1.002.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "固定总和、取等",
+     "operation": "ΣL(a_i) 只依赖 S；等号要求每项为2或3。",
+     "discovery": "将非线性目标压缩为线性总量，随后反推精确重数。",
+     "understanding": "S 必须在[2n,3n]且为整数才能实现该取等构型。"
+    }
+   }
+  ],
+  "transfer": "完整解决整数总和 S∈[2n,3n] 的最大值问题；可迁移到离散函数上凸包的支撑线研究。",
+  "boundary": "不能把已验证的一条支撑线外推为全域最优分类；n=1 原题需单独处理。",
+  "exploration": "直接 Jensen 忽视取小数部分的跳跃。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.wang400.v1.004.proof.01",
+  "occurrence_id": "wang400.v1.004",
+  "canonical_id": null,
+  "proof_ref": "wang400.v1.004.proof.01",
+  "proof_sha256": "d0138c27c12e729b14e773c2da95bce2b81d658498b520ab64e26eba468643b8",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "wang400:4e50f7270c25f66c"
+  ],
+  "title": "循环约束的降次与系数预算",
+  "tags": [
+   "循环结构",
+   "降次",
+   "AM–GM",
+   "等号分类"
+  ],
+  "obstacle": "直接对四次项使用平方和上界会损失相邻项提供的约束；需先局部降次再循环汇总。",
+  "operations": [
+   {
+    "id": "discovery.wang400.v1.004.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "约束替换",
+     "operation": "a_i⁴≤(Q−a_{i+1})²。",
+     "discovery": "原约束提供恰为下一项的一次式上界，平方后只留下同一变量的二次项。",
+     "understanding": "右端非负是平方操作的前提。"
+    }
+   },
+   {
+    "id": "discovery.wang400.v1.004.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "系数预算",
+     "operation": "Σ(a_i⁴+B a_{i+1})≤n(Q²+Q)+(B−2Q−1)S。",
+     "discovery": "先消二次项，再检查 S 的系数决定能否使用上界 S≤nt。",
+     "understanding": "B≥2Q+1 是本证明的充分条件，不宣称为最优阈值。"
+    }
+   },
+   {
+    "id": "discovery.wang400.v1.004.proof.01.op3",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "均值与锐性",
+     "operation": "AM–GM 将总和上界转为乘积上界，全 t 达到。",
+     "discovery": "构造来自约束饱和与均值取等。",
+     "understanding": "B>2Q+1 时总和取等锁定 S=nt，进而全相等。"
+    }
+   }
+  ],
+  "transfer": "建立带 Q,B 的一族精确最大值；可研究 B<2Q+1 时是否存在其他最优构型。",
+  "boundary": "未分类 B<2Q+1，亦未宣称 B=2Q+1 时唯一取等。",
+  "exploration": "仅靠对所有 a_i 独立取上界 √Q 会破坏循环条件和取等。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.wang400.v1.006.proof.01",
+  "occurrence_id": "wang400.v1.006",
+  "canonical_id": null,
+  "proof_ref": "wang400.v1.006.proof.01",
+  "proof_sha256": "f4581c7138cd23c5842a63a948e6c2f77f5f2d66197321e41634d8c269fb195a",
+  "statement_scope": "clarified_domain",
+  "source_ids": [
+   "wang400:4e50f7270c25f66c"
+  ],
+  "title": "二分图容量与幂次集中",
+  "tags": [
+   "二分图",
+   "分组",
+   "幂次比较",
+   "等号分类"
+  ],
+  "obstacle": "相邻乘积不能任意独立最大化；奇偶分组提供两份互补平方预算。",
+  "operations": [
+   {
+    "id": "discovery.wang400.v1.006.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "二分图覆盖",
+     "operation": "把边集放宽为 U×V，和式成为两组幂和的乘积。",
+     "discovery": "寻找相邻关系的二分性，而不是估计各边后累加重复预算。",
+     "understanding": "非负绝对值保证添边不减。"
+    }
+   },
+   {
+    "id": "discovery.wang400.v1.006.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "范数比较",
+     "operation": "Σ_U |x|^p≤A^{p/2}，p≥2。",
+     "discovery": "组内能量固定时较高次幂倾向集中。",
+     "understanding": "p>2 的等号要求单点支集；p=2 不要求。"
+    }
+   },
+   {
+    "id": "discovery.wang400.v1.006.proof.01.op3",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "等号分析",
+     "operation": "AB≤1/4；选一条实际存在的边集中质量。",
+     "discovery": "放宽至完全二分图后要检查原边集中是否仍能实现等号。",
+     "understanding": "带符号三次积需要两非零值同号。"
+    }
+   }
+  ],
+  "transfer": "任意非空有限简单二分图及 p≥2 的绝对值边和最优值为2^{−p}。可与凌禹89的二分容量比较，但凌禹89目标不对称、需额外平方证书。",
+  "boundary": "非二分图不能直接使用两组预算；例如三角形 p=2 全相等给1/3>1/4。p<2 不保证组内单点最优。",
+  "exploration": "直接对相邻项用 AM–GM 并求和会重复计算顶点能量。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.wang400.v1.014.proof.01",
+  "occurrence_id": "wang400.v1.014",
+  "canonical_id": null,
+  "proof_ref": "wang400.v1.014.proof.01",
+  "proof_sha256": "7009885b30fd41d3424254d9ace41a0ff0e5bcbc253711c00816ccb3ccf5a2cc",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "wang400:4e50f7270c25f66c"
+  ],
+  "title": "乘积增量的望远镜与双层最优性",
+  "tags": [
+   "裂项",
+   "AM–GM",
+   "最佳常数",
+   "渐近锐性"
+  ],
+  "obstacle": "原和看似含不同长度的前缀积；需要找到相邻状态的精确差并区分固定 n 与全 n。",
+  "operations": [
+   {
+    "id": "discovery.wang400.v1.014.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "乘积递推",
+     "operation": "x_iP_{i−1}=P_i−P_{i−1}。",
+     "discovery": "每项恰等于加入当前因子后乘积的增量。",
+     "understanding": "空积 P_0=1 保证首项正确。"
+    }
+   },
+   {
+    "id": "discovery.wang400.v1.014.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "均值与极限",
+     "operation": "固定 n 最大为(1+T/n)^n−1；全 n 的上确界 e^T−1。",
+     "discovery": "先求有限维最值，再讨论维数变化的最优统一常数。",
+     "understanding": "T>0 时严格不达统一上确界，不能混淆取等与渐近锐性。"
+    }
+   }
+  ],
+  "transfer": "推广到任意非负总量 T，明确固定维数与全维数的锐常数。",
+  "boundary": "非负条件保证原题的取值域；推广到负变量需重新审查各因子符号。",
+  "exploration": "仅用 1+x≤e^x 给统一界并不足以证明常数最优。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.wang400.v1.007.proof.01",
+  "occurrence_id": "wang400.v1.007",
+  "canonical_id": null,
+  "proof_ref": "wang400.v1.007.proof.01",
+  "proof_sha256": "4add70ea67da1f7f57bc11d877e9d11a76b9d5ade5ad1bf62ce752c9ceb11196",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "wang400:4e50f7270c25f66c"
+  ],
+  "title": "前缀乘积的独立比值坐标",
+  "tags": [
+   "前缀和",
+   "换元",
+   "AM–GM",
+   "最佳常数",
+   "望远镜"
+  ],
+  "obstacle": "各前缀共享变量，直接逐项放缩难保证同时取等。",
+  "operations": [
+   {
+    "id": "discovery.wang400.v1.007.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "比值坐标",
+     "operation": "r_i=a_i/s_{i-1}；逐项重写并交换乘积",
+     "discovery": "前缀递推天然适合以增量/旧状态为坐标",
+     "understanding": "r_i 独立可选，须证明可逆性"
+    }
+   },
+   {
+    "id": "discovery.wang400.v1.007.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "加权AM–GM",
+     "operation": "每个 r_i 因子独立求极小并连乘",
+     "discovery": "指数由后续出现次数决定，而非猜测",
+     "understanding": "尾部净指数决定取等或逃逸"
+    }
+   }
+  ],
+  "transfer": "任意正实权重前缀乘积可按尾部指数预算分离；研究完整下确界和取等条件。",
+  "boundary": "固定总和等额外约束会破坏 r_i 的独立性；此推广不适用于受约束的 r_i。",
+  "exploration": "若分别估计 s_i/a_i 而忽略其他前缀，局部等号可能互相冲突。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.wang400.v1.009.proof.01",
+  "occurrence_id": "wang400.v1.009",
+  "canonical_id": null,
+  "proof_ref": "wang400.v1.009.proof.01",
+  "proof_sha256": "f9fc3ae7e8417146247e97bac5f10f109202a200107be1fdda188f7911c2fd18",
+  "statement_scope": "clarified_domain",
+  "source_ids": [
+   "wang400:4e50f7270c25f66c"
+  ],
+  "title": "循环总变差的符号对偶与奇偶缺陷",
+  "tags": [
+   "柯西",
+   "符号选择",
+   "循环结构",
+   "奇偶分解",
+   "最佳常数"
+  ],
+  "obstacle": "绝对值分段很多；奇数循环无法全交替，直接用 2√n 不锐。",
+  "operations": [
+   {
+    "id": "discovery.wang400.v1.009.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "绝对值的符号对偶",
+     "operation": "Σ|d_i|=max_ε Σ ε_i d_i；交换有限 max 与球面 max",
+     "discovery": "把非光滑优化转换为有限符号问题",
+     "understanding": "符号并非预先固定，最大化时必须允许全部选择"
+    }
+   },
+   {
+    "id": "discovery.wang400.v1.009.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "循环奇偶性",
+     "operation": "m 为偶数；加权缺陷损失4w_iw_{i−1}",
+     "discovery": "奇环只需保留一个最便宜的缺陷",
+     "understanding": "正权确保任何额外缺陷不增益"
+    }
+   }
+  ],
+  "transfer": "正权循环给出精确常数；一般图的关联矩阵公式可连接线性代数和图论。",
+  "boundary": "原题循环下标未明写；采用原书证明中的约定。一般图符号优化未必等于简单奇偶计数；n=1单独。",
+  "exploration": "逐项 |a_i−a_{i+1}|≤|a_i|+|a_{i+1}| 忽略奇环缺陷。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.wang400.v1.010.proof.01",
+  "occurrence_id": "wang400.v1.010",
+  "canonical_id": null,
+  "proof_ref": "wang400.v1.010.proof.01",
+  "proof_sha256": "2b284e0a10d47533a69cbc0f25166bb7f25382e587182d805f8c9333654c57e6",
+  "statement_scope": "clarified_domain",
+  "source_ids": [
+   "wang400:4e50f7270c25f66c"
+  ],
+  "title": "非邻接质量压缩与最大团公式",
+  "tags": [
+   "变量合并",
+   "极值法",
+   "图论",
+   "团",
+   "均分",
+   "等号分类"
+  ],
+  "obstacle": "奇循环不是二分图，单纯奇偶分组无法统一；必须利用没有交叉项的非邻接点。",
+  "operations": [
+   {
+    "id": "discovery.wang400.v1.010.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "线性端点化",
+     "operation": "固定非邻接点质量和，将其移动至系数较大端点",
+     "discovery": "缺失交叉边使二次目标在该方向退化为线性",
+     "understanding": "支撑减少保证终止，不要求每次严格增大目标"
+    }
+   },
+   {
+    "id": "discovery.wang400.v1.010.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "团内平方和",
+     "operation": "支撑成团后写成 (T²−Σy²)/2",
+     "discovery": "图结构约束转化为有效维数",
+     "understanding": "最大团均分给出锐性；不排除其他等号构型"
+    }
+   }
+  ],
+  "transfer": "一般简单图的单纯形二次型最大值由最大团数决定，与第6题二分图容量形成互补。",
+  "boundary": "有自环、重边或边权不同时不能直接用该公式；n=2循环是重复边特例。",
+  "exploration": "试图把奇环直接当二分图会漏掉首尾边；只给出团支撑构型不能声称全部等号。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.wang400.v1.012.proof.01",
+  "occurrence_id": "wang400.v1.012",
+  "canonical_id": null,
+  "proof_ref": "wang400.v1.012.proof.01",
+  "proof_sha256": "8e90ca0f0b3d3d6d86e2086c6a695094bf44247a158e1e9877ea745eff415750",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "wang400:4e50f7270c25f66c"
+  ],
+  "title": "零和球面上的正负预算与端点证书",
+  "tags": [
+   "柯西",
+   "正负分组",
+   "平方和",
+   "等号分类",
+   "归一化"
+  ],
+  "obstacle": "零和意味着正负组预算相等，但最大单项的最小值不能由同一柯西上界反向推出。",
+  "operations": [
+   {
+    "id": "discovery.wang400.v1.012.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "正负预算",
+     "operation": "Σ|a|=2s；夹住组内平方和",
+     "discovery": "把符号未知的向量变成两组非负质量",
+     "understanding": "组大小与组内等号都要控制"
+    }
+   },
+   {
+    "id": "discovery.wang400.v1.012.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "端点乘积",
+     "operation": "(M−a_i)(a_i+(n−1)M)≥0",
+     "discovery": "用由全局零和导出的下端点控制方差",
+     "understanding": "等号只能取两个端点，再由零和确定重数"
+    }
+   }
+  ],
+  "transfer": "中心化后给任意均值与方差下的精确最大坐标和绝对偏差和界。",
+  "boundary": "去掉零和或未中心化不能套用；V=0单独为常向量。",
+  "exploration": "只用 M²≤1 无法得到最佳上界；将上界推导反向使用不能得到最小 M。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.wang400.v1.015.proof.01",
+  "occurrence_id": "wang400.v1.015",
+  "canonical_id": null,
+  "proof_ref": "wang400.v1.015.proof.01",
+  "proof_sha256": "cb5b36c96b4434404ece1737715166297f149512010051fb8629463c49563e7f",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "wang400:4e50f7270c25f66c"
+  ],
+  "title": "正则图局部约束的全局平方余量",
+  "tags": [
+   "局部约束",
+   "循环求和",
+   "平方余量",
+   "图论",
+   "总量预算"
+  ],
+  "obstacle": "邻积受三项局部上界控制，直接放缩每条边会重复消耗邻点预算。",
+  "operations": [
+   {
+    "id": "discovery.wang400.v1.015.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "约束加权求和",
+     "operation": "乘中心顶点 x_v 后双计数边贡献",
+     "discovery": "中心项乘局部预算自然生成平方与边积",
+     "understanding": "无向简单图每条边恰计两次"
+    }
+   },
+   {
+    "id": "discovery.wang400.v1.015.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "图平方差",
+     "operation": "dΣx²−2F=Σ边(x_u−x_v)²",
+     "discovery": "用边能量消去多余平方项",
+     "understanding": "正则性使度数统一"
+    }
+   },
+   {
+    "id": "discovery.wang400.v1.015.proof.01.op3",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "缺口证书",
+     "operation": "保留所有局部松弛 δ_v 与 E_2",
+     "discovery": "精确缺口比单一上界更能解释等号",
+     "understanding": "Q>0且所有松弛非负"
+    }
+   }
+  ],
+  "transfer": "正则图的闭邻域容量约束给精确锐界和可分解缺口；与第10题无局部约束的团极值作对照。",
+  "boundary": "非正则图需保留顶点度权重，不能以平均度直接替换；d=0边和恒零。",
+  "exploration": "仅对每条边用 x_u+x_v≤Q 会得过松的独立边上界。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ },
+ {
+  "id": "discovery.wang400.v1.016.proof.01",
+  "occurrence_id": "wang400.v1.016",
+  "canonical_id": null,
+  "proof_ref": "wang400.v1.016.proof.01",
+  "proof_sha256": "29d2bf987b71011df94f60151a60ed4b88e13eed4ac95e803b358f3c972bb622",
+  "statement_scope": "as_stated",
+  "source_ids": [
+   "wang400:4e50f7270c25f66c"
+  ],
+  "title": "最大坐标支撑与乘积指数临界",
+  "tags": [
+   "单纯形",
+   "AM–GM",
+   "最佳常数",
+   "参数分类",
+   "等号分类"
+  ],
+  "obstacle": "两组变量耦合，且乘积在边界消失；直接全变量均分并非最佳。",
+  "operations": [
+   {
+    "id": "discovery.wang400.v1.016.proof.01.op1",
+    "role": "breakthrough",
+    "four_dimensions": {
+     "knowledge": "线性支撑",
+     "operation": "固定 x，a 在单纯形顶点取得线性泛函最大 t",
+     "discovery": "先消去只线性出现的一组变量",
+     "understanding": "取等需 a 支撑在最大坐标上"
+    }
+   },
+   {
+    "id": "discovery.wang400.v1.016.proof.01.op2",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "剩余坐标均分",
+     "operation": "固定 t 后其余乘积由AM–GM最大",
+     "discovery": "剩余质量均分兼容最大坐标约束 t≥1/n",
+     "understanding": "P=0单独检查"
+    }
+   },
+   {
+    "id": "discovery.wang400.v1.016.proof.01.op3",
+    "role": "support",
+    "four_dimensions": {
+     "knowledge": "临界指数",
+     "operation": "考察 t^r(1−t)^{r(n−1)−1} 的端点与驻点",
+     "discovery": "指数符号决定是否存在正锐常数",
+     "understanding": "边界等号与正乘积取等不同"
+    }
+   }
+  ],
+  "transfer": "乘积幂 r 的完整参数分类；解释何时最佳常数为零、有限正值或只能渐近逼近。",
+  "boundary": "非负单纯形是本证明基础；n≥3；若 a 也被要求严格正，则最大线性值一般仅为上确界。",
+  "exploration": "取 a=x=均分只能提供某个必要上界，不是全局最坏情况。",
+  "discovery_status": "AI reconstructed rationale; not historical attribution",
+  "teaching_status": "research hypothesis; no student evidence",
+  "independent_expert_review": false
+ }
+]

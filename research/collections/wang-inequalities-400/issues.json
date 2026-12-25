@@ -1,0 +1,30 @@
+[
+ {
+  "id": "wang400.issue.001",
+  "occurrence_id": "wang400.v1.001",
+  "kind": "implicit_domain",
+  "source_page": 4,
+  "description": "原题写正整数 n，但表达式含 n−1；证明也明确要求 n≥2。原文保留，研究使用显式定义域。"
+ },
+ {
+  "id": "wang400.issue.006",
+  "occurrence_id": "wang400.v1.006",
+  "kind": "index_domain_ambiguity",
+  "source_page": 6,
+  "description": "原题变量下标 i=1,…,n，两个求和上限却固定为2021及2020，未明说 n≥2021。研究仅采用 n≥2021 或只考察前2021项的澄清版；不修改原文。"
+ },
+ {
+  "id": "wang400.issue.009",
+  "occurrence_id": "wang400.v1.009",
+  "kind": "implicit_domain",
+  "source_page": 8,
+  "description": "原题未定义 a_{n+1}；沿用原书证明的循环约定，原文不改。"
+ },
+ {
+  "id": "wang400.issue.010",
+  "occurrence_id": "wang400.v1.010",
+  "kind": "implicit_domain",
+  "source_page": 8,
+  "description": "原题 n≥−2 与正整数项数冲突且未定义 x_{n+1}；按原书证明取正整数 n 与循环约定，原文不改。"
+ }
+]

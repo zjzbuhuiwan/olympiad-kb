@@ -1,97 +1,106 @@
 {
-  "schema": "olympiad-kb/sources-manifest@2.0",
-  "updated": "2026-12-24",
-  "policy": "原始资料只读。sha256 不符即视为不同版本；替换来源必须新增版本并在变更记录中说明。",
-  "databases": [
-    {
-      "id": "aops",
-      "name": "AoPS",
-      "path": "databases/aops.db",
-      "bank": "aops",
-      "snapshot": "2026-08-23",
-      "records": 19477,
-      "note": "AoPS 原始题库导出；无评分字段。",
-      "bytes": 41390080,
-      "sha256": "7800d27cfcac35dd8005c2c91ccb8b4b390ebc3dda4acb70864b5c94ef9ca85f"
-    },
-    {
-      "id": "shuzhimi",
-      "name": "数之谜",
-      "path": "databases/shuzhimi.db",
-      "bank": "数之谜",
-      "snapshot": "2026-08-23",
-      "records": 3321,
-      "note": "数之谜原始题库导出，含七分制评分。",
-      "bytes": 6885376,
-      "sha256": "8921d4378f5c55ade89b0dc74bdfbdd506f6bfca1423505f0d93207f45a71099"
-    }
-  ],
-  "literature": [
-    {
-      "title": "代数不等式校对用稿.pdf",
-      "path": "literature/代数不等式校对用稿.pdf",
-      "role": "expanded_proofing_draft",
-      "domain": "algebra_inequalities",
-      "pdf_pages": 627,
-      "bytes": 2317746,
-      "sha256": "3e534dd686346151f9bf7c6e140da9459ecfe2c43bac4291af28b63356f835ea"
-    },
-    {
-      "title": "数竞史学之代数不等式20261011.pdf",
-      "path": "literature/数竞史学之代数不等式20261011.pdf",
-      "role": "earlier_compact_edition",
-      "domain": "algebra_inequalities",
-      "pdf_pages": 141,
-      "bytes": 741441,
-      "sha256": "ab2761cf4c785ea6d938017829f360c067270b0506a2bc57865d0f998c1c6cca"
-    },
-    {
-      "title": "数竞史学之函数方程20261109.pdf",
-      "path": "literature/数竞史学之函数方程20261109.pdf",
-      "role": "adjacent_reference_volume",
-      "domain": "functional_equations",
-      "pdf_pages": 124,
-      "bytes": 782842,
-      "sha256": "d774931a1eb6e86077cbec550a277bf7ac1895aaa518de6137195dc9bc4baa11"
-    },
-    {
-      "title": "数竞史学之图论20261030.pdf",
-      "path": "literature/数竞史学之图论20261030.pdf",
-      "role": "adjacent_reference_volume",
-      "domain": "graph_theory",
-      "pdf_pages": 112,
-      "bytes": 890691,
-      "sha256": "ea093e308683d53eadb1264262446637858629e65664a394231c972497f4e53b"
-    },
-    {
-      "title": "数竞史学之组合操作20261109.pdf",
-      "path": "literature/数竞史学之组合操作20261109.pdf",
-      "role": "adjacent_reference_volume",
-      "domain": "combinatorial_operations",
-      "pdf_pages": 161,
-      "bytes": 1122913,
-      "sha256": "3c545a4e8340a9326ed119365cea17490f32829b6b32aac8d92322d6ac9ad0ee"
-    },
-    {
-      "title": "数竞史学之集合20261021.pdf",
-      "path": "literature/数竞史学之集合20261021.pdf",
-      "role": "adjacent_reference_volume",
-      "domain": "set_theory",
-      "pdf_pages": 119,
-      "bytes": 877242,
-      "sha256": "47a93792d71b2dd9d6cbb58aa136cc796e1d47cd0abef8e47d655d25e955b864"
-    },
-    {
-      "title": "目录（数竞题史） 2023.8.3 by数竞史官.pdf",
-      "path": "literature/目录（数竞题史） 2023.8.3 by数竞史官.pdf",
-      "role": "catalogue_reference",
-      "domain": "reference_catalogue",
-      "pdf_pages": null,
-      "bytes": 608803,
-      "sha256": "e4166530b4189c63d26735b74aa84bbf5c154714f5fceca4030dd75aa6f9c4ac"
-    }
-  ],
-  "catalog": [
-    "catalog/source_catalog.json"
-  ]
+ "schema": "olympiad-kb/sources-manifest@2.0",
+ "updated": "2026-12-24",
+ "policy": "原始资料只读。sha256 不符即视为不同版本；替换来源必须新增版本并在变更记录中说明。",
+ "databases": [
+  {
+   "id": "aops",
+   "name": "AoPS",
+   "path": "databases/aops.db",
+   "bank": "aops",
+   "snapshot": "2026-08-23",
+   "records": 19477,
+   "note": "AoPS 原始题库导出；无评分字段。",
+   "bytes": 41390080,
+   "sha256": "7800d27cfcac35dd8005c2c91ccb8b4b390ebc3dda4acb70864b5c94ef9ca85f"
+  },
+  {
+   "id": "shuzhimi",
+   "name": "数之谜",
+   "path": "databases/shuzhimi.db",
+   "bank": "数之谜",
+   "snapshot": "2026-08-23",
+   "records": 3321,
+   "note": "数之谜原始题库导出，含七分制评分。",
+   "bytes": 6885376,
+   "sha256": "8921d4378f5c55ade89b0dc74bdfbdd506f6bfca1423505f0d93207f45a71099"
+  }
+ ],
+ "literature": [
+  {
+   "title": "代数不等式校对用稿.pdf",
+   "path": "literature/代数不等式校对用稿.pdf",
+   "role": "expanded_proofing_draft",
+   "domain": "algebra_inequalities",
+   "pdf_pages": 627,
+   "bytes": 2317746,
+   "sha256": "3e534dd686346151f9bf7c6e140da9459ecfe2c43bac4291af28b63356f835ea"
+  },
+  {
+   "title": "数竞史学之代数不等式20261011.pdf",
+   "path": "literature/数竞史学之代数不等式20261011.pdf",
+   "role": "earlier_compact_edition",
+   "domain": "algebra_inequalities",
+   "pdf_pages": 141,
+   "bytes": 741441,
+   "sha256": "ab2761cf4c785ea6d938017829f360c067270b0506a2bc57865d0f998c1c6cca"
+  },
+  {
+   "title": "数竞史学之函数方程20261109.pdf",
+   "path": "literature/数竞史学之函数方程20261109.pdf",
+   "role": "adjacent_reference_volume",
+   "domain": "functional_equations",
+   "pdf_pages": 124,
+   "bytes": 782842,
+   "sha256": "d774931a1eb6e86077cbec550a277bf7ac1895aaa518de6137195dc9bc4baa11"
+  },
+  {
+   "title": "数竞史学之图论20261030.pdf",
+   "path": "literature/数竞史学之图论20261030.pdf",
+   "role": "adjacent_reference_volume",
+   "domain": "graph_theory",
+   "pdf_pages": 112,
+   "bytes": 890691,
+   "sha256": "ea093e308683d53eadb1264262446637858629e65664a394231c972497f4e53b"
+  },
+  {
+   "title": "数竞史学之组合操作20261109.pdf",
+   "path": "literature/数竞史学之组合操作20261109.pdf",
+   "role": "adjacent_reference_volume",
+   "domain": "combinatorial_operations",
+   "pdf_pages": 161,
+   "bytes": 1122913,
+   "sha256": "3c545a4e8340a9326ed119365cea17490f32829b6b32aac8d92322d6ac9ad0ee"
+  },
+  {
+   "title": "数竞史学之集合20261021.pdf",
+   "path": "literature/数竞史学之集合20261021.pdf",
+   "role": "adjacent_reference_volume",
+   "domain": "set_theory",
+   "pdf_pages": 119,
+   "bytes": 877242,
+   "sha256": "47a93792d71b2dd9d6cbb58aa136cc796e1d47cd0abef8e47d655d25e955b864"
+  },
+  {
+   "title": "目录（数竞题史） 2023.8.3 by数竞史官.pdf",
+   "path": "literature/目录（数竞题史） 2023.8.3 by数竞史官.pdf",
+   "role": "catalogue_reference",
+   "domain": "reference_catalogue",
+   "pdf_pages": null,
+   "bytes": 608803,
+   "sha256": "e4166530b4189c63d26735b74aa84bbf5c154714f5fceca4030dd75aa6f9c4ac"
+  },
+  {
+   "title": "王永喜代数不等式400题详解·合订本",
+   "path": "literature/wang-inequalities-400.pdf",
+   "role": "staged_problem_collection",
+   "domain": "algebra_inequalities",
+   "pdf_pages": 242,
+   "bytes": 1372340,
+   "sha256": "4e50f7270c25f66cc7fd80a1af7d1ecfbb559b544976bd1c469897383f36522f"
+  }
+ ],
+ "catalog": [
+  "catalog/source_catalog.json"
+ ]
 }

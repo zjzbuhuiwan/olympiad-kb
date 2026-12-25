@@ -1,7 +1,7 @@
 {
  "schema": "olympiad-kb/lecture-imports-manifest@2.5",
- "version": "2.21.0",
- "updated": "2026-12-24",
+ "version": "2.24.0",
+ "updated": "2026-12-25",
  "notice": "题集、原题库身份、公开赛事出处、相关变式证据四层分离；原库未找到可凭赛事证据登记出处但不得虚构题库ID；校勘版证明不适用于错误原文。",
  "batches": {
   "lecture24": {
@@ -10,7 +10,7 @@
    "cases": 209,
    "sources": 18,
    "issues": 41,
-   "trusted_proofs": 84,
+   "trusted_proofs": 94,
    "label": "v2.4 lecture import candidate"
   },
   "lecture25": {
@@ -29,7 +29,7 @@
   "sources": 38,
   "issues": 80,
   "variants": 9,
-  "trusted_proofs": 161
+  "trusted_proofs": 171
  },
  "proof_policy": {
   "lecture24": "approved_proofs non-empty",
