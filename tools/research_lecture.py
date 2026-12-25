@@ -1,0 +1,77 @@
+#!/usr/bin/env python3
+"""Read and verify version-bound mathematical discovery research."""
+import argparse, hashlib, json
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+def load(root, rel):
+    return json.loads((root / rel).read_text(encoding="utf-8"))
+PREFIX="research/lecture-imports/"
+D=PREFIX+"discovery/"
+def assets(root=ROOT):
+    return load(root,D+"cases.json"),load(root,D+"methods.json"),load(root,D+"tag-index.json")
+def proof_index(root=ROOT):
+    out={}
+    for batch in ("lecture24","lecture25"):
+        for c in load(root,PREFIX+batch+"/data/cases.json"):
+            for p in c.get("approved_proofs",[]):
+                out[p["id"]]=(c["id"],p.get("variant","as_stated"),p["proof"],c.get("canonical_candidate_id",c["id"]),set(p["source_ids"]))
+            if batch=="lecture25" and c.get("status")=="reviewed_ai" and c.get("proof"):
+                out[c["id"]]=(c["id"],"as_stated",c["proof"],c.get("canonical_candidate_id",c["id"]),{c["source_id"]})
+    canonical={c["id"]:c.get("canonical_candidate_id",c["id"]) for batch in ("lecture24","lecture25") for c in load(root,PREFIX+batch+"/data/cases.json")}
+    for v in load(root,PREFIX+"lecture25/data/variants.json")+load(root,D+"statement-versions.json"):
+        if v["status"]=="reviewed_ai" and v.get("statement") and v.get("proof"):
+            out[v["id"]]=(v["parent_id"],v["version_scope"],v["proof"],canonical[v["parent_id"]],{v["source_id"]})
+    return out
+def verify(root=ROOT):
+    records,methods,tags=assets(root)
+    proofs=proof_index(root)
+    errors=[]
+    seen=set(); opids=set(); actual={}
+    source_ids={s["id"] for b in ("lecture24","lecture25") for s in load(root,PREFIX+b+"/data/sources.json")}
+    for r in records:
+        rid=r["id"]; pref=r["proof_ref"]
+        if rid in seen: errors.append("duplicate record "+rid)
+        seen.add(rid)
+        p=proofs.get(pref)
+        if not p: errors.append("missing proof "+pref)
+        elif (r["occurrence_id"],r["statement_scope"],r["proof_sha256"],r["canonical_id"],set(r["source_ids"]))!=(p[0],p[1],hashlib.sha256(p[2].encode()).hexdigest(),p[3],p[4]):
+            errors.append("proof or scope mismatch "+rid)
+        if not set(r["source_ids"])<=source_ids: errors.append("unknown source "+rid)
+        if not r["tags"] or len(set(r["tags"]))!=len(r["tags"]): errors.append("invalid tags "+rid)
+        for t in r["tags"]:actual.setdefault(t,[]).append(rid)
+        if not all(r.get(k) for k in ("title","obstacle","transfer","boundary","exploration","operations")): errors.append("incomplete analysis "+rid)
+        for op in r["operations"]:
+            if op["id"] in opids: errors.append("duplicate operation "+op["id"])
+            opids.add(op["id"])
+            if op["role"] not in ("breakthrough","support","routine"): errors.append("bad role "+op["id"])
+            dims=op["four_dimensions"]
+            if set(dims)!={"knowledge","operation","discovery","understanding"} or not all(isinstance(v,str) and v.strip() for v in dims.values()): errors.append("incomplete dimensions "+op["id"])
+    if actual!=tags: errors.append("tag index mismatch")
+    refs={r["proof_ref"] for r in records}
+    methodids=set()
+    for m in methods:
+        if m["id"] in methodids or len(m["case_refs"])<2 or not set(m["case_refs"])<=refs:
+            errors.append("invalid method "+m["id"])
+        methodids.add(m["id"])
+    declared=load(root,D+"manifest.json")["counts"]
+    actual_counts={"research_records":len(records),"distinct_occurrences":len({r["occurrence_id"] for r in records}),"distinct_canonical_candidates":len({r["canonical_id"] for r in records}),"operations":len(opids),"tags":len(tags),"method_profiles":len(methods),"new_version_specific_proofs":sum(r["statement_scope"] in ("corrected_non_strict","corrected_theorem","uploaded_as_stated_exp2") for r in records)}
+    if declared!=actual_counts: errors.append("research counts mismatch")
+    return {"ok":not errors,"errors":errors,"counts":actual_counts}
+def main():
+    ap=argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("command",choices=["verify","list","case","tag","methods","versions"])
+    ap.add_argument("query",nargs="?",default="")
+    a=ap.parse_args()
+    if a.command=="verify":
+        result=verify()
+        print(json.dumps(result,ensure_ascii=False,indent=2))
+        return int(not result["ok"])
+    records,methods,tags=assets()
+    if a.command=="list": result=[{k:r[k] for k in ("id","title","statement_scope","tags")} for r in records]
+    elif a.command=="case": result=[r for r in records if a.query in (r["id"],r["occurrence_id"],r["canonical_id"],r["proof_ref"])]
+    elif a.command=="tag": result=[r for r in records if r["id"] in tags.get(a.query,[])]
+    elif a.command=="methods": result=[m for m in methods if not a.query or a.query==m["id"]]
+    else: result=[v for v in load(ROOT,PREFIX+"lecture25/data/variants.json")+load(ROOT,D+"statement-versions.json") if v.get("status")=="reviewed_ai" and (not a.query or a.query in (v["id"],v["parent_id"]))]
+    print(json.dumps(result,ensure_ascii=False,indent=2))
+    return 0
+if __name__=="__main__": raise SystemExit(main())

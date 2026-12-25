@@ -107,3 +107,18 @@ python3 kb.py lecture variants
 ## v2.10 跨库复收录
 
 `lecture provenance` 增加 `corroborating_bank_records`；它证明两库有相同题面，不表示最早赛事归属。互证ID可精确反查同一主档，原始出处、相关变式仍分栏。
+
+
+### v2.11 数学发现研究层
+
+本轮新增证明版本级研究档案、四维数学操作、迁移边界及跨题机制档案；具体数据见 `research/lecture-imports/discovery/`，研究说明见 `docs/content-review-v211.md`。
+
+```bash
+python tools/research_lecture.py verify
+python tools/research_lecture.py case lecture24.functional.026
+python tools/research_lecture.py tag 有限差分
+python tools/research_lecture.py methods
+python tools/research_lecture.py versions
+```
+
+原默认可见主解计数仍为149。第37、42题的修订版以及函数方程26上传指数2的独立证明均不自动继承错误题面或官方题面身份。研究发现及教学提示为AI重构，未获学生实证。

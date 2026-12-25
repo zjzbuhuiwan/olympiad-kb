@@ -66,9 +66,24 @@
     "id": "algebra100.042.variant01",
     "parent_id": "algebra100.042",
     "source_id": "pdf-ddfdb1d409c34a537f10",
-    "status": "pending_review",
-    "statement": null,
-    "proof": null,
-    "note": "单位圆上的根不必是单位根。取 α=√2，P(z)=z²−2cos(2πα)z+1，f(x)=cos(2παx)+cos(2π(α+1)x)。有界且满足 P 所对应平移方程；若 T>0 为周期，f(T)=2 迫使 αT 与 (α+1)T 都为整数，进而 T 与 √2T 同为整数，矛盾。"
+    "status": "reviewed_ai",
+    "statement": "设 P(z)=b₀+∑_{j=1}^k b_j z^{a_j} 为非恒定实系数多项式，0<a₁<…<a_k 为整数，b_k=±1，且所有复根模为1。令 E f(x)=f(x+1)，f:R→R 有界。证明：每个满足 P(E)f=0 的有界实函数均为周期函数，当且仅当 P 的每个根都是单位根。",
+    "proof": "充分性：若所有根为单位根，取 L 为各根的阶的公倍数，m 为最大重数。则 P(z) 整除 (z^L−1)^m，故 (E^L−I)^m f=0。对任意 x，双向数列 u_j=f(x+jL) 有界且 Δ^m u=0。其 Δ^{m−1}u 为常数；若该常数非零，Δ^{m−2}u 是无界等差数列，但有限阶差分有界，矛盾。逐阶下降得 Δu=0（m=1 时直接成立），所以 f(x+L)=f(x)。必要性：若有非单位根 ζ=e^{2πiα}，则 α 为无理数。因 P 为实系数，f(x)=cos(2παx)+cos(2π(α+1)x) 满足 P(E)f=0（两复指数在 E 下有同一特征值 ζ，取实部即可）。若 T>0 为周期，f(T)=f(0)=2，迫使 αT,(α+1)T 都为整数；相减 T 为正整数，与 α 无理矛盾。故存在有界非周期解。原命题仍为错误，修正命题不得覆盖原题。",
+    "note": "单位圆上的根不必是单位根。取 α=√2，P(z)=z²−2cos(2πα)z+1，f(x)=cos(2παx)+cos(2π(α+1)x)。有界且满足 P 所对应平移方程；若 T>0 为周期，f(T)=2 迫使 αT 与 (α+1)T 都为整数，进而 T 与 √2T 同为整数，矛盾。",
+    "independent_expert_review": false,
+    "proof_origin": "v2.11 AI re-derivation; source PDF extracted text pp.7–12",
+    "version_scope": "corrected_theorem"
+  },
+  {
+    "id": "algebra100.037.variant01",
+    "parent_id": "algebra100.037",
+    "source_id": "pdf-6def0fe2eb5439b9d6eb",
+    "status": "reviewed_ai",
+    "statement": "φ(z)=∑_{k≥1}a_k z^k 在零点附近解析，e^{φ(z)}=∑_{k≥0}β_k z^k。对整数 n≥1，证明 ∑_{k=0}^n |β_k|² ≤ (n+1) exp[(1/(n+1))∑_{k=1}^n(n+1−k)(k|a_k|²−1/k)]，并求等号。",
+    "proof": "由 ψ′=φ′ψ 得 mβ_m=∑_{k=1}^m k a_k β_{m−k}，β₀=1。令 A_m=∑_{k≤m} k²|a_k|²，B_m=∑_{k=0}^m |β_k|²。复数柯西给 m²|β_m|²≤A_m B_{m−1}，故 [B_m/(m+1)]/[B_{m−1}/m]≤1+(A_m−m)/(m(m+1))≤exp[(A_m−m)/(m(m+1))]。各项相乘，交换有限和：∑_{m=1}^n (A_m−m)/(m(m+1))=∑_{k=1}^n(k²|a_k|²−1)(1/k−1/(n+1))，即所求。等号要求每步 A_m=m，且复数柯西取等。置 ω=a₁，|ω|=1；归纳假定此前 a_k=ω^k/k、β_k=ω^k，柯西等号要求 k a_k=C overline(β_{m−k})，取 k=1 得 C=ω^m，取 k=m 得 m a_m=ω^m，递推得 β_m=ω^m。因此等号恰 a_k=ω^k/k (1≤k≤n)，|ω|=1；高阶系数不限但须满足解析性。反向由递推直接验证。严格原式在 φ(z)=z,n=1 时失败。",
+    "note": "将严格不等号改为非严格；修订版独立存储，原题状态不变。",
+    "version_scope": "corrected_non_strict",
+    "proof_origin": "v2.11 AI re-derivation; extracted lecture text pp.3–7",
+    "independent_expert_review": false
   }
 ]

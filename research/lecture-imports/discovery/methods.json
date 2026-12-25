@@ -1,0 +1,96 @@
+[
+  {
+    "id": "lecture-method.target-denominator-budget",
+    "title": "从目标反推局部权重与总量预算",
+    "case_refs": [
+      "lecture24.inequality_training.150.proof.01",
+      "lecture24.inequality_training.149.proof.01",
+      "basic-ineq.212",
+      "basic-ineq.222"
+    ],
+    "mechanism": "先写目标对局部证书的总预算要求，再选择配对、柯西权或尾核使总预算闭合。",
+    "distinctions": "150需要倒数上界与伴随向量；149是分式下界；212精确抵消覆盖次数；222用可求尾和的上界核。不能把四题当成同一个公式。",
+    "procedure": [
+      "识别目标的总量尺度与不等号方向",
+      "反推局部权重或伴随分母应满足的总和",
+      "利用题设闭合总预算",
+      "检查等号或渐近锐性"
+    ],
+    "boundary": "权重或分母必须有正确符号；局部界方向须与总目标相容。"
+  },
+  {
+    "id": "lecture-method.local-to-global",
+    "title": "局部增量证书与嵌套求和",
+    "case_refs": [
+      "lingyu-ineq.081",
+      "basic-ineq.212",
+      "basic-ineq.222",
+      "algebra100.037.variant01"
+    ],
+    "mechanism": "将整体量拆成前缀、尾部或递推增长，再以非负权汇总；交换求和揭示真正系数。",
+    "distinctions": "081需要中心最小化和单调权重；212是覆盖计数；222是尾核预算；37控制相对增长率后相乘。",
+    "procedure": [
+      "选取自然的部分量",
+      "证明每一步/每个窗口的局部界",
+      "交换有限和或进行连乘",
+      "验证权重、初值与等号"
+    ],
+    "boundary": "不能从一个全局界自动推得全部前缀界，权重变号时要重证。"
+  },
+  {
+    "id": "lecture-method.region-root-exclusion",
+    "title": "根的位置：符号、反射与闭包",
+    "case_refs": [
+      "lecture24.algebra100.050.proof.01",
+      "yipai-algebra.086",
+      "complex-poly-l6.005"
+    ],
+    "mechanism": "将根位置目标变为在区域外证明某一量非零，或由根传播得到区域交集。",
+    "distinctions": "050使用实部同号的分式和，086使用严格模长比较，L6.005使用有限根集动力闭包和圆盘交点。",
+    "procedure": [
+      "明确禁止零点的区域",
+      "从原根结构构造逐根证书或传播关系",
+      "利用严格性/有限性排除",
+      "处理零多项式、次数与除法条件"
+    ],
+    "boundary": "共轭对称或根集闭包本身均不足以锁定根的位置。"
+  },
+  {
+    "id": "lecture-method.rigidity-invariant",
+    "title": "递推刚性：保持量与强制收缩",
+    "case_refs": [
+      "lecture24.algebra100.046.proof.01",
+      "lecture24.functional.026.proof.01",
+      "lecture24.functional.026.uploaded-exp2",
+      "algebra100.042.variant01"
+    ],
+    "mechanism": "找一个跨步不变量或整除约束，再用独立的单调性、有界性或整数格迫使它达到特殊值。",
+    "distinctions": "046是实数能量界；026指数3是互素整除；指数2是二维面积不变与整除增长；042是有限差分有界性。",
+    "procedure": [
+      "识别更新式中对称或可消去项",
+      "构造跨步不变量/递推量",
+      "寻找正性、有界性或离散性约束",
+      "证明这些约束足以限制原变量"
+    ],
+    "boundary": "实数的任意小量不等于零；整除刚性依赖整数性，能量单调也不等于变量单调。"
+  },
+  {
+    "id": "lecture-method.discrete-annihilator",
+    "title": "有限差分与离散消去证书",
+    "case_refs": [
+      "yipai-algebra.095",
+      "yipai-algebra.096",
+      "yipai-algebra.097",
+      "algebra100.042.variant01"
+    ],
+    "mechanism": "利用能消去低次多项式或重复平移的线性关系，抽取首项、误差、整除或周期信息。",
+    "distinctions": "095用插值最高项而非直接差分，096对比指数和多项式，097利用整数系数逆向传递整除，042以有界性消去高阶差分。",
+    "procedure": [
+      "识别有限维或有限阶结构",
+      "构造具有所需消去性质的线性关系",
+      "将目标量代入并控制余项",
+      "验证次数、整数性和定义域条件"
+    ],
+    "boundary": "等距节点才可直接使用标准二项差分，非等距节点要用差商；有界性与整除性不可混用。"
+  }
+]

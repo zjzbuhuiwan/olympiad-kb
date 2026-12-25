@@ -255,6 +255,13 @@ def run(mode: str = "dev"):
     if not _lv["ok"]:
         errors.extend("lecture import: " + e for e in _lv["errors"][:20])
 
+    # ---- Version-bound mathematical discovery research --------------------
+    import runpy
+    _discovery_verify = runpy.run_path(str(paths.REPO_ROOT / "tools" / "research_lecture.py"))["verify"]
+    _dv = _discovery_verify(paths.REPO_ROOT)
+    if not _dv["ok"]:
+        errors.extend("lecture discovery: " + e for e in _dv["errors"][:20])
+
     # ---- main tree cleanliness (both modes, cheap) ----------------------
     legacy_like = []
     for entry in paths.REPO_ROOT.iterdir():

@@ -1,0 +1,14 @@
+{
+  "schema": "olympiad-kb/lecture-discovery@1",
+  "version": "2.11.0",
+  "counts": {
+    "research_records": 23,
+    "distinct_occurrences": 22,
+    "distinct_canonical_candidates": 22,
+    "operations": 50,
+    "tags": 88,
+    "method_profiles": 5,
+    "new_version_specific_proofs": 3
+  },
+  "policy": "研究记录按证明版本建档；标签由已复核证明生发；发现动机是AI重构而非历史事实；教学判断无学生实证。"
+}

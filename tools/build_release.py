@@ -144,6 +144,15 @@ def build_snapshot(path: Path):
                m.id as occurrence_id
         from lecture_bank_matches b join lecture_collection_memberships m
         on json_extract(b.data,'$.canonical_id')=json_extract(m.data,'$.canonical_id')""")
+    # v2.11: version-scoped mathematical discovery data, independent of proof gate.
+    _discovery_root = ROOT / "research" / "lecture-imports" / "discovery"
+    for _table, _name in (("lecture_discovery_cases", "cases.json"),
+                          ("lecture_discovery_methods", "methods.json"),
+                          ("lecture_statement_versions", "statement-versions.json")):
+        _rows = json.loads((_discovery_root / _name).read_text(encoding="utf-8"))
+        con.execute(f"create table if not exists {_table}(id text primary key, data text not null)")
+        con.executemany(f"insert or replace into {_table}(id,data) values(?,?)",
+                        [(r["id"], json.dumps(r,ensure_ascii=False)) for r in _rows])
     meta = {"version": version.__version__, "generated": "2026-12-24",
             "source": "https://github.com/zjzbuhuiwan/olympiad-kb",
             "counts": json.dumps(store.load_manifest().get("counts", {}), ensure_ascii=False),

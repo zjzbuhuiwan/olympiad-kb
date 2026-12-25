@@ -1,0 +1,13 @@
+[
+  {
+    "id": "lecture24.functional.026.uploaded-exp2",
+    "parent_id": "lecture24.functional.026",
+    "source_id": "lecture-557fc8994f5bb9f8",
+    "status": "reviewed_ai",
+    "version_scope": "uploaded_as_stated_exp2",
+    "statement": "求 f:Q_{>0}→Q_{>0}，使 f(f(x)^2 y)=x² f(xy) 对一切正有理数 x,y 成立。",
+    "proof": "无解。取 y=1 得 f(f(x)²)=x²f(x)，故 f 单射。交换嵌套：f(f(y)² f(x)²)=y² f(y f(x)²)=y²x² f(xy)=f(f(xy)²)，由单射及正值得 f(xy)=f(x)f(y)，f(1)=1。于是 f(f(x))²=x²f(x)，从而 f(x)=(f(f(x))/x)²，总为有理平方。将正有理数写成有限支撑的整数素因子指数向量，乘法性使 f 诱导加法映射 T，满足 2T²=T+2I，并且 T(G)⊂2G。故 T^j(G)⊂2^jG。固定素数 p，令 v 为 p 的单位指数向量，v_j=T^j v。对任意两个素数坐标 r,s，D_j=det(v_j|_{r,s},v_{j+1}|_{r,s})；递推 2v_{j+2}=v_{j+1}+2v_j 给 2D_{j+1}=−2D_j，故 D_{j+1}=−D_j。同时 2^{2j+1} 整除 D_j，迫使 D_0=0。取 r=p、s≠p，得 Tv 的其余素数坐标皆零，因此 Tv=kv，k∈Z。代入 2T²=T+2I 得 2k²−k−2=0，判别式17非平方，矛盾。此为合法的无解题，不是错误命题；与官方指数3版的 f(x)=1/x 严格区分。",
+    "proof_origin": "v2.11 AI re-derivation from uploaded lecture text pp.2–5",
+    "independent_expert_review": false
+  }
+]

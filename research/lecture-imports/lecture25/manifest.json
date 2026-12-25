@@ -70,5 +70,11 @@
       "reviewed_ai": 77,
       "missing_statement": 2
     }
+  },
+  "review_v211": {
+    "legacy_variant_records": 9,
+    "completed_variant_proofs": 2,
+    "approved_primary_proofs": 77,
+    "issues": 39
   }
 }

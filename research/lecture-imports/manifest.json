@@ -1,6 +1,6 @@
 {
   "schema": "olympiad-kb/lecture-imports-manifest@2.5",
-  "version": "2.10.0",
+  "version": "2.11.0",
   "updated": "2026-12-24",
   "notice": "题集、原题库身份、公开赛事出处、相关变式证据四层分离；原库未找到可凭赛事证据登记出处但不得虚构题库ID；校勘版证明不适用于错误原文。",
   "batches": {
@@ -19,7 +19,7 @@
       "cases": 133,
       "sources": 20,
       "issues": 39,
-      "variants": 8,
+      "variants": 9,
       "trusted_proofs": 77,
       "label": "v2.5 lecture import candidate"
     }
@@ -28,7 +28,7 @@
     "cases": 342,
     "sources": 38,
     "issues": 80,
-    "variants": 8,
+    "variants": 9,
     "trusted_proofs": 149
   },
   "proof_policy": {
@@ -51,5 +51,6 @@
     "corroborating_bank_records": 13,
     "screened_unmatched_occurrences_v210": 253,
     "reverified_external_v210": 12
-  }
+  },
+  "discovery_manifest": "discovery/manifest.json"
 }

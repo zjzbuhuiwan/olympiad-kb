@@ -13,12 +13,12 @@ class LectureImportTests(unittest.TestCase):
     def test_combined_manifest_counts(self):
         st = lecture.combined_stats()
         self.assertEqual(st["totals"], {"cases": 342, "sources": 38, "issues": 80,
-                                         "variants": 8, "trusted_proofs": 149})
+                                         "variants": 9, "trusted_proofs": 149})
         self.assertEqual(st["batches"]["lecture24"]["cases"], 209)
         self.assertEqual(st["batches"]["lecture24"]["trusted_proofs"], 72)
         self.assertEqual(st["batches"]["lecture25"]["cases"], 133)
         self.assertEqual(st["batches"]["lecture25"]["trusted_proofs"], 77)
-        self.assertEqual(st["batches"]["lecture25"]["variants"], 8)
+        self.assertEqual(st["batches"]["lecture25"]["variants"], 9)
 
     def test_verify_sources_and_text_hashes(self):
         r = lecture.verify()
@@ -52,7 +52,7 @@ class LectureImportTests(unittest.TestCase):
         rv = lecture.review()
         self.assertEqual(len(rv), 80)
         self.assertEqual({x["batch"] for x in rv}, {"lecture24", "lecture25"})
-        self.assertEqual(len(lecture.variants()), 8)
+        self.assertEqual(len(lecture.variants()), 9)
 
     def test_snapshot_exports_lecture_tables(self):
         import sqlite3
@@ -70,7 +70,7 @@ class LectureImportTests(unittest.TestCase):
                 self.assertEqual(db.execute("select count(*) from lecture_cases").fetchone()[0], 342)
                 self.assertEqual(db.execute("select count(*) from lecture_sources").fetchone()[0], 38)
                 self.assertEqual(db.execute("select count(*) from lecture_issues").fetchone()[0], 80)
-                self.assertEqual(db.execute("select count(*) from lecture_variants").fetchone()[0], 8)
+                self.assertEqual(db.execute("select count(*) from lecture_variants").fetchone()[0], 9)
                 n = db.execute("select count(*) from lecture_cases where batch='lecture25'").fetchone()[0]
                 self.assertEqual(n, 133)
                 self.assertEqual(db.execute("select count(*) from lecture_bank_matches").fetchone()[0], 85)
@@ -151,7 +151,7 @@ class LectureImportTests(unittest.TestCase):
         for args, check in ((["lecture", "stats"], lambda d: d["totals"]["cases"] == 342),
                             (["lecture", "list", "--limit", "3"], lambda d: len(d) == 3),
                             (["lecture", "verify"], lambda d: d["ok"] is True),
-                            (["lecture", "variants"], lambda d: len(d) == 8)):
+                            (["lecture", "variants"], lambda d: len(d) == 9)):
             r = subprocess.run([sys.executable, str(ROOT / "kb.py"), *args],
                                capture_output=True, text=True, encoding="utf-8", cwd=ROOT)
             self.assertEqual(r.returncode, 0, r.stderr[:500])
