@@ -10,7 +10,7 @@ class V223Collection(unittest.TestCase):
     def test_all_occurrences_and_source_boundaries(self):
         r=C.verify();self.assertTrue(r['ok'],r['errors']);self.assertEqual(r['counts']['occurrences'],400)
         self.assertEqual(r['counts']['pages'],242)
-        self.assertEqual(r['counts']['pending_occurrences'],388)
+        self.assertEqual(r['counts']['pending_occurrences'],381)
     def test_staged_proofs_are_not_default_proofs(self):
         ids={c['id'] for c in lecture.list_cases()}
         self.assertFalse(any(c['id'] in ids for c in C.load('cases.json')))
