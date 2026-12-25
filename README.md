@@ -1,10 +1,10 @@
-# Olympiad-KB v2.17
+# Olympiad-KB v2.19
 
 > 中学奥林匹克数学知识库 · 单一当前版本 · 由 Git 管理历史
 
 Olympiad-KB 是面向数学研究者与 AI Agent 的共同基础：它把**原始资料**、**数学知识**、**专题研究**、**教学研究**与**调用程序**分开维护，所有检索只读。
 
-当前主线版本：**2.17.0**（2026-12-25）。
+当前主线版本：**2.19.0**（2026-12-25）。
 
 > v2.1 并入不等式研究 v1.6–v1.8（第 9–12 章）：研究案例 152 → **246**，方法小节覆盖 72 → **115 / 115**；并新增题目身份联查（`kb.py lookup`）、统一检索增强、覆盖率统计（`kb.py coverage`）与自动 Release 产物。
 >
@@ -37,6 +37,8 @@ Olympiad-KB 是面向数学研究者与 AI Agent 的共同基础：它把**原�
 > **v2.16** 续作：数学发现档案 118→**132**（四维操作 309→**341**，标签 422→**464**）；核心不等式方法档案 32→**36**（新增 4.3 系数统一、7.1 缺元求导法、7.4 整体平移与降维、11.1 离散型组合极值），方法关系 90→**108**。
 >
 > **v2.17** 标签治理与研究层接入口：保留 464 原始标签，新增 canonical 371（23 个合并节点吸收119标签）与16个主题；新增 taxonomy/canonical-tag-index/tag-theme-index 与 `tag-info`/`theme`/`taxonomy` CLI；`unified.search` 加入 discovery_records/methods/tags；修复根SKILL、proof-versions 37/42 与 038/073/054 文本。97 tests。
+>
+> **v2.18 → v2.19** 标签工程 Stage1→Stage2（本地两轮合并一个发布）：723 条核心 operation 全部归入 22 个受控操作类型（1585 类型标注，avg2.19；prerequisite 540→513）；新增 7 对跨层同题链接 + 2 对相关机制链接（cross-layer-links.json）。v2.18 只作本地阶段；最终发布 v2.19.0。
 
 > 注：`v2.7.0` 完整离线包是**累计快照**（含 v2.6 的内容）；独立的 v2.6 最终快照未随包提供，2.6 的增量以报告与汇总计数形式记录在 `docs/content-review-v26.md` 与 lecture manifest 的 `review_v26` 中。
 
@@ -120,7 +122,7 @@ python3 kb.py research stats
 
 同时保留带版本号的资产（如 `Olympiad-KB-v2.5.0-offline.zip`）；最新版页面见 <https://github.com/zjzbuhuiwan/olympiad-kb/releases/latest>。
 
-## v2.17 数据规模
+## v2.19 数据规模
 
 | 内容 | 数量 | 位置 |
 |---|---:|---|
@@ -152,7 +154,7 @@ python3 kb.py research stats
 4. **一题一文件。** 246 道研究题各占 `cases/<稳定 ID>.json`，多人/多 Agent 可以并行修改而不冲突；统一索引由程序自动构建（`cases/index.json` 只记录顺序与 ID）。
 5. **目录合并维护。** 115 节方法目录把 v0.6 的来源字段与 v1.5 的研究字段合并成一份 `sections.json`，不再各自维护两套。
 6. **证据分层。** 数学证明、教学假设、学生实证与审核状态分开存放，不互相替代。
-7. **版本由 Git 管理。** 重要节点用 tag / GitHub Release 标记；历史需要时用 `git checkout <tag>` 查看。v2.17.0 的变更见 [CHANGELOG.md](CHANGELOG.md) 与 [docs/migration-v2.md](docs/migration-v2.md)。
+7. **版本由 Git 管理。** 重要节点用 tag / GitHub Release 标记；历史需要时用 `git checkout <tag>` 查看。v2.19.0 的变更见 [CHANGELOG.md](CHANGELOG.md) 与 [docs/migration-v2.md](docs/migration-v2.md)。
 8. **跨模块身份索引。** `identity/problems.json` 把教学题 ID、研究案例 ID 与题库 source_id 聚成同题簇，用户可用任意一种 ID 或规范化标题 `kb.py lookup` 一次联查。
 9. **自动发行。** 打 tag 后 GitHub Actions 生成并上传 `Olympiad-KB-v<version>-offline.zip`、`.sqlite` 快照与 `SHA256SUMS.txt` 到 Release。
 10. **Skill 按需读取。** `skills/olympiad-kb/SKILL.md` 只是轻量入口，不内嵌数据。
@@ -186,6 +188,7 @@ manifest.json  →  kb.py validate  (CI 中执行)
 
 ## 版本历史
 
+- **v2.18.0（本地 Stage1）→ v2.19.0** (2026-12-25) — 标签工程：723 operations→22 受控类型（avg2.19）、prereq 540→513；7 同题/2 相关机制跨层链接；v2.18 本地阶段并入 v2.19.0 发布。
 - **v2.17.0** (2026-12-25) — 标签治理与调用链：464 raw tags→371 canonical（23 个合并组），16 主题覆盖全部132记录；`unified.search` 接入 discovery；修复根 SKILL、proof-versions variants、038 周期点边界、073 草稿、054 控制字符；97 tests。
 - **v2.16.0** (2026-12-25) — 续作：discovery 118→132 档案 / 309→341 四维操作 / 422→464 标签；核心不等式方法档案 32→36、关系 90→108（新增 4.3/7.1/7.4/11.1）。
 - **v2.15.0** (2026-12-25) — 续作：discovery 104→118 档案 / 275→309 四维操作 / 377→422 标签；核心不等式方法档案 28→32、关系 78→90（新增 3.2/5.7/6.1/9.1）。

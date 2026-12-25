@@ -1,3 +1,16 @@
+## v2.19.0 — 2026-12-25（本地 v2.18 Stage1 + v2.19 Stage2 合并发布）
+
+### Added — Stage 1 operation tagging (v2.18.0 local)
+- `operation-taxonomy.json`：723 条 core inequality operations 的 22 个受控操作类型；`operation-tags.json` overlay（primary_type、operation_types、operation_themes、prerequisites_canonical）；`operation-type-index.json` / `operation-theme-index.json`。
+- 723/723 全部 typed；1585 条类型标注（avg 2.19/op）；prerequisite 540 raw→513 canonical（轻量同义归一）。
+
+### Added — Stage 2 cross-layer links (v2.19.0)
+- `research/algebra/inequalities/cross-layer-links.json`：7 对经题面核对的 same_problem（lecture discovery↔core case）+ 2 对 related_mechanism（明确不是同题）。每条含 lecture discovery/proof ref、core solution ids、similarity、evidence、operation_types、tag_themes。
+- 报告：docs/content-review-v218.md（Stage1）、docs/content-review-v219.md（Stage2/合并发布）。
+
+### Verification
+- validate --release 2.19.0 ok；research_lecture verify ok；全量 104 tests OK（v2.17 97 + v2.18/v2.19 7 新增）。
+
 ## v2.17.0 — 2026-12-25
 
 评审响应：数学发现层标签的可复用性、合并与调用链（依据 v2.14 独立评审；在 v2.16.0 上实施）。

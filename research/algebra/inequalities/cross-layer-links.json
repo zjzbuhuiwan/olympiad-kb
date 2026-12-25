@@ -1,0 +1,293 @@
+{
+ "version": "1.0",
+ "date": "2026-12-25",
+ "status": "AI-proposed cross-layer research links; not independently reviewed",
+ "method": "character bigram Jaccard + SequenceMatcher on normalized statements, then manual statement reading; same_problem only when text confirms; related_mechanism never equated with same_problem.",
+ "notice": "same_problem = two databases carry the same mathematical problem (not necessarily same wording); related_mechanism = different problem sharing a mechanism. Not a historical provenance claim.",
+ "links": [
+  {
+   "relation": "same_problem",
+   "lecture_id": "lingyu-ineq.094",
+   "core_case_id": "ineq.v12.bulgaria2009",
+   "similarity_sequence": 1.0,
+   "evidence": "题面与核心题几乎逐字相同（指数核积分表示、Cauchy 不等式）。",
+   "lecture_discovery_ids": [
+    "discovery.lingyu-ineq.094"
+   ],
+   "lecture_proof_refs": [
+    "lingyu-ineq.094"
+   ],
+   "core_solution_ids": [
+    "ineq.v12.bulgaria2009.s1"
+   ],
+   "core_operation_types": [
+    "求导与积分",
+    "内积与向量",
+    "分母与分式",
+    "放缩与估计",
+    "补项与配权",
+    "端点与极值",
+    "形式与结构"
+   ],
+   "lecture_themes": [
+    "不等式与比较",
+    "代数恒等式与平方结构",
+    "生成函数、级数与积分",
+    "等号与最优性",
+    "线性代数与内积"
+   ],
+   "review": "AI text comparison checked during v2.19; not independent expert review"
+  },
+  {
+   "relation": "same_problem",
+   "lecture_id": "complex-poly-l6.012",
+   "core_case_id": "ineq.v16.cmo2010p3",
+   "similarity_sequence": 1.0,
+   "evidence": "二次多项式系数乘积的极值题，题面相同。",
+   "lecture_discovery_ids": [
+    "discovery.complex-poly-l6.012"
+   ],
+   "lecture_proof_refs": [
+    "complex-poly-l6.012"
+   ],
+   "core_solution_ids": [
+    "ineq.v16.cmo2010p3.s1"
+   ],
+   "core_operation_types": [
+    "换元与归一化",
+    "多项式与根",
+    "放缩与估计",
+    "几何与三角",
+    "形式与结构",
+    "配方与平方结构",
+    "反证与构造"
+   ],
+   "lecture_themes": [
+    "反证、构造与存在性",
+    "复数与几何",
+    "换元、归一化与平移",
+    "数论与整除"
+   ],
+   "review": "AI text comparison checked during v2.19; not independent expert review"
+  },
+  {
+   "relation": "same_problem",
+   "lecture_id": "basic-ineq.162",
+   "core_case_id": "ineq.v12.cmo2011p1",
+   "similarity_sequence": 0.972,
+   "evidence": "循环平方差与最大割边界的同一不等式。",
+   "lecture_discovery_ids": [
+    "discovery.basic-ineq.162"
+   ],
+   "lecture_proof_refs": [
+    "basic-ineq.162"
+   ],
+   "core_solution_ids": [
+    "ineq.v12.cmo2011p1.s1"
+   ],
+   "core_operation_types": [
+    "因式分解与展开",
+    "凸性与单调",
+    "数论与整除",
+    "配方与平方结构",
+    "放缩与估计"
+   ],
+   "lecture_themes": [
+    "对称、排序与凸性",
+    "局部放缩与比较",
+    "等号与最优性",
+    "组合、计数与极值"
+   ],
+   "review": "AI text comparison checked during v2.19; not independent expert review"
+  },
+  {
+   "relation": "same_problem",
+   "lecture_id": "basic-ineq.165",
+   "core_case_id": "ineq.v1.japan2010",
+   "similarity_sequence": 0.923,
+   "evidence": "同一条循环分式和不等式；题面措辞略异。",
+   "lecture_discovery_ids": [
+    "discovery.basic-ineq.165"
+   ],
+   "lecture_proof_refs": [
+    "basic-ineq.165"
+   ],
+   "core_solution_ids": [
+    "ineq.v1.japan2010.s1",
+    "ineq.v1.japan2010.s2"
+   ],
+   "core_operation_types": [
+    "放缩与估计",
+    "换元与归一化",
+    "分母与分式"
+   ],
+   "lecture_themes": [
+    "代数恒等式与平方结构",
+    "对称、排序与凸性",
+    "局部放缩与比较"
+   ],
+   "review": "AI text comparison checked during v2.19; not independent expert review"
+  },
+  {
+   "relation": "same_problem",
+   "lecture_id": "lecture24.complex61_80.073",
+   "core_case_id": "ineq.v16.ctst2014p17",
+   "similarity_sequence": 0.8,
+   "evidence": "同一最优常数λ(n)问题，题面措辞略异。",
+   "lecture_discovery_ids": [
+    "discovery.lecture24.complex61_80.073.proof.01"
+   ],
+   "lecture_proof_refs": [
+    "lecture24.complex61_80.073.proof.01"
+   ],
+   "core_solution_ids": [
+    "ineq.v16.ctst2014p17.s1",
+    "ineq.v16.ctst2014p17.v19.s1"
+   ],
+   "core_operation_types": [
+    "归纳与递推",
+    "多项式与根",
+    "内积与向量",
+    "端点与极值",
+    "放缩与估计",
+    "数论与整除",
+    "反证与构造",
+    "凸性与单调",
+    "几何与三角"
+   ],
+   "lecture_themes": [
+    "代数恒等式与平方结构",
+    "多项式、根与单位根",
+    "等号与最优性",
+    "组合、计数与极值"
+   ],
+   "review": "AI text comparison checked during v2.19; not independent expert review"
+  },
+  {
+   "relation": "same_problem",
+   "lecture_id": "lecture24.functional.041",
+   "core_case_id": "ineq.v14.romania2016",
+   "similarity_sequence": 0.777,
+   "evidence": "同一 Romania National 2016 Grade 10 P2：凸且次可加函数的两个结论。",
+   "lecture_discovery_ids": [
+    "discovery.lecture24.functional.041.proof.01"
+   ],
+   "lecture_proof_refs": [
+    "lecture24.functional.041.proof.01"
+   ],
+   "core_solution_ids": [
+    "ineq.v14.romania2016.s1"
+   ],
+   "core_operation_types": [
+    "凸性与单调",
+    "放缩与估计",
+    "形式与结构",
+    "因式分解与展开",
+    "归纳与递推",
+    "计数与双计数",
+    "多项式与根"
+   ],
+   "lecture_themes": [
+    "对称、排序与凸性",
+    "局部放缩与比较",
+    "归纳、递推与离散",
+    "换元、归一化与平移"
+   ],
+   "review": "AI text comparison checked during v2.19; not independent expert review"
+  },
+  {
+   "relation": "same_problem",
+   "lecture_id": "complex-poly-l6.003",
+   "core_case_id": "ineq.v16.cmo1986p3",
+   "similarity_sequence": 0.72,
+   "evidence": "同一 CMO 1986 P3：单位模长向量子集的方向/模下界。",
+   "lecture_discovery_ids": [
+    "discovery.complex-poly-l6.003"
+   ],
+   "lecture_proof_refs": [
+    "complex-poly-l6.003"
+   ],
+   "core_solution_ids": [
+    "ineq.v16.cmo1986p3.s1"
+   ],
+   "core_operation_types": [
+    "放缩与估计",
+    "数论与整除",
+    "几何与三角",
+    "计数与双计数",
+    "内积与向量"
+   ],
+   "lecture_themes": [
+    "局部放缩与比较",
+    "线性代数与内积",
+    "组合、计数与极值"
+   ],
+   "review": "AI text comparison checked during v2.19; not independent expert review"
+  },
+  {
+   "relation": "related_mechanism",
+   "lecture_id": "lecture24.algebra100.006",
+   "core_case_id": "ineq.v12.baltic1990",
+   "similarity_sequence": 0.895,
+   "evidence": "题面不同：L=Σa_i a_j/(1+|i−j|)≥0；C=Σa_i a_j/(i+j−1)≥0。共同机制：积分表示正定核→平方范数；L 用 t^{|i−j|}，C 用 t^{i+j−2}。不是同题。",
+   "lecture_discovery_ids": [
+    "discovery.lecture24.algebra100.006.proof.01"
+   ],
+   "lecture_proof_refs": [
+    "lecture24.algebra100.006.proof.01"
+   ],
+   "core_solution_ids": [
+    "ineq.v12.baltic1990.s1"
+   ],
+   "core_operation_types": [
+    "求导与积分",
+    "分母与分式",
+    "形式与结构",
+    "求和与换序",
+    "端点与极值",
+    "多项式与根"
+   ],
+   "lecture_themes": [
+    "代数恒等式与平方结构",
+    "归纳、递推与离散",
+    "生成函数、级数与积分",
+    "线性代数与内积"
+   ],
+   "review": "AI mechanism comparison; not independent expert review"
+  },
+  {
+   "relation": "related_mechanism",
+   "lecture_id": "lingyu-ineq.085",
+   "core_case_id": "ineq.v11.usatst2004",
+   "similarity_sequence": 0.871,
+   "evidence": "题面不同：L 是正交归一向量和的平方界；C 是 Gram/内积型条件不等式。共同机制：内积、Gram 正定/正交投影。不是同题。",
+   "lecture_discovery_ids": [
+    "discovery.lingyu-ineq.085"
+   ],
+   "lecture_proof_refs": [
+    "lingyu-ineq.085"
+   ],
+   "core_solution_ids": [
+    "ineq.v11.usatst2004.s1"
+   ],
+   "core_operation_types": [
+    "放缩与估计",
+    "内积与向量",
+    "因式分解与展开",
+    "反证与构造",
+    "参数与条件"
+   ],
+   "lecture_themes": [
+    "代数恒等式与平方结构",
+    "线性代数与内积"
+   ],
+   "review": "AI mechanism comparison; not independent expert review"
+  }
+ ],
+ "stats": {
+  "same_problem": 7,
+  "related_mechanism": 2,
+  "lecture_ids": 9,
+  "core_case_ids": 9
+ }
+}

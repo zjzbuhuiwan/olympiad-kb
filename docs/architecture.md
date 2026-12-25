@@ -1,4 +1,4 @@
-# Olympiad-KB v2.17 架构
+# Olympiad-KB v2.19 架构
 
 ## 1. 一句话
 
@@ -268,3 +268,10 @@ python3 kb.py research --help
 - research_lecture CLI：verify 校验 taxonomy；新增 tag-info/theme/taxonomy；tag 支持别名。unified.search 新增 discovery_records/discovery_methods/discovery_tags。
 - 修复：根 SKILL 同步与 build_release 自动使用规范 skill；proof_versions 读 variants（37/42）；038 boundary；073 draft；054 U+0008。
 - validate 2.17.0 ok（manifest 509 files expected）；research_lecture verify ok；97 tests OK。
+
+
+## 18-19. v2.18.0 → v2.19.0 标签工程 Stage1–Stage2（2026-12-25，本地两轮合并一个发布）
+
+- Stage1：新增 operation-taxonomy/operation-tags/operation-type-index/operation-theme-index；723 条 core operations 全部归入22个受控操作类型（1585 type annotations, avg2.19）；prerequisite 540 raw→513 canonical。原 case operation 文本不改（overlay）。
+- Stage2：新增 cross-layer-links.json；7 对 same_problem（文本确认同题）+2 对 related_mechanism（明确非同题）；9 lecture discovery id /9 core case id。方法：归一化题面 bigram Jaccard/SequenceMatcher+人工读题面。
+- v2.18.0 为本地阶段，不单独 tag/release；最终发布 v2.19.0。validate --release ok；104 tests OK。
