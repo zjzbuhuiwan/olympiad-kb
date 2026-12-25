@@ -1,3 +1,7 @@
+## 2.30.1 — 2026-12-25
+
+- 修复 v2.30.0 深度研究字段归档后的派生索引：重算 identity/problems.json、coverage.json、docs/coverage.md 并更新 manifest；允许 CI 重建派生索引后通过 validate --release，原研究内容与计数不变。
+
 ## 2.30.0 — 2026-12-25
 
 - 归档另一 agent 的后续深度研究备忘录 `docs/deep-research-followup.md`（有限域差分、p-adic 质量树、反射不变递推）。

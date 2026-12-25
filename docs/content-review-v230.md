@@ -20,4 +20,4 @@
 ## 验收
 
 - 全量测试、`kb.py validate --release`、`research_lecture.py verify`、`kb.py lecture verify`、`kb.py collection verify`、wang400 分类层验证均通过。
-- 当前 release：v2.30.0。
+- 当前 release：v2.30.0；随后 v2.30.1 只重建 identity/coverage 派生索引以修复 CI，不改变研究内容。

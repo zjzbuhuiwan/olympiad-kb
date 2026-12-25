@@ -1,11 +1,13 @@
-# Olympiad-KB v2.30.0
+# Olympiad-KB v2.30.1
 
 > 中学奥林匹克数学知识库 · 单一当前版本 · 由 Git 管理历史
 
 Olympiad-KB 是面向数学研究者与 AI Agent 的共同基础：它把**原始资料**、**数学知识**、**专题研究**、**教学研究**与**调用程序**分开维护，所有检索只读。
 
-当前主线版本：**2.30.0**（2026-12-25）。
+当前主线版本：**2.30.1**（2026-12-25）。
 
+> **v2.30.1**：v2.30.0 深度研究归档后的发行修复——重建 `identity/problems.json`、`research/algebra/inequalities/coverage.json`、`docs/coverage.md` 并同步 manifest，使“先重建索引再 validate --release”的 CI 也能通过。研究内容、题面与原计数不变。
+>
 > **v2.30.0**：归档其他 agent 发来的后续深度研究备忘录 `docs/deep-research-followup.md`，并把三组后续成果作为 AI 待复核字段 `deep_research_followups` 附加到 `algebra-four-202611.003`、`wang400.v1.021`、`algebra100.043`：有限域仿射不变量的完整解空间、任意长度 p-adic 质量树与精确缺口递推、任意偶次反射不变递推的余式判据。题面、旧证明、原计数与索引保持不变。
 >
 > **v2.29.1**：合并 v2.29.0 增量（原342题新增5道研究、5份AI复导、5份发现档案、10条四维操作）并落地 v2.28.1 review 修订：v3.037 题源由同题面降为差异候选，函数方程011等价链修复，王永喜008教学公式纠正，补入三份数学研究补充。当前直接证明 **190**（lecture24 97 + lecture25 93）、引用主解16、默认可见 **206**（lecture24 104 + lecture25 102）；发现档案 **193**、四维操作 **481**、标签 **502**、跨题方法 **19**。详见 `docs/content-review-v229.md`、`docs/content-review-v2281-review-fixes.md`。
@@ -140,7 +142,7 @@ python3 kb.py research stats
 
 同时保留带版本号的资产（如 `Olympiad-KB-v2.5.0-offline.zip`）；最新版页面见 <https://github.com/zjzbuhuiwan/olympiad-kb/releases/latest>。
 
-## v2.30.0 数据规模
+## v2.30.1 数据规模
 
 | 内容 | 数量 | 位置 |
 |---|---:|---|
