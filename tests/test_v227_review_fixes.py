@@ -213,7 +213,7 @@ class ReviewDocsTests(unittest.TestCase):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         self.assertTrue(readme.startswith(f"# Olympiad-KB v{short}"))
         self.assertIn(f"当前主线版本：**{ver}**", readme)
-        self.assertIn("## v2.32.0 数据规模", readme)
+        self.assertIn("## v2.33.0 数据规模", readme)
         self.assertIn("190（lecture24 97 + lecture25 93）", readme)
         self.assertIn("**206**（lecture24 104 + lecture25 102）", readme)
         self.assertIn("**193** 份 / **481** 条四维操作 / **502** 标签 / **19** 份跨题方法", readme)
@@ -378,14 +378,14 @@ class DeepResearchFollowup02Tests(unittest.TestCase):
         by = {x["occurrence_id"]: x for x in dc}
         a = by["algebra-four-202611.003"]["deep_research_followups"]
         b = by["algebra100.043"]["deep_research_followups"]
-        self.assertEqual(len(a), 3); self.assertEqual(len(b), 3)
+        self.assertGreaterEqual(len(a), 3); self.assertGreaterEqual(len(b), 3)
         self.assertIn("followup-02.difference-compatible-operator-family", a[1]["id"])
         self.assertIn("followup-02.legendre-parity-iff", b[1]["id"])
         self.assertIn("p^{(p−1)/d}", a[1]["statement"])
         self.assertIn("L(J_{2k})", b[1]["statement"])
         rs = json.loads((ROOT / "research/collections/wang-inequalities-400/research.json").read_text(encoding="utf-8"))
         w = next(x for x in rs if x["occurrence_id"] == "wang400.v1.021")
-        self.assertEqual(len(w["deep_research_followups"]), 3)
+        self.assertGreaterEqual(len(w["deep_research_followups"]), 3)
         f = w["deep_research_followups"][1]
         self.assertIn("followup-02.padic-scale-profile", f["id"])
         self.assertIn("Theta", f["title"])
@@ -405,7 +405,7 @@ class DeepResearchFollowup03Tests(unittest.TestCase):
         by = {x["occurrence_id"]: x for x in dc}
         a = by["algebra-four-202611.003"]["deep_research_followups"]
         b = by["algebra100.043"]["deep_research_followups"]
-        self.assertEqual(len(a), 3); self.assertEqual(len(b), 3)
+        self.assertGreaterEqual(len(a), 3); self.assertGreaterEqual(len(b), 3)
         self.assertIn("followup-03.cyclic-group-equation", a[2]["id"])
         self.assertIn("r(φ)−1", a[2]["statement"])
         self.assertIn("q^{r(φ)−1}", a[2]["statement"])
@@ -413,13 +413,50 @@ class DeepResearchFollowup03Tests(unittest.TestCase):
         self.assertIn("p>4r−2", b[2]["mod_p2_boundary"])
         rs = json.loads((ROOT / "research/collections/wang-inequalities-400/research.json").read_text(encoding="utf-8"))
         w = next(x for x in rs if x["occurrence_id"] == "wang400.v1.021")
-        self.assertEqual(len(w["deep_research_followups"]), 3)
+        self.assertGreaterEqual(len(w["deep_research_followups"]), 3)
         f = w["deep_research_followups"][2]
         self.assertIn("followup-03.log-periodic-profile", f["id"])
         self.assertIn("对数周期", f["title"])
         self.assertIn("F(3/2)=3/7", f["examples"]["p=2,α=1"])
         self.assertIn("F(a/p^r)=a^βΔ_a", f["dense_exact_values"])
         self.assertIn("Ψ({log_p n})", f["statement"])
+
+
+class DeepResearchFollowup04Tests(unittest.TestCase):
+    def test_followup_03_erratum_is_recorded_and_wrong_scaling_corrected(self):
+        rs = json.loads((ROOT / "research/collections/wang-inequalities-400/research.json").read_text(encoding="utf-8"))
+        w = next(x for x in rs if x["occurrence_id"] == "wang400.v1.021")
+        f3 = next(x for x in w["deep_research_followups"] if x["id"] == "wang400.v1.021.followup-03.log-periodic-profile")
+        self.assertIn("p^{βJ}", f3["erratum"]["correct_formula"])
+        self.assertIn("p^{βJ}", f3["proof_outline"])
+        self.assertIn("旧有限层归一化作废", f3["erratum"]["status"])
+        d3 = (ROOT / "docs/deep-research-followup-03.md").read_text(encoding="utf-8")
+        self.assertIn("后继勘误（v2.33.0", d3)
+
+    def test_followup_04_archived_and_three_records_have_new_results(self):
+        doc = (ROOT / "docs/deep-research-followup-04.md").read_text(encoding="utf-8")
+        for phrase in ("Lipschitz", "循环群代数中的全部兼容右端", "精确行列式"):
+            self.assertIn(phrase, doc)
+        dc = json.loads((ROOT / "research/lecture-imports/discovery/cases.json").read_text(encoding="utf-8"))
+        by = {x["occurrence_id"]: x for x in dc}
+        a = by["algebra-four-202611.003"]["deep_research_followups"]
+        b = by["algebra100.043"]["deep_research_followups"]
+        self.assertGreaterEqual(len(a), 4); self.assertGreaterEqual(len(b), 4)
+        self.assertIn("followup-04.cyclic-group-operator-classification", a[3]["id"])
+        self.assertIn("λ=1−m−cN", a[3]["statement"])
+        self.assertIn("r(φ)−1", a[3]["statement"])
+        self.assertIn("r(φ)", a[3]["statement"])
+        self.assertIn("followup-04.legendre-exact-determinants", b[3]["id"])
+        self.assertIn("det A_even", b[3]["statement"])
+        self.assertIn("det A_odd", b[3]["statement"])
+        rs = json.loads((ROOT / "research/collections/wang-inequalities-400/research.json").read_text(encoding="utf-8"))
+        w = next(x for x in rs if x["occurrence_id"] == "wang400.v1.021")
+        self.assertGreaterEqual(len(w["deep_research_followups"]), 4)
+        f4 = w["deep_research_followups"][3]
+        self.assertIn("followup-04.lipschitz-profile", f4["id"])
+        self.assertIn("Lipschitz", f4["statement"])
+        self.assertIn("γ_b(a)", f4["proof_outline"])
+        self.assertIn("1≤n≤999", f4["verification"])
 
 
 if __name__ == "__main__":

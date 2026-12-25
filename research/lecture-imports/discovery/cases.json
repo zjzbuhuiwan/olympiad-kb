@@ -12413,6 +12413,24 @@
           "中国剩余定理",
           "差分算子"
         ]
+      },
+      {
+        "id": "discovery.algebra-four-202611.003.followup-04.cyclic-group-operator-classification",
+        "title": "循环群算子的全部兼容右端：整圈平移和扰动的完整解数分类",
+        "kind": "cyclic_group_all_compatible_rhs_classification",
+        "status": "AI follow-up research (fourth memo); not independent expert review",
+        "source_document": "docs/deep-research-followup-04.md §2",
+        "source": "Olympiad-KB-deep-research-followup-04.md（续篇04，由本地 agent 归档）",
+        "statement": "N≥2，K=F_q的特征为ℓ，h为模N的单位，m与N互素且m≠1 mod ℓ，b∈Z/NZ。对f:Z/NZ→K，f(mx+b)=Σ_{j=0}^{m−1}f(x+jh)+cΣ_{j=0}^{N−1}f(x+jh)，c∈K。令φ(x)=mx+b mod N，r(φ)为其循环轨道数，λ=1−m−cN∈K。则 dim_K{解}=r(φ)−1（λ≠0），或r(φ)（λ=0）；解数为q的该次幂。原题N=p、K=F_p时cN=0、λ=1−m≠0，故对任意c仍为p^{(p−1)/ord_p(m)}。",
+        "proof_outline": "在K[T]/(T^N−1)中(T−I)G_m(T)=T^m−I，ker(T−I)=K·N_N(T)，其中G_m=1+…+T^{m−1}，N_N=1+…+T^{N−1}；故所有(T−I)Q=T^m−I的解为Q=G_m+cN_N。令g=(T^m−I)f，差分得g(φ(x))=g(x),Σg=0。T^m为N循环，T^m−I的像是零和函数；给定零和且φ-不变的g，解(T^m−I)f0=g，误差E=Mf0−(G_m+cN_N)f0在T下不变故为常数η。加常数C使η+λC=0。λ≠0时唯一消去，λ=0时需η=0：此时ℓ∤N（否则N=0于K推出λ=1−m≠0），E为常数且N可逆于K，所以E=0；此时任意常数C均为解，多1维。φ-不变函数空间维数r(φ)（每条轨道一个常数）；总和条件对λ≠0的情形减去1维（其非零性由m−1在ℓ进分量可逆与CRT保证）。",
+        "boundary": "条件：h∈(Z/NZ)^×，gcd(m,N)=1，m≠1 mod ℓ，K为特征ℓ的有限域。λ=0时解空间多一个常数自由度；不能把prime-field的“任意c不改维数”无条件推广。m≡1 mod ℓ的退化情形未覆盖。",
+        "verification": "2≤N≤8、ℓ∈{2,3,5,7}，穷举满足条件的m,h,b,c，共构造5732个有限域线性系统；零空间维数均符合(14)。",
+        "prerequisites": [
+          "有限循环群代数K[T]/(T^N−1)",
+          "循环置换",
+          "仿射作用轨道",
+          "中国剩余定理"
+        ]
       }
     ]
   },
@@ -12615,7 +12633,7 @@
         "source": "Olympiad-KB-deep-research-followup-03.md（续篇03，由本地 agent 归档）",
         "statement": "令J_n(t)=P_n^{Leg}(1−2t)=Σ_{k=0}^n(−1)^k C(n,k)C(n+k,k)t^k，J_n(1−t)=(−1)^nJ_n(t)。R∈Z[t]首一2r次且R(1−t)=R(t)，L满足L(RQ)=0对所有Q∈Q[t]，s=t(1−t)。特征零下：L(J_{2k})=0 ∀k≥0 ⇔ L(s^j)=0 (0≤j<r)；L(J_{2k+1})=0 ∀k≥0 ⇔ L((2t−1)s^j)=0 (0≤j<r)。",
         "proof_outline": "次数<2r的反射偶空间以1,s,…,s^{r−1}为基，奇空间以(2t−1)s^j为基；J_0,J_2,…,J_{2r−2}和J_1,J_3,…,J_{2r−1}各首项非零并分别构成这些空间的基。两组基张成同一子空间给出线性等价。",
-        "mod_p2_boundary": "若只要求模p²，则(15)/(16)的s^j、(2t−1)s^j条件仍是充分条件（递推可消去RQ，余式由这些基的线性组合给出）。要把模p²条件写成有限组Legendre初值的充要条件，还需基变换矩阵mod p²可逆：偶基对角系数binom(4k,2k)（差一个符号），奇基对角系数binom(4k+2,2k+1)/2（差一个符号）。当p>4r−2时这些对角系数与p互素，基变换矩阵mod p²可逆；此时有限组Legendre条件也分别等价于相应的r个初值模p²为零。特征零的充要性不能未经检查直接移用于模p²的环。",
+        "mod_p2_boundary": "若只要求模p²，则(15)/(16)的s^j、(2t−1)s^j条件仍是充分条件（递推可消去RQ，余式由这些基的线性组合给出）。要把模p²条件写成有限组Legendre初值的充要条件，还需基变换矩阵mod p²可逆：偶基对角系数binom(4k,2k)（差一个符号），奇基对角系数binom(4k+2,2k+1)/2（差一个符号）。当p>4r−2时这些对角系数与p互素，基变换矩阵mod p²可逆；此时有限组Legendre条件也分别等价于相应的r个初值模p²为零。特征零的充要性不能未经检查直接移用于模p²的环。 精确行列式与充要模数判据见 follow-up-04 §3（行列式(15),(16)）。",
         "example_r2": "R=s²+cs+d：偶初值U_0=0,U_1=U_2；奇初值2U_1−U_0=0,−2U_3+3U_2−U_1=0。",
         "verification": "偶/奇多项式基变换的对角系数与模数条件核对通过；r=1..6满列秩。",
         "prerequisites": [
@@ -12623,6 +12641,24 @@
           "反射不变多项式空间",
           "基变换矩阵可逆性",
           "模p²环论"
+        ]
+      },
+      {
+        "id": "discovery.algebra100.043.followup-04.legendre-exact-determinants",
+        "title": "Legendre 偶/奇子空间基变换的精确行列式与模 p² 充要判据",
+        "kind": "legendre_basis_transform_exact_determinant",
+        "status": "AI follow-up research (fourth memo); not independent expert review",
+        "source_document": "docs/deep-research-followup-04.md §3",
+        "source": "Olympiad-KB-deep-research-followup-04.md（续篇04，由本地 agent 归档）",
+        "statement": "J_n(t)=P_n^{Leg}(1−2t)，s=t(1−t)，基 A_even: J_{2k}→s^k（0≤k<r），A_odd: J_{2k+1}→(2t−1)s^k（0≤k<r）。则 det A_even=(−1)^{r(r−1)/2} ∏_{k=0}^{r−1} C(4k,2k)；det A_odd=(−1)^{r(r+1)/2} 2^{−r} ∏_{k=0}^{r−1} C(4k+2,2k+1)。p为奇素数时2在Z/p²Z中可逆；故偶子空间基变换mod p²可逆⇔p∤∏C(4k,2k)，奇子空间基变换mod p²可逆⇔p∤∏C(4k+2,2k+1)。旧充分条件p>4r−2仍成立但不再必要；对应的模p²有限Legendre条件与初值条件在该可逆性下成为充要。",
+        "proof_outline": "J_{2k}与s^k次数均2k，[t^{2k}]J_{2k}=C(4k,2k)，[t^{2k}]s^k=(−1)^k，按次数的三角基变换矩阵直接给出偶行列式；奇子空间用[t^{2k+1}]J_{2k+1}=−C(4k+2,2k+1)，[t^{2k+1}]((2t−1)s^k)=2(−1)^k，得奇行列式。",
+        "boundary": "精确可逆性判据针对p为奇素数、模p²及上述整组偶/奇子空间基；不是对任意模数p^k都成立。p>4r−2只是较易记的充分条件。",
+        "verification": "r=1..6用精确符号多项式运算核对行列式与(15),(16)完全一致。",
+        "prerequisites": [
+          "Legendre 多项式",
+          "反射不变多项式空间",
+          "Vandermonde/三角基变换行列式",
+          "模p²可逆性"
         ]
       }
     ]

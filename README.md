@@ -1,11 +1,13 @@
-# Olympiad-KB v2.32.0
+# Olympiad-KB v2.33.0
 
 > 中学奥林匹克数学知识库 · 单一当前版本 · 由 Git 管理历史
 
 Olympiad-KB 是面向数学研究者与 AI Agent 的共同基础：它把**原始资料**、**数学知识**、**专题研究**、**教学研究**与**调用程序**分开维护，所有检索只读。
 
-当前主线版本：**2.32.0**（2026-12-25）。
+当前主线版本：**2.33.0**（2026-12-25）。
 
+> **v2.33.0**：归档第四篇深度研究备忘录 `docs/deep-research-followup-04.md`，向三个目标记录追加 `followup-04`：对数周期轮廓的 Lipschitz 正则性与精确相邻差分递推、循环群全部兼容右端算子及解空间维数分类、Legendre 基变换精确行列式与模 p² 充要判据。同时勘误续篇03：有限层轮廓应乘 `p^{βJ}`，旧式归一化作废；题面、旧证明、原计数与索引均不改动。详情 `docs/content-review-v233.md`。
+>
 > **v2.32.0**：归档第三篇深度研究备忘录 `docs/deep-research-followup-03.md`，并向三个目标记录的 `deep_research_followups` 追加 `followup-03` 条目：p-adic 对数周期连续轮廓、任意有限循环指标群上的轨道计数、Legendre 奇偶子族及其模 p² 使用边界。题面、旧证明、计数与索引均不改动。
 >
 > **v2.31.0**：归档其他 agent 发来的第二篇深度研究备忘录 `docs/deep-research-followup-02.md`，并向三个目标记录的 `deep_research_followups` 追加 `followup-02` 条目：p-adic 尺度轮廓与无单一归一化极限、差分兼容的整圈算子族、Legendre 奇偶子族的必要充分初值判据。题面、旧证明、计数与索引均不改动。
@@ -146,7 +148,7 @@ python3 kb.py research stats
 
 同时保留带版本号的资产（如 `Olympiad-KB-v2.5.0-offline.zip`）；最新版页面见 <https://github.com/zjzbuhuiwan/olympiad-kb/releases/latest>。
 
-## v2.32.0 数据规模
+## v2.33.0 数据规模
 
 | 内容 | 数量 | 位置 |
 |---|---:|---|

@@ -1,3 +1,10 @@
+## 2.33.0 — 2026-12-25
+
+- 归档第四篇深度研究备忘录 `docs/deep-research-followup-04.md`：p-adic 轮廓 Lipschitz 正则性与相邻差分、循环群算子分类、Legendre 基变换精确行列式。
+- 勘误续篇03有限层归一化漏写 p^{βJ}；旧式作废，连续轮廓结论仍成立（follow-up-04 §1）。
+- 在三个原记录的 `deep_research_followups` 后追加 `followup-04` 条目，保留旧证明与旧补充。
+- 详见 `docs/content-review-v233.md`。
+
 ## 2.32.0 — 2026-12-25
 
 - 归档第三篇深度研究备忘录 `docs/deep-research-followup-03.md`：p-adic 对数周期轮廓、循环群函数方程的轨道计数、Legendre 模 p² 充要性边界。
