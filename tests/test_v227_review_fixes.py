@@ -213,7 +213,7 @@ class ReviewDocsTests(unittest.TestCase):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         self.assertTrue(readme.startswith(f"# Olympiad-KB v{short}"))
         self.assertIn(f"当前主线版本：**{ver}**", readme)
-        self.assertIn("## v2.30.1 数据规模", readme)
+        self.assertIn("## v2.31.0 数据规模", readme)
         self.assertIn("190（lecture24 97 + lecture25 93）", readme)
         self.assertIn("**206**（lecture24 104 + lecture25 102）", readme)
         self.assertIn("**193** 份 / **481** 条四维操作 / **502** 标签 / **19** 份跨题方法", readme)
@@ -367,6 +367,33 @@ class DeepResearchFollowupTests(unittest.TestCase):
         self.assertEqual(C(3), Fraction(2, 7))
         self.assertEqual(C(5), Fraction(13, 41))
         self.assertEqual(C(8), Fraction(21, 64))
+
+
+class DeepResearchFollowup02Tests(unittest.TestCase):
+    def test_memo_02_archived_and_appended_to_three_records(self):
+        doc = (ROOT / "docs/deep-research-followup-02.md").read_text(encoding="utf-8")
+        for phrase in ("p-adic 尺度轮廓", "差分兼容右端的完整算子族", "必要充分初值条件"):
+            self.assertIn(phrase, doc)
+        dc = json.loads((ROOT / "research/lecture-imports/discovery/cases.json").read_text(encoding="utf-8"))
+        by = {x["occurrence_id"]: x for x in dc}
+        a = by["algebra-four-202611.003"]["deep_research_followups"]
+        b = by["algebra100.043"]["deep_research_followups"]
+        self.assertEqual(len(a), 2); self.assertEqual(len(b), 2)
+        self.assertIn("followup-02.difference-compatible-operator-family", a[1]["id"])
+        self.assertIn("followup-02.legendre-parity-iff", b[1]["id"])
+        self.assertIn("p^{(p−1)/d}", a[1]["statement"])
+        self.assertIn("L(J_{2k})", b[1]["statement"])
+        rs = json.loads((ROOT / "research/collections/wang-inequalities-400/research.json").read_text(encoding="utf-8"))
+        w = next(x for x in rs if x["occurrence_id"] == "wang400.v1.021")
+        self.assertEqual(len(w["deep_research_followups"]), 2)
+        f = w["deep_research_followups"][1]
+        self.assertIn("followup-02.padic-scale-profile", f["id"])
+        self.assertIn("Theta", f["title"])
+        self.assertIn("50/123", f["examples"]["p=2,α=1"])
+        self.assertIn("3/7", f["examples"]["p=2,α=1"])
+        self.assertIn("196/471", f["examples"]["p=2,α=1"])
+        self.assertIn("Θ", f["proof_outline"])
+        self.assertIn("没有单一极限", f["normalization_nonlimit"])
 
 
 if __name__ == "__main__":

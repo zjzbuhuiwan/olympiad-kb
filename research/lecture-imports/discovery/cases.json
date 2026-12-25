@@ -12375,6 +12375,25 @@
           "置换与轨道",
           "线性映射的核与常函数"
         ]
+      },
+      {
+        "id": "discovery.algebra-four-202611.003.followup-02.difference-compatible-operator-family",
+        "title": "有限域函数方程：差分兼容右端的完整算子族",
+        "kind": "difference_compatible_rhs_operator_family",
+        "status": "AI follow-up research (second memo); not independent expert review",
+        "source_document": "docs/deep-research-followup-02.md §2",
+        "source": "Olympiad-KB-deep-research-followup-02.md（续篇，由本地 agent 归档）",
+        "statement": "p 奇素数，2≤m≤p−1，h≠0，b∈F_p，d=ord_p(m)，c∈F_p。方程 f(mx+b)=Σ_{j=0}^{m−1}f(x+jh)+cΣ_{j=0}^{p−1}f(x+jh) 仍恰有 p^{(p−1)/d} 个解。",
+        "operator_family": "令Tf(x)=f(x+h), Mf(x)=f(mx+b)，则TM=MT^m。原方程 Mf=Q(T)f，在F_p[T]/(T^p−1)中所有可加入的右端为 Q(T)=I+T+…+T^{m−1}+cN(T)，N(T)=I+T+…+T^{p−1}；因为 (T−I)Q=T^m−I 且ker(T−I)=⟨N(T)⟩。附加整圈和与x无关，差分消去它；逆向常数修正cpC=0仍成立。",
+        "proof_outline": "g=(T^m−I)f，则 Mg=g 且 Σg=0；先把g分解为差分，再利用误差在T下不变、常数平移对附加项影响为 cpC=0，仍唯一确定常数修正，因此解空间维数不变。",
+        "boundary": "p为奇素数，2≤m≤p−1，h≠0，c∈F_p。附加项是整圈平移和，而非常数；不要把cN(T)误并入只含m项的有限和。",
+        "verification": "p∈{3,5,7,11} 穷举所有2≤m≤p−1、h≠0、b,c∈F_p，共12678个线性方程组；零空间维数均为(p−1)/ord_p(m)。",
+        "prerequisites": [
+          "平移/仿射算子交换关系",
+          "循环群代数",
+          "差分与核",
+          "有限域线性方程"
+        ]
       }
     ]
   },
@@ -12542,6 +12561,30 @@
           "线性递推",
           "反射 t↦1−t",
           "二项式系数模 p"
+        ]
+      },
+      {
+        "id": "discovery.algebra100.043.followup-02.legendre-parity-iff",
+        "title": "Legendre 奇偶子族的必要充分初值条件",
+        "kind": "legendre_parity_bicriteria_and_initial_conditions",
+        "status": "AI follow-up research (second memo); not independent expert review",
+        "source_document": "docs/deep-research-followup-02.md §3",
+        "source": "Olympiad-KB-deep-research-followup-02.md（续篇，由本地 agent 归档）",
+        "statement": "J_m(t)=Σ_{k=0}^m (−1)^k C(m,k)C(m+k,k)t^k=P_m^{Leg}(1−2t)，故 J_m(1−t)=(−1)^mJ_m(t)。R为首一2r次且R(1−t)=R(t)，L(t^k)=U_k，L(RQ)=0；s=t(1−t)。则 L(J_{2k})=0 ∀k≥0 ⇔ L(s^j)=0 (0≤j<r)，且 L(J_{2k+1})=0 ∀k≥0 ⇔ L((2t−1)s^j)=0 (0≤j<r)。",
+        "proof_outline": "次数<2r的反射偶空间由1,s,…,s^{r−1}张成，奇空间由(2t−1)s^j张成；J_0,J_2,…与J_1,J_3,…分别首项非零，因而各是一组基。两个子空间相等给出条件；L(RQ)=0 使L对所有同次数的多项式按模R的余式取值。",
+        "explicit_initial_conditions": {
+          "even": "Σ_{k=0}^j (−1)^k C(j,k) U_{j+k}=0, j=0,…,r−1",
+          "odd": "Σ_{k=0}^j (−1)^k C(j,k)(2U_{j+k+1}−U_{j+k})=0, j=0,…,r−1",
+          "r=1": "偶 U_0=0；奇 2U_1−U_0=0（Fibonacci/Lucas 是特例）",
+          "r=2": "R=s²+cs+d：递推 U_{k+4}−2U_{k+3}+(1−c)U_{k+2}+cU_{k+1}+dU_k=0；偶 U_0=0,U_1−U_2=0；奇 2U_1−U_0=0,−2U_3+3U_2−U_1=0"
+        },
+        "boundary": "必要充分性是对整个Legendre偶/奇子族的泛函消失而言，不能误写成某个固定素数的单条模p²同余当且仅当初始条件成立。",
+        "verification": "r=1..6 的偶/奇Legendre子族与s^j,(2t−1)s^j两组向量核对为满列秩。",
+        "prerequisites": [
+          "Legendre 多项式",
+          "反射不变多项式空间",
+          "线性递推的商环",
+          "奇偶分解"
         ]
       }
     ]

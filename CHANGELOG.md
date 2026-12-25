@@ -1,3 +1,9 @@
+## 2.31.0 — 2026-12-25
+
+- 归档第二篇深度研究备忘录 `docs/deep-research-followup-02.md`：p-adic 尺度轮廓、差分兼容算子族、Legendre 充要初值条件。
+- 在三个原记录的 `deep_research_followups` 后追加 `followup-02` 条目，保留旧证明与旧补充。
+- 详见 `docs/content-review-v231.md`。
+
 ## 2.30.1 — 2026-12-25
 
 - 修复 v2.30.0 深度研究字段归档后的派生索引：重算 identity/problems.json、coverage.json、docs/coverage.md 并更新 manifest；允许 CI 重建派生索引后通过 validate --release，原研究内容与计数不变。

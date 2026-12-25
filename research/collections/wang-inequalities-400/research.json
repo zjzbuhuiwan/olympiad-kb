@@ -1412,6 +1412,27 @@
           "p-adic 赋值",
           "递归"
         ]
+      },
+      {
+        "id": "wang400.v1.021.followup-02.padic-scale-profile",
+        "title": "精确 p-adic 尺度轮廓：叶子概率、Theta 阶、无单一归一化极限",
+        "kind": "exact_padic_scale_profile_and_oscillation",
+        "status": "AI follow-up research (second memo); not independent expert review",
+        "source_document": "docs/deep-research-followup-02.md §1",
+        "source": "Olympiad-KB-deep-research-followup-02.md（续篇，由本地 agent 归档）",
+        "statement": "p 素数，α>0，ρ=p^{−α}，D_n=1−2ρC_n，L=(p−1)/(2(p−ρ))，Δ_n=L−C_n。n=ap+b, 0≤b<p; H_n=b/D_{a+1}+(p−b)/D_a, C_n=1/2(1−1/H_n)；A_hi=D_{a+1}^{−1}/H_n，A_lo=D_a^{−1}/H_n。精确缺口递推 Δ_n=(ρ/p)[b A_hi(n)Δ_{a+1}+(p−b)A_lo(n)Δ_a]。令 K=⌊log_p n⌋, q=⌊n/p^K⌋, θ_n=n/p^K；按质量转移概率走K层后叶节点大小只能是q或q+1，记π_n为落在大叶q+1的总概率，则 Δ_n=(ρ/p)^K[(1−π_n)Δ_q+π_nΔ_{q+1}]，n^{α+1}Δ_n=θ_n^{α+1}[(1−π_n)Δ_q+π_nΔ_{q+1}]。",
+        "proof_outline": "质量树在每个节点N=ap+b给 b 个大小a+1的孩子概率A_hi(N)，p−b个大小a的孩子概率A_lo(N)，概率和1；逐层迭代缺口递推得轮廓公式。叶概率有限递归：Π_{N,0}=1_{N=q+1}, Π_{N,k}=bA_hi(N)Π_{a+1,k−1}+(p−b)A_lo(N)Π_{a,k−1}，π_n=Π_{n,K}。终端叶大小q或q+1在1..p，Δ_p≤(1−π)Δ_q+πΔ_{q+1}≤Δ_1=L，而 θ∈[1,p)，得 (p−1)ρ/[2p(p−ρ)] ≤ n^{α+1}Δ_n < p^{α+1}L；故 Δ_n=Θ(n^{−(α+1)})。",
+        "normalization_nonlimit": "沿n=p^K，p^{K(α+1)}Δ_{p^K}=L；沿n=(p+1)p^{K−1}，极限为 ((p+1)/p)^{α+1}[L−1/(4(p−(p−1)ρ/2))]，严格大于L。因此归一化缺口没有单一极限，正确对象是由θ和base−p质量树决定的振荡轮廓；π_n不必等于叶数比例 r/p^K。",
+        "examples": {
+          "p=2,α=1": "L=1/3；n=2^K→1/3，n=5·2^{K−2}→50/123，n=3·2^{K−1}→3/7，n=7·2^{K−2}→196/471（这些是 n²Δ_n 聚点）。"
+        },
+        "verification": "对 p=2,3、α=1,2 精确有理数构造 n=1..120 最优向量：总质量、正性、回文对称、代回二次型均吻合；四条归一化尺度子列用精确有理数核对。",
+        "prerequisites": [
+          "p-adic 质量树",
+          "加权柯西",
+          "递归与精确有理数",
+          "Theta 渐近"
+        ]
       }
     ]
   }
