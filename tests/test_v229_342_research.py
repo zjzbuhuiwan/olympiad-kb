@@ -51,9 +51,9 @@ class V229ResearchTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
         data = json.loads(result.stdout)
         self.assertTrue(data["ok"])
-        self.assertEqual(data["counts"]["research_records"], 193)
-        self.assertEqual(data["counts"]["distinct_occurrences"], 192)
-        self.assertEqual(data["counts"]["operations"], 481)
+        self.assertEqual(data["counts"]["research_records"], 203)
+        self.assertEqual(data["counts"]["distinct_occurrences"], 202)
+        self.assertEqual(data["counts"]["operations"], 501)
         self.assertEqual(data["counts"]["tags"], 502)
 
     def test_five_new_proofs_are_bound_and_review_state_is_explicit(self):

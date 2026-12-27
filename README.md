@@ -1,11 +1,13 @@
-# Olympiad-KB v2.33.0
+# Olympiad-KB v2.33.1
 
 > 中学奥林匹克数学知识库 · 单一当前版本 · 由 Git 管理历史
 
 Olympiad-KB 是面向数学研究者与 AI Agent 的共同基础：它把**原始资料**、**数学知识**、**专题研究**、**教学研究**与**调用程序**分开维护，所有检索只读。
 
-当前主线版本：**2.33.0**（2026-12-25）。
+当前主线版本：**2.33.1**（2026-12-25）。
 
+> **v2.33.1（本地中间版）**：纳入原342题研究批次06的10题AI独立复导。lecture25 新增10条 reviewed_ai 直接证明（190→**200**，其中 lecture25 93→103），默认可见 206→**216**；新增10条发现档案（193→**203**）与20条四维操作（481→**501**）。严格保留原题面、来源与 prior provenance，均为 AI 待复核而非独立专家审定。详见 `docs/content-review-v234.md`、`docs/research-batch-06.md`、`research/lecture-imports/342-research-batch-06.json`。
+>
 > **v2.33.0**：归档第四篇深度研究备忘录 `docs/deep-research-followup-04.md`，向三个目标记录追加 `followup-04`：对数周期轮廓的 Lipschitz 正则性与精确相邻差分递推、循环群全部兼容右端算子及解空间维数分类、Legendre 基变换精确行列式与模 p² 充要判据。同时勘误续篇03：有限层轮廓应乘 `p^{βJ}`，旧式归一化作废；题面、旧证明、原计数与索引均不改动。详情 `docs/content-review-v233.md`。
 >
 > **v2.32.0**：归档第三篇深度研究备忘录 `docs/deep-research-followup-03.md`，并向三个目标记录的 `deep_research_followups` 追加 `followup-03` 条目：p-adic 对数周期连续轮廓、任意有限循环指标群上的轨道计数、Legendre 奇偶子族及其模 p² 使用边界。题面、旧证明、计数与索引均不改动。
@@ -74,7 +76,7 @@ Olympiad-KB 是面向数学研究者与 AI Agent 的共同基础：它把**原�
 - 某个数学知识（如 AM–GM、柯西不等式）有哪些已标注的教学操作、先修与证据？
 - 《数竞史学》代数不等式方法目录的 115 节分别讲了什么、对应哪些原始题目？
 - 不等式专题的 246 道研究案例里，有没有可复用的机制、适用边界、换元证书或增补证明？
-- 两批讲义导入的 342 个题号位置里，哪些有默认可见的 AI 复导证明（190 条直接证明 +16 条引用主解 =206），哪些只是待核候选或已确认原题错误？
+- 两批讲义导入的 342 个题号位置里，哪些有默认可见的 AI 复导证明（200 条直接证明 +16 条引用主解 =216），哪些只是待核候选或已确认原题错误？
 
 ## 目录结构
 
@@ -148,7 +150,7 @@ python3 kb.py research stats
 
 同时保留带版本号的资产（如 `Olympiad-KB-v2.5.0-offline.zip`）；最新版页面见 <https://github.com/zjzbuhuiwan/olympiad-kb/releases/latest>。
 
-## v2.33.0 数据规模
+## v2.33.1 数据规模
 
 | 内容 | 数量 | 位置 |
 |---|---:|---|
@@ -163,9 +165,9 @@ python3 kb.py research stats
 | 增补记录 / 数学工具 / 方法档案 / 证明依赖试点 | 15 / 9 / 36 / 3 | `.../supplements.json`、`.../tools.json`、`.../method-research.json`、`.../reviews/proof-research-pilot.json` |
 | 已覆盖方法小节 | 115 / 115 | `.../catalog/sections.json` 的 `research_case_ids` |
 | 讲义导入候选（lecture24 + lecture25） | **342** 题号位置（209 + 133） / 38 来源 / 80 问题 / 9 修订线索 | `research/lecture-imports/` |
-| 直接存证的主解（`approved_proofs` / `reviewed_ai`） | 190（lecture24 97 + lecture25 93） | `.../lecture-imports/lecture*/data/cases.json` |
-| 默认视图可用讲义主解（含16条 `primary_reference`） | **206**（lecture24 104 + lecture25 102） | 同上（默认 `lecture list`） |
-| 数学发现研究档案 | **193** 份 / **481** 条四维操作 / **502** 标签 / **19** 份跨题方法 / 3 份新版本证明 | `research/lecture-imports/discovery/` |
+| 直接存证的主解（`approved_proofs` / `reviewed_ai`） | 200（lecture24 97 + lecture25 103） | `.../lecture-imports/lecture*/data/cases.json` |
+| 默认视图可用讲义主解（含16条 `primary_reference`） | **216**（lecture24 104 + lecture25 112） | 同上（默认 `lecture list`） |
+| 数学发现研究档案 | **203** 份 / **501** 条四维操作 / **502** 标签 / **19** 份跨题方法 / 3 份新版本证明 | `research/lecture-imports/discovery/` |
 | 王永喜代数不等式400题（独立暂存层） | **400** 收录位置 / **18** 条复导及研究记录 / **43** 操作 / 242 页 / 18 恢复导证明 / 381 pending | `research/collections/wang-inequalities-400/`、`wang400-classification/` |
 | 王永喜分类层（AI候选） | 400 题五维标签 / 16 个同题候选簇 / 14 个研究优先级队列 / 54 同题面+21 题面差异+120 相似待裁决题源候选 / 400×top-5 本地题库相似题 | `wang400-classification/` |
 | 题目身份簇（identity） | 283（2 个教学↔研究已关联） | `identity/problems.json` |

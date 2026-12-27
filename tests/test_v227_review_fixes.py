@@ -180,7 +180,7 @@ class ReviewSnapshotTests(unittest.TestCase):
                 self.assertEqual(db.execute("select count(*) from wang400_research").fetchone()[0], 18)
                 self.assertEqual(db.execute("select count(*) from wang400_links").fetchone()[0], 4)
                 self.assertEqual(db.execute("select count(*) from wang400_issues").fetchone()[0], 4)
-                self.assertEqual(db.execute("select count(*) from lecture_trusted_cases").fetchone()[0], 190)
+                self.assertEqual(db.execute("select count(*) from lecture_trusted_cases").fetchone()[0], 200)
                 row = db.execute("select title, review_status, data from wang400_cases where id='wang400.v1.021'").fetchone()
                 self.assertEqual(row[0], "按下标奇偶递归分组")
                 self.assertIn("wang400.v1.021", row[2])
@@ -213,10 +213,10 @@ class ReviewDocsTests(unittest.TestCase):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         self.assertTrue(readme.startswith(f"# Olympiad-KB v{short}"))
         self.assertIn(f"当前主线版本：**{ver}**", readme)
-        self.assertIn("## v2.33.0 数据规模", readme)
-        self.assertIn("190（lecture24 97 + lecture25 93）", readme)
-        self.assertIn("**206**（lecture24 104 + lecture25 102）", readme)
-        self.assertIn("**193** 份 / **481** 条四维操作 / **502** 标签 / **19** 份跨题方法", readme)
+        self.assertIn("## v2.33.1 数据规模", readme)
+        self.assertIn("200（lecture24 97 + lecture25 103）", readme)
+        self.assertIn("**216**（lecture24 104 + lecture25 112）", readme)
+        self.assertIn("**203** 份 / **501** 条四维操作 / **502** 标签 / **19** 份跨题方法", readme)
 
     def test_skill_matches_manifest_counts_in_its_current_stats_line(self):
         manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))

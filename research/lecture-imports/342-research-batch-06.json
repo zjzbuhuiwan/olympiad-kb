@@ -1,0 +1,1316 @@
+{
+  "schema": "olympiad-kb/342-research-batch@1",
+  "batch_id": "v2.33.1-342-batch-06",
+  "base_version": "2.33.0",
+  "target_version": "2.33.1",
+  "scope": "original_342_lecture_occurrences",
+  "records": [
+    {
+      "case_id": "algebra100.096",
+      "collection": "lecture25",
+      "canonical_id": "algebra100.096",
+      "source_id": "pdf-6fab0f135c3df8e8ab2d",
+      "title": "AM–GM 差的双中心方差界：对数余项、积分估计与最佳常数",
+      "statement": "题目设0 < a1 ≤a2 ≤· · · ≤an，求证\n\n         X                     1                             + · · · + an                                       (ai −aj)2 ≤a1      − n√a1a2 · · · an\n                  2n2an                    n                          1≤i<j≤n\n                 X                                            1\n                          ≤                (ai −aj)2.\n                                           2n2a1                                                   1≤i<j≤n",
+      "proof": "设\n\\[\n0<a_1\\le\\cdots\\le a_n,\\quad\nA=\\frac1n\\sum a_i,\\quad G=(\\prod a_i)^{1/n},\n\\]\n\\[\nV=\\frac1n\\sum(a_i-A)^2,\\quad m=a_1,\\ M=a_n.\n\\]\n题目结论为\n\\[\n\\boxed{\\frac{V}{2M}\\le A-G\\le\\frac{V}{2m}.}\n\\]\n\n### 独立证明\n\n令\n\\[\nD_c(x)=x-c-c\\ln(x/c).\n\\]\n由\n\\[\nD_c(x)=\\int_c^x\\frac{t-c}{t}\\,dt\n\\]\n及 \\(m\\le x,c,t\\le M\\)，得到\n\\[\n\\frac{(x-c)^2}{2M}\\le D_c(x)\\le\\frac{(x-c)^2}{2m}.\n\\]\n\n由于几何平均的定义，\n\\[\n\\frac1n\\sum\\ln(a_i/G)=0.\n\\]\n取 \\(c=G\\)，有\n\\[\n\\frac1n\\sum D_G(a_i)=A-G.\n\\]\n又\n\\[\n\\frac1n\\sum(a_i-G)^2=V+(A-G)^2,\n\\]\n故\n\\[\nA-G\\ge\\frac{V+(A-G)^2}{2M}\\ge\\frac V{2M}.\n\\]\n\n再取 \\(c=A\\)，\n\\[\n\\frac1n\\sum D_A(a_i)=A\\ln(A/G)\n=A-G+D_A(G)\\ge A-G.\n\\]\n而\n\\[\n\\frac1n\\sum D_A(a_i)\\le\\frac V{2m}.\n\\]\n于是得到上界。\n\n### 锐性与研究发现\n\n取 \\(n=2\\)、\\(a_1=m,a_2=M\\)，则\n\\[\n\\frac{A-G}{V}=\\frac2{(\\sqrt m+\\sqrt M)^2}.\n\\]\n令 \\(M/m\\to1^+\\)，两侧常数 \\(1/2\\) 均无法改大。\n\n**关键发现：** 下界以几何平均 \\(G\\) 为中心，上界以算术平均 \\(A\\) 为中心。两个中心分别消掉不同的误差项：\n- 以 \\(G\\) 为中心，平均对数项恰好为零；\n- 以 \\(A\\) 为中心，方差恰好就是 \\(V\\)，额外的 \\(D_A(G)\\) 又非负。\n\n**层级说明：** 证明使用对数余项及其积分表示，适合高年级拓展或教师研究；若要纳入严格无微积分的竞赛核心，还应继续寻找纯代数证明。",
+      "source_pages": [
+        2,
+        3,
+        4
+      ],
+      "prerequisites": [
+        "对数余项",
+        "积分表示",
+        "AM–GM",
+        "方差分解"
+      ],
+      "tags": [
+        "AM–GM",
+        "均值比较",
+        "方差",
+        "积分估计",
+        "最佳常数"
+      ],
+      "canonical_tags": [
+        "AM–GM",
+        "均值比较",
+        "方差",
+        "积分与导数",
+        "最佳常数与锐性"
+      ],
+      "tag_themes": [
+        "不等式与比较",
+        "局部放缩与比较",
+        "生成函数、级数与积分",
+        "等号与最优性"
+      ],
+      "motivation": "不能把上下界都放在同一个中心：取G时平均对数项归零，取A时方差恰为V且多出非负D_A(G)。若减掉 D_A(G) 或换成相反方向会破坏界。",
+      "obstacle": "直接 AM–GM 只给 A≥G；要得到由方差控制的一阶差，需要选取带对数余项的辅助函数，并让不同中心分别消掉不同的一阶误差。",
+      "operations": [
+        {
+          "id": "discovery.algebra100.096.proof.01.op1",
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "对数余项、积分表示",
+            "operation": "令 D_c(x)=x−c−c ln(x/c)=∫_c^x (t−c)/t dt；在 m≤t≤M 得 (x−c)^2/(2M)≤D_c(x)≤(x−c)^2/(2m)。",
+            "discovery": "同一个 D_c 把 A−G 转成二阶余项：取 c=G 平均对数项为零；取 c=A 方差为 V 而 D_A(G)≥0。",
+            "understanding": "下界选 G、上界选 A 不是随意的：两个中心分别消掉一阶项。"
+          }
+        },
+        {
+          "id": "discovery.algebra100.096.proof.01.op2",
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "方差恒等式、加权平均",
+            "operation": "用c=G得 A−G=(1/n)ΣD_G(a_i)≥(V+(A−G)^2)/(2M)≥V/(2M)；用c=A得 A−G≤(1/n)ΣD_A(a_i)≤V/(2m)。",
+            "discovery": "两次中心选择夹出 V/(2M)≤A−G≤V/(2m)；取n=2,a1=m,a2=M得比值2/(√m+√M)^2。",
+            "understanding": "M/m→1时常数1/2不可改大；对数余项证明属于微积分拓展。"
+          }
+        }
+      ],
+      "transfer": "凡需用方差控制 A−G 的二阶差，可试辅助函数 D_c(x)=x−c−c ln(x/c)。选择使一阶项归零的中心；下界取几何平均，上界取算术平均，常能得到带 min/max 的最佳双侧界。",
+      "boundary": "需 0<a_i≤…≤a_n，V=0 时两端同时取等。a1=m,a2=M 的两点比值给出锐性：M/m→1 时两侧常数1/2均最佳。证明使用对数余项的积分，适合教师拓展/高年级，不是严格无微积分竞赛核心。",
+      "exploration": "不能把上下界都放在同一个中心：取G时平均对数项归零，取A时方差恰为V且多出非负D_A(G)。若减掉 D_A(G) 或换成相反方向会破坏界。"
+    },
+    {
+      "case_id": "algebra100.097",
+      "collection": "lecture25",
+      "canonical_id": "algebra100.097",
+      "source_id": "pdf-6fab0f135c3df8e8ab2d",
+      "title": "三角形加权正弦乘积：余切等斜率构造与唯一最大值",
+      "statement": "题目设x, y, z 是任意给定的正数。在任意三角形△ABC 中，求证\n                    s\n                                              xxyyzz(x + y + z)x+y+z\n                (sin A)x(sin B)y(sin C)z ≤                                                       .\n                                            (x + y)x+y(y + z)y+z(z + x)z+x",
+      "proof": "对任意正数 \\(x,y,z\\)，令 \\(S=x+y+z\\)。证明\n\\[\n\\boxed{\n(\\sin A)^x(\\sin B)^y(\\sin C)^z\n\\le\n\\sqrt{\\frac{x^xy^yz^zS^S}\n{(x+y)^{x+y}(y+z)^{y+z}(z+x)^{z+x}}}.\n}\n\\]\n\n### 独立证明\n\n令\n\\[\nu=\\sqrt{\\frac{xyz}{S}},\n\\]\n取锐角 \\(\\alpha,\\beta,\\gamma\\) 满足\n\\[\n\\cot\\alpha=u/x,\\quad\n\\cot\\beta=u/y,\\quad\n\\cot\\gamma=u/z.\n\\]\n则\n\\[\n\\cot\\alpha\\cot\\beta+\n\\cot\\beta\\cot\\gamma+\n\\cot\\gamma\\cot\\alpha=1.\n\\]\n由余切加法公式，得到\n\\[\n\\alpha+\\beta+\\gamma=\\pi.\n\\]\n\n利用正弦函数在 \\((0,\\pi)\\) 上的凹性，\n\\[\n\\sin A\\le\\sin\\alpha+\\cos\\alpha(A-\\alpha)\n=\\sin\\alpha[1+\\cot\\alpha(A-\\alpha)].\n\\]\n定义\n\\[\nr_A=1+\\cot\\alpha(A-\\alpha),\n\\]\n并类似定义 \\(r_B,r_C\\)。三个 \\(r\\) 均为正数。于是\n\\[\n\\frac{\\sin A}{\\sin\\alpha}\\le r_A,\n\\quad\n\\frac{\\sin B}{\\sin\\beta}\\le r_B,\n\\quad\n\\frac{\\sin C}{\\sin\\gamma}\\le r_C.\n\\]\n加权 AM-GM 给出\n\\[\nr_A^xr_B^yr_C^z\n\\le\\left(\\frac{xr_A+yr_B+zr_C}{S}\\right)^S=1,\n\\]\n因为\n\\[\nxr_A+yr_B+zr_C\n=S+u[(A-\\alpha)+(B-\\beta)+(C-\\gamma)]=S.\n\\]\n所以候选角 \\((\\alpha,\\beta,\\gamma)\\) 给出全局最大值。\n\n又\n\\[\n\\sin^2\\alpha\n=\\frac1{1+u^2/x^2}\n=\\frac{xS}{(x+y)(x+z)},\n\\]\n循环相乘即得目标右端。\n\n等号当且仅当\n\\[\nx\\cot A=y\\cot B=z\\cot C=u.\n\\]\n\n### 推广\n\n对任意 \\(r\\ge3\\) 个角 \\(\\theta_i\\in(0,\\pi)\\)、\\(\\sum\\theta_i=\\pi\\) 及正权 \\(w_i\\)，同一切线—加权AM-GM方法表明最大点唯一，并满足\n\\[\nw_i\\cot\\theta_i=\\lambda.\n\\]\n三角形三权情形还可以显式求出 \\(\\lambda\\)，得到题目中的闭式。\n\n**层级说明：** 这里使用正弦凹性。方法比直接拉格朗日乘数更适合讲解“如何构造共同斜率”，但若严格限定无微积分，仍可继续寻找纯几何证明。",
+      "source_pages": [
+        4,
+        5,
+        6
+      ],
+      "prerequisites": [
+        "正弦函数的凹性",
+        "切线界",
+        "加权AM–GM",
+        "余切恒等式"
+      ],
+      "tags": [
+        "凹性",
+        "加权AM–GM",
+        "端点弦",
+        "等号条件",
+        "参数最优性"
+      ],
+      "canonical_tags": [
+        "凸性",
+        "AM–GM",
+        "端点化",
+        "等号条件",
+        "参数最优性"
+      ],
+      "tag_themes": [
+        "不等式与比较",
+        "对称、排序与凸性",
+        "局部放缩与比较",
+        "等号与最优性"
+      ],
+      "motivation": "正弦在(0,π)是凹的，切线给出上界且需要 r_A>0；加权AM–GM的和为 S 来自 x(A−α)+y(B−β)+z(C−γ)=0。不能直接用固定角 Jensen 代替。",
+      "obstacle": "三角度量加权不同，不能直接套同一个 Jensen；必须构造与权匹配的比较角，并说明加权切线界的和恰为 S。",
+      "operations": [
+        {
+          "id": "discovery.algebra100.097.proof.01.op1",
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "余切与正弦凹性",
+            "operation": "令u=√(xyz/S)，取锐角α,β,γ使cotα=u/x等；由cot乘积恒等式证明α+β+γ=π，再用sin A≤sinα+cosα(A−α)=sinα[1+cotα(A−α)]。",
+            "discovery": "定义r_A=1+cotα(A−α)>0；凹性把sinA/sinα控制为r_A，从而把三正弦乘积化为带权r乘积。",
+            "understanding": "候选角由相等余切斜率u决定，切线界的加权和可望为S，这是构造的动机。"
+          }
+        },
+        {
+          "id": "discovery.algebra100.097.proof.01.op2",
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "加权AM–GM、等号",
+            "operation": "令r_A=1+cotα(A−α)，用加权AM–GM：r_A^xr_B^yr_C^z≤((xr_A+yr_B+zr_C)/S)^S=1；最后sin²α=xS/((x+y)(x+z))循环相乘。",
+            "discovery": "加权和= S+u[(A−α)+(B−β)+(C−γ)]=S，故上界成立且候选角达目标右端。",
+            "understanding": "等号当且仅当x cot A=y cot B=z cot C=u；r≥3时同法表明最大点满足w_i cotθ_i=λ且唯一。"
+          }
+        }
+      ],
+      "transfer": "带权角度极值可先找共同余切斜率 cot α=u/w_i，再用正弦凹性的切线界和加权AM–GM证明候选为全局最大。同样方法可用于 r≥3 个角和为 π 的加权问题。",
+      "boundary": "x,y,z>0，A+B+C=π，0<A,B,C<π。候选αβγ为锐角；等号当且仅当 x cot A=y cot B=z cot C=u。对 r≥3 个角和π的推广只直接证唯一最大，闭式只在三角形三权有显式u。",
+      "exploration": "正弦在(0,π)是凹的，切线给出上界且需要 r_A>0；加权AM–GM的和为 S 来自 x(A−α)+y(B−β)+z(C−γ)=0。不能直接用固定角 Jensen 代替。"
+    },
+    {
+      "case_id": "basic-ineq.168",
+      "collection": "lecture25",
+      "canonical_id": "basic-ineq.168",
+      "source_id": "pdf-d2797797a4164f7f77bb",
+      "title": "根式—有理式桥接与循环一项降界",
+      "statement": "题目 对x, y, z > 0，设P cyc 表示轮换求和。证明\n\n         X     X                               x            4x2 + y2\n               p      <        < 9.\n                                     cyc   2(x2 + y2)    cyc x2 + 4y2",
+      "proof": "证明\n\\[\n\\boxed{\n\\sum_{\\rm cyc}\\frac{x}{\\sqrt{2(x^2+y^2)}}\n<\n\\sum_{\\rm cyc}\\frac{4x^2+y^2}{x^2+4y^2}\n<9.\n}\n\\]\n\n### 独立证明\n\n由\n\\[\n2(x^2+y^2)\\ge(x+y)^2\n\\]\n得\n\\[\n\\frac{x}{\\sqrt{2(x^2+y^2)}}\\le\\frac{x}{x+y}.\n\\]\n又\n\\[\n\\begin{aligned}\n&(4x^2+y^2)(x+y)-x(x^2+4y^2)\\\\\n&=3x^3+xy^2+y(2x-y)^2>0,\n\\end{aligned}\n\\]\n所以\n\\[\n\\frac{x}{x+y}<\\frac{4x^2+y^2}{x^2+4y^2}.\n\\]\n循环求和得到左侧严格不等式。\n\n对右侧，单项恒有\n\\[\n\\frac{4x^2+y^2}{x^2+4y^2}<4.\n\\]\n若 \\(x\\le y\\)，则该项还满足\n\\[\n\\frac{4x^2+y^2}{x^2+4y^2}\\le1.\n\\]\n三个循环比较 \\(x\\le y,y\\le z,z\\le x\\) 至少一个成立，故至少一项不超过1，其余两项严格小于4，总和严格小于9。\n\n**迁移：** 循环求和的上界若看起来是 \\(3B\\)，可检查变量循环次序是否强迫至少一项降到更小的 \\(b\\)，从而得到 \\(2B+b\\)。",
+      "source_pages": [
+        11,
+        12,
+        13
+      ],
+      "prerequisites": [
+        "平方差",
+        "均值不等式",
+        "循环比较",
+        "有理式通分"
+      ],
+      "tags": [
+        "局部有理式比较",
+        "逐项放缩",
+        "循环",
+        "排序",
+        "严格上界"
+      ],
+      "canonical_tags": [
+        "局部有理式比较",
+        "逐项放缩",
+        "循环",
+        "排序与有序",
+        "最佳常数与锐性"
+      ],
+      "tag_themes": [
+        "对称、排序与凸性",
+        "局部放缩与比较",
+        "等号与最优性"
+      ],
+      "motivation": "单项<4只给上界12；真正有效的是三个循环比较中至少有一个如 x≤y，使对应项≤1。把该项误当总是<1会过度声称；严格总和<9。",
+      "obstacle": "根式项与有理式项不能逐项直接比较；右侧每项<4只给出12，还需用循环次序强迫至少一项≤1。",
+      "operations": [
+        {
+          "id": "discovery.basic-ineq.168.proof.01.op1",
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "根式—有理式桥接",
+            "operation": "由2(x²+y²)≥(x+y)²得x/√(2(x²+y²))≤x/(x+y)；通分差(4x²+y²)(x+y)−x(x²+4y²)=3x³+xy²+y(2x−y)²>0，故x/(x+y)<(4x²+y²)/(x²+4y²)。",
+            "discovery": "把根式项逐项换到同一循环形式的有理式项，循环求和得左侧严格不等式。",
+            "understanding": "桥接先于求和：两项结构不同但可逐项比较就能合并求和。"
+          }
+        },
+        {
+          "id": "discovery.basic-ineq.168.proof.01.op2",
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "循环排序、一项降界",
+            "operation": "每项(4x²+y²)/(x²+4y²)<4；若x≤y，该项≤1。三个循环比较x≤y,y≤z,z≤x至少一个成立，故至少一项≤1，其余两项<4，总和<9。",
+            "discovery": "从朴素上界12降到2·4+1=9，并保持严格不等号。",
+            "understanding": "不要声称每项都≤1；循环顺序只保证至少一项。"
+          }
+        }
+      ],
+      "transfer": "循环和的上界若看似 3B，可检查变量循环次序是否强迫至少一项降到 b，从而改进为 2B+b；先用一个逐项桥接比较两种不同形态。",
+      "boundary": "x,y,z>0。左侧严格不等式不可取等；右侧三项中至少一项≤1、其余每项<4，故总和<9。根式等号可在 x=y 时成立，但代到有理式比较仍有正差。",
+      "exploration": "单项<4只给上界12；真正有效的是三个循环比较中至少有一个如 x≤y，使对应项≤1。把该项误当总是<1会过度声称；严格总和<9。"
+    },
+    {
+      "case_id": "basic-ineq.169",
+      "collection": "lecture25",
+      "canonical_id": "basic-ineq.169",
+      "source_id": "pdf-d2797797a4164f7f77bb",
+      "title": "根式循环和的对称中间界：平方差、排序与切比雪夫",
+      "statement": "题目 正实数a, b, c 满足a + b + c = 3。证明\n\n          X     X                                      1              1\n                 p      ≥                                                                  bc.                                         cyc a  2(a2 + bc)    cyc a +",
+      "proof": "在 \\(a,b,c>0\\)、\\(a+b+c=3\\) 下证明\n\\[\n\\boxed{\n\\sum_{\\rm cyc}\\frac1{a\\sqrt{2(a^2+bc)}}\n\\ge\n\\sum_{\\rm cyc}\\frac1{a+bc}.\n}\n\\]\n\n### 独立证明\n\n令\n\\[\nq=ab+bc+ca,\\quad P=(a+b)(b+c)(c+a).\n\\]\n则 \\(P=3q-abc\\)。\n\n先证明有理式一侧：\n\\[\n\\frac9{2q}-\\sum_{\\rm cyc}\\frac1{a+bc}\n=\\frac1{2q}\\sum_{\\rm cyc}\\frac{(a-b)(a-c)}{a+bc}.\n\\]\n不妨设 \\(a\\ge b\\ge c\\)。其中 \\(c\\) 对应项非负，另外两项合并为\n\\[\n\\frac{c(a-b)^2(a+b-c+1)}\n{(a+bc)(b+ac)}\\ge0.\n\\]\n所以\n\\[\n\\sum_{\\rm cyc}\\frac1{a+bc}\\le\\frac9{2q}.\n\\]\n\n再处理根式一侧。平方差恒等式\n\\[\n[(a+b)(a+c)]^2-4a(b+c)(a^2+bc)\n=(a-b)^2(a-c)^2\\ge0\n\\]\n给出\n\\[\n\\frac1{a\\sqrt{2(a^2+bc)}}\n\\ge\n\\frac{\\sqrt{(b+c)/(2a)}}{(a+b)(a+c)}.\n\\]\n记\n\\[\nu_a=\\sqrt{\\frac{b+c}{2a}},\\quad\nw_a=\\frac1{(a+b)(a+c)}.\n\\]\n在 \\(a\\ge b\\ge c\\) 的排序下，\\(u_a,u_b,u_c\\) 与 \\(w_a,w_b,w_c\\) 同序。由切比雪夫不等式，\n\\[\n\\sum u_aw_a\\ge\\frac13(\\sum u_a)(\\sum w_a).\n\\]\n又\n\\[\n\\sum w_a=\\frac6P,\\qquad\nu_au_bu_c=\\sqrt{\\frac P{8abc}}.\n\\]\n令 \\(t=(P/(8abc))^{1/6}\\ge1\\)，则 \\(\\sum u_a\\ge3t\\)，从而根式和至少为 \\(12t/P\\)。\n\n由 \\(P=8abc\\,t^6\\)、\\(q=abc(8t^6+1)/3\\)，所需只剩\n\\[\n8t^6+1\\ge9t^5,\n\\]\n这由 AM-GM\n\\[\n8t^6+1\\ge9t^{16/3}\\ge9t^5\n\\]\n成立。\n\n等号当且仅当 \\(a=b=c=1\\)。\n\n**迁移：** 两个循环和不能逐项比较时，寻找一个在对称点取等的共同中间界，分别从两侧估计。",
+      "source_pages": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "prerequisites": [
+        "平方差恒等式",
+        "对称多项式",
+        "排序与反向切比雪夫",
+        "AM–GM"
+      ],
+      "tags": [
+        "平方差",
+        "排序",
+        "循环",
+        "均值比较",
+        "对称化"
+      ],
+      "canonical_tags": [
+        "平方结构与配方",
+        "排序与有序",
+        "循环",
+        "均值比较",
+        "对称性"
+      ],
+      "tag_themes": [
+        "代数恒等式与平方结构",
+        "对称、排序与凸性",
+        "局部放缩与比较"
+      ],
+      "motivation": "根式侧不是直接放缩到有理式；先平方差化成u_aw_a，再利用u与w同序用切比雪夫。t≥1来自P≥8abc（abc≤1）。最后AM–GM用8t^6+1≥9t^{16/3}≥9t^5。",
+      "obstacle": "根式和与有理式和看似无逐项次序；需要找一个在对称点取等的共同中间界，分别从两侧估计。",
+      "operations": [
+        {
+          "id": "discovery.basic-ineq.169.proof.01.op1",
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "共同中间界、平方差与排序",
+            "operation": "令q=ab+bc+ca,P=(a+b)(b+c)(c+a)=3q−abc。有理式差9/(2q)−Σ1/(a+bc)=1/(2q)Σ(a−b)(a−c)/(a+bc)；设a≥b≥c，c项非负，另两项合并为c(a−b)²(a+b−c+1)/[(a+bc)(b+ac)]≥0，故Σ1/(a+bc)≤9/(2q)。",
+            "discovery": "平方差[(a+b)(a+c)]²−4a(b+c)(a²+bc)=(a−b)²(a−c)²≥0给出1/[a√(2(a²+bc))]≥√((b+c)/(2a))/[(a+b)(a+c)]=u_aw_a。",
+            "understanding": "共同中间界9/(2q)由有理式侧上界和根式侧下界连起来。"
+          }
+        },
+        {
+          "id": "discovery.basic-ineq.169.proof.01.op2",
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "切比雪夫、AM–GM",
+            "operation": "a≥b≥c时u_a与w_a同序，由切比雪夫Σu_aw_a≥(1/3)(Σu_a)(Σw_a)；Σw_a=6/P，Πu_a=√(P/(8abc))。令t=(P/(8abc))^{1/6}≥1，得根式和≥12t/P。由P=8abct^6,q=abc(8t^6+1)/3，只需8t^6+1≥9t^5，AM–GM给8t^6+1≥9t^{16/3}≥9t^5。",
+            "discovery": "结合起来得到根式和≥9/(2q)≥有理式和；等号当且仅当a=b=c=1。",
+            "understanding": "排序可假设不妨；t≥1由abc≤1和P≥8abc。"
+          }
+        }
+      ],
+      "transfer": "两个循环和不能逐项比较时，寻找在对称点取等的共同中间界。平方差可把根式项化为 u_a w_a 的切比雪夫型乘积和。",
+      "boundary": "a,b,c>0且a+b+c=3；等号当且仅当a=b=c=1。中间界9/(2q)两侧都取等；排序 a≥b≥c 的证明无一般性损失。",
+      "exploration": "根式侧不是直接放缩到有理式；先平方差化成u_aw_a，再利用u与w同序用切比雪夫。t≥1来自P≥8abc（abc≤1）。最后AM–GM用8t^6+1≥9t^{16/3}≥9t^5。"
+    },
+    {
+      "case_id": "basic-ineq.172",
+      "collection": "lecture25",
+      "canonical_id": "basic-ineq.172",
+      "source_id": "pdf-4bb12ef9e9aeeb43081b",
+      "title": "两两乘积换元与循环立方和",
+      "statement": "题目 已知a, b, c 为正实数，证明\n\n                             a2b(b −c)   b2c(c −a)   c2a(a −b)\n                      +      +        ≥0.\n                          a + b        b + c        c + a\n\n题面校勘：两份原始资料在“172”之后、上述a, b, c 题面之前还有一条含an+1 的孤立推导式。该\n式无自足的变量范围及完整命题，与171 题的归纳证明直接相关；此处不把它当作另一道独立问题。",
+      "proof": "证明\n\\[\n\\sum_{\\rm cyc}\\frac{a^2b(b-c)}{a+b}\\ge0.\n\\]\n\n令\n\\[\nx=ab,\\quad y=bc,\\quad z=ca.\n\\]\n除以 \\(abc>0\\)，原式化为\n\\[\n\\frac{x-z}{y+z}+\\frac{y-x}{z+x}+\\frac{z-y}{x+y}.\n\\]\n通分后分母为正，分子为\n\\[\nx^3+y^3+z^3-x^2z-y^2x-z^2y.\n\\]\n由\n\\[\nx^2z\\le\\frac{2x^3+z^3}{3}\n\\]\n及其两次循环式，相加即得\n\\[\nx^2z+y^2x+z^2y\\le x^3+y^3+z^3.\n\\]\n故原式成立，等号当且仅当 \\(a=b=c\\)。\n\n**发现动机：** 分母 \\(c(a+b)\\) 恰好是 \\(ab,bc,ca\\) 中两个变量之和；这说明换元不是形式游戏，而是为统一分母结构服务。",
+      "source_pages": [
+        3,
+        4
+      ],
+      "prerequisites": [
+        "两两乘积换元",
+        "通分",
+        "立方和差",
+        "三项AM–GM"
+      ],
+      "tags": [
+        "对称换元",
+        "三次恒等式",
+        "逐项放缩",
+        "循环",
+        "等号条件"
+      ],
+      "canonical_tags": [
+        "对称性",
+        "三次恒等式",
+        "逐项放缩",
+        "循环",
+        "等号条件"
+      ],
+      "tag_themes": [
+        "代数恒等式与平方结构",
+        "对称、排序与凸性",
+        "局部放缩与比较",
+        "等号与最优性"
+      ],
+      "motivation": "换元x=ab,y=bc,z=ca是一一对应（正实数）。除以abc后分母变为y+z,z+x,x+y；分子三次项的方向应按循环顺序写，不能把x²z+y²x+z²y与反向的项混淆。",
+      "obstacle": "循环分母 c(a+b) 的结构与两两乘积 ab,bc,ca 对应，直接通分原变量会很乱；要先换元再证循环立方和。",
+      "operations": [
+        {
+          "id": "discovery.basic-ineq.172.proof.01.op1",
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "两两乘积换元、通分",
+            "operation": "令x=ab,y=bc,z=ca（正数）；除abc后原式化为(x−z)/(y+z)+(y−x)/(z+x)+(z−y)/(x+y)。通分后正分母，分子为x³+y³+z³−x²z−y²x−z²y。",
+            "discovery": "分母结构对应两两乘积和，换元使循环分式成为统一立方和差。",
+            "understanding": "换元不是形式游戏：它使每个分母都变成x,y,z中两变量之和。"
+          }
+        },
+        {
+          "id": "discovery.basic-ineq.172.proof.01.op2",
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "三项AM–GM、等号",
+            "operation": "对每个循环项用x²z≤(2x³+z³)/3，相加得x²z+y²x+z²y≤x³+y³+z³；原式≥0，等号当且仅当x=y=z，即a=b=c。",
+            "discovery": "分子是标准的三次循环恒等结构；分母严格为正不改变符号。",
+            "understanding": "注意循环次序：x²z、y²x、z²y对应项不能换成反向循环。"
+          }
+        }
+      ],
+      "transfer": "分母结构提示换元：c(a+b) 对应两两乘积 ab 与 bc 的和。令 x=ab,y=bc,z=ca，可把循环分式变为关于 x,y,z 的立方和比较。",
+      "boundary": "a,b,c>0；两两乘积 x,y,z>0；等价于x³+y³+z³≥x²z+y²x+z²y，等号当且仅当x=y=z，即a=b=c。原题紧接172后的孤立推导式不算独立命题。",
+      "exploration": "换元x=ab,y=bc,z=ca是一一对应（正实数）。除以abc后分母变为y+z,z+x,x+y；分子三次项的方向应按循环顺序写，不能把x²z+y²x+z²y与反向的项混淆。"
+    },
+    {
+      "case_id": "basic-ineq.182",
+      "collection": "lecture25",
+      "canonical_id": "aops:20260823205341745571_1589",
+      "source_id": "pdf-99ed978034c3e9084dda",
+      "title": "四次根式的局部平方差与反向切比雪夫",
+      "statement": "题目 设a, b, c > 0。证明\n       √                         (             )    ∑\n                      4 (a2 + b2)(a2 −ab + b2) ≤2  + b2 + c2)    1  +  1 +  1       .                          2             3(a2           a + b   b + c   c + a\n                cyc",
+      "proof": "证明\n\\[\n\\sum_{\\rm cyc}\n\\sqrt[4]{\\frac{(a^2+b^2)(a^2-ab+b^2)}2}\n\\le\n\\frac23(a^2+b^2+c^2)\\sum_{\\rm cyc}\\frac1{a+b}.\n\\]\n\n局部恒等式\n\\[\n2(a^2+b^2)^3-(a+b)^4(a^2-ab+b^2)\n=(a-b)^4(a^2+ab+b^2)\\ge0\n\\]\n给出\n\\[\n\\sqrt[4]{\\frac{(a^2+b^2)(a^2-ab+b^2)}2}\n\\le\\frac{a^2+b^2}{a+b}.\n\\]\n于是只需估计\n\\[\n\\sum_{\\rm cyc}\\frac{a^2+b^2}{a+b}.\n\\]\n不妨设 \\(a\\ge b\\ge c\\)，令\n\\[\nA=(a^2+b^2,b^2+c^2,c^2+a^2),\n\\]\n\\[\nB=(1/(a+b),1/(b+c),1/(c+a)).\n\\]\n两列反序，故反向切比雪夫给出\n\\[\n\\sum A_iB_i\\le\\frac13(\\sum A_i)(\\sum B_i).\n\\]\n由于 \\(\\sum A_i=2(a^2+b^2+c^2)\\)，目标成立。等号当且仅当 \\(a=b=c\\)。\n\n**迁移：** “局部根式≤分式”与“整体反向排序”是两个独立步骤；先找出能与倒数权重配对的局部估计，再利用排序，而不是直接合并根号。",
+      "source_pages": [
+        3,
+        4
+      ],
+      "prerequisites": [
+        "局部四次恒等式",
+        "根式比较",
+        "反向切比雪夫",
+        "平方差"
+      ],
+      "tags": [
+        "平方差",
+        "排序",
+        "逐项放缩",
+        "根式补项",
+        "等号条件"
+      ],
+      "canonical_tags": [
+        "平方结构与配方",
+        "排序与有序",
+        "逐项放缩",
+        "根式补项",
+        "等号条件"
+      ],
+      "tag_themes": [
+        "代数恒等式与平方结构",
+        "多项式、根与单位根",
+        "对称、排序与凸性",
+        "局部放缩与比较",
+        "等号与最优性"
+      ],
+      "motivation": "局部恒等式给出四次根式≤分式，但等号需要a=b；整体反向切比雪夫则决定和的上界。不能用排序后同序Chebyshev，方向正好相反。",
+      "obstacle": "四次根式与倒数权重直接合并会失控；应先用局部平方差把四次根式压成分式，再用反向切比雪夫完成整体和。",
+      "operations": [
+        {
+          "id": "discovery.basic-ineq.182.proof.01.op1",
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "局部四次恒等式、根式比较",
+            "operation": "恒等式2(a²+b²)^3−(a+b)^4(a²−ab+b²)=(a−b)^4(a²+ab+b²)≥0，开四次方得四次根式≤(a²+b²)/(a+b)。",
+            "discovery": "把局部四次根式先压成分式，从而可以和1/(a+b)配对。",
+            "understanding": "关键是先局部后整体，不直接合并根号。"
+          }
+        },
+        {
+          "id": "discovery.basic-ineq.182.proof.01.op2",
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "反向切比雪夫",
+            "operation": "不妨a≥b≥c，令A=(a²+b²,b²+c²,c²+a²)，B=(1/(a+b),1/(b+c),1/(c+a))，两列反序；反向切比雪夫ΣA_iB_i≤(1/3)(ΣA_i)(ΣB_i)。因ΣA_i=2(a²+b²+c²)，得Σ(a²+b²)/(a+b)≤2/3(a²+b²+c²)Σ1/(a+b)。",
+            "discovery": "结合局部估计得到原式；等号当且仅当a=b=c。",
+            "understanding": "局部等号 a=b 与整体等号不同时？全部相等时同时成立，边界需分开说明。"
+          }
+        }
+      ],
+      "transfer": "先证明局部根式≤分式，再让分式与倒数权配对用反向切比雪夫。两步分开处理，比一上来整体估计更清晰。",
+      "boundary": "a,b,c>0；局部四次恒等式等号 a=b，反向切比雪夫等号需排序或全等；总等号当且仅当a=b=c。",
+      "exploration": "局部恒等式给出四次根式≤分式，但等号需要a=b；整体反向切比雪夫则决定和的上界。不能用排序后同序Chebyshev，方向正好相反。"
+    },
+    {
+      "case_id": "basic-ineq.189",
+      "collection": "lecture25",
+      "canonical_id": "basic-ineq.189",
+      "source_id": "pdf-99ed978034c3e9084dda",
+      "title": "带条件根式的参数配权：加权柯西与二次函数配方",
+      "statement": "题目 正实数a, b, c, d 满足\n                                 a(c2 −1) = b(b2 + c2),    a ≤1.\n\n在原式的实数定义域0 < d ≤1 内，证明\n\n                       ( √              )                                    + b)c                         d a  1 −d2 + b2√1 + d2 ≤(a                                                                                                            .\n                                                        2\n                     √\n定义域说明：原题只说d 为正数，但含  1 −d2，所以实数不等式只有在0 < d ≤1 时有意义；这里\n明确这一隐含条件，并非另加限制。下文实际上也不需使用a ≤1。",
+      "proof": "题设\n\\[\na(c^2-1)=b(b^2+c^2),\\quad a\\le1,\\quad0<d\\le1,\n\\]\n证明\n\\[\nd(a\\sqrt{1-d^2}+b^2\\sqrt{1+d^2})\n\\le\\frac{(a+b)c}{2}.\n\\]\n\n由条件整理：\n\\[\n(a-b)c^2=a+b^3>0,\n\\]\n所以 \\(a>b>0\\)。令 \\(\\lambda=a/b>1,t=d^2\\)。加权柯西：\n\\[\n(a\\sqrt{1-t}+b^2\\sqrt{1+t})^2\n\\le\n\\left(\\frac{a^2}{\\lambda}+b^4\\right)\n(\\lambda(1-t)+1+t).\n\\]\n乘以 \\(t\\)，并配方：\n\\[\n(\\lambda+1)t-(\\lambda-1)t^2\n\\le\\frac{(\\lambda+1)^2}{4(\\lambda-1)}.\n\\]\n同时\n\\[\n\\frac{a^2/\\lambda+b^4}{\\lambda-1}\n=b^2\\frac{a+b^3}{a-b}=b^2c^2.\n\\]\n合并即得目标。\n\n**新发现：** 条件 \\(a\\le1\\) 在证明中完全未使用，可以删除。\n\n**锐性：** 取 \\(a=\\varepsilon,b=\\varepsilon^2\\)、\\(c^2=(1+\\varepsilon^5)/(1-\\varepsilon)\\)、\\(d=1/\\sqrt2\\)，令 \\(\\varepsilon\\to0^+\\)，左侧除以 \\((a+b)c\\) 的比值趋于 \\(1/2\\)。所以常数 \\(1/2\\) 仍然最佳。",
+      "source_pages": [
+        11,
+        12,
+        13
+      ],
+      "prerequisites": [
+        "条件约束",
+        "加权柯西",
+        "二次函数配方",
+        "极限锐性"
+      ],
+      "tags": [
+        "加权柯西",
+        "约束代换",
+        "二次函数",
+        "最佳常数",
+        "参数最优性"
+      ],
+      "canonical_tags": [
+        "柯西不等式",
+        "约束代换",
+        "二次函数",
+        "最佳常数与锐性",
+        "参数最优性"
+      ],
+      "tag_themes": [
+        "不等式与比较",
+        "函数、迭代与值域",
+        "换元、归一化与平移",
+        "等号与最优性"
+      ],
+      "motivation": "先用条件看到a>b>0，才可设λ=a/b>1；配方中的二次函数最大值取在t=(λ+1)/(2(λ−1))，需确保在允许区间。条件a≤1删除后常数仍锐，说明原条件非必要。",
+      "obstacle": "条件 a(c²−1)=b(b²+c²) 要化成 (a−b)c²=a+b³>0；根式前的系数 a,b² 不匹配，需要引入 λ=a/b 配权，再把 t=d² 的二次函数配方。",
+      "operations": [
+        {
+          "id": "discovery.basic-ineq.189.proof.01.op1",
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "约束变形、加权柯西、配方",
+            "operation": "由a(c²−1)=b(b²+c²)整理得(a−b)c²=a+b³>0，故a>b>0。令λ=a/b>1,t=d²；加权柯西(a√(1−t)+b²√(1+t))²≤(a²/λ+b⁴)(λ(1−t)+1+t)。乘t后(λ+1)t−(λ−1)t²≤(λ+1)²/[4(λ−1)]，且(a²/λ+b⁴)/(λ−1)=b²(a+b³)/(a−b)=b²c²。",
+            "discovery": "配权使柯西右端的两因子分别消掉1∓t；与约束比值 b²c²合并即得原式乘以常数的界。",
+            "understanding": "参数λ=a/b和t=d²把两个根式化成同一约束下的二次函数；a≤1未用可删除。"
+          }
+        },
+        {
+          "id": "discovery.basic-ineq.189.proof.01.op2",
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "锐性构造、删除冗余条件",
+            "operation": "取a=ε,b=ε²,c²=(1+ε⁵)/(1−ε),d=1/√2（满足d≤1但对足够小ε，a≤1成立），令ε→0+；左侧除以(a+b)c的比值趋于1/2。",
+            "discovery": "说明即使完全不用a≤1、只保留由条件推出的a>b>0，常数1/2仍然最佳，故不能改大。",
+            "understanding": "不要把a≤1误当必要条件；锐性序列依赖ε的尺度。"
+          }
+        }
+      ],
+      "transfer": "含约束的二项根式，可用约束消去 c²，再设 λ=a/b、t=d² 把根式写成两项并配权柯西；配权应让两项分别消掉 t 和 1−t。",
+      "boundary": "原条件a≤1在证明中完全未用，可以删除；由条件仍推出a>b>0，0<d≤1。常数1/2最佳：取a=ε,b=ε²,c²=(1+ε⁵)/(1−ε),d=1/√2，ε→0+达到1/2。",
+      "exploration": "先用条件看到a>b>0，才可设λ=a/b>1；配方中的二次函数最大值取在t=(λ+1)/(2(λ−1))，需确保在允许区间。条件a≤1删除后常数仍锐，说明原条件非必要。"
+    },
+    {
+      "case_id": "lingyu-ineq.077",
+      "collection": "lecture25",
+      "canonical_id": "lingyu-ineq.077",
+      "source_id": "pdf-da8c4742e92f254aa92a",
+      "title": "取整分组、小数部分与递减权的首尾配对",
+      "statement": "题目 设实数x ≥1，n 是正整数。证明：\n           ∑n   ∑n                                  {kx}         1\n                            ⌊kx⌋<    2k −1.\n                                  k=1        k=1\n\n其中⌊y⌋是不超过y 的最大整数，{y} = y −⌊y⌋。",
+      "proof": "记 \\(r_k=\\{kx\\},b_k=\\lfloor kx\\rfloor\\)。当 \\(x\\ge2\\) 时逐项成立；当 \\(x=1\\) 左侧为0。设 \\(1<x<2\\)，令 \\(t=x-1\\)。通分：\n\\[\n\\frac{r_k}{b_k}-\\frac1{2k-1}\n=w_k(r_k-x/2),\n\\quad\nw_k=\\frac{2k}{(2k-1)b_k}.\n\\]\n因为 \\(b_k\\) 递增且 \\(2k/(2k-1)\\) 递减，\\(w_k\\) 递减。\n\n按 \\(\\lfloor kt\\rfloor\\) 将下标分成极大连续组 \\(p,\\ldots,q\\)。组内 \\(r_k\\) 是递增等差数列；组首 \\(r_p\\le t\\)，组尾 \\(r_q<1\\)，故\n\\[\nr_p+r_q<t+1=x.\n\\]\n将组内下标首尾配对 \\(i+j=p+q\\)，有\n\\[\nr_i+r_j<x,\\quad r_i\\le r_j.\n\\]\n令 \\(d_i=r_i-x/2\\)，则 \\(d_i+d_j<0,d_i<0\\)。结合 \\(w_i\\ge w_j\\)，\n\\[\nw_id_i+w_jd_j\n=w_j(d_i+d_j)+(w_i-w_j)d_i<0.\n\\]\n奇数组的中间项也为负。逐组求和得到\n\\[\n\\sum_{k=1}^n\\frac{\\{kx\\}}{\\lfloor kx\\rfloor}\n<\n\\sum_{k=1}^n\\frac1{2k-1}.\n\\]\n\n取 \\(x=2-\\varepsilon\\)、\\(0<\\varepsilon<1/n\\)，左边趋于右边，故右侧是最佳上确界，但不取到。\n\n**迁移：** 不要把小数部分全局排序；保留原权重顺序，利用每个等整数部分区间内部的等差结构作首尾配对。",
+      "source_pages": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "prerequisites": [
+        "取整函数",
+        "小数部分",
+        "等整数部分分组",
+        "首尾配对"
+      ],
+      "tags": [
+        "取整",
+        "单调权重",
+        "区间配对",
+        "严格上界",
+        "锐性"
+      ],
+      "canonical_tags": [
+        "取整",
+        "单调权重",
+        "区间配对",
+        "最佳常数与锐性"
+      ],
+      "tag_themes": [
+        "局部放缩与比较",
+        "数论与整除",
+        "等号与最优性",
+        "组合、计数与极值"
+      ],
+      "motivation": "权重w_k递减与小数部分分组内递增相反；首尾配对时使两项d之和<0且d_i<0，再用w_i≥w_j。全局排序小数部分会丢失原k权重顺序，不能这样做。",
+      "obstacle": "小数部分 {kx} 不能全局排序；必须保留原权重顺序，按 ⌊(x−1)k⌋ 的等整数部分分组，在组内用等差首尾配对抵消递减权。",
+      "operations": [
+        {
+          "id": "discovery.lingyu-ineq.077.proof.01.op1",
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "取整分组、差式分解",
+            "operation": "记r_k={kx},b_k=⌊kx⌋；x≥2逐项成立，x=1左边0。1<x<2令t=x−1，则r_k/b_k−1/(2k−1)=w_k(r_k−x/2), w_k=2k/[(2k−1)b_k]递减。按⌊kt⌋分极大连续组p..q；组内r_k递增等差，r_p≤t,r_q<1,故r_p+r_q<x。",
+            "discovery": "配对i+j=p+q得r_i+r_j<x且r_i≤r_j；组内r_i−x/2的符号与大小受等差和组端点约束。",
+            "understanding": "全局排序小数部分不对；分组才匹配 floor(kx) 的跃变。"
+          }
+        },
+        {
+          "id": "discovery.lingyu-ineq.077.proof.01.op2",
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "递减权首尾配对、锐性",
+            "operation": "令d_i=r_i−x/2；r_i≤r_j, r_i+r_j<x 所以d_i≤d_j? 从而d_i<0,d_i+d_j<0。由w_i≥w_j得 w_i d_i+w_j d_j=w_j(d_i+d_j)+(w_i−w_j)d_i<0；奇数中间项也负。逐组求和，右侧Σ1/(2k−1)是严格上界。",
+            "discovery": "取x=2−ε,0<ε<1/n时左边趋于右边，故最佳上确界不取到。",
+            "understanding": "权重旧序列单调递减与小数部分在每个组内递增反向配对才可抵消。"
+          }
+        }
+      ],
+      "transfer": "遇到小数部分求和，不要全局排序；按等整数部分分组，组内等差结构作首尾配对，并检查权重 w_k 随 k 递减的方向。锐性常由端点极限得到。",
+      "boundary": "x≥1；x≥2时逐项成立，x=1左边为0。1<x<2令t=x−1分组；严格上界在x=2−ε，0<ε<1/n时趋于右端，但不取到。",
+      "exploration": "权重w_k递减与小数部分分组内递增相反；首尾配对时使两项d之和<0且d_i<0，再用w_i≥w_j。全局排序小数部分会丢失原k权重顺序，不能这样做。"
+    },
+    {
+      "case_id": "lingyu-ineq.079",
+      "collection": "lecture25",
+      "canonical_id": "lingyu-ineq.079",
+      "source_id": "pdf-da8c4742e92f254aa92a",
+      "title": "参数端点归约与前缀平方",
+      "statement": "题目 设0 ≤λ ≤2，0 < xi ≤a（i = 1, 2, . . . , n）。证明：\n                                  (\n                         n                                                           n   )2        ∑ (           )    + (n −1)λ ∑                          1 + (i −1)λ xi ≥2                  xi     .\n                                          2an\n                           i=1                                    i=1",
+      "proof": "令 \\(S_i=x_1+\\cdots+x_i\\)、\\(S=S_n\\)。由 \\(x_i\\le a\\)，\n\\[\nS\\le an,\\qquad S\\ge\\frac{S^2}{an}.\n\\]\n又\n\\[\nS_i^2-S_{i-1}^2\n=x_i(2S_{i-1}+x_i)\\le a(2i-1)x_i.\n\\]\n求和得\n\\[\n\\sum_{i=1}^n(2i-1)x_i\\ge\\frac{S^2}{a}.\n\\]\n原式两边关于 \\(\\lambda\\) 都是一次函数，且\n\\[\nF(\\lambda)=\\left(1-\\frac\\lambda2\\right)F(0)+\\frac\\lambda2F(2).\n\\]\n所以 \\(0\\le\\lambda\\le2\\) 时只需证明两个端点。上面的两条估计恰好分别对应 \\(\\lambda=0,2\\)，按非负权重组合即得原式。\n\n等号当且仅当所有 \\(x_i=a\\)。若 \\(n\\ge2,\\lambda>2\\)，取 \\(x_1=a,x_2=\\cdots=x_n=\\varepsilon a\\)，令 \\(\\varepsilon\\to0^+\\)，即可得到反例。因此参数上端点2是锐的。\n\n**推广：** 对 \\(0\\le x_i\\le a_i\\)，令 \\(A_i=\\sum_{j\\le i}a_j\\)，则\n\\[\n(\\sum x_i)^2\\le\\sum_i(2A_{i-1}+a_i)x_i.\n\\]\n这是前缀平方差的直接推广。",
+      "source_pages": [
+        8,
+        9,
+        10
+      ],
+      "prerequisites": [
+        "前缀和",
+        "前缀平方差",
+        "参数线性组合",
+        "端点归约"
+      ],
+      "tags": [
+        "端点化",
+        "前缀和",
+        "平方差",
+        "参数最优性",
+        "最佳常数"
+      ],
+      "canonical_tags": [
+        "端点化",
+        "前缀和",
+        "平方结构与配方",
+        "参数最优性",
+        "最佳常数与锐性"
+      ],
+      "tag_themes": [
+        "代数恒等式与平方结构",
+        "局部放缩与比较",
+        "归纳、递推与离散",
+        "等号与最优性"
+      ],
+      "motivation": "原式关于λ线性，所以验证0和2两个端点即足够；λ>2需另造反例。推广到x_i≤a_i时，前缀上界a_i被A_i=Σ_{j≤i}a_j替换，得到加权平方差下界。",
+      "obstacle": "原式关于 λ 线性，只需控制 λ∈[0,2] 的两个端点；端点估计来自前缀平方差，端点外有反例。",
+      "operations": [
+        {
+          "id": "discovery.lingyu-ineq.079.proof.01.op1",
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "前缀平方差、端点估计",
+            "operation": "令S_i=x_1+…+x_i,S=S_n；由x_i≤a得S≤an和S≥S²/(an)。又S_i²−S_{i−1}²=x_i(2S_{i−1}+x_i)≤a(2i−1)x_i；求和得Σ(2i−1)x_i≥S²/a。",
+            "discovery": "这两条分别给原式在λ=0与λ=2的端点界；前缀平方是端点的共同引擎。",
+            "understanding": "前缀上界a(2i−1)取等条件x_i=a；端点估计不直接覆盖λ区间内部。"
+          }
+        },
+        {
+          "id": "discovery.lingyu-ineq.079.proof.01.op2",
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "参数线性归约、锐性",
+            "operation": "原式关于λ是仿射：F(λ)=(1−λ/2)F(0)+(λ/2)F(2)。当0≤λ≤2两权重非负，端点成立即F(λ)≥0；等号当且仅当所有x_i=a。若n≥2,λ>2，取x_1=a,x_2=…=x_n=εa,ε→0得反例，故上界2锐。",
+            "discovery": "推广到0<x_i≤a_i时用A_i=Σ_{j≤i}a_j得(Σx_i)²≤Σ(2A_{i−1}+a_i)x_i。",
+            "understanding": "不能只在λ=0和λ=2检验而忽略λ<0或λ>2；反例只在λ>2出现。"
+          }
+        }
+      ],
+      "transfer": "目标关于参数 λ 为仿射时，只需检验端点；再检查端点外反例。前缀平方差是把 S_i²−S_{i−1}² 估成 a(2i−1)x_i 的通用工具。",
+      "boundary": "0≤λ≤2，0<x_i≤a；等号当且仅当所有x_i=a。n≥2,λ>2时取x1=a,其余εa并令ε→0得到反例，所以上端点2锐。λ=2以外的端点验证不可省。",
+      "exploration": "原式关于λ线性，所以验证0和2两个端点即足够；λ>2需另造反例。推广到x_i≤a_i时，前缀上界a_i被A_i=Σ_{j≤i}a_j替换，得到加权平方差下界。"
+    },
+    {
+      "case_id": "lingyu-ineq.083",
+      "collection": "lecture25",
+      "canonical_id": "lingyu-ineq.083",
+      "source_id": "pdf-5a6b33a37ea2d08e8f61",
+      "title": "部分和乘积：平方除以 x_k 与阶乘常数",
+      "statement": "题目.  设x1, . . . , xn 为正整数，证明\n                            √\n                 (1 + x1)(1 + x1 + x2) · · · (1 + x1 + · · · + xn) ≥   (n + 1)n+1x1 · · · xn.",
+      "proof": "设 \\(x_i\\) 为正整数，令\n\\[\nS_0=1,\\qquad S_k=1+x_1+\\cdots+x_k.\n\\]\n原式平方并除以 \\(\\prod x_k\\)，化为\n\\[\n\\prod_{k=1}^n\\frac{S_k^2}{x_k}\\ge(n+1)^{n+1}.\n\\]\n由于 \\(x_i\\ge1\\)，有 \\(S_{k-1}\\ge k\\)。又\n\\[\n\\frac{S_k^2}{x_k}\n=\\frac{(S_{k-1}+x_k)^2}{x_k}\n\\ge4S_{k-1}\\ge4k.\n\\]\n所以左边至少为 \\(4^nn!\\)。\n\n最后令 \\(c_m=(m/(m+1))^{m+1}\\)。对 \\(m\\ge2\\)，对 \\(m\\) 个 \\((m-1)/m\\) 与一个1使用AM-GM，得 \\(c_m>c_{m-1}\\)。而 \\(c_1=1/4\\)，故\n\\[\n\\frac{n!}{(n+1)^{n+1}}\n=\\prod_{k=1}^n\\left(\\frac{k}{k+1}\\right)^{k+1}\n\\ge4^{-n}.\n\\]\n从而 \\(4^nn!\\ge(n+1)^{n+1}\\)，结论成立。\n\n整数条件实际上只通过 \\(x_i\\ge1\\) 起作用，所以结论对任意实数 \\(x_i\\ge1\\) 也成立。\n\n更一般地，若 \\(S_0=s>0,x_i\\ge c_i>0\\)，则\n\\[\n\\boxed{\n\\prod_{k=1}^n\n\\frac{(s+x_1+\\cdots+x_k)^2}{x_k}\n\\ge4^n\\prod_{k=1}^n\\left(s+\\sum_{i<k}c_i\\right).\n}\n\\]\n这是可迁移的部分和乘积下界；右端未必是整体最优值，需另查等号能否同时实现。",
+      "source_pages": [
+        4,
+        5
+      ],
+      "prerequisites": [
+        "部分和平方",
+        "基本AM–GM",
+        "阶乘比较",
+        "参数推广"
+      ],
+      "tags": [
+        "部分和",
+        "AM–GM",
+        "阶乘衰减",
+        "乘积估计",
+        "锐性"
+      ],
+      "canonical_tags": [
+        "部分和",
+        "AM–GM",
+        "阶乘衰减",
+        "乘积估计",
+        "最佳常数与锐性"
+      ],
+      "tag_themes": [
+        "不等式与比较",
+        "生成函数、级数与积分",
+        "等号与最优性"
+      ],
+      "motivation": "整数条件可删成x_i≥1；下界4^n n!仍可能低于真实最优，不宜声称等号。c_m单调证明不等式的方向要分清：n!/(n+1)^{n+1}=∏c_k≥c_1^n=4^{-n}。",
+      "obstacle": "部分和乘积取平方后，需要把 S_{k−1} 的阶乘下界通过 S_k²/x_k≥4S_{k−1} 转成 4^n n!，再单独证明 4^n n!≥(n+1)^{n+1}。",
+      "operations": [
+        {
+          "id": "discovery.lingyu-ineq.083.proof.01.op1",
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "平方、部分和与阶乘下界",
+            "operation": "原式平方并除以∏x_k化为∏_{k=1}^n S_k²/x_k≥(n+1)^{n+1}, S_k=1+x_1+…+x_k。x_i≥1给S_{k−1}≥k；S_k²/x_k=(S_{k−1}+x_k)²/x_k≥4S_{k−1}≥4k，故左边≥4^n n!。",
+            "discovery": "把每项的相邻部分和结构化为4S_{k−1}，再用S_{k−1}≥k转成阶乘常数。",
+            "understanding": "整数只通过x_i≥1起作用，所以任意实数x_i≥1也成立。"
+          }
+        },
+        {
+          "id": "discovery.lingyu-ineq.083.proof.01.op2",
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "阶乘比较、c_m单调、推广",
+            "operation": "令c_m=(m/(m+1))^{m+1}；对m个(m−1)/m和一个1用AM–GM得c_m>c_{m−1}，c_1=1/4，所以n!/(n+1)^{n+1}=∏_{k=1}^n c_k≥4^{-n}，即4^n n!≥(n+1)^{n+1}。若S_0=s>0,x_i≥c_i>0，同法得∏(s+x_1+…+x_k)²/x_k≥4^n∏(s+Σ_{i<k}c_i)。",
+            "discovery": "结合两项下界得原式；推广中右端可能非最优，不能声称等号。",
+            "understanding": "c_m单调性由AM–GM得严格；取c1=1/4给出常数4^n。"
+          }
+        }
+      ],
+      "transfer": "把部分和平方除以当前项后用 AM–GM 得 4S_{k−1}，再用 S_{k−1}≥k 转为阶乘；阶乘与幂的比较可令 c_m 单调，或用乘积望远镜。",
+      "boundary": "x_i正整数时成立；证明只用到x_i≥1，因此任意实数x_i≥1亦成立。一般S0=s>0,x_i≥c_i>0的下界是4^n∏(s+Σ_{i<k}c_i)，但不声称整体最优。",
+      "exploration": "整数条件可删成x_i≥1；下界4^n n!仍可能低于真实最优，不宜声称等号。c_m单调证明不等式的方向要分清：n!/(n+1)^{n+1}=∏c_k≥c_1^n=4^{-n}。"
+    }
+  ],
+  "discovery_records": [
+    {
+      "id": "discovery.algebra100.096",
+      "occurrence_id": "algebra100.096",
+      "canonical_id": "algebra100.096",
+      "proof_ref": "algebra100.096",
+      "proof_sha256": "906a50751b5e87ab0526a1a9180f84b27715d7fd822bb78f4b79d0674aa081c5",
+      "statement_scope": "as_stated",
+      "source_ids": [
+        "pdf-6fab0f135c3df8e8ab2d"
+      ],
+      "title": "AM–GM 差的双中心方差界：对数余项、积分估计与最佳常数",
+      "tags": [
+        "AM–GM",
+        "均值比较",
+        "方差",
+        "积分估计",
+        "最佳常数"
+      ],
+      "canonical_tags": [
+        "AM–GM",
+        "均值比较",
+        "方差",
+        "积分与导数",
+        "最佳常数与锐性"
+      ],
+      "tag_themes": [
+        "不等式与比较",
+        "局部放缩与比较",
+        "生成函数、级数与积分",
+        "等号与最优性"
+      ],
+      "obstacle": "直接 AM–GM 只给 A≥G；要得到由方差控制的一阶差，需要选取带对数余项的辅助函数，并让不同中心分别消掉不同的一阶误差。",
+      "operations": [
+        {
+          "id": "discovery.algebra100.096.proof.01.op1",
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "对数余项、积分表示",
+            "operation": "令 D_c(x)=x−c−c ln(x/c)=∫_c^x (t−c)/t dt；在 m≤t≤M 得 (x−c)^2/(2M)≤D_c(x)≤(x−c)^2/(2m)。",
+            "discovery": "同一个 D_c 把 A−G 转成二阶余项：取 c=G 平均对数项为零；取 c=A 方差为 V 而 D_A(G)≥0。",
+            "understanding": "下界选 G、上界选 A 不是随意的：两个中心分别消掉一阶项。"
+          }
+        },
+        {
+          "id": "discovery.algebra100.096.proof.01.op2",
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "方差恒等式、加权平均",
+            "operation": "用c=G得 A−G=(1/n)ΣD_G(a_i)≥(V+(A−G)^2)/(2M)≥V/(2M)；用c=A得 A−G≤(1/n)ΣD_A(a_i)≤V/(2m)。",
+            "discovery": "两次中心选择夹出 V/(2M)≤A−G≤V/(2m)；取n=2,a1=m,a2=M得比值2/(√m+√M)^2。",
+            "understanding": "M/m→1时常数1/2不可改大；对数余项证明属于微积分拓展。"
+          }
+        }
+      ],
+      "transfer": "凡需用方差控制 A−G 的二阶差，可试辅助函数 D_c(x)=x−c−c ln(x/c)。选择使一阶项归零的中心；下界取几何平均，上界取算术平均，常能得到带 min/max 的最佳双侧界。",
+      "boundary": "需 0<a_i≤…≤a_n，V=0 时两端同时取等。a1=m,a2=M 的两点比值给出锐性：M/m→1 时两侧常数1/2均最佳。证明使用对数余项的积分，适合教师拓展/高年级，不是严格无微积分竞赛核心。",
+      "exploration": "不能把上下界都放在同一个中心：取G时平均对数项归零，取A时方差恰为V且多出非负D_A(G)。若减掉 D_A(G) 或换成相反方向会破坏界。",
+      "discovery_status": "AI reconstructed rationale; not historical attribution",
+      "teaching_status": "research hypothesis; no student evidence",
+      "independent_expert_review": false
+    },
+    {
+      "id": "discovery.algebra100.097",
+      "occurrence_id": "algebra100.097",
+      "canonical_id": "algebra100.097",
+      "proof_ref": "algebra100.097",
+      "proof_sha256": "d7847e721253b68600e801d8a07e6a4a7a3c5019831bd3956d5e0dcbb3d60051",
+      "statement_scope": "as_stated",
+      "source_ids": [
+        "pdf-6fab0f135c3df8e8ab2d"
+      ],
+      "title": "三角形加权正弦乘积：余切等斜率构造与唯一最大值",
+      "tags": [
+        "凹性",
+        "加权AM–GM",
+        "端点弦",
+        "等号条件",
+        "参数最优性"
+      ],
+      "canonical_tags": [
+        "凸性",
+        "AM–GM",
+        "端点化",
+        "等号条件",
+        "参数最优性"
+      ],
+      "tag_themes": [
+        "不等式与比较",
+        "对称、排序与凸性",
+        "局部放缩与比较",
+        "等号与最优性"
+      ],
+      "obstacle": "三角度量加权不同，不能直接套同一个 Jensen；必须构造与权匹配的比较角，并说明加权切线界的和恰为 S。",
+      "operations": [
+        {
+          "id": "discovery.algebra100.097.proof.01.op1",
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "余切与正弦凹性",
+            "operation": "令u=√(xyz/S)，取锐角α,β,γ使cotα=u/x等；由cot乘积恒等式证明α+β+γ=π，再用sin A≤sinα+cosα(A−α)=sinα[1+cotα(A−α)]。",
+            "discovery": "定义r_A=1+cotα(A−α)>0；凹性把sinA/sinα控制为r_A，从而把三正弦乘积化为带权r乘积。",
+            "understanding": "候选角由相等余切斜率u决定，切线界的加权和可望为S，这是构造的动机。"
+          }
+        },
+        {
+          "id": "discovery.algebra100.097.proof.01.op2",
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "加权AM–GM、等号",
+            "operation": "令r_A=1+cotα(A−α)，用加权AM–GM：r_A^xr_B^yr_C^z≤((xr_A+yr_B+zr_C)/S)^S=1；最后sin²α=xS/((x+y)(x+z))循环相乘。",
+            "discovery": "加权和= S+u[(A−α)+(B−β)+(C−γ)]=S，故上界成立且候选角达目标右端。",
+            "understanding": "等号当且仅当x cot A=y cot B=z cot C=u；r≥3时同法表明最大点满足w_i cotθ_i=λ且唯一。"
+          }
+        }
+      ],
+      "transfer": "带权角度极值可先找共同余切斜率 cot α=u/w_i，再用正弦凹性的切线界和加权AM–GM证明候选为全局最大。同样方法可用于 r≥3 个角和为 π 的加权问题。",
+      "boundary": "x,y,z>0，A+B+C=π，0<A,B,C<π。候选αβγ为锐角；等号当且仅当 x cot A=y cot B=z cot C=u。对 r≥3 个角和π的推广只直接证唯一最大，闭式只在三角形三权有显式u。",
+      "exploration": "正弦在(0,π)是凹的，切线给出上界且需要 r_A>0；加权AM–GM的和为 S 来自 x(A−α)+y(B−β)+z(C−γ)=0。不能直接用固定角 Jensen 代替。",
+      "discovery_status": "AI reconstructed rationale; not historical attribution",
+      "teaching_status": "research hypothesis; no student evidence",
+      "independent_expert_review": false
+    },
+    {
+      "id": "discovery.basic-ineq.168",
+      "occurrence_id": "basic-ineq.168",
+      "canonical_id": "basic-ineq.168",
+      "proof_ref": "basic-ineq.168",
+      "proof_sha256": "ac98584f864759134d682d2b0a583eda0e59bf2c508a6533ef2ce0544ccb6d1e",
+      "statement_scope": "as_stated",
+      "source_ids": [
+        "pdf-d2797797a4164f7f77bb"
+      ],
+      "title": "根式—有理式桥接与循环一项降界",
+      "tags": [
+        "局部有理式比较",
+        "逐项放缩",
+        "循环",
+        "排序",
+        "严格上界"
+      ],
+      "canonical_tags": [
+        "局部有理式比较",
+        "逐项放缩",
+        "循环",
+        "排序与有序",
+        "最佳常数与锐性"
+      ],
+      "tag_themes": [
+        "对称、排序与凸性",
+        "局部放缩与比较",
+        "等号与最优性"
+      ],
+      "obstacle": "根式项与有理式项不能逐项直接比较；右侧每项<4只给出12，还需用循环次序强迫至少一项≤1。",
+      "operations": [
+        {
+          "id": "discovery.basic-ineq.168.proof.01.op1",
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "根式—有理式桥接",
+            "operation": "由2(x²+y²)≥(x+y)²得x/√(2(x²+y²))≤x/(x+y)；通分差(4x²+y²)(x+y)−x(x²+4y²)=3x³+xy²+y(2x−y)²>0，故x/(x+y)<(4x²+y²)/(x²+4y²)。",
+            "discovery": "把根式项逐项换到同一循环形式的有理式项，循环求和得左侧严格不等式。",
+            "understanding": "桥接先于求和：两项结构不同但可逐项比较就能合并求和。"
+          }
+        },
+        {
+          "id": "discovery.basic-ineq.168.proof.01.op2",
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "循环排序、一项降界",
+            "operation": "每项(4x²+y²)/(x²+4y²)<4；若x≤y，该项≤1。三个循环比较x≤y,y≤z,z≤x至少一个成立，故至少一项≤1，其余两项<4，总和<9。",
+            "discovery": "从朴素上界12降到2·4+1=9，并保持严格不等号。",
+            "understanding": "不要声称每项都≤1；循环顺序只保证至少一项。"
+          }
+        }
+      ],
+      "transfer": "循环和的上界若看似 3B，可检查变量循环次序是否强迫至少一项降到 b，从而改进为 2B+b；先用一个逐项桥接比较两种不同形态。",
+      "boundary": "x,y,z>0。左侧严格不等式不可取等；右侧三项中至少一项≤1、其余每项<4，故总和<9。根式等号可在 x=y 时成立，但代到有理式比较仍有正差。",
+      "exploration": "单项<4只给上界12；真正有效的是三个循环比较中至少有一个如 x≤y，使对应项≤1。把该项误当总是<1会过度声称；严格总和<9。",
+      "discovery_status": "AI reconstructed rationale; not historical attribution",
+      "teaching_status": "research hypothesis; no student evidence",
+      "independent_expert_review": false
+    },
+    {
+      "id": "discovery.basic-ineq.169",
+      "occurrence_id": "basic-ineq.169",
+      "canonical_id": "basic-ineq.169",
+      "proof_ref": "basic-ineq.169",
+      "proof_sha256": "0b0615ac85441034c5063be1c3f6869fb813f33a550d757037e5c1a0d7310abb",
+      "statement_scope": "as_stated",
+      "source_ids": [
+        "pdf-d2797797a4164f7f77bb"
+      ],
+      "title": "根式循环和的对称中间界：平方差、排序与切比雪夫",
+      "tags": [
+        "平方差",
+        "排序",
+        "循环",
+        "均值比较",
+        "对称化"
+      ],
+      "canonical_tags": [
+        "平方结构与配方",
+        "排序与有序",
+        "循环",
+        "均值比较",
+        "对称性"
+      ],
+      "tag_themes": [
+        "代数恒等式与平方结构",
+        "对称、排序与凸性",
+        "局部放缩与比较"
+      ],
+      "obstacle": "根式和与有理式和看似无逐项次序；需要找一个在对称点取等的共同中间界，分别从两侧估计。",
+      "operations": [
+        {
+          "id": "discovery.basic-ineq.169.proof.01.op1",
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "共同中间界、平方差与排序",
+            "operation": "令q=ab+bc+ca,P=(a+b)(b+c)(c+a)=3q−abc。有理式差9/(2q)−Σ1/(a+bc)=1/(2q)Σ(a−b)(a−c)/(a+bc)；设a≥b≥c，c项非负，另两项合并为c(a−b)²(a+b−c+1)/[(a+bc)(b+ac)]≥0，故Σ1/(a+bc)≤9/(2q)。",
+            "discovery": "平方差[(a+b)(a+c)]²−4a(b+c)(a²+bc)=(a−b)²(a−c)²≥0给出1/[a√(2(a²+bc))]≥√((b+c)/(2a))/[(a+b)(a+c)]=u_aw_a。",
+            "understanding": "共同中间界9/(2q)由有理式侧上界和根式侧下界连起来。"
+          }
+        },
+        {
+          "id": "discovery.basic-ineq.169.proof.01.op2",
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "切比雪夫、AM–GM",
+            "operation": "a≥b≥c时u_a与w_a同序，由切比雪夫Σu_aw_a≥(1/3)(Σu_a)(Σw_a)；Σw_a=6/P，Πu_a=√(P/(8abc))。令t=(P/(8abc))^{1/6}≥1，得根式和≥12t/P。由P=8abct^6,q=abc(8t^6+1)/3，只需8t^6+1≥9t^5，AM–GM给8t^6+1≥9t^{16/3}≥9t^5。",
+            "discovery": "结合起来得到根式和≥9/(2q)≥有理式和；等号当且仅当a=b=c=1。",
+            "understanding": "排序可假设不妨；t≥1由abc≤1和P≥8abc。"
+          }
+        }
+      ],
+      "transfer": "两个循环和不能逐项比较时，寻找在对称点取等的共同中间界。平方差可把根式项化为 u_a w_a 的切比雪夫型乘积和。",
+      "boundary": "a,b,c>0且a+b+c=3；等号当且仅当a=b=c=1。中间界9/(2q)两侧都取等；排序 a≥b≥c 的证明无一般性损失。",
+      "exploration": "根式侧不是直接放缩到有理式；先平方差化成u_aw_a，再利用u与w同序用切比雪夫。t≥1来自P≥8abc（abc≤1）。最后AM–GM用8t^6+1≥9t^{16/3}≥9t^5。",
+      "discovery_status": "AI reconstructed rationale; not historical attribution",
+      "teaching_status": "research hypothesis; no student evidence",
+      "independent_expert_review": false
+    },
+    {
+      "id": "discovery.basic-ineq.172",
+      "occurrence_id": "basic-ineq.172",
+      "canonical_id": "basic-ineq.172",
+      "proof_ref": "basic-ineq.172",
+      "proof_sha256": "97beea68ff86bb5cca2fc9113193340807432c064223902180b92c88782223ec",
+      "statement_scope": "as_stated",
+      "source_ids": [
+        "pdf-4bb12ef9e9aeeb43081b"
+      ],
+      "title": "两两乘积换元与循环立方和",
+      "tags": [
+        "对称换元",
+        "三次恒等式",
+        "逐项放缩",
+        "循环",
+        "等号条件"
+      ],
+      "canonical_tags": [
+        "对称性",
+        "三次恒等式",
+        "逐项放缩",
+        "循环",
+        "等号条件"
+      ],
+      "tag_themes": [
+        "代数恒等式与平方结构",
+        "对称、排序与凸性",
+        "局部放缩与比较",
+        "等号与最优性"
+      ],
+      "obstacle": "循环分母 c(a+b) 的结构与两两乘积 ab,bc,ca 对应，直接通分原变量会很乱；要先换元再证循环立方和。",
+      "operations": [
+        {
+          "id": "discovery.basic-ineq.172.proof.01.op1",
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "两两乘积换元、通分",
+            "operation": "令x=ab,y=bc,z=ca（正数）；除abc后原式化为(x−z)/(y+z)+(y−x)/(z+x)+(z−y)/(x+y)。通分后正分母，分子为x³+y³+z³−x²z−y²x−z²y。",
+            "discovery": "分母结构对应两两乘积和，换元使循环分式成为统一立方和差。",
+            "understanding": "换元不是形式游戏：它使每个分母都变成x,y,z中两变量之和。"
+          }
+        },
+        {
+          "id": "discovery.basic-ineq.172.proof.01.op2",
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "三项AM–GM、等号",
+            "operation": "对每个循环项用x²z≤(2x³+z³)/3，相加得x²z+y²x+z²y≤x³+y³+z³；原式≥0，等号当且仅当x=y=z，即a=b=c。",
+            "discovery": "分子是标准的三次循环恒等结构；分母严格为正不改变符号。",
+            "understanding": "注意循环次序：x²z、y²x、z²y对应项不能换成反向循环。"
+          }
+        }
+      ],
+      "transfer": "分母结构提示换元：c(a+b) 对应两两乘积 ab 与 bc 的和。令 x=ab,y=bc,z=ca，可把循环分式变为关于 x,y,z 的立方和比较。",
+      "boundary": "a,b,c>0；两两乘积 x,y,z>0；等价于x³+y³+z³≥x²z+y²x+z²y，等号当且仅当x=y=z，即a=b=c。原题紧接172后的孤立推导式不算独立命题。",
+      "exploration": "换元x=ab,y=bc,z=ca是一一对应（正实数）。除以abc后分母变为y+z,z+x,x+y；分子三次项的方向应按循环顺序写，不能把x²z+y²x+z²y与反向的项混淆。",
+      "discovery_status": "AI reconstructed rationale; not historical attribution",
+      "teaching_status": "research hypothesis; no student evidence",
+      "independent_expert_review": false
+    },
+    {
+      "id": "discovery.basic-ineq.182",
+      "occurrence_id": "basic-ineq.182",
+      "canonical_id": "aops:20260823205341745571_1589",
+      "proof_ref": "basic-ineq.182",
+      "proof_sha256": "7a8316d0aac3fc9c18e7c5e7e7355707b295d09f30f085330fcb762f1ddba6ef",
+      "statement_scope": "as_stated",
+      "source_ids": [
+        "pdf-99ed978034c3e9084dda"
+      ],
+      "title": "四次根式的局部平方差与反向切比雪夫",
+      "tags": [
+        "平方差",
+        "排序",
+        "逐项放缩",
+        "根式补项",
+        "等号条件"
+      ],
+      "canonical_tags": [
+        "平方结构与配方",
+        "排序与有序",
+        "逐项放缩",
+        "根式补项",
+        "等号条件"
+      ],
+      "tag_themes": [
+        "代数恒等式与平方结构",
+        "多项式、根与单位根",
+        "对称、排序与凸性",
+        "局部放缩与比较",
+        "等号与最优性"
+      ],
+      "obstacle": "四次根式与倒数权重直接合并会失控；应先用局部平方差把四次根式压成分式，再用反向切比雪夫完成整体和。",
+      "operations": [
+        {
+          "id": "discovery.basic-ineq.182.proof.01.op1",
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "局部四次恒等式、根式比较",
+            "operation": "恒等式2(a²+b²)^3−(a+b)^4(a²−ab+b²)=(a−b)^4(a²+ab+b²)≥0，开四次方得四次根式≤(a²+b²)/(a+b)。",
+            "discovery": "把局部四次根式先压成分式，从而可以和1/(a+b)配对。",
+            "understanding": "关键是先局部后整体，不直接合并根号。"
+          }
+        },
+        {
+          "id": "discovery.basic-ineq.182.proof.01.op2",
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "反向切比雪夫",
+            "operation": "不妨a≥b≥c，令A=(a²+b²,b²+c²,c²+a²)，B=(1/(a+b),1/(b+c),1/(c+a))，两列反序；反向切比雪夫ΣA_iB_i≤(1/3)(ΣA_i)(ΣB_i)。因ΣA_i=2(a²+b²+c²)，得Σ(a²+b²)/(a+b)≤2/3(a²+b²+c²)Σ1/(a+b)。",
+            "discovery": "结合局部估计得到原式；等号当且仅当a=b=c。",
+            "understanding": "局部等号 a=b 与整体等号不同时？全部相等时同时成立，边界需分开说明。"
+          }
+        }
+      ],
+      "transfer": "先证明局部根式≤分式，再让分式与倒数权配对用反向切比雪夫。两步分开处理，比一上来整体估计更清晰。",
+      "boundary": "a,b,c>0；局部四次恒等式等号 a=b，反向切比雪夫等号需排序或全等；总等号当且仅当a=b=c。",
+      "exploration": "局部恒等式给出四次根式≤分式，但等号需要a=b；整体反向切比雪夫则决定和的上界。不能用排序后同序Chebyshev，方向正好相反。",
+      "discovery_status": "AI reconstructed rationale; not historical attribution",
+      "teaching_status": "research hypothesis; no student evidence",
+      "independent_expert_review": false
+    },
+    {
+      "id": "discovery.basic-ineq.189",
+      "occurrence_id": "basic-ineq.189",
+      "canonical_id": "basic-ineq.189",
+      "proof_ref": "basic-ineq.189",
+      "proof_sha256": "b4cef48b21a5f5832f5fd265175352f2e6eef0bc41107838dc48dd03100645ff",
+      "statement_scope": "as_stated",
+      "source_ids": [
+        "pdf-99ed978034c3e9084dda"
+      ],
+      "title": "带条件根式的参数配权：加权柯西与二次函数配方",
+      "tags": [
+        "加权柯西",
+        "约束代换",
+        "二次函数",
+        "最佳常数",
+        "参数最优性"
+      ],
+      "canonical_tags": [
+        "柯西不等式",
+        "约束代换",
+        "二次函数",
+        "最佳常数与锐性",
+        "参数最优性"
+      ],
+      "tag_themes": [
+        "不等式与比较",
+        "函数、迭代与值域",
+        "换元、归一化与平移",
+        "等号与最优性"
+      ],
+      "obstacle": "条件 a(c²−1)=b(b²+c²) 要化成 (a−b)c²=a+b³>0；根式前的系数 a,b² 不匹配，需要引入 λ=a/b 配权，再把 t=d² 的二次函数配方。",
+      "operations": [
+        {
+          "id": "discovery.basic-ineq.189.proof.01.op1",
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "约束变形、加权柯西、配方",
+            "operation": "由a(c²−1)=b(b²+c²)整理得(a−b)c²=a+b³>0，故a>b>0。令λ=a/b>1,t=d²；加权柯西(a√(1−t)+b²√(1+t))²≤(a²/λ+b⁴)(λ(1−t)+1+t)。乘t后(λ+1)t−(λ−1)t²≤(λ+1)²/[4(λ−1)]，且(a²/λ+b⁴)/(λ−1)=b²(a+b³)/(a−b)=b²c²。",
+            "discovery": "配权使柯西右端的两因子分别消掉1∓t；与约束比值 b²c²合并即得原式乘以常数的界。",
+            "understanding": "参数λ=a/b和t=d²把两个根式化成同一约束下的二次函数；a≤1未用可删除。"
+          }
+        },
+        {
+          "id": "discovery.basic-ineq.189.proof.01.op2",
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "锐性构造、删除冗余条件",
+            "operation": "取a=ε,b=ε²,c²=(1+ε⁵)/(1−ε),d=1/√2（满足d≤1但对足够小ε，a≤1成立），令ε→0+；左侧除以(a+b)c的比值趋于1/2。",
+            "discovery": "说明即使完全不用a≤1、只保留由条件推出的a>b>0，常数1/2仍然最佳，故不能改大。",
+            "understanding": "不要把a≤1误当必要条件；锐性序列依赖ε的尺度。"
+          }
+        }
+      ],
+      "transfer": "含约束的二项根式，可用约束消去 c²，再设 λ=a/b、t=d² 把根式写成两项并配权柯西；配权应让两项分别消掉 t 和 1−t。",
+      "boundary": "原条件a≤1在证明中完全未用，可以删除；由条件仍推出a>b>0，0<d≤1。常数1/2最佳：取a=ε,b=ε²,c²=(1+ε⁵)/(1−ε),d=1/√2，ε→0+达到1/2。",
+      "exploration": "先用条件看到a>b>0，才可设λ=a/b>1；配方中的二次函数最大值取在t=(λ+1)/(2(λ−1))，需确保在允许区间。条件a≤1删除后常数仍锐，说明原条件非必要。",
+      "discovery_status": "AI reconstructed rationale; not historical attribution",
+      "teaching_status": "research hypothesis; no student evidence",
+      "independent_expert_review": false
+    },
+    {
+      "id": "discovery.lingyu-ineq.077",
+      "occurrence_id": "lingyu-ineq.077",
+      "canonical_id": "lingyu-ineq.077",
+      "proof_ref": "lingyu-ineq.077",
+      "proof_sha256": "43f40fd5e60ef3106df4ea121b16064c920266359ad8b3cc6f1b4a4552d2ad54",
+      "statement_scope": "as_stated",
+      "source_ids": [
+        "pdf-da8c4742e92f254aa92a"
+      ],
+      "title": "取整分组、小数部分与递减权的首尾配对",
+      "tags": [
+        "取整",
+        "单调权重",
+        "区间配对",
+        "严格上界",
+        "锐性"
+      ],
+      "canonical_tags": [
+        "取整",
+        "单调权重",
+        "区间配对",
+        "最佳常数与锐性"
+      ],
+      "tag_themes": [
+        "局部放缩与比较",
+        "数论与整除",
+        "等号与最优性",
+        "组合、计数与极值"
+      ],
+      "obstacle": "小数部分 {kx} 不能全局排序；必须保留原权重顺序，按 ⌊(x−1)k⌋ 的等整数部分分组，在组内用等差首尾配对抵消递减权。",
+      "operations": [
+        {
+          "id": "discovery.lingyu-ineq.077.proof.01.op1",
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "取整分组、差式分解",
+            "operation": "记r_k={kx},b_k=⌊kx⌋；x≥2逐项成立，x=1左边0。1<x<2令t=x−1，则r_k/b_k−1/(2k−1)=w_k(r_k−x/2), w_k=2k/[(2k−1)b_k]递减。按⌊kt⌋分极大连续组p..q；组内r_k递增等差，r_p≤t,r_q<1,故r_p+r_q<x。",
+            "discovery": "配对i+j=p+q得r_i+r_j<x且r_i≤r_j；组内r_i−x/2的符号与大小受等差和组端点约束。",
+            "understanding": "全局排序小数部分不对；分组才匹配 floor(kx) 的跃变。"
+          }
+        },
+        {
+          "id": "discovery.lingyu-ineq.077.proof.01.op2",
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "递减权首尾配对、锐性",
+            "operation": "令d_i=r_i−x/2；r_i≤r_j, r_i+r_j<x 所以d_i≤d_j? 从而d_i<0,d_i+d_j<0。由w_i≥w_j得 w_i d_i+w_j d_j=w_j(d_i+d_j)+(w_i−w_j)d_i<0；奇数中间项也负。逐组求和，右侧Σ1/(2k−1)是严格上界。",
+            "discovery": "取x=2−ε,0<ε<1/n时左边趋于右边，故最佳上确界不取到。",
+            "understanding": "权重旧序列单调递减与小数部分在每个组内递增反向配对才可抵消。"
+          }
+        }
+      ],
+      "transfer": "遇到小数部分求和，不要全局排序；按等整数部分分组，组内等差结构作首尾配对，并检查权重 w_k 随 k 递减的方向。锐性常由端点极限得到。",
+      "boundary": "x≥1；x≥2时逐项成立，x=1左边为0。1<x<2令t=x−1分组；严格上界在x=2−ε，0<ε<1/n时趋于右端，但不取到。",
+      "exploration": "权重w_k递减与小数部分分组内递增相反；首尾配对时使两项d之和<0且d_i<0，再用w_i≥w_j。全局排序小数部分会丢失原k权重顺序，不能这样做。",
+      "discovery_status": "AI reconstructed rationale; not historical attribution",
+      "teaching_status": "research hypothesis; no student evidence",
+      "independent_expert_review": false
+    },
+    {
+      "id": "discovery.lingyu-ineq.079",
+      "occurrence_id": "lingyu-ineq.079",
+      "canonical_id": "lingyu-ineq.079",
+      "proof_ref": "lingyu-ineq.079",
+      "proof_sha256": "6b143857537df39b2d20d654ac34b2f9459793b84a2773e92350260ddceabac2",
+      "statement_scope": "as_stated",
+      "source_ids": [
+        "pdf-da8c4742e92f254aa92a"
+      ],
+      "title": "参数端点归约与前缀平方",
+      "tags": [
+        "端点化",
+        "前缀和",
+        "平方差",
+        "参数最优性",
+        "最佳常数"
+      ],
+      "canonical_tags": [
+        "端点化",
+        "前缀和",
+        "平方结构与配方",
+        "参数最优性",
+        "最佳常数与锐性"
+      ],
+      "tag_themes": [
+        "代数恒等式与平方结构",
+        "局部放缩与比较",
+        "归纳、递推与离散",
+        "等号与最优性"
+      ],
+      "obstacle": "原式关于 λ 线性，只需控制 λ∈[0,2] 的两个端点；端点估计来自前缀平方差，端点外有反例。",
+      "operations": [
+        {
+          "id": "discovery.lingyu-ineq.079.proof.01.op1",
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "前缀平方差、端点估计",
+            "operation": "令S_i=x_1+…+x_i,S=S_n；由x_i≤a得S≤an和S≥S²/(an)。又S_i²−S_{i−1}²=x_i(2S_{i−1}+x_i)≤a(2i−1)x_i；求和得Σ(2i−1)x_i≥S²/a。",
+            "discovery": "这两条分别给原式在λ=0与λ=2的端点界；前缀平方是端点的共同引擎。",
+            "understanding": "前缀上界a(2i−1)取等条件x_i=a；端点估计不直接覆盖λ区间内部。"
+          }
+        },
+        {
+          "id": "discovery.lingyu-ineq.079.proof.01.op2",
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "参数线性归约、锐性",
+            "operation": "原式关于λ是仿射：F(λ)=(1−λ/2)F(0)+(λ/2)F(2)。当0≤λ≤2两权重非负，端点成立即F(λ)≥0；等号当且仅当所有x_i=a。若n≥2,λ>2，取x_1=a,x_2=…=x_n=εa,ε→0得反例，故上界2锐。",
+            "discovery": "推广到0<x_i≤a_i时用A_i=Σ_{j≤i}a_j得(Σx_i)²≤Σ(2A_{i−1}+a_i)x_i。",
+            "understanding": "不能只在λ=0和λ=2检验而忽略λ<0或λ>2；反例只在λ>2出现。"
+          }
+        }
+      ],
+      "transfer": "目标关于参数 λ 为仿射时，只需检验端点；再检查端点外反例。前缀平方差是把 S_i²−S_{i−1}² 估成 a(2i−1)x_i 的通用工具。",
+      "boundary": "0≤λ≤2，0<x_i≤a；等号当且仅当所有x_i=a。n≥2,λ>2时取x1=a,其余εa并令ε→0得到反例，所以上端点2锐。λ=2以外的端点验证不可省。",
+      "exploration": "原式关于λ线性，所以验证0和2两个端点即足够；λ>2需另造反例。推广到x_i≤a_i时，前缀上界a_i被A_i=Σ_{j≤i}a_j替换，得到加权平方差下界。",
+      "discovery_status": "AI reconstructed rationale; not historical attribution",
+      "teaching_status": "research hypothesis; no student evidence",
+      "independent_expert_review": false
+    },
+    {
+      "id": "discovery.lingyu-ineq.083",
+      "occurrence_id": "lingyu-ineq.083",
+      "canonical_id": "lingyu-ineq.083",
+      "proof_ref": "lingyu-ineq.083",
+      "proof_sha256": "3dd33cdb99571763893f23622dbf5af6214e63772dda05c145642df1e3ec6d2a",
+      "statement_scope": "as_stated",
+      "source_ids": [
+        "pdf-5a6b33a37ea2d08e8f61"
+      ],
+      "title": "部分和乘积：平方除以 x_k 与阶乘常数",
+      "tags": [
+        "部分和",
+        "AM–GM",
+        "阶乘衰减",
+        "乘积估计",
+        "锐性"
+      ],
+      "canonical_tags": [
+        "部分和",
+        "AM–GM",
+        "阶乘衰减",
+        "乘积估计",
+        "最佳常数与锐性"
+      ],
+      "tag_themes": [
+        "不等式与比较",
+        "生成函数、级数与积分",
+        "等号与最优性"
+      ],
+      "obstacle": "部分和乘积取平方后，需要把 S_{k−1} 的阶乘下界通过 S_k²/x_k≥4S_{k−1} 转成 4^n n!，再单独证明 4^n n!≥(n+1)^{n+1}。",
+      "operations": [
+        {
+          "id": "discovery.lingyu-ineq.083.proof.01.op1",
+          "role": "breakthrough",
+          "four_dimensions": {
+            "knowledge": "平方、部分和与阶乘下界",
+            "operation": "原式平方并除以∏x_k化为∏_{k=1}^n S_k²/x_k≥(n+1)^{n+1}, S_k=1+x_1+…+x_k。x_i≥1给S_{k−1}≥k；S_k²/x_k=(S_{k−1}+x_k)²/x_k≥4S_{k−1}≥4k，故左边≥4^n n!。",
+            "discovery": "把每项的相邻部分和结构化为4S_{k−1}，再用S_{k−1}≥k转成阶乘常数。",
+            "understanding": "整数只通过x_i≥1起作用，所以任意实数x_i≥1也成立。"
+          }
+        },
+        {
+          "id": "discovery.lingyu-ineq.083.proof.01.op2",
+          "role": "support",
+          "four_dimensions": {
+            "knowledge": "阶乘比较、c_m单调、推广",
+            "operation": "令c_m=(m/(m+1))^{m+1}；对m个(m−1)/m和一个1用AM–GM得c_m>c_{m−1}，c_1=1/4，所以n!/(n+1)^{n+1}=∏_{k=1}^n c_k≥4^{-n}，即4^n n!≥(n+1)^{n+1}。若S_0=s>0,x_i≥c_i>0，同法得∏(s+x_1+…+x_k)²/x_k≥4^n∏(s+Σ_{i<k}c_i)。",
+            "discovery": "结合两项下界得原式；推广中右端可能非最优，不能声称等号。",
+            "understanding": "c_m单调性由AM–GM得严格；取c1=1/4给出常数4^n。"
+          }
+        }
+      ],
+      "transfer": "把部分和平方除以当前项后用 AM–GM 得 4S_{k−1}，再用 S_{k−1}≥k 转为阶乘；阶乘与幂的比较可令 c_m 单调，或用乘积望远镜。",
+      "boundary": "x_i正整数时成立；证明只用到x_i≥1，因此任意实数x_i≥1亦成立。一般S0=s>0,x_i≥c_i>0的下界是4^n∏(s+Σ_{i<k}c_i)，但不声称整体最优。",
+      "exploration": "整数条件可删成x_i≥1；下界4^n n!仍可能低于真实最优，不宜声称等号。c_m单调证明不等式的方向要分清：n!/(n+1)^{n+1}=∏c_k≥c_1^n=4^{-n}。",
+      "discovery_status": "AI reconstructed rationale; not historical attribution",
+      "teaching_status": "research hypothesis; no student evidence",
+      "independent_expert_review": false
+    }
+  ],
+  "source_review": {
+    "algebra100.096": "Algebra_96-100.pdf, pages 2-4",
+    "algebra100.097": "Algebra_96-100.pdf, pages 4-6",
+    "basic-ineq.168": "不等式基础真题训练161-170_深度解析.pdf, pages 11-13",
+    "basic-ineq.169": "不等式基础真题训练161-170_深度解析.pdf, pages 13-16",
+    "basic-ineq.172": "不等式基础真题训练171-180_深度解析.pdf, pages 3-4",
+    "basic-ineq.182": "Inequalities_181-190_Analysis.pdf, pages 3-4",
+    "basic-ineq.189": "Inequalities_181-190_Analysis.pdf, pages 11-13",
+    "lingyu-ineq.077": "lingyu_76_80.pdf, pages 3-6",
+    "lingyu-ineq.079": "lingyu_76_80.pdf, pages 8-10",
+    "lingyu-ineq.083": "lingyu81_85_revised.pdf, pages 4-5"
+  },
+  "identity_notes": {
+    "algebra100.096": "保留原 occurrence 的 canonical_candidate_id=algebra100.096；未改题面、来源或身份。",
+    "algebra100.097": "保留原 occurrence 的 canonical_candidate_id=algebra100.097；未改题面、来源或身份。",
+    "basic-ineq.168": "保留原 occurrence 的 canonical_candidate_id=basic-ineq.168；未改题面、来源或身份。",
+    "basic-ineq.169": "保留原 occurrence 的 canonical_candidate_id=basic-ineq.169；未改题面、来源或身份。",
+    "basic-ineq.172": "保留原 occurrence 的 canonical_candidate_id=basic-ineq.172；未改题面、来源或身份。",
+    "basic-ineq.182": "保留原 occurrence 的 canonical_candidate_id=aops:20260823205341745571_1589；未改题面、来源或身份。",
+    "basic-ineq.189": "保留原 occurrence 的 canonical_candidate_id=basic-ineq.189；未改题面、来源或身份。",
+    "lingyu-ineq.077": "保留原 occurrence 的 canonical_candidate_id=lingyu-ineq.077；未改题面、来源或身份。",
+    "lingyu-ineq.079": "保留原 occurrence 的 canonical_candidate_id=lingyu-ineq.079；未改题面、来源或身份。",
+    "lingyu-ineq.083": "保留原 occurrence 的 canonical_candidate_id=lingyu-ineq.083；未改题面、来源或身份。"
+  },
+  "review_policy": {
+    "mathematical_review": "AI independent re-derivation in report batch-06; elementary or calculus-based proofs as marked; exact identities and equality boundaries retained",
+    "independent_expert_review": false,
+    "source_attribution": "Preserve uploaded source identity and original_source; no new external contest attribution."
+  },
+  "computational_checks": {
+    "batch06": "The source memo reports per-question random numerical spot checks passed; numerical checks do not replace proof. No separate source JSON was supplied; this structured file is a faithful transcription of the MD delivery by the local agent."
+  }
+}

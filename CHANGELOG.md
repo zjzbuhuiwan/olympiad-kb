@@ -1,3 +1,10 @@
+## 2.33.1 — 2026-12-25（本地中间版）
+
+- 纳入原342题研究批次06十题：lecture25 10 条 pending_review → reviewed_ai，写入 AI 独立复导证明并绑定来源页。
+- 新增10条发现档案、20条四维操作和结构化交付档 `342-research-batch-06.json`；标签复用现有502项、方法数不变。
+- 直接证明 190→200（lecture25 103），默认可见 206→216；发现档案 193→203，四维操作 481→501。
+- 详见 `docs/content-review-v234.md` 与 `docs/research-batch-06.md`。
+
 ## 2.33.0 — 2026-12-25
 
 - 归档第四篇深度研究备忘录 `docs/deep-research-followup-04.md`：p-adic 轮廓 Lipschitz 正则性与相邻差分、循环群算子分类、Legendre 基变换精确行列式。
