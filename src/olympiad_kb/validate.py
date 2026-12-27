@@ -51,6 +51,8 @@ def collect_counts():
     _disc = store.read_json(paths.RESEARCH / "lecture-imports" / "discovery" / "manifest.json")["counts"]
     from . import collection_stage
     staged = collection_stage.stats()
+    from .study import profiles
+    study_rows = [p for p,_ in profiles()]
     return {
         **{"staged_collection_" + k: v for k,v in staged.items()},
         "knowledge_nodes": len(k),
@@ -69,6 +71,9 @@ def collect_counts():
         "research_supplements": len(supp),
         "history_pages": len(hp),
         "history_index_entries": len(hi),
+        "study_records": len(study_rows),
+        "study_prerequisites_proposed": sum(p["prerequisite_status"]=="ai_proposed" for p in study_rows),
+        "study_followups": sum(len(p["followups"]) for p in study_rows),
         "lecture_import_cases": lec_counts["cases"],
         "lecture_import_sources": lec_counts["sources"],
         "lecture_import_issues": lec_counts["issues"],
@@ -272,6 +277,11 @@ def run(mode: str = "dev"):
         errors.extend("lecture discovery: " + e for e in _dv["errors"][:20])
 
     from . import collection_stage
+    from . import study
+    try:
+        study.verify()
+    except (KeyError, ValueError, OSError) as exc:
+        errors.append("study cross-reference: " + str(exc))
     _cv = collection_stage.verify()
     if not _cv["ok"]:
         errors.extend("staged collection: " + e for e in _cv["errors"][:20])

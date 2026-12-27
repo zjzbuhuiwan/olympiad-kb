@@ -1,9 +1,9 @@
 ---
 name: olympiad-kb
-description: 查询 Olympiad-KB v2.33.1 中学数学竞赛知识库：原始题库与出处、数之谜评分、通用知识与教学操作、代数不等式方法目录（115 节）、246 道不等式研究案例（289 条推导）、36 份方法档案、342 个讲义导入题号位置（200 条直接证明、16 条引用主解，默认 216 条可见）、203 份数学发现档案（501 条四维操作、502 标签、19 份跨题方法），以及王永喜 400 题暂存层（18 份复导/发现记录、43 条操作）。用于撰写/修订/评审竞赛数学解析、比较候选解法、判断先修与认知障碍、设计脚手架、查来源与审核状态；按需渐进检索，严格区分数学证明、教学假设与学生证据。
+description: 查询 Olympiad-KB v2.37.0 中学数学竞赛知识库：原始题库与出处、数之谜评分、通用知识与教学操作、代数不等式方法目录（115 节）、246 道不等式研究案例（289 条推导）、36 份方法档案、342 个讲义导入题号位置（264 条直接证明、17 条引用主解，默认 281 条可见）、271 份数学发现档案（715 条四维操作、502 标签、31 份跨题方法），以及王永喜 400 题暂存层（122 份复导/发现记录、251 条操作）。用于撰写/修订/评审竞赛数学解析、比较候选解法、判断先修与认知障碍、设计脚手架、查来源与审核状态；按需渐进检索，严格区分数学证明、教学假设与学生证据。
 ---
 
-# Olympiad-KB v2.33.1 · 轻量 Skill 入口
+# Olympiad-KB v2.37.0 · 轻量 Skill 入口
 
 本 Skill 不内嵌数据，只说明如何调用同一个仓库里的知识库。**先确认版本，再按需检索，不要一次加载整个数据目录。**
 
@@ -12,7 +12,7 @@ description: 查询 Olympiad-KB v2.33.1 中学数学竞赛知识库：原始题�
 设仓库根目录为 `$S`（含 `manifest.json`、`kb.py` 的目录；本文件在 `$S/skills/olympiad-kb/`）。
 
 ```bash
-cat "$S/manifest.json"                   # version（当前 2.33.1）、counts、files 指纹
+cat "$S/manifest.json"                   # version（当前 2.37.0）、counts、files 指纹
 python3 "$S/kb.py" stats                 # 实时数据规模；不要依赖本文写死的计数
 python3 "$S/kb.py" validate              # dev：结构/引用（快）
 python3 "$S/kb.py" validate --release    # 发布：counts + 全文件指纹
@@ -93,7 +93,7 @@ python3 "$S/tools/build_database.py"    # 从 sources/ 两份原始 DB 重建（
 | 来源指纹 | `sources/manifest.json` |
 | 架构与字段合同 | `docs/architecture.md` |
 
-**当前清单规模（v2.33.1；以 `manifest.json`/`kb.py stats` 为准）**：原始题库 22,798；知识 35；教学 39/48/82；方法目录 115 节；研究案例 246 / 推导 289 / 操作 723 / 方法档案 36；讲义导入位置 342 / 38 来源 / 80 问题 / 9 修订线索；**直接证明 200 + 引用主解 16 = 默认可见 216**；发现档案 203 / 四维操作 501 / 标签 502 / 跨题方法 19；王永喜暂存 400 / 18 条复导与研究记录 / 43 操作 / 4 暂存 issues + 43 分类 issues（分列）（以 manifest counts 为准）。
+**当前清单规模（v2.37.0；以 `manifest.json`/`kb.py stats` 为准）**：原始题库 22,798；知识 35；教学 39/48/82；方法目录 115 节；研究案例 246 / 推导 289 / 操作 723 / 方法档案 36；讲义导入位置 342 / 38 来源 / 80 问题 / 9 修订线索；**直接证明 264 + 引用主解 17 = 默认可见 281**；发现档案 271 / 四维操作 715 / 标签 502 / 跨题方法 31；王永喜暂存 400 / 122 条复导与研究记录 / 251 操作 / 4 暂存 issues + 43 分类 issues（分列）（以 manifest counts 为准）。
 
 **开发/修改**本知识库前先读根目录 `AGENTS.md`：一题一文件、稳定 ID、原始资料只读、改后 `python3 tools/update_manifest.py` + `python3 kb.py validate --release` + tests。
 
@@ -114,3 +114,33 @@ python3 tools/build_release.py --out <输出目录>   # offline.zip + sqlite + S
 ```
 
 SQLite 快照包含 `wang400_cases`、`wang400_research`、`wang400_links`、`wang400_issues` 与 `wang400_collection`，并在 `meta.snapshot_table_counts` 给出实际表行数；`wang400_*` 均为 research_only，不进入 `lecture_trusted_cases`。`meta.generated` 为构建当日日期。
+
+## 教学与研究联查（v2.34）
+
+在仓库根目录运行。查询返回证明版本、作用范围和方法引用，附加 --full 时返回对应研究记录。课堂提示为 AI 假设。unknown 表示没有明确的最低先修标注，不代表零先修。研究层候选不能代替默认主解，须回到原题和对应版本核对条件。
+
+```bash
+python kb.py study --coverage
+python kb.py study --gaps pending --scope lecture_discovery --limit 50
+python kb.py study --gaps prerequisites --limit 100
+python kb.py study --prerequisite 均值不等式
+python kb.py study --followups
+python kb.py study lingyu-ineq.084 --full
+python kb.py collection filter --tag 对称 --tag 分式 --research no
+python kb.py collection filter --verdict same_statement
+python kb.py collection case wang400.v1.069
+```
+
+王永喜的 classification.provenance 保留所有筛查结果，包括已排除项。source_id 只能用于追踪相似候选，不能自动填入原始出处。详见 docs/content-review-v234.md。
+
+## 版本条件与覆盖率（v2.35）
+
+按分册查看 study --coverage。default_visible 含引用主解，research_positions 按收录位置去重，version_only 只能引用明确题面。遇到 basic-ineq.189、lingyu-ineq.090、lingyu-ineq.091、mock-20261107.001，先用 python kb.py lecture proof-versions 加完整题号查条件。模拟卷第三题已有初等证明及两种计数口径，见 docs/v235-mathematics.md。教学档案 previous_v234 仅供追溯，使用当前层的最低先修。
+
+## v2.36 复核队列
+
+study --gaps pending 按收录位置列出状态待审且无研究档案的题目。study --gaps prerequisites 按证明版本列出缺少先修标注的档案。两者支持关键词、--scope、--id 与 --limit。解答稿须先核对独立题面。代数 043 有跨册引用，041 与 044 的条件说明见 docs/content-review-v236.md。教学先修均为 AI 建议，尚无学生实证。
+
+## v2.37 题集同题复用
+
+王永喜题集已有 122 条暂存复导，另有 3 条等价引用。用 python kb.py collection case wang400.v1.096 查看链接和目标证明，仍按研究区记录处理。讲义代数 029 与 060 新增主解。study --gaps pending 会在有证据时列出题面核查提示。全部 393 份研究档案具备 AI 先修建议，其必要性及课堂效果均待复核。

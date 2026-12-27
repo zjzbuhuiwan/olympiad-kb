@@ -1,0 +1,82 @@
+{
+  "schema": "olympiad-kb/342-research-batch-index@1",
+  "batch_id": "v2.34.0-342-batch-05",
+  "base_version": "2.33.0",
+  "target_version": "2.34.0",
+  "scope": "original_342_lecture_occurrences",
+  "records": [
+    {
+      "case_id": "algebra100.096",
+      "collection": "lecture25",
+      "source_id": "pdf-6fab0f135c3df8e8ab2d",
+      "source_pages": [
+        2,
+        3,
+        4
+      ],
+      "discovery_id": "discovery.algebra100.096",
+      "proof_sha256": "f36badd9f154fbece53c4da8b671fea8fdc58e971a29c9a6b6cf7da6f1228a99"
+    },
+    {
+      "case_id": "algebra100.097",
+      "collection": "lecture25",
+      "source_id": "pdf-6fab0f135c3df8e8ab2d",
+      "source_pages": [
+        4,
+        5,
+        6
+      ],
+      "discovery_id": "discovery.algebra100.097",
+      "proof_sha256": "23a91f77e9642f449ee3e70ef71f3fd6ca781ac1f6c3713f1850eed9e20ae7bb"
+    },
+    {
+      "case_id": "basic-ineq.168",
+      "collection": "lecture25",
+      "source_id": "pdf-d2797797a4164f7f77bb",
+      "source_pages": [
+        11,
+        12,
+        13
+      ],
+      "discovery_id": "discovery.basic-ineq.168",
+      "proof_sha256": "2f6cc7eca4f43b24681349a6046b09c0ad23cdb919cda12e055807e76e689624"
+    },
+    {
+      "case_id": "basic-ineq.172",
+      "collection": "lecture25",
+      "source_id": "pdf-4bb12ef9e9aeeb43081b",
+      "source_pages": [
+        3,
+        4
+      ],
+      "discovery_id": "discovery.basic-ineq.172",
+      "proof_sha256": "21aa835a3c754f2999930d1cfa7d7211625141ad4bcb564e1b4433380d073478"
+    },
+    {
+      "case_id": "lingyu-ineq.079",
+      "collection": "lecture25",
+      "source_id": "pdf-da8c4742e92f254aa92a",
+      "source_pages": [
+        8,
+        9,
+        10
+      ],
+      "discovery_id": "discovery.lingyu-ineq.079",
+      "proof_sha256": "a11d00871bf024de4640c367e37022ead3d0498a3623883be9317dda7be08652"
+    },
+    {
+      "case_id": "lingyu-ineq.088",
+      "collection": "lecture25",
+      "source_id": "pdf-2af0233a037fe5758457",
+      "source_pages": [
+        5,
+        6,
+        7
+      ],
+      "discovery_id": "discovery.lingyu-ineq.088",
+      "proof_sha256": "84cf2f77d928f6e406448f96559bd4e2c860871d56bc0e9d14f64cf68be8240b"
+    }
+  ],
+  "review_policy": "reviewed_ai, no independent expert review",
+  "document": "docs/v234-lecture.md"
+}

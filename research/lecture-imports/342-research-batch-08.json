@@ -1,0 +1,532 @@
+{
+  "schema": "olympiad-kb/342-research-batch-index@1",
+  "batch_id": "v2.36.0-342-batch-08",
+  "base_version": "2.35.0",
+  "target_version": "2.36.0",
+  "scope": "original_342_lecture_occurrences",
+  "records": [
+    {
+      "case_id": "lecture24.complex61_80.063",
+      "collection": "lecture24",
+      "source_id": "lecture-35f4139e7665f6f4",
+      "source_locator": {
+        "page_start": 8,
+        "page_end": 9,
+        "granularity": "page_range_may_include_preface_or_summary"
+      },
+      "discovery_id": "discovery.lecture24.complex61_80.063.proof.01",
+      "proof_ref": "lecture24.complex61_80.063.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "fdd961f0594e11feac8a0a82fd264637efc216e6aad715b5a271e1ca24c6caca",
+      "statement_sha256": "8823a8664614c6348e363fe3b7dacbf7069bf727eae0a15faa3b79637b7b370d"
+    },
+    {
+      "case_id": "lecture24.complex61_80.065",
+      "collection": "lecture24",
+      "source_id": "lecture-35f4139e7665f6f4",
+      "source_locator": {
+        "page_start": 14,
+        "page_end": 17,
+        "granularity": "page_range_may_include_preface_or_summary"
+      },
+      "discovery_id": "discovery.lecture24.complex61_80.065.proof.01",
+      "proof_ref": "lecture24.complex61_80.065.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "6fc821386fa5c9df0d9c41b65ebcb54c81e9ec9436f928fbf2774080f4317d76",
+      "statement_sha256": "173af298c5c88329d81767ac9191422b0592fd3a5d42f2c68aed1d6ff07fb007"
+    },
+    {
+      "case_id": "lecture24.complex61_80.066",
+      "collection": "lecture24",
+      "source_id": "lecture-35f4139e7665f6f4",
+      "source_locator": {
+        "page_start": 18,
+        "page_end": 20,
+        "granularity": "page_range_may_include_preface_or_summary"
+      },
+      "discovery_id": "discovery.lecture24.complex61_80.066.proof.01",
+      "proof_ref": "lecture24.complex61_80.066.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "120db8ec1884145dd30f51b9f114ea797845e9017c03c3cdd44bf6179024a115",
+      "statement_sha256": "1569adce70f6e06fd4c262fb11787b0008e53c68854b545fda8dc63e654a34e8"
+    },
+    {
+      "case_id": "lecture24.complex61_80.067",
+      "collection": "lecture24",
+      "source_id": "lecture-35f4139e7665f6f4",
+      "source_locator": {
+        "page_start": 21,
+        "page_end": 22,
+        "granularity": "page_range_may_include_preface_or_summary"
+      },
+      "discovery_id": "discovery.lecture24.complex61_80.067.proof.01",
+      "proof_ref": "lecture24.complex61_80.067.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "cb0f29ef842284be198a854d5bfd24874e163a31ad9f3d019a919a242cf8a45b",
+      "statement_sha256": "302a12368ca6b3a34b8a75e44137b46f2f1e0a10af78a8e6d31c889e38e45c4e"
+    },
+    {
+      "case_id": "lecture24.complex61_80.069",
+      "collection": "lecture24",
+      "source_id": "lecture-35f4139e7665f6f4",
+      "source_locator": {
+        "page_start": 25,
+        "page_end": 27,
+        "granularity": "page_range_may_include_preface_or_summary"
+      },
+      "discovery_id": "discovery.lecture24.complex61_80.069.proof.01",
+      "proof_ref": "lecture24.complex61_80.069.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "845622e679e8a8ec9583389b07e298322e8ed50afdc1c6dd0a385eee9d544d3f",
+      "statement_sha256": "1ce38698d03117e9987d70213044d87844f0a9650cb4c0a745c4228b0d6ebd47"
+    },
+    {
+      "case_id": "lecture24.complex61_80.070",
+      "collection": "lecture24",
+      "source_id": "lecture-35f4139e7665f6f4",
+      "source_locator": {
+        "page_start": 28,
+        "page_end": 32,
+        "granularity": "page_range_may_include_preface_or_summary"
+      },
+      "discovery_id": "discovery.lecture24.complex61_80.070.proof.01",
+      "proof_ref": "lecture24.complex61_80.070.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "24d012bb4a8b454ec53d67dcb26140931fb8c98cc543dcd0485b9c67dbb89352",
+      "statement_sha256": "a8f94fd398d8e2cd04e9bd915d3a27734a80cb724b13f7e667901ba51231db92"
+    },
+    {
+      "case_id": "lecture24.complex61_80.072",
+      "collection": "lecture24",
+      "source_id": "lecture-35f4139e7665f6f4",
+      "source_locator": {
+        "page_start": 37,
+        "page_end": 40,
+        "granularity": "page_range_may_include_preface_or_summary"
+      },
+      "discovery_id": "discovery.lecture24.complex61_80.072.proof.01",
+      "proof_ref": "lecture24.complex61_80.072.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "71b70933128e3e673fc5b6f1fd0eecf814ec301ee8f902601794180152b5c535",
+      "statement_sha256": "4d4a27aa7aedc262ae678b3e0f13ad47f273c833cc1fce13d2f8e6cb613a328d"
+    },
+    {
+      "case_id": "lecture24.complex61_80.075",
+      "collection": "lecture24",
+      "source_id": "lecture-35f4139e7665f6f4",
+      "source_locator": {
+        "page_start": 48,
+        "page_end": 52,
+        "granularity": "page_range_may_include_preface_or_summary"
+      },
+      "discovery_id": "discovery.lecture24.complex61_80.075.proof.01",
+      "proof_ref": "lecture24.complex61_80.075.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "6591eddb15cdbbf45a72f02008ee3991c0a58eec673daaf6a2de99c6a229358a",
+      "statement_sha256": "9a3cd4d6d906125418a6d8d930fd7a4b4af9b03f874ecced786f6ec255a94a9e"
+    },
+    {
+      "case_id": "lecture24.complex61_80.076",
+      "collection": "lecture24",
+      "source_id": "lecture-35f4139e7665f6f4",
+      "source_locator": {
+        "page_start": 53,
+        "page_end": 57,
+        "granularity": "page_range_may_include_preface_or_summary"
+      },
+      "discovery_id": "discovery.lecture24.complex61_80.076.proof.01",
+      "proof_ref": "lecture24.complex61_80.076.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "636dbd5103f82085b229faff7dc8aa1e5ee47cba983ebe8c593f553eec30754a",
+      "statement_sha256": "66fb8bc29a57503e75eac95e85a69af202faaa00d489a2fa16aa864e9e83dad7"
+    },
+    {
+      "case_id": "lecture24.complex61_80.077",
+      "collection": "lecture24",
+      "source_id": "lecture-35f4139e7665f6f4",
+      "source_locator": {
+        "page_start": 58,
+        "page_end": 61,
+        "granularity": "page_range_may_include_preface_or_summary"
+      },
+      "discovery_id": "discovery.lecture24.complex61_80.077.proof.01",
+      "proof_ref": "lecture24.complex61_80.077.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "e2fc28f37aaad9ec223787c6247978cce742acab151075952bf7434ae6cc0ad7",
+      "statement_sha256": "02a50340cf0401ded3ac2e5b413fa21f451320d94e5ff7c202a63d49694c8e97"
+    },
+    {
+      "case_id": "lecture24.complex61_80.078",
+      "collection": "lecture24",
+      "source_id": "lecture-35f4139e7665f6f4",
+      "source_locator": {
+        "page_start": 62,
+        "page_end": 65,
+        "granularity": "page_range_may_include_preface_or_summary"
+      },
+      "discovery_id": "discovery.lecture24.complex61_80.078.proof.01",
+      "proof_ref": "lecture24.complex61_80.078.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "28f193dc97f652aebfcc2df380de8a446f051f297fed4faf65e2cad5202964dc",
+      "statement_sha256": "e1f561cf93a4cc22a3a6a3e0b36fbc54442e3dbfe33bd4279ab5ae3c85383d35"
+    },
+    {
+      "case_id": "lecture24.complex61_80.079",
+      "collection": "lecture24",
+      "source_id": "lecture-35f4139e7665f6f4",
+      "source_locator": {
+        "page_start": 66,
+        "page_end": 69,
+        "granularity": "page_range_may_include_preface_or_summary"
+      },
+      "discovery_id": "discovery.lecture24.complex61_80.079.proof.01",
+      "proof_ref": "lecture24.complex61_80.079.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "d7df74cb346907e367a45d8c6397c8d27b5a5683da46bc1f14199ef9eeb87ca2",
+      "statement_sha256": "b4dc1570d00068a8438c3497fbdb4754641eae5398e2aa0e0e87911bebd976f9"
+    },
+    {
+      "case_id": "lecture24.complex61_80.080",
+      "collection": "lecture24",
+      "source_id": "lecture-35f4139e7665f6f4",
+      "source_locator": {
+        "page_start": 70,
+        "page_end": 73,
+        "granularity": "page_range_may_include_preface_or_summary"
+      },
+      "discovery_id": "discovery.lecture24.complex61_80.080.proof.01",
+      "proof_ref": "lecture24.complex61_80.080.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "343c94899ee6fa38d323bea2e60bfa09aaaaf36c660532e510011088c6e60950",
+      "statement_sha256": "99bf308b4142633cb60eedfc85fbb2ae1231a364c6f121c0b0d6d329e5aaad75"
+    },
+    {
+      "case_id": "lecture24.inequality_training.131",
+      "collection": "lecture24",
+      "source_id": "lecture-8a2723d687b34f16",
+      "source_locator": {
+        "page_start": 2,
+        "page_end": 3,
+        "granularity": "page_range"
+      },
+      "discovery_id": "discovery.lecture24.inequality_training.131.proof.01",
+      "proof_ref": "lecture24.inequality_training.131.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "3284a526fa4ef6eedb0d2bb43727f127afa762460ca3067faec7ae7e40ce3f86",
+      "statement_sha256": "e0529425df78dc66125c9abaf5343e0b8760db9d85f83aabfe83f28895e442c8"
+    },
+    {
+      "case_id": "lecture24.inequality_training.133",
+      "collection": "lecture24",
+      "source_id": "lecture-8a2723d687b34f16",
+      "source_locator": {
+        "page_start": 5,
+        "page_end": 5,
+        "granularity": "page_range"
+      },
+      "discovery_id": "discovery.lecture24.inequality_training.133.proof.01",
+      "proof_ref": "lecture24.inequality_training.133.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "88f9f5f6416dbcdb37063ccd58bca0e8461af4453dad0d0c64d01175e2442b76",
+      "statement_sha256": "906898e59f309b56ae96c3fde292f6c23ce3d85df5b86cbbece6727a976cedcb"
+    },
+    {
+      "case_id": "lecture24.inequality_training.138",
+      "collection": "lecture24",
+      "source_id": "lecture-8a2723d687b34f16",
+      "source_locator": {
+        "page_start": 11,
+        "page_end": 13,
+        "granularity": "page_range"
+      },
+      "discovery_id": "discovery.lecture24.inequality_training.138.proof.01",
+      "proof_ref": "lecture24.inequality_training.138.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "b6a96af28e8a31b082f2daf9024dd99ab238f7a85bf715842ebf1c2e45e6abb2",
+      "statement_sha256": "c4a43f001a3d4d12e6bb249e0e80f3a8a640d794415d2eefe062409bcf1a11a6"
+    },
+    {
+      "case_id": "lecture24.inequality_training.148",
+      "collection": "lecture24",
+      "source_id": "lecture-3476e77224bd4f0e",
+      "source_locator": {
+        "page_start": 11,
+        "page_end": 12,
+        "granularity": "page_range"
+      },
+      "discovery_id": "discovery.lecture24.inequality_training.148.proof.01",
+      "proof_ref": "lecture24.inequality_training.148.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "830d55b130b11060be4dee33925f1cb581d80441f1e2d15537979f170570a2d7",
+      "statement_sha256": "ec6cb2422b56c7d9ad614d81f824f87482b1ab7a8120c624d13cb7bc4ce04fe9"
+    },
+    {
+      "case_id": "lecture24.inequality_training.196",
+      "collection": "lecture24",
+      "source_id": "lecture-864c3ee5673fce14",
+      "source_locator": {
+        "page_start": 10,
+        "page_end": 11,
+        "granularity": "page_range"
+      },
+      "discovery_id": "discovery.lecture24.inequality_training.196.proof.01",
+      "proof_ref": "lecture24.inequality_training.196.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "dc4e03e836b3d99d2f104cadb69d69f09a4d070919a22ad32c63b1562024cc4f",
+      "statement_sha256": "7e6393ed26810353a983b78e0b58554993af60d2a4453189791a4d2da4b33503"
+    },
+    {
+      "case_id": "lecture24.algebra100.015",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 158,
+        "line_end": 163
+      },
+      "discovery_id": "discovery.lecture24.algebra100.015.proof.01",
+      "proof_ref": "lecture24.algebra100.015.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "6581d1d5010114f7448e61cc8ded1bbd691052be08b5f3761a4191b0b44d9aa3",
+      "statement_sha256": "70119732507730eca66d9a9b6271581d6adcb69babfbd8ef583bd5e7453c7f39"
+    },
+    {
+      "case_id": "lecture24.algebra100.019",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 188,
+        "line_end": 194
+      },
+      "discovery_id": "discovery.lecture24.algebra100.019.proof.01",
+      "proof_ref": "lecture24.algebra100.019.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "9f11e8bd50ac195d61764b00edc6c72ba5bc2ad631d677be50df8d6240f3cc3f",
+      "statement_sha256": "840b67f9d403988602ca1cdc75609250e45af6083744a6bc413ae7dfc43a7fcc"
+    },
+    {
+      "case_id": "lecture24.algebra100.023",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 217,
+        "line_end": 222
+      },
+      "discovery_id": "discovery.lecture24.algebra100.023.proof.01",
+      "proof_ref": "lecture24.algebra100.023.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "b2fa49546bf77d7e8c7d0fbff5ce8e155681d8920b96257dfd1e9ef68c2d572d",
+      "statement_sha256": "c1e008ce71b484f9c70f3f6927cdb3b20ba454492d8bc923cd88d6fae8352fe4"
+    },
+    {
+      "case_id": "lecture24.algebra100.024",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 223,
+        "line_end": 232
+      },
+      "discovery_id": "discovery.lecture24.algebra100.024.proof.01",
+      "proof_ref": "lecture24.algebra100.024.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "23ca078968d58fc498d4c6d46566a02105609276b004f9a4963ee899e52db09c",
+      "statement_sha256": "16e86393bc5a6a42367438d9b125bfd105bfa554f2792012bcc32783f7cf3df8"
+    },
+    {
+      "case_id": "lecture24.algebra100.026",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 239,
+        "line_end": 241
+      },
+      "discovery_id": "discovery.lecture24.algebra100.026.proof.01",
+      "proof_ref": "lecture24.algebra100.026.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "51fd222abb21b34d2e6be097ea0fce1b74a6f94e77766f917e9ebbb5fd62523f",
+      "statement_sha256": "77b4830ec7bdeab14e9405f214f4f3a5ad5d5a4f4cf752bbe219ae0ee981f68a"
+    },
+    {
+      "case_id": "lecture24.algebra100.032",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 280,
+        "line_end": 290
+      },
+      "discovery_id": "discovery.lecture24.algebra100.032.proof.01",
+      "proof_ref": "lecture24.algebra100.032.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "fa0c06ed7faf30671647b465cef2a6fabadf8b1389218186b28a5c84a742142e",
+      "statement_sha256": "cf4030a9a2d55a8e17c3162e922fdcaeac8108e7df174bb7818d60743b82d285"
+    },
+    {
+      "case_id": "lecture24.algebra100.034",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 301,
+        "line_end": 307
+      },
+      "discovery_id": "discovery.lecture24.algebra100.034.proof.01",
+      "proof_ref": "lecture24.algebra100.034.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "ed69c16c000689a7c65c2df2740ab7385875bafe219fd7d4d4dca9216e3113f4",
+      "statement_sha256": "1e4c254f7590a5c8783a6b6becc12f1af7c7bf2310a5380462fba5d2bb5d1c16"
+    },
+    {
+      "case_id": "lecture24.algebra100.047",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 410,
+        "line_end": 419
+      },
+      "discovery_id": "discovery.lecture24.algebra100.047.proof.01",
+      "proof_ref": "lecture24.algebra100.047.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "32e8163d2aa6f7f3a15d5be4d42594dd27006c3ac04658ebe9950281e766ca4a",
+      "statement_sha256": "d30c647dd44a1908d7506f0f623b6236ff012f7ce195d469d1e7ccf99edbc39b"
+    },
+    {
+      "case_id": "lecture24.algebra100.048",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 420,
+        "line_end": 425
+      },
+      "discovery_id": "discovery.lecture24.algebra100.048.proof.01",
+      "proof_ref": "lecture24.algebra100.048.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "1ce622e2f84fee774a7d68fff7a623c758e791d6470a5abb6cdb499a35f2789f",
+      "statement_sha256": "2bc5ed03c6bc3ec15fb377f5d56ac27d974d2ec6fbbb7ce88b0af02c060cb9c8"
+    },
+    {
+      "case_id": "lecture24.algebra100.058",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 478,
+        "line_end": 483
+      },
+      "discovery_id": "discovery.lecture24.algebra100.058.proof.01",
+      "proof_ref": "lecture24.algebra100.058.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "5708f57f2288914136b407ec2334192f6552162519719d6d1a4ca310207e1db8",
+      "statement_sha256": "363841544a4a9a54fd9f25df4a80f66efab2f865bf0bee5894c55742502bccfb"
+    },
+    {
+      "case_id": "lecture24.algebra100.062",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 504,
+        "line_end": 510
+      },
+      "discovery_id": "discovery.lecture24.algebra100.062.proof.01",
+      "proof_ref": "lecture24.algebra100.062.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "4b379f941881143b98d11a3a7df424cddc7e08be2b963b54c24d1e043b17e277",
+      "statement_sha256": "0eb160034cdce1e1cebca088230bee5a53a77f74054d8e21e3a73f597c089b13"
+    },
+    {
+      "case_id": "lecture24.algebra100.063",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 511,
+        "line_end": 520
+      },
+      "discovery_id": "discovery.lecture24.algebra100.063.proof.01",
+      "proof_ref": "lecture24.algebra100.063.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "40bdeb0e0661b0417081878807b2172665ec5e66b7b34da322aedc23b0667499",
+      "statement_sha256": "7a17e4c58c9443a99ac07b83cc419547e7db6893ec732a2535213f9afa57e920"
+    },
+    {
+      "case_id": "lecture24.algebra100.069",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 557,
+        "line_end": 566
+      },
+      "discovery_id": "discovery.lecture24.algebra100.069.proof.01",
+      "proof_ref": "lecture24.algebra100.069.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "f6d8c3f8bf609c95d92fa4b5982d30b6415915c97c49f625e05b060e09228de6",
+      "statement_sha256": "b6a00847b19877a0210dc47039de577edf0583760d88b16907f63a6154e79d7c"
+    },
+    {
+      "case_id": "lecture24.algebra100.076",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 625,
+        "line_end": 634
+      },
+      "discovery_id": "discovery.lecture24.algebra100.076.proof.01",
+      "proof_ref": "lecture24.algebra100.076.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "90b482abe149af0892013f1dbfab6fd7698d76918358f2e4663d3fedbca7b36e",
+      "statement_sha256": "6c321555335c105dc65ec42d0ffe45da370eadd5cdcbad7af03f940fde5f943d"
+    },
+    {
+      "case_id": "lecture24.algebra100.077",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 635,
+        "line_end": 640
+      },
+      "discovery_id": "discovery.lecture24.algebra100.077.proof.01",
+      "proof_ref": "lecture24.algebra100.077.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "26f596b52bfdbc1129ac951c006d33823bb1e97bd17671ba51bb2bc5f6bdbb51",
+      "statement_sha256": "669d5222a157ddedb9943e98ac6f36fe62abc962643de28ce2dd42fe8baf2d6e"
+    },
+    {
+      "case_id": "lecture24.algebra100.080",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 661,
+        "line_end": 671
+      },
+      "discovery_id": "discovery.lecture24.algebra100.080.proof.01",
+      "proof_ref": "lecture24.algebra100.080.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "7df259dfca2218fd486b7e8cb07ccd3122f95621750d8065f72e116a17ce4353",
+      "statement_sha256": "1c834a5ce15eb18a2ce70fc445a740970a549809484769b48fff1674dce47c49"
+    },
+    {
+      "case_id": "lecture24.algebra100.084",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 701,
+        "line_end": 706
+      },
+      "discovery_id": "discovery.lecture24.algebra100.084.proof.01",
+      "proof_ref": "lecture24.algebra100.084.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "8596bb809cc0b05da966e137d39000d2fe4ed4ba553556caccc23d8534dd0658",
+      "statement_sha256": "b5518e367a5e63d362a578905258448e5d4d998fc2865b3226ba859fc5a65d2d"
+    },
+    {
+      "case_id": "lecture24.algebra100.089",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 743,
+        "line_end": 748
+      },
+      "discovery_id": "discovery.lecture24.algebra100.089.proof.01",
+      "proof_ref": "lecture24.algebra100.089.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "a106a6f827b151ddacb3af90f8602517186d3192b536895ca1caa3dbadce1dc0",
+      "statement_sha256": "5b29277d68e0981ef0cea71078616c50f2fec99215d3ae9e1c7c58cbf3e800f5"
+    }
+  ],
+  "review_policy": "AI rederived from TeX or PDF, pending independent expert review"
+}

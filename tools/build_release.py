@@ -181,7 +181,16 @@ def build_snapshot(path: Path):
     con.execute("create table if not exists wang400_issues(id text primary key, data text not null)")
     con.executemany("insert or replace into wang400_issues(id,data) values(?,?)",
                     [(r["id"], json.dumps(r, ensure_ascii=False)) for r in _w400_issues])
-    _snapshot_tables = ("p", "teaching_problems", "teaching_solutions", "teaching_operations",
+    from olympiad_kb import study
+    con.execute("create table wang400_classification(occurrence_id text primary key, data text not null)")
+    con.executemany("insert into wang400_classification values(?,?)",
+                    ((k,json.dumps(v,ensure_ascii=False)) for k,v in study.classification().items()))
+    con.execute("create table study_profiles(id text primary key, occurrence_id text, scope text, prerequisite_status text, data text not null)")
+    con.executemany("insert into study_profiles values(?,?,?,?,?)",
+                    ((item["id"],item["occurrence_id"],item["scope"],item["prerequisite_status"],
+                      json.dumps(item,ensure_ascii=False)) for item,_ in study.profiles()))
+    con.execute("create index study_occurrence on study_profiles(occurrence_id)")
+    _snapshot_tables = ("wang400_classification", "study_profiles", "lecture_discovery_methods", "p", "teaching_problems", "teaching_solutions", "teaching_operations",
                         "inequality_cases", "identity",
                         "lecture_cases", "lecture_sources", "lecture_issues", "lecture_variants",
                         "lecture_trusted_cases", "lecture_discovery_cases", "lecture_statement_versions",

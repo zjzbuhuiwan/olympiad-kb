@@ -13,10 +13,10 @@ from olympiad_kb import lecture, unified  # noqa: E402
 class V212EngineeringTests(unittest.TestCase):
     def test_primary_reference_proof_available(self):
         d = lecture.list_cases()
-        self.assertEqual(len(d), 216)
-        self.assertEqual(sum(x["default_proof_visible"] for x in d), 200)
+        self.assertEqual(len(d), 281)
+        self.assertEqual(sum(x["default_proof_visible"] for x in d), 264)
         via_ref = [x for x in d if x["proof_available"] and not x["default_proof_visible"]]
-        self.assertEqual(len(via_ref), 16)
+        self.assertEqual(len(via_ref), 17)
         self.assertIn("yipai-algebra.083", {x["id"] for x in via_ref})
         self.assertIn("algebra100.038", {x["id"] for x in via_ref})
         for q in ("易湃代数一百题83", "易湃83", "易湃代数83"):

@@ -9,5 +9,76 @@
     "proof": "无解。取 y=1 得 f(f(x)²)=x²f(x)，故 f 单射。交换嵌套：f(f(y)² f(x)²)=y² f(y f(x)²)=y²x² f(xy)=f(f(xy)²)，由单射及正值得 f(xy)=f(x)f(y)，f(1)=1。于是 f(f(x))²=x²f(x)，从而 f(x)=(f(f(x))/x)²，总为有理平方。将正有理数写成有限支撑的整数素因子指数向量，乘法性使 f 诱导加法映射 T，满足 2T²=T+2I，并且 T(G)⊂2G。故 T^j(G)⊂2^jG。固定素数 p，令 v 为 p 的单位指数向量，v_j=T^j v。对任意两个素数坐标 r,s，D_j=det(v_j|_{r,s},v_{j+1}|_{r,s})；递推 2v_{j+2}=v_{j+1}+2v_j 给 2D_{j+1}=−2D_j，故 D_{j+1}=−D_j。同时 2^{2j+1} 整除 D_j，迫使 D_0=0。取 r=p、s≠p，得 Tv 的其余素数坐标皆零，因此 Tv=kv，k∈Z。代入 2T²=T+2I 得 2k²−k−2=0，判别式17非平方，矛盾。此为合法的无解题，不是错误命题；与官方指数3版的 f(x)=1/x 严格区分。",
     "proof_origin": "v2.11 AI re-derivation from uploaded lecture text pp.2–5",
     "independent_expert_review": false
+  },
+  {
+    "id": "basic-ineq.189.real_radical_domain",
+    "parent_id": "basic-ineq.189",
+    "source_id": "pdf-99ed978034c3e9084dda",
+    "status": "reviewed_ai",
+    "version_scope": "real_radical_domain",
+    "statement": "设 \\(a,b,c,d>0\\)，\\(a(c^2-1)=b(b^2+c^2)\\)，\\(a\\le1\\)，实数根式的定义域为 \\(0<d\\le1\\)。证明\n\\[\n d\\left(a\\sqrt{1-d^2}+b^2\\sqrt{1+d^2}\\right)\\le\\frac{(a+b)c}{2}.\n\\]",
+    "proof": "在实数定义域 \\(0<d\\le1\\) 中，令 \\(t=d^2,\\ u=\\sqrt{1-t},\\ v=\\sqrt{1+t}\\)。\n条件给出 \\((a-b)c^2=a+b^3>0\\)，故 \\(a>b>0\\)。观察恒等式\n\\[\n (a+b^3)(au^2+bv^2)-(au+b^2v)^2=ab(v-bu)^2 .\n\\]\n利用 \\(au^2+bv^2=a+b-(a-b)t\\)，将其乘以 \\(t\\) 并配方得\n\\[\n \\frac{(a+b)^2c^2}{4}-t(au+b^2v)^2\n =\\frac{c^2}{4}\\big[(a+b)-2(a-b)t\\big]^2+tab(v-bu)^2.\n\\]\n两边原量均为正，故所求成立。讲义中 \\(a\\le1\\)，于是 \\(b<1\\)，必有 \\(v>bu\\)，实际为严格不等式。\n\n去掉 \\(a\\le1\\) 时仍成立。若取等，则 \\(v=bu\\)，故 \\(t<1,\\ b>1\\)，且\n\\[\n t=\\frac{b^2-1}{b^2+1}=\\frac{a+b}{2(a-b)},\\qquad\n a(b^2-3)=b(3b^2-1).\n\\]\n故必须 \\(b>\\sqrt3\\)。反之，任取 \\(b>\\sqrt3\\)，令\n\\(a=b(3b^2-1)/(b^2-3),\\ c^2=(b^2-1)/2,\\ d^2=(b^2-1)/(b^2+1)\\)，\n取正平方根，即满足条件且取等。这一推广的等号不属于讲义限制版本。\n即使保留 \\(a\\le1\\)，常数 \\(1/2\\) 也不可减小。令 \\(a=1,d^2=1/2,b\\to0^+\\)，由条件得 \\(c\\to1\\)，左边与 \\((a+b)c\\) 的比值趋于 \\(1/2\\)。",
+    "proof_origin": "v2.35.0 AI 复导，归档 PDF 第 11–13 页。未经独立专家审稿。",
+    "independent_expert_review": false,
+    "source_pages_reviewed": [
+      11,
+      12,
+      13
+    ],
+    "statement_sha256": "9235aff1570ec95487c6bb9e9f03dab1b2aaafe6e1f2d7d59f42e17233311a21",
+    "proof_sha256": "8b7d2ae8f90ca27025f466f8f802e3aa54b38bed6a26f1a8ad7e06bb4eaf61a4"
+  },
+  {
+    "id": "lingyu-ineq.090.cyclic_terminal",
+    "parent_id": "lingyu-ineq.090",
+    "source_id": "pdf-2af0233a037fe5758457",
+    "status": "reviewed_ai",
+    "version_scope": "cyclic_terminal",
+    "statement": "设 \\(n\\ge1\\) 为整数，\\(x_i>0\\)，\\(\\sum_{i=1}^n x_i=1\\)，明确约定 \\(x_{n+1}=x_1\\)。证明\n\\[\n \\sum_{i=1}^n\\sqrt{x_i^2+x_{i+1}^2}\n \\le 2-\\frac{1}{\\sqrt2/2+\\sum_{i=1}^n x_i^2/x_{i+1}}.\n\\]",
+    "proof": "本证采用讲义明示的循环约定 \\(x_{n+1}=x_1\\)。更一般地，设 \\(p_i,q_i>0\\) 且 \\(\\sum p_i=\\sum q_i=1\\)。记 \\(r_i=\\sqrt{p_i^2+q_i^2}\\)，\\(A=\\sum p_i^2/q_i\\)，\\(B=\\sum p_i r_i/q_i\\)。有理化再用分式柯西，\n\\[\n D=2-\\sum_i r_i=\\sum_i\\frac{2p_i^2}{(p_i/q_i)(p_i+q_i+r_i)}\n \\ge\\frac2{A+1+B}.\n\\]\n令 \\(t_i=q_i/p_i\\)，\\(a=1+\\sqrt2\\)。再次有理化，并用 \\(\\sqrt{1+t^2}\\ge(1+t)/\\sqrt2\\)，得到\n\\[\n B-A=\\sum_i p_i\\frac{t_i}{1+\\sqrt{1+t_i^2}}\n \\le\\sqrt2\\sum_i p_i\\frac{t_i}{a+t_i}\n =\\sqrt2\\left(1-a\\sum_i\\frac{p_i}{a+t_i}\\right).\n\\]\n因 \\(\\sum p_it_i=1\\)，分式柯西给出 \\(\\sum p_i/(a+t_i)\\ge1/(a+1)\\)。故 \\(B-A\\le\\sqrt2/(a+1)=\\sqrt2-1\\)，于是\n\\[\n D\\ge\\frac{2}{2A+\\sqrt2}.\n\\]\n上述根式估计仅当 \\(t_i=1\\) 时取等，故等号要求每项 \\(p_i=q_i\\)，代入也确实取等。取 \\(p_i=x_i,\\ q_i=x_{i+1}\\) 即得指定循环版本，等号恰在所有 \\(x_i=1/n\\) 时成立。等号也表明分母中的常数 \\(\\sqrt2/2\\) 在要求分母为正时不可减小。",
+    "proof_origin": "v2.35.0 AI 复导，归档 PDF 第 10–11 页。未经独立专家审稿。",
+    "independent_expert_review": false,
+    "source_pages_reviewed": [
+      10,
+      11
+    ],
+    "statement_sha256": "82ff4a9f42940a9f5356482b42388809836899a7abbb5a386fcdc2bd03ae3502",
+    "proof_sha256": "1ca91cf65a7f4d11aa5573343818997e01d006bc92753010fc1ac622463cd970"
+  },
+  {
+    "id": "lingyu-ineq.091.rational_defined_quotient",
+    "parent_id": "lingyu-ineq.091",
+    "source_id": "pdf-f448ef0400d0e015136a",
+    "status": "reviewed_ai",
+    "version_scope": "rational_defined_quotient",
+    "statement": "设 \\(n\\ge1\\) 为整数，\\(a_1,\\ldots,a_n\\in\\mathbb Z\\)。证明可取有理数 \\(b_i\\ge a_i\\)，使任意 \\(i\\ne j\\) 至少满足下列一个条件：\n\\[\n (b_j\\ne0\\ \\text{且}\\ b_i/b_j\\in\\mathbb Z)\n \\quad\\text{或}\\quad\n (b_i\\ne0\\ \\text{且}\\ b_j/b_i\\in\\mathbb Z).\n\\]\n并有 \\(\\prod_i b_i\\le 2^{(n-1)/2}\\prod_i a_i\\)。",
+    "proof": "这里只证修订的有理数输出版本，按有定义的商中至少有一个为整数理解。\\(n=1\\) 时取 \\(b_1=a_1\\)。以下设 \\(n\\ge2\\)，记 \\(A=\\prod a_i\\)。\n\n若 \\(A=0\\)，选一个 \\(a_k=0\\)，取 \\(b_k=0\\)，其余 \\(b_i\\) 全取同一个足够大的正整数。涉及零的数对使用零除以非零数这一方向，其商为 0。若 \\(A<0\\)，任选 \\(a_k<0\\)，取 \\(b_k=a_k\\)，其余全取 \\(|a_k|M\\)，其中 \\(M\\) 是足够大的正整数。商条件成立，且乘积随 \\(M\\) 增大趋向负无穷。\n\n若 \\(A>0\\)，令 \\(x_i=|a_i|>0\\)。对每个基准 \\(k\\) 取唯一的整数 \\(m_{ik}\\) 使\n\\[\n 2^{m_{ik}-1}<x_i/x_k\\le2^{m_{ik}},\\qquad\n r_{ik}=2^{m_{ik}}x_k/x_i .\n\\]\n则 \\(r_{ii}=1\\)。若 \\(x_i/x_k\\) 为 2 的整数次幂，双向的舍入因子都为 1。否则取倒数可见 \\(m_{ki}=1-m_{ik}\\)，于是 \\(r_{ik}r_{ki}=2\\)。故\n\\[\n \\prod_k\\prod_i r_{ik}=\\prod_{i<k}r_{ik}r_{ki}\\le 2^{n(n-1)/2}.\n\\]\n至少一个基准使 \\(\\prod_i r_{ik}\\le2^{(n-1)/2}\\)。取 \\(b_i=2^{m_{ik}}x_k\\)，即有 \\(b_i\\in\\mathbb Q\\)，\\(b_i\\ge x_i\\ge a_i\\)。指数较大的项除以较小的项得整数，且乘积不超过 \\(2^{(n-1)/2}A\\)。\n\n**锐性。** 即使只考察正整数输入、允许任意正实数输出，该统一因子也不能减小。令 \\(a_i=\\lceil M2^{(i-1)/n}\\rceil\\)，\\(M\\) 为趋于无穷的正整数。将可行输出按升序重排为 \\(d_i\\)，仍有 \\(d_i\\ge a_i\\)，因为从第 \\(i\\) 个输入起已有至少 \\(n-i+1\\) 个输出不小于 \\(a_i\\)。若最小输出值出现 \\(k\\) 次，其值至少为 \\(a_k\\)，其余输出至少为它的两倍。故\n\\[\n \\prod b_i\\ge 2^{n-k} a_k^n\\ge M^n2^{n-1},\n \\qquad \\frac{\\prod a_i}{M^n}\\longrightarrow 2^{(n-1)/2}.\n\\]\n取极限即得所需的必要下界。",
+    "proof_origin": "v2.35.0 AI 复导，归档 PDF 第 1–3 页。未经独立专家审稿。",
+    "independent_expert_review": false,
+    "source_pages_reviewed": [
+      1,
+      2,
+      3
+    ],
+    "statement_sha256": "490f6be224446e5e03a22b2e0b02dc21e863f5c799f87a0d3c597afe9f8c1ef1",
+    "proof_sha256": "e545863a9bdb7ee59071875177baecf9e561767cff33700680ae8cceab9d566d"
+  },
+  {
+    "id": "mock-20261107.001.geometry_second_intersection",
+    "parent_id": "mock-20261107.001",
+    "source_id": "pdf-cfc08ba9176c6261231b",
+    "status": "reviewed_ai",
+    "version_scope": "geometry_second_intersection",
+    "statement": "在三角形 ABC 中，H 为垂心，M,N,P,Z 分别是 BC,CA,AB,AH 的中点，D 是 A 在直线 BC 上的投影。圆 BPD 与 CND 的两条外公切线交于有限点 L，X 是 A 关于 L 的对称点。取圆 MNP 上满足 MG=MD 且 G≠D 的点 G。证明 XG 与 LM 的交点在圆 AXZ 上。要求两个小圆和目标圆均由三个不同且不共线的点确定，外公切线有有限交点，辅助交点 G 存在。",
+    "proof": "以 M 为原点，设 B=(-1,0)，C=(1,0)，A=(u,v)，v>0。于是\n\\[\n D=(u,0),\\quad H=(u,(1-u^2)/v),\\quad Z=(u,z),\\qquad z=(v^2+1-u^2)/(2v).\n\\]\nP,N 分别为 \\(((u-1)/2,v/2),((u+1)/2,v/2)\\)。圆 BPD 的圆心和半径为\n\\[\n O_1=((u-1)/2,(v^2-(u+1)^2)/(4v)),\\quad r_1=(v^2+(u+1)^2)/(4v).\n\\]\n以 \\((u+1)/2\\) 代替横坐标，另两式中的 \\((u+1)^2\\) 改为 \\((u-1)^2\\)，得 \\(O_2,r_2\\)。可由三点等距直接验证。有限外交点要求 \\(r_1-r_2=u/v\\ne0\\)。由同侧相切的位似关系，\n\\[\n L=(r_1 O_2-r_2 O_1)/(r_1-r_2)=((u+q)/2,v/2),\\quad X=(q,0),\\quad q=(1+u^2+v^2)/(2u).\n\\]\n下文仅用 \\(u(q-u)=vz\\)。由代入，圆 MNP 是 \\(x^2+y^2=ux+zy\\)。联立 \\(x^2+y^2=u^2\\) 去掉 D 得\n\\[\n G=\\left(\\frac{u(u^2-z^2)}{u^2+z^2},\\frac{2u^2z}{u^2+z^2}\\right).\n\\]\n非平凡交点要求 \\(z\\ne0\\)。从而 XG 的方程为\n\\[\n 2u^3(x-q)+(2u^2z+v(u^2+z^2))y=0.\n\\]\n代入 A,X,Z 验得其外接圆为\n\\[\n x^2+y^2-(q+2u)x-(v+z)y+2uq=0.\n\\]\n记 \\(K=(u+q,v)=2L\\)，也在此圆上。将直线 ML 写成 \\(tK\\)，由二次方程根积，除去根 1 后为 \\(t=2uq/((u+q)^2+v^2)\\)。代入 XG 方程，因\n\\[\n 2u^3(u+q)+v(2u^2z+v(u^2+z^2))=u^2((u+q)^2+v^2)\n\\]\n（利用 \\(vz=u(q-u)\\)），左端正为零。该系数非零，故交点唯一，证毕。",
+    "proof_origin": "v2.35.0 AI 复导，归档 PDF 第 1–3 页。未经独立专家审稿。",
+    "independent_expert_review": false,
+    "source_pages_reviewed": [
+      1,
+      2,
+      3
+    ],
+    "statement_sha256": "dea2dbac7f80581adf8b6b1586e68cae26aa567e4cb0a432a12d78b35b14185d",
+    "proof_sha256": "aecd437d3f8263a2f0dcb4e35774e6d0d0dd016552a2980003231438d684b73d"
   }
 ]

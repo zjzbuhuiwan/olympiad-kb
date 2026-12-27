@@ -17,18 +17,22 @@
  },
  "evidence_levels": {
   "verified_existing_links_json": "旧库 links.json 的已记录关系；不是本轮新证明",
-  "candidate_unreviewed": "AI 语句相似度或标签重叠召回，尚待数学复核"
+  "candidate_unreviewed": "AI 语句相似度或标签重叠召回，尚待数学复核",
+  "same_statement_reviewed_ai": "逐题核对数学陈述的 AI 结论，保留独立来源。",
+  "corrected_version_only": "仅与修订式一致，原文反例仍有效。"
  },
  "counts": {
-  "total": 114,
+  "total": 116,
   "by_relationship": {
-   "mathematical_equivalence": 1,
+   "mathematical_equivalence": 3,
    "method_similarity": 91,
-   "same_problem": 15,
-   "structural_similarity": 7
+   "same_problem": 14,
+   "structural_similarity": 8
   },
-  "verified_existing": 4,
-  "candidate": 110
+  "verified_existing": 6,
+  "candidate": 104,
+  "same_statement_reviewed_ai": 5,
+  "corrected_version_only": 1
  },
  "links": [
   {
@@ -151,97 +155,151 @@
    "source_occurrence": "wang400.v1.029",
    "target_occurrence": "lecture24.algebra100.040",
    "relationship": "same_problem",
-   "status": "candidate_unreviewed",
-   "confidence": 0.93,
+   "status": "same_statement_reviewed_ai",
    "evidence": [
-    "二阶递推正性题；题面仅作少量记号整理",
-    "char4 containment(W statement in O source)=0.224",
-    "char4 cosine(W statement, O statement)=0.192"
+    "全称版本一致，若只假定某个单项正则有反例，见王卷复导。"
    ],
    "shared_tags": [],
-   "review_action": "候选同题；保留所有原始 occurrence；身份归并待数学复核",
+   "review_action": "保留两处题号及各自证明，不自动合并身份。",
    "target_existing_canonical_id": "lecture24.algebra100.040",
-   "id": "w400.link.0009"
+   "id": "w400.link.0009",
+   "review_v237": {
+    "origin": "AI 逐题对照；非赛事来源认定。",
+    "prior_status": "candidate_unreviewed",
+    "prior_relationship": "same_problem",
+    "prior_evidence": [
+     "二阶递推正性题；题面仅作少量记号整理",
+     "char4 containment(W statement in O source)=0.224",
+     "char4 cosine(W statement, O statement)=0.192"
+    ],
+    "prior_action": "候选同题；保留所有原始 occurrence；身份归并待数学复核",
+    "prior_confidence": 0.93
+   }
   },
   {
    "source_occurrence": "wang400.v1.029",
    "target_occurrence": "algebra100.040",
    "relationship": "same_problem",
-   "status": "candidate_unreviewed",
-   "confidence": 0.93,
+   "status": "same_statement_reviewed_ai",
    "evidence": [
-    "同上；l25 复收录",
-    "char4 containment(W statement in O source)=0.0",
-    "char4 cosine(W statement, O statement)=0.0"
+    "全称版本一致，若只假定某个单项正则有反例，见王卷复导。"
    ],
    "shared_tags": [],
-   "review_action": "候选同题；保留所有原始 occurrence；身份归并待数学复核",
+   "review_action": "保留两处题号及各自证明，不自动合并身份。",
    "target_existing_canonical_id": "lecture24.algebra100.040",
-   "id": "w400.link.0010"
+   "id": "w400.link.0010",
+   "review_v237": {
+    "origin": "AI 逐题对照；非赛事来源认定。",
+    "prior_status": "candidate_unreviewed",
+    "prior_relationship": "same_problem",
+    "prior_evidence": [
+     "同上；l25 复收录",
+     "char4 containment(W statement in O source)=0.0",
+     "char4 cosine(W statement, O statement)=0.0"
+    ],
+    "prior_action": "候选同题；保留所有原始 occurrence；身份归并待数学复核",
+    "prior_confidence": 0.93
+   }
   },
   {
    "source_occurrence": "wang400.v1.040",
    "target_occurrence": "lecture24.complex61_80.068",
    "relationship": "same_problem",
-   "status": "candidate_unreviewed",
-   "confidence": 0.95,
+   "status": "same_statement_reviewed_ai",
    "evidence": [
-    "复数模长倒数乘积下界；题面相同",
-    "char4 containment(W statement in O source)=0.0",
-    "char4 cosine(W statement, O statement)=0.0"
+    "圆盘半径、中心、倒数和及目标常数一致。"
    ],
    "shared_tags": [],
-   "review_action": "候选同题；保留所有原始 occurrence；身份归并待数学复核",
+   "review_action": "保留两处题号及各自证明，不自动合并身份。",
    "target_existing_canonical_id": "shuzhimi:加试:908",
-   "id": "w400.link.0011"
+   "id": "w400.link.0011",
+   "review_v237": {
+    "origin": "AI 逐题对照；非赛事来源认定。",
+    "prior_status": "candidate_unreviewed",
+    "prior_relationship": "same_problem",
+    "prior_evidence": [
+     "复数模长倒数乘积下界；题面相同",
+     "char4 containment(W statement in O source)=0.0",
+     "char4 cosine(W statement, O statement)=0.0"
+    ],
+    "prior_action": "候选同题；保留所有原始 occurrence；身份归并待数学复核",
+    "prior_confidence": 0.95
+   }
   },
   {
    "source_occurrence": "wang400.v4.039",
    "target_occurrence": "lecture24.algebra100.039",
    "relationship": "same_problem",
-   "status": "candidate_unreviewed",
-   "confidence": 0.95,
+   "status": "same_statement_reviewed_ai",
    "evidence": [
-    "|z^{n+1}−1|>|z|^n|z−1|；题面相同",
-    "char4 containment(W statement in O source)=0.128",
-    "char4 cosine(W statement, O statement)=0.086"
+    "非实条件、实部界、指数与严格方向一致。"
    ],
    "shared_tags": [],
-   "review_action": "候选同题；保留所有原始 occurrence；身份归并待数学复核",
+   "review_action": "保留两处题号及各自证明，不自动合并身份。",
    "target_existing_canonical_id": "lecture24.algebra100.039",
-   "id": "w400.link.0012"
+   "id": "w400.link.0012",
+   "review_v237": {
+    "origin": "AI 逐题对照；非赛事来源认定。",
+    "prior_status": "candidate_unreviewed",
+    "prior_relationship": "same_problem",
+    "prior_evidence": [
+     "|z^{n+1}−1|>|z|^n|z−1|；题面相同",
+     "char4 containment(W statement in O source)=0.128",
+     "char4 cosine(W statement, O statement)=0.086"
+    ],
+    "prior_action": "候选同题；保留所有原始 occurrence；身份归并待数学复核",
+    "prior_confidence": 0.95
+   }
   },
   {
    "source_occurrence": "wang400.v4.039",
    "target_occurrence": "algebra100.039",
    "relationship": "same_problem",
-   "status": "candidate_unreviewed",
-   "confidence": 0.95,
+   "status": "same_statement_reviewed_ai",
    "evidence": [
-    "同上；l25 复收录",
-    "char4 containment(W statement in O source)=0.0",
-    "char4 cosine(W statement, O statement)=0.0"
+    "非实条件、实部界、指数与严格方向一致。"
    ],
    "shared_tags": [],
-   "review_action": "候选同题；保留所有原始 occurrence；身份归并待数学复核",
+   "review_action": "保留两处题号及各自证明，不自动合并身份。",
    "target_existing_canonical_id": "lecture24.algebra100.039",
-   "id": "w400.link.0013"
+   "id": "w400.link.0013",
+   "review_v237": {
+    "origin": "AI 逐题对照；非赛事来源认定。",
+    "prior_status": "candidate_unreviewed",
+    "prior_relationship": "same_problem",
+    "prior_evidence": [
+     "同上；l25 复收录",
+     "char4 containment(W statement in O source)=0.0",
+     "char4 cosine(W statement, O statement)=0.0"
+    ],
+    "prior_action": "候选同题；保留所有原始 occurrence；身份归并待数学复核",
+    "prior_confidence": 0.95
+   }
   },
   {
    "source_occurrence": "wang400.v1.097",
    "target_occurrence": "lecture24.inequality_training.147",
-   "relationship": "same_problem",
-   "status": "candidate_unreviewed",
-   "confidence": 0.88,
+   "relationship": "structural_similarity",
+   "status": "corrected_version_only",
    "evidence": [
-    "同题；旧档注明原题笔误并给出修正形式，王卷取修正版",
-    "char4 containment(W statement in O source)=0.553",
-    "char4 cosine(W statement, O statement)=0.539"
+    "训练 147 原稿右端为 Q(a,a)²，王卷 097 右端是 Q(a,b)²。取 n=1，a₁=c₁=1，b₁=0 即否定训练原式。只与训练稿讨论的校正形式相合。"
    ],
    "shared_tags": [],
-   "review_action": "候选同题；保留所有原始 occurrence；身份归并待数学复核",
+   "review_action": "不得用王卷复导证明训练原稿。",
    "target_existing_canonical_id": "lecture24.inequality_training.147",
-   "id": "w400.link.0014"
+   "id": "w400.link.0014",
+   "review_v237": {
+    "origin": "AI 逐题对照；非赛事来源认定。",
+    "prior_status": "candidate_unreviewed",
+    "prior_relationship": "same_problem",
+    "prior_evidence": [
+     "同题；旧档注明原题笔误并给出修正形式，王卷取修正版",
+     "char4 containment(W statement in O source)=0.553",
+     "char4 cosine(W statement, O statement)=0.539"
+    ],
+    "prior_action": "候选同题；保留所有原始 occurrence；身份归并待数学复核",
+    "prior_confidence": 0.88
+   }
   },
   {
    "source_occurrence": "wang400.v3.074",
@@ -2012,11 +2070,38 @@
    "review_action": "候选方法/结构相似；禁止据此合并题目身份",
    "target_existing_canonical_id": "basic-ineq.204",
    "id": "w400.link.0114"
+  },
+  {
+   "source_occurrence": "wang400.v1.053",
+   "target_occurrence": "lecture24.algebra100.077",
+   "relationship": "mathematical_equivalence",
+   "status": "verified_existing_links_json",
+   "confidence": 1.0,
+   "evidence": [
+    "恒等换元。正整数序列、根号分子、含初值 1 的前缀和及调和上界逐项一致。"
+   ],
+   "shared_tags": [],
+   "review_action": "v2.37.0 复用讲义主解，保留原收录位置。",
+   "id": "w400.link.0115"
+  },
+  {
+   "source_occurrence": "wang400.v1.096",
+   "target_occurrence": "lecture24.algebra100.060",
+   "relationship": "mathematical_equivalence",
+   "status": "verified_existing_links_json",
+   "confidence": 1.0,
+   "evidence": [
+    "恒等换元。n≥3、非负单纯形、有向相邻三次乘二次、全乘积的三次幂及 n 的指数均一致。"
+   ],
+   "shared_tags": [],
+   "review_action": "v2.37.0 复用讲义主解，保留原收录位置。",
+   "id": "w400.link.0116"
   }
  ],
  "limits": [
   "char4 相似度与标签交集只是候选召回，不是数学证明或身份判定。",
   "同题候选未改变任何原始 occurrence / cases.json / research.json / identity。",
   "只有旧 links.json 的 4 条关系在本层标注为 verified；其余均为 candidate_unreviewed。"
- ]
+ ],
+ "review_version": "2.37.0"
 }

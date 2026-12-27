@@ -621,19 +621,11 @@
     "line_start": 5,
     "line_end": 4,
     "statement_raw": "题目设0 < a1 ≤a2 ≤· · · ≤an，求证\n\n         X                     1                             + · · · + an                                       (ai −aj)2 ≤a1      − n√a1a2 · · · an\n                  2n2an                    n                          1≤i<j≤n\n                 X                                            1\n                          ≤                (ai −aj)2.\n                                           2n2a1                                                   1≤i<j≤n",
-    "proof": "设\n\\[\n0<a_1\\le\\cdots\\le a_n,\\quad\nA=\\frac1n\\sum a_i,\\quad G=(\\prod a_i)^{1/n},\n\\]\n\\[\nV=\\frac1n\\sum(a_i-A)^2,\\quad m=a_1,\\ M=a_n.\n\\]\n题目结论为\n\\[\n\\boxed{\\frac{V}{2M}\\le A-G\\le\\frac{V}{2m}.}\n\\]\n\n### 独立证明\n\n令\n\\[\nD_c(x)=x-c-c\\ln(x/c).\n\\]\n由\n\\[\nD_c(x)=\\int_c^x\\frac{t-c}{t}\\,dt\n\\]\n及 \\(m\\le x,c,t\\le M\\)，得到\n\\[\n\\frac{(x-c)^2}{2M}\\le D_c(x)\\le\\frac{(x-c)^2}{2m}.\n\\]\n\n由于几何平均的定义，\n\\[\n\\frac1n\\sum\\ln(a_i/G)=0.\n\\]\n取 \\(c=G\\)，有\n\\[\n\\frac1n\\sum D_G(a_i)=A-G.\n\\]\n又\n\\[\n\\frac1n\\sum(a_i-G)^2=V+(A-G)^2,\n\\]\n故\n\\[\nA-G\\ge\\frac{V+(A-G)^2}{2M}\\ge\\frac V{2M}.\n\\]\n\n再取 \\(c=A\\)，\n\\[\n\\frac1n\\sum D_A(a_i)=A\\ln(A/G)\n=A-G+D_A(G)\\ge A-G.\n\\]\n而\n\\[\n\\frac1n\\sum D_A(a_i)\\le\\frac V{2m}.\n\\]\n于是得到上界。\n\n### 锐性与研究发现\n\n取 \\(n=2\\)、\\(a_1=m,a_2=M\\)，则\n\\[\n\\frac{A-G}{V}=\\frac2{(\\sqrt m+\\sqrt M)^2}.\n\\]\n令 \\(M/m\\to1^+\\)，两侧常数 \\(1/2\\) 均无法改大。\n\n**关键发现：** 下界以几何平均 \\(G\\) 为中心，上界以算术平均 \\(A\\) 为中心。两个中心分别消掉不同的误差项：\n- 以 \\(G\\) 为中心，平均对数项恰好为零；\n- 以 \\(A\\) 为中心，方差恰好就是 \\(V\\)，额外的 \\(D_A(G)\\) 又非负。\n\n**层级说明：** 证明使用对数余项及其积分表示，适合高年级拓展或教师研究；若要纳入严格无微积分的竞赛核心，还应继续寻找纯代数证明。",
+    "proof": "设 \\(0<m=a_1\\le\\cdots\\le a_n=M\\)。以 \\(E\\) 表示对下标取算术平均，\n\\(A=Ea_i,\\ G=(\\prod_i a_i)^{1/n},\\ V=E(a_i-A)^2\\)。展开得\n\\[\nV=Ea_i^2-A^2=\\frac1{n^2}\\sum_{i<j}(a_i-a_j)^2,\n\\qquad E(a_i-c)^2=V+(A-c)^2.\n\\]\n题目的两端因而分别为 \\(V/(2M),V/(2m)\\)。\n\n对区间 \\([m,M]\\) 中的 \\(c,t\\)，令\n\\[\nD_c(t)=t-c-c\\log(t/c)=\\int_c^t\\frac{u-c}{u}\\,du.\n\\]\n若 \\(t<c\\)，倒转上下限后分子改成 \\(c-u\\)。两种次序下都可将非负被积因子 \\(|u-c|\\) 乘的 \\(1/u\\) 夹在 \\(1/M\\) 与 \\(1/m\\) 之间。因此\n\\[\n\\frac{(t-c)^2}{2M}\\le D_c(t)\\le \\frac{(t-c)^2}{2m}.\n\\]\n当 \\(t\\ne c\\) 时两端均严格。利用 \\(E\\log a_i=\\log G\\) 可得\n\\(ED_c(a_i)=A-G+D_c(G)\\)。两个均值都在原区间内。取 \\(c=G\\) 消掉右侧余项，再取 \\(c=A\\) 消掉偏心平方，分别得到\n\\[\n A-G\\ge\\frac{V+(A-G)^2}{2M}\\ge\\frac V{2M},\\qquad\n A-G\\le ED_A(a_i)\\le\\frac V{2m}.\n\\]\n任一端取等当且仅当所有数相等，也包含 \\(n=1\\)。\n\n统一系数的锐性可用两个正数 \\(a<b\\) 检验。此时 \\((A-G)/V=2/(\\sqrt a+\\sqrt b)^2\\)，乘以 \\(a\\) 或 \\(b\\) 再令 \\(b\\downarrow a\\) 都趋于 \\(1/2\\)。因而对所有维数统一成立的下界系数不可提高，上界系数不可降低。",
     "status": "reviewed_ai",
     "source_text_sha256": "6a596fe14d50b7fb0542e6fef781b63c3b10ae2a07fa0f2c684a1ab43e3b03c1",
-    "tags": [
-      "AM–GM",
-      "均值比较",
-      "方差",
-      "积分估计",
-      "最佳常数"
-    ],
-    "notes": [
-      "v2.33.1：依据批次06研究报告纳入AI独立复导；非独立专家审稿；未修改原题面、来源身份与original_source。"
-    ],
+    "tags": [],
+    "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
     "source_id": "pdf-6fab0f135c3df8e8ab2d",
     "original_source": null,
@@ -644,21 +636,19 @@
     ],
     "canonical_candidate_id": "algebra100.096",
     "document_source": "Algebra_96-100.pdf",
-    "review": "v2.33.1 AI独立复导；已对照v2.33.0交付备忘录及原始题面；非独立专家审稿。",
+    "review": "v2.34.0 AI 数学复导，已对读归档 PDF 第 2–4 页。尚无独立专家审稿。",
     "prerequisites": [
-      "对数余项",
-      "积分表示",
-      "AM–GM",
-      "方差分解"
+      "平方展开",
+      "对数乘法法则",
+      "定积分比较"
     ],
     "proof_dependencies": [
-      "对数余项",
-      "积分表示",
-      "AM–GM",
-      "方差分解"
+      "平方展开",
+      "对数乘法法则",
+      "定积分比较"
     ],
-    "proof_origin": "v2.33.1 AI independent re-derivation from the archived batch-06 research memo (base v2.33.0); independent expert review not completed.",
-    "research_batch": "v2.33.1-342-batch-06",
+    "proof_origin": "v2.34.0 AI re-derivation from archived PDF pages. No independent expert review.",
+    "research_batch": "v2.34.0-342-batch-05",
     "source_pages_reviewed": [
       2,
       3,
@@ -676,19 +666,11 @@
     "line_start": 5,
     "line_end": 4,
     "statement_raw": "题目设x, y, z 是任意给定的正数。在任意三角形△ABC 中，求证\n                    s\n                                              xxyyzz(x + y + z)x+y+z\n                (sin A)x(sin B)y(sin C)z ≤                                                       .\n                                            (x + y)x+y(y + z)y+z(z + x)z+x",
-    "proof": "对任意正数 \\(x,y,z\\)，令 \\(S=x+y+z\\)。证明\n\\[\n\\boxed{\n(\\sin A)^x(\\sin B)^y(\\sin C)^z\n\\le\n\\sqrt{\\frac{x^xy^yz^zS^S}\n{(x+y)^{x+y}(y+z)^{y+z}(z+x)^{z+x}}}.\n}\n\\]\n\n### 独立证明\n\n令\n\\[\nu=\\sqrt{\\frac{xyz}{S}},\n\\]\n取锐角 \\(\\alpha,\\beta,\\gamma\\) 满足\n\\[\n\\cot\\alpha=u/x,\\quad\n\\cot\\beta=u/y,\\quad\n\\cot\\gamma=u/z.\n\\]\n则\n\\[\n\\cot\\alpha\\cot\\beta+\n\\cot\\beta\\cot\\gamma+\n\\cot\\gamma\\cot\\alpha=1.\n\\]\n由余切加法公式，得到\n\\[\n\\alpha+\\beta+\\gamma=\\pi.\n\\]\n\n利用正弦函数在 \\((0,\\pi)\\) 上的凹性，\n\\[\n\\sin A\\le\\sin\\alpha+\\cos\\alpha(A-\\alpha)\n=\\sin\\alpha[1+\\cot\\alpha(A-\\alpha)].\n\\]\n定义\n\\[\nr_A=1+\\cot\\alpha(A-\\alpha),\n\\]\n并类似定义 \\(r_B,r_C\\)。三个 \\(r\\) 均为正数。于是\n\\[\n\\frac{\\sin A}{\\sin\\alpha}\\le r_A,\n\\quad\n\\frac{\\sin B}{\\sin\\beta}\\le r_B,\n\\quad\n\\frac{\\sin C}{\\sin\\gamma}\\le r_C.\n\\]\n加权 AM-GM 给出\n\\[\nr_A^xr_B^yr_C^z\n\\le\\left(\\frac{xr_A+yr_B+zr_C}{S}\\right)^S=1,\n\\]\n因为\n\\[\nxr_A+yr_B+zr_C\n=S+u[(A-\\alpha)+(B-\\beta)+(C-\\gamma)]=S.\n\\]\n所以候选角 \\((\\alpha,\\beta,\\gamma)\\) 给出全局最大值。\n\n又\n\\[\n\\sin^2\\alpha\n=\\frac1{1+u^2/x^2}\n=\\frac{xS}{(x+y)(x+z)},\n\\]\n循环相乘即得目标右端。\n\n等号当且仅当\n\\[\nx\\cot A=y\\cot B=z\\cot C=u.\n\\]\n\n### 推广\n\n对任意 \\(r\\ge3\\) 个角 \\(\\theta_i\\in(0,\\pi)\\)、\\(\\sum\\theta_i=\\pi\\) 及正权 \\(w_i\\)，同一切线—加权AM-GM方法表明最大点唯一，并满足\n\\[\nw_i\\cot\\theta_i=\\lambda.\n\\]\n三角形三权情形还可以显式求出 \\(\\lambda\\)，得到题目中的闭式。\n\n**层级说明：** 这里使用正弦凹性。方法比直接拉格朗日乘数更适合讲解“如何构造共同斜率”，但若严格限定无微积分，仍可继续寻找纯几何证明。",
+    "proof": "给定 \\(x,y,z>0\\)，令 \\(S=x+y+z\\)。三角形内角用弧度，考察\n\\(L=x\\log\\sin A+y\\log\\sin B+z\\log\\sin C\\)。\n若从 B 移一点角给 A，变化率为 \\(x\\cot A-y\\cot B\\)，故寻找三个加权余切相等的角。记公共值为 \\(u\\)。至少两个角锐，故 \\(u>0\\)。由三角形恒等式\n\\(\\cot A\\cot B+\\cot B\\cot C+\\cot C\\cot A=1\\)\n可知候选值为 \\(u=\\sqrt{xyz/S}\\)。\n\n先验证存在性。分别取唯一的锐角 \\(A_*,B_*,C_*\\) 使余切依次为 \\(u/x,u/y,u/z\\)。这些值满足上面的恒等式，因此\n\\[\n\\cot(A_*+B_*)=\\frac{\\cot A_*\\cot B_*-1}{\\cot A_*+\\cot B_*}\n=-\\cot C_*=\\cot(\\pi-C_*).\n\\]\n两个自变量同在 \\((0,\\pi)\\)，由余切严格递减知三角之和为 \\(\\pi\\)。\n\n对任意 \\(s,t\\in(0,\\pi)\\)，函数 \\(f(t)=\\log\\sin t\\) 满足 \\(f''(t)=-1/\\sin^2t<0\\)，故\n\\(f(t)-f(s)\\le\\cot s\\,(t-s)\\)，且仅在 \\(t=s\\) 取等。\n分别在上述三个候选角处使用此式，按权重相加，得\n\\[\n L-L_*\\le u[(A+B+C)-(A_*+B_*+C_*)]=0.\n\\]\n最后 \\(\\sin^2 A_*=x^2/(x^2+u^2)=xS/((x+y)(x+z))\\)，其余循环。于是\n\\[\n (\\sin A)^x(\\sin B)^y(\\sin C)^z\n \\le\\sqrt{\\frac{x^x y^y z^z S^S}{(x+y)^{x+y}(y+z)^{y+z}(z+x)^{z+x}}}.\n\\]\n等号恰在上述唯一有序角组取得，三角形尺度任意。切线比较也覆盖含直角或钝角的输入。",
     "status": "reviewed_ai",
     "source_text_sha256": "e65fd128fdda58bade3a50cb713d6d280dc89d5d31680240b32c9ea4b8df91d5",
-    "tags": [
-      "凹性",
-      "加权AM–GM",
-      "端点弦",
-      "等号条件",
-      "参数最优性"
-    ],
-    "notes": [
-      "v2.33.1：依据批次06研究报告纳入AI独立复导；非独立专家审稿；未修改原题面、来源身份与original_source。"
-    ],
+    "tags": [],
+    "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
     "source_id": "pdf-6fab0f135c3df8e8ab2d",
     "original_source": null,
@@ -699,21 +681,19 @@
     ],
     "canonical_candidate_id": "algebra100.097",
     "document_source": "Algebra_96-100.pdf",
-    "review": "v2.33.1 AI独立复导；已对照v2.33.0交付备忘录及原始题面；非独立专家审稿。",
+    "review": "v2.34.0 AI 数学复导，已对读归档 PDF 第 4–6 页。尚无独立专家审稿。",
     "prerequisites": [
-      "正弦函数的凹性",
-      "切线界",
-      "加权AM–GM",
-      "余切恒等式"
+      "三角函数加法公式",
+      "对数求导",
+      "导数与单调性"
     ],
     "proof_dependencies": [
-      "正弦函数的凹性",
-      "切线界",
-      "加权AM–GM",
-      "余切恒等式"
+      "三角函数加法公式",
+      "对数求导",
+      "导数与单调性"
     ],
-    "proof_origin": "v2.33.1 AI independent re-derivation from the archived batch-06 research memo (base v2.33.0); independent expert review not completed.",
-    "research_batch": "v2.33.1-342-batch-06",
+    "proof_origin": "v2.34.0 AI re-derivation from archived PDF pages. No independent expert review.",
+    "research_batch": "v2.34.0-342-batch-05",
     "source_pages_reviewed": [
       4,
       5,
@@ -1188,19 +1168,11 @@
     "line_start": 45,
     "line_end": 6,
     "statement_raw": "题目 对x, y, z > 0，设P cyc 表示轮换求和。证明\n\n         X     X                               x            4x2 + y2\n               p      <        < 9.\n                                     cyc   2(x2 + y2)    cyc x2 + 4y2",
-    "proof": "证明\n\\[\n\\boxed{\n\\sum_{\\rm cyc}\\frac{x}{\\sqrt{2(x^2+y^2)}}\n<\n\\sum_{\\rm cyc}\\frac{4x^2+y^2}{x^2+4y^2}\n<9.\n}\n\\]\n\n### 独立证明\n\n由\n\\[\n2(x^2+y^2)\\ge(x+y)^2\n\\]\n得\n\\[\n\\frac{x}{\\sqrt{2(x^2+y^2)}}\\le\\frac{x}{x+y}.\n\\]\n又\n\\[\n\\begin{aligned}\n&(4x^2+y^2)(x+y)-x(x^2+4y^2)\\\\\n&=3x^3+xy^2+y(2x-y)^2>0,\n\\end{aligned}\n\\]\n所以\n\\[\n\\frac{x}{x+y}<\\frac{4x^2+y^2}{x^2+4y^2}.\n\\]\n循环求和得到左侧严格不等式。\n\n对右侧，单项恒有\n\\[\n\\frac{4x^2+y^2}{x^2+4y^2}<4.\n\\]\n若 \\(x\\le y\\)，则该项还满足\n\\[\n\\frac{4x^2+y^2}{x^2+4y^2}\\le1.\n\\]\n三个循环比较 \\(x\\le y,y\\le z,z\\le x\\) 至少一个成立，故至少一项不超过1，其余两项严格小于4，总和严格小于9。\n\n**迁移：** 循环求和的上界若看起来是 \\(3B\\)，可检查变量循环次序是否强迫至少一项降到更小的 \\(b\\)，从而得到 \\(2B+b\\)。",
+    "proof": "对正数 \\(x,y,z\\) 记 \\(F(x,y)=(4x^2+y^2)/(x^2+4y^2)\\)，循环对依次为 \\((x,y),(y,z),(z,x)\\)。由 \\((x-y)^2\\ge0\\) 及\n\\[\n (4x^2+y^2)(x+y)-x(x^2+4y^2)=3x^3+xy^2+y(2x-y)^2>0\n\\]\n可得\n\\[\n \\frac{x}{\\sqrt{2(x^2+y^2)}}\\le\\frac{x}{x+y}<F(x,y).\n\\]\n逐项相加得到所求左侧严格不等式。\n\n为证明右侧并确定最小上界，取 \\(p=4y^2/x^2,\\ q=4z^2/y^2,\\ r=4x^2/z^2\\)。此时 \\(pqr=64\\)，且\n\\[\n F(x,y)=\\frac14+\\frac{15}{4(1+p)}.\n\\]\n通分得到\n\\[\n 2-\\left(\\frac1{1+p}+\\frac1{1+q}+\\frac1{1+r}\\right)\n =\\frac{pq+qr+rp+2pqr-1}{(1+p)(1+q)(1+r)}>0.\n\\]\n故 \\(\\sum_{\\rm cyc}F(x,y)<3/4+2\\cdot15/4=33/4<9\\)，两侧皆无等号。\n取 \\((x,y,z)=(t^2,t,1)\\)，令 \\(t\\to+\\infty\\)，三项依次趋向 \\(4,4,1/4\\)，故 \\(33/4\\) 是该和的上确界。原题只要求小于 9。",
     "status": "reviewed_ai",
     "source_text_sha256": "c254f597d730f62f418d8f5009091c88c572d47520a2d73d0cd91a37f85e22e2",
-    "tags": [
-      "局部有理式比较",
-      "逐项放缩",
-      "循环",
-      "排序",
-      "严格上界"
-    ],
-    "notes": [
-      "v2.33.1：依据批次06研究报告纳入AI独立复导；非独立专家审稿；未修改原题面、来源身份与original_source。"
-    ],
+    "tags": [],
+    "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
     "source_id": "pdf-d2797797a4164f7f77bb",
     "original_source": null,
@@ -1211,21 +1183,19 @@
     ],
     "canonical_candidate_id": "basic-ineq.168",
     "document_source": "不等式基础真题训练161-170_深度解析.pdf",
-    "review": "v2.33.1 AI独立复导；已对照v2.33.0交付备忘录及原始题面；非独立专家审稿。",
+    "review": "v2.34.0 AI 数学复导，已对读归档 PDF 第 11–13 页。尚无独立专家审稿。",
     "prerequisites": [
-      "平方差",
-      "均值不等式",
-      "循环比较",
-      "有理式通分"
+      "平方非负",
+      "正分母通分",
+      "极限的四则运算"
     ],
     "proof_dependencies": [
-      "平方差",
-      "均值不等式",
-      "循环比较",
-      "有理式通分"
+      "平方非负",
+      "正分母通分",
+      "极限的四则运算"
     ],
-    "proof_origin": "v2.33.1 AI independent re-derivation from the archived batch-06 research memo (base v2.33.0); independent expert review not completed.",
-    "research_batch": "v2.33.1-342-batch-06",
+    "proof_origin": "v2.34.0 AI re-derivation from archived PDF pages. No independent expert review.",
+    "research_batch": "v2.34.0-342-batch-05",
     "source_pages_reviewed": [
       11,
       12,
@@ -1243,19 +1213,11 @@
     "line_start": 7,
     "line_end": 3,
     "statement_raw": "题目 正实数a, b, c 满足a + b + c = 3。证明\n\n          X     X                                      1              1\n                 p      ≥                                                                  bc.                                         cyc a  2(a2 + bc)    cyc a +",
-    "proof": "在 \\(a,b,c>0\\)、\\(a+b+c=3\\) 下证明\n\\[\n\\boxed{\n\\sum_{\\rm cyc}\\frac1{a\\sqrt{2(a^2+bc)}}\n\\ge\n\\sum_{\\rm cyc}\\frac1{a+bc}.\n}\n\\]\n\n### 独立证明\n\n令\n\\[\nq=ab+bc+ca,\\quad P=(a+b)(b+c)(c+a).\n\\]\n则 \\(P=3q-abc\\)。\n\n先证明有理式一侧：\n\\[\n\\frac9{2q}-\\sum_{\\rm cyc}\\frac1{a+bc}\n=\\frac1{2q}\\sum_{\\rm cyc}\\frac{(a-b)(a-c)}{a+bc}.\n\\]\n不妨设 \\(a\\ge b\\ge c\\)。其中 \\(c\\) 对应项非负，另外两项合并为\n\\[\n\\frac{c(a-b)^2(a+b-c+1)}\n{(a+bc)(b+ac)}\\ge0.\n\\]\n所以\n\\[\n\\sum_{\\rm cyc}\\frac1{a+bc}\\le\\frac9{2q}.\n\\]\n\n再处理根式一侧。平方差恒等式\n\\[\n[(a+b)(a+c)]^2-4a(b+c)(a^2+bc)\n=(a-b)^2(a-c)^2\\ge0\n\\]\n给出\n\\[\n\\frac1{a\\sqrt{2(a^2+bc)}}\n\\ge\n\\frac{\\sqrt{(b+c)/(2a)}}{(a+b)(a+c)}.\n\\]\n记\n\\[\nu_a=\\sqrt{\\frac{b+c}{2a}},\\quad\nw_a=\\frac1{(a+b)(a+c)}.\n\\]\n在 \\(a\\ge b\\ge c\\) 的排序下，\\(u_a,u_b,u_c\\) 与 \\(w_a,w_b,w_c\\) 同序。由切比雪夫不等式，\n\\[\n\\sum u_aw_a\\ge\\frac13(\\sum u_a)(\\sum w_a).\n\\]\n又\n\\[\n\\sum w_a=\\frac6P,\\qquad\nu_au_bu_c=\\sqrt{\\frac P{8abc}}.\n\\]\n令 \\(t=(P/(8abc))^{1/6}\\ge1\\)，则 \\(\\sum u_a\\ge3t\\)，从而根式和至少为 \\(12t/P\\)。\n\n由 \\(P=8abc\\,t^6\\)、\\(q=abc(8t^6+1)/3\\)，所需只剩\n\\[\n8t^6+1\\ge9t^5,\n\\]\n这由 AM-GM\n\\[\n8t^6+1\\ge9t^{16/3}\\ge9t^5\n\\]\n成立。\n\n等号当且仅当 \\(a=b=c=1\\)。\n\n**迁移：** 两个循环和不能逐项比较时，寻找一个在对称点取等的共同中间界，分别从两侧估计。",
+    "proof": "设 \\(a,b,c>0,\\ a+b+c=3\\)。记 \\(q=ab+bc+ca,\\ P=(a+b)(b+c)(c+a)=3q-abc\\)，\n\\(t=(P/(8abc))^{1/6}\\ge1\\)，最后一步由三个两数均值不等式得到。\n我们证明比原题更强的估计\n\\[\n L=\\sum_{\\rm cyc}\\frac1{a\\sqrt{2(a^2+bc)}}\n \\ge \\frac9{2q}+\\frac{3(t-1)}{2qt},\\qquad\n R=\\sum_{\\rm cyc}\\frac1{a+bc}\\le\\frac9{2q}.\n\\]\n为处理 \\(R\\)，注意 \\(3(a+bc)-2q=(a-b)(a-c)\\)，故\n\\(9/(2q)-R=\\sum_{\\rm cyc}(a-b)(a-c)/(2q(a+bc))\\)。\n设 \\(a\\ge b\\ge c\\)，此时 \\(c\\le1\\)。去掉公因数 \\(1/(2q)\\) 后，末项非负，前两项之和为\n\\[\n \\frac{c(a-b)^2(1+a+b-c)}{(a+bc)(b+ca)}\\ge0 .\n\\]\n为处理 \\(L\\)，由\n\\[\n [(a+b)(a+c)]^2-4a(b+c)(a^2+bc)=(a-b)^2(a-c)^2\n\\]\n可得 \\(1/(a\\sqrt{2(a^2+bc)})\\ge 2u_a(b+c)/P\\)，其中 \\(u_a=\\sqrt{(3-a)/(2a)}\\)。\n\\(u_a\\) 与 \\(3-a\\) 均随 \\(a\\) 递减；将三对差积\n\\((u_a-u_b)((3-a)-(3-b))\\ge0\\) 相加，得\n\\(\\sum u_a(3-a)\\ge 2\\sum u_a\\)。又 \\(u_a u_b u_c=t^3\\)，所以 \\(L\\ge12t/P\\)。\n因 \\(q=(P+abc)/3\\)，\n\\[\n \\frac{12t}{P}-\\frac9{2q}=\n \\frac{4tabc}{qP}(8t^6+1-9t^5).\n\\]\n括号恰为 \\((t-1)(8t^5-t^4-t^3-t^2-t-1)\\ge3t^4(t-1)\\)。\n代入 \\(P=8abct^6\\) 即得加强式。原题 \\(L=R\\) 要求 \\(t=1\\)，故只能且确实在 \\(a=b=c=1\\) 取等。",
     "status": "reviewed_ai",
     "source_text_sha256": "8664535377682bef2bd601f0fa4e2eb091efbb355fef1f6a258d1d96b5cce89c",
-    "tags": [
-      "平方差",
-      "排序",
-      "循环",
-      "均值比较",
-      "对称化"
-    ],
-    "notes": [
-      "v2.33.1：依据批次06研究报告纳入AI独立复导；非独立专家审稿；未修改原题面、来源身份与original_source。"
-    ],
+    "tags": [],
+    "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
     "source_id": "pdf-d2797797a4164f7f77bb",
     "original_source": null,
@@ -1266,21 +1228,19 @@
     ],
     "canonical_candidate_id": "basic-ineq.169",
     "document_source": "不等式基础真题训练161-170_深度解析.pdf",
-    "review": "v2.33.1 AI独立复导；已对照v2.33.0交付备忘录及原始题面；非独立专家审稿。",
+    "review": "v2.35.0 AI 复导，归档 PDF 第 13–16 页。未经独立专家审稿。",
+    "proof_origin": "v2.35.0 AI 复导，归档 PDF 第 13–16 页。未经独立专家审稿。",
     "prerequisites": [
-      "平方差恒等式",
-      "对称多项式",
-      "排序与反向切比雪夫",
-      "AM–GM"
+      "两数与三数均值不等式",
+      "对称式展开",
+      "排序与差积"
     ],
     "proof_dependencies": [
-      "平方差恒等式",
-      "对称多项式",
-      "排序与反向切比雪夫",
-      "AM–GM"
+      "两数与三数均值不等式",
+      "对称式展开",
+      "排序与差积"
     ],
-    "proof_origin": "v2.33.1 AI independent re-derivation from the archived batch-06 research memo (base v2.33.0); independent expert review not completed.",
-    "research_batch": "v2.33.1-342-batch-06",
+    "research_batch": "v2.35.0-342-batch-06",
     "source_pages_reviewed": [
       13,
       14,
@@ -1362,19 +1322,12 @@
     "line_start": 26,
     "line_end": 47,
     "statement_raw": "题目 已知a, b, c 为正实数，证明\n\n                             a2b(b −c)   b2c(c −a)   c2a(a −b)\n                      +      +        ≥0.\n                          a + b        b + c        c + a\n\n题面校勘：两份原始资料在“172”之后、上述a, b, c 题面之前还有一条含an+1 的孤立推导式。该\n式无自足的变量范围及完整命题，与171 题的归纳证明直接相关；此处不把它当作另一道独立问题。",
-    "proof": "证明\n\\[\n\\sum_{\\rm cyc}\\frac{a^2b(b-c)}{a+b}\\ge0.\n\\]\n\n令\n\\[\nx=ab,\\quad y=bc,\\quad z=ca.\n\\]\n除以 \\(abc>0\\)，原式化为\n\\[\n\\frac{x-z}{y+z}+\\frac{y-x}{z+x}+\\frac{z-y}{x+y}.\n\\]\n通分后分母为正，分子为\n\\[\nx^3+y^3+z^3-x^2z-y^2x-z^2y.\n\\]\n由\n\\[\nx^2z\\le\\frac{2x^3+z^3}{3}\n\\]\n及其两次循环式，相加即得\n\\[\nx^2z+y^2x+z^2y\\le x^3+y^3+z^3.\n\\]\n故原式成立，等号当且仅当 \\(a=b=c\\)。\n\n**发现动机：** 分母 \\(c(a+b)\\) 恰好是 \\(ab,bc,ca\\) 中两个变量之和；这说明换元不是形式游戏，而是为统一分母结构服务。",
+    "proof": "仅处理讲义第 172 题中变量为正数 \\(a,b,c\\) 的完整命题，题号旁的孤立递推式不参与论证。\n\n置 \\(x=ab,\\ y=bc,\\ z=ca,\\ T=x+y+z\\)。三项同除以 \\(abc>0\\)，第一项化为\n\\[\n \\frac{a^2 b(b-c)}{abc(a+b)}\n =\\frac{ab-ac}{bc+ca}=\\frac{x-z}{T-x}.\n\\]\n记 \\(f(t)=1/(T-t)\\)，在这三个输入上分母均正。故所求\n\\(\\sum_{\\rm cyc}a^2b(b-c)/(a+b)\\ge0\\) 等价于\n\\[\n xf(x)+yf(y)+zf(z)\\ge zf(x)+xf(y)+yf(z).\n\\]\n为看清此式，在三个位置上同时按第二因子递增的顺序排列，保持原有配对。右端若把较大的第一因子 \\(v\\) 配给较小的第二因子 \\(p\\)，较小的 \\(u\\) 配给较大的 \\(q\\)，交换第一因子后和增加 \\((v-u)(q-p)\\ge0\\)。经有限次相邻逆序交换，第一因子也递增。由于 \\(f\\) 严格递增，所得同序和正是左端。\n\n若三个输入不全相等，右端的循环错配不可能每个位置都配到相同的输入值。将第二因子相等的各组内部先依第一因子排好序后，必存在跨组严格逆序，否则两列已同序，各位置便已配到相同值。因此和严格增加。等号恰为 \\(x=y=z\\)，即 \\(a=b=c\\)。",
     "status": "reviewed_ai",
     "source_text_sha256": "187f6b57b5de33ac7ff815072acda79677a83646dbc95a918bcd1ee4270e25da",
-    "tags": [
-      "对称换元",
-      "三次恒等式",
-      "逐项放缩",
-      "循环",
-      "等号条件"
-    ],
+    "tags": [],
     "notes": [
-      "讲义说明题号后含上一题孤立推导式；本档仅索引后续 a,b,c 命题。",
-      "v2.33.1：依据批次06研究报告纳入AI独立复导；非独立专家审稿；未修改原题面、来源身份与original_source。"
+      "讲义说明题号后含上一题孤立推导式；本档仅索引后续 a,b,c 命题。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
     "source_id": "pdf-4bb12ef9e9aeeb43081b",
@@ -1386,21 +1339,17 @@
     ],
     "canonical_candidate_id": "basic-ineq.172",
     "document_source": "不等式基础真题训练171-180_深度解析.pdf",
-    "review": "v2.33.1 AI独立复导；已对照v2.33.0交付备忘录及原始题面；非独立专家审稿。",
+    "review": "v2.34.0 AI 数学复导，已对读归档 PDF 第 3–4 页。尚无独立专家审稿。",
     "prerequisites": [
-      "两两乘积换元",
-      "通分",
-      "立方和差",
-      "三项AM–GM"
+      "正数乘除",
+      "置换与相邻交换"
     ],
     "proof_dependencies": [
-      "两两乘积换元",
-      "通分",
-      "立方和差",
-      "三项AM–GM"
+      "正数乘除",
+      "置换与相邻交换"
     ],
-    "proof_origin": "v2.33.1 AI independent re-derivation from the archived batch-06 research memo (base v2.33.0); independent expert review not completed.",
-    "research_batch": "v2.33.1-342-batch-06",
+    "proof_origin": "v2.34.0 AI re-derivation from archived PDF pages. No independent expert review.",
+    "research_batch": "v2.34.0-342-batch-05",
     "source_pages_reviewed": [
       3,
       4
@@ -1748,19 +1697,11 @@
     "line_start": 4,
     "line_end": 30,
     "statement_raw": "题目 设a, b, c > 0。证明\n       √                         (             )    ∑\n                      4 (a2 + b2)(a2 −ab + b2) ≤2  + b2 + c2)    1  +  1 +  1       .                          2             3(a2           a + b   b + c   c + a\n                cyc",
-    "proof": "证明\n\\[\n\\sum_{\\rm cyc}\n\\sqrt[4]{\\frac{(a^2+b^2)(a^2-ab+b^2)}2}\n\\le\n\\frac23(a^2+b^2+c^2)\\sum_{\\rm cyc}\\frac1{a+b}.\n\\]\n\n局部恒等式\n\\[\n2(a^2+b^2)^3-(a+b)^4(a^2-ab+b^2)\n=(a-b)^4(a^2+ab+b^2)\\ge0\n\\]\n给出\n\\[\n\\sqrt[4]{\\frac{(a^2+b^2)(a^2-ab+b^2)}2}\n\\le\\frac{a^2+b^2}{a+b}.\n\\]\n于是只需估计\n\\[\n\\sum_{\\rm cyc}\\frac{a^2+b^2}{a+b}.\n\\]\n不妨设 \\(a\\ge b\\ge c\\)，令\n\\[\nA=(a^2+b^2,b^2+c^2,c^2+a^2),\n\\]\n\\[\nB=(1/(a+b),1/(b+c),1/(c+a)).\n\\]\n两列反序，故反向切比雪夫给出\n\\[\n\\sum A_iB_i\\le\\frac13(\\sum A_i)(\\sum B_i).\n\\]\n由于 \\(\\sum A_i=2(a^2+b^2+c^2)\\)，目标成立。等号当且仅当 \\(a=b=c\\)。\n\n**迁移：** “局部根式≤分式”与“整体反向排序”是两个独立步骤；先找出能与倒数权重配对的局部估计，再利用排序，而不是直接合并根号。",
+    "proof": "对 \\(x,y>0\\) 令\n\\[\n F(x,y)=\\sqrt[4]{(x^2+y^2)(x^2-xy+y^2)/2},\\qquad\n G(x,y)=\\frac{x^2+y^2}{x+y}.\n\\]\n直接相减可得\n\\[\n G^4-F^4=\\frac{(x^2+y^2)(x-y)^4(x^2+xy+y^2)}{2(x+y)^4}\\ge0.\n\\]\n故 \\(G\\ge F\\)，等号恰在 \\(x=y\\)。\n\n下面直接给出任意 \\(n\\ge2\\) 个正数的结论。记\n\\(U_i=\\sum_{j\\ne i}(x_i+x_j)^{-1}\\)。则\n\\[\n \\sum_{i<j}G(x_i,x_j)=\\sum_i x_i^2 U_i,\\qquad\n U_j-U_i=(x_i-x_j)\\sum_{k\\ne i,j}\\frac1{(x_i+x_k)(x_j+x_k)}.\n\\]\n后一式中两边共同的 \\(1/(x_i+x_j)\\) 已相消。于是\n\\[\n \\frac2n\\Big(\\sum_i x_i^2\\Big)\\sum_{i<j}\\frac1{x_i+x_j}\n -\\sum_{i<j}G(x_i,x_j)\n =\\frac1n\\sum_{i<j}(x_i^2-x_j^2)(U_j-U_i)\\ge0.\n\\]\n再以 \\(F\\) 替代 \\(G\\) 即得所求，取 \\(n=3\\) 时无序对恰为题中三个循环对。\n等号要求每个局部四次差为零，故所有数相等，反之显然。系数 \\(2/n\\) 因此最优。",
     "status": "reviewed_ai",
     "source_text_sha256": "a57bbafa11ea08b03c838e18a6c040af8690052d35c5b4bcb6d9487a56180f84",
-    "tags": [
-      "平方差",
-      "排序",
-      "逐项放缩",
-      "根式补项",
-      "等号条件"
-    ],
-    "notes": [
-      "v2.33.1：依据批次06研究报告纳入AI独立复导；非独立专家审稿；未修改原题面、来源身份与original_source。"
-    ],
+    "tags": [],
+    "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
     "source_id": "pdf-99ed978034c3e9084dda",
     "original_source": "2010 Turkey Team Selection Test | 2010 Contests | AoPS Yearly Contest Collections",
@@ -1779,21 +1720,19 @@
         "question_sha256": "bd453df96a94335ecc0c13960e70c5be67412399b130dac57a608d0f107d9cdf"
       }
     ],
-    "review": "v2.33.1 AI独立复导；已对照v2.33.0交付备忘录及原始题面；非独立专家审稿。",
+    "review": "v2.35.0 AI 复导，归档 PDF 第 3–4 页。未经独立专家审稿。",
+    "proof_origin": "v2.35.0 AI 复导，归档 PDF 第 3–4 页。未经独立专家审稿。",
     "prerequisites": [
-      "局部四次恒等式",
-      "根式比较",
-      "反向切比雪夫",
-      "平方差"
+      "四次方比较",
+      "双重求和换序",
+      "差积展开"
     ],
     "proof_dependencies": [
-      "局部四次恒等式",
-      "根式比较",
-      "反向切比雪夫",
-      "平方差"
+      "四次方比较",
+      "双重求和换序",
+      "差积展开"
     ],
-    "proof_origin": "v2.33.1 AI independent re-derivation from the archived batch-06 research memo (base v2.33.0); independent expert review not completed.",
-    "research_batch": "v2.33.1-342-batch-06",
+    "research_batch": "v2.35.0-342-batch-06",
     "source_pages_reviewed": [
       3,
       4
@@ -2019,19 +1958,12 @@
     "line_start": 41,
     "line_end": 30,
     "statement_raw": "题目 正实数a, b, c, d 满足\n                                 a(c2 −1) = b(b2 + c2),    a ≤1.\n\n在原式的实数定义域0 < d ≤1 内，证明\n\n                       ( √              )                                    + b)c                         d a  1 −d2 + b2√1 + d2 ≤(a                                                                                                            .\n                                                        2\n                     √\n定义域说明：原题只说d 为正数，但含  1 −d2，所以实数不等式只有在0 < d ≤1 时有意义；这里\n明确这一隐含条件，并非另加限制。下文实际上也不需使用a ≤1。",
-    "proof": "题设\n\\[\na(c^2-1)=b(b^2+c^2),\\quad a\\le1,\\quad0<d\\le1,\n\\]\n证明\n\\[\nd(a\\sqrt{1-d^2}+b^2\\sqrt{1+d^2})\n\\le\\frac{(a+b)c}{2}.\n\\]\n\n由条件整理：\n\\[\n(a-b)c^2=a+b^3>0,\n\\]\n所以 \\(a>b>0\\)。令 \\(\\lambda=a/b>1,t=d^2\\)。加权柯西：\n\\[\n(a\\sqrt{1-t}+b^2\\sqrt{1+t})^2\n\\le\n\\left(\\frac{a^2}{\\lambda}+b^4\\right)\n(\\lambda(1-t)+1+t).\n\\]\n乘以 \\(t\\)，并配方：\n\\[\n(\\lambda+1)t-(\\lambda-1)t^2\n\\le\\frac{(\\lambda+1)^2}{4(\\lambda-1)}.\n\\]\n同时\n\\[\n\\frac{a^2/\\lambda+b^4}{\\lambda-1}\n=b^2\\frac{a+b^3}{a-b}=b^2c^2.\n\\]\n合并即得目标。\n\n**新发现：** 条件 \\(a\\le1\\) 在证明中完全未使用，可以删除。\n\n**锐性：** 取 \\(a=\\varepsilon,b=\\varepsilon^2\\)、\\(c^2=(1+\\varepsilon^5)/(1-\\varepsilon)\\)、\\(d=1/\\sqrt2\\)，令 \\(\\varepsilon\\to0^+\\)，左侧除以 \\((a+b)c\\) 的比值趋于 \\(1/2\\)。所以常数 \\(1/2\\) 仍然最佳。",
-    "status": "reviewed_ai",
+    "proof": null,
+    "status": "pending_review",
     "source_text_sha256": "eed07d1f4f36e3f20b5ba02031a32d686c2fa0873ea9718b6cef1a6b894dd0a2",
-    "tags": [
-      "加权柯西",
-      "约束代换",
-      "二次函数",
-      "最佳常数",
-      "参数最优性"
-    ],
+    "tags": [],
     "notes": [
-      "实数根式要求 0<d≤1；须核对原题定义域。",
-      "v2.33.1：依据批次06研究报告纳入AI独立复导；非独立专家审稿；未修改原题面、来源身份与original_source。"
+      "实数根式要求 0<d≤1；须核对原题定义域。"
     ],
     "statement_format": "PDF提取定位文本，公式以原页为准",
     "source_id": "pdf-99ed978034c3e9084dda",
@@ -2051,26 +1983,6 @@
         "relation": "restricted_variant",
         "comparison": "2010 Silk Road: 原库d≤1，无a≤1限制；讲义额外限制a≤1。"
       }
-    ],
-    "review": "v2.33.1 AI独立复导；已对照v2.33.0交付备忘录及原始题面；非独立专家审稿。",
-    "prerequisites": [
-      "条件约束",
-      "加权柯西",
-      "二次函数配方",
-      "极限锐性"
-    ],
-    "proof_dependencies": [
-      "条件约束",
-      "加权柯西",
-      "二次函数配方",
-      "极限锐性"
-    ],
-    "proof_origin": "v2.33.1 AI independent re-derivation from the archived batch-06 research memo (base v2.33.0); independent expert review not completed.",
-    "research_batch": "v2.33.1-342-batch-06",
-    "source_pages_reviewed": [
-      11,
-      12,
-      13
     ]
   },
   {
@@ -2833,8 +2745,8 @@
     "line_start": 51,
     "line_end": 49,
     "statement_raw": "题目．正数a, b, c 满足\n\n                          √\n                   min{a + b, b + c, c + a} >   2,     a2 + b2 + c2 = 3.\n\n\n证明\n                        a              b              c          3\n                    +       +       ≥           .\n                         (b + c −a)2    (c + a −b)2   (a + b −c)2    (abc)2\n\n\n\n\n\n                                          12\n不等式基础真题训练·深度解析                                                           211–222",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "由 \\(b+c>\\sqrt2\\) 知 \\(b^2+c^2\\ge(b+c)^2/2>1\\)，所以 \\(a^2=3-b^2-c^2<2\\)，\n\\(D_a=b+c-a>0\\)。另两个分母同理。\n记 \\(R_a=bc/(aD_a)\\)，则\n\\[\n (abc)^2\\sum_{\\rm cyc}\\frac a{D_a^2}\n =\\sum_{\\rm cyc}a^5 R_a^2\n =\\sum a^5+2\\sum a^5(R_a-1)+\\sum a^5(R_a-1)^2.\n\\]\n其中\n\\[\n a^5(R_a-1)=\\frac{a^4(a-b)(a-c)}{D_a}.\n\\]\n设 \\(a\\ge b\\ge c\\)，则末变量对应项非负。前两项之和为\n\\[\n (a-b)\\left(\\frac{a^4(a-c)}{D_a}-\\frac{b^4(b-c)}{D_b}\\right)\\ge0,\n\\]\n因为 \\(0<D_a\\le D_b,\\ a-c\\ge b-c\\ge0\\)。\n最后 \\(2a^5-5a^2+3=(a-1)^2(2a^3+4a^2+6a+3)\\ge0\\)。\n求和并用 \\(\\sum a^2=3\\) 得 \\(\\sum a^5\\ge3\\)，等号恰在 \\(a=b=c=1\\)。\n以上各项非负，由此 \\(\\sum a/D_a^2\\ge3/(abc)^2\\)，等号可达且仅此一种。\n\n实际只需三个严格三角不等式和平方和条件。更一般地，对任意非退化三角形的边长 \\(a,b,c\\)，\n实数 \\(s\\ge1,\\ p\\ge1\\)，有\n\\[\n \\sum_{\\rm cyc}a^s R_a^p\\ge\\sum a^s .\n\\]\n只需用凸性 \\(R_a^p\\ge1+p(R_a-1)\\)，并将上述排序中的 \\(a^4\\) 换为 \\(a^{s-1}\\)，同理成立。",
+    "status": "reviewed_ai",
     "source_text_sha256": "882f93ab31ddfae8868253af8da366b4574b5fb6d9c809ea98694b8b4152a1bc",
     "tags": [],
     "notes": [],
@@ -2855,6 +2767,26 @@
         "source": "IMOSL代数2011第7题",
         "question_sha256": "0d20261bc693ec9fa9d1b87c337c6c28e8e3039732d84634a45823a6eb1c761c"
       }
+    ],
+    "review": "v2.35.0 AI 复导，归档 PDF 第 12–14 页。未经独立专家审稿。",
+    "proof_origin": "v2.35.0 AI 复导，归档 PDF 第 12–14 页。未经独立专家审稿。",
+    "prerequisites": [
+      "平方和比较",
+      "完全平方公式",
+      "因式分解",
+      "排序"
+    ],
+    "proof_dependencies": [
+      "平方和比较",
+      "完全平方公式",
+      "因式分解",
+      "排序"
+    ],
+    "research_batch": "v2.35.0-342-batch-06",
+    "source_pages_reviewed": [
+      12,
+      13,
+      14
     ]
   },
   {
@@ -3494,19 +3426,11 @@
     "line_start": 4,
     "line_end": 3,
     "statement_raw": "题目 设实数x ≥1，n 是正整数。证明：\n           ∑n   ∑n                                  {kx}         1\n                            ⌊kx⌋<    2k −1.\n                                  k=1        k=1\n\n其中⌊y⌋是不超过y 的最大整数，{y} = y −⌊y⌋。",
-    "proof": "记 \\(r_k=\\{kx\\},b_k=\\lfloor kx\\rfloor\\)。当 \\(x\\ge2\\) 时逐项成立；当 \\(x=1\\) 左侧为0。设 \\(1<x<2\\)，令 \\(t=x-1\\)。通分：\n\\[\n\\frac{r_k}{b_k}-\\frac1{2k-1}\n=w_k(r_k-x/2),\n\\quad\nw_k=\\frac{2k}{(2k-1)b_k}.\n\\]\n因为 \\(b_k\\) 递增且 \\(2k/(2k-1)\\) 递减，\\(w_k\\) 递减。\n\n按 \\(\\lfloor kt\\rfloor\\) 将下标分成极大连续组 \\(p,\\ldots,q\\)。组内 \\(r_k\\) 是递增等差数列；组首 \\(r_p\\le t\\)，组尾 \\(r_q<1\\)，故\n\\[\nr_p+r_q<t+1=x.\n\\]\n将组内下标首尾配对 \\(i+j=p+q\\)，有\n\\[\nr_i+r_j<x,\\quad r_i\\le r_j.\n\\]\n令 \\(d_i=r_i-x/2\\)，则 \\(d_i+d_j<0,d_i<0\\)。结合 \\(w_i\\ge w_j\\)，\n\\[\nw_id_i+w_jd_j\n=w_j(d_i+d_j)+(w_i-w_j)d_i<0.\n\\]\n奇数组的中间项也为负。逐组求和得到\n\\[\n\\sum_{k=1}^n\\frac{\\{kx\\}}{\\lfloor kx\\rfloor}\n<\n\\sum_{k=1}^n\\frac1{2k-1}.\n\\]\n\n取 \\(x=2-\\varepsilon\\)、\\(0<\\varepsilon<1/n\\)，左边趋于右边，故右侧是最佳上确界，但不取到。\n\n**迁移：** 不要把小数部分全局排序；保留原权重顺序，利用每个等整数部分区间内部的等差结构作首尾配对。",
+    "proof": "固定正整数 \\(m,n\\)，取 \\(x\\ge m\\)，任取 \\(h_1\\ge\\cdots\\ge h_n\\ge0,\\ h_1>0\\)。我们证明\n\\[\n \\sum_{k=1}^n h_k\\frac{\\{kx\\}}{\\lfloor kx\\rfloor}\n <\\sum_{k=1}^n\\frac{h_k}{(m+1)k-1}.\n\\]\n取 \\(m=1,h_k=1\\) 即为原题。记 \\(r_k=\\{kx\\},\\ b_k=\\lfloor kx\\rfloor,\\ A=m+1\\)，通分得\n\\[\n h_k\\left(\\frac{r_k}{b_k}-\\frac1{Ak-1}\\right)\n =w_k\\left(r_k-\\frac xA\\right),\\qquad\n w_k=\\frac{h_k Ak}{b_k(Ak-1)}.\n\\]\n因 \\(x\\ge1\\)，正整数 \\(b_k\\) 严格递增，且 \\(Ak/(Ak-1)\\) 递减，所以 \\(w_k\\) 非负不增。\n当 \\(x\\ge A\\) 或 \\(x=m\\) 时每个括号 \\(r_k-x/A\\) 都严格为负，结论成立。\n\n余下令 \\(x=m+t,\\ 0<t<1\\)。按 \\(\\lfloor kt\\rfloor\\) 相等将 \\(1,\\ldots,n\\) 划为极大连续块。\n任取一块 \\(p,\\ldots,q\\)，其上 \\(r_k\\) 等差递增，首项 \\(r_p\\le t\\)\n（\\(p=1\\) 时取等，否则从前一项跨过整数），末项 \\(r_q<1\\)，即使最后一块被截短也成立。因此\n\\[\n \\bar r=\\frac{r_p+r_q}{2}<\\frac{1+t}{2}\\le\\frac{m+t}{m+1}=\\frac xA ,\n\\]\n第二个比较由 \\((m-1)(1-t)\\ge0\\) 得到。\n在此块内，每对 \\((w_i-w_j)(r_i-r_j)\\le0\\)。求和得\n\\(\\sum_{k=p}^q w_k r_k\\le\\bar r\\sum_{k=p}^q w_k\\)，故该块偏差非正。\n第一块有 \\(w_1>0\\)，偏差严格为负，汇总即证。\n最后令 \\(x=A-\\varepsilon,\\ 0<\\varepsilon<1/n\\)，则\n\\(b_k=Ak-1,\\ r_k=1-k\\varepsilon\\)。右边减左边恰为\n\\(\\varepsilon\\sum h_k k/(Ak-1)\\)，所以对每个固定的 \\(m,n,h\\) 都达到了最优上确界，但不取到。",
     "status": "reviewed_ai",
     "source_text_sha256": "f9b2bb53aad2b2075269c5114f016d3450c7bac876780e6285933be78343fe63",
-    "tags": [
-      "取整",
-      "单调权重",
-      "区间配对",
-      "严格上界",
-      "锐性"
-    ],
-    "notes": [
-      "v2.33.1：依据批次06研究报告纳入AI独立复导；非独立专家审稿；未修改原题面、来源身份与original_source。"
-    ],
+    "tags": [],
+    "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
     "source_id": "pdf-da8c4742e92f254aa92a",
     "original_source": null,
@@ -3517,21 +3441,21 @@
     ],
     "canonical_candidate_id": "lingyu-ineq.077",
     "document_source": "lingyu_76_80.pdf",
-    "review": "v2.33.1 AI独立复导；已对照v2.33.0交付备忘录及原始题面；非独立专家审稿。",
+    "review": "v2.35.0 AI 复导，归档 PDF 第 3–6 页。未经独立专家审稿。",
+    "proof_origin": "v2.35.0 AI 复导，归档 PDF 第 3–6 页。未经独立专家审稿。",
     "prerequisites": [
-      "取整函数",
-      "小数部分",
-      "等整数部分分组",
-      "首尾配对"
+      "整数部分与小数部分",
+      "等差数列求和",
+      "差积比较",
+      "从左侧逼近"
     ],
     "proof_dependencies": [
-      "取整函数",
-      "小数部分",
-      "等整数部分分组",
-      "首尾配对"
+      "整数部分与小数部分",
+      "等差数列求和",
+      "差积比较",
+      "从左侧逼近"
     ],
-    "proof_origin": "v2.33.1 AI independent re-derivation from the archived batch-06 research memo (base v2.33.0); independent expert review not completed.",
-    "research_batch": "v2.33.1-342-batch-06",
+    "research_batch": "v2.35.0-342-batch-06",
     "source_pages_reviewed": [
       3,
       4,
@@ -3584,19 +3508,11 @@
     "line_start": 4,
     "line_end": 3,
     "statement_raw": "题目 设0 ≤λ ≤2，0 < xi ≤a（i = 1, 2, . . . , n）。证明：\n                                  (\n                         n                                                           n   )2        ∑ (           )    + (n −1)λ ∑                          1 + (i −1)λ xi ≥2                  xi     .\n                                          2an\n                           i=1                                    i=1",
-    "proof": "令 \\(S_i=x_1+\\cdots+x_i\\)、\\(S=S_n\\)。由 \\(x_i\\le a\\)，\n\\[\nS\\le an,\\qquad S\\ge\\frac{S^2}{an}.\n\\]\n又\n\\[\nS_i^2-S_{i-1}^2\n=x_i(2S_{i-1}+x_i)\\le a(2i-1)x_i.\n\\]\n求和得\n\\[\n\\sum_{i=1}^n(2i-1)x_i\\ge\\frac{S^2}{a}.\n\\]\n原式两边关于 \\(\\lambda\\) 都是一次函数，且\n\\[\nF(\\lambda)=\\left(1-\\frac\\lambda2\\right)F(0)+\\frac\\lambda2F(2).\n\\]\n所以 \\(0\\le\\lambda\\le2\\) 时只需证明两个端点。上面的两条估计恰好分别对应 \\(\\lambda=0,2\\)，按非负权重组合即得原式。\n\n等号当且仅当所有 \\(x_i=a\\)。若 \\(n\\ge2,\\lambda>2\\)，取 \\(x_1=a,x_2=\\cdots=x_n=\\varepsilon a\\)，令 \\(\\varepsilon\\to0^+\\)，即可得到反例。因此参数上端点2是锐的。\n\n**推广：** 对 \\(0\\le x_i\\le a_i\\)，令 \\(A_i=\\sum_{j\\le i}a_j\\)，则\n\\[\n(\\sum x_i)^2\\le\\sum_i(2A_{i-1}+a_i)x_i.\n\\]\n这是前缀平方差的直接推广。",
+    "proof": "设 \\(0<x_i\\le a\\)，\\(S_i=\\sum_{j=1}^{i}x_j\\)，\\(S_0=0,\\ S=S_n\\)。记\n\\[\n F(\\lambda)=\\sum_{i=1}^n (1+(i-1)\\lambda)x_i\n -\\frac{2+(n-1)\\lambda}{2an}S^2 .\n\\]\n它对参数为仿射函数。取 \\(\\lambda=2\\)，利用\n\\(S_i^2-S_{i-1}^2=x_i(2S_{i-1}+x_i)\\) 得\n\\[\n aF(2)=\\sum_i x_i\\left[2((i-1)a-S_{i-1})+(a-x_i)\\right]\\ge0.\n\\]\n每个括号内两部分均非负，且 \\(x_i>0\\)，故等号恰在全部 \\(x_i=a\\) 时。\n\n原题要求 \\(0\\le\\lambda\\le2\\)。事实上记 \\(b=-2/(2n-1)\\)，则\n\\[\n (2n-1)F(b)=\\sum_{i=1}^n(2(n-i)+1)x_i-S^2/a.\n\\]\n这正是对逆序输入计算的端点 \\(F(2)\\)。两端均非负且等号条件相同，区间内任意值是两端值的凸组合，结论得证。\n\n若 \\(n\\ge2\\)，上端之外取 \\(x_1=a\\)，其余为 \\(\\varepsilon a\\)，则 \\(F(\\lambda)/a\\to(n-1)(2-\\lambda)/(2n)<0\\)。下端之外改取 \\(x_n=a\\)，其余仍为 \\(\\varepsilon a\\)，极限为 \\((n-1)(2+(2n-1)\\lambda)/(2n)<0\\)。故足够小的正 \\(\\varepsilon\\) 即给出合法反例，固定维数的完整参数区间为 \\([b,2]\\)。若 \\(n=1\\)，差为 \\(x_1(1-x_1/a)\\)，任意实参数均可。",
     "status": "reviewed_ai",
     "source_text_sha256": "39c7d9eb40d3ba4d70f19caea469e234097d5e7c0644d8994905f5e26dd44f66",
-    "tags": [
-      "端点化",
-      "前缀和",
-      "平方差",
-      "参数最优性",
-      "最佳常数"
-    ],
-    "notes": [
-      "v2.33.1：依据批次06研究报告纳入AI独立复导；非独立专家审稿；未修改原题面、来源身份与original_source。"
-    ],
+    "tags": [],
+    "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
     "source_id": "pdf-da8c4742e92f254aa92a",
     "original_source": null,
@@ -3607,21 +3523,21 @@
     ],
     "canonical_candidate_id": "lingyu-ineq.079",
     "document_source": "lingyu_76_80.pdf",
-    "review": "v2.33.1 AI独立复导；已对照v2.33.0交付备忘录及原始题面；非独立专家审稿。",
+    "review": "v2.34.0 AI 数学复导，已对读归档 PDF 第 8–10 页。尚无独立专家审稿。",
     "prerequisites": [
-      "前缀和",
-      "前缀平方差",
-      "参数线性组合",
-      "端点归约"
+      "平方差公式",
+      "有限求和",
+      "一次函数",
+      "极限的四则运算"
     ],
     "proof_dependencies": [
-      "前缀和",
-      "前缀平方差",
-      "参数线性组合",
-      "端点归约"
+      "平方差公式",
+      "有限求和",
+      "一次函数",
+      "极限的四则运算"
     ],
-    "proof_origin": "v2.33.1 AI independent re-derivation from the archived batch-06 research memo (base v2.33.0); independent expert review not completed.",
-    "research_batch": "v2.33.1-342-batch-06",
+    "proof_origin": "v2.34.0 AI re-derivation from archived PDF pages. No independent expert review.",
+    "research_batch": "v2.34.0-342-batch-05",
     "source_pages_reviewed": [
       8,
       9,
@@ -3763,19 +3679,11 @@
     "line_start": 4,
     "line_end": 3,
     "statement_raw": "题目.  设x1, . . . , xn 为正整数，证明\n                            √\n                 (1 + x1)(1 + x1 + x2) · · · (1 + x1 + · · · + xn) ≥   (n + 1)n+1x1 · · · xn.",
-    "proof": "设 \\(x_i\\) 为正整数，令\n\\[\nS_0=1,\\qquad S_k=1+x_1+\\cdots+x_k.\n\\]\n原式平方并除以 \\(\\prod x_k\\)，化为\n\\[\n\\prod_{k=1}^n\\frac{S_k^2}{x_k}\\ge(n+1)^{n+1}.\n\\]\n由于 \\(x_i\\ge1\\)，有 \\(S_{k-1}\\ge k\\)。又\n\\[\n\\frac{S_k^2}{x_k}\n=\\frac{(S_{k-1}+x_k)^2}{x_k}\n\\ge4S_{k-1}\\ge4k.\n\\]\n所以左边至少为 \\(4^nn!\\)。\n\n最后令 \\(c_m=(m/(m+1))^{m+1}\\)。对 \\(m\\ge2\\)，对 \\(m\\) 个 \\((m-1)/m\\) 与一个1使用AM-GM，得 \\(c_m>c_{m-1}\\)。而 \\(c_1=1/4\\)，故\n\\[\n\\frac{n!}{(n+1)^{n+1}}\n=\\prod_{k=1}^n\\left(\\frac{k}{k+1}\\right)^{k+1}\n\\ge4^{-n}.\n\\]\n从而 \\(4^nn!\\ge(n+1)^{n+1}\\)，结论成立。\n\n整数条件实际上只通过 \\(x_i\\ge1\\) 起作用，所以结论对任意实数 \\(x_i\\ge1\\) 也成立。\n\n更一般地，若 \\(S_0=s>0,x_i\\ge c_i>0\\)，则\n\\[\n\\boxed{\n\\prod_{k=1}^n\n\\frac{(s+x_1+\\cdots+x_k)^2}{x_k}\n\\ge4^n\\prod_{k=1}^n\\left(s+\\sum_{i<k}c_i\\right).\n}\n\\]\n这是可迁移的部分和乘积下界；右端未必是整体最优值，需另查等号能否同时实现。",
+    "proof": "将起点推广为 \\(S_0=s>0\\)，令 \\(S_k=S_{k-1}+x_k\\)，这里只要求 \\(x_k\\) 为正实数。固定 \\(k\\)，记 \\(m=n-k+1\\)。把 \\(S_{k-1}\\) 分为 \\(m\\) 个相等的数，再加上 \\(x_k\\)。对这 \\(m+1\\) 个数用均值不等式，\n\\[\n \\frac{S_k^{m+1}}{S_{k-1}^{m}x_k}\\ge\\frac{(m+1)^{m+1}}{m^m}.\n\\]\n按 \\(k=1,\\ldots,n\\) 连乘。对 \\(k<n\\)，\\(S_k\\) 在本项分子的指数为 \\(m+1\\)，在下一项分母的指数为 \\(m-1\\)，净留平方。末项 \\(S_n\\) 自带平方。常数一边逐项抵消，得到\n\\[\n \\prod_{k=1}^n S_k^2\\ \\ge\\ (n+1)^{n+1}s^n\\prod_{k=1}^n x_k .\n\\]\n取 \\(s=1\\) 再开方就是所求。逐项取等恰要求 \\(x_k=S_{k-1}/m\\)。由此递推 \\(S_k=S_{k-1}(m+1)/m\\)，所以唯一的正实取等序列为\n\\[\n x_k=\\frac{(n+1)s}{(n-k+1)(n-k+2)}.\n\\]\n故常数在正实数域最优。原题的正整数域且 \\(s=1\\) 时，首项须为 \\(1/n\\)，只能在 \\(n=1,\\ x_1=1\\) 取等。",
     "status": "reviewed_ai",
     "source_text_sha256": "d91e7496453432c27283923d282fbccd02119acc983a90eeccefad27df36aa5d",
-    "tags": [
-      "部分和",
-      "AM–GM",
-      "阶乘衰减",
-      "乘积估计",
-      "锐性"
-    ],
-    "notes": [
-      "v2.33.1：依据批次06研究报告纳入AI独立复导；非独立专家审稿；未修改原题面、来源身份与original_source。"
-    ],
+    "tags": [],
+    "notes": [],
     "statement_format": "PDF提取定位文本，公式以原页为准",
     "source_id": "pdf-5a6b33a37ea2d08e8f61",
     "original_source": null,
@@ -3786,21 +3694,19 @@
     ],
     "canonical_candidate_id": "lingyu-ineq.083",
     "document_source": "lingyu81_85_revised.pdf",
-    "review": "v2.33.1 AI独立复导；已对照v2.33.0交付备忘录及原始题面；非独立专家审稿。",
+    "review": "v2.35.0 AI 复导，归档 PDF 第 4–5 页。未经独立专家审稿。",
+    "proof_origin": "v2.35.0 AI 复导，归档 PDF 第 4–5 页。未经独立专家审稿。",
     "prerequisites": [
-      "部分和平方",
-      "基本AM–GM",
-      "阶乘比较",
-      "参数推广"
+      "算术几何平均不等式",
+      "正数指数运算",
+      "连乘消项"
     ],
     "proof_dependencies": [
-      "部分和平方",
-      "基本AM–GM",
-      "阶乘比较",
-      "参数推广"
+      "算术几何平均不等式",
+      "正数指数运算",
+      "连乘消项"
     ],
-    "proof_origin": "v2.33.1 AI independent re-derivation from the archived batch-06 research memo (base v2.33.0); independent expert review not completed.",
-    "research_batch": "v2.33.1-342-batch-06",
+    "research_batch": "v2.35.0-342-batch-06",
     "source_pages_reviewed": [
       4,
       5
@@ -3941,8 +3847,8 @@
     "line_start": 4,
     "line_end": 3,
     "statement_raw": "题目  设x1, x2, . . . , xn > 0，下标按模n 理解。证明\n            Xn                                                   xi        5\n                         S =         >                                          xi+1 + xi+2   12n.                                          i=1",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "设 \\(y_i=x_i+x_{i+1}\\)，所有下标循环，\\(S=\\sum_i x_i/y_{i+1}\\)。任取 \\(\\alpha>0\\)，令 \\(\\beta=\\alpha/(1+\\alpha)\\)。由 \\((1+\\alpha)\\beta=\\alpha\\)，把第二组分式循环移一格可得\n\\[\n S+\\alpha n=\\sum_i\\left(\\frac{x_i+\\beta x_{i+1}}{y_{i+1}}\n +\\alpha\\frac{\\beta x_i+x_{i+1}}{y_i}\\right).\n\\]\n反向检验时，将第二项的下标换为 \\(i+1\\)，合并后的分子为 \\(x_i+\\alpha y_{i+1}\\)。配对之后，\n\\[\n (x_i+\\beta x_{i+1})(\\beta x_i+x_{i+1})\n =\\beta y_i^2+(1-\\beta)^2x_ix_{i+1}>\\beta y_i^2.\n\\]\n故括号内的两项之和严格大于 \\(2\\sqrt{\\alpha\\beta}\\sqrt{y_i/y_{i+1}}\\)。所有根式比值之积等于 1，均值不等式给出\n\\[\n S/n>g(z)=(z^2-1)(2/z-1),\\qquad z=\\sqrt{1+\\alpha}>1.\n\\]\n取 \\(z=3/2\\) 即证 \\(S>5n/12\\)，包括 \\(n=1,2\\)，没有等号。取 \\(z=22/15\\) 还可将系数提高到 \\(1036/2475\\)。\n\n进一步，令 \\(u>1\\) 为 \\(u^2(u-1)=1\\) 的根。左边在 \\((1,\\infty)\\) 严格递增，且在 1 与 2 之间跨越 1，故有唯一解。展开并用 \\(u-1=1/u^2\\)，有\n\\[\n g(u)-g(z)=(z-u)^2\\left(1+\\frac{2}{zu^2}\\right).\n\\]\n这确定了上述拆分产生的下界族中的最大系数 \\(g(u)\\)。这一步不判断原循环不等式的最佳常数。",
+    "status": "reviewed_ai",
     "source_text_sha256": "d916a9ad853ee9960cad9b01052142eea8df7eb4b0ed2018f86a5cfb68161ad2",
     "tags": [],
     "notes": [],
@@ -3955,7 +3861,25 @@
       "凌禹"
     ],
     "canonical_candidate_id": "lingyu-ineq.087",
-    "document_source": "Lingyu_86-90.pdf"
+    "document_source": "Lingyu_86-90.pdf",
+    "review": "v2.35.0 AI 复导，归档 PDF 第 3–5 页。未经独立专家审稿。",
+    "proof_origin": "v2.35.0 AI 复导，归档 PDF 第 3–5 页。未经独立专家审稿。",
+    "prerequisites": [
+      "循环换标",
+      "均值不等式",
+      "二次恒等式"
+    ],
+    "proof_dependencies": [
+      "循环换标",
+      "均值不等式",
+      "二次恒等式"
+    ],
+    "research_batch": "v2.35.0-342-batch-06",
+    "source_pages_reviewed": [
+      3,
+      4,
+      5
+    ]
   },
   {
     "id": "lingyu-ineq.088",
@@ -3968,8 +3892,8 @@
     "line_start": 4,
     "line_end": 3,
     "statement_raw": "题目  设x1, x2, . . . , xn ≥0，0 ≤λ ≤n，且Pni=1 xi = 1。证明\n                     !         !\n         Xn   Xn\n                           √xi           1    ≤ √ n2                               √1 + λxi     n + λ.                                 i=1         i=1",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "设 \\(x_i\\ge0,\\ \\sum_i x_i=1,\\ 0\\le\\lambda\\le n\\)。记 \\(E\\) 为取算术平均，令\n\\[\n t_i=\\sqrt{nx_i},\\quad c=\\lambda/n,\\quad\n g(t)=\\sqrt{\\frac{1+c}{1+ct^2}},\\quad m=Et_i.\n\\]\n则 \\(Et_i^2=1\\)，\\(E(t_i-1)^2=2(1-m)\\)，故 \\(0<m\\le1\\)。目标等价于\n\\[\n \\frac{\\sqrt{n+\\lambda}}{n^2}\\left(\\sum_i\\sqrt{x_i}\\right)\n \\left(\\sum_i\\frac1{\\sqrt{1+\\lambda x_i}}\\right)=mEg(t_i)\\le1.\n\\]\n先对 \\(t\\ge0\\) 通分，保留平均后消失的一次项，\n\\[\n g(t)^2-1=-\\frac{c}{1+c}(t^2-1)\n +\\frac{c^2(t+1)^2}{(1+c)(1+ct^2)}(t-1)^2.\n\\]\n因 \\((1+c)(1+ct^2)-c(t+1)^2=(1-ct)^2\\ge0\\)，末项系数至多为 \\(c\\)，这也覆盖 \\(c=0\\)。再用 \\(2g\\le1+g^2\\) 取平均，得\n\\[\n Eg(t_i)\\le1+c(1-m),\\qquad\n 1-mEg(t_i)\\ge(1-m)(1-cm)\\ge(1-m)^2.\n\\]\n由此得证，且等号要求 \\(m=1\\)，等价于全部 \\(t_i=1\\)，即 \\(x_i=1/n\\)，回代确有等号。论证中未除以 \\(x_i\\)，故零分量和参数两端都已覆盖。",
+    "status": "reviewed_ai",
     "source_text_sha256": "d31423264c6ad354dc45462424071c2cab3ca6468217ee3af031bda87d79c2c6",
     "tags": [],
     "notes": [],
@@ -3991,6 +3915,24 @@
         "relation": "parameter_generalization",
         "comparison": "原库正实数且参数固定为1；讲义非负实数及0≤λ≤n。需核对推广，不强行合并。"
       }
+    ],
+    "review": "v2.34.0 AI 数学复导，已对读归档 PDF 第 5–7 页。尚无独立专家审稿。",
+    "prerequisites": [
+      "算术平均",
+      "平方非负",
+      "分式恒等变形"
+    ],
+    "proof_dependencies": [
+      "算术平均",
+      "平方非负",
+      "分式恒等变形"
+    ],
+    "proof_origin": "v2.34.0 AI re-derivation from archived PDF pages. No independent expert review.",
+    "research_batch": "v2.34.0-342-batch-05",
+    "source_pages_reviewed": [
+      5,
+      6,
+      7
     ]
   },
   {
@@ -4507,8 +4449,8 @@
     "line_start": 1,
     "line_end": 59,
     "statement_raw": "题目：证明存在无穷多个正整数m，使得m(m + 3) 的奇素因子个数为3 的倍数。\n\n说明：以下将“奇素因子个数”理解为不同的奇素因子的个数，记为\n\n                             ωodd(N) = #{p : p | N, p 是奇素数}.\n\n本题下述证明是依赖高等数论定理的严格证明，不属于高中联赛的初等参考解法。所附评分节点只是按你\n\n的排版要求给出的研究性标注，不能直接作为正式阅卷档次。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "记 \\(\\omega_o(n)\\) 为不同奇素因子数，\\(\\Omega_o(n)\\) 为计重的奇素因子数。两种解释均有如下加强：指定任意 \\(r\\in\\{0,1,2\\}\\)，有无穷多个 \\(m\\) 使相应计数等于 \\(r\\bmod 3\\)。两种计数各自选取 \\(m\\)，不要求同一个 \\(m\\) 同时满足。\n\n**不同奇素因子。** 取 \\(k\\ge2,\\ X=75\\cdot 2^k D\\)，对 \\(r=0,1,2\\) 分别选 \\(D=1,77,7\\)，则 \\(w=\\omega_o(X)\\) 分别为 \\(2,4,3\\)，总有 \\(w\\equiv2r-1\\pmod3\\)。置 \\(U_i=X/i+1\\)（\\(i=1,2,4,5\\)），依次记其不同奇素因子数为 \\(a,b,c,d\\)。下表列出八个候选；每行最后一列是精确计数。\n\n\\[\n\\begin{array}{c|c|c}\nm&m+3&\\omega_o(m(m+3))\\\\\\hline\n3X&3U_1&w+a\\\\\n3X/2&3U_2&w+b\\\\\n3X/5&3U_5&w+d\\\\\n3U_1&6U_2&1+a+b\\\\\nU_1&4U_4&a+c\\\\\n3U_2&6U_4&1+b+c\\\\\n2U_2&5U_5&1+b+d\\\\\n12U_4&15U_5&2+c+d\n\\end{array}\n\\]\n核查表格：\\(X/5\\) 仍含因子 5，所有 \\(U_i\\) 均与 15 互素。相差 3 的两数只能共有素因子 3，故逐行合并奇素因子集合即可，特别注意末行 3 只算一次。\n\n以下在模 3 下计算。若全表都避开 \\(r\\)，前三行迫使 \\(a,b,d\\) 都避开 \\(r-w=1-r\\)。剩余两个颜色之和是 \\(r-1\\)。第四和第七行恰好禁止 \\(a+b\\) 和 \\(b+d\\) 等于这个和，故 \\(a=b=d\\)。但第五、第六和第八行的值于是为 \\(a+c,1+a+c,2+a+c\\)，必有一个等于 \\(r\\)，矛盾。\n\n**计重的奇素因子。** 仍用同一张表的前两列，这次取 \\(X=2^k5^e\\)，其中 \\(e\\) 对 \\(r=0,1,2\\) 分别取 \\(2,1,3\\)。令\n\\(y_i=\\Omega_o(X+i)-2r\\pmod3\\)，则 \\(y_0=2\\)。取有序对\n\\[\n(0,1),(0,2),(0,5),(1,2),(1,4),(2,4),(2,5),(4,5).\n\\]\n每对对应上表一行，\\(m=3(X+i)/(j-i)\\)，\\(m+3=3(X+j)/(j-i)\\)。计重函数对乘法完全可加，故\n\\[\n\\Omega_o(m(m+3))-r\\equiv y_i+y_j+2-2\\Omega_o(j-i)\\pmod3.\n\\]\n若均避开目标，差为 1 或 2 的数对不能同取和 1，差为 3 或 5 的数对不能同取和 0。由前三对 \\(y_1,y_2\\in\\{0,1\\}, y_5\\in\\{0,2\\}\\)。由第四、第七对 \\((y_1,y_2,y_5)\\) 只能为 \\((0,0,2)\\) 或 \\((1,1,0)\\)。在两种情形下，第五、第六和第八对都恰好排除了 \\(y_4\\) 的全部三个取值，矛盾。\n\n两套构造中，每个候选 \\(m\\ge3X/5\\)，令 \\(k\\to\\infty\\) 即知满足条件的 \\(m\\) 无穷多。取 \\(r=0\\) 得题设。",
+    "status": "reviewed_ai",
     "source_text_sha256": "44fe7b83b7adc09b48f2a2145c0ed562912b5c4ed491320567b53fbaea4ac560",
     "tags": [],
     "notes": [
@@ -4523,7 +4465,24 @@
       "20261107模拟联赛加试"
     ],
     "canonical_candidate_id": "mock-20261107.003",
-    "document_source": "全国高中数学联赛模拟20261107_加试部分参考解答及评分标准.pdf"
+    "document_source": "全国高中数学联赛模拟20261107_加试部分参考解答及评分标准.pdf",
+    "review": "v2.35.0 AI 复导，归档 PDF 第 6–7 页。未经独立专家审稿。 采用独立初等证明，覆盖讲义的去重解释及另一个计重版本。讲义引用的高等定理未据此审定。",
+    "proof_origin": "v2.35.0 AI 复导，归档 PDF 第 6–7 页。未经独立专家审稿。 采用独立初等证明，覆盖讲义的去重解释及另一个计重版本。讲义引用的高等定理未据此审定。",
+    "prerequisites": [
+      "最大公因数",
+      "素因数分解",
+      "模3运算"
+    ],
+    "proof_dependencies": [
+      "最大公因数",
+      "素因数分解",
+      "模3运算"
+    ],
+    "research_batch": "v2.35.0-342-batch-06",
+    "source_pages_reviewed": [
+      6,
+      7
+    ]
   },
   {
     "id": "mock-20261107.004",
@@ -4536,8 +4495,8 @@
     "line_start": 1,
     "line_end": 25,
     "statement_raw": "题目：将全体自然数按从小到大的顺序依次排成一列。第m 次操作时，把当前序列从左往右每连续m 个\n数划为一组，并在除第一组以外的每组中把第一个数移到最后，其余数依次前移一位。证明：每一个数均\n\n只移动有限次。",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "固定一个数，位置从 1 起算。记第 \\(m\\) 次操作前的位置为 \\(p_m\\)。若 \\(p_m\\le m\\)，它就在第一组，以后始终固定。若 \\(p_m>m\\)，则\n\\[\n p_{m+1}=\\begin{cases}\n p_m+m-1,&p_m=qm+1,\\ q\\in\\mathbb Z_{\\ge1},\\\\\n p_m-1,&\\text{其余情形}.\n \\end{cases}\n\\]\n对 \\(m\\ge2\\)，称第一种为右跳。第 1 次操作不移动任何数。\n\n若始终不能固定，右跳必有无穷多次，否则从某次起每步左移一位，不可能一直位于第一组之外。将相邻两次右跳的时刻记为 \\(m<t\\)，跳前位置分别为 \\(qm+1,\\ q't+1\\)。第一次右跳后位置为 \\((q+1)m\\)，中间有 \\(t-m-1\\) 次左移，故\n\\[\n q't+1=(q+1)m-(t-m-1),\\qquad (q'+1)t=(q+2)m.\n\\]\n由 \\(t>m\\) 得 \\(q'+1<q+2\\)，所以 \\(q'\\le q\\)。若右跳无穷多次，该正整数序列从某时刻 \\(m_0\\) 起恒为 \\(q\\)。再过 \\(r\\) 次右跳的时刻为\n\\[\n m_r=m_0\\left(\\frac{q+2}{q+1}\\right)^r.\n\\]\n相邻整数互素，故 \\((q+1)^r\\mid m_0\\) 对所有 \\(r\\) 成立，矛盾。因此每个数只移动有限次。\n\n**直接找下一跳。** 一次右跳后记 \\(A=(q+2)m\\)。在下一跳或固定之前，位置为 \\(p_t=A-t+1\\)。下一跳就是满足 \\(m<t\\le A/2\\) 的最小正因数 \\(t\\mid A\\)，因为这等价于组首条件且商至少为 2。若无此因数，第一次进入首组的时刻为 \\(\\lfloor A/2\\rfloor+1\\)，最终位置为 \\(\\lceil A/2\\rceil\\)。",
+    "status": "reviewed_ai",
     "source_text_sha256": "200bb44e02f0c515c31e8b958af16a5b23e42c0897e0053af06b089909b9db94",
     "tags": [],
     "notes": [],
@@ -4550,7 +4509,24 @@
       "20261107模拟联赛加试"
     ],
     "canonical_candidate_id": "mock-20261107.004",
-    "document_source": "全国高中数学联赛模拟20261107_加试部分参考解答及评分标准.pdf"
+    "document_source": "全国高中数学联赛模拟20261107_加试部分参考解答及评分标准.pdf",
+    "review": "v2.35.0 AI 复导，归档 PDF 第 8–9 页。未经独立专家审稿。",
+    "proof_origin": "v2.35.0 AI 复导，归档 PDF 第 8–9 页。未经独立专家审稿。",
+    "prerequisites": [
+      "带余除法",
+      "正整数良序",
+      "互素整除"
+    ],
+    "proof_dependencies": [
+      "带余除法",
+      "正整数良序",
+      "互素整除"
+    ],
+    "research_batch": "v2.35.0-342-batch-06",
+    "source_pages_reviewed": [
+      8,
+      9
+    ]
   },
   {
     "id": "yipai-algebra.081",
@@ -5000,8 +4976,8 @@
     "line_start": 3,
     "line_end": 2,
     "statement_raw": "题目 证明：不存在大于1 的正整数a, b, c 和不以1 为根的、无非实根的实系数非零多项式\n\n f(x), g(x)，满足\n                                   fa(x) + gb(x) = (x −1)c.",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "设 \\(m=\\deg f,n=\\deg g\\)。由 \\(f(1)g(1)\\ne0\\) 和恒等式知 \\(f,g\\) 互素。对原式求导，乘以 \\(x-1\\) 再减去原式的 \\(c\\) 倍，得到\n\\[\n f^{a-1}\\bigl(a(x-1)f'-cf\\bigr)=-g^{b-1}\\bigl(b(x-1)g'-cg\\bigr).\n\\]\n两个括号在 1 处均非零。故 \\(g^{b-1}\\) 整除左括号，\\(f^{a-1}\\) 整除右括号，从而\n\\[\n (b-1)n\\le m,\\qquad(a-1)m\\le n.\n\\]\n若一个次数为零，另一个也为零，与右边非常数矛盾。否则两式相乘得 \\((a-1)(b-1)\\le1\\)，于是 \\(a=b=2\\)。取 \\(x=1\\) 得两个非零实数的平方和等于零，矛盾。全过程无需假定全部根为实数，且 \\(c\\ge1\\) 即可。",
+    "status": "reviewed_ai",
     "source_text_sha256": "c0a0eb9c4d9897e809067d5cfbbe30ead52fd16e0c7115a3e52de9d27ea27f67",
     "tags": [],
     "notes": [],
@@ -5014,7 +4990,26 @@
       "易湃代数一百题"
     ],
     "canonical_candidate_id": "yipai-algebra.093",
-    "document_source": "易湃代数第91-100题_深度解析.pdf"
+    "document_source": "易湃代数第91-100题_深度解析.pdf",
+    "review": "v2.35.0 AI 复导，归档 PDF 第 7–10 页。未经独立专家审稿。",
+    "proof_origin": "v2.35.0 AI 复导，归档 PDF 第 7–10 页。未经独立专家审稿。",
+    "prerequisites": [
+      "多项式求导",
+      "互素多项式整除",
+      "次数比较"
+    ],
+    "proof_dependencies": [
+      "多项式求导",
+      "互素多项式整除",
+      "次数比较"
+    ],
+    "research_batch": "v2.35.0-342-batch-06",
+    "source_pages_reviewed": [
+      7,
+      8,
+      9,
+      10
+    ]
   },
   {
     "id": "yipai-algebra.094",
@@ -5234,8 +5229,8 @@
     "line_start": 3,
     "line_end": 2,
     "statement_raw": "题目 设P(x) 是一个非常数整系数多项式，n 为正整数，数列满足\n\n                              a0 = n,     ak = P(ak−1)  (k ≥1).\n\n假如对任意正整数b，均存在正整数k 及整数t ≥2，使得ak = tb，证明P(x) 为一次多项式。1",
-    "proof": null,
-    "status": "pending_review",
+    "proof": "记 \\(Q(x)=P(x)-x\\)。对固定正整数 \\(b\\)，取题设中的指数 \\(jb\\)，所得项至少为 \\(2^{jb}\\)，也是 \\(b\\) 次幂。故每一条尾轨道上都有任意指定指数的完全幂，且轨道无界。\n\n任取 \\(x=a_k\\)，令 \\(d=|Q(x)|\\)，若 \\(d=0\\) 则以后恒定，矛盾。由整系数多项式保同余，所有后续项都模 \\(d\\) 同余于 \\(x\\)。取指数 \\(d!\\) 的后续完全幂 \\(t^{d!}\\)。对每个 \\(p^e\\mid d\\)，若 \\(p\\mid t\\) 则 \\(p^e\\mid t^{d!}\\)；否则由 Euler 定理及 \\(\\varphi(p^e)\\le d\\) 得 \\(t^{d!}\\equiv1\\pmod{p^e}\\)。因此\n\\[\n Q(x)\\mid x(x-1).\n\\]\n若 \\(\\deg P\\ge2\\)，在轨道上沿正整数 \\(x\\to\\infty\\) 比较增长，得 \\(\\deg Q=2\\)，首项系数为 \\(\\varepsilon=\\pm1\\)。一次以下余式 \\(x(x-1)-\\varepsilon Q(x)\\) 被 \\(Q(x)\\) 整除且绝对值最终严格小于后者，故在无穷多点为零，恒等于零。\n于是 \\(P=x^2\\) 或 \\(2x-x^2\\)。后者不超过 1。前者产生 \\(n^{2^k}\\)，若 \\(n>1\\)，取奇素数 \\(b\\) 大于 \\(n\\) 某个素因子在 \\(n\\) 中的指数，则该素因子的指数始终不是 \\(b\\) 的倍数；\\(n=1\\) 也不合。故只能是一次。",
+    "status": "reviewed_ai",
     "source_text_sha256": "e13cdeb5eaf54ba160b7c250c1ab260570fc6162618e84412cb1242219e54379",
     "tags": [],
     "notes": [],
@@ -5248,7 +5243,29 @@
       "易湃代数一百题"
     ],
     "canonical_candidate_id": "yipai-algebra.099",
-    "document_source": "易湃代数第91-100题_深度解析.pdf"
+    "document_source": "易湃代数第91-100题_深度解析.pdf",
+    "review": "v2.35.0 AI 复导，归档 PDF 第 21–25 页。未经独立专家审稿。",
+    "proof_origin": "v2.35.0 AI 复导，归档 PDF 第 21–25 页。未经独立专家审稿。",
+    "prerequisites": [
+      "整系数多项式保同余",
+      "Euler定理",
+      "多项式次数",
+      "素因数分解"
+    ],
+    "proof_dependencies": [
+      "整系数多项式保同余",
+      "Euler定理",
+      "多项式次数",
+      "素因数分解"
+    ],
+    "research_batch": "v2.35.0-342-batch-06",
+    "source_pages_reviewed": [
+      21,
+      22,
+      23,
+      24,
+      25
+    ]
   },
   {
     "id": "yipai-algebra.100",

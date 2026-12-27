@@ -35,13 +35,13 @@ class V217TagTaxonomyTests(unittest.TestCase):
     def test_merge_statistics(self):
         s = self.tax["stats"]
         self.assertEqual(s["raw_unique_tags"], 502)
-        self.assertEqual(s["raw_singleton_tags"], 307)
+        self.assertEqual(s["raw_singleton_tags"], 230)
         self.assertEqual(s["canonical_unique_tags"], 402)
-        self.assertEqual(s["canonical_singleton_tags"], 237)
-        self.assertEqual(s["canonical_reused_tags"], 165)
-        self.assertEqual(s["canonical_annotations"], 908)
+        self.assertEqual(s["canonical_singleton_tags"], 185)
+        self.assertEqual(s["canonical_reused_tags"], 217)
+        self.assertEqual(s["canonical_annotations"], 1168)
         self.assertEqual(s["theme_count"], 16)
-        self.assertEqual(s["theme_record_annotations"], 691)
+        self.assertEqual(s["theme_record_annotations"], 925)
         self.assertEqual(len(self.tax["nodes"]), 402)
         self.assertEqual(len(self.raw), 502)
 
@@ -66,7 +66,7 @@ class V217TagTaxonomyTests(unittest.TestCase):
         self.assertEqual(len(self.tax["themes"]), 16)
         self.assertEqual({t["id"] for t in self.tax["themes"]}, set(self.tidx))
         self.assertTrue(all(len(ids) >= 14 for ids in self.tidx.values()))
-        self.assertEqual(sum(len(v) for v in self.tidx.values()), 691)
+        self.assertEqual(sum(len(v) for v in self.tidx.values()), self.tax["stats"]["theme_record_annotations"])
         self.assertGreater(len(self.tidx["代数恒等式与平方结构"]), 40)
 
     def test_cli_alias_and_theme_queries(self):

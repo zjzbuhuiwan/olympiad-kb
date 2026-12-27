@@ -503,8 +503,8 @@
    "排版疑似": 4,
    "分母为零": 2
   },
-  "items_with_research_record": 18,
-  "items_with_original_tags": 18
+  "items_with_research_record": 122,
+  "items_with_original_tags": 122
  },
  "items": [
   {
@@ -1376,8 +1376,12 @@
    "number": 19,
    "title": "把系数拆成前面项数加一",
    "page_start": 12,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "双计数",
+    "前缀和",
+    "最佳常数"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -1403,7 +1407,8 @@
     "动机：a_j 之前恰有 j−1 项，(j−1)Ma_j 可支付所有以 j 为较大下标的乘积"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.019.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.020",
@@ -1411,8 +1416,13 @@
    "number": 20,
    "title": "同时保留相邻两数的和与差",
    "page_start": 13,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "循环求和",
+    "平方差",
+    "非负余量",
+    "图上计数"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -1440,7 +1450,8 @@
     "证明：设 s=a_i+a_{i+1}≤1、d=a_i−a_{i+1}，则 4a_i a_{i+1}/(1−d²)=(s²−d²)/(1−d²)≤s²≤s，相加得证"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.020.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.021",
@@ -1493,8 +1504,13 @@
    "number": 22,
    "title": "从正弦递推构造比较数列",
    "page_start": 13,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "正弦递推",
+    "比值代换",
+    "加权平均",
+    "等号分类"
+   ],
+   "has_research_record": true,
    "domains": [
     "三角",
     "不等式"
@@ -1523,7 +1539,8 @@
     "证明：取 r_i=sin((i+1)θ)/sin(iθ)、θ=π/(n+2)，则 r_1=c、1/r_i+r_{i+1}=c、1/r_n=c；若 E 全大于 c 则逐项归纳得 x_i>r_i 与 1/x_n>c 矛盾"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.022.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.023",
@@ -1567,8 +1584,13 @@
    "number": 24,
    "title": "给组合数乘积配一个差分",
    "page_start": 14,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "组合数",
+    "幂和",
+    "中心差分",
+    "渐近锐性"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "组合"
@@ -1596,7 +1618,8 @@
     "证明：令 u_k=C(k,a)C(k,b)，比值估计给 (k+1)u_{k+1}−k u_k≥(a+b+1)u_k，对 k 求和望远镜得证"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.024.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.025",
@@ -1604,8 +1627,12 @@
    "number": 25,
    "title": "把各项的增幅移到同一基数上",
    "page_start": 14,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "乘积约束",
+    "单调性",
+    "二项式展开"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -1633,7 +1660,8 @@
     "证明：令 t=A/(A+1)、u_i=b_i/a_i−1≥0，则 ∏(1+t u_i)≤1+t(∏(1+u_i)−1)≤1+t(B/A−1)=(B+1)/(A+1)"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.025.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.026",
@@ -1723,8 +1751,13 @@
    "number": 28,
    "title": "在同一行二项式系数下比较",
    "page_start": 16,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "对数凸性",
+    "二项卷积",
+    "局部余量",
+    "等号分类"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "数列",
@@ -1753,7 +1786,8 @@
     "证明：固定 i+j=n−1、w=C(n−1,i)，对 U=a_i b_j、V=a_{i+1}b_j+a_i b_{j+1}、W=a_{i+2}b_j+2a_{i+1}b_{j+1}+a_i b_{j+2} 用条件得 V²≤UW；再由二项式递推 cn−1,cn,cn+1 分别=ΣwU,ΣwV,ΣwW 及柯西汇总"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.028.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.029",
@@ -1761,8 +1795,12 @@
    "number": 29,
    "title": "把二阶递推拆成两次一阶递推",
    "page_start": 16,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "二阶递推",
+    "韦达定理",
+    "归纳"
+   ],
+   "has_research_record": true,
    "domains": [
     "数列",
     "不等式"
@@ -1799,7 +1837,8 @@
      "need_math_review": true
     }
    ],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.029.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.030",
@@ -1807,8 +1846,12 @@
    "number": 30,
    "title": "把部分和的余量也写成递推",
    "page_start": 17,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "部分和",
+    "线性递推",
+    "正性"
+   ],
+   "has_research_record": true,
    "domains": [
     "数列",
     "不等式"
@@ -1838,7 +1881,8 @@
     "证明：令 b_n=a_{n+1}+y a_n，b_1=a+y>0、b_2=(x+y)a+y>0 且 b_{n+2}=x b_{n+1}+y b_n；由 b_{i−1}−b_i=(1−x−y)a_i 相加望远镜"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.030.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.031",
@@ -1846,8 +1890,12 @@
    "number": 31,
    "title": "找出与倒数同序的权",
    "page_start": 17,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "同序",
+    "切比雪夫和式",
+    "平方余量"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -1875,7 +1923,8 @@
     "证明：设 u_i=(1−x_i)^{−1}、v_i=x_i(1−x_i)，则 (u_i−u_j)(v_i−v_j)=(x_i−x_j)²(1−x_i−x_j)/((1−x_i)(1−x_j))≥0，故 Σu_iΣv_i≤nΣu_i v_i=n，又 Σv_i=2Σ_{i<j}x_i x_j"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.031.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.032",
@@ -1982,8 +2031,12 @@
    "number": 34,
    "title": "比较比值的加权平均和普通平均",
    "page_start": 19,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "同序",
+    "AM–GM",
+    "均值比"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -2014,7 +2067,8 @@
     "取等：x_i=ci（c>0）"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.034.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.035",
@@ -2134,8 +2188,13 @@
    "number": 38,
    "title": "让新增的点都落在原平均数上",
    "page_start": 21,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "最佳常数",
+    "方差分解",
+    "加权推广",
+    "等号分类"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -2163,7 +2222,8 @@
     "证明：记 μ=前 k 项均值、D=Σ_{i<j≤k}(x_i−x_j)²=kΣ_{i≤k}(x_i−μ)²；每个 j>k 有 Σ_{i≤k}(x_i−x_j)²=D/k+k(x_j−μ)²≥D/k，故 T=n/k；取 x_{j>k}=μ 取等"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.038.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.039",
@@ -2209,8 +2269,12 @@
    "number": 40,
    "title": "用实部控制互为倒数的两数",
    "page_start": 22,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "复数投影",
+    "圆盘",
+    "柯西"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "复数"
@@ -2237,7 +2301,8 @@
     "证明：由 |z−1|²≤r² 得 2Re z≥|z|²+1−r²≥2|z|√(1−r²)，故 Re z·Re(1/z)=(Re z)²/|z|²≥1−r²；再用柯西与 |Σz|≥ΣRe z"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.040.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.041",
@@ -2368,8 +2433,12 @@
    "number": 44,
    "title": "把损失集中到最大分母",
    "page_start": 24,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "补量",
+    "极值构造",
+    "等号分类"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "数论"
@@ -2400,7 +2469,8 @@
     "证明：n−F=Σy_i/(x_i+y_i)，由 x_i≤m−n+1、y_i≤m 得 ≥m/(2m−n+1)；取 x_1=m−n+1,y_1=m、其余 x_i=1,y_i=0 取等"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.044.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.045",
@@ -2408,8 +2478,13 @@
    "number": 45,
    "title": "中位数两边等量配对",
    "page_start": 24,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "中位数",
+    "排序",
+    "平方距离",
+    "稳定性"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -2439,7 +2514,8 @@
     "证明：排序后设 h=⌊n/2⌋，Σ|a_i−m|=Σ_{i=1}^h(a_{n+1−i}−a_i)≤√(2h)；取前 h 项 −1/√(2h)、后 h 项 1/√(2h)、中间为 0 取等"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.045.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.046",
@@ -2485,8 +2561,12 @@
    "number": 47,
    "title": "用非负三次式限制两个端点",
    "page_start": 25,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "中心矩",
+    "判别式",
+    "极差"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -2514,7 +2594,8 @@
     "证明：令 x_i=a_i−1，则三阶矩均值为 0,1,−1；对任意 t 有 Σ(x_i−m)(x_i−t)²≥0 与 Σ(M−x_i)(x_i−t)²≥0，判别式非正给 m²+m≥1、M²+M≥1，从而 M−m≥√5"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.047.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.048",
@@ -2522,8 +2603,12 @@
    "number": 48,
    "title": "把三重求和压缩为一个平均数",
    "page_start": 26,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "绝对值",
+    "端点构造",
+    "最佳常数"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -2554,7 +2639,8 @@
     "证明：由 |x−y|≤x(1−y)+y(1−x)（0≤x,y≤1）得原和≤n³f(t)、t=Σa_i/n、f(t)=t+t²−2t³；f 在 r=(1+√7)/6 最大，取 ⌊nr⌋ 个 1 其余 0 逼近，C=f(r)=(10+7√7)/54"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.048.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.049",
@@ -2687,8 +2773,12 @@
    "number": 52,
    "title": "展开到二次项就够了",
    "page_start": 28,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "对称和",
+    "平方余量",
+    "等号条件"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -2716,7 +2806,8 @@
     "证明：令 s=Σx_i、q=Σx_i²，由展开 ∏(1+x_i)≥1+s+(s²−q)/2≥1+(q+q²)/2≥1+q^{3/2}≥1+Σx_i³；全 0 取等，λmax=1"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.052.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.053",
@@ -2800,8 +2891,12 @@
    "number": 55,
    "title": "用每组三数中的中间项补足",
    "page_start": 29,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "循环窗口",
+    "双计数",
+    "极值构造"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -2831,7 +2926,8 @@
     "证明：记两因子 A,B，逐三元组求和得 A+2B≤3Σa_i=3，故 AB≤(A+2B)²/8≤9/8；取每项 3/(4n)，再把第一项加 1/4 达到 A=3/2、B=3/4"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.055.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.056",
@@ -3066,8 +3162,13 @@
    "number": 62,
    "title": "把平方拆成逐次增加的代价",
    "page_start": 33,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "离散优化",
+    "边际成本",
+    "唯一分解",
+    "取整"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "数论"
@@ -3097,7 +3198,8 @@
     "证明：2^i x_i²=Σ_{j=1}^{x_i}2^i(2j−1)，故 S 是 n 个不同正整数之和 ≥n(n+1)/2；取 x_i 为 1,…,n 中恰含 i 个因子 2 的数的个数，分解恰列 1,…,n"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.062.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.063",
@@ -3105,8 +3207,12 @@
    "number": 63,
    "title": "差的平方与乘积配成和的平方",
    "page_start": 33,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "循环乘积",
+    "AM–GM",
+    "平方差"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -3135,7 +3241,8 @@
     "证明：由广义 Hölder 与 AM–GM，D^{1/n}+4P^{1/n}≤(∏[(x_i−x_{i+1})²+4x_i x_{i+1}])^{1/(2n)}≤((Σ(x_i+x_{i+1}))/(2n))²=1；取 n 次方得 D+4^nP≤1；全 1/2 证 Cmax=4^n"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.063.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.064",
@@ -3259,8 +3366,12 @@
    "number": 67,
    "title": "用相邻尾和的立方差求和",
    "page_start": 34,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "尾和",
+    "望远镜求和",
+    "最佳常数"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -3289,7 +3400,8 @@
     "证明：设尾和 s_i=Σ_{j≥i}x_j，取 c=2/√3−1、t_0=(√3−1)/2；恒等式 c(1+t+t²)−t(1−t)=(1+c)(t−t_0)²≥0，取 t=s_{i+1}/s_i 得 x_i²s_{i+1}≤c(s_i³−s_{i+1}³)，求和"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.067.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.068",
@@ -3297,8 +3409,12 @@
    "number": 68,
    "title": "按因子符号分类后配方",
    "page_start": 35,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "符号分类",
+    "循环换标",
+    "平方余量"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -3326,7 +3442,8 @@
     "证明：若末因子≤0 则 F≤0；否则 AM–GM 给 F^{1/2016}≤(1/2016)Σ(a_i−a_{i+1}²)=(1/2016)Σ(1/4−(a_i−1/2)²)≤1/4；全取 1/2 达 4^{−2016}"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.068.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.069",
@@ -3334,8 +3451,13 @@
    "number": 69,
    "title": "将虚部舍入到最近的正负一",
    "page_start": 35,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "复数模",
+    "三角不等式",
+    "奇偶性",
+    "分段极值"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "复数"
@@ -3363,7 +3485,8 @@
     "证明：取 ε_i=±1 使 ε_i Im z_i≥0，则 |z_i+ε_i i|≥1，故 |z_i²+1|=|z_i−ε_i i||z_i+ε_i i|≥|z_i−ε_i i|；又 Σz_i=0 给 |Σ(z_i−ε_i i)|=|Σε_i|，故 Σ|z_i²+1|≥|Σε_i|，n 为奇数时≥1；取 ⌊n/2⌋ 对 ±i 及余下 0，得偶数/奇数最小值 0,1"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.069.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.070",
@@ -3446,8 +3569,12 @@
    "number": 72,
    "title": "每次选取与部分和相反的方向",
    "page_start": 37,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "贪心",
+    "符号选择",
+    "柯西"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -3475,7 +3602,8 @@
     "证明：第一项柯西给 (Σa_i)²≤nΣa_i²；第二项令 s_0=0，逐项选 ε_k 使 ε_k a_k s_{k−1}≤0，得 s_k²=s_{k−1}²+2ε_k a_k s_{k−1}+a_k²≤s_{k−1}²+a_k²，故 s_n²≤Σa_i²"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.072.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.073",
@@ -3483,8 +3611,12 @@
    "number": 73,
    "title": "一次配方用尽正交条件",
    "page_start": 37,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "正交",
+    "配方",
+    "平方余量"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "线性代数"
@@ -3512,7 +3644,8 @@
     "证明：记 A=Σa_i、B=Σb_i，由 0≤Σ(1−A a_i−B b_i)²=n−2A²−2B²+A²+B²=n−A²−B²"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.073.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.074",
@@ -3520,8 +3653,12 @@
    "number": 74,
    "title": "在前三个正整数处取零",
    "page_start": 38,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "整数值多项式",
+    "幂和",
+    "插值"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "数论",
@@ -3551,7 +3688,8 @@
     "证明：P(t)=(1−t)(2−t)(3−t)/6 在 t=0 为 1、t≥1 整数时≤0，故零个数≥ΣP(a_i)=(6n−11n+12n−5n)/6=n/3；构造 0,0,1,1,1,3 证 1/3 可达"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.074.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.075",
@@ -3634,8 +3772,12 @@
    "number": 77,
    "title": "用两个端点控制两种加权和",
    "page_start": 39,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "端点构造",
+    "加权均值",
+    "最值"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -3663,7 +3805,8 @@
     "证明：令 A=Σi a_i、B=Σa_i/i，由 i+n/i≤n+1 得 A+nB≤n+1；对 A 与三个 nB/3 用 AM–GM 得 AB³≤27(n+1)⁴/(256n³)；a_1,a_n 非零的端点构型取等（n≥3）"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.077.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.078",
@@ -3671,8 +3814,12 @@
    "number": 78,
    "title": "将五个数逐个推到区间两端",
    "page_start": 40,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "逐坐标凸性",
+    "整数极值",
+    "双计数"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -3700,7 +3847,8 @@
     "证明：固定其余变量，原式为 A x+B/x+D；1/x 凸（1/x≤端点线性插值）故最大值在端点；逐个推到端点后为 25+k(5−k)(p/q+q/p−2)，k(5−k)≤6"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.078.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.079",
@@ -3747,8 +3895,13 @@
    "number": 80,
    "title": "用连接两端的直线控制平方",
    "page_start": 41,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "矩约束",
+    "弦线",
+    "线性上界",
+    "稳定性"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -3776,7 +3929,8 @@
     "证明：由 (i−1)(i−n)≤0 得 i²≤(n+1)i−n，故 Σi²x_i≤(n+1)(2n−2)−n²=n²−2；取 x_1=n−x_n、x_n=(n−2)/(n−1)、其余 0 取等"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.080.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.081",
@@ -3902,8 +4056,12 @@
    "number": 84,
    "title": "用两个公因数的倒数差求和",
    "page_start": 42,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "最大公因数",
+    "整数间距",
+    "望远镜求和"
+   ],
+   "has_research_record": true,
    "domains": [
     "数论"
    ],
@@ -3930,7 +4088,8 @@
     "证明：记 d_i=gcd(a_i,a_{i+1})；内部项 a_i/d_{i−1}>a_i/d_i 为两个整数，故 1/a_i≤1/d_{i−1}−1/d_i，相加得 F≤2/d_1≤2；取 a_i=2i−1（i<n）、a_n=2n−2 取等"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.084.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.085",
@@ -4012,8 +4171,13 @@
    "number": 87,
    "title": "按圆周上的步数分组",
    "page_start": 43,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "周期延拓",
+    "圆周距离",
+    "幂平均不等式",
+    "稳定性"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -4040,7 +4204,8 @@
     "证明：把小数部分视为周长 1 的圆上有向距离，按步数 r=1,…,n−1 分组，每组 n 个距离和为 r，故 k 次幂和≥n(r/n)^k；等距取 x_i=(2i−1)/(2n) 达最小 n^{1−k}Σ_{r=1}^{n−1}r^k"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.087.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.088",
@@ -4048,8 +4213,12 @@
    "number": 88,
    "title": "在单位区间扣去禁止区间",
    "page_start": 44,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "周期",
+    "并集估计",
+    "区间长度"
+   ],
+   "has_research_record": true,
    "domains": [
     "数论",
     "组合"
@@ -4078,7 +4247,8 @@
     "证明：δ=1/4052；在 [0,1] 上 ∥a_i x∥<δ 是 a_i 个小区间，总长 2δ，全部公共含 [0,δ/max a_i)，故并集长度<2026·2δ=1，余点即所求"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.088.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.089",
@@ -4246,8 +4416,12 @@
    "number": 93,
    "title": "看半整数附近的区间如何被放大",
    "page_start": 46,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "奇偶性",
+    "小数部分",
+    "周期构造"
+   ],
+   "has_research_record": true,
    "domains": [
     "数论",
     "不等式"
@@ -4276,7 +4450,8 @@
     "证明：r 奇取 a_1=1/2（恒半整数）得 C=1/2；r 偶时 C≤∥a_2∥≤r(1/2−C)，故 C≤r/(2r+2)，取 a_1=r/(2r+2)，小数部分在 a_1 与 1−a_1 间交替"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.093.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.094",
@@ -4399,8 +4574,12 @@
    "number": 97,
    "title": "逐次分离一个完全平方",
    "page_start": 48,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "二次型",
+    "平方和",
+    "判别式"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "线性代数"
@@ -4428,7 +4607,8 @@
     "证明：令 Q(x)=Σx_i x_j/(c_i+c_j)；用 1/(s+t)=2u/[(s+u)(t+u)]+[(s−u)/(s+u)][(t−u)/(t+u)]/(s+t) 对 Q 归纳得 Q(x)≥0；取 x_i=a_i t+b_i，所得二次式对 t 非负，判别式≤0 即结论"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v1.097.proof.01"
   },
   {
    "occurrence_id": "wang400.v1.098",
@@ -4620,8 +4800,13 @@
    "number": 3,
    "title": "交错求和消去内点",
    "page_start": 53,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "交错求和",
+    "凸性",
+    "奇偶性",
+    "最值"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -4649,7 +4834,8 @@
     "证明：令d_i=a_i−a_{i−1}, T=Σ_{odd}d_i，得2S=Σ_odd d_i²−Σ_even d_i²−a_0²−a_{2025}²；奇步二次式取端点±1且T为奇数"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v2.003.proof.01"
   },
   {
    "occurrence_id": "wang400.v2.004",
@@ -4657,8 +4843,12 @@
    "number": 4,
    "title": "将方阵拆成循环对角线",
    "page_start": 53,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "小数部分",
+    "循环移位",
+    "最佳常数"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "数论"
@@ -4687,7 +4877,8 @@
     "证明：对k=0,…,n−1的循环对角线和≤n−1再求和得c≤n(n−1)；构造b_i=1/(2n), a_i=1−3/(2n)（a_n再减n−2）取等"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v2.004.proof.01"
   },
   {
    "occurrence_id": "wang400.v2.005",
@@ -4741,8 +4932,12 @@
    "number": 6,
    "title": "两列正弦的正交性",
    "page_start": 54,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "三角函数",
+    "正交性",
+    "平方余量"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "三角",
@@ -4771,7 +4966,8 @@
     "证明：对x_k−(2/n)(Au_k+Bv_k)的平方和展开得Σx_k²−(2/n)(A²+B²)≥0"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v2.006.proof.01"
   },
   {
    "occurrence_id": "wang400.v2.007",
@@ -4779,8 +4975,12 @@
    "number": 7,
    "title": "截断一次权重",
    "page_start": 55,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "截断",
+    "柯西不等式",
+    "最佳常数"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -4810,7 +5010,8 @@
     "取等构造x_i=n+1−i，比值2(n+2)(2n+1)/(9n(n+1))→4/9，故k=4/9"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v2.007.proof.01"
   },
   {
    "occurrence_id": "wang400.v2.008",
@@ -5041,8 +5242,12 @@
    "number": 14,
    "title": "以最小数代替几何平均",
    "page_start": 58,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "方差分解",
+    "最佳常数",
+    "等号分类"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -5069,7 +5274,8 @@
     "证明：设a_1=min，V=Σ(a_i−A)²≥n/(n−1)(A−a_1)²，故Σ(a_i−G)²=V+n(A−G)²≤nV；取(0,1,…,1)取等，c=n"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v2.014.proof.01"
   },
   {
    "occurrence_id": "wang400.v2.015",
@@ -5189,8 +5395,12 @@
    "number": 18,
    "title": "把有序对分成对角与非对角",
    "page_start": 60,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "双计数",
+    "分组柯西",
+    "对称性"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "组合"
@@ -5220,7 +5430,8 @@
     "证明：对角/非对角分组用柯西得c=1/n+(l−1)²/(n(n−1))；取全部l元子集等权取等"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v2.018.proof.01"
   },
   {
    "occurrence_id": "wang400.v2.019",
@@ -5265,8 +5476,13 @@
    "number": 20,
    "title": "依圆周次序平均弦长",
    "page_start": 61,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "圆周排序",
+    "凹性",
+    "三角函数",
+    "极值构造"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "三角"
@@ -5295,7 +5511,8 @@
     "证明：平均≤Σ_{k=1}^{n−1}sin(kπ/n)=cot(π/(2n))（乘2sin(π/(2n))裂项）"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v2.020.proof.01"
   },
   {
    "occurrence_id": "wang400.v2.021",
@@ -5491,8 +5708,12 @@
    "number": 26,
    "title": "旋转使分子中的和为实数",
    "page_start": 64,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "复数旋转",
+    "柯西不等式",
+    "最值"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "复数"
@@ -5519,7 +5740,8 @@
     "证明：分母≥2Σx_i²（因|Σz_i²|≥Σx_i²−Σy_i²）；最大值½Σa_i²，z_i=a_i取等"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v2.026.proof.01"
   },
   {
    "occurrence_id": "wang400.v2.027",
@@ -5640,8 +5862,12 @@
    "number": 30,
    "title": "固定一个下标后配对",
    "page_start": 66,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "同余",
+    "排列",
+    "柯西不等式"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "数论"
@@ -5668,7 +5894,8 @@
     "证明：固定i时j↦k为排列，内层和≤√(YZ)；再用Σ|x_i|≤√n、√(nXYZ)≤√(n((X+Y+Z)/3)³)=n²"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v2.030.proof.01"
   },
   {
    "occurrence_id": "wang400.v2.031",
@@ -5713,8 +5940,12 @@
    "number": 32,
    "title": "把正负偏差各合成一项",
    "page_start": 68,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "对数不等式",
+    "分式柯西",
+    "最佳常数"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "分析"
@@ -5743,7 +5974,8 @@
     "证明：先由加权均值不等式得ln z≥1−1/z，再分段求和得D(p,q)≥2(p−q)²；又Σ|x_k−y_k|=2(p−q)"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v2.032.proof.01"
   },
   {
    "occurrence_id": "wang400.v2.033",
@@ -5827,8 +6059,12 @@
    "number": 35,
    "title": "减去最大与最小模的乘积",
    "page_start": 70,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "循环求和",
+    "倒数变换",
+    "极差"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -5857,7 +6093,8 @@
     "证明：取绝对值后≤(M−m)Σ|x_i|，即得"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v2.035.proof.01"
   },
   {
    "occurrence_id": "wang400.v2.036",
@@ -6251,8 +6488,13 @@
    "number": 46,
    "title": "沿整除链集中权重",
    "page_start": 75,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "整除",
+    "分层",
+    "图论",
+    "余量分解"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "数论"
@@ -6279,7 +6521,8 @@
     "证明：此时目标=(1−Σx_i²)/2≤(1−1/r)/2，取链1,2,4,…均分权重达(k−1)/(2k)"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v2.046.proof.01"
   },
   {
    "occurrence_id": "wang400.v2.047",
@@ -6460,8 +6703,12 @@
    "number": 51,
    "title": "把相邻项嵌入奇偶乘积",
    "page_start": 78,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "奇偶分组",
+    "乘积估计",
+    "等号分类"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -6489,7 +6736,8 @@
     "证明：每项一奇一偶，Σx_i³x_{i+1}³≤(PQ)^{3/2}≤1/8；仅x_1=x_2=1/√2非零取等"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v2.051.proof.01"
   },
   {
    "occurrence_id": "wang400.v2.052",
@@ -6799,8 +7047,12 @@
    "number": 60,
    "title": "先减去均值，再估计每个平方差",
    "page_start": 83,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "中心化",
+    "双计数",
+    "最佳常数"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -6828,7 +7080,8 @@
     "证明：左端≤2Σy_i²a_i²(R−a_i²)≤(R²/2)Σy_i²=(R²/(2n))Σ_{i<j}(a_i−a_j)²，取a_1=1,a_2=−1取等，λ=2n"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v2.060.proof.01"
   },
   {
    "occurrence_id": "wang400.v2.061",
@@ -6874,8 +7127,12 @@
    "number": 62,
    "title": "取整的超可加性",
    "page_start": 84,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "取整",
+    "分部求和",
+    "前缀和"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "数论"
@@ -6903,7 +7160,8 @@
     "证明：取c=B_n/T_n，分部求和Σa_ib_i=Σ_{k=1}^{n−1}(a_{k+1}−a_k)(cT_k−B_k)≥0"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v2.062.proof.01"
   },
   {
    "occurrence_id": "wang400.v2.063",
@@ -7498,8 +7756,12 @@
    "number": 78,
    "title": "把右端写成到常数列的平方距离",
    "page_start": 92,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "循环差分",
+    "平方余量",
+    "最佳常数"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "数列"
@@ -7529,7 +7791,8 @@
     "证明：取a_i=√(1−t²)+(−1)^i t，两边去掉λ后的比值=4(1+√(1−t²))→8，故不可再小"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v2.078.proof.01"
   },
   {
    "occurrence_id": "wang400.v2.079",
@@ -7620,8 +7883,12 @@
    "number": 81,
    "title": "单位圆周上的等间隔点",
    "page_start": 94,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "圆周距离",
+    "分式柯西",
+    "等号分类"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "数论"
@@ -7650,7 +7917,8 @@
     "证明：柯西给Σ_{i<j}1/‖x_i−x_j‖≥(n²/2)Σ_{k=1}^{n−1}1/min(k,n−k)，等距取等；统一常数取n=2为1/2"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v2.081.proof.01"
   },
   {
    "occurrence_id": "wang400.v2.082",
@@ -7733,8 +8001,12 @@
    "number": 84,
    "title": "用前缀和表达任意子集",
    "page_start": 95,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "前缀和",
+    "分部求和",
+    "最佳常数"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "数列"
@@ -7763,7 +8035,8 @@
     "证明：柯西得≤(n+1)Σ_{i=0}^n(P_i−P̄)²=Σ_{0≤i<j≤n}(P_j−P_i)²，即所有区间和的平方和"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v2.084.proof.01"
   },
   {
    "occurrence_id": "wang400.v2.085",
@@ -7809,8 +8082,13 @@
    "number": 86,
    "title": "由四个矩还原两个取值",
    "page_start": 96,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "矩方法",
+    "平方余量",
+    "整除性",
+    "稳定性"
+   ],
+   "has_research_record": true,
    "domains": [
     "概率",
     "数论"
@@ -7839,7 +8117,8 @@
     "证明：设m个−4，则3(n−m)−4m=n得7m=2n，故7|n"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v2.086.proof.01"
   },
   {
    "occurrence_id": "wang400.v2.087",
@@ -7923,8 +8202,12 @@
    "number": 89,
    "title": "只考察立方体的顶点",
    "page_start": 98,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "最佳逼近",
+    "顶点法",
+    "消元"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "函数"
@@ -7953,7 +8236,8 @@
     "证明：故某点|D|≥(n−1)/(2n)；反之取f_i(t)=t/n−(n−1)/(2n²)，用x_1⋯x_n≥Σx_i−n+1得|D|≤(n−1)/(2n)"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v2.089.proof.01"
   },
   {
    "occurrence_id": "wang400.v2.090",
@@ -8117,8 +8401,12 @@
    "number": 94,
    "title": "先证明两个复数的不等式",
    "page_start": 101,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "复数模",
+    "分类讨论",
+    "双计数"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "复数"
@@ -8145,7 +8433,8 @@
     "证明：rs≥1时用|1+z|+|1+w|≥r+s+Re(u+v)及|1+zw|²≥[Re(u+v)]²；对各无序对求和即得"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v2.094.proof.01"
   },
   {
    "occurrence_id": "wang400.v2.095",
@@ -8199,8 +8488,12 @@
    "number": 96,
    "title": "在差的分解中引入共轭",
    "page_start": 102,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "复数模",
+    "几何变换",
+    "三角不等式"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "复数"
@@ -8228,7 +8521,8 @@
     "证明：再用|1+z̄u|²=(1+|z|²)(1+|u|²)−|z−u|²控制交叉项，同除以(1+|z|²)√((1+|x|²)(1+|y|²))即得"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v2.096.proof.01"
   },
   {
    "occurrence_id": "wang400.v2.097",
@@ -8236,8 +8530,13 @@
    "number": 97,
    "title": "用单位根加权消去所有非常数项",
    "page_start": 103,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "单位根",
+    "三角不等式",
+    "复平面",
+    "等号分类"
+   ],
+   "has_research_record": true,
    "domains": [
     "复数",
     "多项式"
@@ -8265,7 +8564,8 @@
     "证明：等比求和得Σ_kω^kP_k(z)=n，故S≥n；z=0时每项模1取等，最小值n"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v2.097.proof.01"
   },
   {
    "occurrence_id": "wang400.v2.098",
@@ -8385,8 +8685,12 @@
    "number": 1,
    "title": "正负差的总量",
    "page_start": 107,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "双计数",
+    "零和",
+    "最佳常数"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "组合"
@@ -8418,7 +8722,8 @@
     "取 k=(n−1)/2、ui 前 k 项为 0 其余为 L、vi 恒定，构造达到上界"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v3.001.proof.01"
   },
   {
    "occurrence_id": "wang400.v3.002",
@@ -8426,8 +8731,12 @@
    "number": 2,
    "title": "从末项倒推紧约束",
    "page_start": 107,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "相邻配对",
+    "逆向归纳",
+    "极值构造"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -8457,7 +8766,8 @@
     "从 a2010=√4020 向后递推 ai=(2i+1)/a_{i+1}，验证非相邻约束仍满足"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v3.002.proof.01"
   },
   {
    "occurrence_id": "wang400.v3.003",
@@ -8465,8 +8775,12 @@
    "number": 3,
    "title": "相邻配对与末三项",
    "page_start": 108,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "奇偶分类",
+    "相邻配对",
+    "极值构造"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -8497,7 +8811,8 @@
     "取 xn=√(n−1) 向前递推 xi=i/xi+1，反向归纳验证 xi²∈[i−1,i] 并取等"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v3.003.proof.01"
   },
   {
    "occurrence_id": "wang400.v3.004",
@@ -8505,8 +8820,12 @@
    "number": 4,
    "title": "从对称和中抽出一项",
    "page_start": 108,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "对称和",
+    "基本不等式",
+    "等号构造"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -8536,7 +8855,8 @@
     "化为 s+2016/s，AM–GM 得 2√2016；前两项为 t²−√2016·t+1 的两根取等"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v3.004.proof.01"
   },
   {
    "occurrence_id": "wang400.v3.005",
@@ -8591,8 +8911,12 @@
    "number": 6,
    "title": "平衡符号的平方平均",
    "page_start": 109,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "符号平均",
+    "内积",
+    "二次函数"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "线性代数"
@@ -8623,7 +8947,8 @@
     "得 N²≤1+((δ²−n)/(n(n−1)))(M²−1)，乘 M² 后用 t(A−t)≤A²/4"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v3.006.proof.01"
   },
   {
    "occurrence_id": "wang400.v3.007",
@@ -8673,8 +8998,12 @@
    "number": 8,
    "title": "用最大模控制系数",
    "page_start": 110,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "韦达定理",
+    "最大模",
+    "最佳常数"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "复数",
@@ -8706,7 +9035,8 @@
     "对 r^n 与 n−1 个 1/(n−1) 用 AM–GM；取 t^n=1/(n−1) 的全部根取等"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v3.008.proof.01"
   },
   {
    "occurrence_id": "wang400.v3.009",
@@ -8714,8 +9044,12 @@
    "number": 9,
    "title": "把对角线上的结论逐个推广",
    "page_start": 111,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "复数",
+    "多项式",
+    "圆盘凸性"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "复数",
@@ -8745,7 +9079,8 @@
     "逐个分离变量，将 1/(t−α) 的均值限制在圆盘内的凸区域，得 |w|<1 矛盾"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v3.009.proof.01"
   },
   {
    "occurrence_id": "wang400.v3.010",
@@ -8844,8 +9179,12 @@
    "number": 12,
    "title": "把乘积差的系数排成降序",
    "page_start": 112,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "排列",
+    "前缀积",
+    "几何级数"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "组合"
@@ -8876,7 +9215,8 @@
     "逐个替换因子，差为 Σ(ai−bi)wi；以分界处同一权重替代不减差额，异号项相消差≤0"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v3.012.proof.01"
   },
   {
    "occurrence_id": "wang400.v3.013",
@@ -8924,8 +9264,12 @@
    "number": 14,
    "title": "反序配对的增量",
    "page_start": 113,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "重排不等式",
+    "奇偶性",
+    "极值构造"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -8955,7 +9299,8 @@
     "奇数时中项平方均摊到各对，增量也递增；取 m 个 2 与 m+δ 个 1 反序达到 λ"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v3.014.proof.01"
   },
   {
    "occurrence_id": "wang400.v3.015",
@@ -9001,8 +9346,12 @@
    "number": 16,
    "title": "用半圆的分割计数",
    "page_start": 114,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "圆周距离",
+    "双计数",
+    "平方余量"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "组合"
@@ -9034,7 +9383,8 @@
     "每种切法跨组乘积和 u(1−u)≤1/4，得 Σdij²aiaj≤m·m/4；相对两点各放 1/2 达到 n²/16"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v3.016.proof.01"
   },
   {
    "occurrence_id": "wang400.v3.017",
@@ -9083,8 +9433,12 @@
    "number": 18,
    "title": "用平方作权的方差",
    "page_start": 115,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "权重归一化",
+    "方差",
+    "最佳常数"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -9113,7 +9467,8 @@
     "≤½Σui²=1/(2n)Σ(ai−aj)²，故 λ=2n；取 (1,−1,0,…) 取等"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v3.018.proof.01"
   },
   {
    "occurrence_id": "wang400.v3.019",
@@ -9241,8 +9596,12 @@
    "number": 22,
    "title": "把角差化为平方和",
    "page_start": 117,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "三角代换",
+    "等比级数",
+    "复数模"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "三角"
@@ -9273,7 +9632,8 @@
     "用 3/(5−4cos u)=1+2Σ_{k≥1}2^{−k}cos(ku)，对 i,j 求和 cos 项为 |Σe^{2kiθj}|²≥0"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v3.022.proof.01"
   },
   {
    "occurrence_id": "wang400.v3.023",
@@ -9399,8 +9759,12 @@
    "number": 26,
    "title": "按门槛分成高低两组",
    "page_start": 119,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "奇偶性",
+    "计数",
+    "整数门槛"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "组合"
@@ -9433,7 +9797,8 @@
     "按 l≥h 与 h>l 两情形估计 U−L，得 n|X|≤(2n−1)Σai；取一 n 其余零达到 2−1/n"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v3.026.proof.01"
   },
   {
    "occurrence_id": "wang400.v3.027",
@@ -9612,8 +9977,12 @@
    "number": 31,
    "title": "由交错的根产生均值",
    "page_start": 121,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "多项式",
+    "根的交错",
+    "均值不等式"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "多项式"
@@ -9643,7 +10012,8 @@
     "韦达：根和 Σ(1−wi)bi、根积 TΣwi/bi；对正根用 AM–GM，重合时取极限"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v3.031.proof.01"
   },
   {
    "occurrence_id": "wang400.v3.032",
@@ -9806,8 +10176,12 @@
    "number": 36,
    "title": "把模数拆成行列",
    "page_start": 123,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "中国剩余定理",
+    "正交分解",
+    "最佳常数"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "数论",
@@ -9840,7 +10214,8 @@
     "与 Ars 配对的和为 −(q−1)u−r−(p−1)v−s+w−r,−s；交叉项消去，2|ab|≤a²+b² 估计"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v3.036.proof.01"
   },
   {
    "occurrence_id": "wang400.v3.037",
@@ -10049,8 +10424,12 @@
    "number": 42,
    "title": "最接近平衡的两组",
    "page_start": 126,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "符号和",
+    "交换法",
+    "最佳常数"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "组合"
@@ -10080,7 +10459,8 @@
     "较小一组小于 d 的项总和 L≤x−d，否则交换可减小差；得 Σai(ai−d)≥0，λ=1"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v3.042.proof.01"
   },
   {
    "occurrence_id": "wang400.v3.043",
@@ -10334,8 +10714,12 @@
    "number": 49,
    "title": "截断倒数权重",
    "page_start": 129,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "分部求和",
+    "截断",
+    "最佳常数"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -10364,7 +10748,8 @@
     "得 |Σwi·i·ai|≤N/t、其余≤Mt/2，取 t=√(2N/M) 即得"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v3.049.proof.01"
   },
   {
    "occurrence_id": "wang400.v3.050",
@@ -10573,8 +10958,12 @@
    "number": 55,
    "title": "两次作差找正弦数列",
    "page_start": 132,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "差分",
+    "正弦数列",
+    "极值构造"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "线性代数"
@@ -10605,7 +10994,8 @@
     "取 θ=π/(2n+1)、vi=sin(iθ)，得 Bi(v)=Lvi（L=(2−2cosθ)^{−1}）；取极小比值点 k 得下界 L"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v3.055.proof.01"
   },
   {
    "occurrence_id": "wang400.v3.056",
@@ -10651,8 +11041,12 @@
    "number": 57,
    "title": "配平几何权重的端点",
    "page_start": 133,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "等比数列",
+    "二次型",
+    "平方和"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "线性代数"
@@ -10684,7 +11078,8 @@
     "展开二次型，逐项比较系数写成 t1²+(3/4)Σ_{k≥2}tk²，其中 tk=Σ_{j≥k}2^{k−j}yj"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v3.057.proof.01"
   },
   {
    "occurrence_id": "wang400.v3.058",
@@ -10775,8 +11170,13 @@
    "number": 60,
    "title": "随机平移到整数格",
    "page_start": 134,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "同步取整",
+    "分段线性",
+    "奇偶性",
+    "等号分类"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -10807,7 +11207,8 @@
     "让 t∈[0,1) 均匀，把 xi 换成 ⌊xi+t⌋，每个新距离只取两侧相邻整数、平均恰为原距离；整数配置同奇偶两点至少贡献 1，故总和≥⌈n²/2⌉"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v3.060.proof.01"
   },
   {
    "occurrence_id": "wang400.v3.061",
@@ -11358,8 +11759,13 @@
    "number": 74,
    "title": "给相邻差的系数去均值",
    "page_start": 140,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "循环差分",
+    "最佳常数",
+    "平方余量",
+    "等号分类"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "复数"
@@ -11390,7 +11796,8 @@
     "柯西得 n²|z1|²≤n(n²−1)/12·Σ|di|²；取 di=i−(n+1)/2 取等，λn=12n/(n²−1)"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v3.074.proof.01"
   },
   {
    "occurrence_id": "wang400.v3.075",
@@ -11789,8 +12196,13 @@
    "number": 84,
    "title": "相邻集合只改动一个元素",
    "page_start": 146,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "对称差",
+    "格雷码",
+    "双计数",
+    "稳定性"
+   ],
+   "has_research_record": true,
    "domains": [
     "组合",
     "不等式"
@@ -11821,7 +12233,8 @@
     "从空集、单点集起把旧序列逆序复制并在复制段加入新元素（Gray 码），每步只改一个元素，达到 2^{n−2}(n²+n−2)"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v3.084.proof.01"
   },
   {
    "occurrence_id": "wang400.v3.085",
@@ -11910,8 +12323,12 @@
    "number": 87,
    "title": "递推中保持不变的二次式",
    "page_start": 148,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "递推",
+    "不变量",
+    "配方"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "数列"
@@ -11943,7 +12360,8 @@
     "递推即换根，故 E_{fn−1}(xn−1,xn)≤E_{f0}(x0,x1)=1/(1−f0)；配方 =(u−tv)²/(1−t)+(1+t)v²"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v3.087.proof.01"
   },
   {
    "occurrence_id": "wang400.v3.088",
@@ -12378,8 +12796,13 @@
    "number": 98,
    "title": "把迭代增量画成无三角形的图",
    "page_start": 154,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "迭代",
+    "单调性",
+    "无三角形图",
+    "极值图论"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "组合",
@@ -12413,7 +12836,8 @@
     "每条边两端度数和≤n−1，故 4E²/(n−1)≤Σd²≤(n−1)E，F≤⌊(n−1)²/4⌋；取前 r−1 项 r、其余 n 达到"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v3.098.proof.01"
   },
   {
    "occurrence_id": "wang400.v3.099",
@@ -12590,8 +13014,13 @@
    "number": 3,
    "title": "循环相关和的对称性",
    "page_start": 159,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "循环相关",
+    "对称性",
+    "配方",
+    "极值构造"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -12618,7 +13047,8 @@
     "取等：x1=(1+(n−1)t)/n，其余 (1−t)/n，t²=(n−2)/(2(n−1))"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v4.003.proof.01"
   },
   {
    "occurrence_id": "wang400.v4.004",
@@ -12817,8 +13247,12 @@
    "number": 9,
    "title": "用区间重叠表示折线",
    "page_start": 164,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "区间覆盖",
+    "截断距离",
+    "分段插值"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -12847,7 +13281,8 @@
     "证明：把√d 写成相邻距离节点上 min(d,dj) 的非负线性组合（斜率差分），再对i,j加权求和"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v4.009.proof.01"
   },
   {
    "occurrence_id": "wang400.v4.010",
@@ -12855,8 +13290,12 @@
    "number": 10,
    "title": "让相邻均值的比值相消",
    "page_start": 164,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "前缀均值",
+    "望远镜乘积",
+    "均值不等式"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -12884,7 +13323,8 @@
     "证明：把 n² 个因子用加权AM–GM展开，再以望远镜型 Σ(k−1)(rk−1) 闭合两项"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v4.010.proof.01"
   },
   {
    "occurrence_id": "wang400.v4.011",
@@ -13043,8 +13483,12 @@
    "number": 15,
    "title": "用符号平均控制绝对值",
    "page_start": 169,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "符号平均",
+    "正交展开",
+    "严格不等式"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "组合"
@@ -13072,7 +13516,8 @@
     "证明：F(ε)=EηF(η)∏(1+εjηj) 展开，比较 F 与翻一位的Fj得 E F²−(EF)²≤…，两次应用引理"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v4.015.proof.01"
   },
   {
    "occurrence_id": "wang400.v4.016",
@@ -13231,8 +13676,13 @@
    "number": 20,
    "title": "把交长写成覆盖次数的平方",
    "page_start": 172,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "区间覆盖",
+    "双计数",
+    "加权平方和",
+    "等号分类"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -13260,7 +13710,8 @@
     "证明：k²=(Σℓr wr)²≤Σℓr wr²=Σ_{i,j}|Ii∩Ij|/(|Ii||Ij|)，再由 ab−c(a+b−c)=(a−c)(b−c)≥0"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v4.020.proof.01"
   },
   {
    "occurrence_id": "wang400.v4.021",
@@ -13268,8 +13719,13 @@
    "number": 21,
    "title": "配方消去投影系数",
    "page_start": 173,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "配方",
+    "参数消元",
+    "加权平方和",
+    "等号分类"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "线性代数"
@@ -13298,7 +13754,8 @@
     "证明：置 c=Σxiyi，中式=min_t Σλi(xi−t yi)²+c²；以λ1,λn代替λi得两界 λj(1−c²)+c²，由 λ1≤1≤λn 收尾"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v4.021.proof.01"
   },
   {
    "occurrence_id": "wang400.v4.022",
@@ -13423,8 +13880,12 @@
    "number": 25,
    "title": "每一对先提取平方平均",
    "page_start": 176,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "配对",
+    "均值不等式",
+    "最佳常数"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -13452,7 +13913,8 @@
     "证明：由 (1−s)(1−t)≥0 得 (1+s)(1+t)≤2(1+st)，反复用后 ∏(x2i−1+x2i)²≤2^{2n−1}(∏ui+∏xi)≤3·4^{n−1}"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v4.025.proof.01"
   },
   {
    "occurrence_id": "wang400.v4.026",
@@ -13546,8 +14008,12 @@
    "number": 28,
    "title": "把所有子集条件合成一个加权和",
    "page_start": 178,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "子集求和",
+    "排序",
+    "均值不等式"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -13577,7 +14043,8 @@
     "证明：将 di=xi−ai 与权重重排使 d1≥…≥dn，则 Σwi di≤W d_k+(W/k)Σ_{i≤k}(di−d_k)≤0，再由AM–GM得 ∏(xi/ai)≤1"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v4.028.proof.01"
   },
   {
    "occurrence_id": "wang400.v4.029",
@@ -13585,8 +14052,12 @@
    "number": 29,
    "title": "用行列变差分别控制每个格子",
    "page_start": 178,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "网格",
+    "总变差",
+    "最佳指数"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "分析"
@@ -13616,7 +14087,8 @@
     "证明：2|aij|≤Ri,Cj 得 4Σaij²≤(ΣRi)(ΣCj)≤(ΣRi+ΣCj)²/4，故 d=2；内部全为1 给出 d≥2"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v4.029.proof.01"
   },
   {
    "occurrence_id": "wang400.v4.030",
@@ -13624,8 +14096,12 @@
    "number": 30,
    "title": "把单调数列分成阶梯",
    "page_start": 179,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "相关系数",
+    "台阶分解",
+    "中心化"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "线性代数"
@@ -13654,7 +14130,8 @@
     "证明：ui·uj/(‖ui‖‖uj‖)=√[i(n−j)/(j(n−i))]≥1/(n−1)，故X·Y≥‖X‖‖Y‖/(n−1)；取X=u1,Y=u_{n−1}取等"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v4.030.proof.01"
   },
   {
    "occurrence_id": "wang400.v4.031",
@@ -13982,8 +14459,12 @@
    "number": 39,
    "title": "比较单位圆盘内两点到一的距离",
    "page_start": 187,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "复数模",
+    "极坐标",
+    "伯努利不等式"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "复数"
@@ -14011,7 +14492,8 @@
     "证明：分 (n+1)t≤2π−t 与 >2π 两情形：前者由 cos mt≤cos t、r^m<r≤cos t 比较；后者由 (m−2)sin t>2 得 (cos t)^{−m}>1/(1−sin t) 并分段"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v4.039.proof.01"
   },
   {
    "occurrence_id": "wang400.v4.040",
@@ -14261,8 +14743,12 @@
    "number": 46,
    "title": "按质量同步切分两列",
    "page_start": 194,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "最大卷积",
+    "公共细分",
+    "单调性"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "分析"
@@ -14290,7 +14776,8 @@
     "证明：归一化后按 f(i)^p 与 g(j)^q 划分[0,1]，公共细分中每段长≤min(f^p,g^q)≤f(i)g(j)≤h(i+j)，且 i+j 不重复，求和即得"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v4.046.proof.01"
   },
   {
    "occurrence_id": "wang400.v4.047",
@@ -14298,8 +14785,12 @@
    "number": 47,
    "title": "按对角线均匀分配权重",
    "page_start": 194,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "最大卷积",
+    "降序重排",
+    "随机格路"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "组合"
@@ -14328,7 +14819,8 @@
     "证明：在所有(0,0)→(m,n)格路中等可能选一条再选一顶点(I,J)，则I+J均匀且I,J分别均匀；固定道路时沿路aI,bJ同向单调，由排序不等式得 E c_{I+J}≥E a_I E b_J"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v4.047.proof.01"
   },
   {
    "occurrence_id": "wang400.v4.048",
@@ -14571,8 +15063,12 @@
    "number": 54,
    "title": "循环相关量的有限余弦展开",
    "page_start": 200,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "循环相关",
+    "单位根",
+    "凸包"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "线性代数"
@@ -14602,7 +15098,8 @@
     "证明：4r²=[Σxi(xi−1+xi+1)]²≤2+2M；令 pl=|Σxhω^{lh}|²/100，则Σpl=1,Σpl cl=r,M=Σpl(2cl²−1)，cl=cos(lπ/50)，按加权及 (cl−cj)(cl−cj+1)≥0 得下界，取相邻两频率归一化组合取等"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v4.054.proof.01"
   },
   {
    "occurrence_id": "wang400.v4.055",
@@ -14610,8 +15107,13 @@
    "number": 55,
    "title": "按元素与集合的关联对计数",
    "page_start": 200,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "集合系统",
+    "双计数",
+    "赫尔德不等式",
+    "等号分类"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "组合"
@@ -14639,7 +15141,8 @@
     "证明：记di=|Ai|，rx为包含x的集合数，对 E={(i,x):x∈Ai} 用Hölder： (Σdi)³≤(Σ_E di rx)(Σ_E 1/di)(Σ_E 1/rx)≤mn Σ_E di rx"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v4.055.proof.01"
   },
   {
    "occurrence_id": "wang400.v4.056",
@@ -14885,8 +15388,12 @@
    "number": 62,
    "title": "圆周距离的最佳平均界",
    "page_start": 207,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "圆周距离",
+    "双计数",
+    "最佳常数"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "数论"
@@ -14914,7 +15421,8 @@
     "证明：N=n+1，圆周排序后 2Σ_{k=1}^{N−1}(N−k)‖kx‖≤Σ_{j=1}^{N−1}min(j,N−j)=⌊N²/4⌋，加权平均得某个 k≤N/4；N取大奇素数、xi=i/N 得下界1/4"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v4.062.proof.01"
   },
   {
    "occurrence_id": "wang400.v4.063",
@@ -15007,8 +15515,12 @@
    "number": 65,
    "title": "把多项式系数排成方阵",
    "page_start": 208,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "多项式根",
+    "伴随矩阵",
+    "正交化"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "复数",
@@ -15038,7 +15550,8 @@
     "证明：P(X)=∏(X−zi)，fn=Σ|ci|²；在次数<n的复多项式空间以系数内积度量，A_v=Xv 的迹范数Σ‖Tuj‖²=n−1+fn；对 Pj=∏_{l≤j}(X−zl) 作Gram–Schmidt，得 ‖Tvj‖²≥|zj|²，故 n−1+fn≥Σ|zj|²≥n"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v4.065.proof.01"
   },
   {
    "occurrence_id": "wang400.v4.066",
@@ -15083,8 +15596,12 @@
    "number": 67,
    "title": "将对称位置的乘积逐项作差",
    "page_start": 210,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "离散不等式",
+    "差分",
+    "望远镜求和"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "分析"
@@ -15114,7 +15631,8 @@
     "证明：bj²≤Σ_k|bk|d_{2j−k+h} (h=0,1)，Cauchy相加得 2Σbj⁴≤S²Σdk²；逐行取 bj=aij，由列端点为零得 2Σ_j|aij|≤Σ_rΣ_j|ar,j−ar−1,j|，代入并对i求和"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v4.067.proof.01"
   },
   {
    "occurrence_id": "wang400.v4.068",
@@ -15510,8 +16028,12 @@
    "number": 78,
    "title": "把差的倒数按端点求和",
    "page_start": 221,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "三元恒等式",
+    "平方余量",
+    "严格凸性"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式"
    ],
@@ -15539,7 +16061,8 @@
     "证明：平移使Σxi=0；由恒等式 1/[(a−b)(a−c)]+…=0 得 Σ_{i<j}1/(xi−xj)²=(1/2)Σyi²，且 Σxiyi=C(n,2), Σ_{i<j}(xi−xj)²=nΣxi²；配方为 Σ(√n xi−yi/√2)²+√(2n)C(n,2)"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v4.078.proof.01"
   },
   {
    "occurrence_id": "wang400.v4.079",
@@ -15712,8 +16235,12 @@
    "number": 83,
    "title": "把相邻三行化成同一行的区间和",
    "page_start": 226,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "二项式系数",
+    "对数凹性",
+    "滑动窗口"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "组合"
@@ -15740,7 +16267,8 @@
     "证明：记bj=C(n−1,j)，Br=Σ_{j=s−r}^{t−r}bj，则 an−1=B0,an=B0+B1,an+1=B0+2B1+B2；B1²−B0B2=B1(B1−B0)+B0(B1−B2)=Σ[(bu bj−bu−1 bj+1)+(bv bj+1−bv+1 bj)]≥0，因 i≤j+1 时 bi/bj≥bi−1/bj+1"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v4.083.proof.01"
   },
   {
    "occurrence_id": "wang400.v4.084",
@@ -15796,8 +16324,12 @@
    "number": 85,
    "title": "将导数写成两个离均差的乘积和",
    "page_start": 228,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "伯恩斯坦多项式",
+    "方差",
+    "加权柯西"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "分析"
@@ -15825,7 +16357,8 @@
     "证明：pk=C(n,k)x^k(1−x)^{n−k}，由Σpk(1+z)^k=(1+xz)^n 得 Σpk=1,Σkpk=nx,Σk(k−1)pk=n(n−1)x²，从而 Σpk(k−nx)²=nx(1−x)；x(1−x)pk′=(k−nx)pk，故 [x(1−x)f′]²=[Σpk(k−nx)(ak−f(x))]²≤nx(1−x)(Σpk ak²−f²)≤nx(1−x)f(1−f)"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v4.085.proof.01"
   },
   {
    "occurrence_id": "wang400.v4.086",
@@ -16151,8 +16684,12 @@
    "number": 94,
    "title": "把循环移位化为乘法",
    "page_start": 236,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "单位根",
+    "循环移位",
+    "最佳常数"
+   ],
+   "has_research_record": true,
    "domains": [
     "不等式",
     "复数"
@@ -16181,7 +16718,8 @@
     "证明：cj=(1/n)Σzkω^{−jk}，则Σ|zk|²=nΣ|cj|²，且Σ|zk+1−zk+zk−1|²=nΣ|cj|²(2cos(2πj/n)−1)²；括号内最大为1，最小值在j=⌊n/2⌋处且绝对值更大；故 λ=9（n偶），(1+2cos(π/n))²（n奇），取zk=ω^{k⌊n/2⌋}取等"
    ],
    "quality_flags": [],
-   "review_status": "AI_proposed_unreviewed"
+   "review_status": "AI_proposed_unreviewed",
+   "research_record_id": "discovery.wang400.v4.094.proof.01"
   },
   {
    "occurrence_id": "wang400.v4.095",
@@ -16382,8 +16920,12 @@
    "number": 100,
    "title": "按模数的因数分组",
    "page_start": 242,
-   "original_tags": [],
-   "has_research_record": false,
+   "original_tags": [
+    "模和概率",
+    "鸽巢原理",
+    "强归纳"
+   ],
+   "has_research_record": true,
    "domains": [
     "概率",
     "数论",
@@ -16424,7 +16966,9 @@
     }
    ],
    "review_status": "AI_proposed_unreviewed",
-   "notes": "按证明中的上标 2^{1−n} 理解的一致版本打标签；原文文本层丢失上标，见quality_flags。"
+   "notes": "按证明中的上标 2^{1−n} 理解的一致版本打标签；原文文本层丢失上标，见quality_flags。",
+   "research_record_id": "discovery.wang400.v4.100.proof.01"
   }
- ]
+ ],
+ "research_sync_version": "2.37.0"
 }

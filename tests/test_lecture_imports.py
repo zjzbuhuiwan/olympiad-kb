@@ -13,11 +13,11 @@ class LectureImportTests(unittest.TestCase):
     def test_combined_manifest_counts(self):
         st = lecture.combined_stats()
         self.assertEqual(st["totals"], {"cases": 342, "sources": 38, "issues": 80,
-                                         "variants": 9, "trusted_proofs": 200})
+                                         "variants": 9, "trusted_proofs": 264})
         self.assertEqual(st["batches"]["lecture24"]["cases"], 209)
-        self.assertEqual(st["batches"]["lecture24"]["trusted_proofs"], 97)
+        self.assertEqual(st["batches"]["lecture24"]["trusted_proofs"], 155)
         self.assertEqual(st["batches"]["lecture25"]["cases"], 133)
-        self.assertEqual(st["batches"]["lecture25"]["trusted_proofs"], 103)
+        self.assertEqual(st["batches"]["lecture25"]["trusted_proofs"], 109)
         self.assertEqual(st["batches"]["lecture25"]["variants"], 9)
 
     def test_verify_sources_and_text_hashes(self):
@@ -29,17 +29,17 @@ class LectureImportTests(unittest.TestCase):
     def test_default_gate_and_research_view(self):
         default = lecture.list_cases()
         research = lecture.list_cases(research=True)
-        self.assertEqual(len(default), 216)
+        self.assertEqual(len(default), 281)
         self.assertEqual(len(research), 342)
         self.assertTrue(all(x["proof_available"] for x in default))
-        self.assertEqual(sum(x["default_proof_visible"] for x in default), 200)
-        self.assertEqual(sum(x["batch"] == "lecture24" for x in default), 104)
-        self.assertEqual(sum(x["batch"] == "lecture25" for x in default), 112)
-        self.assertEqual(sum(x["proof_available"] and not x["default_proof_visible"] for x in default), 16)
+        self.assertEqual(sum(x["default_proof_visible"] for x in default), 264)
+        self.assertEqual(sum(x["batch"] == "lecture24" for x in default), 163)
+        self.assertEqual(sum(x["batch"] == "lecture25" for x in default), 118)
+        self.assertEqual(sum(x["proof_available"] and not x["default_proof_visible"] for x in default), 17)
         ids = {x["id"] for x in default}
         self.assertNotIn("lecture24.algebra100.001", ids)
         self.assertNotIn("basic-ineq.170", ids)
-        # 16 records reuse a primary_reference and are now discoverable in the default view.
+        # 17 records reuse a primary_reference and are now discoverable in the default view.
         self.assertIn("algebra100.038", ids)
         self.assertIn("yipai-algebra.083", ids)
 
@@ -78,7 +78,7 @@ class LectureImportTests(unittest.TestCase):
                 n = db.execute("select count(*) from lecture_cases where batch='lecture25'").fetchone()[0]
                 self.assertEqual(n, 133)
                 self.assertEqual(db.execute("select count(*) from lecture_bank_matches").fetchone()[0], 85)
-                self.assertEqual(db.execute("select count(*) from lecture_trusted_cases").fetchone()[0], 200)
+                self.assertEqual(db.execute("select count(*) from lecture_trusted_cases").fetchone()[0], 264)
                 self.assertEqual(db.execute("select count(*) from lecture_external_source_evidence").fetchone()[0], 23)
                 self.assertEqual(db.execute("select count(*) from lecture_related_bank_origins").fetchone()[0], 17)
                 self.assertEqual(db.execute("select count(*) from lecture_corroborating_bank_records").fetchone()[0], 13)

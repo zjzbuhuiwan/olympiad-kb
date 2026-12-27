@@ -35,12 +35,24 @@
     "discovery.basic-ineq.186",
     "discovery.lecture24.functional.028.proof.01",
     "discovery.basic-ineq.210.proof.01",
+    "discovery.basic-ineq.168",
+    "discovery.lingyu-ineq.088",
     "discovery.basic-ineq.169",
     "discovery.basic-ineq.182",
-    "discovery.lingyu-ineq.079"
+    "discovery.basic-ineq.189.real_radical_domain",
+    "discovery.basic-ineq.221",
+    "discovery.lecture24.algebra100.070.proof.01",
+    "discovery.lecture24.algebra100.085.proof.01",
+    "discovery.lecture24.complex61_80.065.proof.01",
+    "discovery.lecture24.complex61_80.072.proof.01",
+    "discovery.lecture24.inequality_training.196.proof.01",
+    "discovery.lecture24.algebra100.047.proof.01"
   ],
   "约束配平": [
-    "discovery.lecture24.inequality_training.150.proof.01"
+    "discovery.lecture24.inequality_training.150.proof.01",
+    "discovery.algebra100.097",
+    "discovery.lingyu-ineq.088",
+    "discovery.basic-ineq.189.real_radical_domain"
   ],
   "凸性": [
     "discovery.lecture24.functional.041.proof.01",
@@ -53,10 +65,16 @@
     "discovery.complex-poly-l6.011",
     "discovery.algebra100.041",
     "discovery.algebra100.098",
-    "discovery.algebra100.097"
+    "discovery.lecture24.algebra100.002.proof.01",
+    "discovery.lecture24.complex61_80.066.proof.01",
+    "discovery.lecture24.algebra100.062.proof.01",
+    "discovery.lecture24.algebra100.069.proof.01",
+    "discovery.lecture24.algebra100.076.proof.01",
+    "discovery.lecture24.algebra100.084.proof.01"
   ],
   "同号合并": [
-    "discovery.lecture24.functional.041.proof.01"
+    "discovery.lecture24.functional.041.proof.01",
+    "discovery.basic-ineq.169"
   ],
   "差式归纳": [
     "discovery.lecture24.functional.041.proof.01"
@@ -69,7 +87,8 @@
     "discovery.lingyu-ineq.081"
   ],
   "增量分解": [
-    "discovery.lingyu-ineq.081"
+    "discovery.lingyu-ineq.081",
+    "discovery.lecture24.algebra100.034.proof.01"
   ],
   "交换求和与裂项": [
     "discovery.lingyu-ineq.081",
@@ -79,7 +98,17 @@
     "discovery.complex-poly-l6.013",
     "discovery.basic-ineq.176",
     "discovery.basic-ineq.173",
-    "discovery.lingyu-ineq.076"
+    "discovery.lingyu-ineq.076",
+    "discovery.lingyu-ineq.079",
+    "discovery.lingyu-ineq.083",
+    "discovery.lecture24.algebra100.010.proof.01",
+    "discovery.lecture24.algebra100.016.proof.01",
+    "discovery.lecture24.algebra100.070.proof.01",
+    "discovery.lecture24.algebra100.079.proof.01",
+    "discovery.lecture24.algebra100.024.proof.01",
+    "discovery.lecture24.algebra100.032.proof.01",
+    "discovery.lecture24.algebra100.062.proof.01",
+    "discovery.lecture24.algebra100.077.proof.01"
   ],
   "单调权重": [
     "discovery.lingyu-ineq.081",
@@ -123,21 +152,25 @@
     "discovery.lecture24.functional.026.uploaded-exp2",
     "discovery.lecture24.functional.029.proof.01",
     "discovery.lecture24.polynomial.049.proof.01",
-    "discovery.lecture24.polynomial.050.proof.01"
+    "discovery.lecture24.polynomial.050.proof.01",
+    "discovery.yipai-algebra.099"
   ],
   "迭代整除": [
     "discovery.lecture24.functional.026.proof.01",
     "discovery.complex-poly-l6.001",
-    "discovery.lecture24.functional.027.proof.01"
+    "discovery.lecture24.functional.027.proof.01",
+    "discovery.yipai-algebra.099"
   ],
   "守恒量": [
     "discovery.lecture24.algebra100.046.proof.01"
   ],
   "能量单调": [
-    "discovery.lecture24.algebra100.046.proof.01"
+    "discovery.lecture24.algebra100.046.proof.01",
+    "discovery.lecture24.algebra100.047.proof.01"
   ],
   "隐式递推": [
-    "discovery.lecture24.algebra100.046.proof.01"
+    "discovery.lecture24.algebra100.046.proof.01",
+    "discovery.lecture24.algebra100.011.proof.01"
   ],
   "积分与导数": [
     "discovery.lecture24.algebra100.050.proof.01",
@@ -146,7 +179,9 @@
     "discovery.lecture24.algebra100.078.proof.01",
     "discovery.lecture24.algebra100.006.proof.01",
     "discovery.lecture24.algebra100.054.proof.01",
-    "discovery.algebra100.096"
+    "discovery.algebra100.096",
+    "discovery.lecture24.algebra100.008.proof.01",
+    "discovery.lecture24.algebra100.015.proof.01"
   ],
   "Möbius分式": [
     "discovery.lecture24.algebra100.050.proof.01"
@@ -158,7 +193,14 @@
     "discovery.yipai-algebra.085",
     "discovery.lecture24.algebra100.014.proof.01",
     "discovery.lecture24.algebra100.025.proof.01",
-    "discovery.complex-poly-l6.010"
+    "discovery.complex-poly-l6.010",
+    "discovery.lecture24.algebra100.008.proof.01",
+    "discovery.lecture24.algebra100.017.proof.01",
+    "discovery.lecture24.complex61_80.076.proof.01",
+    "discovery.lecture24.complex61_80.077.proof.01",
+    "discovery.lecture24.complex61_80.078.proof.01",
+    "discovery.lecture24.algebra100.026.proof.01",
+    "discovery.lecture24.algebra100.048.proof.01"
   ],
   "根位置排除": [
     "discovery.lecture24.algebra100.050.proof.01",
@@ -171,7 +213,8 @@
     "discovery.yipai-algebra.086"
   ],
   "半平面": [
-    "discovery.yipai-algebra.086"
+    "discovery.yipai-algebra.086",
+    "discovery.lecture24.algebra100.030.proof.01"
   ],
   "模比较排根": [
     "discovery.yipai-algebra.086",
@@ -179,7 +222,9 @@
     "discovery.lecture24.polynomial.044.proof.01"
   ],
   "最小值转平均": [
-    "discovery.lecture24.complex61_80.073.proof.01"
+    "discovery.lecture24.complex61_80.073.proof.01",
+    "discovery.lingyu-ineq.091.rational_defined_quotient",
+    "discovery.lecture24.algebra100.026.proof.01"
   ],
   "循环二次型": [
     "discovery.lecture24.complex61_80.073.proof.01",
@@ -208,10 +253,23 @@
     "discovery.mock-20261107.002",
     "discovery.algebra100.096",
     "discovery.basic-ineq.168",
-    "discovery.basic-ineq.189",
+    "discovery.basic-ineq.182",
+    "discovery.basic-ineq.189.real_radical_domain",
     "discovery.lingyu-ineq.077",
-    "discovery.lingyu-ineq.079",
-    "discovery.lingyu-ineq.083"
+    "discovery.lingyu-ineq.091.rational_defined_quotient",
+    "discovery.lecture24.algebra100.017.proof.01",
+    "discovery.lecture24.algebra100.027.proof.01",
+    "discovery.lecture24.algebra100.028.proof.01",
+    "discovery.lecture24.algebra100.049.proof.01",
+    "discovery.lecture24.algebra100.070.proof.01",
+    "discovery.lecture24.algebra100.079.proof.01",
+    "discovery.lecture24.algebra100.085.proof.01",
+    "discovery.lecture24.complex61_80.069.proof.01",
+    "discovery.lecture24.complex61_80.072.proof.01",
+    "discovery.lecture24.complex61_80.077.proof.01",
+    "discovery.lecture24.algebra100.019.proof.01",
+    "discovery.lecture24.algebra100.034.proof.01",
+    "discovery.lecture24.algebra100.089.proof.01"
   ],
   "柯西不等式": [
     "discovery.basic-ineq.222",
@@ -242,10 +300,22 @@
     "discovery.algebra100.041",
     "discovery.lingyu-ineq.084",
     "discovery.yipai-algebra.094",
-    "discovery.basic-ineq.189"
+    "discovery.basic-ineq.189.real_radical_domain",
+    "discovery.lingyu-ineq.090.cyclic_terminal",
+    "discovery.lecture24.algebra100.017.proof.01",
+    "discovery.lecture24.algebra100.051.proof.01",
+    "discovery.lecture24.algebra100.070.proof.01",
+    "discovery.lecture24.algebra100.079.proof.01",
+    "discovery.lecture24.complex61_80.069.proof.01",
+    "discovery.lecture24.inequality_training.148.proof.01",
+    "discovery.lecture24.algebra100.058.proof.01",
+    "discovery.lecture24.algebra100.077.proof.01",
+    "discovery.lecture24.algebra100.084.proof.01",
+    "discovery.lecture24.algebra100.029.proof.01"
   ],
   "尾和约束": [
-    "discovery.basic-ineq.212"
+    "discovery.basic-ineq.212",
+    "discovery.lecture24.algebra100.024.proof.01"
   ],
   "覆盖计数": [
     "discovery.basic-ineq.212",
@@ -261,13 +331,17 @@
     "discovery.basic-ineq.162",
     "discovery.lecture24.algebra100.073.proof.01",
     "discovery.basic-ineq.183",
-    "discovery.algebra100.097",
-    "discovery.lingyu-ineq.079"
+    "discovery.lingyu-ineq.079",
+    "discovery.lecture24.algebra100.002.proof.01",
+    "discovery.lecture24.algebra100.018.proof.01"
   ],
   "循环边计数": [
     "discovery.lingyu-ineq.098",
     "discovery.lingyu-ineq.089",
-    "discovery.algebra-four-202611.002"
+    "discovery.algebra-four-202611.002",
+    "discovery.lecture24.algebra100.084.proof.01",
+    "discovery.lecture24.algebra100.029.proof.01",
+    "discovery.lecture24.algebra100.060.proof.01"
   ],
   "显式构造": [
     "discovery.lingyu-ineq.098",
@@ -278,11 +352,18 @@
     "discovery.complex-poly-l6.001",
     "discovery.complex-poly-l6.004",
     "discovery.yipai-algebra.098",
-    "discovery.lecture24.functional.033.proof.01"
+    "discovery.lecture24.functional.033.proof.01",
+    "discovery.mock-20261107.003",
+    "discovery.mock-20261107.001.geometry_second_intersection",
+    "discovery.lecture24.algebra100.068.proof.01",
+    "discovery.lecture24.algebra100.080.proof.01",
+    "discovery.lecture24.algebra100.029.proof.01",
+    "discovery.lecture24.algebra100.060.proof.01"
   ],
   "Lagrange插值": [
     "discovery.yipai-algebra.095",
-    "discovery.yipai-algebra.094"
+    "discovery.yipai-algebra.094",
+    "discovery.lecture24.algebra100.017.proof.01"
   ],
   "整数间距": [
     "discovery.yipai-algebra.095",
@@ -291,8 +372,7 @@
     "discovery.yipai-algebra.100.proof.01"
   ],
   "阶乘衰减": [
-    "discovery.yipai-algebra.095",
-    "discovery.lingyu-ineq.083"
+    "discovery.yipai-algebra.095"
   ],
   "首一约束": [
     "discovery.yipai-algebra.095",
@@ -304,7 +384,9 @@
     "discovery.lecture24.functional.010.proof.01",
     "discovery.lecture24.functional.008.proof.01",
     "discovery.yipai-algebra.100.proof.01",
-    "discovery.algebra-four-202611.001"
+    "discovery.algebra-four-202611.001",
+    "discovery.lecture24.algebra100.027.proof.01",
+    "discovery.lecture24.algebra100.068.proof.01"
   ],
   "消去低次": [
     "discovery.yipai-algebra.096"
@@ -322,7 +404,15 @@
     "discovery.yipai-algebra.090",
     "discovery.lecture24.polynomial.045.proof.01",
     "discovery.lecture24.polynomial.055.proof.01",
-    "discovery.algebra100.043"
+    "discovery.algebra100.043",
+    "discovery.lecture24.algebra100.027.proof.01",
+    "discovery.lecture24.algebra100.028.proof.01",
+    "discovery.lecture24.algebra100.030.proof.01",
+    "discovery.lecture24.algebra100.049.proof.01",
+    "discovery.lecture24.algebra100.055.proof.01",
+    "discovery.lecture24.algebra100.068.proof.01",
+    "discovery.lecture24.algebra100.088.proof.01",
+    "discovery.lecture24.algebra100.023.proof.01"
   ],
   "整除逆传": [
     "discovery.yipai-algebra.097",
@@ -353,7 +443,8 @@
     "discovery.complex-poly-l6.006"
   ],
   "首项消去": [
-    "discovery.complex-poly-l6.006"
+    "discovery.complex-poly-l6.006",
+    "discovery.yipai-algebra.093"
   ],
   "有限增量": [
     "discovery.complex-poly-l6.006"
@@ -372,37 +463,46 @@
     "discovery.lecture24.functional.027.proof.01",
     "discovery.algebra-four-202611.004",
     "discovery.algebra100.043",
-    "discovery.basic-ineq.169",
-    "discovery.basic-ineq.172"
+    "discovery.lecture24.algebra100.088.proof.01",
+    "discovery.lecture24.algebra100.015.proof.01"
   ],
   "等号反推": [
     "discovery.lecture24.inequality_training.135.proof.01",
-    "discovery.basic-ineq.186"
+    "discovery.basic-ineq.186",
+    "discovery.lingyu-ineq.083"
   ],
   "目标反推": [
     "discovery.lecture24.inequality_training.149.proof.01"
   ],
   "分母配平": [
     "discovery.lecture24.inequality_training.149.proof.01",
-    "discovery.basic-ineq.184"
+    "discovery.basic-ineq.184",
+    "discovery.lecture24.inequality_training.131.proof.01"
   ],
   "圆盘展开": [
     "discovery.lecture24.complex61_80.068.proof.01"
   ],
   "倒数变换": [
-    "discovery.lecture24.complex61_80.068.proof.01"
+    "discovery.lecture24.complex61_80.068.proof.01",
+    "discovery.lecture24.complex61_80.075.proof.01",
+    "discovery.lecture24.complex61_80.077.proof.01",
+    "discovery.lecture24.inequality_training.148.proof.01",
+    "discovery.lecture24.inequality_training.196.proof.01"
   ],
   "实部下界": [
-    "discovery.lecture24.complex61_80.068.proof.01"
+    "discovery.lecture24.complex61_80.068.proof.01",
+    "discovery.lecture24.complex61_80.075.proof.01"
   ],
   "生成函数": [
     "discovery.algebra100.037.variant01",
     "discovery.lecture24.algebra100.052.proof.01",
     "discovery.lecture24.algebra100.059.proof.01",
-    "discovery.lecture24.algebra100.064.proof.01"
+    "discovery.lecture24.algebra100.064.proof.01",
+    "discovery.lecture24.algebra100.023.proof.01"
   ],
   "卷积递推": [
-    "discovery.algebra100.037.variant01"
+    "discovery.algebra100.037.variant01",
+    "discovery.lecture24.algebra100.088.proof.01"
   ],
   "参照归一化": [
     "discovery.algebra100.037.variant01",
@@ -424,7 +524,13 @@
     "discovery.basic-ineq.167",
     "discovery.lecture24.functional.029.proof.01",
     "discovery.lecture24.functional.008.proof.01",
-    "discovery.lecture24.functional.012.proof.01"
+    "discovery.lecture24.functional.012.proof.01",
+    "discovery.algebra100.096",
+    "discovery.lecture24.algebra100.051.proof.01",
+    "discovery.lecture24.algebra100.079.proof.01",
+    "discovery.lecture24.complex61_80.069.proof.01",
+    "discovery.lecture24.complex61_80.072.proof.01",
+    "discovery.lecture24.algebra100.026.proof.01"
   ],
   "有界差分": [
     "discovery.algebra100.042.variant01",
@@ -437,13 +543,19 @@
     "discovery.yipai-algebra.088",
     "discovery.lecture24.functional.038.proof.01",
     "discovery.basic-ineq.183",
-    "discovery.basic-ineq.210.proof.01"
+    "discovery.basic-ineq.210.proof.01",
+    "discovery.mock-20261107.004",
+    "discovery.mock-20261107.003",
+    "discovery.mock-20261107.001.geometry_second_intersection",
+    "discovery.lecture24.complex61_80.079.proof.01",
+    "discovery.lecture24.algebra100.032.proof.01"
   ],
   "行列式不变量": [
     "discovery.lecture24.functional.026.uploaded-exp2"
   ],
   "整除增长": [
-    "discovery.lecture24.functional.026.uploaded-exp2"
+    "discovery.lecture24.functional.026.uploaded-exp2",
+    "discovery.yipai-algebra.099"
   ],
   "合法无解版本": [
     "discovery.lecture24.functional.026.uploaded-exp2"
@@ -456,7 +568,8 @@
     "discovery.lecture24.algebra100.045.proof.01"
   ],
   "对数凹性": [
-    "discovery.lecture24.algebra100.045.proof.01"
+    "discovery.lecture24.algebra100.045.proof.01",
+    "discovery.algebra100.097"
   ],
   "比值单调": [
     "discovery.lecture24.algebra100.045.proof.01"
@@ -490,9 +603,10 @@
     "discovery.basic-ineq.173",
     "discovery.basic-ineq.184",
     "discovery.lingyu-ineq.078",
-    "discovery.algebra100.097",
     "discovery.basic-ineq.172",
-    "discovery.basic-ineq.182"
+    "discovery.basic-ineq.221",
+    "discovery.lingyu-ineq.090.cyclic_terminal",
+    "discovery.lecture24.algebra100.002.proof.01"
   ],
   "函数方程": [
     "discovery.lecture24.functional.004.proof.01",
@@ -508,7 +622,8 @@
   "唯一零点": [
     "discovery.lecture24.functional.004.proof.01",
     "discovery.lecture24.functional.003.proof.01",
-    "discovery.lecture24.functional.012.proof.01"
+    "discovery.lecture24.functional.012.proof.01",
+    "discovery.lecture24.algebra100.011.proof.01"
   ],
   "和积覆盖": [
     "discovery.lecture24.functional.004.proof.01"
@@ -527,7 +642,11 @@
     "discovery.lecture24.functional.006.proof.01",
     "discovery.lecture24.algebra100.021.proof.01",
     "discovery.lecture24.algebra100.005.proof.01",
-    "discovery.lecture24.functional.023.proof.01"
+    "discovery.lecture24.functional.023.proof.01",
+    "discovery.lingyu-ineq.088",
+    "discovery.lecture24.algebra100.081.proof.01",
+    "discovery.lecture24.complex61_80.078.proof.01",
+    "discovery.lecture24.algebra100.015.proof.01"
   ],
   "平方迭代": [
     "discovery.lecture24.functional.024.proof.01",
@@ -547,7 +666,8 @@
     "discovery.lecture24.functional.017.proof.01",
     "discovery.lecture24.polynomial.057.proof.01",
     "discovery.lecture24.functional.030.proof.01",
-    "discovery.lecture24.polynomial.059.proof.01"
+    "discovery.lecture24.polynomial.059.proof.01",
+    "discovery.mock-20261107.004"
   ],
   "模余类置换": [
     "discovery.lecture24.functional.031.proof.01",
@@ -565,11 +685,16 @@
     "discovery.lecture24.functional.028.proof.01",
     "discovery.lecture24.functional.030.proof.01",
     "discovery.lecture24.functional.033.proof.01",
-    "discovery.lecture24.polynomial.056.proof.01"
+    "discovery.lecture24.polynomial.056.proof.01",
+    "discovery.lecture24.algebra100.018.proof.01",
+    "discovery.lecture24.algebra100.085.proof.01",
+    "discovery.lecture24.algebra100.063.proof.01",
+    "discovery.lecture24.algebra100.080.proof.01"
   ],
   "周期扰动": [
     "discovery.lecture24.functional.036.proof.01",
-    "discovery.lecture24.functional.014.proof.01"
+    "discovery.lecture24.functional.014.proof.01",
+    "discovery.lecture24.algebra100.029.proof.01"
   ],
   "有界迭代": [
     "discovery.lecture24.functional.036.proof.01"
@@ -579,11 +704,13 @@
   ],
   "零和配对": [
     "discovery.lecture24.inequality_training.140.proof.01",
-    "discovery.basic-ineq.210.proof.01"
+    "discovery.basic-ineq.210.proof.01",
+    "discovery.lecture24.complex61_80.066.proof.01",
+    "discovery.lecture24.complex61_80.072.proof.01"
   ],
   "三次恒等式": [
     "discovery.lecture24.inequality_training.142.proof.01",
-    "discovery.basic-ineq.172"
+    "discovery.lecture24.algebra100.048.proof.01"
   ],
   "严格区间": [
     "discovery.lecture24.inequality_training.142.proof.01",
@@ -594,11 +721,13 @@
     "discovery.basic-ineq.206",
     "discovery.basic-ineq.187",
     "discovery.complex-poly-l6.007",
-    "discovery.lecture24.polynomial.049.proof.01"
+    "discovery.lecture24.polynomial.049.proof.01",
+    "discovery.lecture24.inequality_training.133.proof.01"
   ],
   "方差分解": [
     "discovery.lecture24.inequality_training.199.proof.01",
-    "discovery.algebra-four-202611.004"
+    "discovery.algebra-four-202611.004",
+    "discovery.lecture24.complex61_80.067.proof.01"
   ],
   "等号配权": [
     "discovery.basic-ineq.190",
@@ -622,9 +751,14 @@
     "discovery.basic-ineq.175",
     "discovery.lingyu-ineq.078",
     "discovery.basic-ineq.209.proof.01",
-    "discovery.algebra100.096",
-    "discovery.algebra100.097",
-    "discovery.lingyu-ineq.083"
+    "discovery.basic-ineq.169",
+    "discovery.lingyu-ineq.083",
+    "discovery.lingyu-ineq.087",
+    "discovery.lecture24.algebra100.010.proof.01",
+    "discovery.lecture24.complex61_80.076.proof.01",
+    "discovery.lecture24.complex61_80.080.proof.01",
+    "discovery.lecture24.inequality_training.133.proof.01",
+    "discovery.lecture24.inequality_training.196.proof.01"
   ],
   "极值验证": [
     "discovery.basic-ineq.190",
@@ -651,7 +785,8 @@
     "discovery.complex-poly-l6.012"
   ],
   "积分表示": [
-    "discovery.lingyu-ineq.094"
+    "discovery.lingyu-ineq.094",
+    "discovery.lecture24.algebra100.018.proof.01"
   ],
   "平方可积": [
     "discovery.lingyu-ineq.094"
@@ -680,7 +815,10 @@
     "discovery.yipai-algebra.091"
   ],
   "互素整除": [
-    "discovery.yipai-algebra.091"
+    "discovery.yipai-algebra.091",
+    "discovery.mock-20261107.004",
+    "discovery.yipai-algebra.093",
+    "discovery.lecture24.algebra100.055.proof.01"
   ],
   "多项式通解": [
     "discovery.yipai-algebra.091"
@@ -693,7 +831,10 @@
     "discovery.lecture24.algebra100.038.proof.01"
   ],
   "三角不等式": [
-    "discovery.lecture24.algebra100.038.proof.01"
+    "discovery.lecture24.algebra100.038.proof.01",
+    "discovery.lecture24.complex61_80.063.proof.01",
+    "discovery.lecture24.algebra100.076.proof.01",
+    "discovery.lecture24.algebra100.080.proof.01"
   ],
   "公共分母": [
     "discovery.lecture24.algebra100.038.proof.01"
@@ -703,10 +844,13 @@
   ],
   "初等对称式": [
     "discovery.lecture24.algebra100.052.proof.01",
-    "discovery.basic-ineq.209.proof.01"
+    "discovery.basic-ineq.209.proof.01",
+    "discovery.lecture24.algebra100.081.proof.01",
+    "discovery.lecture24.complex61_80.076.proof.01"
   ],
   "欧拉算子": [
-    "discovery.lecture24.algebra100.052.proof.01"
+    "discovery.lecture24.algebra100.052.proof.01",
+    "discovery.lecture24.algebra100.088.proof.01"
   ],
   "整数函数方程": [
     "discovery.lecture24.functional.007.proof.01"
@@ -717,13 +861,15 @@
   "周期": [
     "discovery.lecture24.functional.007.proof.01",
     "discovery.lecture24.polynomial.057.proof.01",
-    "discovery.lecture24.functional.012.proof.01"
+    "discovery.lecture24.functional.012.proof.01",
+    "discovery.lecture24.algebra100.055.proof.01"
   ],
   "参数分类": [
     "discovery.lecture24.functional.007.proof.01"
   ],
   "区间分割": [
-    "discovery.lecture24.functional.022.proof.01"
+    "discovery.lecture24.functional.022.proof.01",
+    "discovery.lingyu-ineq.077"
   ],
   "有界性": [
     "discovery.lecture24.functional.022.proof.01",
@@ -748,7 +894,8 @@
   ],
   "等号构造": [
     "discovery.basic-ineq.162",
-    "discovery.algebra100.099"
+    "discovery.algebra100.099",
+    "discovery.algebra100.097"
   ],
   "极端数列": [
     "discovery.basic-ineq.185",
@@ -761,35 +908,46 @@
     "discovery.lingyu-ineq.093",
     "discovery.lecture24.inequality_training.139.proof.01",
     "discovery.algebra100.100",
-    "discovery.lingyu-ineq.083"
+    "discovery.lingyu-ineq.079",
+    "discovery.lingyu-ineq.083",
+    "discovery.lecture24.complex61_80.070.proof.01"
   ],
   "初等替代": [
     "discovery.lingyu-ineq.093"
   ],
   "三元引理": [
     "discovery.lingyu-ineq.099",
-    "discovery.algebra-four-202611.004"
+    "discovery.algebra-four-202611.004",
+    "discovery.lecture24.algebra100.051.proof.01"
   ],
   "Schur不等式": [
     "discovery.lingyu-ineq.099",
     "discovery.lecture24.inequality_training.146.proof.01",
     "discovery.basic-ineq.164",
-    "discovery.lingyu-ineq.084"
+    "discovery.lingyu-ineq.084",
+    "discovery.lecture24.inequality_training.131.proof.01",
+    "discovery.lecture24.inequality_training.148.proof.01"
   ],
   "互反共轭": [
     "discovery.yipai-algebra.084"
   ],
   "模平方恒等式": [
     "discovery.yipai-algebra.084",
-    "discovery.lecture24.polynomial.047.proof.01"
+    "discovery.lecture24.polynomial.047.proof.01",
+    "discovery.lecture24.complex61_80.066.proof.01",
+    "discovery.lecture24.complex61_80.078.proof.01"
   ],
   "根位置": [
     "discovery.yipai-algebra.084",
     "discovery.lecture24.polynomial.047.proof.01",
-    "discovery.lecture24.polynomial.044.proof.01"
+    "discovery.lecture24.polynomial.044.proof.01",
+    "discovery.lecture24.algebra100.011.proof.01",
+    "discovery.lecture24.complex61_80.065.proof.01",
+    "discovery.lecture24.complex61_80.075.proof.01"
   ],
   "Laurent多项式": [
-    "discovery.yipai-algebra.084"
+    "discovery.yipai-algebra.084",
+    "discovery.lecture24.algebra100.088.proof.01"
   ],
   "分块构造": [
     "discovery.complex-poly-l6.013"
@@ -807,7 +965,8 @@
     "discovery.lecture24.algebra100.014.proof.01"
   ],
   "代数整数范数": [
-    "discovery.lecture24.algebra100.014.proof.01"
+    "discovery.lecture24.algebra100.014.proof.01",
+    "discovery.lecture24.algebra100.048.proof.01"
   ],
   "不可约多项式": [
     "discovery.lecture24.algebra100.014.proof.01"
@@ -831,17 +990,20 @@
   ],
   "参数排除": [
     "discovery.lecture24.functional.016.proof.01",
-    "discovery.basic-ineq.177"
+    "discovery.basic-ineq.177",
+    "discovery.mock-20261107.001.geometry_second_intersection"
   ],
   "调和级数": [
-    "discovery.lecture24.inequality_training.139.proof.01"
+    "discovery.lecture24.inequality_training.139.proof.01",
+    "discovery.lecture24.algebra100.033.proof.01"
   ],
   "二进分组": [
     "discovery.lecture24.inequality_training.139.proof.01"
   ],
   "项数估计": [
     "discovery.lecture24.inequality_training.139.proof.01",
-    "discovery.basic-ineq.179"
+    "discovery.basic-ineq.179",
+    "discovery.lecture24.algebra100.033.proof.01"
   ],
   "最小整数": [
     "discovery.lecture24.inequality_training.139.proof.01"
@@ -882,7 +1044,8 @@
   ],
   "三角形边长": [
     "discovery.lecture24.inequality_training.141.proof.01",
-    "discovery.basic-ineq.209.proof.01"
+    "discovery.basic-ineq.209.proof.01",
+    "discovery.basic-ineq.221"
   ],
   "通分平方和": [
     "discovery.lecture24.inequality_training.141.proof.01"
@@ -891,7 +1054,8 @@
     "discovery.lecture24.inequality_training.145.proof.01"
   ],
   "奇素数": [
-    "discovery.lecture24.inequality_training.197.proof.01"
+    "discovery.lecture24.inequality_training.197.proof.01",
+    "discovery.mock-20261107.003"
   ],
   "最小间隔": [
     "discovery.lecture24.inequality_training.197.proof.01"
@@ -901,11 +1065,14 @@
     "discovery.basic-ineq.207"
   ],
   "消元": [
-    "discovery.lecture24.inequality_training.198.proof.01"
+    "discovery.lecture24.inequality_training.198.proof.01",
+    "discovery.lecture24.algebra100.016.proof.01"
   ],
   "参数区间": [
     "discovery.lecture24.inequality_training.198.proof.01",
-    "discovery.algebra100.098"
+    "discovery.algebra100.098",
+    "discovery.lingyu-ineq.079",
+    "discovery.lingyu-ineq.088"
   ],
   "S与Q": [
     "discovery.basic-ineq.187",
@@ -914,8 +1081,9 @@
   "均值比较": [
     "discovery.basic-ineq.187",
     "discovery.algebra100.041",
-    "discovery.algebra100.096",
-    "discovery.basic-ineq.169"
+    "discovery.lecture24.algebra100.062.proof.01",
+    "discovery.lecture24.algebra100.089.proof.01",
+    "discovery.lecture24.algebra100.060.proof.01"
   ],
   "两两和换元": [
     "discovery.basic-ineq.202",
@@ -925,8 +1093,7 @@
     "discovery.basic-ineq.202"
   ],
   "局部有理式比较": [
-    "discovery.basic-ineq.213",
-    "discovery.basic-ineq.168"
+    "discovery.basic-ineq.213"
   ],
   "幂次归约": [
     "discovery.basic-ineq.213",
@@ -942,9 +1109,14 @@
     "discovery.basic-ineq.174",
     "discovery.basic-ineq.179",
     "discovery.basic-ineq.207",
-    "discovery.basic-ineq.168",
+    "discovery.basic-ineq.172",
     "discovery.basic-ineq.169",
-    "discovery.basic-ineq.182"
+    "discovery.basic-ineq.182",
+    "discovery.basic-ineq.221",
+    "discovery.lingyu-ineq.077",
+    "discovery.lecture24.algebra100.033.proof.01",
+    "discovery.lecture24.inequality_training.131.proof.01",
+    "discovery.lecture24.algebra100.019.proof.01"
   ],
   "复合重数": [
     "discovery.yipai-algebra.088",
@@ -956,11 +1128,16 @@
   "根的重数": [
     "discovery.yipai-algebra.088",
     "discovery.lecture24.polynomial.049.proof.01",
-    "discovery.lecture24.polynomial.059.proof.01"
+    "discovery.lecture24.polynomial.059.proof.01",
+    "discovery.yipai-algebra.093",
+    "discovery.lecture24.algebra100.030.proof.01",
+    "discovery.lecture24.algebra100.049.proof.01"
   ],
   "距离平方": [
     "discovery.lecture24.algebra100.065.proof.01",
-    "discovery.complex-poly-l6.010"
+    "discovery.complex-poly-l6.010",
+    "discovery.lecture24.complex61_80.067.proof.01",
+    "discovery.lecture24.complex61_80.069.proof.01"
   ],
   "相交边族": [
     "discovery.lecture24.algebra100.065.proof.01"
@@ -975,17 +1152,18 @@
     "discovery.lecture24.algebra100.072.proof.01"
   ],
   "区间配对": [
-    "discovery.lecture24.algebra100.072.proof.01",
-    "discovery.lingyu-ineq.077"
+    "discovery.lecture24.algebra100.072.proof.01"
   ],
   "概率表示": [
-    "discovery.lecture24.algebra100.078.proof.01"
+    "discovery.lecture24.algebra100.078.proof.01",
+    "discovery.lecture24.algebra100.010.proof.01"
   ],
   "集合大小": [
     "discovery.lecture24.algebra100.078.proof.01"
   ],
   "正交分解": [
-    "discovery.lecture24.algebra100.082.proof.01"
+    "discovery.lecture24.algebra100.082.proof.01",
+    "discovery.lecture24.algebra100.068.proof.01"
   ],
   "Bessel不等式": [
     "discovery.lecture24.algebra100.082.proof.01",
@@ -1030,7 +1208,13 @@
     "discovery.lecture24.inequality_training.144.proof.01",
     "discovery.basic-ineq.205",
     "discovery.basic-ineq.175",
-    "discovery.lingyu-ineq.078"
+    "discovery.lingyu-ineq.078",
+    "discovery.basic-ineq.168",
+    "discovery.lingyu-ineq.087",
+    "discovery.lecture24.algebra100.081.proof.01",
+    "discovery.lecture24.complex61_80.063.proof.01",
+    "discovery.lecture24.complex61_80.080.proof.01",
+    "discovery.lecture24.inequality_training.196.proof.01"
   ],
   "线性因子": [
     "discovery.lecture24.inequality_training.143.proof.01"
@@ -1039,13 +1223,16 @@
     "discovery.lecture24.inequality_training.144.proof.01"
   ],
   "对称量": [
-    "discovery.lecture24.inequality_training.146.proof.01"
+    "discovery.lecture24.inequality_training.146.proof.01",
+    "discovery.basic-ineq.169",
+    "discovery.lecture24.complex61_80.065.proof.01"
   ],
   "p与r": [
     "discovery.lecture24.inequality_training.146.proof.01"
   ],
   "逐项上界": [
-    "discovery.basic-ineq.203"
+    "discovery.basic-ineq.203",
+    "discovery.basic-ineq.168"
   ],
   "严格等号排除": [
     "discovery.basic-ineq.203"
@@ -1060,7 +1247,10 @@
     "discovery.yipai-algebra.092"
   ],
   "次数比较": [
-    "discovery.yipai-algebra.092"
+    "discovery.yipai-algebra.092",
+    "discovery.yipai-algebra.093",
+    "discovery.yipai-algebra.099",
+    "discovery.lecture24.complex61_80.079.proof.01"
   ],
   "多项式方程": [
     "discovery.yipai-algebra.092",
@@ -1070,12 +1260,17 @@
     "discovery.complex-poly-l6.008"
   ],
   "循环平均": [
-    "discovery.complex-poly-l6.008"
+    "discovery.complex-poly-l6.008",
+    "discovery.lecture24.algebra100.085.proof.01"
   ],
   "系数比较": [
     "discovery.complex-poly-l6.008",
     "discovery.lecture24.polynomial.058.proof.01",
-    "discovery.lecture24.functional.008.proof.01"
+    "discovery.lecture24.functional.008.proof.01",
+    "discovery.lecture24.algebra100.028.proof.01",
+    "discovery.lecture24.complex61_80.079.proof.01",
+    "discovery.lecture24.complex61_80.080.proof.01",
+    "discovery.lecture24.algebra100.023.proof.01"
   ],
   "常数强制": [
     "discovery.complex-poly-l6.008"
@@ -1089,7 +1284,8 @@
   ],
   "参数比较": [
     "discovery.lecture24.functional.001.proof.01",
-    "discovery.lingyu-ineq.084"
+    "discovery.lingyu-ineq.084",
+    "discovery.lecture24.algebra100.081.proof.01"
   ],
   "复合消去": [
     "discovery.lecture24.functional.001.proof.01"
@@ -1116,8 +1312,7 @@
     "discovery.lecture24.functional.015.proof.01"
   ],
   "二次函数": [
-    "discovery.lecture24.functional.015.proof.01",
-    "discovery.basic-ineq.189"
+    "discovery.lecture24.functional.015.proof.01"
   ],
   "满射性": [
     "discovery.lecture24.functional.015.proof.01",
@@ -1130,7 +1325,9 @@
   "单调性": [
     "discovery.lecture24.functional.018.proof.01",
     "discovery.lecture24.functional.034.proof.01",
-    "discovery.lecture24.polynomial.056.proof.01"
+    "discovery.lecture24.polynomial.056.proof.01",
+    "discovery.mock-20261107.004",
+    "discovery.lecture24.algebra100.069.proof.01"
   ],
   "整数正域": [
     "discovery.lecture24.functional.018.proof.01"
@@ -1154,19 +1351,24 @@
     "discovery.lecture24.algebra100.021.proof.01"
   ],
   "绝对值控制": [
-    "discovery.lecture24.algebra100.021.proof.01"
+    "discovery.lecture24.algebra100.021.proof.01",
+    "discovery.lecture24.algebra100.080.proof.01"
   ],
   "范数拆分": [
-    "discovery.lecture24.algebra100.022.proof.01"
+    "discovery.lecture24.algebra100.022.proof.01",
+    "discovery.lecture24.algebra100.076.proof.01"
   ],
   "四次和": [
     "discovery.lecture24.algebra100.022.proof.01"
   ],
   "交叉项符号": [
-    "discovery.lecture24.algebra100.022.proof.01"
+    "discovery.lecture24.algebra100.022.proof.01",
+    "discovery.lecture24.algebra100.051.proof.01",
+    "discovery.lecture24.inequality_training.138.proof.01"
   ],
   "余弦平方和": [
-    "discovery.lecture24.algebra100.025.proof.01"
+    "discovery.lecture24.algebra100.025.proof.01",
+    "discovery.lecture24.algebra100.016.proof.01"
   ],
   "离散余弦": [
     "discovery.lecture24.algebra100.025.proof.01"
@@ -1181,7 +1383,8 @@
     "discovery.lecture24.algebra100.039.proof.01"
   ],
   "辐角分类": [
-    "discovery.lecture24.algebra100.039.proof.01"
+    "discovery.lecture24.algebra100.039.proof.01",
+    "discovery.lecture24.complex61_80.070.proof.01"
   ],
   "Bernoulli不等式": [
     "discovery.lecture24.algebra100.039.proof.01"
@@ -1195,7 +1398,9 @@
     "discovery.basic-ineq.204",
     "discovery.basic-ineq.180",
     "discovery.basic-ineq.186",
-    "discovery.yipai-algebra.094"
+    "discovery.yipai-algebra.094",
+    "discovery.mock-20261107.001.geometry_second_intersection",
+    "discovery.lecture24.algebra100.047.proof.01"
   ],
   "线性目标": [
     "discovery.basic-ineq.204"
@@ -1205,7 +1410,8 @@
     "discovery.lecture24.functional.011.proof.01"
   ],
   "Hölder": [
-    "discovery.basic-ineq.211"
+    "discovery.basic-ineq.211",
+    "discovery.lecture24.algebra100.024.proof.01"
   ],
   "立方根": [
     "discovery.basic-ineq.211"
@@ -1221,7 +1427,16 @@
     "discovery.basic-ineq.210.proof.01",
     "discovery.algebra-four-202611.001",
     "discovery.algebra-four-202611.002",
-    "discovery.algebra-four-202611.004"
+    "discovery.algebra-four-202611.004",
+    "discovery.basic-ineq.189.real_radical_domain",
+    "discovery.lecture24.complex61_80.063.proof.01",
+    "discovery.lecture24.complex61_80.067.proof.01",
+    "discovery.lecture24.complex61_80.072.proof.01",
+    "discovery.lecture24.complex61_80.075.proof.01",
+    "discovery.lecture24.complex61_80.076.proof.01",
+    "discovery.lecture24.algebra100.058.proof.01",
+    "discovery.lecture24.algebra100.069.proof.01",
+    "discovery.lecture24.algebra100.060.proof.01"
   ],
   "正整数": [
     "discovery.basic-ineq.215"
@@ -1253,7 +1468,10 @@
     "discovery.lecture24.polynomial.055.proof.01",
     "discovery.lecture24.polynomial.058.proof.01",
     "discovery.algebra100.043",
-    "discovery.algebra100.044"
+    "discovery.algebra100.044",
+    "discovery.lecture24.algebra100.049.proof.01",
+    "discovery.lecture24.algebra100.055.proof.01",
+    "discovery.lecture24.algebra100.047.proof.01"
   ],
   "Bernstein基": [
     "discovery.lecture24.algebra100.073.proof.01",
@@ -1278,7 +1496,8 @@
   ],
   "双向夹逼": [
     "discovery.lecture24.functional.023.proof.01",
-    "discovery.basic-ineq.166"
+    "discovery.basic-ineq.166",
+    "discovery.algebra100.096"
   ],
   "复合平方根": [
     "discovery.lecture24.functional.038.proof.01"
@@ -1292,7 +1511,8 @@
     "discovery.lecture24.functional.038.proof.01"
   ],
   "有限置换": [
-    "discovery.lecture24.functional.038.proof.01"
+    "discovery.lecture24.functional.038.proof.01",
+    "discovery.mock-20261107.004"
   ],
   "稀疏多项式": [
     "discovery.lecture24.polynomial.042.proof.01"
@@ -1308,13 +1528,16 @@
   ],
   "二进制整除": [
     "discovery.lecture24.polynomial.051.proof.01",
-    "discovery.complex-poly-l6.004"
+    "discovery.complex-poly-l6.004",
+    "discovery.lecture24.algebra100.034.proof.01"
   ],
   "超递增构造": [
     "discovery.lecture24.polynomial.051.proof.01"
   ],
   "重数": [
-    "discovery.lecture24.polynomial.051.proof.01"
+    "discovery.lecture24.polynomial.051.proof.01",
+    "discovery.lecture24.algebra100.016.proof.01",
+    "discovery.lecture24.complex61_80.080.proof.01"
   ],
   "圆盘": [
     "discovery.lecture24.polynomial.054.proof.01",
@@ -1322,7 +1545,8 @@
     "discovery.lecture24.polynomial.044.proof.01"
   ],
   "距离比较": [
-    "discovery.lecture24.polynomial.054.proof.01"
+    "discovery.lecture24.polynomial.054.proof.01",
+    "discovery.lecture24.complex61_80.075.proof.01"
   ],
   "二次多项式": [
     "discovery.lecture24.polynomial.054.proof.01",
@@ -1342,13 +1566,13 @@
     "discovery.basic-ineq.201",
     "discovery.basic-ineq.175",
     "discovery.algebra100.041",
-    "discovery.algebra100.097",
-    "discovery.basic-ineq.189",
-    "discovery.lingyu-ineq.079"
+    "discovery.lingyu-ineq.079",
+    "discovery.lingyu-ineq.087"
   ],
   "非负余项": [
     "discovery.basic-ineq.201",
-    "discovery.algebra100.098"
+    "discovery.algebra100.098",
+    "discovery.lingyu-ineq.088"
   ],
   "正交投影": [
     "discovery.lingyu-ineq.085",
@@ -1366,7 +1590,8 @@
     "discovery.lecture24.polynomial.043.proof.01"
   ],
   "卷积": [
-    "discovery.lecture24.algebra100.059.proof.01"
+    "discovery.lecture24.algebra100.059.proof.01",
+    "discovery.lecture24.algebra100.023.proof.01"
   ],
   "分支": [
     "discovery.lecture24.algebra100.059.proof.01"
@@ -1392,7 +1617,9 @@
     "discovery.yipai-algebra.089"
   ],
   "奇偶": [
-    "discovery.lecture24.functional.013.proof.01"
+    "discovery.lecture24.functional.013.proof.01",
+    "discovery.lecture24.complex61_80.063.proof.01",
+    "discovery.lecture24.complex61_80.079.proof.01"
   ],
   "对合": [
     "discovery.lecture24.functional.013.proof.01",
@@ -1405,21 +1632,25 @@
     "discovery.lecture24.polynomial.048.proof.01"
   ],
   "符号向量": [
-    "discovery.lecture24.polynomial.048.proof.01"
+    "discovery.lecture24.polynomial.048.proof.01",
+    "discovery.lecture24.algebra100.063.proof.01"
   ],
   "平方根区间": [
     "discovery.lecture24.inequality_training.132.proof.01"
   ],
   "取整": [
     "discovery.lecture24.inequality_training.132.proof.01",
-    "discovery.lingyu-ineq.077"
+    "discovery.lingyu-ineq.077",
+    "discovery.lingyu-ineq.091.rational_defined_quotient",
+    "discovery.lecture24.algebra100.033.proof.01",
+    "discovery.lecture24.algebra100.085.proof.01"
   ],
   "约束代换": [
-    "discovery.lecture24.inequality_training.191.proof.01",
-    "discovery.basic-ineq.189"
+    "discovery.lecture24.inequality_training.191.proof.01"
   ],
   "分子分母配对": [
-    "discovery.lecture24.inequality_training.191.proof.01"
+    "discovery.lecture24.inequality_training.191.proof.01",
+    "discovery.basic-ineq.172"
   ],
   "实虚部分离": [
     "discovery.lecture24.complex61_80.061.proof.01"
@@ -1432,39 +1663,41 @@
   ],
   "根式补项": [
     "discovery.basic-ineq.161",
-    "discovery.basic-ineq.182"
+    "discovery.lingyu-ineq.090.cyclic_terminal"
   ],
   "调和均值": [
     "discovery.basic-ineq.161"
   ],
   "前缀和": [
     "discovery.basic-ineq.163",
-    "discovery.lingyu-ineq.079"
+    "discovery.lecture24.algebra100.070.proof.01",
+    "discovery.lecture24.algebra100.032.proof.01"
   ],
   "状态计数": [
     "discovery.basic-ineq.163"
   ],
   "配对": [
     "discovery.basic-ineq.163",
-    "discovery.basic-ineq.166"
+    "discovery.basic-ineq.166",
+    "discovery.lingyu-ineq.087",
+    "discovery.lingyu-ineq.091.rational_defined_quotient",
+    "discovery.lecture24.inequality_training.138.proof.01"
   ],
   "逐项放缩": [
     "discovery.basic-ineq.165",
-    "discovery.lingyu-ineq.076",
-    "discovery.basic-ineq.168",
-    "discovery.basic-ineq.172",
-    "discovery.basic-ineq.182"
+    "discovery.lingyu-ineq.076"
   ],
   "目标分母": [
-    "discovery.basic-ineq.165"
+    "discovery.basic-ineq.165",
+    "discovery.lingyu-ineq.090.cyclic_terminal"
   ],
   "循环": [
     "discovery.basic-ineq.165",
     "discovery.basic-ineq.207",
     "discovery.lingyu-ineq.089",
     "discovery.basic-ineq.168",
-    "discovery.basic-ineq.169",
-    "discovery.basic-ineq.172"
+    "discovery.basic-ineq.172",
+    "discovery.lingyu-ineq.087"
   ],
   "复数投影": [
     "discovery.complex-poly-l6.003"
@@ -1474,17 +1707,21 @@
     "discovery.basic-ineq.210.proof.01"
   ],
   "加强界": [
-    "discovery.complex-poly-l6.003"
+    "discovery.complex-poly-l6.003",
+    "discovery.lecture24.inequality_training.138.proof.01",
+    "discovery.lecture24.inequality_training.148.proof.01"
   ],
   "最小间距": [
     "discovery.lingyu-ineq.080"
   ],
   "拉格朗日恒等式": [
-    "discovery.lingyu-ineq.080"
+    "discovery.lingyu-ineq.080",
+    "discovery.lecture24.algebra100.002.proof.01"
   ],
   "边界锐性": [
     "discovery.basic-ineq.167",
-    "discovery.mock-20261107.002"
+    "discovery.mock-20261107.002",
+    "discovery.lecture24.complex61_80.066.proof.01"
   ],
   "三次齐次": [
     "discovery.basic-ineq.167"
@@ -1496,10 +1733,13 @@
     "discovery.basic-ineq.171"
   ],
   "逐项下界": [
-    "discovery.basic-ineq.174"
+    "discovery.basic-ineq.174",
+    "discovery.basic-ineq.221"
   ],
   "夹逼": [
-    "discovery.basic-ineq.176"
+    "discovery.basic-ineq.176",
+    "discovery.lecture24.algebra100.011.proof.01",
+    "discovery.lecture24.algebra100.034.proof.01"
   ],
   "等号因子": [
     "discovery.basic-ineq.181"
@@ -1529,7 +1769,8 @@
   "差分降次": [
     "discovery.complex-poly-l6.002",
     "discovery.lecture24.functional.014.proof.01",
-    "discovery.algebra-four-202611.001"
+    "discovery.algebra-four-202611.001",
+    "discovery.lecture24.algebra100.068.proof.01"
   ],
   "整数原像": [
     "discovery.complex-poly-l6.002",
@@ -1543,10 +1784,12 @@
     "discovery.algebra100.100"
   ],
   "实部": [
-    "discovery.complex-poly-l6.009"
+    "discovery.complex-poly-l6.009",
+    "discovery.lecture24.complex61_80.065.proof.01"
   ],
   "等比和": [
-    "discovery.complex-poly-l6.009"
+    "discovery.complex-poly-l6.009",
+    "discovery.lecture24.algebra100.008.proof.01"
   ],
   "模估计": [
     "discovery.complex-poly-l6.009"
@@ -1555,7 +1798,8 @@
     "discovery.lingyu-ineq.092"
   ],
   "同时逼近": [
-    "discovery.lingyu-ineq.092"
+    "discovery.lingyu-ineq.092",
+    "discovery.lecture24.algebra100.048.proof.01"
   ],
   "格点": [
     "discovery.lingyu-ineq.092",
@@ -1577,7 +1821,8 @@
     "discovery.yipai-algebra.082"
   ],
   "最大模": [
-    "discovery.yipai-algebra.082"
+    "discovery.yipai-algebra.082",
+    "discovery.lecture24.complex61_80.076.proof.01"
   ],
   "根的矩": [
     "discovery.yipai-algebra.082"
@@ -1596,7 +1841,9 @@
     "discovery.yipai-algebra.089"
   ],
   "匹配平均": [
-    "discovery.algebra100.099"
+    "discovery.algebra100.099",
+    "discovery.lecture24.algebra100.010.proof.01",
+    "discovery.lecture24.complex61_80.078.proof.01"
   ],
   "补集乘积": [
     "discovery.basic-ineq.173",
@@ -1616,7 +1863,8 @@
     "discovery.lecture24.polynomial.050.proof.01",
     "discovery.lecture24.functional.011.proof.01",
     "discovery.algebra-four-202611.003",
-    "discovery.algebra100.043"
+    "discovery.algebra100.043",
+    "discovery.mock-20261107.003"
   ],
   "对角消去": [
     "discovery.complex-poly-l6.007"
@@ -1652,7 +1900,13 @@
     "discovery.lecture24.polynomial.047.proof.01",
     "discovery.lecture24.polynomial.044.proof.01",
     "discovery.algebra-four-202611.004",
-    "discovery.lingyu-ineq.083"
+    "discovery.lingyu-ineq.091.rational_defined_quotient",
+    "discovery.lecture24.algebra100.028.proof.01",
+    "discovery.lecture24.complex61_80.070.proof.01",
+    "discovery.lecture24.complex61_80.077.proof.01",
+    "discovery.lecture24.inequality_training.133.proof.01",
+    "discovery.lecture24.algebra100.019.proof.01",
+    "discovery.lecture24.algebra100.032.proof.01"
   ],
   "反射原理": [
     "discovery.lecture24.polynomial.055.proof.01"
@@ -1668,14 +1922,16 @@
   ],
   "最小反例": [
     "discovery.lecture24.functional.030.proof.01",
-    "discovery.lecture24.functional.033.proof.01"
+    "discovery.lecture24.functional.033.proof.01",
+    "discovery.lecture24.complex61_80.070.proof.01"
   ],
   "舒尔引理": [
     "discovery.lecture24.polynomial.049.proof.01",
     "discovery.lecture24.polynomial.059.proof.01"
   ],
   "二次剩余": [
-    "discovery.lecture24.polynomial.050.proof.01"
+    "discovery.lecture24.polynomial.050.proof.01",
+    "discovery.lecture24.algebra100.008.proof.01"
   ],
   "威尔逊定理": [
     "discovery.lecture24.polynomial.050.proof.01"
@@ -1700,13 +1956,17 @@
     "discovery.algebra100.041"
   ],
   "公共切线参数": [
-    "discovery.algebra100.098"
+    "discovery.algebra100.098",
+    "discovery.algebra100.097"
   ],
   "导数保根": [
-    "discovery.algebra100.100"
+    "discovery.algebra100.100",
+    "discovery.lecture24.algebra100.030.proof.01"
   ],
   "有限步均化": [
-    "discovery.lingyu-ineq.084"
+    "discovery.lingyu-ineq.084",
+    "discovery.lecture24.algebra100.015.proof.01",
+    "discovery.lecture24.algebra100.019.proof.01"
   ],
   "加权最小范数": [
     "discovery.yipai-algebra.094"

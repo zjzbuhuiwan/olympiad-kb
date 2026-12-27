@@ -45,17 +45,48 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.002.proof.01",
+        "statement": "设实数 \\(a,b,c,d,e,f\\) 满足 \\(ad-bc=1,\\ e,f\\ge1/2\\)。证明\n\\[\n \\sqrt{e^2(a^2+b^2+c^2+d^2)+e(ac+bd)}\n +\\sqrt{f^2(a^2+b^2+c^2+d^2)-f(ac+bd)}\\ge(e+f)\\sqrt2.\n\\]",
+        "proof": "记 \\(S=a^2+b^2+c^2+d^2,\\ T=ac+bd\\)。由拉格朗日恒等式\n\\[\n S^2-4T^2=(a^2+b^2-c^2-d^2)^2+4(ad-bc)^2\\ge4.\n\\]\n故 \\(S\\ge2,\\ S>2|T|\\)。把第一个根式写成 \\(e\\sqrt{S+T/e}\\)，以\n\\(1/(2e)\\in(0,1]\\) 为权重，对 \\(S+2T\\) 和 \\(S\\) 应用平方根凹性，得\n\\[\n e\\sqrt{S+T/e}\\ge\\tfrac12\\sqrt{S+2T}+(e-\\tfrac12)\\sqrt S .\n\\]\n第二项同理，用 \\(f,-T\\) 替换 \\(e,T\\)。两端点贡献之和的平方为\n\\((S+\\sqrt{S^2-4T^2})/2\\ge2\\)，余下贡献为 \\((e+f-1)\\sqrt S\\)，合并即证。\n等号要求且只需 \\(S=2\\)。由恒等式和已知行列式，这等价于两行向量正交且均为单位向量。",
+        "variant": "as_stated",
+        "knowledge": [
+          "拉格朗日恒等式",
+          "凹性",
+          "端点弦",
+          "等号条件"
+        ],
+        "prerequisites": [
+          "二维向量内积",
+          "平方展开",
+          "平方根的加权均值不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.35.0 AI 数学复导，核对 algebra_100_problems.tex 第 2 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.002",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "拉格朗日恒等式",
+      "凹性",
+      "端点弦",
+      "等号条件"
+    ],
+    "research_batch": "v2.35.0-342-batch-07"
   },
   {
     "id": "lecture24.algebra100.003",
@@ -305,17 +336,50 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.008.proof.01",
+        "statement": "设 \\(p\\) 是奇素数，对任意正整数 \\(m<n\\)，证明\n\\(\\left|\\sum_{a=m}^n(\\frac ap)\\right|<\\sqrt p\\ln p\\)，其中括号为勒让德符号。",
+        "proof": "令 \\(\\chi(a)=(\\frac ap),\\ \\zeta=e^{2\\pi i/p}\\)，以下全剩余系求和均模 \\(p\\)。\n非零平方与非平方各半，故 \\(\\sum_a\\chi(a)=0\\)。记 \\(G=\\sum_b\\chi(b)\\zeta^b\\)。\n按 \\(a=tb\\) 换元并略去 \\(b=0\\)，有\n\\[\n |G|^2=\\sum_t\\chi(t)\\sum_{b\\ne0}\\zeta^{(t-1)b}\n =(p-1)\\chi(1)-\\sum_{t\\ne1}\\chi(t)=p.\n\\]\n对每个整数 \\(a\\)，有 \\(\\chi(a)G=\\sum_{k=1}^{p-1}\\chi(k)\\zeta^{ka}\\)。\n当 \\(p\\nmid a\\) 时这是非零剩余类置换与乘法性，当 \\(p\\mid a\\) 时两边都为零。\n从 \\(m\\) 到 \\(n\\) 求和，等比数列给\n\\[\n \\left|\\sum_{a=m}^n\\zeta^{ka}\\right|\\le\\frac2{|1-\\zeta^k|}=\\frac1{\\sin(\\pi k/p)}.\n\\]\n合并 \\(k,p-k\\)，在 \\(1\\le k\\le h=(p-1)/2\\) 用 \\(\\sin(\\pi k/p)\\ge2k/p\\)，得\n\\[\n \\left|\\sum_{a=m}^n\\chi(a)\\right|\\le\\sqrt p\\sum_{k=1}^h\\frac1k.\n\\]\n由于正半轴上 \\(1/x\\) 严格凸，区间 \\([k-1/2,k+1/2]\\) 上的积分严格大于 \\(1/k\\)。\n这些区间合并后的积分为 \\(\\ln(2h+1)=\\ln p\\)，结论成立。",
+        "variant": "as_stated",
+        "knowledge": [
+          "二次剩余",
+          "单位根正交",
+          "等比和",
+          "积分估计"
+        ],
+        "prerequisites": [
+          "勒让德符号的乘法性",
+          "复数共轭",
+          "等比数列",
+          "正弦凹性",
+          "倒数函数的积分"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.35.0 AI 数学复导，核对 algebra_100_problems.tex 第 8 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.008",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "二次剩余",
+      "单位根正交",
+      "等比和",
+      "积分估计"
+    ],
+    "research_batch": "v2.35.0-342-batch-07"
   },
   {
     "id": "lecture24.algebra100.009",
@@ -389,17 +453,49 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.010.proof.01",
+        "statement": "设 \\(x_1,\\ldots,x_n\\ge0\\)，证明\n\\[\n \\frac1n\\sum_{i=1}^n(x_1\\cdots x_i)^{1/i}\n \\le\\left(\\prod_{j=1}^n\\frac{x_1+\\cdots+x_j}{j}\\right)^{1/n}.\n\\]",
+        "proof": "先设各项严格正。令 \\(A_i,B_j\\) 分别为在 \\(\\{1,\\ldots,n\\}\\) 中独立均匀选出的含 1 的 \\(i,j\\) 元子集。\n设 \\(K_{ij}=|A_i\\cap B_j|\\)，构造数表 \\(y_{ij}=\\mathbb E x_{K_{ij}}\\)，这里期望只是有限等权平均。\n固定 \\(i\\) 并令 \\(j\\) 均匀取遍 \\(1,\\ldots,n\\)，则 \\(K_{ij}\\) 在 \\(1,\\ldots,i\\) 上均匀分布。\n事实上，固定 \\(A_i\\)，将 \\(2,\\ldots,n\\) 与一个分隔符随机全排列，\n取分隔符之前的元素连同 1 构成 \\(B_j\\)。其大小均匀，给定大小时各选法等可能；\n分隔符在 \\(A_i\\setminus\\{1\\}\\) 的元素与它自身之间有 \\(i\\) 个等可能位置。\n交换角色即得各列的对应结论，故列均值 \\(C_j=\\sum_i y_{ij}/n=\\sum_{k\\le j}x_k/j\\)。\n另一方面，逐格使用算术几何平均，得到\n\\[\n \\left(\\prod_j y_{ij}\\right)^{1/n}\n \\ge \\prod_{k=1}^i x_k^{\\sum_j\\Pr(K_{ij}=k)/n}\n = (x_1\\cdots x_i)^{1/i}.\n\\]\n最后按行对 \\(y_{ij}/C_j\\) 再作算术几何平均，随后对行取平均，得到\n\\[\n \\frac1n\\sum_i\\left(\\prod_j(y_{ij}/C_j)\\right)^{1/n}\n \\le\\frac1{n^2}\\sum_{i,j}y_{ij}/C_j=1,\n\\]\n其中乘积表示 \\(\\prod_j(y_{ij}/C_j)\\)。乘回列均值的几何平均即证。\n一般情形用 \\(x_i+\\varepsilon\\) 代替各项并令 \\(\\varepsilon\\downarrow0\\)。",
+        "variant": "as_stated",
+        "knowledge": [
+          "匹配平均",
+          "概率表示",
+          "交换求和",
+          "AM–GM"
+        ],
+        "prerequisites": [
+          "有限等可能计数",
+          "全排列",
+          "算术几何平均",
+          "连续性"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.35.0 AI 数学复导，核对 algebra_100_problems.tex 第 10 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.010",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "匹配平均",
+      "概率表示",
+      "交换求和",
+      "AM–GM"
+    ],
+    "research_batch": "v2.35.0-342-batch-07"
   },
   {
     "id": "lecture24.algebra100.011",
@@ -418,17 +514,49 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.011.proof.01",
+        "statement": "设 \\(x_0=0,\\ x_1=x,\\ x_{n+1}(x_{n+2}+x_{n+1}+x_n)=3\\)（\\(n=0,1,\\ldots\\)）。求使所有 \\(n\\ge1\\) 均有 \\(x_n>0\\) 的实数 \\(x\\)。",
+        "proof": "答案为 \\(x=4/3\\)。若全为正，则 \\(0<x_k<\\sqrt3\\) 对 \\(k\\ge1\\) 成立。\n令上、下极限分别为 \\(M,m\\)。沿中项趋于 \\(M\\) 的子列，两邻项最终至少为 \\(m-\\varepsilon\\)，\n故 \\(3\\ge M(M+2m)\\)。同理 \\(3\\le m(m+2M)\\)，从而 \\(M=m\\)，极限为 1。\n对连续三项 \\(u,v,w\\)，记 \\(H(u,v)=(u+v)(3-uv)\\)。\n差 \\(H(u,v)-H(w,v)=(u-w)[3-v(u+v+w)]\\) 为零，故 \\(3x=H(0,x)=H(1,1)=4\\)。\n\n反过来取 \\(x=4/3\\)。只要当前项 \\(v>0\\)，便能递推出下一项 \\(w\\)，并保持 \\(H(w,v)=4\\)。\n故 \\(u,w\\) 是二次式 \\(F_v(t)=(t+v)(tv-3)+4\\) 的两根（重根计两次，根和为 \\(3/v-v\\)）。\n当 \\(0<|v-1|\\le1/3\\) 时，\\(F_v(1)=(v-1)^2>0\\)，\n\\(F_v(2-v)=-2(v-1)^2<0\\)。故一根严格介于 \\(1\\) 和 \\(2-v\\) 之间，离 1 的距离小于 \\(|v-1|\\)。\n若 \\(|u-1|>|v-1|\\)，这根只能是 \\(w\\)。初始 \\(u=0,v=4/3\\) 满足要求，\n由归纳知以后各项始终为正。",
+        "variant": "as_stated",
+        "knowledge": [
+          "隐式递推",
+          "夹逼",
+          "根位置",
+          "唯一零点"
+        ],
+        "prerequisites": [
+          "有界数列的上下极限",
+          "多项式因式分解",
+          "二次方程根与系数",
+          "归纳法"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.35.0 AI 数学复导，核对 algebra_100_problems.tex 第 11 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.011",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "隐式递推",
+      "夹逼",
+      "根位置",
+      "唯一零点"
+    ],
+    "research_batch": "v2.35.0-342-batch-07"
   },
   {
     "id": "lecture24.algebra100.012",
@@ -457,7 +585,8 @@
     "canonical_candidate_id": "lecture24.algebra100.012",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "review_check": "按现有文字，n=2、两数均为 1 时左端为 1/2。n=1 分母为零。先核对 n 的范围，再另证相应版本。"
   },
   {
     "id": "lecture24.algebra100.013",
@@ -560,17 +689,49 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.015.proof.01",
+        "statement": "设 \\(a_i>0,\\ S=\\sum_{i=1}^n a_i\\)。证明 \\(\\frac1n\\sum_i 1/a_i+n(n-2)/S\\ge\\sum_{i\\ne j}1/(S+a_i-a_j)\\)。",
+        "proof": "令 \\(x_i=a_i/S\\)，原式乘 \\(S\\)。设 \\(g(u)=2/(1-u^2)\\)，配对后要证\n\\[\n F=\\frac1n\\sum_i1/x_i+n(n-2)-\\sum_{i<j}g(x_i-x_j)\\ge0 .\n\\]\n全等时直接取等。若不全等，设最小项为 \\(a\\)，最大项为 \\(b\\)，\\(d=b-a,\\ s=a+b\\)。考虑在该点把一份增量从 \\(b\\) 移给 \\(a\\)。第一项方向导数为 \\(-ds/(na^2b^2)\\)。最后一项连同负号的方向导数为\n\\[\n 2g'(d)+\\sum_{t}\\big(g'(b-t)+g'(t-a)\\big)\\le n g'(d),\n\\]\n其中 \\(t\\) 遍历其余各项。因为 \\(g'(u)=4u/(1-u^2)^2\\)，对 \\(0\\le u\\le d\\) 有 \\(g'(u)\\le u g'(d)/d\\)。\n\n又 \\(1-d\\ge na\\)，以及\n\\[\n s(1+d)^2-4b^2=(1-s)(s-d^2)\\ge0 .\n\\]\n所以 \\(s(1-d^2)^2\\ge4n^2a^2b^2\\)，即 \\(ng'(d)\\le ds/(na^2b^2)\\)。故该方向的 \\(F\\) 导数非正，\\(n>2\\) 时因 \\(s<1\\) 严格为负。\n\n若极小、极大值分别有 \\(p,q\\) 项，每个最小项以速度 \\(1/p\\) 增加，每个最大项以速度 \\(1/q\\) 减少。总方向是全部 \\(pq\\) 个上述方向的平均。持续至某一端并入下一层数值，重选极值组。每段上 \\(F\\) 不增，层数严格减少，最终全等。由此得证。\\(n>2\\) 时仅全等取等，\\(n=1,2\\) 时恒取等。",
+        "variant": "as_stated",
+        "knowledge": [
+          "尺度归一",
+          "对称配对",
+          "导数",
+          "有限步均化"
+        ],
+        "prerequisites": [
+          "齐次化",
+          "分式求导",
+          "方向导数的线性",
+          "单调性"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 algebra_100_problems.tex 第 15 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.015",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "尺度归一",
+      "对称配对",
+      "导数",
+      "有限步均化"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.algebra100.016",
@@ -589,17 +750,49 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.016.proof.01",
+        "statement": "设 \\(a_0,\\ldots,a_{n-1}\\) 为模不超过 1 的复数，\\(a_n=1\\)。证明 \\(P(x)=\\sum_{j=0}^n a_j x^j\\) 以 1 为零点的重数至多为 \\(5\\sqrt n\\)。",
+        "proof": "设 \\(n\\ge1\\)，重数为 \\(r\\)。前 \\(r\\) 个导数条件给出\n\\(\\sum_{j=0}^n a_j Q(n-j)=0\\) 对任意次数小于 \\(r\\) 的多项式 \\(Q\\) 成立，\n因为各阶下降阶乘 \\(j(j-1)\\cdots(j-k+1)\\)（含 0 阶常数 1）按次数逐一首一，可张成这些多项式。\n\n取 \\(m=\\lceil2\\sqrt n\\rceil\\)。令 \\(T_m(\\cos\\theta)=\\cos(m\\theta)\\)，\n由余弦递推知 \\(T_m\\) 是 \\(m\\) 次多项式。构造\n\\[\n Q(t)=\\left(\\frac{1-T_m(1-2t/n)}{2m^2t/n}\\right)^2.\n\\]\n分子在 0 消失，约分后次数为 \\(2(m-1)\\)。令 \\(t=n\\sin^2(\\theta/2)\\)，括号化成\n\\(\\sin^2(m\\theta/2)/(m^2\\sin^2(\\theta/2))\\)，故 \\(Q(0)=1\\)。\n对整数 \\(1\\le t\\le n\\)，有 \\(0\\le Q(t)\\le n^2/(m^4 t^2)\\)。于是\n\\[\n \\sum_{t=1}^n Q(t)\\le \\frac{n^2}{m^4}\\left(1+\\sum_{t=2}^n\\frac1{t(t-1)}\\right)<1.\n\\]\n若 \\(r>2(m-1)\\)，则矩条件给 \\(1=|a_n Q(0)|\\le\\sum_{t=1}^n Q(t)<1\\)，矛盾。\n故 \\(r\\le2(m-1)<4\\sqrt n\\)，强于原界。",
+        "variant": "as_stated",
+        "knowledge": [
+          "消元",
+          "重数",
+          "余弦平方和",
+          "望远镜"
+        ],
+        "prerequisites": [
+          "多项式导数与重根",
+          "余弦递推",
+          "正弦的基本极限",
+          "复数三角不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.35.0 AI 数学复导，核对 algebra_100_problems.tex 第 16 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.016",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "消元",
+      "重数",
+      "余弦平方和",
+      "望远镜"
+    ],
+    "research_batch": "v2.35.0-342-batch-07"
   },
   {
     "id": "lecture24.algebra100.017",
@@ -618,17 +811,49 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.017.proof.01",
+        "statement": "正整数 \\(N\\)，复系数多项式 \\(f\\) 次数不超过 \\(N\\)，\\(f(1)=0\\)，且 \\(|f(e^{i(2k+1)\\pi/N})|\\le1\\) 对 \\(0\\le k<N\\) 成立。证明 \\(|z|=1,\\ z\\ne1\\) 时 \\(|f(z)/(z-1)|\\le N/2\\)，并证常数最优。",
+        "proof": "令 \\(\\zeta_k=e^{(2k+1)\\pi i/N}\\)，\\(g(z)=f(z)/(z-1)\\) 约去因子后次数至多 \\(N-1\\)。\n设 \\(L_k(z)=N^{-1}\\sum_{j=0}^{N-1}(z/\\zeta_k)^j\\)。\n由等比和知 \\(L_k(\\zeta_l)=\\delta_{kl}\\)，故 \\(g=\\sum_k g(\\zeta_k)L_k\\)。\n当 \\(|z|=1\\) 时，展开并用 \\(\\sum_k\\zeta_k^{j-l}=0\\)（\\(0<|j-l|<N\\)）得\n\\(\\sum_k|L_k(z)|^2=1\\)。\n又 \\(L_k(1)=2/[N(1-1/\\zeta_k)]\\)，故取 \\(z=1\\) 给出\n\\(\\sum_k|1-\\zeta_k|^{-2}=N^2/4\\)。柯西不等式给\n\\[\n |g(z)|^2\\le\\sum_k |g(\\zeta_k)|^2\\le\\sum_k|1-\\zeta_k|^{-2}=N^2/4.\n\\]\n取 \\(f(z)=(z^N-1)/2\\)，各节点处模均为 1，且沿单位圆令 \\(z\\to1\\) 时\n\\(|g(z)|\\to N/2\\)，故常数不能再小。",
+        "variant": "as_stated",
+        "knowledge": [
+          "Lagrange插值",
+          "单位根正交",
+          "柯西",
+          "最佳常数"
+        ],
+        "prerequisites": [
+          "多项式因子与根数",
+          "等比数列",
+          "复数共轭",
+          "柯西不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.35.0 AI 数学复导，核对 algebra_100_problems.tex 第 17 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.017",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "Lagrange插值",
+      "单位根正交",
+      "柯西",
+      "最佳常数"
+    ],
+    "research_batch": "v2.35.0-342-batch-07"
   },
   {
     "id": "lecture24.algebra100.018",
@@ -647,17 +872,49 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.018.proof.01",
+        "statement": "设 \\(n\\ge2\\) 为整数，证明 \\(\\sum_{i=0}^n\\binom ni i^{n-i}(n-i)^i\\le n^n/2\\)。",
+        "proof": "左边计数把 \\(n\\) 个标号点染成红蓝两色、再选一个将各点送到异色点的自映射的方案。\n固定映射的全部循环点集合，设大小为 \\(k\\)。非循环点沿映射最终进入循环点集，\n故其颜色由循环点颜色唯一确定。循环点上的置换须交换两个颜色类，故 \\(k\\) 必须为偶数；\n这时染色及置换的选法数为 \\(\\binom{k}{k/2}((k/2)!)^2=k!\\)。\n\n固定循环点集后，其余 \\(s=n-k\\) 点的映射只须避免在自身内部产生环，选法为 \\(kn^{s-1}\\)。\n事实上，对所有可能的有向环（含自环）容斥。能同时发生的不同环必须互不相交。\n选 \\(j\\) 个点构成若干环，带符号计数为\n\\(\\binom{s}{j}n^{s-j}\\sum_{\\pi\\in S_j}(-1)^{\\#\\text{环}(\\pi)}\\)。\n当 \\(j\\ge2\\) 时，与固定对换相乘使两个环合并或一个环分裂，故和为零。\n仅余 \\(n^s-sn^{s-1}=kn^{s-1}\\)，\\(s=0\\) 时直接为 1。\n\n设 \\(a_k=n!/((n-k)!n^k)\\)，\\(a_{n+1}=0\\)。\n选循环点集后合并上述计数，左边除以 \\(n^n\\) 得\n\\[\n \\sum_{2\\le k\\le n,\\ k\\ {\\rm even}}(k/n)a_k\n =\\sum_{2\\le k\\le n,\\ k\\ {\\rm even}}(a_k-a_{k+1})\n =\\sum_{k=0}^n(-1)^k a_k\n =\\int_0^\\infty e^{-t}(1-t/n)^n\\,dt ,\n\\]\n最后用二项式展开及分部积分得 \\(\\int_0^\\infty e^{-t}t^k\\,dt=k!\\)。\n\n在 \\(0<t<n\\) 上，被积函数小于 \\(e^{-2t}\\)，其在正半轴的积分为 \\(1/2\\)。\n奇数 \\(n\\) 时尾段为负，结论成立。偶数 \\(n\\ge6\\) 时，\n由 \\(\\ln(1-u)\\le-u-u^2/2\\)（\\(0\\le u<1\\)，求导即得）知在 \\(0\\le t\\le1\\) 上，\n两函数之差至少为 \\(e^{-2t}(1-e^{-t^2/(2n)})\\ge e^{-2}t^2/(4n)\\)，\n这里用 \\(1-e^{-v}\\ge v/(1+v)\\)。故亏量至少为 \\(e^{-2}/(12n)\\)。\n尾段积分换元 \\(t=n+y\\) 得 \\(e^{-n}n!/n^n\\le e^{-n}/2\\)，\n严格小于上述亏量，因为 \\(e^{n-2}>6n\\)（从 \\(n=6,\\ e>8/3\\) 起归纳）。\n最后 \\(n=2,4\\) 时原和分别为 2、120，故只在 \\(n=2\\) 取等。",
+        "variant": "as_stated",
+        "knowledge": [
+          "双计数",
+          "容斥",
+          "积分表示",
+          "端点控制"
+        ],
+        "prerequisites": [
+          "有限集合自映射与置换",
+          "容斥原理",
+          "二项式定理",
+          "导数与反常积分"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.35.0 AI 数学复导，核对 algebra_100_problems.tex 第 18 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.018",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "双计数",
+      "容斥",
+      "积分表示",
+      "端点控制"
+    ],
+    "research_batch": "v2.35.0-342-batch-07"
   },
   {
     "id": "lecture24.algebra100.019",
@@ -676,17 +933,49 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.019.proof.01",
+        "statement": "原稿设正整数 \\(k,n\\ge2\\) 给定，其中 \\(k\\) 未在后式使用。若 \\(0\\le a_1\\le\\cdots\\le a_{2017n}\\)，求使 \\((\\sum_i a_i)^{2017}\\ge k_n\\sum_{i=1}^n\\prod_{j=0}^{2016}a_{nj+i}\\) 恒成立的最大 \\(k_n\\)。",
+        "proof": "改用任意行数 \\(m\\ge2\\)，将数列按行排成 \\(m\\times n\\) 的矩阵 \\(b_{ri}=a_{(r-1)n+i}\\)。记第 \\(i\\) 列乘积为 \\(P_i\\)，目标 \\(F=\\sum_iP_i\\)。先设各项严格为正。设最小值 \\(u=b_{11}\\)，最大值 \\(v=b_{mn}\\)。全部最小项所在位置的偏导数至少为 \\(P_1/u\\)，全部最大项所在位置的偏导数至多为 \\(P_n/v\\)，因为列积按列号不减。而\n\\[\n P_1/u=\\prod_{r=2}^m b_{r1}\\ \\ge\\ \\prod_{r=1}^{m-1}b_{rn}=P_n/v\n\\]\n来自相邻两行的首尾比较。\n\n若有 \\(p\\) 个最小项、\\(q\\) 个最大项且 \\(u<v\\)，让每个最小项以速度 \\(1/p\\) 增加，每个最大项以速度 \\(1/q\\) 减少，直到有相邻数值层合并。沿整段保持排序和总和，导数等于最小项偏导的平均减最大项偏导的平均，故非负。有限段后全部相等，得到\n\\[\n F\\le n\\left(\\frac{\\sum a_i}{mn}\\right)^m.\n\\]\n有零项时给所有项加 \\(\\varepsilon>0\\) 后令其趋于零。全取 1 时等号成立，故 \\(k_n=2017^{2017}n^{2016}\\)。",
+        "variant": "as_stated",
+        "knowledge": [
+          "排序估计",
+          "乘积估计",
+          "有限步均化",
+          "最佳常数"
+        ],
+        "prerequisites": [
+          "矩阵按行编号",
+          "乘积求导",
+          "单调性",
+          "连续性"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 algebra_100_problems.tex 第 19 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.019",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "排序估计",
+      "乘积估计",
+      "有限步均化",
+      "最佳常数"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.algebra100.020",
@@ -844,17 +1133,48 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.023.proof.01",
+        "statement": "设 \\(n,N,k_i\\) 为非负整数。证明 \\(\\sum_{k_1+\\cdots+k_N=n}\\prod_{i=1}^N((N-1)k_i+1)^{-1}\\le1\\)。",
+        "proof": "\\(N=0\\) 时按空元组与空积约定，和在 \\(n=0\\) 时为 1，其余为 0。设 \\(N\\ge1\\)，记 \\(a_k=1/((N-1)k+1)\\)。设 \\(b_0=1\\)，\n\\[\n b_{k+1}/b_k=\\frac{k+1/N}{k+1}.\n\\]\n则 \\(a_{k+1}/a_k\\le b_{k+1}/b_k\\)，交叉相乘并清除分母后的差为 \\((N-1)k\\)。故 \\(a_k\\le b_k\\)。\n令 \\(B(z)=\\sum_{k\\ge0}b_kz^k\\)，在形式幂级数中递推等价于 \\((1-z)B'=B/N\\)。因此\n\\[\n ((1-z)B^N)'=-B^N+N(1-z)B^{N-1}B'=0.\n\\]\n由常数项知 \\(B^N=(1-z)^{-1}\\)，每个系数均为 1。原和正是将该卷积中的 \\(b_k\\) 换成较小的非负数 \\(a_k\\)，故不超过 1。若 \\(N\\ge2,n\\ge2\\)，含 \\(k_1=n\\) 的一项严格变小，故和严格小于 1。\\(N=1\\) 或 \\(N\\ge1,n=0,1\\) 时均取等。",
+        "variant": "as_stated",
+        "knowledge": [
+          "卷积",
+          "广义二项式",
+          "系数比较",
+          "生成函数"
+        ],
+        "prerequisites": [
+          "非负系数比较",
+          "形式幂级数乘法",
+          "形式求导"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 algebra_100_problems.tex 第 23 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.023",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "卷积",
+      "广义二项式",
+      "系数比较",
+      "生成函数"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.algebra100.024",
@@ -873,17 +1193,50 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.024.proof.01",
+        "statement": "设 \\(n\\ge3,\\ x_0=0,\\ x_i\\ge0,\\ \\sum_{k=1}^{n-1}x_k^{6/5}=2/[n(n-1)]\\)，\\(S=\\sum_{k=1}^{n-1}x_k\\)。证明 \\(\\sum_{k=1}^{n-1}(\\prod_{l=1}^k(S-\\sum_{i=0}^{l-1}x_i))^{2/k}<e/\\binom n2\\)。",
+        "proof": "令 \\(m=n-1,\\ C=\\binom n2,\\ y_l=\\sum_{i=l}^m x_i,\\ z_l=y_l^2\\)。先对几何平均求和。置 \\(c_j=(j+1)^j/j^{j-1}\\)，则 \\(\\prod_{j=1}^k c_j=(k+1)^k\\)。由均值不等式及交换求和，\n\\[\n \\sum_{k=1}^m\\Big(\\prod_{j=1}^kz_j\\Big)^{1/k}\n \\le\\sum_{j=1}^m c_jz_j\\sum_{k=j}^m\\frac1{k(k+1)}\n \\le\\sum_{j=1}^m(1+1/j)^jz_j< e\\sum_{j=1}^m z_j.\n\\]\n最后用 \\(c_j/j=(1+1/j)^j\\)，且至少一个 \\(z_j>0\\)。\n展开尾和平方时 \\(x_ix_j\\) 被计入 \\(\\min(i,j)\\) 次。因此\n\\[\n \\sum_l y_l^2=\\sum_{i,j}\\min(i,j)x_ix_j\n \\le\\left(\\sum_i\\sqrt i\\,x_i\\right)^2\n \\le\\left(\\sum_i i^3\\right)^{1/3}\\left(\\sum_i x_i^{6/5}\\right)^{5/3}\n =C^{-1}.\n\\]\n倒数第二步为指数 6 与 \\(6/5\\) 的 Hölder 不等式，末步利用 \\(\\sum_{i=1}^m i^3=C^2\\)。合并即得严格上界。",
+        "variant": "as_stated",
+        "knowledge": [
+          "尾和约束",
+          "交换求和",
+          "望远镜乘积",
+          "Hölder"
+        ],
+        "prerequisites": [
+          "算术几何平均不等式",
+          "望远镜求和",
+          "Hölder不等式",
+          "立方和公式",
+          "自然常数的极限与上界"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 algebra_100_problems.tex 第 24 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.024",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "尾和约束",
+      "交换求和",
+      "望远镜乘积",
+      "Hölder"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.algebra100.025",
@@ -957,10 +1310,33 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.026.proof.01",
+        "statement": "设实数 \\(a,b,c,d\\) 均不为零，\\(f(x)=a+b\\cos(2x)+c\\sin(5x)+d\\cos(8x)\\)。若存在 \\(t\\in\\mathbb R\\) 使 \\(f(t)=4a\\)，证明存在实数 \\(s\\) 使 \\(f(s)<0\\)。",
+        "proof": "若 \\(a<0\\)，直接取 \\(s=t\\)。若 \\(a>0\\)，注意 2、5、8 均不被 3 整除。对每个这样的频率 \\(m\\)，\n\\[\n \\sum_{j=0}^2 e^{im(t+2j\\pi/3)}=e^{imt}\\sum_{j=0}^2(e^{2\\pi im/3})^j=0.\n\\]\n分别取实部和虚部，得到三个采样值之和为 \\(3a\\)。去掉 \\(f(t)=4a\\) 后，另两个函数值的和恰为 \\(-a<0\\)，至少一个不超过 \\(-a/2\\)。取对应采样点即可。这里保留讲义的全部系数非零条件，未将其他来源的较宽版本当作同一题面。",
+        "variant": "as_stated",
+        "knowledge": [
+          "单位根求和",
+          "周期平移",
+          "最小值转平均"
+        ],
+        "prerequisites": [
+          "复数的三角形式",
+          "等比数列求和",
+          "平均值比较"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 algebra_100_problems.tex 第 26 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
@@ -976,7 +1352,13 @@
         "relation": "restricted_variant",
         "comparison": "2005 India IMO Training Camp: 原库系数不全为0，讲义要求全部非零；其他式子一致。"
       }
-    ]
+    ],
+    "tags": [
+      "单位根求和",
+      "周期平移",
+      "最小值转平均"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.algebra100.027",
@@ -995,17 +1377,49 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.027.proof.01",
+        "statement": "设 \\(n\\ge1\\) 为整数，\\(\\deg P<2n\\)。证明 \\(|P(n)|\\le(2\\sqrt n-1)\\max_{0\\le j\\le2n,\\ j\\ne n}|P(j)|\\)，其中 \\(j\\) 取整数。",
+        "proof": "记右侧最大值为 \\(M\\)。每作一次前向差分，多项式次数至少降一，故\n\\[\n 0=\\Delta^{2n}P(0)=\\sum_{j=0}^{2n}(-1)^j\\binom{2n}j P(j).\n\\]\n把中项单独移到左边，其余项取绝对值得\n\\[\n |P(n)|\\le M\\left(\\frac{4^n}{\\binom{2n}n}-1\\right).\n\\]\n括号内已经是最优系数。给其余 \\(2n\\) 个节点指定值 \\((-1)^j\\)，用次数至多 \\(2n-1\\) 的插值多项式即可使三角不等式取等。\n\n令 \\(d_n=\\sqrt n\\binom{2n}n/4^n\\)。直接算得\n\\(d_{n+1}^2/d_n^2=(2n+1)^2/[4n(n+1)]>1\\)。\n所以 \\(d_n\\ge d_1=1/2\\)，从而括号内不超过 \\(2\\sqrt n-1\\)，命题成立。",
+        "variant": "as_stated",
+        "knowledge": [
+          "有限差分",
+          "二项式系数",
+          "严格增长",
+          "最佳常数"
+        ],
+        "prerequisites": [
+          "差分降次",
+          "二项式定理",
+          "三角不等式",
+          "数列比值"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.35.0 AI 数学复导，核对 algebra_100_problems.tex 第 27 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.027",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "有限差分",
+      "二项式系数",
+      "严格增长",
+      "最佳常数"
+    ],
+    "research_batch": "v2.35.0-342-batch-07"
   },
   {
     "id": "lecture24.algebra100.028",
@@ -1024,17 +1438,49 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.028.proof.01",
+        "statement": "设 \\(n\\ge1\\)，\\(p_k,w_k,q_k\\ge0\\)，令 \\(A_r=\\sum_{k=0}^r\\binom rk p_k,\\ B_r=\\sum_{k=0}^r\\binom rk w_k,\\ C_r=\\sum_{k=0}^r\\binom rk q_k\\)。证明\n\\[\n \\frac1n\\sum_{r=0}^{n-1}A_rB_rC_r-\\frac1{n^3}\n \\left(\\sum_{r=0}^{n}A_r\\right)\\left(\\sum_{r=0}^{n}B_r\\right)\\left(\\sum_{r=0}^{n}C_r\\right)\n \\le \\frac18 A_nB_nC_n.\n\\]",
+        "proof": "两侧都是关于三组参数的三线性式，逐个比较 \\(p_iw_jq_k\\) 的系数即可。将系数除以 \\(\\binom ni\\binom nj\\binom nk>0\\)，记 \\(h=i+j+k\\)。当 \\(h>0\\)，由\n\\[\n \\binom ri/\\binom ni\\le(r/n)^i\n\\]\n（逐因子比较，\\(i=0\\) 时比值为 1，\\(r<i\\) 时为零），第一项归一化系数至多为\n\\[\n n^{-h-1}\\sum_{r=0}^{n-1}r^h\\le 1/(h+1).\n\\]\n最后一步把 \\((r+1)^{h+1}-r^{h+1}\\ge(h+1)r^h\\) 求和。\\(h=0\\) 时该上界直接成立。\n\n被减项求和到 \\(n\\)，冰球杆恒等式给\n\\(\\sum_{r=0}^n\\binom ri/(n\\binom ni)=(n+1)/(n(i+1))\\)。\n故差的系数归一化后至多为\n\\[\n \\frac1{h+1}-\\frac1{(i+1)(j+1)(k+1)}\n \\le \\frac1{h+1}-\\frac{27}{(h+3)^3}.\n\\]\n设 \\(t=h+3\\)。右端与 \\(1/8\\) 比较，通分后的非负性等价于\n\\[\n t^4-10t^3+216t-432=(t-6)^2(t^2+2t-12)\\ge0 .\n\\]\n这里 \\(t\\ge3\\)，故成立。将系数乘回非负参数求和即得结论。\n\n令三列均只在下标 1 取值 1，其他为 0，则 \\(A_r=B_r=C_r=r\\)。原左边除以 \\(A_nB_nC_n\\) 后为\n\\((n-1)^2/(4n^2)-(n+1)^3/(8n^3)\\to1/8\\)，故统一常数最优。",
+        "variant": "as_stated",
+        "knowledge": [
+          "二项式系数",
+          "系数比较",
+          "乘积估计",
+          "渐近最佳常数"
+        ],
+        "prerequisites": [
+          "三重分配律",
+          "组合数求和",
+          "二项式定理",
+          "算术几何平均不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.35.0 AI 数学复导，核对 algebra_100_problems.tex 第 28 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.028",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "二项式系数",
+      "系数比较",
+      "乘积估计",
+      "渐近最佳常数"
+    ],
+    "research_batch": "v2.35.0-342-batch-07"
   },
   {
     "id": "lecture24.algebra100.029",
@@ -1053,17 +1499,49 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.029.proof.01",
+        "statement": "设 $x_1,x_2,\\cdots,x_n \\ge 0, x_1 + x_2 + \\cdots + x_n = 1, n \\ge 5$, 求\n\\[\nx_1x_2x_3x_4 + x_2x_3x_4x_5 + x_3x_4x_5x_6 + \\cdots + x_nx_1x_2x_3\n\\]\n的最大值?",
+        "proof": "记原式为 F。最大值在 n=5 时为 1/125，n=6 时为 1/216，n≥7 时为 1/256。单纯形紧，最大点存在。\n若有零项，断开该处，剩余连续四项中的非零乘积只能来自一条直线上的连续窗口。把直线位置按模 4 分组，组和为 S₁,…,S₄。展开四组和之积，每个有效窗口选出的四个位置各属一组且不同窗口对应不同选择，故 F≤S₁S₂S₃S₄≤1/256。四项连续取 1/4、其余取零即达这个值。\nn=5 时 F 是四次基本对称和。正的最大点上任意两项若不同，保持其和并均分含这两项的乘积部分会严格增大，因乘积系数是余下三项两两乘积之和，其他部分不变。故全等最优，值为 5/5⁴，大于边界上界。\nn=6 时设奇偶位置总量为 A,B，内点按顺序归一化为 (Aa₁,Bb₁,Aa₂,Bb₂,Aa₃,Bb₃)，两组三项各和为 1。置 zᵢ=aᵢaᵢ₊₁，下标模 3。将同一对奇位所在的两项合并得\n\\[\n F/(A²B²)=\\sum z_i b_i(1-b_i)=\\tfrac14\\sum z_i-\\sum z_i(b_i-\\tfrac12)^2.\n\\]\n由柯西，末和至少为 \\(1/(4\\sum 1/z_i)=a_1a_2a_3/4\\)。故归一化结果至多为 \\(\\prod(1-a_i)/4\\le2/27\\)。再用 AB≤1/4，得 F≤1/216，全等时达到。\nn≥8 时第 1 与第 5 个位置不在任何同一窗口内，固定其和时 F 为仿射函数，可取一个端点达到最大，故边界估计已够。\n只剩 n=7。若最大点全正，沿任意两坐标的转移求导知各偏导相等，由每项次数为四得每个偏导均为 4F。因 \\(x_i\\partial_i F\\) 是含该坐标的项之和，故 \\(y_i=4x_i\\in[0,1]\\)，且 \\(\\sum y_i=4\\)。\n取零和向量 \\(v=(2,1,0,-2,-2,0,1)\\) 的七个循环移位。沿每个方向把 y 换成 y+tv，齐次性保证在 t=0 局部最大，所以二次项系数均非正。记 \\(S_d=\\sum_i y_i y_{i+d}\\)，下标模 7。七个方向二次项系数之和恰为\n\\[\n Q=4S_1-6S_2+8S_3.\n\\]\n事实上，扰动两位置间隔 1、2、3 时，七次乘积之和 \\(\\sum_i v_i v_{i+d}\\) 分别为 8、−3、−12。窗口里剩下的一对若相邻，另两位置的间隔分别可能为 1、3、1；剩下的一对若隔 2，另两位置间隔为 2 的有两次；隔 3 则仅有一次间隔 1。由此得到系数。\n下证 Q>0。若两个非整数坐标距离 1 或 3，保持它们之和不变时 Q 为凹二次式，推到某一端点可使 Q 不增且非整数坐标减少。反复做后，非整数坐标两两距离 2。步长 2 形成七边形，没有三角形，且总和为整数，故剩余非整数坐标只能为零个或两个。\n对四个 1 的向量，六对中距离 2 的至多三对。若至多两对，则 Q≥4·4−6·2=4；若恰三对，四点沿步长 2 连续，三种距离对数为 (1,3,2)，Q=2。若仍有两个非整数坐标，则它们为 t 和 1−t，距离 2。Q 等于两端点值的线性插值减 \\(6t(1-t)\\)，至少为 2−6/4=1/2。这与 Q≤0 矛盾，完成证明。",
+        "variant": "as_stated",
+        "knowledge": [
+          "循环边计数",
+          "极值构造",
+          "柯西",
+          "周期扰动"
+        ],
+        "prerequisites": [
+          "算术几何平均",
+          "柯西不等式",
+          "多项式求导",
+          "凹函数端点"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.37.0 AI 数学复导，核对 algebra_100_problems.tex 第 29 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.029",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "循环边计数",
+      "极值构造",
+      "柯西",
+      "周期扰动"
+    ],
+    "research_batch": "v2.37.0-342-batch-09"
   },
   {
     "id": "lecture24.algebra100.030",
@@ -1082,17 +1560,50 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.030.proof.01",
+        "statement": "设非零实系数多项式 \\(f(x)=\\sum_{i=1}^n a_i x^i\\) 只有实根。证明 \\(g(x)=\\sum_{i=1}^n\\binom ni a_i x^i\\) 也只有实根。",
+        "proof": "取任意 \\(\\Im z>0\\)，令 \\(F(t)=(t+z)^n f(t)\\)。由二项式展开，\n\\[\n g(z)=[t^n]F(t)=F^{(n)}(0)/n!.\n\\]\n下面证明它不为零。\n\n设多项式 \\(H\\) 的所有根均在闭下半平面，至少一个在开下半平面。在闭上半平面内任一非根 \\(t\\) 处，\n\\[\n H'(t)/H(t)=\\sum_\\lambda 1/(t-\\lambda)\n\\]\n按重数计根。每项虚部非正，至少一项严格为负，故导数在这里不为零。实根的重数则恰减少 1。此外若导数仍非常数，它仍有根在开下半平面：设原有 \\(b\\ge1\\) 个非实根、\\(s\\) 个不同实根，导数的非实根数按重数恰为 \\(b+s-1\\)，在原次数至少为 2 时为正。\n\n从 \\(F\\) 开始反复应用，因非实根 \\(-z\\) 在开下半平面，每阶求导只会减少实根的重数，不会产生新实根。0 在 \\(F\\) 中的重数至多为 \\(n\\)，故 \\(F^{(n)}(0)\\ne0\\)。于是 \\(g\\) 在上半平面无根，实系数保证下半平面也无根，证毕。",
+        "variant": "as_stated",
+        "knowledge": [
+          "导数保根",
+          "二项式与系数提取",
+          "根的重数",
+          "半平面"
+        ],
+        "prerequisites": [
+          "复数虚部",
+          "共轭根",
+          "多项式因式分解",
+          "多项式求导",
+          "二项式定理"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.35.0 AI 数学复导，核对 algebra_100_problems.tex 第 30 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.030",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "导数保根",
+      "二项式与系数提取",
+      "根的重数",
+      "半平面"
+    ],
+    "research_batch": "v2.35.0-342-batch-07"
   },
   {
     "id": "lecture24.algebra100.031",
@@ -1121,7 +1632,8 @@
     "canonical_candidate_id": "lecture24.algebra100.031",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "review_check": "原稿整除方向不成立。n=6 时分子和逐项大于分母和，tan(π/16)>π/16>1/6 且 e<3，故 f(6)>40，最近整数不可能整除 5。不得据此直接颠倒整除方向。"
   },
   {
     "id": "lecture24.algebra100.032",
@@ -1140,17 +1652,49 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.032.proof.01",
+        "statement": "原稿将 \\(S_{m,n}\\) 称为解的个数，又用 \\(x\\in S_{m,n}\\) 表示取遍解。以下区分解集与基数。对正整数 \\(m,n\\)，设 \\(k_{m,n}\\) 为 \\(\\sum_{j=1}^m1/x_j=1/n\\) 的所有正整数解中单个分母的最大值。证明 \\(m\\ge2\\) 时 \\(k_{m,n}/[k_{m-1,n}(k_{m-1,n}+1)]\\) 为定值。",
+        "proof": "记解集为 \\(\\mathcal X_{m,n}\\)，解数为 \\(S_{m,n}=|\\mathcal X_{m,n}|\\)。设 \\(u_0=n,\\ u_j=u_{j-1}(u_{j-1}+1)\\)，\\(z_j=1/(u_{j-1}+1)\\)。由\n\\(1/u_{j-1}=z_j+1/u_j\\)，取前 \\(m-1\\) 个 \\(z_j\\) 再加 \\(1/u_{m-1}\\) 就得到一组解。\n\n任取解，将各倒数降序写成 \\(y_1\\ge\\cdots\\ge y_m>0\\)。对 \\(r<m\\)，剩余和为正，通分后分子至少为 1，故\n\\[\n R_r=\\frac1n-\\sum_{j=1}^r y_j\\ge\\frac1n\\prod_{j=1}^r y_j.\n\\]\n证明每个 \\(r<m\\) 均有 \\(\\sum_{j\\le r}y_j\\le\\sum_{j\\le r}z_j\\)。若有首次严格越界，记 \\(D_l=\\sum_{j\\le l}(y_j-z_j)\\)。则 \\(D_l\\le0\\) 对 \\(l<r\\) 成立，且 \\(D_r>0\\)。用 \\(\\ln t\\le t-1\\) 与分部求和，\n\\[\n \\sum_{j=1}^r \\ln(y_j/z_j)\n \\ge\\sum_{j=1}^r\\frac{y_j-z_j}{y_j}\n =\\frac{D_r}{y_r}+\\sum_{l<r}D_l(1/y_l-1/y_{l+1})>0 .\n\\]\n所以 \\(R_r\\ge\\prod_{j\\le r}y_j/n>\\prod_{j\\le r}z_j/n=1/u_r\\)，与前缀越界矛盾。取 \\(r=m-1\\) 得 \\(y_m\\ge1/u_{m-1}\\)。故所有分母都有界，解集有限，且上面的构造达到 \\(k_{m,n}=u_{m-1}\\)。\\(m=1\\) 时也有 \\(k_{1,n}=n\\)，因此所求比值恒为 1。",
+        "variant": "as_stated",
+        "knowledge": [
+          "前缀和",
+          "Abel分部求和",
+          "反证",
+          "乘积估计"
+        ],
+        "prerequisites": [
+          "单位分数通分",
+          "倒数排序",
+          "对数基本不等式",
+          "分部求和"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 algebra_100_problems.tex 第 32 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.032",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "前缀和",
+      "Abel分部求和",
+      "反证",
+      "乘积估计"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.algebra100.033",
@@ -1169,17 +1713,49 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.033.proof.01",
+        "statement": "给定正整数 \\(a_1\\ge a_2\\ge a_3\\)。证明方程 \\(\\sum_{i=1}^3a_i/x_i=1\\) 的正整数有序解个数 \\(N\\le 6a_1a_2a_3(3+\\ln(2a_1))\\)。",
+        "proof": "按分数从大到小给下标排序为 \\(i,j,k\\)，并列允许重计。最大项至少为 \\(1/3\\) 且小于 1，故 \\(x_i=a_i+t,\\ 1\\le t\\le 2a_i\\)。剩余和为 \\(t/(a_i+t)\\)，其中较大一项至少占一半且小于整个剩余和，故\n\\[\n L<x_j\\le 2L,\\qquad L=a_j(1+a_i/t).\n\\]\n选定这两项后，末项至多一个选择。区间内整数个数是 \\(\\lfloor2L\\rfloor-\\lfloor L\\rfloor\\le L+1/2\\)，由小数部分是否达到 \\(1/2\\) 即得。记 \\(H_m=\\sum_{l=1}^m 1/l\\)，按给定顺序的解数至多\n\\[\n 2a_i a_j+a_i+a_i a_j H_{2a_i}.\n\\]\n令 \\(P=a_1a_2a_3,\\ U=\\sum_{i\\ne j}a_i a_j,\\ V=2\\sum_i a_i\\)，求和得 \\(N\\le(2+H_{2a_1})U+V\\)。\n\n若 \\(a_1\\ge2\\)，有 \\(U/P=2\\sum_i1/a_i\\le5,\\ V/P=2\\sum_{i<j}1/(a_i a_j)\\le4\\)。又积分比较给\n\\(H_m\\le25/12+\\ln(m/4)<3/4+\\ln m\\)（\\(m\\ge4\\)），这里 \\(\\ln2>2/3\\) 可在 \\([1,2]\\) 上对 \\(1/x\\) 用积分柯西，或用中点切线积分。因此\n\\[\n N/P\\le 5(2+3/4+\\ln(2a_1))+4<6(3+\\ln(2a_1)).\n\\]\n若三者均为 1，每个顺序下 \\(t=1\\) 时 \\(x_j=3,4\\)，\\(t=2\\) 时还要 \\(x_j\\ge x_i=3\\)，只剩 3。故 \\(N\\le18\\)，也满足所求。",
+        "variant": "as_stated",
+        "knowledge": [
+          "排序估计",
+          "取整",
+          "调和级数",
+          "项数估计"
+        ],
+        "prerequisites": [
+          "分式大小比较",
+          "取整与小数部分",
+          "调和和的积分比较",
+          "凸函数切线"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.35.0 AI 数学复导，核对 algebra_100_problems.tex 第 33 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.033",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "排序估计",
+      "取整",
+      "调和级数",
+      "项数估计"
+    ],
+    "research_batch": "v2.35.0-342-batch-07"
   },
   {
     "id": "lecture24.algebra100.034",
@@ -1198,17 +1774,49 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.034.proof.01",
+        "statement": "设 \\(a,b,c,n\\) 为正整数，\\(b,n\\ge2\\)。对满足 \\(n\\equiv4\\pmod8\\) 的每个给定 \\(n\\)，证明 \\((\\sum_{j=1}^n j^a)^b=\\sum_{j=1}^n j^c\\) 的解有限，并求出所有解。若将 \\(n\\) 也作为未知数，另说明解集是否有限。",
+        "proof": "记 \\(S_h(N)=\\sum_{j=1}^N j^h\\)。固定 \\(n\\equiv4\\pmod8\\)。若 \\(h=1\\)，\\(S_1(n)=n(n+1)/2\\) 恰含一个因子 2。若 \\(h\\ge2\\) 为偶数，模 4 时偶数幂项为 0，奇数幂项为 1，故和为 \\(n/2\\equiv2\\pmod4\\)。若 \\(h\\ge3\\) 为奇数，模 8 时偶数幂项为 0，奇数幂项与底数同余。每个完整的八项块贡献 0，余下贡献 \\(1+3=4\\)，故此时恰含两个因子 2。比较两侧赋值，只有 \\(b=2\\)，\\(c\\) 为不小于 3 的奇数，且 \\(a=1\\) 或 \\(a\\) 为偶数。\n\n显然 \\(S_{2a}(n)<S_a(n)^2\\)。另一方面，\n\\[\n S_a(j)^2-S_a(j-1)^2\n =j^a\\left(j^a+2\\sum_{i<j}i^a\\right)\n \\le j^a\\left(j^a+2j^{a-1}\\sum_{i<j}i\\right)=j^{2a+1}.\n\\]\n若 \\(a>1\\)，则 \\(j=2\\) 时已严格，求和给 \\(S_a(n)^2<S_{2a+1}(n)\\)。这与幂和随整数指数严格增加矛盾，因为相邻整数间无其他整数。若 \\(a=1\\)，上述每步取等，故 \\(c=3\\) 恰可行。对每个给定的 \\(n\\) 唯一三元组为 \\((1,2,3)\\)。若把 \\(n\\) 一并计入解，则全部四元组为 \\((1,2,3,8t+4)\\)，\\(t\\ge0\\) 为整数，四元组总数并不有限。",
+        "variant": "as_stated",
+        "knowledge": [
+          "二进制整除",
+          "夹逼",
+          "增量分解",
+          "严格比较"
+        ],
+        "prerequisites": [
+          "模4与模8运算",
+          "素因数分解",
+          "望远镜求和",
+          "等差数列求和"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 algebra_100_problems.tex 第 34 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.034",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "二进制整除",
+      "夹逼",
+      "增量分解",
+      "严格比较"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.algebra100.035",
@@ -1237,7 +1845,8 @@
     "canonical_candidate_id": "lecture24.algebra100.035",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "review_check": "导数界未写区间。若要求全实轴，n=2 且 π₂(x)=1−x² 满足原假设，但在 x=2 处导数绝对值为 4>2。需确认区间和 n 的下限。"
   },
   {
     "id": "lecture24.algebra100.036",
@@ -1515,7 +2124,8 @@
     "canonical_candidate_id": "lecture24.algebra100.041",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "review_check": "两列各自恒定时 A=B=1，原稿系数为 0/0。参看 algebra100.041 的单列约定。"
   },
   {
     "id": "lecture24.algebra100.042",
@@ -1563,8 +2173,8 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "linked_variant",
+    "retrieval_scope": "linked_reference",
     "official_identity_status": "unverified",
     "approved_proofs": [],
     "original_source": null,
@@ -1573,7 +2183,9 @@
     "canonical_candidate_id": "lecture24.algebra100.043",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "primary_reference": "algebra100.043",
+    "reference_review": "v2.36.0 对照 TeX 43 与教学修订 PDF 43。素数范围、递推初值、求和上下限、系数平方、16 的幂及模数一致。只引用已有证明。"
   },
   {
     "id": "lecture24.algebra100.044",
@@ -1602,7 +2214,8 @@
     "canonical_candidate_id": "lecture24.algebra100.044",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "review_check": "只消去 xx 与 yy 时可参看 algebra100.044。若附加 (xy)³=1，n=3 时展开中的 xyxyxy 也贡献常数，题给前两例无法排除这种关系。"
   },
   {
     "id": "lecture24.algebra100.045",
@@ -1740,17 +2353,49 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.047.proof.01",
+        "statement": "设 \\(x_1=0,\\ x_2=1,\\ x_{n+1}=(1+1/n)x_n-x_{n-1}\\)（\\(n\\ge2\\)），证明 \\(x_n^2\\le8n/(3n+1)\\)。",
+        "proof": "令 \\(a_n=1+1/n\\)，\\(Q_a(u,v)=u^2+v^2-auv\\)。直接展开得 \\(Q_a(v,av-u)=Q_a(u,v)\\)。又当 \\(1<a<2\\) 时，\n\\[\n \\frac{Q_a(u,v)}{2-a}=\\frac{(u+v)^2}{4}\n   +\\frac{2+a}{4(2-a)}(u-v)^2\n\\]\n随 \\(a\\) 不减。因此对 \\(n\\ge2\\)，量 \\(E_n=Q_{a_n}(x_n,x_{n+1})/(2-a_n)\\) 满足\n\\[\n E_{n+1}=\\frac{Q_{a_{n+1}}(x_n,x_{n+1})}{2-a_{n+1}}\\le E_n,\\qquad\n E_2=\\frac{Q_{3/2}(0,1)}{2-3/2}=2 .\n\\]\n再配方\n\\[\n Q_a(u,v)=(v-au/2)^2+(1-a^2/4)u^2\n\\]\n得 \\((2+a_n)x_n^2/4\\le E_n\\le2\\)。代入即得结论，\\(n=1\\) 显然。",
+        "variant": "as_stated",
+        "knowledge": [
+          "二次型",
+          "能量单调",
+          "平方配方",
+          "线性递推"
+        ],
+        "prerequisites": [
+          "二次式展开",
+          "和差平方",
+          "分式单调性",
+          "配方"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 algebra_100_problems.tex 第 47 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.047",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "二次型",
+      "能量单调",
+      "平方配方",
+      "线性递推"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.algebra100.048",
@@ -1769,10 +2414,36 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.048.proof.01",
+        "statement": "设正整数 \\(q\\) 不是完全立方数，\\(\\|x\\|\\) 表示到最近整数的距离。证明存在 \\(C>0\\)，使每个正整数 \\(n\\) 满足 \\(\\|nq^{1/3}\\|+\\|nq^{2/3}\\|\\ge C/\\sqrt n\\)。",
+        "proof": "令 \\(\\alpha=\\sqrt[3]q,\\ \\omega=e^{2\\pi i/3}\\)，取 \\(a,b\\) 分别为 \\(n\\alpha,n\\alpha^2\\) 的最近整数，记 \\(\\delta=a-n\\alpha,\\ \\varepsilon=b-n\\alpha^2\\)。由三次恒等式，\n\\[\n (b+a\\alpha+n\\alpha^2)|b+\\omega a\\alpha+\\omega^2n\\alpha^2|^2\n =b^3+a^3q+n^3q^2-3abnq .\n\\]\n左边的实因子为正，复因子若为零，比较虚部得 \\(a=n\\alpha\\)，与正整数 q 非完全立方从而 \\(\\alpha\\) 无理矛盾。故右边是正整数，至少为 1。\n又因 \\(1+\\omega+\\omega^2=0\\)，复因子的模至多\n\\[\n |\\varepsilon+\\omega\\alpha\\delta|\\le\\alpha(|\\varepsilon|+|\\delta|).\n\\]\n实因子不超过 \\(3n\\alpha^2+(1+\\alpha)/2\\le4n\\alpha^2\\)。于是\n\\[\n \\|n\\alpha\\|+\\|n\\alpha^2\\|\\ge\\frac1{2\\alpha^2\\sqrt n}.\n\\]\n这里使用的是到最近整数的距离，保留与其他题源中小数部分版本的区别。",
+        "variant": "as_stated",
+        "knowledge": [
+          "三次恒等式",
+          "单位根",
+          "代数整数范数",
+          "同时逼近"
+        ],
+        "prerequisites": [
+          "最近整数",
+          "立方根的无理性",
+          "三次单位根",
+          "复数模",
+          "三次因式分解"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 algebra_100_problems.tex 第 48 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
@@ -1788,7 +2459,14 @@
         "relation": "notation_or_statement_variant",
         "comparison": "2018 CMO候选使用小数部分，讲义明确使用到最近整数的距离。两者不相同。"
       }
-    ]
+    ],
+    "tags": [
+      "三次恒等式",
+      "单位根",
+      "代数整数范数",
+      "同时逼近"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.algebra100.049",
@@ -1807,17 +2485,49 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.049.proof.01",
+        "statement": "设 \\(n\\ge2\\)，\\(p(x)=x^n+\\sum_{l=0}^{n-1}a_l x^l\\) 为实系数多项式，正整数 \\(k\\) 满足 \\((x-1)^{k+1}\\mid p(x)\\)。证明 \\(\\sum_{l=0}^{n-1}|a_l|>1+2k^2/n\\)。",
+        "proof": "写 \\(a_n=1\\)。由 \\(p^{(j)}(1)=0\\)（\\(0\\le j\\le k\\)），有\n\\[\n \\sum_{l=0}^n a_l l(l-1)\\cdots(l-j+1)=0.\n\\]\n空积为 1。这些下降阶乘按次数首一，张成次数至多 \\(k\\) 的多项式，故对所有这样的 \\(Q\\) 有 \\(Q(n)=-\\sum_{l<n}a_l Q(l)\\)。\n\n定义 \\(T_0=1,T_1=x,T_{j+1}=2xT_j-T_{j-1}\\)，取 \\(Q(t)=T_k(2t/(n-1)-1)\\)。因 \\(T_k(\\cos u)=\\cos(ku)\\)，对 \\(0\\le l<n\\) 均有 \\(|Q(l)|\\le1\\)。对 \\(x=1+h,\\ h>0\\)，记 \\(D_j=T_j(x)-T_{j-1}(x)\\)。由 \\(D_1=h\\)，\n\\(D_{j+1}=D_j+2hT_j(x)\\)，归纳得 \\(T_j(x)\\ge1,\\ D_j\\ge(2j-1)h\\)，因而 \\(T_k(1+h)\\ge1+k^2h\\)。于是\n\\[\n \\sum_{l<n}|a_l|\\ge Q(n)\\ge1+\\frac{2k^2}{n-1}>1+\\frac{2k^2}{n}.\n\\]",
+        "variant": "as_stated",
+        "knowledge": [
+          "根的重数",
+          "二项矩",
+          "线性递推",
+          "严格不等式"
+        ],
+        "prerequisites": [
+          "多项式求导",
+          "降阶消元",
+          "余弦加法公式",
+          "递推归纳"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.35.0 AI 数学复导，核对 algebra_100_problems.tex 第 49 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.049",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "根的重数",
+      "二项矩",
+      "线性递推",
+      "严格不等式"
+    ],
+    "research_batch": "v2.35.0-342-batch-07"
   },
   {
     "id": "lecture24.algebra100.050",
@@ -1892,17 +2602,50 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.051.proof.01",
+        "statement": "设 \\(n>2\\) 为整数，\\(x_1,\\ldots,x_n\\) 为互异实数。证明 \\(\\sum_{i<j}((x_i-x_j)^{-2}+(x_i-x_j)^2)\\ge\\frac{n(n-1)}2\\sqrt{2n}\\)。",
+        "proof": "令 \\(A=\\sum_{i<j}(x_i-x_j)^2,\\ B=\\sum_{i<j}(x_i-x_j)^{-2}\\)，\n\\(u_i=\\sum_{j\\ne i}1/(x_i-x_j)\\)，\\(\\bar x=\\sum_i x_i/n\\)。\n把有向项按无序对合并，得\n\\[\n \\sum_i u_i=0,\\qquad \\sum_i(x_i-\\bar x)u_i=\\binom n2 .\n\\]\n展开 \\(\\sum_i u_i^2\\)，平方项共为 \\(2B\\)。每组三个不同数 \\(a,b,c\\) 对应的交叉项之和为零，因为\n\\[\n \\frac1{(a-b)(a-c)}+\\frac1{(b-c)(b-a)}+\\frac1{(c-a)(c-b)}=0\n\\]\n通分后分子为三个循环差的和。又 \\(A=n\\sum_i(x_i-\\bar x)^2\\)，故柯西给\n\\[\n \\binom n2^2\\le (A/n)\\,2B.\n\\]\n于是 \\(A+B\\ge2\\sqrt{AB}\\ge\\binom n2\\sqrt{2n}\\)。由两步等号条件，取等当且仅当每个 \\(u_i=\\sqrt{2n}(x_i-\\bar x)\\)：正比例来自内积为正，比例常数由 \\(A=B\\) 算出，反之代回即可。",
+        "variant": "as_stated",
+        "knowledge": [
+          "三元引理",
+          "交叉项符号",
+          "中心化",
+          "柯西不等式"
+        ],
+        "prerequisites": [
+          "分式通分",
+          "无序对计数",
+          "平方和展开",
+          "柯西不等式",
+          "算术几何平均不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.35.0 AI 数学复导，核对 algebra_100_problems.tex 第 51 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.051",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "三元引理",
+      "交叉项符号",
+      "中心化",
+      "柯西不等式"
+    ],
+    "research_batch": "v2.35.0-342-batch-07"
   },
   {
     "id": "lecture24.algebra100.052",
@@ -1986,7 +2729,8 @@
     "canonical_candidate_id": "lecture24.algebra100.053",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "review_check": "需明确素数量词及 ord 的定义。若要求每个 n 与每个 p 都有 p 不整除 nP(n)，取 n=p 即矛盾。若只讨论互素的 (n,p) 对，应将限制写成前提。"
   },
   {
     "id": "lecture24.algebra100.054",
@@ -2061,17 +2805,49 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.055.proof.01",
+        "statement": "设 \\(T_0=0,\\ T_1=T_2=1,\\ T_{n+3}=T_{n+2}+T_{n+1}+T_n\\)。证明存在无穷多个正整数 \\(n\\) 满足 \\(n\\mid T_n\\)。",
+        "proof": "取列向量 \\(v_j=(T_j,T_{j+1},T_{j+2})^t\\)，则 \\(v_{j+1}=Mv_j\\)，其中\n\\[\n M=\\begin{pmatrix}0&1&0\\\\0&0&1\\\\1&1&1\\end{pmatrix}.\n\\]\n由递推可直接算出\n\\[\n M^{13}=\\begin{pmatrix}274&423&504\\\\504&778&927\\\\927&1431&1705\\end{pmatrix}\\equiv I\\pmod3.\n\\]\n若 \\(U=I+3^aD\\)，\\(a\\ge1\\)，展开 \\(U^3\\) 可得 \\(U^3\\equiv I\\pmod{3^{a+1}}\\)。故 \\(M^{13\\cdot3^k}\\equiv I\\pmod{3^{k+1}}\\)，从而 \\(3^k\\mid T_{13\\cdot3^k}\\)。\n\n还须处理因子 13。由递推取模，计算可得 \\(v_{39}\\equiv(0,12,2)^t,\\ v_{168}\\equiv(0,1,1)^t=v_0\\pmod{13}\\)。为便于复算，可从 \\(v_0\\) 开始每次将 \\((a,b,c)\\) 替换成 \\((b,c,(a+b+c)\\bmod13)\\)。所以 168 是模 13 的一个周期。又 \\(3^7\\equiv3\\pmod{168}\\)，故对所有 \\(k=6s+1,\\ s\\ge0\\) 有 \\(13\\cdot3^k\\equiv39\\pmod{168}\\)。于是 \\(13\\mid T_{13\\cdot3^k}\\)。两个因子互素，取 \\(n=13\\cdot3^{6s+1}\\) 就得到无穷多组解。",
+        "variant": "as_stated",
+        "knowledge": [
+          "线性递推",
+          "周期",
+          "二项式展开",
+          "互素整除"
+        ],
+        "prerequisites": [
+          "矩阵乘法",
+          "同余",
+          "二项式定理",
+          "互素整除"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.35.0 AI 数学复导，核对 algebra_100_problems.tex 第 55 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.055",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "线性递推",
+      "周期",
+      "二项式展开",
+      "互素整除"
+    ],
+    "research_batch": "v2.35.0-342-batch-07"
   },
   {
     "id": "lecture24.algebra100.056",
@@ -2166,17 +2942,44 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.058.proof.01",
+        "statement": "设 $n$ 是大于 $2$ 的正整数, $x_i (i = 1,2,\\cdots,n)$ 是非负实数, 满足任意两个个数不能同时为 $0$, 求证\n\\[\n(n-2) \\sum_{1 \\le i < j \\le n} \\frac{1}{x_i^2 + x_j^2} + 8 \\sum_{1 \\le i < j < k \\le n} \\frac{1}{x_i^2 + x_j^2 + x_k^2} \\ge 6 \\sum_{1 \\le i < j < k \\le n} \\frac{1}{x_ix_j + x_jx_k + x_ix_k}\n\\]",
+        "proof": "把第一项分到所有无序三元组，每对恰出现 \\(n-2\\) 次。对一组三数 \\(a,b,c\\)，齐次归一为和 1，记 \\(q=ab+bc+ca,\\ r=abc,\\ A=1-2q\\)，以及 \\(u=a^2+b^2,v=b^2+c^2,w=c^2+a^2\\)，均有 \\(q,A,u,v,w>0\\)。\n若 \\(q\\ge1/4\\)，则 \\(A\\le2q\\)。柯西给出 \\(\\sum1/u+8/A\\ge 25/(2A)>6/q\\)，这里求和遍历 \\(u,v,w\\)。\n若 \\(q<1/4\\)，将目标差乘以 \\(Aq uvw\\)。用 \\(uv+vw+wu=A^2+q^2-2r,\\ uvw=A(q^2-2r)-r^2\\) 展开，所得为\n\\[\nq(1-2q)(1-5q)^2+6(1-2q)(2-7q)r+(6-20q)r^2\\ge0.\n\\]\n故每组三元式成立，相加即得。三元等号恰在一数为零、另两数乘积为其和的平方的五分之一时成立。",
+        "variant": "as_stated",
+        "knowledge": [
+          "分式柯西",
+          "等号分类"
+        ],
+        "prerequisites": [
+          "齐次化",
+          "柯西不等式",
+          "对称多项式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 algebra_100_problems.tex 第 58 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.058",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "分式柯西",
+      "等号分类"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.algebra100.059",
@@ -2250,17 +3053,48 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.060.proof.01",
+        "statement": "设 $n \\ge 3$ 是给定的正整数, 且 $x_i \\ge 0 (i = 1,2,\\cdots,n)$, 且 $x_1 + x_2 + \\cdots + x_n = 1$, 试求\n\\[\nF = x_1^3x_2^2 + x_2^3x_3^2 + \\cdots + x_n^3x_1^2 + n^{2(n-1)} x_1^3x_2^3\\cdots x_n^3\n\\]\n的最大可能值",
+        "proof": "答案为 \\(C=108/3125\\)。下文按王永喜合订本第 47 页第 096 题的分区思路复核并补出估计细节。记 \\(B=n^{2n-2}(\\prod x_i)^3,\\ s=\\max(x_i+x_{i+1})\\)。均值不等式施于三个 a/3 与两个 b/2 给出 \\(a^3 b^2\\le C(a+b)^5\\)。若 \\(s\\le4/5\\)，则\n\\(F\\le 2Cs^4+n^{-n-2}\\le2C(4/5)^4+1/243<C\\)，这里所有相邻和的总和为 2。\n否则循环移位使 \\(x_1=x,x_2=y,x+y=s\\)。若 \\(u=1-s=0\\)，只有该边可能贡献，结论成立。以下 \\(0<u<1/5\\)。记 \\(v=y/s\\)。第 2 边贡献至多 \\(y^3u^2\\)，其余从第 3 边开始的贡献至多 \\(s^2\\sum_{i\\ge3}x_i^3\\le s^2u^3\\)，故两者合计至多 \\((v^3+1/4)s^3u^2\\)。\n由 \\(xy\\le s^2/4\\) 及余下 n−2 项的均值不等式，\n\\[\n B\\le\\frac{s^6u^3}{64}\\,\\frac{n^{2n-2}u^{3(n-3)}}{(n-2)^{3(n-2)}}\\le\\frac{81}{64}s^6u^3\\le\\frac3{20}s^3u^2 .\n\\]\n中间分式对 n=3 为 81；当 n≥4，\\(n^2/(n-2)^3\\le2\\)（分子写成 \\((n-2)^2(1+2/(n-2))^2\\)），分式至多 \\(n^2 2^{n-2}/125^{n-3}\\)，首值 64/125，此后相邻比至多 \\(2(5/4)^2/125<1\\)。末步用 \\(s^3u\\le27/256\\)。\n由 \\(s^{-j}\\ge1+ju\\)，得\n\\((1-s^5)/(s^3u)=s+1+s^{-1}+s^{-2}+s^{-3}\\ge5+5u\\ge30u\\)。\n若 v≤4/5，则 \\(v^3+1/4+3/20<1\\)，故 \\(F\\le Cs^5+(1-s^5)/30<C\\)。若 v>4/5，则 \\(x<s/5\\)，故\n\\(F\\le s^5/125+7(1-s^5)/150<C\\)，因为右侧随 \\(s^5\\) 递减，代入 \\((4/5)^5\\) 已严格小于 C。\n综上等号须 s=1，再由单边取等知恰为某一相邻有序对 (3/5,2/5)，其余均为零。",
+        "variant": "as_stated",
+        "knowledge": [
+          "循环边计数",
+          "均值比较",
+          "极值构型",
+          "等号分类"
+        ],
+        "prerequisites": [
+          "算术几何平均",
+          "等比求和",
+          "二项式不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.37.0 AI 数学复导，核对 algebra_100_problems.tex 第 60 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.060",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "循环边计数",
+      "均值比较",
+      "极值构型",
+      "等号分类"
+    ],
+    "research_batch": "v2.37.0-342-batch-09"
   },
   {
     "id": "lecture24.algebra100.061",
@@ -2308,17 +3142,46 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.062.proof.01",
+        "statement": "设 $\\{u_n\\}$ 是一个单调递增的数列, 满足 $u_0 = 0, p$ 是一个正整数, 求证\n\\[\n\\sum_{n=1}^N \\frac{(u_n - u_{n-1})^{p-1}(n-1)! A_n}{(n+p)!} \\ge 0\n\\]\n其中 $A_n = \\left(np - n + 1 + \\dfrac{n}{p}\\right)u_n - \\left(np - n + 1 + \\dfrac{n}{p} + p\\right)u_{n-1}$.",
+        "proof": "记 \\(d=u_n-u_{n-1},v=u_{n-1},w_n=(n-1)!/(n+p)!, C_n=(n+p)/p\\)。取 \\(T_0=0,\\ T_n=w_n C_n u_n^p/n^{p-1}\\)。原和第 \\(n\\) 项等于\n\\(w_n[(C_n+n(p-1))d^p-pvd^{p-1}]\\)。\n当 \\(n=1\\)，此项至少为 \\(T_1\\)。当 \\(n\\ge2\\)，由凸性\n\\((d+v)^p/n^{p-1}\\le d^p+v^p/(n-1)^{p-1}\\)，且\n\\(w_{n-1}C_{n-1}/w_n-C_n=(n+p)/(n-1)\\)。\n所以\n\\[\n(T_n-T_{n-1})/w_n\\le C_n d^p-(n+p)v^p/(n-1)^p.\n\\]\n由均值不等式 \\(pvd^{p-1}\\le n(p-1)d^p+v^p/n^{p-1}\\)，而 \\((n+p)/(n-1)^p\\ge1/n^{p-1}\\)。于是原项至少为 \\(T_n-T_{n-1}\\)，累加下界为 \\(T_N\\ge0\\)。\\(p=1\\) 时零次幂按常数 1 解释，交叉项估计为等式。",
+        "variant": "as_stated",
+        "knowledge": [
+          "凸性",
+          "均值比较",
+          "Abel分部求和"
+        ],
+        "prerequisites": [
+          "凸函数加权平均",
+          "算术几何平均",
+          "阶乘"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 algebra_100_problems.tex 第 62 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.062",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "凸性",
+      "均值比较",
+      "Abel分部求和"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.algebra100.063",
@@ -2337,17 +3200,44 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.063.proof.01",
+        "statement": "设 $n,m$ 是正整数, 且 $n \\ge 2m$, 设 $a_1 \\le a_2 \\le \\cdots \\le a_n$ 是正整数, 满足\n\\[\na_n < m + \\frac{1}{2m} \\left( \\sum_{i=1}^m \\binom{n}{2i}\\binom{2i}{i} \\right)\n\\]\n求证: 存在两组不同的数组 $(\\xi_1,\\xi_2,\\cdots,\\xi_n), (\\mu_1,\\mu_2,\\cdots,\\mu_n)$ 其元素均为 $0,1,2$ 且满足\n\\[\n\\sum_{i=1}^n \\xi_i = \\sum_{i=1}^n \\mu_i \\le 2m, \\qquad \\sum_{i=1}^n \\xi_i a_i = \\sum_{i=1}^n \\xi_i a_i\n\\]",
+        "proof": "原稿最后的加权等式左右同为 \\(\\sum \\xi_i a_i\\)，按字面取前两个不同的单位向量即可。以下另证更强命题：右端换成 \\(\\sum\\mu_i a_i\\) 仍成立。\n若有重复数，取相应两个单位向量。否则数列严格递增。取所有恰有 \\(i\\) 个 1 和 \\(i\\) 个 −1、其余为零的向量 \\(z\\)，其中 \\(1\\le i\\le m\\)，再加入零向量。非零向量数为题中括号内的和 \\(M\\)。正的 \\(i\\) 项之和至多为 \\(ia_n-i(i-1)/2\\)，被减去的 \\(i\\) 项之和至少为 \\(i(i+1)/2\\)，故\n\\[\n|z\\cdot a|\\le i(a_n-i)\\le m(a_n-m)\n\\]\n（因 \\(a_n\\ge n\\ge2m\\)）。整数值至多 \\(2m(a_n-m)+1<M+1\\) 种。于是有不同向量 \\(z,z'\\) 同值。把 \\(z-z'\\) 的正部及负部的绝对值分别取作 \\(\\xi,\\mu\\)。两者各坐标不超过 2，加权和相同，坐标和也相同且至多为 \\(m+m\\)，并且二者不同。",
+        "variant": "as_stated",
+        "knowledge": [
+          "抽屉原理",
+          "符号向量"
+        ],
+        "prerequisites": [
+          "组合数",
+          "抽屉原理",
+          "整数排序"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 algebra_100_problems.tex 第 63 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.063",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "抽屉原理",
+      "符号向量"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.algebra100.064",
@@ -2533,17 +3423,51 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.068.proof.01",
+        "statement": "若 $n,k$ 是任意给定的正整数, 假设 $P$ 是以首一系数的且次数为 $n$ 的复系数多项式构成的集合, 求\n\\[\n\\min_{F \\in P} \\left( |F(1)|^2 + |F(2)|^2 + \\cdots + |F(n+k+1)|^2 \\right)\n\\]\n的可能值.",
+        "proof": "设 \\(M=n+k+1\\)。平移为节点 \\(0,\\ldots,M-1\\)，记 \\(f(t)=F(t+1)\\)，\n\\(t^{\\underline n}=\\prod_{j=0}^{n-1}(t-j)\\)，\\(\\Delta U(t)=U(t+1)-U(t)\\)。\n置\n\\[\n U(t)=t^{\\underline n}(t-M)^{\\underline n},\\qquad\n Q(t)=\\frac{n!}{(2n)!}\\Delta^n U(t).\n\\]\n每次差分降一次且首项系数乘以原次数，故 \\(Q\\) 首一且次数为 \\(n\\)。\n\n对任意多项式 \\(g\\)，展开差分后令 \\(s=t+j\\)。因 \\(U\\) 在\n\\(0,\\ldots,n-1\\) 及 \\(M,\\ldots,M+n-1\\) 为零，所有移位和只剩同一段，故\n\\[\n \\sum_{t=0}^{M-1} g(t)\\Delta^n U(t)=\n (-1)^n\\sum_{s=n}^{M-1} U(s)\\sum_{j=0}^n(-1)^j\\binom nj g(s-j).\n\\]\n内和为 \\(n\\) 阶后向差分。取 \\(g=\\overline{f-Q}\\)（系数取共轭），次数不足 \\(n\\)，故交叉项消失。\n于是 \\(\\sum|f|^2=\\sum Q^2+\\sum|f-Q|^2\\)，求和均在上述节点。等号要求 \\(f=Q\\)，因为差的次数小于节点数。\n\n再取 \\(g=Q\\)，内和为 \\(n!\\)，又\n\\((-1)^n U(s)=(n!)^2\\binom sn\\binom{M+n-1-s}n\\)。故所求最小值为\n\\[\n \\frac{(n!)^4}{(2n)!}\\binom{M+n}{2n+1},\n \\qquad F(x)=Q(x-1)\\ \\text{唯一取到。}\n\\]\n最后的卷积将从 \\(0,\\ldots,M+n-1\\) 中选 \\(2n+1\\) 个数的方案按中位数 \\(s\\) 分类。",
+        "variant": "as_stated",
+        "knowledge": [
+          "有限差分",
+          "差分降次",
+          "正交分解",
+          "二项式系数",
+          "极值构造"
+        ],
+        "prerequisites": [
+          "有限差分",
+          "二项式定理",
+          "复数共轭与模平方",
+          "多项式根数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.35.0 AI 数学复导，核对 algebra_100_problems.tex 第 68 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.068",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "有限差分",
+      "差分降次",
+      "正交分解",
+      "二项式系数",
+      "极值构造"
+    ],
+    "research_batch": "v2.35.0-342-batch-07"
   },
   {
     "id": "lecture24.algebra100.069",
@@ -2562,17 +3486,45 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.069.proof.01",
+        "statement": "设 $a_1,a_2,\\cdots,a_n \\ne 0$ 的实数, 且满足\n\\[\na_1,a_2,\\cdots,a_n \\ge n - 1 - \\sqrt{n^2 - n + 1}, \\qquad a_1 + a_2 + \\cdots + a_n = n\n\\]\n求证\n\\[\n\\frac{1}{a_1^2} + \\frac{1}{a_2^2} + \\cdots + \\frac{1}{a_n^2} \\ge n\n\\]",
+        "proof": "全正时直接用凸性。否则设负项比例为 \\(r\\)，负项均值为 \\(-t\\)。有 \\(1/n\\le r<1,\\ 0<t\\le T=\\sqrt{n^2-n+1}-(n-1)\\le1\\)。正项均值为 \\((1+rt)/(1-r)\\)。在两侧分别用凸性，倒平方和除以 \\(n\\) 后与 1 的差至少为\n\\[\n\\frac r{t^2}+\\frac{(1-r)^3}{(1+rt)^2}-1\n=\\frac{r(1+t)^2}{t^2(1+rt)^2}\\big[1-2t+r(2t-t^2)\\big].\n\\]\n方括号随 \\(r\\) 增加，取 \\(1/n\\) 后为 \\((n-2(n-1)t-t^2)/n\\)，由 \\(t\\le T\\) 非负。等号为全 1，或 \\(n\\ge2\\) 时一个数为 \\(-T\\)，其余均为 \\((n+T)/(n-1)\\)。",
+        "variant": "as_stated",
+        "knowledge": [
+          "凸性",
+          "单调性",
+          "等号分类"
+        ],
+        "prerequisites": [
+          "凸函数加权平均",
+          "二次方程"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 algebra_100_problems.tex 第 69 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.069",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "凸性",
+      "单调性",
+      "等号分类"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.algebra100.070",
@@ -2591,17 +3543,50 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.070.proof.01",
+        "statement": "设 $a_i > 0 (i = 1,2,\\cdots,n)$, 设 $S_n = a_1 + a_2 + \\cdots + a_n$, 求证\n\\[\n\\sum_{k=1}^n \\left( \\frac{ka_k}{S_k} \\right)^\\alpha \\cdot \\frac{1}{a_k} \\le 2^\\alpha \\sum_{k=1}^n \\frac{1}{a_k}\n\\]\n其中 $0 \\le \\alpha \\le 2$",
+        "proof": "记 \\(H=\\sum 1/a_k,\\ T=\\sum k^2a_k/S_k^2,\\ U=\\sum k/S_k\\)。\n当 \\(k\\ge2\\) 时直接配方得到\n\\[\n \\frac{2k}{S_k}+\\frac{(k-1)^2}{S_{k-1}}-\\frac{k^2}{S_k}\n -\\frac{k^2a_k}{S_k^2}\n =\\frac1{S_{k-1}}\\left(k-1-\\frac{kS_{k-1}}{S_k}\\right)^2.\n\\]\n\\(k=1\\) 时去掉含 \\(S_0\\) 的项，左边为零。相加并用柯西得\n\\[\n T+\\frac{n^2}{S_n}\\le 2U\n =2\\sum\\frac{k\\sqrt{a_k}}{S_k}\\frac1{\\sqrt{a_k}}\\le2\\sqrt{TH}.\n\\]\n故 \\(T<4H\\)。以 \\(1/(Ha_k)\\) 为权，记 \\(b_k=ka_k/S_k\\)。\n若 \\(0<\\alpha\\le2\\)，由幂平均\n\\[\n \\frac1H\\sum\\frac{b_k^\\alpha}{a_k}\n \\le(T/H)^{\\alpha/2}<2^\\alpha.\n\\]\n若 \\(\\alpha=0\\) 则恒等。\n常数仍是对所有长度的最佳常数。取 \\(a_k=k\\)，则 \\(b_k=2k/(k+1)\\to2\\)。\n任意固定前缀在权重 \\(1/(kH)\\) 中的占比趋零，因为调和和发散。其余项 \\(b_k^\\alpha\\) 可一致地任意接近 \\(2^\\alpha\\)，从而加权平均趋于该值。",
+        "variant": "as_stated",
+        "knowledge": [
+          "前缀和",
+          "望远镜",
+          "平方余量",
+          "柯西",
+          "最佳常数"
+        ],
+        "prerequisites": [
+          "加权幂平均",
+          "平方展开",
+          "柯西不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.35.0 AI 数学复导，核对 algebra_100_problems.tex 第 70 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.070",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "前缀和",
+      "望远镜",
+      "平方余量",
+      "柯西",
+      "最佳常数"
+    ],
+    "research_batch": "v2.35.0-342-batch-07"
   },
   {
     "id": "lecture24.algebra100.071",
@@ -2823,17 +3808,46 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.076.proof.01",
+        "statement": "设数列 $\\{a_n\\}$, 满足 $a_n \\ge 0$, 且\n\\[\n\\frac{a_{i-1} + a_{i+1}}{2} \\le a_i, \\quad i = 1,2,\\cdots,n-1\n\\]\n其中 $a_0 = 0$ 求证: 存在一个大于 $0$ 的正常数 $c$, 使得对任意正正整数 $n$ 有\n\\[\n\\left( \\sum_{k=1}^n a_k \\right)^2 \\ge \\frac{3n-c}{4} \\sum_{k=1}^n a_k^2\n\\]",
+        "proof": "取 \\(N=n+1\\)，补 \\(a_N=0\\)。因 \\(a_n\\ge0\\)，原末端斜率可能在补点处上升，例如 \\(a_n=0<a_{n-1}\\)，不能直接把补点后的折线当作凹线。故改在原区间 \\([0,n]\\) 分解。\n当 \\(n\\ge2\\)，令 \\(T_j\\) 是通过 \\((0,0),(j,1),(n,0)\\) 的两段折线，\\(1\\le j<n\\)，另取 \\(T_n(k)=k/n\\)。在各整数点，\n\\[\na=\\sum_{j=1}^{n-1}\\frac{j(n-j)}n(2a_j-a_{j-1}-a_{j+1})T_j+a_nT_n.\n\\]\n两边端值相同，各内点的斜率下降量相同，故恒等；所有系数非负。\n内点三角形有 \\(\\sum T_j=n/2,\\ \\sum T_j^2=n/3+(1/j+1/(n-j))/6\\le(n+1)/3\\)，由平方和公式即得。因此 \\((\\sum T_j)^2/\\sum T_j^2\\ge3n^2/(4(n+1))\\ge(3n-3)/4\\)。末端直线的比值为 \\(3n(n+1)/(2(2n+1))\\ge3n/4\\)。\n分别对每个基向量写 \\(\\sqrt{(3n-3)/4}\\|T_j\\|_2\\le\\sum T_j\\)，乘以非负系数后相加，用欧氏范数三角不等式即可。\\(n=1\\) 直接成立，故可取 \\(c=3\\)。",
+        "variant": "as_stated",
+        "knowledge": [
+          "凹性",
+          "三角不等式",
+          "范数拆分"
+        ],
+        "prerequisites": [
+          "二阶差分",
+          "平方和公式",
+          "欧氏范数三角不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 algebra_100_problems.tex 第 76 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.076",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "凹性",
+      "三角不等式",
+      "范数拆分"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.algebra100.077",
@@ -2852,17 +3866,44 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.077.proof.01",
+        "statement": "设 $a_1,a_2,\\cdots,a_n$ 是正整数, 求证\n\\[\n\\sum_{k=1}^n \\frac{\\sqrt{a_k}}{1 + a_1 + a_2 + \\cdots + a_k} \\le \\sum_{k=1}^n \\frac{1}{k}\n\\]",
+        "proof": "令 \\(s_0=1,\\ s_k=1+\\sum_{i=1}^k a_i,\\ H_n=\\sum_{k=1}^n1/k\\)。柯西得\n\\[\n\\left(\\sum\\sqrt{a_k}/s_k\\right)^2\\le H_n\\sum k a_k/s_k^2.\n\\]\n又 \\(a_k/s_k^2<1/s_{k-1}-1/s_k\\)。于是第二因子小于\n\\(\\sum_{k=1}^n k(1/s_{k-1}-1/s_k)=\\sum_{k=1}^n1/s_{k-1}-n/s_n\\le H_n-n/s_n\\)，其中用了 \\(s_{k-1}\\ge k\\)。故原式严格成立。",
+        "variant": "as_stated",
+        "knowledge": [
+          "加权柯西",
+          "Abel分部求和"
+        ],
+        "prerequisites": [
+          "柯西不等式",
+          "前缀和",
+          "裂项"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 algebra_100_problems.tex 第 77 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.077",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "加权柯西",
+      "Abel分部求和"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.algebra100.078",
@@ -2936,17 +3977,48 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.079.proof.01",
+        "statement": "设 $x_i \\in R, i = 1,2,\\cdots,n$, 且 $p_i \\ge 0, i = 1,2,\\cdots,n$, 满足\n\\[\np_1 + p_2 + \\cdots + p_n = 1\n\\]\n定义\n\\[\nS_k = \\sum_{i=1}^n p_i x_i^k - \\left( \\sum_{i=1}^n p_i x_i \\right)^k\n\\]\n证明:\n\\[\nS_{2m} S_{2m+2} \\ge \\left( 1 - \\frac{1}{m(2m+1)} \\right) S_{2m+1}^2, \\quad m \\in N^+\n\\]",
+        "proof": "令 \\(\\mu=\\sum p_ix_i,\\ h_i=x_i-\\mu\\)。对整数 \\(k\\ge2\\)，将 \\(t\\mapsto(\\mu+th_i)^k\\)\n的二阶导数乘 \\(1-t\\) 在 \\([0,1]\\) 分部积分，再利用 \\(\\sum p_ih_i=0\\)，得\n\\[\n \\frac{S_k}{k(k-1)}=\\sum_i p_i h_i^2\\int_0^1(1-t)(\\mu+th_i)^{k-2}\\,dt.\n\\]\n设 \\(M_j\\) 为右端把指数改成 \\(j\\) 的值。在同一非负权下，对\n\\((\\mu+th_i)^{m-1}\\) 与 \\((\\mu+th_i)^m\\) 用柯西，有\n\\(M_{2m-2}M_{2m}\\ge M_{2m-1}^2\\)。还原后右边系数为\n\\[\n \\frac{(2m-1)(2m+2)}{2m(2m+1)}=1-\\frac1{m(2m+1)}.\n\\]\n若某个正权点 \\(x_i\\ne\\mu\\)，在该线段上两幂函数不可能成比例，故严格。其余情形所有正权点相同，恒取等。\n取两点 \\(1\\pm\\varepsilon\\) 等权，则对固定 \\(k\\ge2\\)，\n\\(S_k=\\binom k2\\varepsilon^2+O(\\varepsilon^4)\\)。\n令 \\(\\varepsilon\\to0^+\\)，左边乘积与奇数阶差平方的商趋向上述系数，故不能增大。",
+        "variant": "as_stated",
+        "knowledge": [
+          "中心化",
+          "交换求和",
+          "加权柯西",
+          "最佳常数"
+        ],
+        "prerequisites": [
+          "多项式积分",
+          "分部积分",
+          "加权柯西及等号"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.35.0 AI 数学复导，核对 algebra_100_problems.tex 第 79 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.079",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "中心化",
+      "交换求和",
+      "加权柯西",
+      "最佳常数"
+    ],
+    "research_batch": "v2.35.0-342-batch-07"
   },
   {
     "id": "lecture24.algebra100.080",
@@ -2965,17 +4037,49 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.080.proof.01",
+        "statement": "设 $x_i, y_i \\in R$, 且\n\\[\n\\sum_{i=1}^n x_i^2 = \\sum_{i=1}^n y_i^2 = 1, \\quad \\sum_{i=1}^n x_i = \\sum_{i=1}^n y_i = 0\n\\]\n求\n\\[\n\\sum_{1 \\le i < j \\le n} |x_i - x_j||y_i - y_j|\n\\]\n的最小值",
+        "proof": "可行时 \\(n\\ge2\\)，最小值为 \\(n/(n-1)\\)。给非空真子集 \\(A\\) 记 \\(u_A=1_A-|A|\\mathbf1/n\\)。将 \\(x\\) 从小到大排序，每个相邻间隙 \\(h\\) 对应其右侧的下标集 \\(A\\)。于是 \\(x=\\sum h u_A\\)，因为右边有相同的相邻差和零和。又对任意一对下标，所有分割的差同号或为零，故 \\(|x_i-x_j|=\\sum h|1_A(i)-1_A(j)|\\)。同样写 \\(y=\\sum l u_B\\)。\n令 \\(a,b,c,d\\) 依次为 \\(A\\cap B,A\\setminus B,B\\setminus A,(A\\cup B)^c\\) 的大小。两种分割都分开的无序点对数为 \\(D=ad+bc\\)。若 \\(c,d\\) 皆正，则 \\(D\\ge a+b\\)；若其中之一为零，则另一项为 \\(c+d\\)，且其乘数至少为 1，因为 \\(B\\) 和补集均非空。故 \\(D\\ge\\min(a+b,c+d)\\ge |A|(n-|A|)/(n-1)\\)。交换集合又得另一界，取几何平均得\n\\(D\\ge n\\|u_A\\|_2\\|u_B\\|_2/(n-1)\\)。\n按 \\(hl\\) 加权求和，两次用三角不等式，得原式至少为 \\(n\\|x\\|_2\\|y\\|_2/(n-1)\\)。取两个不同单点集的中心化向量各自单位化，只有这两个点间的点对有贡献，恰达下界。",
+        "variant": "as_stated",
+        "knowledge": [
+          "双计数",
+          "三角不等式",
+          "绝对值控制",
+          "极值构造"
+        ],
+        "prerequisites": [
+          "排序",
+          "相邻差",
+          "集合交并",
+          "欧氏范数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 algebra_100_problems.tex 第 80 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.080",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "双计数",
+      "三角不等式",
+      "绝对值控制",
+      "极值构造"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.algebra100.081",
@@ -2994,17 +4098,49 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.081.proof.01",
+        "statement": "设 $y_1,y_2,y_3,a_1,a_2,a_3$ 均是正实数, 且满足 $y_1y_2y_3 = a_1a_2a_3$ 和\n\\[\ny_1 + y_2 + y_3 \\ge a_1 + a_2 + a_3, \\qquad y_1y_2 + y_2y_3 + y_1y_3 \\ge a_1a_2 + a_2a_3 + a_1a_3\n\\]\n求证\n\\[\n(\\ln y_1)^2 + (\\ln y_2)^2 + (\\ln y_3)^2 \\ge (\\ln a_1)^2 + (\\ln a_2)^2 + (\\ln a_3)^2\n\\]",
+        "proof": "记 \\(P_x(t)=\\prod_{i=1}^3(t+x_i)\\)。由一次、二次初等对称式的比较和乘积相等，\n\\(P_y(t)\\ge P_a(t)>0\\) 对 \\(t>0\\) 成立。\n\n对实数 \\(b\\) 及 \\(R>|b|\\)，利用\n\\(\\ln(e^u+e^b)=\\max(u,b)+\\ln(1+e^{-|u-b|})\\)，有\n\\[\n \\int_{-R}^R\\ln(e^u+e^b)\\,du\n =\\frac{R^2}2+Rb+\\frac{b^2}2+\n \\int_{-R-b}^{R-b}\\ln(1+e^{-|v|})\\,dv.\n\\]\n末项的被积函数介于零与 \\(e^{-|v|}\\) 之间，因此当 \\(R\\to\\infty\\) 时趋于与 \\(b\\) 无关的有限常数。\n分别取 \\(b=\\ln y_i,\\ln a_i\\) 求和相减，乘积相等使一次项抵消，故\n\\[\n \\frac12\\sum_i[(\\ln y_i)^2-(\\ln a_i)^2]\n =\\lim_{R\\to\\infty}\\int_{-R}^R\\ln\\frac{P_y(e^u)}{P_a(e^u)}\\,du\\ge0 .\n\\]\n若任一系数比较严格，被积函数处处正，极限至少为其在固定区间上的正积分。否则两多项式相同，根的多重集相同。因此等号恰在两组正数互为排列时成立。",
+        "variant": "as_stated",
+        "knowledge": [
+          "初等对称式",
+          "对数换元",
+          "乘积约束",
+          "参数比较"
+        ],
+        "prerequisites": [
+          "多项式展开",
+          "对数恒等式",
+          "定积分",
+          "指数函数积分比较"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.35.0 AI 数学复导，核对 algebra_100_problems.tex 第 81 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.081",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "初等对称式",
+      "对数换元",
+      "乘积约束",
+      "参数比较"
+    ],
+    "research_batch": "v2.35.0-342-batch-07"
   },
   {
     "id": "lecture24.algebra100.082",
@@ -3116,17 +4252,46 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.084.proof.01",
+        "statement": "设 $x_i > 0, i = 1,2,\\cdots,n, n \\ge 3, x_{n+1} = x_1, s, m \\in R$, 满足 $s \\ge 1, m \\ge s + 1$, 求证\n\\[\n\\sum_{i=1}^n \\frac{x_i^m}{x_{i+1}^s} \\ge \\sum_{i=1}^n x_i^{m-s} + \\frac{4(x_1 - x_2)^2}{(m-s)\\sum_{i=1}^n x_i^{s+2-m}}\n\\]",
+        "proof": "写 \\(r=m-s\\ge1\\)。先证对 \\(t>0\\)\n\\[\nr t^r(t-1)-(t^r-1)\\ge(t-1)^2.\n\\]\n若 \\(t\\ge1\\)，由 \\(t^r-1\\le rt^{r-1}(t-1)\\) 即得。若 \\(t<1\\)，原式等价于 \\((2-t)t^{1-r}\\ge1+r(1-t)\\)，由凸性 \\(t^{1-r}\\ge1+(r-1)(1-t)\\) 即得。\n取 \\(t=x/y\\)。由 \\(t^s-1\\ge s(t-1)\\) 与上式，\n\\[\nx^r(t^s-1)\\ge\\frac{s}{r}\\big[x^r-y^r+y^{r-2}(x-y)^2\\big].\n\\]\n代入相邻两项并循环求和，幂差抵消。用柯西，\n\\(\\sum y^{r-2}(x-y)^2\\ge(\\sum |x-y|)^2/\\sum y^{2-r}\\)。从第一点到第二点的边与余下的返回路径分别贡献至少 \\(|x_1-x_2|\\) 的变差。再用 \\(s\\ge1\\) 即得，实际右端修正项可再乘 \\(s\\)。",
+        "variant": "as_stated",
+        "knowledge": [
+          "凸性",
+          "循环边计数",
+          "加权柯西"
+        ],
+        "prerequisites": [
+          "幂函数切线",
+          "柯西不等式",
+          "三角不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 algebra_100_problems.tex 第 84 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.084",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "凸性",
+      "循环边计数",
+      "加权柯西"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.algebra100.085",
@@ -3145,17 +4310,51 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.085.proof.01",
+        "statement": "对任意实数 $x_1,x_2,\\cdots,x_n$, 则一定存在正整数 $k \\in \\{1,2,\\cdots,n\\}$ 满足\n\\[\n\\sum_{i=1}^n \\{kx_i\\}\\big(1 - \\{kx_i\\}\\big) < \\frac{n+1}{6}\n\\]\n其中 $\\{x\\} = x - \\lfloor x \\rfloor$.",
+        "proof": "置 \\(N=n+1\\)，\\(g(t)=\\{t\\}(1-\\{t\\})\\)，故 \\(g(-t)=g(t)\\)。\n对固定实数 \\(x\\)，将 \\(0,\\{x\\},\\ldots,\\{(N-1)x\\}\\) 按非降次序记作 \\(u_1,\\ldots,u_N\\)，保留重复点，并延拓 \\(u_{j+N}=u_j+1\\)。\n对 \\(1\\le r<N\\) 令 \\(d_j=u_{j+r}-u_j\\)，则 \\(0\\le d_j\\le1,\\ \\sum_{j=1}^N d_j=r\\)，且两端点处也有 \\(g(d_j)=d_j(1-d_j)\\)。\n于是\n\\[\n \\sum_j g(d_j)=r-r^2/N-\\sum_j(d_j-r/N)^2\\le r-r^2/N.\n\\]\n对 r 求和得到所有有序异指标对。按原始下标差重新计数，每个正差 k 和负差 −k 各出现 \\(N-k\\) 次，故\n\\[\n 2\\sum_{k=1}^{N-1}(N-k)g(kx)\\le \\sum_{r=1}^{N-1}(r-r^2/N)=\\frac{N^2-1}{6}.\n\\]\n对所有 \\(x_i\\) 累加，再除以 \\(2\\sum_{k=1}^{N-1}(N-k)=N(N-1)\\)。至少一个 k 满足\n\\[\n \\sum_i g(kx_i)\\le \\frac{N^2-1}{6N}<\\frac N6 .\n\\]\n这同时给出比原题严格界小 \\(1/(6N)\\) 的统一上界。",
+        "variant": "as_stated",
+        "knowledge": [
+          "取整",
+          "循环平均",
+          "双计数",
+          "平方余量",
+          "严格上界"
+        ],
+        "prerequisites": [
+          "小数部分",
+          "循环换标",
+          "平方和公式",
+          "加权平均"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.35.0 AI 数学复导，核对 algebra_100_problems.tex 第 85 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.085",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "取整",
+      "循环平均",
+      "双计数",
+      "平方余量",
+      "严格上界"
+    ],
+    "research_batch": "v2.35.0-342-batch-07"
   },
   {
     "id": "lecture24.algebra100.086",
@@ -3241,17 +4440,51 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.088.proof.01",
+        "statement": "数列 $\\{c_n\\}, \\{d_n\\}$ 满足 $c_0 = 0, d_0 = 1$, 且满足递推关系\n\\[\n\\begin{cases}\n(n+1)c_n = nc_{n-1} + 2nd_{n-1} \\\\\nd_n = 2c_{n-1} + d_{n-1}\n\\end{cases}\n\\]\n.求证: $c_n, d_n$ 均是整数",
+        "proof": "令 \\(A=X^{-1}+1+X\\)，记 \\(D_n=[X^0]A^n,\\ C_n=[X^1]A^n\\)，均为整数。因 \\(A(X^{-1})=A(X)\\)，正负一次系数相同，故乘以 A 后\n\\[\n D_n=D_{n-1}+2C_{n-1}.\n\\]\n对 \\(n\\ge1\\) 置 \\(E=[X^2]A^{n-1}\\)。再看一次项，\n\\(C_n=D_{n-1}+C_{n-1}+E\\)。\n为了消去 E，对形式恒等式\n\\[\n X(A^n)'=n(X-X^{-1})A^{n-1}\n\\]\n取一次系数，得到 \\(C_n=n(D_{n-1}-E)\\)。\n前一个式子乘 n 再相加，恰得\n\\((n+1)C_n=nC_{n-1}+2nD_{n-1}\\)。\n初值 \\(C_0=0,D_0=1\\)，且题设从前一对值唯一确定后一对值，归纳可知 \\(c_n=C_n,d_n=D_n\\)，故均为整数。",
+        "variant": "as_stated",
+        "knowledge": [
+          "Laurent多项式",
+          "卷积递推",
+          "欧拉算子",
+          "对称性",
+          "二项式与系数提取"
+        ],
+        "prerequisites": [
+          "多项式乘法",
+          "整数幂求导",
+          "系数比较",
+          "归纳法"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.35.0 AI 数学复导，核对 algebra_100_problems.tex 第 88 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.088",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "Laurent多项式",
+      "卷积递推",
+      "欧拉算子",
+      "对称性",
+      "二项式与系数提取"
+    ],
+    "research_batch": "v2.35.0-342-batch-07"
   },
   {
     "id": "lecture24.algebra100.089",
@@ -3270,17 +4503,43 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.089.proof.01",
+        "statement": "设斐波那契数列 $F_1 = 1, F_2 = 1, F_n = F_{n-1} + F_{n-2}$, 求证\n\\[\n\\sqrt{\\frac{F_{n+3}}{F_n}} + \\sqrt{\\frac{F_n + F_{n+2}}{F_{n+1}}} > 1 + 2\\left( \\sqrt{\\frac{F_n}{F_{n+3}}} + \\sqrt{\\frac{F_{n+1}}{F_n + F_{n+2}}} \\right)\n\\]",
+        "proof": "置 \\(t=F_{n+1}/F_n>0\\)。由递推，左边两项分别为 \\(u=\\sqrt{1+2t},v=\\sqrt{1+2/t}\\)。于是 \\(uv=\\sqrt{5+2(t+1/t)}\\ge3\\)。左边减去右边的两倍倒数和为\n\\[\n(u+v)(1-2/(uv))\\ge2\\sqrt3/3>1.\n\\]\n故结论严格成立，包括 \\(t=1\\)。",
+        "variant": "as_stated",
+        "knowledge": [
+          "均值比较",
+          "严格不等式"
+        ],
+        "prerequisites": [
+          "斐波那契递推",
+          "算术几何平均"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 algebra_100_problems.tex 第 89 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.089",
     "collection_tags": [
       "Algebra 100 Problems"
-    ]
+    ],
+    "tags": [
+      "均值比较",
+      "严格不等式"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.functional.001",
@@ -7118,17 +8377,45 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.inequality_training.131.proof.01",
+        "statement": "设 \\(a,b,c>0,\\ a+b+c=1\\)。证明 \\(\\displaystyle\\sum_{\\rm cyc}\\frac1{bc+a+1/a}\\le\\frac{27}{31}\\)。",
+        "proof": "记 \\(q=ab+bc+ca,\\ r=abc,\\ K=1+r\\)。原式左边为 \\(F=\\sum u_a,\\ u_a=a/(K+a^2)\\)。\n因 \\(a,b<1\\)，\n\\[\n u_a-u_b=\\frac{(a-b)(K-ab)}{(K+a^2)(K+b^2)}\n\\]\n与 \\(a-b\\) 同号。于是 \\(3\\sum a^2u_a-F\\sum a^2=\\sum_{\\rm cyc}(a^2-b^2)(u_a-u_b)\\ge0\\)。\n由 \\(1=\\sum(K+a^2)u_a\\) 得 \\(F\\le3/(3+3r+\\sum a^2)\\)。\n再由\n\\[\n 1-4q+9r=\\sum_{\\rm cyc} a(a-b)(a-c)\\ge0\n\\]\n（设 \\(a\\ge b\\ge c\\)，前两项之和为 \\((a-b)^2(a+b-c)\\)，末项非负），\n可知 \\(\\sum a^2+3r\\ge2(1-q)/3\\ge4/9\\)，末步用 \\(q\\le1/3\\)，即平方差之和非负。\n故 \\(F\\le27/31\\)，且仅 \\(a=b=c=1/3\\) 取等。",
+        "variant": "as_stated",
+        "knowledge": [
+          "分母配平",
+          "排序",
+          "Schur不等式"
+        ],
+        "prerequisites": [
+          "同序数列乘积和",
+          "三元对称式展开"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 不等式基础真题训练题_131-140_深度解析.pdf 第 131 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-8a2723d687b34f16"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.inequality_training.131",
     "collection_tags": [
       "不等式基础真题训练"
-    ]
+    ],
+    "tags": [
+      "分母配平",
+      "排序",
+      "Schur不等式"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.inequality_training.132",
@@ -7212,17 +8499,45 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.inequality_training.133.proof.01",
+        "statement": "设 \\(a,b,c\\ge0\\)。证明 \\(\\displaystyle\\frac{(1+a^2)(1+b^2)(1+c^2)}{(1+a)(1+b)(1+c)}\\ge\\frac{1+abc}{2}\\)。",
+        "proof": "取三变量相同得到单变量估计。事实上对 \\(t\\ge0\\)，\n\\[\n 2(1+t^2)^3-(1+t)^3(1+t^3)=(t-1)^4(t^2+t+1)\\ge0.\n\\]\n设原式左边为 \\(F\\)，依次代入 \\(a,b,c\\) 并相乘，得 \\(8F^3\\ge(1+a^3)(1+b^3)(1+c^3)\\)。\n展开后用 \\(a^3+b^3+c^3\\ge3abc\\) 及 \\((ab)^3+(bc)^3+(ca)^3\\ge3(abc)^2\\)，\n右边至少为 \\((1+abc)^3\\)。取立方根即得结论。由单变量估计，等号当且仅当 \\(a=b=c=1\\)。",
+        "variant": "as_stated",
+        "knowledge": [
+          "因式分解",
+          "乘积估计",
+          "AM–GM"
+        ],
+        "prerequisites": [
+          "一元多项式因式分解",
+          "三项算术几何平均不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 不等式基础真题训练题_131-140_深度解析.pdf 第 133 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-8a2723d687b34f16"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.inequality_training.133",
     "collection_tags": [
       "不等式基础真题训练"
-    ]
+    ],
+    "tags": [
+      "因式分解",
+      "乘积估计",
+      "AM–GM"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.inequality_training.134",
@@ -7445,10 +8760,33 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "bank_statement_matched_not_official_scan",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.inequality_training.138.proof.01",
+        "statement": "设 \\(a,b,c,d\\) 为正实数。证明\n\\[\n\\frac{(a-b)(a-c)}{a+b+c}+\\frac{(b-c)(b-d)}{b+c+d}\n+\\frac{(c-d)(c-a)}{c+d+a}+\\frac{(d-a)(d-b)}{d+a+b}\\ge0,\n\\]\n并确定等号成立的条件。",
+        "proof": "记左边为 \\(T\\)，令 \\(s=a+b+c+d,\\ U=a-c,\\ V=b-d,\\ M=(s-d)(s-b),\\ N=(s-a)(s-c)\\)。\n由 \\(2(a-b)(a-c)=U^2+U(a+c-2b)\\)，将第一、三项配对时，除平方项外得到\n\\[\n U\\left(\\frac{a+c-2b}{s-d}-\\frac{a+c-2d}{s-b}\\right)=-3UV\\frac{a+c}{M}.\n\\]\n另两项循环移位，得到\n\\[\n 2T=U^2\\left(\\frac1{s-d}+\\frac1{s-b}\\right)+V^2\\left(\\frac1{s-a}+\\frac1{s-c}\\right)\n +3UV\\left(\\frac{b+d}{N}-\\frac{a+c}{M}\\right).\n\\]\n因 \\(M=s(a+c)+bd,\\ N=s(b+d)+ac\\)，括号中相减的两数都属于 \\((0,1/s)\\)，故差的绝对值小于 \\(1/s\\)。\n于是 \\(2T\\ge[2(U^2+V^2)-3|UV|]/s\\ge(U^2+V^2)/(2s)\\)。\n这迫使取零时 \\(U=V=0\\)，反之 \\(a=c,\\ b=d\\) 时各项均为零。",
+        "variant": "as_stated",
+        "knowledge": [
+          "配对",
+          "交叉项符号",
+          "加强界"
+        ],
+        "prerequisites": [
+          "循环求和",
+          "分式通分",
+          "二元平方不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 不等式基础真题训练题_131-140_深度解析.pdf 第 138 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-8a2723d687b34f16"
+        ]
+      }
+    ],
     "original_source": "IMOSL代数2008第7题",
     "original_bank_id": "加试:1293",
     "original_source_status": "bank_statement_matched",
@@ -7487,7 +8825,13 @@
         "source_aliases": [],
         "reverified_v210": true
       }
-    ]
+    ],
+    "tags": [
+      "配对",
+      "交叉项符号",
+      "加强界"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.inequality_training.139",
@@ -8032,17 +9376,48 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.inequality_training.148.proof.01",
+        "statement": "设 \\(a,b,c>0,\\ a+b+c=1\\)。证明 \\(\\displaystyle\\sum_{\\rm cyc}\\frac{a^2b^2}{c^3(a^2-ab+b^2)}\\ge\\frac3{ab+bc+ca}\\)。",
+        "proof": "令 \\(x=1/a,\\ y=1/b,\\ z=1/c\\)，记 \\(S=x+y+z,\\ Q=xy+yz+zx,\\ R=xyz\\)。\n因为 \\(Q/R=a+b+c=1\\)，右边是 \\(3R/S=3Q/S\\)。左边则为\n\\[\n F=\\sum_{\\rm cyc}\\frac{z^4}{z(x^2-xy+y^2)}\n \\ge \\frac{(x^2+y^2+z^2)^2}{SQ-6R},\n\\]\n其中各分母正，分母之和展开即为 \\(SQ-6R\\)，故可用分式柯西。\n又\n\\[\n (S^2-2Q)^2-S(SQ-6R)=\\sum_{\\rm cyc}x^2(x-y)(x-z)\\ge0.\n\\]\n确实，按对称性设 \\(x\\ge y\\ge z\\)，前两项合为 \\((x-y)[x^2(x-z)-y^2(y-z)]\\ge0\\)，末项非负。\n故 \\(F\\ge S\\ge3Q/S\\)，最后用 \\(S^2-3Q=\\tfrac12\\sum_{\\rm cyc}(x-y)^2\\)。\n取等要求 \\(x=y=z=3\\)，即 \\(a=b=c=1/3\\)，代回成立。",
+        "variant": "as_stated",
+        "knowledge": [
+          "倒数变换",
+          "分式柯西",
+          "Schur不等式",
+          "加强界"
+        ],
+        "prerequisites": [
+          "倒数代换",
+          "分式柯西不等式",
+          "对称式展开"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 不等式基础真题训练题_141-150_深度解析.pdf 第 148 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-3476e77224bd4f0e"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.inequality_training.148",
     "collection_tags": [
       "不等式基础真题训练"
-    ]
+    ],
+    "tags": [
+      "倒数变换",
+      "分式柯西",
+      "Schur不等式",
+      "加强界"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.inequality_training.149",
@@ -8473,17 +9848,48 @@
         "text_fidelity": "pdf_text_layer_non_authoritative"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.inequality_training.196.proof.01",
+        "statement": "设 \\(n\\) 为正整数，\\(a_i>0\\ (1\\le i\\le n)\\)，且 \\(\\prod_{i=1}^n a_i=1\\)。证明 \\(\\displaystyle\\sum_{i=1}^n\\frac{a_i}{\\sqrt{a_i^4+3}}\\le\\frac12\\sum_{i=1}^n\\frac1{a_i}\\)。",
+        "proof": "由 \\(a^4+3-(a+1)^2=(a-1)^2(a^2+2a+2)\\ge0\\)，令 \\(b_i=1/a_i,\\ B=\\sum b_i\\)，则原左边不超过 \\(\\sum 1/(1+b_i)\\)。\n对 \\(b>0\\)，有\n\\[\n \\frac1{1+b}=\\frac12+\\frac{1-b}4+\\frac{(b-1)^2}{4(1+b)}\n \\le\\frac12+\\frac{1-b}4+\\frac{(\\sqrt b-1)^2}{2},\n\\]\n因为 \\((\\sqrt b+1)^2\\le2(1+b)\\)。\n由 \\(\\prod b_i=1\\) 及均值不等式，\\(B\\ge n,\\ \\sum\\sqrt{b_i}\\ge n\\)，故\n\\(\\sum(\\sqrt{b_i}-1)^2=B+n-2\\sum\\sqrt{b_i}\\le B-n\\)。\n合并可得\n\\[\n \\sum_i\\frac1{1+b_i}\\le\\frac n2+\\frac{n-B}4+\\frac{B-n}2\n =\\frac{n+B}4\\le\\frac B2 .\n\\]\n第一步即要求所有 \\(a_i=1\\) 才能取等，代回确实成立。",
+        "variant": "as_stated",
+        "knowledge": [
+          "乘积约束",
+          "倒数变换",
+          "平方余量",
+          "AM–GM"
+        ],
+        "prerequisites": [
+          "根式比较",
+          "分式恒等变形",
+          "算术几何平均不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 不等式基础真题训练题_191-200_深度解析(1).pdf 第 196 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-864c3ee5673fce14"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.inequality_training.196",
     "collection_tags": [
       "不等式基础真题训练"
-    ]
+    ],
+    "tags": [
+      "乘积约束",
+      "倒数变换",
+      "平方余量",
+      "AM–GM"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.inequality_training.197",
@@ -8868,17 +10274,48 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.complex61_80.063.proof.01",
+        "statement": "设整数 \\(n\\ge2\\)，复数 \\(\\alpha_i\\) 满足 \\(|\\alpha_i|\\le1\\)。求 \\(\\sum_{i=1}^n|1+\\alpha_i|+|1+\\prod_{i=1}^n\\alpha_i|\\) 的最小值。",
+        "proof": "置 \\(b_i=-\\alpha_i,\\ p_0=1,\\ p_j=\\prod_{i=1}^j b_i\\)。奇数 \\(n\\) 时所有 \\(\\alpha_i=-1\\) 得 0；由各项非负，这也是唯一极小构型。\n偶数 \\(n\\) 时有\n\\[\n \\sum_i|1-b_i|+|1+p_n|\n \\ge\\sum_i|p_i-p_{i-1}|+|p_n+1|\\ge2.\n\\]\n第一步用 \\(|p_{i-1}|\\le1\\)，第二步是从 1 到 \\(-1\\) 的折线长度下界。\n若取等，则所有 \\(p_i\\) 沿实线段从 1 向 \\(-1\\) 单调行进。若存在第一个 \\(b_j\\ne1\\)，则 \\(b_j=p_j\\in[-1,1)\\)。\n当 \\(|p_j|<1\\) 时，第一步取等迫使所有后续 \\(b_i=1\\)；当 \\(p_j=-1\\) 时，路径已到终点，也有同一结论。\n反之，除至多一个 \\(\\alpha_i\\in[-1,1]\\) 外全为 \\(-1\\)，直接得到 2。因此偶数时最小值为 2，且上述构型穷尽等号。",
+        "variant": "as_stated",
+        "knowledge": [
+          "乘积约束",
+          "三角不等式",
+          "奇偶",
+          "等号分类"
+        ],
+        "prerequisites": [
+          "复数乘法与模",
+          "线段距离",
+          "三角不等式的取等条件"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 第61-80题_对话详细解答_原文版.pdf 第 63 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-35f4139e7665f6f4"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.complex61_80.063",
     "collection_tags": [
       "第61–80题讲义"
-    ]
+    ],
+    "tags": [
+      "乘积约束",
+      "三角不等式",
+      "奇偶",
+      "等号分类"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.complex61_80.064",
@@ -8958,17 +10395,48 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.complex61_80.065.proof.01",
+        "statement": "求所有复参数 \\(a,b\\)，其中 \\(a\\ne0\\)，使 \\(z^4-az^3-bz-1=0\\) 的任意复根 \\(w\\) 均满足 \\(|a-w|\\ge|w|\\)。",
+        "proof": "把计重的四个根除以 \\(a\\)，得 \\(t_j=u_j+iv_j\\)。韦达定理和二次项系数为零给出\n\\(\\sum t_j=1,\\ \\sum_{i<j}t_it_j=0\\)，故 \\(\\sum t_j^2=1\\)。\n由 \\(|1-t_j|\\ge|t_j|\\) 知 \\(s_j=1/2-u_j\\ge0\\)，且 \\(\\sum s_j=1\\)。\n比较平方和实部，得到\n\\[\n 1=\\sum(u_j^2-v_j^2)=\\sum s_j^2-\\sum v_j^2,\n \\qquad 0=2\\sum_{i<j}s_is_j+\\sum_jv_j^2.\n\\]\n所以 \\(v_j=0\\)，恰一个 \\(s_j=1\\)，其余为零。\n故多项式必为 \\((z+a/2)(z-a/2)^3=z^4-az^3+(a^3/4)z-a^4/16\\)，\n即 \\(a^4=16,\\ b=-a^3/4\\)。反过来这些参数给出上述分解，两种根均符合距离条件。\n答案为 \\((2,-2),(-2,2),(2i,2i),(-2i,-2i)\\)。",
+        "variant": "as_stated",
+        "knowledge": [
+          "实部",
+          "对称量",
+          "平方和分解",
+          "根位置"
+        ],
+        "prerequisites": [
+          "韦达定理",
+          "复数实部与模",
+          "平方和展开"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 第61-80题_对话详细解答_原文版.pdf 第 65 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-35f4139e7665f6f4"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.complex61_80.065",
     "collection_tags": [
       "第61–80题讲义"
-    ]
+    ],
+    "tags": [
+      "实部",
+      "对称量",
+      "平方和分解",
+      "根位置"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.complex61_80.066",
@@ -8998,10 +10466,34 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.complex61_80.066.proof.01",
+        "statement": "三个复数满足 \\(|z_j|<1,\\ z_1+z_2+z_3=0\\)。求使 \\(|z_1^2+z_2^2+z_3^2|^2+|z_1z_2z_3|^2<\\lambda\\) 恒成立的最小正实数 \\(\\lambda\\)。",
+        "proof": "令 \\(r_i=|z_i|^2\\)。当 \\(i,j,k\\) 两两不同时，\\(2\\Re(z_i\\bar z_j)=r_k-r_i-r_j\\)。\n将 \\(2\\Re(u^2)=4(\\Re u)^2-2|u|^2\\) 用于模平方展开中的交叉项，得到\n\\[\n \\left|\\sum z_i^2\\right|^2=\\sum r_i^2+\n \\sum_{i<j}\\big[(r_k-r_i-r_j)^2-2r_ir_j\\big]\n =2\\sum_{i<j}(r_i-r_j)^2 .\n\\]\n更一般地给乘积项乘上系数 \\(c\\ge0\\)。于是目标为\n\\(F=2\\sum_{i<j}(r_i-r_j)^2+c r_1r_2r_3\\)。\n在放宽的立方体 \\([0,1]^3\\) 上它对每个坐标严格凸，非顶点至少有一个内坐标，改到某个端点可严格增大。\n顶点按 1 的个数从 0 到 3 依次得 \\(0,4,4,c\\)。原域只含其中的原点，故 \\(F<\\max(4,c)\\)。\n取 \\(0<t<1\\)，两组零和构型 \\((t,-t,0)\\) 和 \\(t(1,\\omega,\\omega^2)\\)，\n其中 \\(\\omega=e^{2\\pi i/3}\\)，分别给出 \\(4t^4\\) 和 \\(ct^6\\)。\n令 \\(t\\uparrow1\\) 证明上述上界恰为上确界。讲义取 \\(c=1\\)，答案为 4。",
+        "variant": "as_stated",
+        "knowledge": [
+          "零和配对",
+          "模平方恒等式",
+          "逐坐标凸性",
+          "边界锐性"
+        ],
+        "prerequisites": [
+          "复数与共轭",
+          "二次函数区间最值",
+          "三次单位根"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 第61-80题_对话详细解答_原文版.pdf 第 66 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-35f4139e7665f6f4"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
@@ -9017,7 +10509,14 @@
         "relation": "coefficient_variant",
         "comparison": "原库中国TST2016 P2第一项为两两乘积和的模平方；讲义第一项为平方和的模平方，零和条件下相差因子4。"
       }
-    ]
+    ],
+    "tags": [
+      "零和配对",
+      "模平方恒等式",
+      "逐坐标凸性",
+      "边界锐性"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.complex61_80.067",
@@ -9047,17 +10546,46 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.complex61_80.067.proof.01",
+        "statement": "给定正整数 \\(n\\) 和复数 \\(|z_k|\\le1\\)。求 \\(\\left|\\sum_{k=1}^n z_k^2\\right|^2-\\sum_{k=1}^n|z_k|^4\\) 的最大值。",
+        "proof": "记 \\(w_k=z_k^2\\)，目标为 \\(F=|\\sum w_k|^2-\\sum |w_k|^2\\)。\n由 \\(\\sum_{i<j}|w_i-w_j|^2=n\\sum |w_i|^2-|\\sum w_i|^2\\)，得到精确等式\n\\[\n n(n-1)-F=(n-1)\\sum_k(1-|z_k|^4)+\\sum_{i<j}|z_i^2-z_j^2|^2\\ge0.\n\\]\n全取 \\(z_k=1\\) 达到最大值 \\(n(n-1)\\)。若 \\(n=1\\)，任意可行点均取等。\n若 \\(n\\ge2\\)，取等恰需各项模为 1 且平方相同，即存在 \\(|u|=1\\) 使所有 \\(z_k\\in\\{u,-u\\}\\)。",
+        "variant": "as_stated",
+        "knowledge": [
+          "方差分解",
+          "距离平方",
+          "等号分类"
+        ],
+        "prerequisites": [
+          "复数模平方",
+          "双重求和",
+          "平方差分解"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 第61-80题_对话详细解答_原文版.pdf 第 67 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-35f4139e7665f6f4"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.complex61_80.067",
     "collection_tags": [
       "第61–80题讲义"
-    ]
+    ],
+    "tags": [
+      "方差分解",
+      "距离平方",
+      "等号分类"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.complex61_80.068",
@@ -9162,17 +10690,49 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.complex61_80.069.proof.01",
+        "statement": "设正整数 \\(n\\)，集合 \\(M=\\{z\\in\\mathbb C:\\sum_{k=1}^n1/|z-k|\\ge1\\}\\) 的面积为 \\(S\\)。证明 \\(S\\ge(11n^2+1)\\pi/12\\)。",
+        "proof": "置 \\(c=(n+1)/2,\\ R^2=(11n^2+1)/12\\)。对 \\(d_k=|z-k|>0\\)，两次柯西不等式给\n\\[\n \\sum_k\\frac1{d_k}\\ge\\frac{n^2}{\\sum d_k}\n \\ge\\frac{n}{\\sqrt{n^{-1}\\sum d_k^2}}.\n\\]\n展开平方，因 \\(\\sum(k-c)=0\\)，有\n\\[\n \\frac1n\\sum d_k^2=|z-c|^2+\\frac1n\\sum(k-c)^2=|z-c|^2+\\frac{n^2-1}{12}.\n\\]\n故 \\(|z-c|\\le R\\) 时均方距离不超过 \\(n^2\\)，即得 \\(\\sum1/d_k\\ge1\\)。\n有限个奇点是否计入不影响面积，所以 \\(S\\ge\\pi R^2\\)。\n当 \\(n\\ge2\\) 时，\\(R>(n-1)/2\\)，右端点 \\(c+R\\) 到各点的距离互不相同，\n第一步严格。连续性给出该点的一个邻域也在集合内，故 \\(S>\\pi R^2\\)。\n当 \\(n=1\\) 时恰为单位圆盘面积。",
+        "variant": "as_stated",
+        "knowledge": [
+          "距离平方",
+          "中心化",
+          "两次柯西",
+          "严格比较"
+        ],
+        "prerequisites": [
+          "平面距离",
+          "柯西不等式",
+          "自然数平方和",
+          "连续函数的局部保号性"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 第61-80题_对话详细解答_原文版.pdf 第 69 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-35f4139e7665f6f4"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.complex61_80.069",
     "collection_tags": [
       "第61–80题讲义"
-    ]
+    ],
+    "tags": [
+      "距离平方",
+      "中心化",
+      "两次柯西",
+      "严格比较"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.complex61_80.070",
@@ -9202,17 +10762,49 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.complex61_80.070.proof.01",
+        "statement": "设 \\(n\\ge1,\\ a_1,\\ldots,a_n\\in\\mathbb C\\)，对每个非空下标集 \\(I\\) 均有 \\(\\left|\\prod_{i\\in I}(1+a_i)-1\\right|\\le1/2\\)。证明 \\(\\sum_i |a_i|\\le1/2+\\ln2+\\pi/3\\)。",
+        "proof": "把假设中的半径改为 \\(0<r<1\\)。圆盘 \\(|w-1|\\le r\\) 在右半平面，\n其点的模在 \\([1-r,1+r]\\)，主辐角绝对值至多 \\(\\phi=\\arcsin r<\\pi/2\\)\n（圆心到相应射线的距离不超过 \\(r\\)）。\n写 \\(1+a_i=s_i e^{i\\theta_i}\\)，取主辐角。单点条件和弦长估计给\n\\[\n |a_i|\\le|s_i-1|+|\\theta_i|.\n\\]\n将所有 \\(s_i>1\\) 的项相乘，乘积不超过 \\(1+r\\)，而其展开至少为\n\\(1+\\sum_{s_i>1}(s_i-1)\\)。所有 \\(s_i<1\\) 的项的乘积至少为 \\(1-r\\)，故\n\\(\\sum_{s_i<1}(1-s_i)\\le-\\sum_{s_i<1}\\ln s_i\\le-\\ln(1-r)\\)。\n空组按乘积 1 处理。\n\n依次累加正辐角，若首次超过 \\(\\phi\\)，部分和属于 \\((\\phi,2\\phi]\\subset(0,\\pi)\\)，\n恰为该子集乘积的主辐角，矛盾。负辐角取反后同理。因此\n\\(\\sum|a_i|\\le r-\\ln(1-r)+2\\arcsin r\\)。令 \\(r=1/2\\) 即得。",
+        "variant": "as_stated",
+        "knowledge": [
+          "乘积估计",
+          "辐角分类",
+          "部分和",
+          "最小反例"
+        ],
+        "prerequisites": [
+          "复数极形式",
+          "直角三角形",
+          "主辐角",
+          "对数基本不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 第61-80题_对话详细解答_原文版.pdf 第 70 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-35f4139e7665f6f4"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.complex61_80.070",
     "collection_tags": [
       "第61–80题讲义"
-    ]
+    ],
+    "tags": [
+      "乘积估计",
+      "辐角分类",
+      "部分和",
+      "最小反例"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.complex61_80.071",
@@ -9291,17 +10883,50 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.complex61_80.072.proof.01",
+        "statement": "给定整数 \\(n\\ge2\\) 及复数 \\(z_1,\\ldots,z_n\\) 满足 \\(\\sum_j z_j=0\\)，记 \\(z_{n+1}=z_1\\)。求最大的实数 \\(\\lambda(n)\\)，使 \\(\\lambda(n)\\max_j|z_j|^2\\le\\sum_{k=1}^n|z_{k+1}-z_k|^2\\) 恒成立。",
+        "proof": "令 \\(d_k=z_{k+1}-z_k,\\ h_k=k-(n+1)/2\\)。\n用 \\(z_j=z_1+\\sum_{k<j}d_k\\) 和 \\(\\sum d_k=0\\) 得\n\\[\n nz_1=-\\sum_{k=1}^n(n-k)d_k=\\sum_k h_kd_k,\\qquad\n H=\\sum_k h_k^2=n(n^2-1)/12 .\n\\]\n平方配方给出精确余量\n\\[\n \\sum_k|d_k|^2-\\frac{n^2}{H}|z_1|^2\n =\\sum_k|d_k-(nz_1/H)h_k|^2 .\n\\]\n把模最大的项循环移到首位，故 \\(\\lambda=12n/(n^2-1)\\) 可行。\n取等必有 \\(d_k=(nz_1/H)h_k\\)，逐项累加得\n\\[\n z_j=z_1\\left(1-\\frac{6(j-1)(n-j+1)}{n^2-1}\\right).\n\\]\n反过来，任取复数 \\(z_1\\) 按此式定义，因 \\(\\sum_{m=0}^{n-1}m(n-m)=n(n^2-1)/6\\)，和为零。\n该式延伸到 \\(j=n+1\\) 正好回到首项，故所有差分都如上，余量为零。\n已证不等式迫使最大模等于 \\(|z_1|\\)。取非零首项证得最优，循环平移这些构型给出全部等号。",
+        "variant": "as_stated",
+        "knowledge": [
+          "零和配对",
+          "中心化",
+          "平方余量",
+          "最佳常数",
+          "等号分类"
+        ],
+        "prerequisites": [
+          "循环差分",
+          "等差数列求和",
+          "复数模平方展开"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 第61-80题_对话详细解答_原文版.pdf 第 72 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-35f4139e7665f6f4"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.complex61_80.072",
     "collection_tags": [
       "第61–80题讲义"
-    ]
+    ],
+    "tags": [
+      "零和配对",
+      "中心化",
+      "平方余量",
+      "最佳常数",
+      "等号分类"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.complex61_80.073",
@@ -9472,17 +11097,51 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.complex61_80.075.proof.01",
+        "statement": "设 \\(|z_i|\\le1\\)（\\(i=1,2,3\\)），\\(w_1,w_2\\) 为方程 \\((w-z_2)(w-z_3)+(w-z_3)(w-z_1)+(w-z_1)(w-z_2)=0\\) 的两个根。证明每个 \\(i\\) 都有 \\(\\min\\{|w_1-z_i|,|w_2-z_i|\\}\\le1\\)。",
+        "proof": "只需考察 \\(z_1\\)。整体旋转后令 \\(z_1=a\\in[0,1]\\)，置 \\(B=a-z_2,\\ C=a-z_3,\\ t_j=w_j-a\\)。\n则 \\(t_j\\) 满足 \\(3t^2+2(B+C)t+BC=0\\)。\n若有 \\(|t_j|<1\\) 即已得证。以下设两者均不小于 1。由韦达定理，\n\\[\n p=|BC|=3|t_1t_2|\\ge3,\\qquad\n 2|B+C|/p=|1/t_1+1/t_2|\\le2.\n\\]\n有 \\(a>0\\)，否则 \\(p\\le1\\)。由 \\(|a-B|,|a-C|\\le1\\)，得\n\\[\n |B+C|\\ge\\Re(B+C)\\ge\\frac{2a^2+|B|^2+|C|^2-2}{2a}\n \\ge\\frac{a^2+p-1}{a}=p+\\frac{(1-a)(p-1-a)}a\\ge p .\n\\]\n故所有步骤均取等，特别是 \\(|t_1|=|t_2|=1\\)，命题得证。\n\n进一步，取等迫使 \\(a=1,\\ p=3,\\ |B|=|C|=\\sqrt3,\\ |z_2|=|z_3|=1\\)。\n由 \\(|1-z_j|^2=3\\) 得两者实部均为 \\(-1/2\\)，且 \\(B+C\\) 为实数，故两者互为共轭。\n三个点形成单位圆内接正三角形。反之此时两临界点均为原点，距离均为 1。",
+        "variant": "as_stated",
+        "knowledge": [
+          "根位置",
+          "距离比较",
+          "倒数变换",
+          "实部下界",
+          "等号分类"
+        ],
+        "prerequisites": [
+          "复平面旋转",
+          "二次方程韦达定理",
+          "复数模与实部",
+          "均值不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 第61-80题_对话详细解答_原文版.pdf 第 75 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-35f4139e7665f6f4"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.complex61_80.075",
     "collection_tags": [
       "第61–80题讲义"
-    ]
+    ],
+    "tags": [
+      "根位置",
+      "距离比较",
+      "倒数变换",
+      "实部下界",
+      "等号分类"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.complex61_80.076",
@@ -9512,17 +11171,51 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.complex61_80.076.proof.01",
+        "statement": "设 \\(n\\ge2,\\ z_j\\in\\mathbb C,\\ |z_j|\\le1\\)，\\(\\sigma_k\\) 为 \\(z_1,\\ldots,z_n\\) 的第 \\(k\\) 个初等对称多项式。求使 \\(1+\\sum_{k=1}^n|\\sigma_k|\\ge\\lambda\\sum_{j=1}^n|z_j|\\) 恒成立的最大实数 \\(\\lambda\\)。",
+        "proof": "令 \\(r=\\max |z_j|,\\ T=\\sum_{k=1}^n|\\sigma_k|\\)。\n首一多项式 \\(\\prod_j(x-z_j)=x^n+\\sum_{k=1}^n(-1)^k\\sigma_k x^{n-k}\\)\n在模为 \\(r\\) 的根处给出 \\(r^n\\le\\sum_k|\\sigma_k|r^{n-k}\\le T\\)。\n将 1 分成 \\(n-1\\) 等份，再用算术几何平均，得\n\\[\n 1+T\\ge1+r^n\\ge n(n-1)^{-(n-1)/n}r\n \\ge(n-1)^{-(n-1)/n}\\sum_j|z_j|.\n\\]\n取等需 \\(r^n=1/(n-1)\\)，且每个 \\(|z_j|=r\\)。此时 \\(|\\sigma_n|=r^n=T\\)，\n其余对称和全为零。所以根是 \\(x^n=(-1)^{n+1}\\sigma_n\\) 的全部解。\n反过来，取半径 \\((n-1)^{-1/n}\\) 上等角间隔的 \\(n\\) 个点，上述各步取等。\n故最佳常数为 \\((n-1)^{-(n-1)/n}\\)，等号构型允许任意整体旋转和排列。",
+        "variant": "as_stated",
+        "knowledge": [
+          "初等对称式",
+          "最大模",
+          "AM–GM",
+          "等号分类",
+          "单位根"
+        ],
+        "prerequisites": [
+          "多项式按根展开",
+          "复数三角不等式",
+          "算术几何平均",
+          "单位根"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 第61-80题_对话详细解答_原文版.pdf 第 76 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-35f4139e7665f6f4"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.complex61_80.076",
     "collection_tags": [
       "第61–80题讲义"
-    ]
+    ],
+    "tags": [
+      "初等对称式",
+      "最大模",
+      "AM–GM",
+      "等号分类",
+      "单位根"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.complex61_80.077",
@@ -9552,17 +11245,49 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.complex61_80.077.proof.01",
+        "statement": "给定 \\(n\\ge1\\) 个复数 \\(\\alpha_i\\)，令 \\(f(z)=\\prod_{i=1}^n(z-\\alpha_i)\\)。证明存在 \\(|z_0|=1\\)，使 \\(|f(z_0)|\\ge2^{1-n}\\prod_i(1+|\\alpha_i|)\\)。",
+        "proof": "模不超过 1 的根保持不动，其余根换成 \\(\\beta_i=1/\\bar\\alpha_i\\)；记变换后各根为 \\(\\beta_i\\)。\n令 \\(D_i=\\max(1,|\\alpha_i|)\\)，则在单位圆上\n\\(|z-\\alpha_i|=D_i|z-\\beta_i|\\)（平方展开即验），且 \\(1+|\\alpha_i|=D_i(1+|\\beta_i|)\\)。\n故只需证明闭圆盘情形。\n\n写 \\(g(z)=\\prod_i(z-\\beta_i)=z^n+\\cdots+c_0\\)。\n当 \\(c_0\\ne0\\) 取 \\(\\eta=c_0/|c_0|\\)，否则取 \\(\\eta=1\\)。\n在 \\(u^n=\\eta\\) 的全部根上平均 \\(g(u)\\)，中间幂由等比和消失，均值为 \\(\\eta+c_0\\)。\n故至少有一个样点满足 \\(|g(u)|\\ge1+|c_0|=1+\\prod_i|\\beta_i|\\)。\n对 \\(s,t\\in[0,1]\\)，有 \\(2(1+st)-(1+s)(1+t)=(1-s)(1-t)\\ge0\\)。\n逐次合并得 \\(\\prod_i(1+|\\beta_i|)\\le2^{n-1}(1+\\prod_i|\\beta_i|)\\)，乘回 \\(\\prod_i D_i\\) 即证。\n因 \\(f=z^n-1\\) 的全部根在单位圆上且圆周最大模为 2，因子 \\(2^{1-n}\\) 不可增大。",
+        "variant": "as_stated",
+        "knowledge": [
+          "倒数变换",
+          "单位根正交",
+          "乘积估计",
+          "最佳常数"
+        ],
+        "prerequisites": [
+          "复共轭与模",
+          "等比数列",
+          "复数三角不等式",
+          "数学归纳法"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 第61-80题_对话详细解答_原文版.pdf 第 77 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-35f4139e7665f6f4"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.complex61_80.077",
     "collection_tags": [
       "第61–80题讲义"
-    ]
+    ],
+    "tags": [
+      "倒数变换",
+      "单位根正交",
+      "乘积估计",
+      "最佳常数"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.complex61_80.078",
@@ -9592,17 +11317,49 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.complex61_80.078.proof.01",
+        "statement": "设 \\(n\\ge1,\\ f(z)=\\sum_{k=0}^n a_kz^k\\)，复系数满足 \\(|a_k|=1\\)（\\(0\\le k\\le n\\)）。证明存在 \\(|z_0|=1\\) 使 \\(|f(z_0)|\\ge\\sqrt{n+3}\\)。",
+        "proof": "在单位圆上取 \\(\\eta=a_0\\bar a_n\\)，并考虑 \\(u^n=\\eta\\) 的全部 \\(n\\) 个根。\n在这些点上 \\(a_nu^n=a_0\\)，故 \\(f(u)=2a_0+\\sum_{k=1}^{n-1}a_ku^k\\)。\n任意两个不同指数 \\(0\\le j,k<n\\) 都有 \\(\\sum_{u^n=\\eta}u^j\\bar u^k=0\\)，\n因为这是公比为非平凡 \\(n\\) 次单位根的等比和。因此\n\\[\n \\frac1n\\sum_{u^n=\\eta}|f(u)|^2=4|a_0|^2+\\sum_{k=1}^{n-1}|a_k|^2=n+3 .\n\\]\n故至少一个样点符合要求。此计算在 \\(n=1\\) 时中间和为空，仍成立。\n\n对任意复系数，选择单位模 \\(\\eta\\) 使 \\(a_n\\eta\\) 与 \\(a_0\\) 同向（任一为零则任取），\n同法给出单位圆上最大模的平方至少为 \\(\\sum_{k=0}^n|a_k|^2+2|a_0a_n|\\)。",
+        "variant": "as_stated",
+        "knowledge": [
+          "单位根正交",
+          "模平方恒等式",
+          "相位归一",
+          "匹配平均"
+        ],
+        "prerequisites": [
+          "复数共轭",
+          "单位根",
+          "等比数列",
+          "平均值原理"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 第61-80题_对话详细解答_原文版.pdf 第 78 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-35f4139e7665f6f4"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.complex61_80.078",
     "collection_tags": [
       "第61–80题讲义"
-    ]
+    ],
+    "tags": [
+      "单位根正交",
+      "模平方恒等式",
+      "相位归一",
+      "匹配平均"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.complex61_80.079",
@@ -9632,17 +11389,48 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.complex61_80.079.proof.01",
+        "statement": "非零实系数多项式 \\(P,Q,R\\) 满足 \\(P+Q+R=0\\) 且 \\(P(Q(x))+Q(R(x))+R(P(x))=0\\)。证明三个多项式的次数均为偶数。",
+        "proof": "若三者都是常数，次数均为 0。否则设最大次数为 \\(d\\ge1\\)。\n由第一式，至少两者次数为 \\(d\\)。若恰有两者，循环换名后设它们为 \\(P,Q\\)。\n则 \\(P(Q(x))\\) 的次数为 \\(d^2\\)，另两项均不含 \\(d^2\\) 次项，\n即便 \\(R\\) 是非零常数也如此，与第二式矛盾。故三者同次。\n记首项系数为 \\(a,b,c\\ne0\\)，比较两式最高次项得\n\\[\n a+b+c=0,\\qquad ab^d+bc^d+ca^d=0 .\n\\]\n若 \\(d\\) 奇，循环换名可使 \\(a,b\\) 同号。必要时把这两个代数等式中的三个系数同时取反，\n故可设 \\(a,b>0,\\ c=-a-b\\)。由于 \\((a+b)^d>a b^{d-1}\\)，\n有 \\(ab^d-b(a+b)^d-(a+b)a^d<0\\)，矛盾。故 \\(d\\) 为偶数。",
+        "variant": "as_stated",
+        "knowledge": [
+          "次数比较",
+          "系数比较",
+          "奇偶",
+          "反证"
+        ],
+        "prerequisites": [
+          "复合多项式的首项",
+          "实数正负号",
+          "奇偶次幂"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 第61-80题_对话详细解答_原文版.pdf 第 79 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-35f4139e7665f6f4"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.complex61_80.079",
     "collection_tags": [
       "第61–80题讲义"
-    ]
+    ],
+    "tags": [
+      "次数比较",
+      "系数比较",
+      "奇偶",
+      "反证"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.complex61_80.080",
@@ -9672,17 +11460,48 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.complex61_80.080.proof.01",
+        "statement": "给定正整数 \\(a_1,\\ldots,a_n,k,M\\)，满足 \\(\\sum_i1/a_i=k,\\ \\prod_i a_i=M>1\\)。证明 \\(P(x)=M(x+1)^k-\\prod_i(x+a_i)\\) 无正实数根。",
+        "proof": "令 \\(p_i=1/a_i\\)，故 \\(0<p_i\\le1,\\ \\sum p_i=k\\)，且至少一个 \\(p_i<1\\)。\n对任意 \\(x>-1\\)，由加权算术几何平均\n\\[\n 1+p_i x=(1-p_i)\\cdot1+p_i(1+x)\\ge(1+x)^{p_i}.\n\\]\n当 \\(x\\ne0\\) 且 \\(p_i<1\\) 时严格。相乘得\n\\(\\prod_i(x+a_i)=M\\prod_i(1+p_i x)>M(1+x)^k\\) 对 \\(x>-1,\\ x\\ne0\\) 成立，\n故该区间中仅零点 0。\n再比较 \\(P/M=(1+x)^k-\\prod_i(1+p_i x)\\) 的系数，\n常数与一次项均为零，二次项为\n\\[\n \\binom{k}{2}-\\sum_{i<j}p_i p_j\n =-\\tfrac12\\sum_i p_i(1-p_i)<0 .\n\\]\n所以 0 恰为二重根。",
+        "variant": "as_stated",
+        "knowledge": [
+          "加权AM–GM",
+          "乘积约束",
+          "重数",
+          "系数比较"
+        ],
+        "prerequisites": [
+          "有理权重均值不等式",
+          "二项式展开",
+          "多项式根的重数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.36.0 AI 数学复导，核对 第61-80题_对话详细解答_原文版.pdf 第 80 题，未获独立专家审定。",
+        "source_ids": [
+          "lecture-35f4139e7665f6f4"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.complex61_80.080",
     "collection_tags": [
       "第61–80题讲义"
-    ]
+    ],
+    "tags": [
+      "加权AM–GM",
+      "乘积约束",
+      "重数",
+      "系数比较"
+    ],
+    "research_batch": "v2.36.0-342-batch-08"
   },
   {
     "id": "lecture24.algebra_test_20261031.001",

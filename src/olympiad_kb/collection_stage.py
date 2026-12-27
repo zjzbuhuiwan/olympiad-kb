@@ -31,11 +31,49 @@ def search(query,limit=20,root=paths.REPO_ROOT):
     items=[summary(c) for c in load('cases.json',root) if q in json.dumps([c,research.get(c['id'])],ensure_ascii=False).casefold()]
     return {'total':len(items),'items':items[:max(1,min(int(limit),100))], 'notice':'仅研究候选；原书证明及暂存复导不进入默认可信证明检索。'}
 
+def _lecture_targets(root):
+    base = root / "research/lecture-imports"
+    targets = {}
+    for batch in ("lecture24", "lecture25"):
+        cases = json.loads((base / batch / "data/cases.json").read_text(encoding="utf-8"))
+        for item in cases:
+            if batch == "lecture25" and item.get("status") == "reviewed_ai" and item.get("proof"):
+                targets[item["id"]] = {item["id"]: item}
+            elif item.get("approved_proofs") and item.get("retrieval_scope") == "trusted_proof":
+                targets[item["id"]] = {p["id"]: p for p in item["approved_proofs"]}
+    return targets
+
+
+def _resolve(link, source, targets):
+    cid = link["target_occurrence"]
+    ref = link.get("target_proof_ref", cid)
+    proof = targets.get(cid, {}).get(ref)
+    if (not proof or digest(proof["proof"]) != link["target_proof_sha256"]
+            or source["approved_proofs"] or source["review_status"] != "equivalent_proof_reference_staged"):
+        return None
+    if ref != cid and (digest(proof["statement"]) != link.get("target_statement_sha256")
+                       or proof["statement"] != link.get("target_statement")
+                       or source["source_record"]["sha256"] != link.get("source_text_sha256")):
+        return None
+    return {"target_occurrence": cid, "proof_ref": ref, "statement": link["target_statement"],
+            "proof": proof["proof"], "scope": "research_only", "via": link["id"],
+            "independent_expert_review": False}
+
+
 def case(case_id,root=paths.REPO_ROOT):
     c=next((c for c in load('cases.json',root) if c['id']==case_id),None)
     if c is None: raise ValueError('unknown collection occurrence '+case_id)
-    return {'case':c,'research':[r for r in load('research.json',root) if r['occurrence_id']==case_id],
-            'links':[r for r in load('links.json',root) if r['source_occurrence']==case_id], 'issues':[r for r in load('issues.json',root) if r['occurrence_id']==case_id],
+    from .study import classification
+    links = [r for r in load("links.json",root) if r["source_occurrence"] == case_id]
+    resolved = []
+    for link in links:
+        if link["relationship"] == "equivalent_via_bijective_substitution":
+            hit = _resolve(link, c, _lecture_targets(root))
+            if hit is None:
+                raise ValueError("stale proof reference "+case_id)
+            resolved.append(hit)
+    return {'referenced_proofs':resolved, 'classification':classification(root)[case_id],'case':c,'research':[r for r in load('research.json',root) if r['occurrence_id']==case_id],
+            'links':links, 'issues':[r for r in load('issues.json',root) if r['occurrence_id']==case_id],
             'source_path':load('manifest.json',root)['source_path'],'notice':'公式以原PDF页为准；暂存复导尚未并入主档。'}
 
 def verify(root=paths.REPO_ROOT):
@@ -79,11 +117,16 @@ def verify(root=paths.REPO_ROOT):
         check(not r['independent_expert_review'] and not p['independent_expert_review'] and bool(p['statement']) and bool(p['proof']),'review status '+r['id'])
         for o in r['operations']:
             check(o['id'] not in opids and set(o['four_dimensions'])=={'knowledge','operation','discovery','understanding'} and all(o['four_dimensions'].values()),'operation '+o['id']);opids.add(o['id'])
-    old={c['id']:c for c in json.loads((root/'research/lecture-imports/lecture25/data/cases.json').read_text(encoding='utf-8'))}
+    targets = _lecture_targets(root)
+    linked = []
     for link in links:
-        check(link['source_occurrence'] in ix and link['target_occurrence'] in old,'missing link endpoint '+link['id'])
-        if link['relationship']=='equivalent_via_bijective_substitution':
-            check(digest(old[link['target_occurrence']]['proof'])==link['target_proof_sha256'] and not ix[link['source_occurrence']]['approved_proofs'],'reuse proof mismatch '+link['id'])
+        sid = link["source_occurrence"]
+        check(sid in ix and link["target_occurrence"] in targets, "missing link endpoint "+link["id"])
+        if link["relationship"] == "equivalent_via_bijective_substitution":
+            linked.append(sid)
+            check(sid in ix and _resolve(link, ix[sid], targets) is not None,"reuse proof mismatch "+link["id"])
+    check(sorted(linked) == sorted(c["id"] for c in rows if c["review_status"]=="equivalent_proof_reference_staged"),
+          "incomplete or duplicate equivalent proof links")
     check(all(i['occurrence_id'] in ix and ix[i['occurrence_id']]['locator']['page_start']==i['source_page'] for i in issues),'issue locator mismatch')
     return {'ok':not errors,'errors':errors,'counts':stats(root)}
 
@@ -93,11 +136,22 @@ def main():
     q=sub.add_parser('search');q.add_argument('query');q.add_argument('--limit',type=int,default=20)
     q=sub.add_parser('case');q.add_argument('id')
     q=sub.add_parser('page');q.add_argument('number',type=int)
+    q=sub.add_parser('filter')
+    q.add_argument('--tag',action='append',default=[],help='重复传入表示同时满足')
+    q.add_argument('--source-id')
+    q.add_argument('--verdict',choices=['unrelated','related','same_statement','same_core_different_statement'])
+    q.add_argument('--research',choices=['yes','no'])
+    q.add_argument('--limit',type=int,default=20)
     a=ap.parse_args()
     if a.command=='stats':r=load('manifest.json')
     elif a.command=='verify':r=verify()
     elif a.command=='list':r=[summary(c) for c in load('cases.json')]
     elif a.command=='search':r=search(a.query,a.limit)
+    elif a.command=='filter':
+        from .study import candidates
+        rows=candidates(a.tag,a.source_id,a.verdict,{'yes':True,'no':False}.get(a.research))
+        r={'total':len(rows),'items':rows[:max(1,min(400,a.limit))],
+           'notice':'仅研究候选。题源筛查含排除项，匹配分数表示相似度，不能作为出处、难度或主解依据。'}
     elif a.command=='case':r=case(a.id)
     else:
         pages=load('pages.json');

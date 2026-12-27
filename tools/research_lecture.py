@@ -28,6 +28,34 @@ def verify(root=ROOT):
     records,methods,tags=assets(root)
     proofs=proof_index(root)
     errors=[]
+    # Batches 07 to 09 bind the statement as well as the proof.
+    direct = {p["id"]: (c, p) for c in load(root, PREFIX+"lecture24/data/cases.json")
+              for p in c.get("approved_proofs", [])}
+    discovery = {r["id"]: r for r in records}
+    claimed = set()
+    for number in ("07", "08", "09"):
+        batch = load(root, PREFIX+"342-research-batch-"+number+".json")
+        for item in batch["records"]:
+            ref = item["proof_ref"]
+            row = discovery.get(item["discovery_id"], {})
+            if ref not in direct or ref in claimed or ref != row.get("proof_ref"):
+                errors.append("batch reference mismatch "+ref)
+                continue
+            claimed.add(ref)
+            case, proof = direct[ref]
+            if (case["id"] != item["case_id"] or case.get("research_batch") != batch["batch_id"]
+                    or item["source_id"] not in proof["source_ids"]
+                    or item["statement_scope"] != row["statement_scope"]
+                    or not any(s["source_id"] == item["source_id"] and s["locator"] == item["source_locator"]
+                               for s in case["source_records"])):
+                errors.append("batch provenance mismatch "+ref)
+            for field in ("proof", "statement"):
+                digest = hashlib.sha256(proof[field].encode("utf-8")).hexdigest()
+                if item.get(field+"_sha256") != digest or row.get(field+"_sha256") != digest:
+                    errors.append("batch "+field+" fingerprint mismatch "+ref)
+        expected = {k for k, (c, _) in direct.items() if c.get("research_batch") == batch["batch_id"]}
+        if not expected or expected != {i["proof_ref"] for i in batch["records"]}:
+            errors.append("incomplete lecture research batch "+number)
     seen=set(); opids=set(); actual={}
     source_ids={s["id"] for b in ("lecture24","lecture25") for s in load(root,PREFIX+b+"/data/sources.json")}
     for r in records:
@@ -77,7 +105,18 @@ def verify(root=ROOT):
             errors.append("invalid method "+m["id"])
         methodids.add(m["id"])
     declared=load(root,D+"manifest.json")["counts"]
-    actual_counts={"research_records":len(records),"distinct_occurrences":len({r["occurrence_id"] for r in records}),"distinct_canonical_candidates":len({r["canonical_id"] for r in records}),"operations":len(opids),"tags":len(tags),"method_profiles":len(methods),"new_version_specific_proofs":sum(r["statement_scope"] in ("corrected_non_strict","corrected_theorem","uploaded_as_stated_exp2") for r in records)}
+    variant_rows = load(root,D+"statement-versions.json")+load(root,PREFIX+"lecture25/data/variants.json")
+    vrefs = {v["id"] for v in variant_rows if v["status"]=="reviewed_ai" and v.get("proof")}
+    if not vrefs <= refs: errors.append("unindexed statement version")
+    by_ref = {r["proof_ref"]:r for r in records}
+    for v in variant_rows:
+        if "statement_sha256" in v:
+            digest = hashlib.sha256(v["statement"].encode("utf-8")).hexdigest()
+            if digest != v["statement_sha256"] or digest != by_ref.get(v["id"],{}).get("statement_sha256"):
+                errors.append("version statement fingerprint mismatch "+v["id"])
+        if "proof_sha256" in v and v["proof_sha256"]!=hashlib.sha256(v["proof"].encode("utf-8")).hexdigest():
+            errors.append("version proof fingerprint mismatch "+v["id"])
+    actual_counts={"research_records":len(records),"distinct_occurrences":len({r["occurrence_id"] for r in records}),"distinct_canonical_candidates":len({r["canonical_id"] for r in records}),"operations":len(opids),"tags":len(tags),"method_profiles":len(methods),"new_version_specific_proofs":len(vrefs)}
     if declared!=actual_counts: errors.append("research counts mismatch")
     return {"ok":not errors,"errors":errors,"counts":actual_counts}
 def main():

@@ -120,5 +120,33 @@
       "pending_review": 20,
       "missing_statement": 2
     }
+  },
+  "review_v234": {
+    "approved_primary_proofs": 99,
+    "issues": 39,
+    "status_counts": {
+      "reviewed_ai": 99,
+      "linked_variant": 9,
+      "false_original": 9,
+      "pending_review": 14,
+      "missing_statement": 2
+    }
+  },
+  "review_v235": {
+    "approved_primary_proofs": 109,
+    "issues": 39,
+    "status_counts": {
+      "reviewed_ai": 109,
+      "linked_variant": 9,
+      "false_original": 9,
+      "pending_review": 4,
+      "missing_statement": 2
+    },
+    "version_only": [
+      "basic-ineq.189",
+      "lingyu-ineq.090",
+      "lingyu-ineq.091",
+      "mock-20261107.001"
+    ]
   }
 }

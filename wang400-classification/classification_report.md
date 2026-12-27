@@ -1,6 +1,6 @@
 # 王永喜代数不等式400题 · 分类层报告（v0.1.0 草案）
 
-- 分类数据快照：`olympiad-kb v2.25.0`；分类层生成后未改王永喜400题原始题面数据，当前本地集成版本为 **v2.33.1**
+- 分类数据快照：`olympiad-kb v2.25.0`；分类层生成后未改王永喜400题原始题面数据，当前本地集成版本为 **v2.37.0**
 - 范围：`research/collections/wang-inequalities-400/` 的 400 个收录位置（`wang400.v1.001` … `wang400.v4.100`）
 - 性质：AI 提议的结构化分类层，**不是独立专家审稿**；所有标签、置信度和证据均需后续复核
 - 本层生成时没有修改 `cases.json` / 原始 PDF / 既有 taxonomy；也没有删除或合并任何 occurrence（后续 review 修订见本目录 validation report 与 docs/）
@@ -11,12 +11,12 @@
 |---|---:|
 | 王永喜题集收录位置 | 400（4 卷 × 100） |
 | 已有逐题 source_record（题面/动机/证明） | 400/400 有题面、思路、证明文本 |
-| 已有 AI 复导主解（research.json） | 18 条（18 题） |
+| 已有 AI 复导主解（research.json） | 122 条（122 题，v2.37.0） |
 | 已有 issue | 4 条（`issues.json`） |
-| 已有数学等价/机制关联 | 4 条（`links.json`） |
-| 原 342 题 lecture-imports | 342 个 occurrence；其中 202 个有 discovery 记录（203 条，v2.33.1） |
+| 已有数学等价/机制关联 | 6 条（`links.json`） |
+| 原 342 题 lecture-imports | 342 个 occurrence；其中 270 个有 discovery 记录（271 条，v2.37.0） |
 
-分类层在 v2.25.0 生成；合并 v2.33.1 后，本目录已随本地 manifest 重新计算指纹（当前 manifest 587 个文件条目，包含本分类层 20 个文件）。分类层未修改王永喜400题的原始题面。
+分类层在 v2.25.0 生成；合并 v2.33.0 后，本目录已随本地 manifest 重新计算指纹（当时 manifest 583 个文件条目，包含本分类层 20 个文件）。分类层未修改王永喜400题的原始题面。
 
 ## 2. 五维标签体系
 
@@ -54,7 +54,7 @@
 - 400/400 题在五个维度均有至少一个标签。
 - 平均标签数：domains 1.65、structures 3.29、methods 2.36、operations 3.38、problem_types 1.12。
 - `confidence` 均值 0.81（0.72–0.90）；每题 `evidence` 2–3 条。
-- `original_tags` 逐题保留（当前 18 个有 research 记录的题有原始标签，其余 382 题原始标签为空，而非编造）。
+- `original_tags` 逐题保留（v2.37.0 共 122 个有 research 记录的题有原始标签，其余 278 题原始标签为空，而非编造）。
 - `review_status` 全部为 `AI_proposed_unreviewed`。
 
 ## 3. 标签规范化与粗合并
@@ -71,17 +71,17 @@
 
 ## 4. 400 → 原342 跨库候选关联
 
-`cross_collection_links.json` 共 **114 条**链接（源为 400 题、目标为 342 题；已按 v2.26.0 discovery 数据重算标签重叠）：
+`cross_collection_links.json` 共 **116 条**链接（源为 400 题、目标为 342 题；已按 v2.26.0 discovery 数据重算标签重叠）：
 
 | relationship | 条数 | 证据层级 |
 |---|---:|---|
-| mathematical_equivalence | 1 | 已有 links.json 核验（v1.036 ↔ basic-ineq.222） |
-| same_problem | 15 | 题面语句相似/人工初核（candidate） |
+| mathematical_equivalence | 3 | 036、053、096 引用既有主解 |
+| same_problem | 14 | 5 条 AI 核过数学陈述，9 条候选 |
 | method_similarity | 91 | 3 条已有 `related_mechanism` + 88 条标签重叠候选 |
-| structural_similarity | 7 | 阅读题面后登记的候选（candidate） |
+| structural_similarity | 8 | 7 条候选，另 1 条仅与校正版一致 |
 
-- 仅旧 `links.json` 的 4 条关系标为 verified（1 等价 + 3 相关机制）；其余 110 条均为 `candidate_unreviewed`。
-- 同题候选包括：
+- 6 条来自正式 links.json，5 条已核题面，1 条限校正版，104 条仍为候选。
+- 本轮对照过的关系及其余候选包括：
   - `wang400.v1.018` / `wang400.v2.096` ↔ `lecture24.algebra100.038`、`algebra100.038`
   - `wang400.v1.029` ↔ `lecture24.algebra100.040`、`algebra100.040`
   - `wang400.v1.040` ↔ `lecture24.complex61_80.068`

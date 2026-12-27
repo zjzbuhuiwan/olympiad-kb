@@ -54,10 +54,10 @@ class ReviewMathTests(unittest.TestCase):
         for s in ("C_0=0", "p^{−(α+1)}C_{m−1}", "C_m=(1−4^{−m})/3", "严格不可达"):
             self.assertIn(s, r21["transfer"] + r21["boundary"] + r21["review_additions"][0]["content"])
 
-    def test_statement_fingerprints_bound_to_all_18_proofs(self):
+    def test_statement_fingerprints_bound_to_all_staged_proofs(self):
         cases = json.loads((W / "cases.json").read_text(encoding="utf-8"))
         proofs = {p["id"]: p for c in cases for p in c["approved_proofs"]}
-        self.assertEqual(len(self.rows), 18)
+        self.assertEqual(len(self.rows), 122)
         for r in self.rows:
             p = proofs[r["proof_ref"]]
             import hashlib
@@ -85,7 +85,7 @@ class ReviewMathTests(unittest.TestCase):
 
     def test_learning_layers_separate_minimal_prerequisites_from_optional_theory(self):
         layers = [r["learning_layers"] for r in self.rows if "learning_layers" in r]
-        self.assertEqual(len(layers), 18)
+        self.assertEqual(len(layers), 122)
         r8 = self.by["wang400.v1.008"]["learning_layers"]
         self.assertIn("均值不等式", "".join(r8["minimal_prerequisites"]))
         self.assertNotIn("拉格朗日乘子", "".join(r8["minimal_prerequisites"]))
@@ -94,14 +94,46 @@ class ReviewMathTests(unittest.TestCase):
         r17 = self.by["wang400.v1.017"]["learning_layers"]
         self.assertNotIn("正交投影", "".join(r17["minimal_prerequisites"]))
         self.assertIn("正交投影", "".join(r17["optional_theory"]))
-        # the other 38 records keep the unverified minimal-prerequisite state explicitly
+        # The old unknown values remain in a historical field, alongside new AI proposals.
         disc = json.loads((ROOT / "research/lecture-imports/discovery/cases.json").read_text(encoding="utf-8"))
         dl = [d["learning_layers"] for d in disc if "learning_layers" in d]
-        self.assertEqual(len(dl), 22)
+        self.assertEqual(len(dl), 271)
+        old_wang_numbers = {1,2,3,4,5,6,7,8,9,10,11,12,14,15,16,17,18,21}
+        old_wang = {f"wang400.v1.{n:03}" for n in old_wang_numbers}
         other = [r["learning_layers"] for r in self.rows
-                 if r["occurrence_id"] not in ("wang400.v1.008", "wang400.v1.017")]
-        self.assertTrue(all(x["minimal_prerequisites"] is None for x in other + dl))
-        self.assertTrue(all("NOT human-verified" in x["review_status"] for x in other + dl))
+                 if r["occurrence_id"] not in ("wang400.v1.008", "wang400.v1.017") and r["occurrence_id"] in old_wang]
+        self.assertEqual(len(other), 16)
+        old_refs = {
+            'lecture24.functional.009.proof.01',
+            'lecture24.functional.010.proof.01',
+            'lecture24.functional.014.proof.01',
+            'lecture24.functional.017.proof.01',
+            'lecture24.functional.027.proof.01',
+            'lecture24.functional.028.proof.01',
+            'lecture24.functional.034.proof.01',
+            'lecture24.polynomial.043.proof.01',
+            'lecture24.polynomial.045.proof.01',
+            'lecture24.polynomial.047.proof.01',
+            'lecture24.polynomial.055.proof.01',
+            'lecture24.polynomial.057.proof.01',
+            'lecture24.functional.029.proof.01',
+            'lecture24.functional.030.proof.01',
+            'lecture24.functional.033.proof.01',
+            'lecture24.polynomial.044.proof.01',
+            'lecture24.polynomial.049.proof.01',
+            'lecture24.polynomial.050.proof.01',
+            'lecture24.polynomial.058.proof.01',
+            'lecture24.polynomial.059.proof.01',
+            'lecture24.functional.008.proof.01',
+            'lecture24.polynomial.056.proof.01',
+        }
+        prior = [d["learning_layers"] for d in disc if d["proof_ref"] in old_refs]
+        self.assertEqual(len(prior), 22)
+        self.assertEqual(sum(bool(x["minimal_prerequisites"]) for x in dl), 271)
+        self.assertTrue(all(x["previous_v234"]["minimal_prerequisites"] is None for x in other + prior))
+        self.assertTrue(all(x["minimal_prerequisites"] and x["classroom_prompt"] and x["teacher_check"]
+                            and not set(x["minimal_prerequisites"]) & set(x["optional_theory"]) for x in other + prior))
+        self.assertTrue(all("NOT human-verified" in x["review_status"] for x in other + prior))
 
 
 class ReviewProofVersionTests(unittest.TestCase):
@@ -128,10 +160,10 @@ class ReviewProofVersionTests(unittest.TestCase):
         self.assertTrue(any(x.get("source_kind") == "direct" for x in v["attached_proofs"]))
         self.assertTrue(all(x.get("proof_sha256") for x in v["attached_proofs"]))
 
-    def test_all_16_primary_reference_positions_now_return_proofs_or_explicit_reference(self):
+    def test_all_17_primary_reference_positions_now_return_proofs_or_explicit_reference(self):
         via = [x for x in lecture.list_cases(research=True)
                if x["proof_available"] and not x["default_proof_visible"]]
-        self.assertEqual(len(via), 16)
+        self.assertEqual(len(via), 17)
         for item in via:
             v = lecture.proof_versions(item["id"])
             self.assertTrue(v["attached_proofs"] or v["referenced_proofs"], item["id"])
@@ -177,10 +209,12 @@ class ReviewSnapshotTests(unittest.TestCase):
             db = sqlite3.connect(f)
             try:
                 self.assertEqual(db.execute("select count(*) from wang400_cases").fetchone()[0], 400)
-                self.assertEqual(db.execute("select count(*) from wang400_research").fetchone()[0], 18)
-                self.assertEqual(db.execute("select count(*) from wang400_links").fetchone()[0], 4)
+                self.assertEqual(db.execute("select count(*) from wang400_research").fetchone()[0], 122)
+                self.assertEqual(db.execute("select count(*) from wang400_links").fetchone()[0], 6)
                 self.assertEqual(db.execute("select count(*) from wang400_issues").fetchone()[0], 4)
-                self.assertEqual(db.execute("select count(*) from lecture_trusted_cases").fetchone()[0], 200)
+                self.assertEqual(db.execute("select count(*) from lecture_trusted_cases").fetchone()[0], 264)
+                self.assertEqual(db.execute("select count(*) from wang400_classification").fetchone()[0], 400)
+                self.assertEqual(db.execute("select count(*) from study_profiles").fetchone()[0], 393)
                 row = db.execute("select title, review_status, data from wang400_cases where id='wang400.v1.021'").fetchone()
                 self.assertEqual(row[0], "按下标奇偶递归分组")
                 self.assertIn("wang400.v1.021", row[2])
@@ -213,17 +247,17 @@ class ReviewDocsTests(unittest.TestCase):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         self.assertTrue(readme.startswith(f"# Olympiad-KB v{short}"))
         self.assertIn(f"当前主线版本：**{ver}**", readme)
-        self.assertIn("## v2.33.1 数据规模", readme)
-        self.assertIn("200（lecture24 97 + lecture25 103）", readme)
-        self.assertIn("**216**（lecture24 104 + lecture25 112）", readme)
-        self.assertIn("**203** 份 / **501** 条四维操作 / **502** 标签 / **19** 份跨题方法", readme)
+        self.assertIn("## v2.37.0 数据规模", readme)
+        self.assertIn("264（lecture24 155 + lecture25 109）", readme)
+        self.assertIn("**281**（lecture24 163 + lecture25 118）", readme)
+        self.assertIn("**271** 份 / **715** 条四维操作 / **502** 标签 / **31** 份跨题方法", readme)
 
     def test_skill_matches_manifest_counts_in_its_current_stats_line(self):
         manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
         c = manifest["counts"]
         text = (ROOT / "SKILL.md").read_text(encoding="utf-8")
-        for s in (f"直接证明 {c['lecture_import_trusted_proofs']}", "引用主解 16",
-                  f"默认可见 {c['lecture_import_trusted_proofs'] + 16}",
+        for s in (f"直接证明 {c['lecture_import_trusted_proofs']}", "引用主解 17",
+                  f"默认可见 {c['lecture_import_trusted_proofs'] + 17}",
                   f"发现档案 {c['lecture_discovery_records']}", f"四维操作 {c['lecture_discovery_operations']}",
                   f"标签 {c['lecture_discovery_tags']}", f"跨题方法 {c['lecture_discovery_methods']}",
                   f"王永喜暂存 {c['staged_collection_occurrences']}"):

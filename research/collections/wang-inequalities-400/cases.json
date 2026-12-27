@@ -962,13 +962,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "4c0e36cff7a4ef1c1e53f3f41f1f1e0f48cd99a7d8c7de0db62a230d9b6bd598"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.019.proof.01",
+        "statement": "n≥2，正实数 a₁,…,aₙ，M=max aᵢ。证明 MΣᵢ iaᵢ≥[(n+1)/(n−1)]Σ_{i<j}aᵢaⱼ。",
+        "proof": "记 P=Σ_{i<j}aᵢaⱼ。将目标左边的系数 j 拆为 j−1 与 1，可逐项写出\nMΣ(j−1)aⱼ−P=Σ_{i<j}(M−aᵢ)aⱼ，\nMΣaⱼ−2P/(n−1)=Σ_{i≠j}(M−aᵢ)aⱼ/(n−1)。\n相加右边非负，左边正是所求差。第二行中每个 i 均有其他正项与之相配，故等号当且仅当所有 aᵢ=M，题中系数不能提高。",
+        "variant": "as_stated",
+        "knowledge": [
+          "双计数",
+          "前缀和",
+          "最佳常数"
+        ],
+        "prerequisites": [
+          "有限求和",
+          "最大值"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第19题，PDF 第12页。已逐页目视核对题面，v2.36 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.020",
@@ -992,13 +1014,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "4989d8f946602aa953c1976a00b29dc00e75685fbb2c2013244d49fab4dd9ea0"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.020.proof.01",
+        "statement": "n≥2，正实数 a₁,…,aₙ 的和为 1，aₙ₊₁=a₁。证明 Σᵢ aᵢaᵢ₊₁/[1−(aᵢ−aᵢ₊₁)²] ≤ 1/2。",
+        "proof": "对每条相邻边记 s=aᵢ+aᵢ₊₁、d=aᵢ−aᵢ₊₁。正性及总和条件给出 |d|<s≤1。由 4aᵢaᵢ₊₁=s²−d²，逐边有\ns−4aᵢaᵢ₊₁/(1−d²)=s(1−s)+(1−s²)d²/(1−d²)≥0。\n环上 Σs=2，故左端原和至多 1/2。n=2 时每条边 s=1，恒等；n>2 时每条边 s<1，第一项严格为正，故不取等。",
+        "variant": "as_stated",
+        "knowledge": [
+          "循环求和",
+          "平方差",
+          "非负余量",
+          "图上计数"
+        ],
+        "prerequisites": [
+          "平方差公式",
+          "有限求和"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第20题，PDF 第13页。已逐页目视核对题面，v2.35 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.021",
@@ -1079,13 +1124,37 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "165979ded3c36462191fa1c00a483ccfc1b19f67a5a5aecdb60ff791774cec34"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.022.proof.01",
+        "statement": "正整数 n，正实数 x₁,…,xₙ。E 的各项依次为 x₁、1/xᵢ+xᵢ₊₁（1≤i<n）、1/xₙ。证明 min E ≤ 2 cos(π/(n+2)) ≤ max E。",
+        "proof": "取 v₁=1，vᵢ₊₁=xᵢvᵢ（1≤i≤n），补 v₀=vₙ₊₂=0。于是 E 的第 i 项为 eᵢ=(vᵢ₋₁+vᵢ₊₁)/vᵢ，1≤i≤n+1。\n令 θ=π/(n+2)，sᵢ=sin(iθ)，c=2cos θ。因 s₀=sₙ₊₂=0，移项换标后有\nΣ sᵢvᵢeᵢ = Σ(sᵢ₋₁+sᵢ₊₁)vᵢ = c Σ sᵢvᵢ，\n其中每个和均取 1≤i≤n+1。所有权重 sᵢvᵢ 严格为正，故 c 落在最小项与最大项之间。\n任一侧取等都要求所有 eᵢ=c。此时 vᵢ₊₁=cvᵢ−vᵢ₋₁ 由 v₀,v₁ 唯一确定，故 vᵢ=sᵢ/s₁。反之 xᵢ=sᵢ₊₁/sᵢ 同时使两侧取等。",
+        "variant": "as_stated",
+        "knowledge": [
+          "正弦递推",
+          "比值代换",
+          "加权平均",
+          "等号分类"
+        ],
+        "prerequisites": [
+          "正弦加法公式",
+          "有限和换标",
+          "正权平均"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第22题，PDF 第13页。已逐页目视核对题面，v2.34 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.023",
@@ -1139,13 +1208,37 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "2116db57897dd365db2f24dac52fc0dec7cab4e85632fd6ba07e892407f78165"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.024.proof.01",
+        "statement": "设 a,b,n 为正整数，a,b≤n。证明 (1/n)Σ_{k=0}^{n−1} C(k,a)C(k,b) ≤ C(n,a)C(n,b)/(a+b+1)，下标超过上标时组合数为零。",
+        "proof": "一般设有 r≥1 个正整数 aᵢ≤n，记 d=Σaᵢ，U(k)=∏C(k,aᵢ)，R=Σ_{k=0}^{n−1}U(k)/(nU(n))。对 k≥max aᵢ，每个比值因子 (k−j)/(n−j)≤k/n（0≤j<aᵢ），故 U(k)/U(n)≤(k/n)^d。其余 k 的分子为零，也成立。\n对整数 k≥1，二项式展开给出\n(k+1/2)^(d+1)−(k−1/2)^(d+1) ≥ (d+1)k^d，\n因为偶次项消去，其余含 (1/2)^j（奇数 j≥3）的项非负。把 k 从 1 加到 n−1 得\nR ≤ [(n−1/2)^(d+1)−(1/2)^(d+1)] / [(d+1)n^(d+1)] < 1/(d+1)。\n取 r=2 即得原式，并知原式无等号；n=1 时上式的和为空。\n固定所有 aᵢ，记 A=max aᵢ。对 k≥A，每个比值因子也 ≥(k−A+1)/n。用 t^(d+1)−(t−1)^(d+1)≤(d+1)t^d（差幂分解）得到 R≥Σ_{t=1}^{n−A}t^d/n^(d+1)≥(1−A/n)^(d+1)/(d+1)。因此统一常数 1/(d+1) 随 n→∞ 渐近可达。",
+        "variant": "as_stated",
+        "knowledge": [
+          "组合数",
+          "幂和",
+          "中心差分",
+          "渐近锐性"
+        ],
+        "prerequisites": [
+          "组合数公式",
+          "二项式定理",
+          "望远镜求和"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第24题，PDF 第14页。已逐页目视核对题面，v2.34 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.025",
@@ -1169,13 +1262,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "fbf8302a9848c0b9e47ab7dea0b239fb3bc408a009f966e1e50d7f07c2b109f0"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.025.proof.01",
+        "statement": "正整数 n，正数 aᵢ,bᵢ,A,B 满足 aᵢ≤bᵢ、aᵢ≤A 及 ∏(bᵢ/aᵢ)≤B/A。证明 ∏[(bᵢ+1)/(aᵢ+1)]≤(B+1)/(A+1)。",
+        "proof": "同时考虑任意平移 h>0。设 uᵢ=bᵢ/aᵢ−1≥0，t=A/(A+h)∈(0,1)。各平移比为 1+uᵢaᵢ/(aᵢ+h)≤1+tuᵢ。展开乘积，每个 r 次非负单项式（r≥1）的系数 t^r≤t，故\n∏[(bᵢ+h)/(aᵢ+h)]≤1+t[∏(1+uᵢ)−1]≤(B+h)/(A+h)。\n取 h=1 即得。取等必须原乘积达到 B/A，所有正增幅处 aᵢ=A，且至多一个 uᵢ>0（否则二次项严格缩小）。这些条件也充分。",
+        "variant": "as_stated",
+        "knowledge": [
+          "乘积约束",
+          "单调性",
+          "二项式展开"
+        ],
+        "prerequisites": [
+          "乘法分配律",
+          "分式比较"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第25题，PDF 第14页。已逐页目视核对题面，v2.36 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.026",
@@ -1259,13 +1374,37 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "fa49a2581525d24b442a19c64571ab25c5a274f9e93406bde0ce6b3cde9e36fb"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.028.proof.01",
+        "statement": "非负数列 a,b 从下标 0 开始，对所有 n≥1 满足 aₙ²≤aₙ₋₁aₙ₊₁、bₙ²≤bₙ₋₁bₙ₊₁。令 cₙ=Σ_{i=0}ⁿ C(n,i)aᵢbₙ₋ᵢ（c₀=a₀b₀）。证明 cₙ²≤cₙ₋₁cₙ₊₁。",
+        "proof": "固定 n≥1，对 i+j=n−1 置 w=C(n−1,i)，U=aᵢbⱼ，V=aᵢ₊₁bⱼ+aᵢbⱼ₊₁，W=aᵢ₊₂bⱼ+2aᵢ₊₁bⱼ₊₁+aᵢbⱼ₊₂。由帕斯卡公式使用零次、一次、两次，cₙ₋₁、cₙ、cₙ₊₁ 分别为 ΣwU、ΣwV、ΣwW。\n直接相减得 UW−V²=bⱼ²(aᵢaᵢ₊₂−aᵢ₊₁²)+aᵢ²(bⱼbⱼ₊₂−bⱼ₊₁²)≥0。故 cₙ≤Σ√(wU)√(wW)≤√(cₙ₋₁cₙ₊₁)，全程允许零项。\n若两列严格正，固定 n 取等要求每个局部余量为零，故两列在 0,…,n+1 上各自成等比数列。反之设两公比分别为 p,q，则 cₖ=a₀b₀(p+q)^k（0≤k≤n+1），确实取等，p,q 可以不同。\n若一列有零项，则该列只能全零或仅首项非零，因为任一正下标的正项会迫使左右邻项都正并逐次传播。全零时恒等，仅首项非零时 c 为另一列的正倍数，等号完全由另一列决定。",
+        "variant": "as_stated",
+        "knowledge": [
+          "对数凸性",
+          "二项卷积",
+          "局部余量",
+          "等号分类"
+        ],
+        "prerequisites": [
+          "帕斯卡公式",
+          "非负数开方",
+          "柯西不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第28题，PDF 第16页。已逐页目视核对题面，v2.34 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.029",
@@ -1289,13 +1428,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "b6390b07b26d1f5676c7e565b4147a7f14576659f55e691b86a5e1a336ce391d"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.029.proof.01",
+        "statement": "a,b,c>0，ax²+bx+c=0 有两个不同实根。b₀=ca₀>0，b₁=ca₁−ba₀>0，n≥2 时 bₙ=aaₙ₋₂−baₙ₋₁+caₙ。若 bₙ>0，是否 aₙ>0？",
+        "proof": "按两列的全称命题理解，答案是肯定的。由判别式与根的和、积，取正数 u,v 使 u+v=b/c，uv=a/c。补 a₋₁=0，置 dₙ=aₙ−u aₙ₋₁。于是 d₀=b₀/c，n≥1 时 dₙ=v dₙ₋₁+bₙ/c（n=1 正好用题给初值）。所以 dₙ 全正。再由 aₙ=u aₙ₋₁+dₙ 归纳得 aₙ>0。\n若仅知某个孤立的 bₙ>0，不能推出相应项为正。取 (a,b,c)=(2,3,1)，(a₀,a₁,a₂,a₃)=(1,4,−1,−1)，则 b₀=b₁=1，b₃=10，但 a₃<0。",
+        "variant": "as_stated",
+        "knowledge": [
+          "二阶递推",
+          "韦达定理",
+          "归纳"
+        ],
+        "prerequisites": [
+          "二次方程",
+          "数学归纳法"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第29题，PDF 第16页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.030",
@@ -1319,13 +1480,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "a9f47db75ea7bc72e436d56ff648fb07de59c40dec0531ed9935472bae68e31d"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.030.proof.01",
+        "statement": "x,y>0，x+y<1。a₁=1，a₂=a>−y，aₙ₊₂=xaₙ₊₁+yaₙ。证 Σᵢ₌₁ⁿaᵢ<(1−x+a)/(1−x−y)。",
+        "proof": "令 D=1−x−y>0，Rₙ=1−x+a−DΣᵢ₌₁ⁿaᵢ，空和取 0。R₀>D，R₁=a+y>0。对 n≥0，\nRₙ₊₂−xRₙ₊₁−yRₙ=D[1−x+a−(Σᵢ₌₁ⁿ⁺²aᵢ−xΣᵢ₌₁ⁿ⁺¹aᵢ−yΣᵢ₌₁ⁿaᵢ)]=0，\n因为括号中的三份和除首两项贡献外按递推完全抵消。于是 Rₙ 全正。反过来 n=1 的严格不等式就迫使 a>−y。",
+        "variant": "as_stated",
+        "knowledge": [
+          "部分和",
+          "线性递推",
+          "正性"
+        ],
+        "prerequisites": [
+          "移项",
+          "有限求和",
+          "数学归纳法"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第30题，PDF 第17页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.031",
@@ -1349,13 +1533,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "a35a5dae8f55b73f493c50f5675d00b118d0eb060a11795e730366217c0d6722"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.031.proof.01",
+        "statement": "n≥2，正数 xᵢ 之和为 1。证明 (Σ1/(1−xᵢ))Σ_{i<j}xᵢxⱼ≤n/2。",
+        "proof": "取 uᵢ=1/(1−xᵢ)，vᵢ=xᵢ(1−xᵢ)。有 Σuᵢvᵢ=1，Σvᵢ=2Σ_{i<j}xᵢxⱼ。展开\nn−(Σuᵢ)(Σvᵢ)=Σ_{i<j}(xᵢ−xⱼ)²(1−xᵢ−xⱼ)/[(1−xᵢ)(1−xⱼ)]。\n因每对之和至多为 1，故右边非负。n=2 恒等，n>2 时各对之外尚有正项，故仅全等取等。",
+        "variant": "as_stated",
+        "knowledge": [
+          "同序",
+          "切比雪夫和式",
+          "平方余量"
+        ],
+        "prerequisites": [
+          "分式化简",
+          "双计数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第31题，PDF 第17页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.032",
@@ -1439,13 +1645,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "892f1a76459e36634a4e1b77daa65db4c0ff102a948497e7a53b5c9d23ab42ec"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.034.proof.01",
+        "statement": "n≥2，0<x₁≤⋯≤xₙ 且 x₁≥x₂/2≥⋯≥xₙ/n。证明 (Σxᵢ)/(n(∏xᵢ)^(1/n))≤(n+1)/(2(n!)^(1/n))。",
+        "proof": "令 uᵢ=i/xᵢ，则 x 与 u 同序。将非负项 (xᵢ−xⱼ)(uᵢ−uⱼ) 对 i<j 求和得到 (Σxᵢ)(Σuᵢ)≤nΣi。再用 Σuᵢ≥n(n!/∏xᵢ)^(1/n)，移项即得。均值不等式要求 u 恒定，故等号恰为 xᵢ=ci，c>0。",
+        "variant": "as_stated",
+        "knowledge": [
+          "同序",
+          "AM–GM",
+          "均值比"
+        ],
+        "prerequisites": [
+          "倒数比较",
+          "算术几何平均",
+          "差积展开"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第34题，PDF 第19页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.035",
@@ -1559,13 +1788,37 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "03ecd1b982303b42f66406985d8c16cbad355379c97b2476864afa06a546dd03"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.038.proof.01",
+        "statement": "正整数 n>k>1。对任意实数 x₁,…,xₙ，记 Dₘ=Σ_{1≤i<j≤m}(xᵢ−xⱼ)²。求使 Dₙ≥T(n,k)Dₖ 恒成立的最大系数。",
+        "proof": "把点分成前 k 个组成的 A 和后 l=n−k 个组成的 B，均值分别记作 μ、ν，组内平方差和为 Dₖ、D_B。展开平方得 Dₖ=kΣ_{i∈A}(xᵢ−μ)²，B 组也有同样恒等式。\n把跨组差写成 (xᵢ−μ)+(μ−ν)−(xⱼ−ν)。两组离均差分别和为零，所以跨组平方和为 lDₖ/k+kD_B/l+kl(μ−ν)²。加回组内项后恰有\nDₙ−(n/k)Dₖ=(n/l)D_B+kl(μ−ν)²。\n故取等当且仅当所有新增点都等于 μ，包括 l=1 的情况。取前 k 项为 −1,1 及 k−2 个零，新增点全零，此时 Dₖ>0 且取等，证明 T(n,k)=n/k。",
+        "variant": "as_stated",
+        "knowledge": [
+          "最佳常数",
+          "方差分解",
+          "加权推广",
+          "等号分类"
+        ],
+        "prerequisites": [
+          "平方展开",
+          "算术平均",
+          "有限重和"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第38题，PDF 第21页。已逐页目视核对题面，v2.34 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.039",
@@ -1619,13 +1872,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "bfa86189024fd7541e26f31291b3f1269f6000690f1563f827deef9ffb93de03"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.040.proof.01",
+        "statement": "0<r<1，复数 z₁,…,zₙ 满足 |zₖ−1|≤r。证 |Σzₖ|·|Σ1/zₖ|≥n²(1−r²)。",
+        "proof": "记 h=√(1−r²)。由圆盘条件 2Re z≥|z|²+h²≥2h|z|，且 z≠0。于是 Re(1/z)=Re z/|z|²≥h/|z|。对两和分别投影，再用柯西，乘积至少为 h²(Σ|z|)(Σ1/|z|)≥h²n²。\n取等必须每个 z 在圆周上，|z|=h 且 Re z=h²，故 z=h²±irh。两和的虚部须同时为零，这恰要求两种符号等量出现，反之也充分。",
+        "variant": "as_stated",
+        "knowledge": [
+          "复数投影",
+          "圆盘",
+          "柯西"
+        ],
+        "prerequisites": [
+          "复数的模",
+          "共轭复数",
+          "柯西不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第40题，PDF 第22页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.041",
@@ -1739,13 +2015,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "88c71f069573ec8c6cd0cdd8143d162119d77591ccadc4204a42e123a73e0c2d"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.044.proof.01",
+        "statement": "正整数 m≥n≥1，正整数 xᵢ 和非负整数 yᵢ 满足 Σxᵢ=Σyᵢ=m。求 F=Σxᵢ/(xᵢ+yᵢ) 的最大值。",
+        "proof": "令 M=m−n+1，因其他 n−1 个 x 至少各占 1，有 xᵢ≤M。又 yᵢ≤m，置 D=M+m。逐项减去同分子、分母为 D 的分式，得到\nn−F−m/D=Σ yᵢ(D−xᵢ−yᵢ)/[D(xᵢ+yᵢ)]≥0。\n等号要求每个 yᵢ>0 的位置同时满足 xᵢ=M、yᵢ=m。因 Σyᵢ=m，恰有一个这样的位置，其他位置必为 (1,0)。此配置可行，故最大值为 n−m/(2m−n+1)，且所有极值点由它同时置换下标得到。",
+        "variant": "as_stated",
+        "knowledge": [
+          "补量",
+          "极值构造",
+          "等号分类"
+        ],
+        "prerequisites": [
+          "分式比较",
+          "正整数下界"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第44题，PDF 第24页。已逐页目视核对题面，v2.35 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.045",
@@ -1769,13 +2067,37 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "d0ee429bb786e8ebdee41e1c83ec95b40497c03442ad9ff9b83c9fa11efabc24"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.045.proof.01",
+        "statement": "设 n≥3，实数 a₁,…,aₙ 满足 Σaᵢ=0、Σaᵢ²=1，m 为中位数。求 Σ|aᵢ−m| 的最大值。",
+        "proof": "将 aᵢ 从小到大排列，h=⌊n/2⌋。前 h 项的系数 uᵢ 取 −1，末 h 项取 1，若有剩余则取 0。两侧各 h 项，故中位数在绝对值展开后抵消；奇数时正中的项贡献为零。于是\nL=Σ|aᵢ−m|=Σuᵢaᵢ。\n令 bᵢ=uᵢ/√(2h)，则 Σbᵢ=0、Σbᵢ²=1。平方展开得到\n√(2h)−L=√(2h)·Σ(aᵢ−bᵢ)²/2。\n故最大值为 √(2h)，且所有极值向量都是 b 的排列。即使偶数时允许在两个中间值之间任取 m，结果也不变。",
+        "variant": "as_stated",
+        "knowledge": [
+          "中位数",
+          "排序",
+          "平方距离",
+          "稳定性"
+        ],
+        "prerequisites": [
+          "绝对值分段",
+          "平方展开",
+          "中位数定义"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第45题，PDF 第24页。已逐页目视核对题面，v2.34 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.046",
@@ -1829,13 +2151,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "954b1c5de6f60afd064dea1b02c9e64927edd800f52f8c699c8d22655d937caf"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.047.proof.01",
+        "statement": "实数 aᵢ 的一次、二次、三次幂和分别为 n、2n、3n。证明 max aᵢ−min aᵢ≥√5。",
+        "proof": "记 E 为各项平均，xᵢ=aᵢ−1。于是 Ex=0，Ex²=1，Ex³=−1。令 m=min x<0<M=max x。对任意实数 t 有\nE[(x−m)(x−t)²]=−mt²−2t−1−m≥0，\nE[(M−x)(x−t)²]=Mt²+2t+1+M≥0。\n判别式均非正，故两个端点都满足 u²+u−1≥0。符号决定 m≤(−1−√5)/2，M≥(−1+√5)/2。相减得证。若跨度恰为 √5，则首个二次式在 t=−1/m=M 取零，所有项只能落在两端；零均值所需上端比例 −m/(M−m) 为无理数，与有限等权样本矛盾。",
+        "variant": "as_stated",
+        "knowledge": [
+          "中心矩",
+          "判别式",
+          "极差"
+        ],
+        "prerequisites": [
+          "二次函数",
+          "配方",
+          "有限平均"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第47题，PDF 第25页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.048",
@@ -1859,13 +2204,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "fbabea49c1522c36a3e25f30bda5b9cd10b606e1699bae17332809a8f5d192a9"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.048.proof.01",
+        "statement": "a₁,…,aₙ∈[0,1]。求使 Σ_{i,j,k=1}^n |aᵢ−aⱼaₖ|≤Cn³ 对所有正整数 n 成立的最小 C。",
+        "proof": "对 x,y∈[0,1]，x+y−2xy−|x−y|=2min(x,y)(1−max(x,y))≥0。令 t=Σaᵢ/n，逐项代入 x=aᵢ,y=aⱼaₖ 并分离三重和，得平均不超过 f(t)=t+t²−2t³。令 r=(1+√7)/6，则\nf(r)−f(t)=(t−r)²(2t+4r−1)≥0。\n取 ⌊nr⌋ 个 1，其余为 0，第一步处处取等，平均趋于 f(r)=(10+7√7)/54，故最小常数即此值。若有一项在开区间内，取 i=j=k 为该指标时严格；全为端点时 t 有理，不等于 r。因此任意有限 n 均不能达到统一常数。",
+        "variant": "as_stated",
+        "knowledge": [
+          "绝对值",
+          "端点构造",
+          "最佳常数"
+        ],
+        "prerequisites": [
+          "多重求和",
+          "因式分解",
+          "极限"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第48题，PDF 第26页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.049",
@@ -1979,13 +2347,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "6e8a4d9eaa0182f4c2620bb29a3c79fe6efb24512878f2853f0b315a3aafcd62"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.052.proof.01",
+        "statement": "n 为正整数，xᵢ≥0，Σxᵢ≥Σxᵢ²。求使 ∏(1+xᵢ)≥Σxᵢ³+λ 恒成立的最大 λ。",
+        "proof": "置 s=Σxᵢ，q=Σxᵢ²。非负性给出\n∏(1+xᵢ)≥1+s+(s²−q)/2≥1+(q+q²)/2≥1+q√q≥1+Σxᵢ³。\n第二步用 s≥q，第三步余量为 q(√q−1)²/2，最后用 xᵢ≤√q。全零使 λ≤1，故 λ 最大为 1。若 q>0 且取等，必有 q=1 且每一正项等于 √q，故恰有一个 1，其余为零，反之可验。",
+        "variant": "as_stated",
+        "knowledge": [
+          "对称和",
+          "平方余量",
+          "等号条件"
+        ],
+        "prerequisites": [
+          "乘积展开",
+          "平方和",
+          "算术几何平均"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第52题，PDF 第28页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.053",
@@ -2009,7 +2400,7 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "629c1370c84768463dd42f14aef4a2efd83c045fc707814961c1cee599ef3f10"
     },
-    "review_status": "pending",
+    "review_status": "equivalent_proof_reference_staged",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
@@ -2069,13 +2460,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "e8f51ca692a8769777573ba182c4cf08ff83c97e8be62993f8a227185805f1aa"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.055.proof.01",
+        "statement": "n≥3，aᵢ≥0 且和为 1，下标循环。求各连续三项最大值之和 A 与各连续三项最小值之和 B 的乘积最大值。",
+        "proof": "每个三元组的中位数至少为其最小数。相加得 A+2B≤3，故 AB=[(A+2B)²−(A−2B)²]/8≤9/8。令所有数初值为 3/(4n)，只给第一项追加 1/4。每个窗口的最小值均为初值，而第一项恰出现于三个按起点计的窗口，故 B=3/4，A=3/2。于是最大值为 9/8。",
+        "variant": "as_stated",
+        "knowledge": [
+          "循环窗口",
+          "双计数",
+          "极值构造"
+        ],
+        "prerequisites": [
+          "排序",
+          "均值不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第55题，PDF 第29页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.056",
@@ -2279,13 +2692,37 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "9cc27262e549da58a6bfb9c5fc1b35659c1c42ac6675b18b343ed37a7013cc98"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.062.proof.01",
+        "statement": "正整数 n，非负整数 x₀,…,xₙ 满足 Σ_{i=0}ⁿ xᵢ=n。求 S=Σ_{i=0}ⁿ 2^i xᵢ² 的最小值。",
+        "proof": "把第 i 项拆成依次取用的成本 cᵢⱼ=2^i(2j−1)，1≤j≤xᵢ；前 xᵢ 个成本之和恰为 2^i xᵢ²。每个正整数都可唯一写成 2 的非负整数次幂乘奇数，所以选出的 n 个成本互异，S≥n(n+1)/2。\n反过来取 1,…,n 这 n 个成本。它们的二因子个数至多 n（因 2^(n+1)>n），且每一行都从最小成本连续取起，故是可行分配。各行项数为\nxᵢ=⌊n/2^i⌋−⌊n/2^(i+1)⌋。\n这就得到最小值 n(n+1)/2；因等号强制成本集合恰为 1,…,n，且每个成本所属行唯一，最优分配唯一。",
+        "variant": "as_stated",
+        "knowledge": [
+          "离散优化",
+          "边际成本",
+          "唯一分解",
+          "取整"
+        ],
+        "prerequisites": [
+          "平方差公式",
+          "奇偶分解",
+          "整除计数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第62题，PDF 第33页。已逐页目视核对题面，v2.34 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.063",
@@ -2309,13 +2746,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "785f03270a19c1d6fa657fea83e90f056780cee7340eb6fd6b8388d680121992"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.063.proof.01",
+        "statement": "正整数 n，正实数 x₁,…,x₂ₙ 的和为 n，x₂ₙ₊₁=x₁。求使 D+CP≤1 恒成立的最大 C，其中 D=∏|xᵢ−xᵢ₊₁|，P=∏xᵢ。",
+        "proof": "令 sᵢ=xᵢ+xᵢ₊₁，uᵢ=(xᵢ−xᵢ₊₁)²/sᵢ²。则 1−uᵢ=4xᵢxᵢ₊₁/sᵢ²。记 G 为 2n 项几何平均，分别用均值不等式得\nD^(1/n)+4P^(1/n)=G(s)²[G(u)+G(1−u)]≤G(s)²≤1，\n因 s 的算术平均为 1。两边取 n 次方并舍去非负混合项，得 C=4^n 可行，全取 1/2 说明最优。\nn>1 时 P>0，取等须 D=0 且 G(s)=1，故各相邻和为 1，存在一对相等即迫使全为 1/2。n=1 时原式就是两数和的平方，恒等。",
+        "variant": "as_stated",
+        "knowledge": [
+          "循环乘积",
+          "AM–GM",
+          "平方差"
+        ],
+        "prerequisites": [
+          "平方恒等式",
+          "均值不等式",
+          "二项式定理"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第63题，PDF 第33页。已逐页目视核对题面，v2.36 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.064",
@@ -2429,13 +2889,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "7a5415f79a949413b73d887cceee916eedfb8aad8bd99c4cccb8cbdb1c4806f4"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.067.proof.01",
+        "statement": "n≥2，xᵢ>0，Σxᵢ=1。证明 Σ_{i<j}xᵢ²xⱼ<2/√3−1。",
+        "proof": "记 sᵢ=Σ_{j≥i}xⱼ，C=2/√3−1，r=(√3−1)/2。对 i<n，令 t=sᵢ₊₁/sᵢ，则\nC(sᵢ³−sᵢ₊₁³)−xᵢ²sᵢ₊₁=sᵢ³(1−t)(1+C)(t−r)²，\n因为 C(1+t+t²)−t(1−t)=(1+C)(t−r)²。求和得原和≤C(1−xₙ³)<C。取 sᵢ=r^(i−1)，即前 n−1 项为相邻尾和之差，末项为 r^(n−1)，则每个平方余量为零，原和随 n 增大趋于 C。",
+        "variant": "as_stated",
+        "knowledge": [
+          "尾和",
+          "望远镜求和",
+          "最佳常数"
+        ],
+        "prerequisites": [
+          "因式分解",
+          "等比数列"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第67题，PDF 第34页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.068",
@@ -2459,13 +2941,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "dd2fa0eb051495af7e09b48edcd7f5d3cebd7b30f053b02cc7459a1a8d469e80"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.068.proof.01",
+        "statement": "正实数 a₁,…,a₂₀₁₆ 满足 9aᵢ>11aᵢ₊₁²（1≤i≤2015）。令 a₂₀₁₇=a₁，求 F=∏_{i=1}^{2016}(aᵢ−aᵢ₊₁²) 的最大值。",
+        "proof": "前 2015 项因子均正。若末因子非正，F≤0；全取 1/2 满足条件且乘积正，故只需研究末项也正时。记 N=2016，则\nF^(1/N)≤Σ(aᵢ−aᵢ₊₁²)/N=1/4−Σ(aᵢ−1/2)²/N。\n所以最大值为 4^(−2016)，且只能由全取 1/2 达到。",
+        "variant": "as_stated",
+        "knowledge": [
+          "符号分类",
+          "循环换标",
+          "平方余量"
+        ],
+        "prerequisites": [
+          "均值不等式",
+          "配方"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第68题，PDF 第35页。已逐页目视核对题面，v2.36 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.069",
@@ -2489,13 +2993,37 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "1b5a088bd5409e33d66af29b65b748ca763af7e2e6f3af78e8fbd876048d9252"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.069.proof.01",
+        "statement": "正整数 n，复数 z₁,…,zₙ 满足 Σzⱼ=0，求 Σ|zⱼ²+1| 的最小值。",
+        "proof": "对每个 z=x+iy，取 ε∈{−1,1} 使 εy≥0。则 |z+εi|²=x²+(1+|y|)²≥1，仅 z=0 时等号。因此 |z²+1|≥|z−εi|，此步取等当且仅当 z=0 或 z=εi。\n全体求和并用三角不等式，得 Σ|zⱼ²+1|≥|Σ(zⱼ−εⱼi)|=|Σ εⱼ|。偶数个符号和绝对值至少为 0，奇数个至少为 1。取 ⌊n/2⌋ 对 i,−i，奇数时再取一个零，恰达这两个下界。\n任一最优解在逐项比较中都必须取等，故每项只可能为 0、i、−i。此时目标即零项个数，和为零又要求两种根等数。由此上面的排列给出全部解。",
+        "variant": "as_stated",
+        "knowledge": [
+          "复数模",
+          "三角不等式",
+          "奇偶性",
+          "分段极值"
+        ],
+        "prerequisites": [
+          "复数模的乘法",
+          "三角不等式",
+          "整数奇偶性"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第69题，PDF 第35页。已逐页目视核对题面，v2.34 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.070",
@@ -2579,13 +3107,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "4ca3b24d85dcc8443203d4d2643d2919ebcdca2a2f79c1615468360358a5c9a6"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.072.proof.01",
+        "statement": "n≥2，aᵢ 为实数。证明可取 εᵢ∈{−1,1} 使 (Σaᵢ)²+(Σ εᵢaᵢ)²≤(n+1)Σaᵢ²。",
+        "proof": "从 S₀=0 开始，依次取 εᵢ 使 Sᵢ₋₁ εᵢaᵢ≤0，令 Sᵢ=Sᵢ₋₁+εᵢaᵢ。则 |Sᵢ|=||Sᵢ₋₁|−|aᵢ||≤max(|Sᵢ₋₁|,|aᵢ|)，故 |Sₙ|≤max|aᵢ|。柯西给出 (Σaᵢ)²≤nΣaᵢ²，合并即得。非全零时若取等，柯西要求各项相同，而最大平方等于平方和要求至多一个非零，矛盾。",
+        "variant": "as_stated",
+        "knowledge": [
+          "贪心",
+          "符号选择",
+          "柯西"
+        ],
+        "prerequisites": [
+          "绝对值",
+          "数学归纳法",
+          "柯西不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第72题，PDF 第37页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.073",
@@ -2609,13 +3160,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "db2ac8cb1aed1e8d375567e42a65e0b667c0bb98f8f2370e668cbe31ae29dbe3"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.073.proof.01",
+        "statement": "n≥2，实数列 a,b 满足 Σaᵢ²=Σbᵢ²=1，Σaᵢbᵢ=0。证明 (Σaᵢ)²+(Σbᵢ)²≤n。",
+        "proof": "置 A=Σaᵢ，B=Σbᵢ。对任意实数 s,t，展开并代入条件可得\nΣ(1−saᵢ−tbᵢ)²=n−A²−B²+(s−A)²+(t−B)²。\n取 s=A,t=B 即得，且等号当且仅当 Aaᵢ+Bbᵢ=1 对所有 i 成立。令各 aᵢ=1/√n，b 的前两项为 ±1/√2、其余为零即可达到。",
+        "variant": "as_stated",
+        "knowledge": [
+          "正交",
+          "配方",
+          "平方余量"
+        ],
+        "prerequisites": [
+          "有限求和",
+          "平方展开"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第73题，PDF 第37页。已逐页目视核对题面，v2.36 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.074",
@@ -2639,13 +3212,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "786b27c790cdfac14a9b5752609827750247e0f9e861074209f2ce0d59b74047"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.074.proof.01",
+        "statement": "非负整数 a₁,…,aₙ 满足 Σaᵢ=n，Σaᵢ²=2n，Σaᵢ³=5n。求保证至少有 ⌈cn⌉ 个零的最大常数 c。",
+        "proof": "令 P(t)=(1−t)(2−t)(3−t)/6，P(0)=1，在正整数处 P≤0。故零的个数 Z≥ΣP(aᵢ)=(6n−11n+12n−5n)/6=n/3。取 (0,0,1,1,1,3) 三个幂和依次为 6,12,30，恰有两个零，故 c=1/3。\n若 Z=n/3，所有项只可能是 0,1,2,3。由 Σaᵢ(aᵢ−1)(aᵢ−2)=n 得 3 有 n/6 个，再由 Σaᵢ(aᵢ−1)=n 得没有 2，余下 n/2 个为 1。",
+        "variant": "as_stated",
+        "knowledge": [
+          "整数值多项式",
+          "幂和",
+          "插值"
+        ],
+        "prerequisites": [
+          "三次多项式",
+          "整数取整"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第74题，PDF 第38页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.075",
@@ -2729,13 +3324,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "34abfde73502d5686b8fec4ab0e0ed856eaf6c7efe98287d91ac141015da5298"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.077.proof.01",
+        "statement": "非负 aᵢ 满足 Σaᵢ=1。求 (Σiaᵢ)(Σaᵢ/i)³ 的最大值，i 从 1 到 n。",
+        "proof": "记 A=Σiaᵢ，B=Σaᵢ/i。因 (i−1)(n−i)≥0，A+nB≤n+1，等号要求所有正权落在端点。对 A 与三个 nB/3 用均值不等式得 AB³≤27(n+1)⁴/(256n³)。n≥3 时取 aₙ=(n−3)/(4(n−1))，a₁=1−aₙ，其余为零，恰有 A=nB/3，达到上界。\nn=2 时 B≤1，且 1−(3−2B)B³=(1−B)(1+B+B²−2B³)≥0，后因子至少为 1+B−B²>0。故最大值 1 由 a₁=1 达到。n=1 时恒为 1。",
+        "variant": "as_stated",
+        "knowledge": [
+          "端点构造",
+          "加权均值",
+          "最值"
+        ],
+        "prerequisites": [
+          "均值不等式",
+          "解一元一次方程"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第77题，PDF 第39页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.078",
@@ -2759,13 +3376,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "27f4e2d6652b54775d4ed62a9fef9f26f703c13f118b4f5e62e4c7e37fdc68a0"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.078.proof.01",
+        "statement": "p,q>0，五个正数 xᵢ 介于 p,q 之间。证 (Σxᵢ)(Σ1/xᵢ)≤25+6(√(p/q)−√(q/p))²。",
+        "proof": "若 p=q 则恒等。否则固定其余四数，关于剩余数 t 的函数为 (t+A)(1/t+B)=1+AB+Bt+A/t，其中 A,B>0。它严格凸，闭区间最大值只能在端点。逐个替换后，若有 k 个 p，其余为 q，乘积就是 25+k(5−k)(p/q+q/p−2)。整数 k 使 k(5−k)≤6，故结论成立。允许取端点且 p≠q 时等号恰为两类数的个数分别为 2 和 3。",
+        "variant": "as_stated",
+        "knowledge": [
+          "逐坐标凸性",
+          "整数极值",
+          "双计数"
+        ],
+        "prerequisites": [
+          "倒数函数凸性",
+          "二次函数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第78题，PDF 第40页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.079",
@@ -2819,13 +3458,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "8245bfda0dec5b9dfe3f565d5d6f6adee15dac11c828c37b9fde3c5cb2c35ee4"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.080.proof.01",
+        "statement": "正整数 n>2，xᵢ≥0，Σxᵢ=n，Σ i xᵢ=2n−2。求 Σ i²xᵢ 的最大值。",
+        "proof": "约束决定任意一次式关于 x 的加权和。把 i² 与在 1、n 相交的一次式比较，恰得\nn²−2−Σ i²xᵢ=Σ(i−1)(n−i)xᵢ≥0，\n其中 (n+1)(2n−2)−n·n=n²−2。取等要求所有内点的 xᵢ 为零。此时由两条约束解得 xₙ=(n−2)/(n−1)、x₁=n−xₙ，均为正。故最大值为 n²−2，极值配置唯一。",
+        "variant": "as_stated",
+        "knowledge": [
+          "矩约束",
+          "弦线",
+          "线性上界",
+          "稳定性"
+        ],
+        "prerequisites": [
+          "二次式因式分解",
+          "二元一次方程"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第80题，PDF 第41页。已逐页目视核对题面，v2.35 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.081",
@@ -2939,13 +3601,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "8a47ddcabd551ce8b11000487ef7b2afab463f429d963380fdc696f830e2ed3f"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.084.proof.01",
+        "statement": "n≥2，正整数 aᵢ 满足 dᵢ=gcd(aᵢ,aᵢ₊₁) 严格递增。求 Σ1/aᵢ 的最大值。",
+        "proof": "内点上 aᵢ/dᵢ₋₁ 与 aᵢ/dᵢ 都是正整数，前者较大，故差至少为 1。除以 aᵢ 并求和，得到内点倒数和≤1/d₁−1/dₙ₋₁。两端分别至多为 1/d₁ 与 1/dₙ₋₁，总和≤2/d₁≤2。取 aᵢ=2^(i−1)（i<n），aₙ=2^(n−2)，则各 dᵢ=2^(i−1)，内点商差均为 1，两端也取等。故最大值为 2，包括 n=2。",
+        "variant": "as_stated",
+        "knowledge": [
+          "最大公因数",
+          "整数间距",
+          "望远镜求和"
+        ],
+        "prerequisites": [
+          "整除",
+          "倒数差"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第84题，PDF 第42页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.085",
@@ -3029,13 +3713,37 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "525eed497c54e7d7faa86cf42513d354b777058ef26d87b922170f62698c892e"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.087.proof.01",
+        "statement": "给定正整数 n,k，互异实数 x₁,…,xₙ∈(0,1)。求 Σ_{i=1}ⁿΣ_{j=1}ⁿ {xᵢ−xⱼ}^k 的最小值，{·} 表示小数部分。",
+        "proof": "按升序重排并约定 xᵢ₊ₙ=xᵢ+1。对 r=1,…,n−1，记 tᵢᵣ=xᵢ₊ᵣ−xᵢ，i=1,…,n。它们严格介于 0 与 1 之间，恰是有向步数为 r 的小数差。所有非对角有序对各出现一次。换标可知 Σᵢ tᵢᵣ=r，因为绕回的 r 项各补了 1。\n固定 r，幂平均不等式给出 Σᵢ tᵢᵣ^k≥n(r/n)^k。故最小值为 n^(1−k)Σ_{r=1}^{n−1}r^k，取 xᵢ=(i−1/2)/n 即可达到。\nk=1 时每个构型都取等。k>1 且 n≥2 时，第 1 组取等已迫使所有圆周间隔为 1/n，反之等距使每组都取等。n=1 时空和为 0，任意单点均可。",
+        "variant": "as_stated",
+        "knowledge": [
+          "周期延拓",
+          "圆周距离",
+          "幂平均不等式",
+          "稳定性"
+        ],
+        "prerequisites": [
+          "小数部分定义",
+          "循环换标",
+          "幂平均不等式及等号"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第87题，PDF 第43页。已逐页目视核对题面，v2.34 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.088",
@@ -3059,13 +3767,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "af5cf4023e22b9325100e4815ae34fa558e018ef7ce6477b52b747e7931289c6"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.088.proof.01",
+        "statement": "给定 2026 个正整数 aᵢ。证明存在实数 x 使所有 ‖aᵢx‖≥1/4052，‖·‖ 是到最近整数的距离。",
+        "proof": "一般设有 n≥2 项，δ=1/(2n)。在 [0,1] 上令 Eᵢ 为 ‖aᵢx‖<δ 的点集。分成 aᵢ 个等长周期，每个周期剔除首尾各 δ/aᵢ 长的一段，故 |Eᵢ|=2δ。所有 Eᵢ 都含 [0,δ/max aᵢ)，这段在总长度中被多算 n−1 次。因此并集长度至多 1−(n−1)δ/max aᵢ<1。其余点均可用，取 n=2026 即得。",
+        "variant": "as_stated",
+        "knowledge": [
+          "周期",
+          "并集估计",
+          "区间长度"
+        ],
+        "prerequisites": [
+          "小数部分",
+          "有限区间长度"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第88题，PDF 第44页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.089",
@@ -3209,13 +3939,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "a13a3dc2d4b8b68093c257f5ecad2239f994721e8f0ed83b066e7b3ff743f5ca"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.093.proof.01",
+        "statement": "r 为正整数，求最大的 C，使存在公比为 r 的实等比数列，对所有 n≥1 有 ‖aₙ‖≥C，‖·‖ 为到最近整数的距离。",
+        "proof": "r 为奇数时以 1/2 起步，各项均为半整数，达到普遍上界 1/2。r 为偶数时，若 ‖a₁‖≥C，则 a₁ 离某个半整数至多 1/2−C。该半整数的 r 倍为整数，故 C≤‖a₂‖≤r(1/2−C)，即 C≤r/(2r+2)。取 a₁=r/(2r+2)，因 (r+1)a₁=r/2 为整数，乘 r 将 a₁ 与 −a₁ 的同余类互换，所有项都达到该界。",
+        "variant": "as_stated",
+        "knowledge": [
+          "奇偶性",
+          "小数部分",
+          "周期构造"
+        ],
+        "prerequisites": [
+          "等比数列",
+          "到整数的距离"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第93题，PDF 第46页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.094",
@@ -3299,7 +4051,7 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "433dfa3b1c4529d69b9a2cddc1ce047925057bd64bfe1ac264347815597ab587"
     },
-    "review_status": "pending",
+    "review_status": "equivalent_proof_reference_staged",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
@@ -3329,13 +4081,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "80fa53a3e0351d577791d74ebd7c932c2e24d72da0376329b3fe7588a4b60b1d"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v1.097.proof.01",
+        "statement": "aᵢ,bᵢ 为实数，cᵢ>0。令 Q(a,b)=Σ_{i,j=1}^n aᵢbⱼ/(cᵢ+cⱼ)。证明 Q(a,a)Q(b,b)≥Q(a,b)²。",
+        "proof": "先证明每个实向量 u 均有 Q(u,u)≥0。取 h=c₁。恒等式\n1/(x+y)=2h/[(x+h)(y+h)]+[(x−h)/(x+h)][(y−h)/(y+h)]/(x+y)\n给出 Q(u,u)=2h(Σuᵢ/(cᵢ+h))²+Q(v,v)，其中 vᵢ=uᵢ(cᵢ−h)/(cᵢ+h)。因 v₁=0，余式只涉及 n−1 个指标，归纳即得（空和为零）。于是 Q(a+tb,a+tb) 对所有实 t 非负，若 Q(b,b)>0，由判别式得证；若为零，线性项必须为零，仍得证。",
+        "variant": "as_stated",
+        "knowledge": [
+          "二次型",
+          "平方和",
+          "判别式"
+        ],
+        "prerequisites": [
+          "分式恒等变换",
+          "数学归纳法",
+          "二次函数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛一第97题，PDF 第48页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v1.098",
@@ -3509,13 +4284,37 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "9e6e27947c8542d386b7869b4c78e2730cb08fe55a31133877ec1ba33683c981"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v2.003.proof.01",
+        "statement": "实数 a₀,…,a₂₀₂₅ 满足 |aᵢ−aᵢ₋₁|≤1（1≤i≤2025）。求 S=Σᵢ₌₁²⁰²⁵(−1)ⁱaᵢ₋₁aᵢ 的最大值。",
+        "proof": "记 dᵢ=aᵢ−aᵢ₋₁，T 为奇数步之和。用相邻两项的平方和减去差平方表示两倍乘积，得到\n2S=Σ奇 dᵢ²−Σ偶 dᵢ²−a₀²−a₂₀₂₅²。\n因 T=a₂₀₂₅−a₀−Σ偶 dᵢ，柯西给出 2S≤Σ奇 dᵢ²−T²/1014。右边关于任一奇数步都是二次项系数 1−1/1014 的凸二次式，逐个把奇数步移到 ±1 可使此上界不减。此时 1013 个奇数步之和为奇数，故 2S≤1013−1/1014。\n取奇数步中 507 个为 1、506 个为 −1，令 a₀ 及所有偶数步均为 −1/1014，则末项为 1/1014，约束成立且上述估计全取等。最大值为 (1013−1/1014)/2。",
+        "variant": "as_stated",
+        "knowledge": [
+          "交错求和",
+          "凸性",
+          "奇偶性",
+          "最值"
+        ],
+        "prerequisites": [
+          "平方展开",
+          "柯西不等式",
+          "二次函数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛二第3题，PDF 第53页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v2.004",
@@ -3539,13 +4338,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "a11f0a3afd804f9e6e8b0b31ce485f0f6586de96c6b856341bc4816d76fd0a9a"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v2.004.proof.01",
+        "statement": "给定正整数 n，两列实数满足 Σaᵢ=Σbᵢ=1/2。求使 Σ_{i,j}{aᵢ+bⱼ}≤c 恒成立的最小 c，花括号表示小数部分。",
+        "proof": "任一排列 σ 都满足 Σᵢ(aᵢ+b_{σ(i)})=1，故 S(σ)=Σᵢ{aᵢ+b_{σ(i)}} 是严格小于 n 的整数，至多 n−1。令 σ 依次为 n 个循环移位，所有有序对恰出现一次，总和至多 n(n−1)。\n取 bⱼ=1/(2n)，初令 aᵢ=1−3/(2n)，再将最后一个 a 减去整数 n−2。这样两列之和均为 1/2，且每个小数部分都是 1−1/n，故最佳 c=n(n−1)，n=1 也成立。\n等号恰当且仅当每个循环移位的 S 均为 n−1。事实上从任一排列出发，对其输出下标再作 n 个循环移位仍覆盖全表，故取等时所有排列的 S 都等于 n−1。",
+        "variant": "as_stated",
+        "knowledge": [
+          "小数部分",
+          "循环移位",
+          "最佳常数"
+        ],
+        "prerequisites": [
+          "取整与小数部分",
+          "排列",
+          "有限求和"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛二第4题，PDF 第53页。已逐页目视核对题面，v2.35 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v2.005",
@@ -3599,13 +4421,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "9bdc0df7c837b0fe4c7a1f45f9d9db129d0abba6e9437e9073140b93ad22ee18"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v2.006.proof.01",
+        "statement": "设整数 n≥4，x₁,…,xₙ 为实数。证明 (Σₖ xₖsin(kπ/n))²+(Σₖ xₖsin(2kπ/n))²≤(n/2)Σₖxₖ²，各和从 1 到 n。",
+        "proof": "记 uₖ=sin(kπ/n)，vₖ=sin(2kπ/n)。在 1≤k<n 中以 n−k 代 k，uₖ 不变而 vₖ 变号，且 uₙ=vₙ=0，故 Σuₖvₖ=0。\n对 j=1,2，公比 exp(2πij/n) 不为 1 且 n 次幂为 1（i 为虚数单位），所以 Σₖcos(2πjk/n)=0。由倍角公式 Σuₖ²=Σvₖ²=n/2。\n设 A=Σxₖuₖ，B=Σxₖvₖ，展开得 Σ[xₖ−2(Auₖ+Bvₖ)/n]²=Σxₖ²−2(A²+B²)/n≥0。等号恰在 x 为 u、v 的实线性组合时成立。",
+        "variant": "as_stated",
+        "knowledge": [
+          "三角函数",
+          "正交性",
+          "平方余量"
+        ],
+        "prerequisites": [
+          "倍角公式",
+          "等比数列",
+          "复数单位根"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛二第6题，PDF 第54页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v2.007",
@@ -3629,13 +4474,37 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "9c82a8389454137addfff41d9411d30e9c1d9e49878d76d429137b8f23558b53"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v2.007.proof.01",
+        "statement": "求最大实数 k，使每个正整数 n 和任意非负实数 x₁,…,xₙ 均有 (Σᵢ ixᵢ)(Σᵢ xᵢ²)≥k(Σᵢ xᵢ)³，求和从 1 到 n。",
+        "proof": "记 S=Σxᵢ，T=Σixᵢ，S=0 时显然。设 S>0，令 t=3T/S，u₊=max(u,0)。对任意实数 u 有 3u₊²≤(u+1)₊³−u₊³，正半轴上直接展开，负半轴左边为零。令 u=t−i 求和得 Σ(t−i)₊²≤t³/3。\n所以 2T=tS−T≤Σ(t−i)₊xᵢ≤√[(t³/3)Σxᵢ²]，整理得 TΣxᵢ²≥4S³/9。\n取 xᵢ=n+1−i，则 S=n(n+1)/2，T=n(n+1)(n+2)/6，Σxᵢ²=n(n+1)(2n+1)/6。对应比值为 2(n+2)(2n+1)/[9n(n+1)]，趋于 4/9。故最大 k=4/9。",
+        "variant": "as_stated",
+        "knowledge": [
+          "截断",
+          "柯西不等式",
+          "最佳常数"
+        ],
+        "prerequisites": [
+          "正部函数",
+          "望远镜求和",
+          "柯西不等式",
+          "数列极限"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛二第7题，PDF 第55页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v2.008",
@@ -3839,13 +4708,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "258f0d4852278144fe1596b5fdb5f68c507f987729503654530b4cdb6b9e31d6"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v2.014.proof.01",
+        "statement": "整数 n≥2，非负实数 a₁,…,aₙ 的算术平均与几何平均分别为 A、G。求使 Σ(aᵢ−G)²≤cΣ(aᵢ−A)² 恒成立的最小常数 c。",
+        "proof": "记 V=Σ(aᵢ−A)²，设 a₁=m 为最小项。因 Σ(aᵢ−A)=0，有 Σ(aᵢ−G)²=V+n(A−G)²。由 m≤G≤A 及柯西，\nV≥(A−m)²+[Σᵢ₌₂ⁿ(aᵢ−A)]²/(n−1)=n(A−m)²/(n−1)。\n所以原左边不超过 nV。取 (0,1,…,1) 时 V>0 且等号成立，故 c=n。若不全相等，取等须 G=m 且其余项相同。正的最小项会使 G>m，故非恒定等号恰为一个零与 n−1 个相等的正数。恒定列也取等。",
+        "variant": "as_stated",
+        "knowledge": [
+          "方差分解",
+          "最佳常数",
+          "等号分类"
+        ],
+        "prerequisites": [
+          "算术几何平均",
+          "柯西不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛二第14题，PDF 第58页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v2.015",
@@ -3959,13 +4850,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "6384a914692db5d870df19ae06c603f873ce02d699bccc1f777d4f23027bccfd"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v2.018.proof.01",
+        "statement": "设 n≥2、1≤l≤n 均为整数。对子集 A₁,…,Aₖ⊆{1,…,n}，允许重复且每个 |Aᵢ|≥l，求最大 c，使任意正整数 k 和非负数 x₁,…,xₖ 均有 Σᵢ,ⱼ xᵢxⱼ|Aᵢ∩Aⱼ|²/(|Aᵢ||Aⱼ|)≥c(Σᵢxᵢ)²。",
+        "proof": "设 S=Σxᵢ，对每个有序点对 (p,q) 令 tₚᵩ=Σ_{i:p,q∈Aᵢ} xᵢ/|Aᵢ|。展开交集内有序点对的计数，左端就是 Σₚ,ᵩ tₚᵩ²。对角总和为 S，非对角总和为 Σᵢxᵢ(|Aᵢ|−1)≥(l−1)S。两组分别用柯西，得下界\nS²/n+(l−1)²S²/[n(n−1)]。\n让所有 l 元子集各出现一次且权重全为 1，则非对角总和恰为 (l−1)S。任意两点置换不改变这个子集族，因此两组内的值各自恒定，且 S>0。故最大 c=1/n+(l−1)²/[n(n−1)]。",
+        "variant": "as_stated",
+        "knowledge": [
+          "双计数",
+          "分组柯西",
+          "对称性"
+        ],
+        "prerequisites": [
+          "有限集合计数",
+          "柯西不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛二第18题，PDF 第60页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v2.019",
@@ -4019,13 +4932,37 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "98ef7db7dd57d3fa02e3337373162639bfb58086ad9e4a36a88528d5a6fe00be"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v2.020.proof.01",
+        "statement": "给定正整数 n 和实数 a₁,…,aₙ。证明存在实数 t 使 Σ|sin(t−aᵢ)|≤cot(π/(2n))。",
+        "proof": "将 aᵢ 模 π 的代表按非降次序排为 b₁,…,bₙ，保留重数，令 bᵢ₊ₙ=bᵢ+π。记 F(t)=Σ|sin(t−aᵢ)|。固定 1≤k<n，弧长 dᵢ=bᵢ₊ₖ−bᵢ 在 [0,π] 中，绕回 k 次使 Σdᵢ=kπ。由正弦在此区间严格凹，Σ sin dᵢ≤n sin(kπ/n)。遍历所有步数即计入所有非对角有序对，故\nminⱼ F(bⱼ)≤Σⱼ F(bⱼ)/n≤Σ_{k=1}^{n−1}sin(kπ/n)=cot(π/(2n))。\n最后将和乘 2sin(π/(2n)) 用余弦差消项。n=1 时空和为 0。\nn≥2 时若第一步的弧长有别，第二个不等号严格。反之等间隔时各 F(bⱼ) 均等于上界；任意相邻点间每个绝对正弦均为非负正弦的一段，因而 F 凹，最小值必可在端点取得。结合周期性可知常数最佳，最坏点列恰为模 π 等距者。",
+        "variant": "as_stated",
+        "knowledge": [
+          "圆周排序",
+          "凹性",
+          "三角函数",
+          "极值构造"
+        ],
+        "prerequisites": [
+          "正弦凹性",
+          "和差化积",
+          "平均值原理"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛二第20题，PDF 第61页。已逐页目视核对题面，v2.36 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v2.021",
@@ -4199,13 +5136,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "daab8f19f5b83d239d596edc06e5bd4578430f20892c2f4a9b17ac1680205707"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v2.026.proof.01",
+        "statement": "给定实数 a₁,…,aₙ，复数 z₁,…,zₙ 任取。求在有定义时 |Σaᵢzᵢ|²/(Σ|zᵢ|²+|Σzᵢ²|) 的最大值。",
+        "proof": "有定义即 z 不全为零。全体 zᵢ 同乘单位复数时分子、分母均不变，故可令 Σaᵢzᵢ 为实数。写 zᵢ=xᵢ+iyᵢ（此处 i 表示虚数单位）。分子为 (Σaᵢxᵢ)²≤(Σaᵢ²)Σxᵢ²。分母至少为 Σ(xᵢ²+yᵢ²)+Re Σzᵢ²=2Σxᵢ²。\n因此原比值≤Σaᵢ²/2，这里只比较分子与分母的倍数，无须除以 Σxᵢ²。若 a 不全为零，取 zᵢ=aᵢ 即可达到。若 a 全零，任意非零向量也达到同一最大值 0。",
+        "variant": "as_stated",
+        "knowledge": [
+          "复数旋转",
+          "柯西不等式",
+          "最值"
+        ],
+        "prerequisites": [
+          "复数模与实部",
+          "柯西不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛二第26题，PDF 第64页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v2.027",
@@ -4319,13 +5278,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "862d3845494d7009defeb879921d514b9ef52499e2e0af3b82d33a6b5b14a742"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v2.030.proof.01",
+        "statement": "正整数 n，实数 xᵢ,yᵢ,zᵢ 满足 Σᵢ(xᵢ²+yᵢ²+zᵢ²)=3n。证明 Σ_{n整除i+j+k} xᵢyⱼzₖ≤n²，下标各取 1,…,n。",
+        "proof": "记 X=Σxᵢ²，Y=Σyᵢ²，Z=Σzᵢ²。固定 i 后，每个 j 确定唯一的 k≡−i−j (mod n)，且不同 j 对应不同 k。因此 |Σ_{j,k:n整除i+j+k}yⱼzₖ|≤√(YZ)。\n再对 i 求和，原和的绝对值不超过 √(YZ)Σ|xᵢ|≤√(nXYZ)≤√[n((X+Y+Z)/3)³]=n²。全取 1 满足约束，恰有 n² 个乘积，故此界可达。",
+        "variant": "as_stated",
+        "knowledge": [
+          "同余",
+          "排列",
+          "柯西不等式"
+        ],
+        "prerequisites": [
+          "剩余类",
+          "柯西不等式",
+          "算术几何平均"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛二第30题，PDF 第66页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v2.031",
@@ -4379,13 +5361,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "ad00bf1b85c18c310fb3724900cf2e381035e094b8f9647270adad10ba9d3af1"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v2.032.proof.01",
+        "statement": "正数列 x,y 满足 Σxᵢ=Σyᵢ=1。证明 (Σ|xᵢ−yᵢ|)²≤2Σxᵢ ln(xᵢ/yᵢ)。",
+        "proof": "记 hᵢ=xᵢ−yᵢ，pᵢ(t)=yᵢ+thᵢ，0≤t≤1，L=Σ|hᵢ|。设 F(t)=Σpᵢ(t)ln(pᵢ(t)/yᵢ)。因 Σhᵢ=0，F(0)=F′(0)=0。分母始终为正，故\nF″(t)=Σhᵢ²/pᵢ(t)≥L²，\n其中用到 Σpᵢ(t)=1 和柯西不等式。两次积分得 F(1)≥L²/2。\n若 L>0，柯西取等要求 pᵢ(t)=|hᵢ|/L 对所有 i 成立，只可能在至多一个 t 出现，故积分严格。若 x=y 则等号成立。\n取 y=(1/2,1/2)，x=(1/2+ε,1/2−ε)。此时 F″(t)/L²=1/(1−4t²ε²)，当 ε→0 时一致趋于 1，故 2F(1)/L²→1，统一常数不可改进。",
+        "variant": "as_stated",
+        "knowledge": [
+          "对数不等式",
+          "分式柯西",
+          "最佳常数"
+        ],
+        "prerequisites": [
+          "对数求导",
+          "柯西不等式",
+          "定积分"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛二第32题，PDF 第68页。已逐页目视核对题面，v2.36 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v2.033",
@@ -4469,13 +5474,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "7e2419d85719fcad8ce7caadbcc6093ba2ebed8d2217edc4f084897731276b8a"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v2.035.proof.01",
+        "statement": "设 n≥3，非零实数 xᵢ 满足 Σᵢxᵢ/xᵢ₊₁=0，xₙ₊₁=x₁。证明 |Σᵢxᵢxᵢ₊₁|≤Σᵢ|xᵢ|·(maxⱼ|xⱼ|−minⱼ|xⱼ|)。",
+        "proof": "记 m=min|xᵢ|，M=max|xᵢ|。若 m≤u≤M，则 m≤mM/u≤M，从而 |u−mM/u|≤M−m。对 t=±u 同样有 |t−mM/t|≤M−m。利用已知零和，\n|Σxᵢxᵢ₊₁|=|Σxᵢ(xᵢ₊₁−mM/xᵢ₊₁)|≤(M−m)Σ|xᵢ|。\n系数 1 也可达到。令 h=(1+√5)/2，取 (h,h,h,−1,1)，则比值和为 1−h+1/h=0。每个校正项 xᵢ(xᵢ₊₁−h/xᵢ₊₁) 均为正且大小为 |xᵢ|(h−1)，故取等。",
+        "variant": "as_stated",
+        "knowledge": [
+          "循环求和",
+          "倒数变换",
+          "极差"
+        ],
+        "prerequisites": [
+          "三角不等式",
+          "倒数性质"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛二第35题，PDF 第70页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v2.036",
@@ -4799,13 +5826,37 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "c2487463de4930578c7763fe85ff0c6e56d9f53a8f9b0cbc47eff9d2a722444b"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v2.046.proof.01",
+        "statement": "n≥2，非负实数 x₁,…,xₙ 的和为 1。求 Σ_{i<j,i|j}xᵢxⱼ 的最大值。",
+        "proof": "置 k=⌊log₂n⌋+1，按区间 [2^r,2^(r+1)) 将 1,…,n 分为 k 层，记层质量为 mᵣ。若 i<j 且 i 整除 j，则 j≥2i，故必跨层。记 R 为所有跨层却不整除的无序对的权重乘积之和。目标恰为\nΣ_{r<s}mᵣmₛ−R=(k−1)/(2k)−Σᵣ(mᵣ−1/k)²/2−R。\n故最大值为 (k−1)/(2k)，取 1,2,4,…,2^(k−1) 各分 1/k 即达。全部等号的充要条件是每层质量相同且任意两层中的两个正权下标必有整除关系。",
+        "variant": "as_stated",
+        "knowledge": [
+          "整除",
+          "分层",
+          "图论",
+          "余量分解"
+        ],
+        "prerequisites": [
+          "整除性",
+          "二的幂",
+          "平方展开"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛二第46题，PDF 第75页。已逐页目视核对题面，v2.36 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v2.047",
@@ -4949,13 +6000,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "fddf733507ed4c22ee6d293d0032e710b2bab2df206f9fa2b38153dd9151092b"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v2.051.proof.01",
+        "statement": "实数 x₁,…,x₂₀₂₁ 满足 Σᵢ₌₁²⁰²¹ xᵢ²=1，求 Σᵢ₌₁²⁰²⁰ xᵢ³xᵢ₊₁³ 的最大值。",
+        "proof": "记 P、Q 分别为奇、偶下标的平方和。相邻指标中必有一奇一偶，因此取绝对值后把所有奇偶配对补齐，原和≤(Σ奇|xᵢ|³)(Σ偶|xᵢ|³)。\n对奇数组有 |xᵢ|≤√P，故三次绝对值和≤P√P，偶数组同理。由 P+Q=1 得原和≤(PQ)^(3/2)≤1/8。\n等号要求 P=Q=1/2，且每组每个非零分量的绝对值均为 1/√2，故各组仅有一个非零分量。为使补入项都为零且原积为正，这两个分量必须相邻同号。反之所有这样的构造都达到最大值 1/8。",
+        "variant": "as_stated",
+        "knowledge": [
+          "奇偶分组",
+          "乘积估计",
+          "等号分类"
+        ],
+        "prerequisites": [
+          "平方和估计",
+          "二元均值不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛二第51题，PDF 第78页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v2.052",
@@ -5219,13 +6292,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "1ec45f3135430a28526427672221481d44b83e2195753a8f876b3f7c0189fad4"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v2.060.proof.01",
+        "statement": "给定整数 n≥2，求最大正实数 λ，使任意实数 a₁,…,aₙ 均有 λΣ_{i<j}aᵢ²aⱼ²(aᵢ−aⱼ)²≤(Σ_{i<j}(aᵢ−aⱼ)²)(Σᵢaᵢ²)²。",
+        "proof": "设 R=Σaᵢ²，μ=Σaᵢ/n，yᵢ=aᵢ−μ。用 (yᵢ−yⱼ)²≤2(yᵢ²+yⱼ²)，原加权差平方和不超过\n2Σᵢ yᵢ²aᵢ²(R−aᵢ²)≤(R²/2)Σᵢ yᵢ²，\n其中用了 t(R−t)≤R²/4。展开可得 Σ_{i<j}(aᵢ−aⱼ)²=nΣyᵢ²，所以 λ=2n 可行。取 a₁=1、a₂=−1、其余为零，则加权差平方和为 4，普通差平方和为 2n，R=2，故 λ≤2n。最大值即 2n。",
+        "variant": "as_stated",
+        "knowledge": [
+          "中心化",
+          "双计数",
+          "最佳常数"
+        ],
+        "prerequisites": [
+          "离均差平方和",
+          "二元平方不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛二第60题，PDF 第83页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v2.061",
@@ -5279,13 +6374,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "ebbbdb380bf6c3902df63a7bad49edea6867d8ba80c664d6588f2623aff49dca"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v2.062.proof.01",
+        "statement": "实数 a₁≤⋯≤aₙ 满足 Σᵢ₌₁ⁿ iaᵢ=0。证明对任意实数 x，Σᵢ₌₁ⁿ aᵢ⌊ix⌋≥0。",
+        "proof": "设 bᵢ=⌊ix⌋，Bₖ=Σᵢ₌₁ᵏ bᵢ，Tₖ=k(k+1)/2。由 bᵢ+bₖ₋ᵢ≤bₖ，对 1≤i<k 求和得 2Bₖ₋₁≤(k−1)bₖ。所以 k≥2 时 Bₖ₋₁/Tₖ₋₁≤bₖ/k，加入第 k 项后的比值 Bₖ/Tₖ 不小于原比值。\n令 c=Bₙ/Tₙ，则 Σaᵢbᵢ=Σaᵢ(bᵢ−ci)。右侧括号的前 k 项之和 Bₖ−cTₖ≤0，末和为零。分部求和得 Σaᵢbᵢ=Σₖ₌₁ⁿ⁻¹(aₖ₊₁−aₖ)(cTₖ−Bₖ)≥0。n=1 时此为空和，亦成立。",
+        "variant": "as_stated",
+        "knowledge": [
+          "取整",
+          "分部求和",
+          "前缀和"
+        ],
+        "prerequisites": [
+          "向下取整",
+          "加权平均",
+          "有限求和"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛二第62题，PDF 第84页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v2.063",
@@ -5759,13 +6877,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "1e843a6b0157ca7258bed6eb6c86b66814229f0418bf8c8881ca1cff6a6ba187"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v2.078.proof.01",
+        "statement": "实数 a₁,…,a₁₀₀ 满足 Σaᵢ²=100，a₁₀₁=a₁。求使 Σᵢ₌₁¹⁰⁰(aᵢ−aᵢ₊₁)²≤λ(100−Σᵢ₌₁¹⁰⁰aᵢ) 恒成立的最小实数 λ。",
+        "proof": "写 bᵢ=aᵢ−1，由约束有 Σbᵢ²=2(100−Σaᵢ)。因此 Σ(bᵢ−bᵢ₊₁)²≤2Σ(bᵢ²+bᵢ₊₁²)=4Σbᵢ²，λ=8 可行。\n对 0<t<1 令 aᵢ=√(1−t²)+(−1)ⁱt。交替项求和为零，所以平方和为 100。此时左端为 400t²，除以 100−Σaᵢ 得 4(1+√(1−t²))，当 t→0 时趋于 8。故最小 λ=8。\n取等要求 bᵢ₊₁=−bᵢ，因此 Σbᵢ=0，结合约束得 Σbᵢ²=0，只有 aᵢ 全为 1 才取等。",
+        "variant": "as_stated",
+        "knowledge": [
+          "循环差分",
+          "平方余量",
+          "最佳常数"
+        ],
+        "prerequisites": [
+          "平方展开",
+          "二元平方不等式",
+          "极限"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛二第78题，PDF 第92页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v2.079",
@@ -5849,13 +6990,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "3bf11404121cc3d3c2d7bd957eae96f7d9126be82feffaf334d8501f49f2548a"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v2.081.proof.01",
+        "statement": "n≥2，x₁,…,xₙ 的小数部分互异。求使 Σ_{i<j}1/∥xᵢ−xⱼ∥≥Cn² 恒成立的最大 C，其中 ∥·∥ 为到最近整数的距离。",
+        "proof": "将小数部分升序排列为 yᵢ，延拓 yᵢ₊ₙ=yᵢ+1。固定 k=1,…,n−1，令 dᵢ=yᵢ₊ₖ−yᵢ，uᵢ=min(dᵢ,1−dᵢ)>0。因 Σdᵢ=k，Σuᵢ≤min(k,n−k)。由柯西，\nΣᵢ 1/uᵢ≥n²/Σuᵢ≥n²/min(k,n−k)。\n各无序对恰被计两次，故最佳 C=Σ_{k=1}^{n−1}1/min(k,n−k) 再除以 2。圆周等距可让每组同时取等。反之 k=1 组取等要求 Σuᵢ=1=Σdᵢ 且各 uᵢ 相同，于是各间隔均为 1/n。",
+        "variant": "as_stated",
+        "knowledge": [
+          "圆周距离",
+          "分式柯西",
+          "等号分类"
+        ],
+        "prerequisites": [
+          "循环换标",
+          "柯西不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛二第81题，PDF 第94页。已逐页目视核对题面，v2.36 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v2.082",
@@ -5939,13 +7102,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "a75a41f8856b0ae6569db20c64710d48f26092019986b90c39724e763da1266f"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v2.084.proof.01",
+        "statement": "设 n≥2，a₁,…,aₙ 为实数，S 是 {1,…,n} 的非空子集。证明 (Σ_{i∈S}aᵢ)²≤Σ_{1≤i≤j≤n}(aᵢ+⋯+aⱼ)²。",
+        "proof": "设 P₀=0，Pᵢ=Σₖ₌₁ⁱaₖ，μ 为 P₀,…,Pₙ 的平均值。令 bᵢ 为 i∈S 的指示数，补 b₀=bₙ₊₁=0，写 cᵢ=bᵢ−bᵢ₊₁（0≤i≤n）。若 S 有 r 段极大的连续区间，则 Σcᵢ=0，Σcᵢ²=2r≤n+1。\n由分部求和和柯西，(Σ_{i∈S}aᵢ)²=[Σcᵢ(Pᵢ−μ)]²≤2rΣ(Pᵢ−μ)²。又 Σ_{i<j}(Pⱼ−Pᵢ)²=(n+1)Σ(Pᵢ−μ)²，左侧遍历所有区间，故原式成立。\n实际系数 2r/(n+1) 对固定 S 最优，取 Pᵢ=cᵢ−c₀、aᵢ=Pᵢ−Pᵢ₋₁ 即取等，且 Σcᵢ²>0。",
+        "variant": "as_stated",
+        "knowledge": [
+          "前缀和",
+          "分部求和",
+          "最佳常数"
+        ],
+        "prerequisites": [
+          "指示数",
+          "柯西不等式",
+          "离均差平方和"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛二第84题，PDF 第95页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v2.085",
@@ -5999,13 +7185,37 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "fe66b21d796fc8d55e6ab8a6f885de6ce9bdf1bacd054dfd3cf611270dfbdf28"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v2.086.proof.01",
+        "statement": "从 n 个实数 x₁,…,xₙ 的下标中等概率抽取一个，以该值为 X。已知 E(X)=1，E(X²)=11，E(X³)=1，E(X⁴)=131。证明 7 整除 n。",
+        "proof": "试设 Q(t)=t²+ut+v。令 E(Q(X))=E(XQ(X))=0，得到 11+u+v=0、1+11u+v=0，故 u=1、v=−12。这样\nE(Q(X)²)=E(X²Q(X))=131+1−12·11=0。\n每个下标的权重均正，故各 xᵢ 都满足 (xᵢ−3)(xᵢ+4)=0。若有 m 项等于 −4，由均值知 3(n−m)−4m=n，即 7m=2n。于是 7|n。\n反之 n=7h 时取 5h 个 3 及 2h 个 −4，其前四阶矩依次是 (15−8)/7、(45+32)/7、(135−128)/7、(405+512)/7，完全满足。",
+        "variant": "as_stated",
+        "knowledge": [
+          "矩方法",
+          "平方余量",
+          "整除性",
+          "稳定性"
+        ],
+        "prerequisites": [
+          "有限样本期望",
+          "多项式展开",
+          "二元一次方程"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛二第86题，PDF 第96页。已逐页目视核对题面，v2.35 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v2.087",
@@ -6089,13 +7299,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "024a492aeb96b755ef3518efb2038b6dd6aef63bc70835d49a1a7aa8eef86c1b"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v2.089.proof.01",
+        "statement": "正整数 n，求最大实数 c，使对任意函数 fᵢ:[0,1]→实数，存在 xᵢ∈[0,1] 满足 |Σfᵢ(xᵢ)−∏xᵢ|≥c。",
+        "proof": "记误差 D(x)=Σfᵢ(xᵢ)−∏xᵢ，0、1 表示全零及全一顶点，vᵢ 为仅第 i 坐标为零的顶点。逐个坐标计数得\nΣᵢ D(vᵢ)−D(0)−(n−1)D(1)=n−1。\n系数绝对值之和为 2n，故至少一处绝对误差≥c₀=(n−1)/(2n)。\n取 fᵢ(t)=t/n−c₀/n。此时 D 对每个坐标分别为一次式，固定其他坐标时其绝对值的最大值在端点达到。逐坐标推到端点即可。若顶点有 j<n 个 1，则 D=j/n−c₀ 落在 [−c₀,c₀] 内，全一时 D=−c₀。因此最佳 c=c₀，n=1 也成立。\nn≥2 时任何达到最佳一致误差的函数组都须有 D(vᵢ)=c₀、D(0)=D(1)=−c₀，进而 fᵢ(1)−fᵢ(0)=1/n。",
+        "variant": "as_stated",
+        "knowledge": [
+          "最佳逼近",
+          "顶点法",
+          "消元"
+        ],
+        "prerequisites": [
+          "三角不等式",
+          "一次函数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛二第89题，PDF 第98页。已逐页目视核对题面，v2.36 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v2.090",
@@ -6239,13 +7471,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "828de65fe200572c5a12a9015422a3c4c238e810211231b465f8744632d0befc"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v2.094.proof.01",
+        "statement": "设复数 z₁,…,zₙ，n≥2。证明 Σₖ|1+zₖ|+[1/(n−1)]Σ_{i<j}|1+zᵢzⱼ|≥Σₖ|zₖ|。",
+        "proof": "设 L=|1+z|+|1+w|+|1+zw|，r=|z|≥s=|w|。证明 L≥r+s。\n若 r≤1，则 |1−zw|≤|1+z|+r|1+w|，所以 L≥|1−zw|+|1+zw|≥2。\n若 r>1 且 rs≤1，用 |1+z|+|1+zw|≥r|1−w|，得 L≥|1−w|+|1+w|+(r−1)|1−w|≥2+(r−1)(1−s)=r+s+1−rs。\n若 rs>1，令 z=ru，w=sv，|u|=|v|=1。则 |1+z|=|r+共轭(u)|≥r+Re u，另一项同理。又 |1+zw|²=(rs−1)²+rs|1+uv|²≥|u+共轭(v)|²≥[Re(u+v)]²，足以抵消实部和的负值。\n故二元式均成立。对所有无序对求和，每个单变量项出现 n−1 次，同除以 n−1 即证。",
+        "variant": "as_stated",
+        "knowledge": [
+          "复数模",
+          "分类讨论",
+          "双计数"
+        ],
+        "prerequisites": [
+          "复数共轭",
+          "三角不等式",
+          "无序对计数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛二第94题，PDF 第101页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v2.095",
@@ -6299,13 +7554,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "815c55e99f612bea65f4d53ffb1b7188bd76f529e05a0d5093d9af2116d2bb5a"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v2.096.proof.01",
+        "statement": "对复数 x,y，定义 d(x,y)=|x−y|/√[(1+|x|²)(1+|y|²)]。证明任意三个复数 x,y,z 满足 d(x,y)≤d(x,z)+d(z,y)。",
+        "proof": "对任意复数 u 定义三维实向量 P(u)=(2Re u,2Im u,|u|²−1)/(1+|u|²)。由 4|u|²+(|u|²−1)²=(1+|u|²)² 可知其长度为 1。\n设 D=(1+|x|²)(1+|y|²)，则\nD[1−P(x)·P(y)]=D−4Re(x·共轭(y))−(|x|²−1)(|y|²−1)=2|x−y|²。\n所以 ‖P(x)−P(y)‖²=4d(x,y)²。对三个像点用欧氏三角不等式并除以 2 即得结论。\n若取等，P(z) 在线段 P(x)P(y) 上。连接两个不同单位向量的开线段都在球内，故 P(z) 必为端点。由距离公式知等号恰在 z=x 或 z=y 时成立。",
+        "variant": "as_stated",
+        "knowledge": [
+          "复数模",
+          "几何变换",
+          "三角不等式"
+        ],
+        "prerequisites": [
+          "复数模平方",
+          "向量内积",
+          "欧氏距离"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛二第96题，PDF 第102页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v2.097",
@@ -6329,13 +7607,38 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "975a9ca73ed4d9c4e9a9ab3643a8a2b39f4ae8424c553539ce4c585470c2f803"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v2.097.proof.01",
+        "statement": "正整数 n，ω=exp(2πi/n)。对复数 z，求 S=Σ_{k=1}ⁿ |∏_{1≤j≤n,j≠k}(z−ω^j)| 的最小值。",
+        "proof": "记第 k 个乘积为 Pₖ，uₖ=ω^k。由 zⁿ−1 的因式分解，uₖPₖ=Σ_{r=0}^{n−1}(z/uₖ)^r 是多项式恒等式。对 k 求和时仅常数项保留，故 ΣuₖPₖ=n，S≥n。取 z=0 即可取等。\n等号要求所有 uₖPₖ 均为非负实数，因为模长之和等于实部之和。若 z 为某个单位根 uₖ，则仅对应一项非零，确实取等。否则 uₖPₖ=(1−zⁿ)/(1−z/uₖ) 均非零。若取等，则所有 z/uₖ 都落在过 1、方向为 1−zⁿ 的同一直线上。当 z≠0 且 n≥3，这与半径 |z| 的圆与直线最多有两个交点矛盾。\n故 n≥3 时全部极小点为 0 及 n 个 n 次单位根。n=2 时 S=|z−1|+|z+1|，极小点为实线段 [−1,1]。n=1 时空积为 1，任意 z 均取等。",
+        "variant": "as_stated",
+        "knowledge": [
+          "单位根",
+          "三角不等式",
+          "复平面",
+          "等号分类"
+        ],
+        "prerequisites": [
+          "单位根求和",
+          "等比数列",
+          "复数模",
+          "直线与圆相交"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛二第97题，PDF 第103页。已逐页目视核对题面，v2.35 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v2.098",
@@ -6449,13 +7752,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "05b80d9ca792d26919de9db6bfa46eda18265203a648751084ec4ed644857515"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v3.001.proof.01",
+        "statement": "正整数 n,M 满足 n 为奇数且 n|M。两列正整数 a₁<⋯<aₙ≤M，b₁<⋯<bₙ≤M，Σaᵢ=Σbᵢ。求 Σ|aᵢ−bᵢ| 的最大值。",
+        "proof": "令 L=M−n，uᵢ=aᵢ−i，vᵢ=bᵢ−i。两列均非降且在 [0,L] 中。对 i<j，dⱼ−dᵢ=(uⱼ−uᵢ)−(vⱼ−vᵢ) 是两个 [0,L] 内数之差，其中 d=u−v。故任两差值相距至多 L。\n令 A={i:dᵢ>0}，k=|A|，T=Σ_{i∈A}dᵢ。由 Σdᵢ=0，原式为 2T。跨两组求和得 nT=Σ_{i∈A,j∉A}(dᵢ−dⱼ)≤k(n−k)L≤(n²−1)L/4。\n取 h=(n−1)/2，u 前 h 项为 0、余项为 L，v 恒等于 (n−h)L/n。因 n|L，均为整数，且两列等和。加回下标即为可行解，原式为 2h(n−h)L/n，最大值为 (n²−1)(M−n)/(2n)。",
+        "variant": "as_stated",
+        "knowledge": [
+          "双计数",
+          "零和",
+          "最佳常数"
+        ],
+        "prerequisites": [
+          "整数序列",
+          "有限求和"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛三四第1题，PDF 第107页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v3.002",
@@ -6479,13 +7804,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "f3544133c4d8b6757feef25f75e2fdde1c2f063c4593a27ef237d650e3db6e71"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v3.002.proof.01",
+        "statement": "2010 个正数 aᵢ 满足 aᵢaⱼ≤i+j（1≤i<j≤2010）。求全体数乘积的最大值。",
+        "proof": "设 n=2010。依次将 (1,2),(3,4),… 配对，得到上界 ∏_{k=1}^{1005}(4k−1)。令 aₙ=√(2n)，逆推 aᵢ=(2i+1)/a_{i+1}，则全部相邻约束取等。\n断言 2i≤aᵢ²≤2i+1/[2(i+1)]。末项满足；若下一项满足，下界 2(i+1) 给出本项上界 (2i+1)²/[2(i+1)]，上界则由 2i[2(i+1)+1/(2(i+2))]≤(2i+1)² 给出本项下界。\n若 d=j−i≥2，则 aᵢ²aⱼ²−4ij≤j/(i+1)+i/(j+1)+1/[4(i+1)(j+1)]<2+(d−1)/2+1/4<d²。故 aᵢaⱼ<i+j，构造可行，所求即上述乘积。",
+        "variant": "as_stated",
+        "knowledge": [
+          "相邻配对",
+          "逆向归纳",
+          "极值构造"
+        ],
+        "prerequisites": [
+          "平方比较",
+          "数学归纳法"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛三四第2题，PDF 第107页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v3.003",
@@ -6509,13 +7856,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "c8337d84c22172f3f746549a000ff886a1d6c8e3cf313548de9b4e213676a792"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v3.003.proof.01",
+        "statement": "整数 n≥2，正实数 x₁,…,xₙ 满足 xᵢxⱼ≥i（1≤i<j≤n）。求 x₁⋯xₙ 的最小值。",
+        "proof": "记 Pₘ=∏_{k=1}^m(2k−1)，P₀=1。n=2m 时相邻配对给下界 Pₘ。n=2m+1 时前 2m−2 项给 P_{m−1}，末三项的三个两两乘积依次至少为 n−2,n−2,n−1，故总下界为 P_{m−1}(n−2)√(n−1)。\n令 xₙ=√(n−1)，xᵢ=i/x_{i+1}。逆推有 i−1≤xᵢ²≤i，因为若 i≤x_{i+1}²≤i+1，则 i²/(i+1)≤xᵢ²≤i。于是全列非降，xᵢxⱼ≥xᵢx_{i+1}=i。又 x_{n−1}=xₙ，故在奇数情形末三项的跨项约束也取等。以上下界均可达到，即为最小值。",
+        "variant": "as_stated",
+        "knowledge": [
+          "奇偶分类",
+          "相邻配对",
+          "极值构造"
+        ],
+        "prerequisites": [
+          "正数乘法",
+          "数学归纳法"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛三四第3题，PDF 第108页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v3.004",
@@ -6539,13 +7908,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "2800c7461cce4a3b0f5c10edb60f0854197bf75695714b03f3dcbeba449751a5"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v3.004.proof.01",
+        "statement": "非负数 x₁,…,x₂₀₁₈ 满足 Σ_{i<j}xᵢxⱼ=1，s=Σxᵢ。求 Σᵢ1/(s−xᵢ) 的最小值。",
+        "proof": "记 n=2018。至少两项为正，故 s−xᵢ>0。所有含 xᵢ 的乘积之和 xᵢ(s−xᵢ)≤1，故 xᵢ/(s−xᵢ)≥xᵢ²。于是\nsΣᵢ1/(s−xᵢ)=n+Σᵢxᵢ/(s−xᵢ)≥n+Σᵢxᵢ²=n+s²−2。\n原式至少为 s+(n−2)/s≥2√(n−2)。若至少三项为正，则对任一正项第一步严格。仅两项为正时其积为 1，第一步取等。令这两项为 t²−√(n−2)t+1=0 的两根，其判别式 n−6≥0，根均为正且 s=√(n−2)，故最小值为 2√2016。",
+        "variant": "as_stated",
+        "knowledge": [
+          "对称和",
+          "基本不等式",
+          "等号构造"
+        ],
+        "prerequisites": [
+          "平方展开",
+          "算术几何平均",
+          "一元二次方程"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛三四第4题，PDF 第108页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v3.005",
@@ -6599,13 +7991,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "84f25343051d8c2b332708afde61281e95f89a6727ab615cc6f1557860800308"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v3.006.proof.01",
+        "statement": "n≥2，向量 v₁,…,vₙ 满足 Σ‖vᵢ‖²=1，M,N 分别为 ‖Σ εᵢvᵢ‖（εᵢ=±1）的最大、最小值。证明 n 偶时 MN≤n/(2√(n−1))，奇时 MN≤(n+1)/(2√n)。",
+        "proof": "将取得 M 的符号吸收到向量中，所有可取长度不变，此时 M²=1+2Σ_{i<j}〈vᵢ,vⱼ〉。令 δ 为 n 除以 2 的余数，在 Σ εᵢ=δ 的全部符号上等权平均。由置换对称和 (Σ εᵢ)²=δ²，每对异指标的 εᵢεⱼ 平均值均为 c=(δ²−n)/[n(n−1)]。\n故 N²≤1+c(M²−1)，偶数时为 (n−M²)/(n−1)，奇数时为 (n+1−M²)/n。乘 M² 后用 t(A−t)≤A²/4 即得。\n若维数不限，取正交单位向量 e₀,…,eₙ，令 vᵢ=(√ρ e₀+√(1−ρ)eᵢ)/√n，偶数取 ρ=(n−2)/[2(n−1)]，奇数取 ρ=1/2。长度平方为 1−ρ+ρ(Σ εᵢ)²/n，最大最小分别对应符号和绝对值 n 和 δ，代入即取等。",
+        "variant": "as_stated",
+        "knowledge": [
+          "符号平均",
+          "内积",
+          "二次函数"
+        ],
+        "prerequisites": [
+          "向量内积",
+          "有限平均",
+          "配方法"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛三四第6题，PDF 第109页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v3.007",
@@ -6659,13 +8074,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "6ea80c0ed0055771a1f587cfe368843b5e78d76758bd9091096efff8317bebee"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v3.008.proof.01",
+        "statement": "整数 n≥2，复数 z₁,…,zₙ 满足 |zᵢ|≤1，σₖ 为其 k 次初等对称和。求使 1+Σ_{k=1}^n|σₖ|≥λΣᵢ|zᵢ| 恒成立的最大实数 λ。",
+        "proof": "取 |zⱼ|=r=max|zᵢ|。把 zⱼ 代入 ∏(t−zᵢ)=tⁿ+Σ_{k=1}^n(−1)^k σₖ t^{n−k}，得 rⁿ≤Σ|σₖ|r^{n−k}≤Σ|σₖ|（常数项权为 1）。\n对 rⁿ 和 n−1 个 1/(n−1) 用算术几何平均，得 1+rⁿ≥nr(n−1)^{−(n−1)/n}。又 Σ|zᵢ|≤nr，故 λ=(n−1)^{−(n−1)/n} 可行。\n取 tⁿ=1/(n−1) 的全部根，模均为 (n−1)^{−1/n}≤1，σ₁ 至 σ_{n−1} 全为零，以上每步取等且模之和为正，故 λ 最大。",
+        "variant": "as_stated",
+        "knowledge": [
+          "韦达定理",
+          "最大模",
+          "最佳常数"
+        ],
+        "prerequisites": [
+          "复数模",
+          "多项式展开",
+          "算术几何平均"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛三四第8题，PDF 第110页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v3.009",
@@ -6689,13 +8127,38 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "4b3251c0ada451dbba4ab777deac16bc9b436db28a3720e712c101d818aa2e07"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v3.009.proof.01",
+        "statement": "正整数 n，复数 z₁,…,zₙ 的模均不超过 1。证明 |n−Σzᵢ|≥|1−∏zᵢ|。",
+        "proof": "先设所有模小于 1。若结论不成立，则 n−Σzᵢ 的实部为正，取 c=(1−∏zᵢ)/(n−Σzᵢ)，有 |c|>1。对称式 F=1−∏zᵢ−c(n−Σzᵢ) 在该点为零。但全取 t 时 F=(1−t)(1+t+⋯+t^{n−1}−cn) 在 |t|<1 内不为零。\n设已固定若干个盘内变量，余下 m 个同取 t 所得 f(t) 在开盘内无零点。把其中一个换成 |w|<1，由各元至多一次且对称，新值为 f(t)+(w−t)f′(t)/m（沿对角线求导时 m 个贡献相等）。若新值为零，则 w≠t，且 1/(t−w)=f′(t)/(mf(t))=(1/m)Σ_α 1/(t−α)，根按重数计，次数不足 m 补零项。\n对固定 |t|<1，右侧每项 u=1/(t−α) 因 |α|≥1 满足 |tu−1|²≥|u|²，即 (1−|t|²)|u|²+2Re(tu)≤1。这是含零的闭圆盘，故平均也在其中。左侧对应 |w|<1，严格违反该式。于是逐个替换直至所有变量固定仍非零，矛盾。最后用 rzᵢ、0<r<1 代入并令 r 趋于 1。",
+        "variant": "as_stated",
+        "knowledge": [
+          "复数",
+          "多项式",
+          "圆盘凸性"
+        ],
+        "prerequisites": [
+          "复数模",
+          "多项式因式分解",
+          "多项式求导",
+          "凸集",
+          "连续性"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛三四第9题，PDF 第111页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v3.010",
@@ -6779,13 +8242,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "1c4b030642af3df1c2e544af26ad1a9d2a4dca18554a2847567629e3282e477f"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v3.012.proof.01",
+        "statement": "正整数 n，两列实数 aᵢ,bᵢ∈(0,1)，Σaᵢ=Σbᵢ。证明存在排列 p 使 Σ_{i=1}ⁿ∏_{j=1}ⁱa_{pⱼ}≤Σ_{i=1}ⁿ∏_{j=1}ⁱb_{pⱼ}。",
+        "proof": "把 aᵢ≤bᵢ 的对放在前面按 b 递增排列，其余放后面按 b 递减排列，均允许相等。按此顺序重编号。从 b 的前缀积开始，自左至右把各因子替换成 a。总差为 Σ(aᵢ−bᵢ)wᵢ，其中 wᵢ=(∏_{j<i}aⱼ)Tᵢ，Tₙ=1，Tᵢ=1+bᵢ₊₁Tᵢ₊₁。\n比较相邻权重只需看 Tᵢ−aᵢTᵢ₊₁=1+(bᵢ₊₁−aᵢ)Tᵢ₊₁。若 i+1 在前组，则 bᵢ₊₁≥bᵢ≥aᵢ，该式为正。若 i+1 在后组，余下 b 均≤bᵢ₊₁，故 Tᵢ₊₁≤1/(1−bᵢ₊₁)，从而 1−(1−bᵢ₊₁)Tᵢ₊₁≥0。由 aᵢ<1 知原式严格为正。\n故 w 严格递减。若两列不同，负差都在正差之前且正负总量相等，加权和严格为负；逐项相同时恒等。",
+        "variant": "as_stated",
+        "knowledge": [
+          "排列",
+          "前缀积",
+          "几何级数"
+        ],
+        "prerequisites": [
+          "乘积差分解",
+          "等比求和"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛三四第12题，PDF 第112页。已逐页目视核对题面，v2.36 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v3.013",
@@ -6839,13 +8324,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "f11ff3bd71d0783b9de332797fbf014eea36cb43c7fd9abf3a1308fc31b0d8a2"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v3.014.proof.01",
+        "statement": "n≥1，aᵢ∈[1,2]，b 为 a 的任一排列。求使 Σaᵢ³/bᵢ≤λΣaᵢ² 恒成立的最小正数 λ。",
+        "proof": "设 n=2m+δ，δ=0 或 1。n=1 时答案为 1。以下 m≥1。先将 a 升序，分子最大时 b 可取降序，因为将较大的倒数与较大的立方配对不会减小和，交换的增量为两差的乘积。\n对反序的一对 x≥y，记 t=x/y∈[1,2]。分子对分母的增量为\nE=x³/y+y³/x−x²−y²=y²(t−1)(t³−1)/t。\n若有中项 z，其增量为零，分母 z² 均摊到 m 对，故每一对的增量与分摊后分母之比至多\nE/(x²+y²+δ/m)≤4m(1−1/t)(t−1/t²)/(4m+δ+4m/t²)，\n因 y≤2/t。右端在 [1,2] 严格递增，代入 2 得 7m/[2(5m+δ)]。将各对相加得到 λ=(17m/2+δ)/(5m+δ)。\n取 m 个 2 和 m+δ 个 1 反序配对即达。反之每对须 t=2，若有中项则 z=1；且不能把 2 配给 2，否则与一对 1、1 交换可严格增加。",
+        "variant": "as_stated",
+        "knowledge": [
+          "重排不等式",
+          "奇偶性",
+          "极值构造"
+        ],
+        "prerequisites": [
+          "分式运算",
+          "交换论证",
+          "单调性"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛三四第14题，PDF 第113页。已逐页目视核对题面，v2.36 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v3.015",
@@ -6899,13 +8407,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "595ae27309541f9d7566fcd7150481a848abaf659856f2f493a3991e3b66cb60"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v3.016.proof.01",
+        "statement": "正偶数 n，aᵢ≥0 且 Σaᵢ=1。求 Σ_{i<j}min{(i−j)²,(n+i−j)²}aᵢaⱼ 的最大值。",
+        "proof": "令 n=2m，dᵢⱼ 为圆周最短步数。过每对相对间隙切开圆周，共 m 种半圈划分，记其中一侧质量为 uᵣ。两点的一条最短弧包含 dᵢⱼ 个间隙，这些间隙对应互异的切法，且恰为分开两点的切法。相对点在所有切法中都分开。故 Σ_{i<j}dᵢⱼaᵢaⱼ=Σᵣuᵣ(1−uᵣ)。\n设原和为 F，则\nm²/4−F=mΣᵣ(uᵣ−1/2)²+Σ_{i<j}dᵢⱼ(m−dᵢⱼ)aᵢaⱼ。\n因此最大值为 n²/16，在一对相对点各置 1/2 即达。反之取等须所有正权点两两相对，且每次两侧质量相等，故只有上述配置。",
+        "variant": "as_stated",
+        "knowledge": [
+          "圆周距离",
+          "双计数",
+          "平方余量"
+        ],
+        "prerequisites": [
+          "有限求和",
+          "平方展开"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛三四第16题，PDF 第114页。已逐页目视核对题面，v2.36 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v3.017",
@@ -6959,13 +8489,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "255508b82d24f5636c1e512700bcf13c78a14e392f3b5f6d4bef6da54ba135fc"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v3.018.proof.01",
+        "statement": "n≥2，求最大正数 λ，使对任意实数 aᵢ 有 λΣ_{i<j}aᵢ²aⱼ²(aᵢ−aⱼ)²≤(Σ_{i<j}(aᵢ−aⱼ)²)(Σaᵢ²)²。",
+        "proof": "若 S=Σaᵢ²=0 则显然。否则令 pᵢ=aᵢ²/S，uᵢ=aᵢ−Σaⱼ/n。展开得 Σ_{i<j}(aᵢ−aⱼ)²=nΣuᵢ²。另一方面\nΣ_{i<j}pᵢpⱼ(uᵢ−uⱼ)²≤2Σ_{i<j}pᵢpⱼ(uᵢ²+uⱼ²)=2Σpᵢ(1−pᵢ)uᵢ²≤Σuᵢ²/2。\n乘回 S² 后可取 λ=2n。取 a=(1,−1,0,…,0)，仅一对权重非零，且 u₁=−u₂，p₁=p₂=1/2，两步均取等且左侧和非零，故 2n 最大。",
+        "variant": "as_stated",
+        "knowledge": [
+          "权重归一化",
+          "方差",
+          "最佳常数"
+        ],
+        "prerequisites": [
+          "平方展开",
+          "配方法"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛三四第18题，PDF 第115页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v3.019",
@@ -7079,13 +8631,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "e6cfd8e12204b08c913d4fe913e422b83e54fe4011e502a32ead44229760b46c"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v3.022.proof.01",
+        "statement": "给定 n 个实数 xᵢ，证明 Σ_{i,j=1}^n (xⱼ−xᵢ)²/[(1+xᵢxⱼ)²+9(xⱼ−xᵢ)²]≤n²/12。",
+        "proof": "令 θᵢ=arctan xᵢ，d=θⱼ−θᵢ，u=2d。分子分母同乘 cos²θᵢ cos²θⱼ，得 sin²d/(cos²d+9sin²d)=(1−1/(5−4cos u))/8。\n对 z=e^{iu}/2，由绝对收敛的等比级数，1+2Σ_{k≥1}2^{−k}cos(ku)=Re((1+z)/(1−z))=(1−|z|²)/|1−z|²=3/(5−4cos u)。\n每阶求和得 Σ_{i,j}cos(2k(θⱼ−θᵢ))=|Σⱼ e^{2kiθⱼ}|²≥0（指数中的 i 为虚数单位）。故 Σ_{i,j}1/(5−4cos u)≥n²/3，代回即得 n²/12。",
+        "variant": "as_stated",
+        "knowledge": [
+          "三角代换",
+          "等比级数",
+          "复数模"
+        ],
+        "prerequisites": [
+          "三角恒等式",
+          "复数指数",
+          "无穷等比级数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛三四第22题，PDF 第117页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v3.023",
@@ -7199,13 +8774,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "fb96e0c01b4f7c0aa0e3b01843c0cab35312e640df270c77bc83d099a02b8f8c"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v3.026.proof.01",
+        "statement": "正整数 n，整数 0≤aᵢ≤n。X 为所有满足 aᵢ+aⱼ≥n 的有序下标对（含对角）。求最小正实数 λ 使 |X|≤λΣaᵢ 恒成立。",
+        "proof": "记 S=Σaᵢ。逐对求和得 n|X|≤2nS。偶数 n 全取 n/2 可达，故 λ=2。此时每对之和必须是 0 或 n，由对角及交叉项知取等仅为全零或全取 n/2。\n设 n=2m+1。把 h 个高项写成 n−uᵢ，余下 l=n−h 个低项写成 tⱼ，均有 0≤uᵢ,tⱼ≤m。置 U=Σuᵢ，L=Σtⱼ，D 为 uᵢ>tⱼ 的高低配对数。直接计数\n|X|=2nh−h²−2D，S=nh−U+L，lU−hL=Σᵢⱼ(uᵢ−tⱼ)≤mD。\n若 h≤l，则 U−L≤mD/l≤D。若 h>l，则 U−L≤mD/h+(h−l)U/h≤D+(h−l)m。又 h(h−1)−(h−l)(n−1)=l(l−1)≥0。故两种情况均有 U−L≤D+h(h−1)/2。\n代回得 (2n−1)S−n|X|=nh(h−1)+2nD−(2n−1)(U−L)≥D+h(h−1)/2。\n因此 λ=2−1/n，一项为 n 其余为零即达。取等需 D=0、h≤1 且 U=L。h=0 只能全零；h=1 且 n≥3 时各低项均≥唯一的 u，因 l≥2 只能 u=L=0。n=1 时 a₁=0,1 均取等。",
+        "variant": "as_stated",
+        "knowledge": [
+          "奇偶性",
+          "计数",
+          "整数门槛"
+        ],
+        "prerequisites": [
+          "有序对计数",
+          "分组求和"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛三四第26题，PDF 第119页。已逐页目视核对题面，v2.36 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v3.027",
@@ -7349,13 +8946,37 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "2c7dd91a7f63ac90f4642f785073adaffd2b19b49f84b70df4389644a36c7034"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v3.031.proof.01",
+        "statement": "n≥2，aᵢ,bᵢ>0，S=Σaᵢ，T=∏bᵢ。证明 Σᵢ(1−aᵢ/S)bᵢ/(n−1)≥[(T/S)Σⱼaⱼ/bⱼ]^{1/(n−1)}。",
+        "proof": "记 wᵢ=aᵢ/S，构造首一多项式 P(t)=Σᵢ wᵢ∏_{j≠i}(t−bⱼ)。若 bᵢ 互异，连同权重按 bᵢ 递增排列。P(bᵢ)=wᵢ∏_{j≠i}(bᵢ−bⱼ) 的符号为 (−1)^{n−i}，故每个相邻开区间至少有一根。次数为 n−1，恰得 n−1 个正根。\n比较次高项与常数项，根和为 Σᵢ wᵢΣ_{j≠i}bⱼ=Σⱼ(1−wⱼ)bⱼ，根积为 ΣᵢwᵢT/bᵢ。对这些根用算术几何平均即证。若有重合，用互异正数列逼近各 bᵢ，原不等式两端连续，取极限即得。",
+        "variant": "as_stated",
+        "knowledge": [
+          "多项式",
+          "根的交错",
+          "均值不等式"
+        ],
+        "prerequisites": [
+          "韦达定理",
+          "介值定理",
+          "算术几何平均",
+          "连续性"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛三四第31题，PDF 第121页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v3.032",
@@ -7499,13 +9120,37 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "73be21da7aaffa40ead65005e1a222130b1e39d54a15342211055df13fe896e4"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v3.036.proof.01",
+        "statement": "奇素数 p<q，n=pq，实数 a₀,…,a_{n−1} 和为零。证明 Σ_{0≤i,j<n,gcd(i+j,n)=1}aᵢaⱼ≤(q−1)Σᵢaᵢ²，并说明系数最佳。",
+        "proof": "按模 p、q 的余数将 a 写成 p×q 表 A_{rs}。令 uᵣ 为行平均、vₛ 为列平均，W_{rs}=A_{rs}−uᵣ−vₛ。由总和为零，Σu=Σv=0，W 每行每列和为零。故按全表逐项乘积求和的内积下，U_{rs}=uᵣ、V_{rs}=vₛ、W 两两正交。\n对每格 (r,s)，可配的格恰好避开第 −r 行和第 −s 列（下标分别取模）。容斥得其总和为 −qu_{−r}−pv_{−s}+A_{−r,−s}。设 R 为同时将两下标取负的置换，则该表为 −(q−1)RU−(p−1)RV+RW。\n反射保持各类行列性质及平方和，故与 A 作内积时交叉项仍为零。由柯西，原式至多为 (q−1)‖U‖²+(p−1)‖V‖²+‖W‖²≤(q−1)‖A‖²。取第 1 行全为 1、第 −1 行全为 −1，其余为零，此时 A=U 且 RU=−U，系数可达。",
+        "variant": "as_stated",
+        "knowledge": [
+          "中国剩余定理",
+          "正交分解",
+          "最佳常数"
+        ],
+        "prerequisites": [
+          "模运算",
+          "中国剩余定理",
+          "容斥原理",
+          "柯西不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛三四第36题，PDF 第123页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v3.037",
@@ -7679,13 +9324,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "5ec9ebf2fcd3a3a90a69678b4094768521e80787c9f23aeeda58e24b29a80e68"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v3.042.proof.01",
+        "statement": "正实数 a₁,…,aₙ，σ=min_{εᵢ=±1}|Σ εᵢaᵢ|。求使 σΣaᵢ≤λΣaᵢ² 的最小实数 λ。",
+        "proof": "取达到最小差 d=σ 的两组，d=0 时严格小于平方和。设 d>0，较重组任一项 x 必≥d，否则单独移走它使 |d−2x|<d。记所有小于 d 的项之和为 L，它们必在较轻组。\n断言 L≤x−d。否则逐项加入这些小项，首次超过 x−d 时得到 y，因每项小于 d，有 x−d<y<x。交换 x 与这批小项后新差为 |d−2(x−y)|<d，矛盾。\n因此 x(x−d)≥dL≥Σ_{aᵢ<d} aᵢ(d−aᵢ)。其余不小于 d 的项贡献非负，故 Σaᵢ(aᵢ−d)≥0。若有小项，第二个不等号严格；否则取等必须全部等于 d。故等号恰为 n 奇且各项相同。\n取一项为 1、其余为 ε>0，(n−1)ε<1 时 d=1−(n−1)ε，所求比值趋于 1，故任意 n 的最佳 λ 均为 1。",
+        "variant": "as_stated",
+        "knowledge": [
+          "符号和",
+          "交换法",
+          "最佳常数"
+        ],
+        "prerequisites": [
+          "绝对值",
+          "有限集最小值",
+          "部分和"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛三四第42题，PDF 第126页。已逐页目视核对题面，v2.36 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v3.043",
@@ -7889,13 +9557,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "9df9fa818633c37f5aef6429fed6f13a19135bb16599e49b9a5fc1944c25bb87"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v3.049.proof.01",
+        "statement": "n 为正整数，a₁,…,aₙ 为实数，M=maxₖ|aₖ|，N=maxₖ|Σ_{i=1}^k iaᵢ|。证明 (Σaᵢ)²≤2MN。",
+        "proof": "记 Bₖ=Σ_{i≤k}iaᵢ，B₀=0。若 M 或 N 为零，逐项均为零。否则任取 t>0，wᵢ=min(1/i,1/t)，w_{n+1}=0。由差分求和\n|Σwᵢiaᵢ|=|Σ(wᵢ−w_{i+1})Bᵢ|≤Nw₁≤N/t。\n余项的绝对值至多为 MΣ_{i=1}^n max(1−i/t,0)≤Mt/2，因为每一单位区间 [i−1,i] 上右端的矩形都在折线 max(1−x/t,0) 下，总面积至多为底 t 高 1 的三角形面积。两式相加，取 t=√(2N/M) 得 |Σaᵢ|≤√(2MN)。",
+        "variant": "as_stated",
+        "knowledge": [
+          "分部求和",
+          "截断",
+          "最佳常数"
+        ],
+        "prerequisites": [
+          "有限求和",
+          "三角不等式",
+          "三角形面积"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛三四第49题，PDF 第129页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v3.050",
@@ -8069,13 +9760,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "8c6d46ebca8c7a2c9727ec2d232d4d8c11e6a429ae80634a5fe10494a60cdffc"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v3.055.proof.01",
+        "statement": "整数 n≥2，正数 x₁,…,xₙ。求 max_{1≤i≤n}{xᵢΣ_{j=1}^n min(i,j)/xⱼ} 的最小值。",
+        "proof": "写 yᵢ=1/xᵢ，(By)ᵢ=Σⱼmin(i,j)yⱼ。对 z=By 补 z₀=0，z_{n+1}=zₙ，则 zᵢ−z_{i−1}=Σ_{j≥i}yⱼ，所以 2zᵢ−z_{i−1}−z_{i+1}=yᵢ。此方程连同边界唯一确定 z，因为两解之差的一阶差恒定且末差为零。\n令 θ=π/(2n+1)，vᵢ=sin(iθ)>0（1≤i≤n），L=1/(2−2cos θ)。由 v₀=0、v_{n+1}=vₙ 和正弦和差公式，Lv 满足 y=v 时的方程和边界，故 Bv=Lv。\n取 c=minᵢ yᵢ/vᵢ，在 k 处达到，则 (By)ₖ≥c(Bv)ₖ=Lyₖ，故最大比值至少为 L。取 y=v 即达此值。因 B 的每个系数均正，若某项 yⱼ>cvⱼ，则该行严格大于，故最优恰为 xᵢ=C/sin(iθ)，C>0。",
+        "variant": "as_stated",
+        "knowledge": [
+          "差分",
+          "正弦数列",
+          "极值构造"
+        ],
+        "prerequisites": [
+          "有限求和",
+          "正弦和差公式",
+          "逐项比较"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛三四第55题，PDF 第132页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v3.056",
@@ -8129,13 +9843,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "244b90589c17815f2f92d97fbf692ae2155ab52ada14bb070b8c98f55ab40b6e"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v3.057.proof.01",
+        "statement": "正整数 n，非负实数 x₁,…,xₙ 满足 Σxᵢ=1。求 Σ_{i,j=1}^n xᵢxⱼ/2^{|i−j|} 的最小值。",
+        "proof": "n=1 时原式为 1。设 n≥2，记 ρ=1/2，Kᵢⱼ=ρ^{|i−j|}。令 u 的两个端点为 2/(n+2)，其余为 1/(n+2)，总和为一。第 i 行无权和为 3−ρ^{i−1}−ρ^{n−i}，端点加倍正好补齐，故 (Ku)ᵢ=3/(n+2)。\n令 y=x−u，则 Σyᵢ=0，展开得 xᵀKx=3/(n+2)+yᵀKy。记 tₖ=Σ_{j≥k}ρ^{j−k}yⱼ，t_{n+1}=0，则\nyᵀKy=Σₖ(2yₖtₖ−yₖ²)=Σₖ(tₖ²−ρ²t_{k+1}²)=t₁²+(1−ρ²)Σ_{k=2}^n tₖ²≥0。\n等号要求全部 tₖ=0，从而 y=0。故各 n 的最小值均为 3/(n+2)，且最优分配唯一。",
+        "variant": "as_stated",
+        "knowledge": [
+          "等比数列",
+          "二次型",
+          "平方和"
+        ],
+        "prerequisites": [
+          "等比求和",
+          "平方展开",
+          "裂项相消"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛三四第57题，PDF 第133页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v3.058",
@@ -8219,13 +9956,37 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "a7dba76bfd00d95ed6fa6e2e2ad4de9267a828829a97424e1a87b67ba94ac044"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v3.060.proof.01",
+        "statement": "n 为正整数，实数 xᵢ,yᵢ 满足 xᵢ+yᵢ=1。求 Σ_{i,j}min{|xᵢ+yⱼ|,|xⱼ+yᵢ|} 的最小值。",
+        "proof": "代入 yⱼ=1−xⱼ，每一项为 g(|xᵢ−xⱼ|)，其中 g(d)=|d−1|。令 t 在 [0,1) 均匀变化，全部点同时取 uᵢ=⌊xᵢ+t⌋。若 xᵢ=q+r（q 整，0≤r<1），则 uᵢ 取 q+1 的比例为 r，故平均为 xᵢ。因次序不变，取整后距离的平均为原距离 d，且只取 ⌊d⌋ 或 ⌈d⌉。g 在这两端之间为一次式，故总目标的平均值不变。\n对整数点，若有 k 个偶数，同奇偶的有序对各贡献至少 1，故总和≥k²+(n−k)²≥⌈n²/2⌉。取尽量等量的 0 和 1 即达，故这就是最小值。\n整数点取等当且仅当两类个数相差至多 1 且最大距离≤2。此时同类距离为 0 或 2，异类为 1；反之距离超过 2 的某一对必有严格损失。原实数配置取等当且仅当每个平移取整结果都符合上述条件。只需检验 t=0 及各非零跳点 1−{xᵢ}，因为配置在相邻跳点间右连续且恒定，每段长度为正。",
+        "variant": "as_stated",
+        "knowledge": [
+          "同步取整",
+          "分段线性",
+          "奇偶性",
+          "等号分类"
+        ],
+        "prerequisites": [
+          "取整区间",
+          "有限加权平均",
+          "奇偶性"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛三四第60题，PDF 第134页。已逐页目视核对题面，v2.35 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v3.061",
@@ -8639,13 +10400,37 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "1715844ed3fb76f6636bd0e3e9d697386ca285d998219a26b0058257c11d1bf5"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v3.074.proof.01",
+        "statement": "n≥2，复数 z₁,…,zₙ 的和为零，zₙ₊₁=z₁。求使 λ·n·maxₖ|zₖ|²≤Σₖ|zₖ₊₁−zₖ|² 恒成立的最大 λ（原式 λn 表示乘积）。",
+        "proof": "记 dⱼ=zⱼ₊₁−zⱼ，则 Σdⱼ=0，Σ j dⱼ=nz₁−Σzⱼ=nz₁。令 wⱼ=j−(n+1)/2，于是 Σwⱼdⱼ=nz₁，且 W=Σwⱼ²=n(n²−1)/12。展开平方给出\nΣ|dⱼ|²−n²|z₁|²/W=Σ|dⱼ−(nz₁/W)wⱼ|²≥0。\n循环重标使 |z₁| 最大，得到 λ=12/(n²−1) 可行，即 max 前的整体系数为 12n/(n²−1)。\n取 dⱼ=cwⱼ，其中 c 为任意非零复数。因其和为零可逐项累加闭合，再统一平移使 z 的均值为零。此时在首项取等，对所有点的上界又保证首项的模最大，故常数不能增大。所有非零等号配置恰为上述构造的循环移位，另有全零配置。",
+        "variant": "as_stated",
+        "knowledge": [
+          "循环差分",
+          "最佳常数",
+          "平方余量",
+          "等号分类"
+        ],
+        "prerequisites": [
+          "复数模平方",
+          "平方和公式",
+          "循环换标"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛三四第74题，PDF 第140页。已逐页目视核对题面，v2.35 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v3.075",
@@ -8939,13 +10724,37 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "8000868f3cc2c27f0ac7062ad86a355a35663852048ade55d57e0195afb160ee"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v3.084.proof.01",
+        "statement": "n≥2，A₁,…,A_{2^n} 是 n 元集合全部子集的一种排列，末尾接回 A₁。求 Σᵢ|Aᵢ∩Aᵢ₊₁|·|Aᵢ∪Aᵢ₊₁| 的最大值。",
+        "proof": "一对相邻集合大小为 a,b，对称差大小为 d。交、并大小为 (a+b∓d)/2，乘积等于 (a²+b²)/2−[(a−b)²+d²]/4。相邻集合不同，若 d=1 则 |a−b|=1，扣去 1/2；若 d≥2，至少扣去 1。\n环上第一部分总和为所有子集的大小平方和。按指定一个元素或有序两个不同元素计数，此和为 n·2^(n−1)+n(n−1)·2^(n−2)。故目标≤2^(n−2)(n²+n−2)，取等当且仅当每步都只增删一个元素，包括首尾。\n从空集、单元素集的表出发，每次把原表反序复制，在副本的每项加上新元素，接到原表之后。两段内相邻差异保持，交界及首尾均只差新元素，且所有子集恰出现一次。故上界可达。",
+        "variant": "as_stated",
+        "knowledge": [
+          "对称差",
+          "格雷码",
+          "双计数",
+          "稳定性"
+        ],
+        "prerequisites": [
+          "集合交并",
+          "计数原理",
+          "递归构造"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛三四第84题，PDF 第146页。已逐页目视核对题面，v2.35 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v3.085",
@@ -9029,13 +10838,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "b97ee5500e276479c3f0dedf9b0e0936091fe4c6efd39f2f6c3813de3d72851b"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v3.087.proof.01",
+        "statement": "实数列 (fₙ) 不增且 −1<fₙ<1，x₀=1，x₁=2f₀，x_{n+1}=2fₙxₙ−x_{n−1}（n≥1）。证明 xₙ²≤1/[(1−f₀)(1+f_{n−1})]（n≥1）。",
+        "proof": "对 −1<t<1 令 Eₜ(u,v)=(u²+v²−2tuv)/(1−t)。代入得 Eₜ(v,2tv−u)=Eₜ(u,v)。又 Eₜ=(u−v)²/(1−t)+2uv，故固定 u,v 时关于 t 非降。\n记 Hₙ=E_{f_{n−1}}(x_{n−1},xₙ)。则 H_{n+1}=E_{fₙ}(x_{n−1},xₙ)≤Hₙ≤H₁=1/(1−f₀)（递推即得）。另一方面 Eₜ(u,v)=(u−tv)²/(1−t)+(1+t)v²≥(1+t)v²。合并并除以正数 1+f_{n−1} 即证。",
+        "variant": "as_stated",
+        "knowledge": [
+          "递推",
+          "不变量",
+          "配方"
+        ],
+        "prerequisites": [
+          "二次式展开",
+          "单调性",
+          "数学归纳法"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛三四第87题，PDF 第148页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v3.088",
@@ -9359,13 +11191,37 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "d5bf560d9ba5561901399d04dcb39c2873570c8e801df76e05eb55ab0c41c9ec"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v3.098.proof.01",
+        "statement": "正整数 n，非降映射 f 从 {1,…,n} 映到自身。求 F=Σ_{i=1}ⁿ[f(f(i))−f(i)] 的最大值。",
+        "proof": "记 N=n−1。在 1,…,N 上，每当 f(i)≤j<f(f(i)) 时连边 ij。此条件迫使 i<f(i)，否则单调性给出 f(f(i))≤f(i)。故 i<j≤N，每个正增量恰好贡献相同条数的边，不重计。设边数 E，则 F=E−Σᵢmax{0,f(i)−f(f(i))}。\n若 i<j<k 有边 ij、jk，则 k≥f(j)≥f(f(i))，故没有边 ik。图无三角形。N≥1 时取最大度数 D 的顶点，其 D 个邻点相互独立。其余 N−D 个点的度数之和至少为 E，至多为 D(N−D)≤⌊N²/4⌋。\n取 h=⌊N/2⌋，令前 h 项为 h+1，余项均为 n，所得 F=h(N−h)，达到最大。n=1 时惟一映射也给 0。\n等号判据为没有负增量且图为两部大小相差至多 1 的完全二分图（允许空部）。确实取等时其余 N−D 点之间不能有边，否则度数和多计，且每点度数均为 D，必连遍邻点部。反向由边数即得。",
+        "variant": "as_stated",
+        "knowledge": [
+          "迭代",
+          "单调性",
+          "无三角形图",
+          "极值图论"
+        ],
+        "prerequisites": [
+          "单调函数",
+          "整数计数",
+          "图的度数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》联赛三四第98题，PDF 第154页。已逐页目视核对题面，v2.35 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v3.099",
@@ -9509,13 +11365,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "d6d84947e23e9f0fb2448e52740948dbb800c86d0db1bc09a3154b0810ad0f91"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v4.003.proof.01",
+        "statement": "实数 x₁,…,xₙ 满足 Σxᵢ=1，Sₖ=Σᵢxᵢxᵢ₊ₖ₋₁，下标按模 n 循环。若 S₁≥S₂≥…≥Sₙ，求 S₁Sₙ 的最大值。",
+        "proof": "n=1 时 x₁=1，答案为 1。n≥2 时，向前与向后各移一位的乘积和经换标相同，即 S₂=Sₙ。单调性迫使 S₂,…,Sₙ 全相等。又 ΣSₖ=(Σxᵢ)²=1，故\nS₁Sₙ=[1/4−(S₁−1/2)²]/(n−1)。\n因此最大值至多 1/[4(n−1)]。在题设下取等的充要条件是 Σxᵢ²=1/2。\n取 t=√[(n−2)/(2(n−1))]，令 x₁=(1−t)/n+t，其他项均为 (1−t)/n。其和为 1，展开得 S₁=(1−t²)/n+t²=1/2，所有非零位移均得 (1−t²)/n≤S₁。故确能取等。",
+        "variant": "as_stated",
+        "knowledge": [
+          "循环相关",
+          "对称性",
+          "配方",
+          "极值构造"
+        ],
+        "prerequisites": [
+          "循环换标",
+          "平方展开"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》CMO 与 CTST第3题，PDF 第159页。已逐页目视核对题面，v2.35 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v4.004",
@@ -9689,13 +11568,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "cbd75c10d425f8cc530be0ffe91ccc9e180f3da8153cb1e9069481fac39de15c"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v4.009.proof.01",
+        "statement": "实数 x₁,…,xₙ。证明 Σᵢⱼ√|xᵢ−xⱼ|≤Σᵢⱼ√|xᵢ+xⱼ|。",
+        "proof": "固定 h>0，分别以 xᵢ、−xᵢ 为左端点作长 h 的半开区间，记两组覆盖次数为 p,q。按全部端点切段累加长度，Σ段 ℓ(p−q)²≥0。因两段左端点相距 d 时交长为 h−min(d,h)，展开平方后该和恰是\n2Σᵢⱼ[min(|xᵢ+xⱼ|,h)−min(|xᵢ−xⱼ|,h)]。\n列出两边所有不同正距离 d₁<…<dᵣ，补 d₀=0。若没有正距离则全零。令 sⱼ=1/(√dⱼ+√dⱼ₋₁)，sᵣ₊₁=0。在所有上述节点有\n√d=Σⱼ(sⱼ−sⱼ₊₁)min(d,dⱼ)，\n因右边在相邻节点之间的斜率恰为 sⱼ，且起点为零。各系数严格正，故相加得证。\n若取等，特别在 h=d₁ 时两组覆盖次数相同。所有不同左端点相距至少 d₁，故各点的重数相同，即原多重集关于零对称。反向显然。",
+        "variant": "as_stated",
+        "knowledge": [
+          "区间覆盖",
+          "截断距离",
+          "分段插值"
+        ],
+        "prerequisites": [
+          "区间交长",
+          "平方展开",
+          "割线斜率"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》CMO 与 CTST第9题，PDF 第164页。已逐页目视核对题面，v2.36 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v4.010",
@@ -9719,13 +11621,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "1b00f8b01c3d3db9850af0bb039e17deab5dd9b1ff1e20f54df26852b30c6490"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v4.010.proof.01",
+        "statement": "a₁,…,aₙ>0，Aₖ=(a₁+…+aₖ)/k。记 gₙ,Gₙ 分别为 (aₖ),(Aₖ) 的几何平均。证明 n(Gₙ/Aₙ)^(1/n)+gₙ/Gₙ≤n+1。",
+        "proof": "令 rₖ=Aₖ₋₁/Aₖ（2≤k≤n），D=Σ(k−1)(rₖ−1)。按各 Aₖ 的指数相消，∏rₖ^(k−1)=∏Aₖ/Aₙⁿ（右边分子从 1 乘到 n）。将 rₖ 各写 k−1 次，另补 n²−n(n−1)/2 个 1。均值不等式给 (Gₙ/Aₙ)^(1/n)≤1+D/n²。\n另一方面 a₁/A₁=1，aₖ/Aₖ=k−(k−1)rₖ，故 gₙ/Gₙ≤Σ(aₖ/Aₖ)/n=1−D/n。相加前先将第一式乘 n 即得。因第一组含 1，等号要求全部 rₖ=1，即 aₖ 全相等，反之成立，含 n=1。",
+        "variant": "as_stated",
+        "knowledge": [
+          "前缀均值",
+          "望远镜乘积",
+          "均值不等式"
+        ],
+        "prerequisites": [
+          "有限乘积",
+          "算术几何平均"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》CMO 与 CTST第10题，PDF 第164页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v4.011",
@@ -9869,13 +11793,37 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "bb08500b5f05c6a552995e5399289208b932d081cd5be8fc2d80c63ba411ada8"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v4.015.proof.01",
+        "statement": "n 为正整数，aᵢⱼₖ∈{−1,1}（1≤i,j,k≤n）。证明存在符号 xᵢ,yⱼ,zₖ 使 |Σaᵢⱼₖxᵢyⱼzₖ|>n²/2。",
+        "proof": "先取独立等概符号 εⱼ，对实数 cⱼ 令 F=|Σcⱼεⱼ|。各子集的符号乘积两两正交且平方平均为 1，个数等于函数空间维数 2ⁿ。按此基展开，系数记为 d_S。因整体反号不变，奇数阶系数为零。记翻第 j 位所得函数为 Fⱼ，故\n2(EF²−(EF)²)≤Σ|S|d_S²=Σⱼ E[(F−Fⱼ)²]/4≤Σcⱼ²=EF²。\n末步用反三角不等式。于是 EF≥(Σcⱼ²/2)^(1/2)。\n当 cⱼ=±1，奇数 n 可使某一位以外的和为零，故翻位估计有严格余量。偶数 n=2r 时，按正号数求平均，EF=2r C(2r,r)/4ʳ；这是把 (2r−2j)C(2r,j)=2r[C(2r−1,j)−C(2r−1,j−1)] 在 0≤j<r 求和后乘 2/4ʳ。EF/√r 从 1 开始，相邻比 (2r+1)/(2√(r(r+1)))>1。\n令 Bᵢⱼ=Σₖaᵢⱼₖzₖ。对 n≠2，依次平均 y,z，得 EΣᵢ|ΣⱼBᵢⱼyⱼ|≥Σᵢⱼ E|Bᵢⱼ|/√(2n)>n²/2，中间用柯西。取达到平均以上的 y,z，逐行选择 xᵢ 使每行非负。\nn=2 时，若某 i 的两行向量 (aᵢⱼ₁,aᵢⱼ₂) 成比例，取 z 与第一行相同，再取 y 对齐两行，可使该块绝对值为 4。否则每块两行正交，任取 z 后恰一行绝对值为 2，另一行为零，故两块绝对值之和为 4。最后均可选 x 对齐两块。",
+        "variant": "as_stated",
+        "knowledge": [
+          "符号平均",
+          "正交展开",
+          "严格不等式"
+        ],
+        "prerequisites": [
+          "有限概率",
+          "正交基",
+          "柯西不等式",
+          "二项式系数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》CMO 与 CTST第15题，PDF 第169页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v4.016",
@@ -10019,13 +11967,37 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "98dc8b6f100fcde09dad89bc2963d734b652cd718714aa6a5c727984f4e9bcb8"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v4.020.proof.01",
+        "statement": "设 k≥1，I₁,…,Iₖ 为 [0,1] 上非退化子区间，S 为所有交集非空的有序对 (i,j)。证明 Σ_{(i,j)∈S} 1/|Iᵢ∪Iⱼ|≥k²，竖线表示长度。",
+        "proof": "用全部端点及 0、1 切分 [0,1]。对每个长度 ℓᵣ>0 的小段，令 wᵣ 为覆盖其内部的所有区间的长度倒数之和。每个区间贡献总量 1，故 Σℓᵣwᵣ=k，且\nΣℓᵣwᵣ²−k²=Σℓᵣ(wᵣ−k)²≥0。\n展开左边的平方和，得 Σ_{i,j}|Iᵢ∩Iⱼ|/(|Iᵢ||Iⱼ|)。交集为空的贡献为零；其余对记两长度为 a,b，交长 c。则\n1/(a+b−c)−c/(ab)=(a−c)(b−c)/[ab(a+b−c)]≥0。\n故原式成立。等号要求且只要求所有 wᵣ=k，且每对相交区间的交长等于较短者的长度。若仅端点相交，该对必严格。所有区间均取 [0,1] 即达。",
+        "variant": "as_stated",
+        "knowledge": [
+          "区间覆盖",
+          "双计数",
+          "加权平方和",
+          "等号分类"
+        ],
+        "prerequisites": [
+          "区间长度",
+          "有限求和",
+          "平方展开"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》CMO 与 CTST第20题，PDF 第172页。已逐页目视核对题面，v2.35 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v4.021",
@@ -10049,13 +12021,37 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "36c358b67734f0d9d824da6e75eae22baad6f33bfd9dfff594ff8e569d86f890"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v4.021.proof.01",
+        "statement": "实向量 x,y 均为单位向量，0<λ₁≤…≤λₙ 且 λ₁≤1≤λₙ。证明 λ₁≤Σλᵢxᵢ²+(Σxᵢyᵢ)²−(Σλᵢxᵢyᵢ)²/(Σλᵢyᵢ²)≤λₙ。",
+        "proof": "设 c=Σxᵢyᵢ，rᵢ=xᵢ−cyᵢ，Q(t)=Σλᵢ(xᵢ−tyᵢ)²。二次项系数 Σλᵢyᵢ²>0，配方得中式 M=c²+min Q(t)。又 Σ(xᵢ−tyᵢ)²=1−c²+(t−c)²。\n下界由逐项换为 λ₁ 后取最小得到 M≥c²+λ₁(1−c²)≥λ₁。上界直接试 t=c，得 M≤c²+Σλₙrᵢ²=c²+λₙ(1−c²)≤λₙ。\n对 j=1 或 n，相应边界取等当且仅当 (1−λⱼ)c²=0 且 rᵢ 在 λᵢ≠λⱼ 处全为零。下界取等强制最小点为 c，上界取等强制试值 c 最优，两者都须权重比较取等。反之该支撑条件给 Σλᵢrᵢyᵢ=λⱼΣrᵢyᵢ=0，故 c 确为最小点。",
+        "variant": "as_stated",
+        "knowledge": [
+          "配方",
+          "参数消元",
+          "加权平方和",
+          "等号分类"
+        ],
+        "prerequisites": [
+          "二次函数最小值",
+          "平方展开",
+          "有限求和"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》CMO 与 CTST第21题，PDF 第173页。已逐页目视核对题面，v2.35 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v4.022",
@@ -10169,13 +12165,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "2406ef77479afd08e7b1c781ef863883d790a027f2735c63e7a3133b6c304049"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v4.025.proof.01",
+        "statement": "x₁,…,x₂ₙ>0，Σxᵢ²=2n，∏xᵢ=1/2。证明 ∏ᵢ₌₁ⁿ(x₂ᵢ₋₁+x₂ᵢ)≤√3·2^(n−1)。",
+        "proof": "第 i 对写为 a,b，设 uᵢ=(a²+b²)/2，vᵢ=ab/uᵢ。由 Σuᵢ=n 知 ∏uᵢ≤1，且 0<vᵢ≤1。由 2(1+st)−(1+s)(1+t)=(1−s)(1−t)≥0 可逐步合并 vᵢ，得\n∏(a+b)²=2ⁿ∏uᵢ∏(1+vᵢ)≤2^(2n−1)(∏uᵢ+∏xᵢ)≤3·4^(n−1)。\n等号要求 uᵢ 全为 1 且至多一个 vᵢ<1（累积乘积一旦小于 1，此后再合并小于 1 的因子就严格）。故恰一对乘积为 1/2、平方和为 2，即 (√3±1)/2 两数，其余全为 1。此构造确实取等。",
+        "variant": "as_stated",
+        "knowledge": [
+          "配对",
+          "均值不等式",
+          "最佳常数"
+        ],
+        "prerequisites": [
+          "平方和",
+          "算术几何平均",
+          "二次方程"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》CMO 与 CTST第25题，PDF 第176页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v4.026",
@@ -10259,13 +12278,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "ff9f1ab0bb8f03b59d4b8f9b4001c1f5360576a90f210c318460b2ee444d5b36"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v4.028.proof.01",
+        "statement": "整数 n>k≥1，aᵢ∈(k−1,k)。正数 x₁,…,xₙ 对每个 k 元子集 I⊆{1,…,n} 满足 Σ_{i∈I}xᵢ≤Σ_{i∈I}aᵢ。求 ∏xᵢ 的最大值。",
+        "proof": "设 wᵢ=1/aᵢ，W=Σwᵢ。对 k=1 有 kwᵢ<W；对 k≥2 有 (k−1)wᵢ<1≤(n−1)/k<Σ_{j≠i}wⱼ。故总有 wᵢ≤W/k。\n把 dᵢ=xᵢ−aᵢ 和对应权重一同按 d 递减重排，则 Σ₁ᵏdᵢ≤0。于是\nΣwᵢdᵢ=Wdₖ+Σwᵢ(dᵢ−dₖ)≤Wdₖ+(W/k)Σ₁ᵏ(dᵢ−dₖ)≤0。\n即 Σxᵢ/aᵢ≤n，均值不等式给 ∏xᵢ≤∏aᵢ，取 xᵢ=aᵢ 达到。取等要求所有比值相同且均值为 1，故唯一。",
+        "variant": "as_stated",
+        "knowledge": [
+          "子集求和",
+          "排序",
+          "均值不等式"
+        ],
+        "prerequisites": [
+          "排序",
+          "算术几何平均"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》CMO 与 CTST第28题，PDF 第178页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v4.029",
@@ -10289,13 +12330,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "85e23f5a53f9d7385c17cda4ee93e9ee115079745f351359e16e3c091082b020"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v4.029.proof.01",
+        "statement": "整数阵列 (aᵢⱼ)₀≤ᵢ,ⱼ≤ₙ 的边界为零。记 V 为全部水平与竖直相邻格差的绝对值之和（每边一次）。求使 V≥(Σᵢⱼ|aᵢⱼ|^d)^(1/d) 对所有正整数 n 及此类阵列成立的最小 d>0。",
+        "proof": "设 Rᵢ、Cⱼ 分别为每一行、列的总变差。从一行两端走到指定格子，两个端点均为零，故 Rᵢ≥2|aᵢⱼ|；同理 Cⱼ≥2|aᵢⱼ|。相乘求和可得\n4Σᵢⱼ aᵢⱼ²≤(ΣRᵢ)(ΣCⱼ)≤V²/4。\n因此 d=2 时甚至有 V≥4√(Σaᵢⱼ²)。取 n≥2，内部全为 1，V=4(n−1)，平方和为 (n−1)²，故系数 4 最佳。若 d<2，原式要求 4(n−1)≥(n−1)^(2/d) 对所有 n 成立，与令 n 趋无穷矛盾。故最小 d=2。原题系数 1 在 d=2 时仅零阵取等。",
+        "variant": "as_stated",
+        "knowledge": [
+          "网格",
+          "总变差",
+          "最佳指数"
+        ],
+        "prerequisites": [
+          "三角不等式",
+          "双重求和",
+          "均值不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》CMO 与 CTST第29题，PDF 第178页。已逐页目视核对题面，v2.36 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v4.030",
@@ -10319,13 +12383,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "64470a06c6475a8be7f610d986725026c40c6351cc8b57bd880d2d358a84ae05"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v4.030.proof.01",
+        "statement": "n>1，两列实数 x,y 均非降且各自非常数。记 Xᵢ=xᵢ−平均值(x)，Yᵢ=yᵢ−平均值(y)。求 ΣXᵢYᵢ/√[(ΣXᵢ²)(ΣYᵢ²)] 的最小值。",
+        "proof": "令 uₖ 为前 k 项零、其余项一的向量减去其均值，1≤k<n。则 X=Σ(xₖ₊₁−xₖ)uₖ，Y 同理，系数全非负。直接计数得当 i≤j 时\nuᵢ·uⱼ=i(n−j)/n，且 uᵢ·uⱼ/(‖uᵢ‖‖uⱼ‖)=√[i(n−j)/(j(n−i))]≥1/(n−1)。\n由对称性任意次序均成立。逐项展开 X·Y 得下界为两列加权台阶长度和之积除以 n−1，再由三角不等式，此值至少为 ‖X‖‖Y‖/(n−1)。\n取 X=u₁,Y=uₙ₋₁ 即达最小 1/(n−1)。n>2 时每个正系数对都须位于两端，故两列各仅有一次正跳跃，分别在第 1 和第 n−1 个间隙，顺序可互换。n=2 时恒等。",
+        "variant": "as_stated",
+        "knowledge": [
+          "相关系数",
+          "台阶分解",
+          "中心化"
+        ],
+        "prerequisites": [
+          "向量内积",
+          "三角不等式",
+          "非降数列"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》CMO 与 CTST第30题，PDF 第179页。已逐页目视核对题面，v2.36 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v4.031",
@@ -10589,13 +12676,37 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "78818628209d21a8b59c8e39cf4b1b76869515767d2e7f311f6a2a993b3aa47e"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v4.039.proof.01",
+        "statement": "非实复数 z 满足 Re z≥1。证明对任意正整数 n，|z^(n+1)−1|>|zⁿ||z−1|。",
+        "proof": "置 m=n+1，除以 |z|ᵐ，共轭后可设 w=1/z=r exp(it)，0<t<π/2，0<r≤c=cos t。需证 |1−wᵐ|>|1−w|。\n若 mt≤2π−t，则 cos(mt)≤c，且 rᵐ<r≤c。函数 1−2cx+x² 在 [0,c] 严格递减，代入 rᵐ,r 并比较距离平方即得。\n否则 m≥4，记 u=sin t，由 u≥2t/π 有 (m+1)u>4。若 m≥5，则 (m−2)u>2，故 c^(−m)=(1+tan²t)^(m/2)≥1+(m/2)u²/(1−u²)>1/(1−u)；若 m=4，则 u>4/5，(1−u)(1+u)²<4/5，仍有 cᵐ<1−u。令 v=r/c∈(0,1]，则\n|1−w|≤1−v+v|1−c exp(it)|=1−v+vu<1−vcᵐ≤1−rᵐ≤|1−wᵐ|。两种情形均严格。",
+        "variant": "as_stated",
+        "knowledge": [
+          "复数模",
+          "极坐标",
+          "伯努利不等式"
+        ],
+        "prerequisites": [
+          "极坐标",
+          "三角不等式",
+          "正弦弦界",
+          "伯努利不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》CMO 与 CTST第39题，PDF 第187页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v4.040",
@@ -10799,13 +12910,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "751deeee5da9bb9f46f5f516b30e683bd9a7446e139bfb0bc97d80e1705d405b"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v4.046.proof.01",
+        "statement": "f,g:ℤ→[0,∞) 仅在有限个整数处非零。h(n)=maxₖ f(n−k)g(k)，p,q>0 且 1/p+1/q=1。证明 Σh(n)≥(Σf(n)^p)^(1/p)(Σg(n)^q)^(1/q)。",
+        "proof": "一列全零即取等。否则分别除以右端的两个范数，可设 Σf(i)^p=Σg(j)^q=1。在 [0,1) 上按下标递增排两套连续的半开区间，长度分别为 f(i)^p 和 g(j)^q，略过零项。每个正长交段长度 L 满足\nL≤min(f(i)^p,g(j)^q)≤f(i)g(j)≤h(i+j)。\n中间用 1/p,1/q 加权几何平均。沿公共细分移动，至少一个下标严格增加，另一个不减，故 i+j 无重复。求和即得。\n若取等，则每个正长交段必与两边区间等长，两套划分重合。若有两段以上，前两个配对 (i₁,j₁),(i₂,j₂) 之间漏算了 i₁+j₂ 处的正项，矛盾。故非零时等号恰为两列各仅一处非零。",
+        "variant": "as_stated",
+        "knowledge": [
+          "最大卷积",
+          "公共细分",
+          "单调性"
+        ],
+        "prerequisites": [
+          "有限求和",
+          "加权几何平均",
+          "区间长度"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》CMO 与 CTST第46题，PDF 第194页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v4.047",
@@ -10829,13 +12963,37 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "09b499eb5830145c4b6c9b2953fea17c555ba240984649ed98d3e0d4f803bcc3"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v4.047.proof.01",
+        "statement": "m,n 为自然数，a₀,…,aₘ 与 b₀,…,bₙ 非负，cₖ=max_{i+j=k}aᵢbⱼ。证明 Σcₖ/(m+n+1)≥[Σaᵢ/(m+1)][Σbⱼ/(n+1)]。",
+        "proof": "可将两列各自降序排列。理由是对 t≥0，若重排后第 i,j 项乘积大于 t，原列各有至少 i+1,j+1 个下标达到对应门槛，这两组下标的和至少有 i+j+1 种（沿两组从小到大先走完一组再走另一组）。取重排后能超过 t 的最大和下标，知原 c 中超过 t 的项数不少于重排后；对 t 积分即原总和不小。\n现等概排列 m 个右步、n 个上步和一个标记，设标记前有 I 个右步、J 个上步。标记位置均匀，故 I+J 均匀；删去任一类步后余序仍均匀，故 I,J 各自均匀。固定 I=i，等价于将标记定为 m+1 个非上步中的第 i+1 个，而这些非上步占据的位置集合仍均匀。共用同一位置集合时，J 随 i 不减，故 dᵢ=E(b_J|I=i)随 i 不增。由同序均值不等式，\nE c_{I+J}≥E(a_I b_J)=E(a_I d_I)≥E a_I·E b_J。\n若 m,n>0 且两列均非常数，d₀>dₘ（全部上步恰在第一和最后非上步之间有正概率），同序不等式严格。若一列为正常数 A，另一列非常数，降序后 c 为另一列乘 A 并额外重复其最大项，平均严格增加。因此等号恰在一列全零、两列皆常数或 m n=0 时。",
+        "variant": "as_stated",
+        "knowledge": [
+          "最大卷积",
+          "降序重排",
+          "随机格路"
+        ],
+        "prerequisites": [
+          "有限概率",
+          "条件平均",
+          "同序均值不等式",
+          "分段常函数积分"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》CMO 与 CTST第47题，PDF 第194页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v4.048",
@@ -11039,13 +13197,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "4eac536c1d1348789719f87fcce67afae193b5ba0010165d61d5cfd257ab759b"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v4.054.proof.01",
+        "statement": "r∈[−1,1]，实数 x₁,…,x₁₀₀ 按下标循环，Σxᵢ²=1，Σxᵢxᵢ₊₁=r，令 M=Σxᵢxᵢ₊₂。证明 M≥2r²−1，并求 M 的最小值。",
+        "proof": "由 4r²=[Σxᵢ(xᵢ₋₁+xᵢ₊₁)]²≤Σ(xᵢ₋₁+xᵢ₊₁)²=2+2M 得粗界。\n令 ω=exp(2πi/100)，cₗ=cos(2πl/100)，pₗ=|Σₕxₕω^(hl)|²/100（0≤l<100）。用 Σₗω^(kl)=100·1_{100|k} 展开可得 Σₗpₗcos(2πlk/100)=Σₕxₕxₕ₊ₖ。取 k=0,1,2，知 p 是概率权重，r=Σpₗcₗ，M=Σpₗ(2cₗ²−1)。\n选 0≤j<50 使 cⱼ₊₁≤r≤cⱼ。所有 (cₗ−cⱼ)(cₗ−cⱼ₊₁)≥0，故 M≥2(cⱼ+cⱼ₊₁)r−2cⱼcⱼ₊₁−1。等号当且仅当正权重仅落在这两个余弦值上，粗界取等则须仅有单一余弦值。\n把 (cos(2πhl/100))ₕ 单位化为 vₗ。由单位根求和，它仅有 ±l 的频率，含 l=0,50 的单频情形。取 t=(r−cⱼ₊₁)/(cⱼ−cⱼ₊₁)，x=√t vⱼ+√(1−t)vⱼ₊₁，两部分频率不交，故权重总量分别为 t,1−t。满足约束并达到上述精确下界。",
+        "variant": "as_stated",
+        "knowledge": [
+          "循环相关",
+          "单位根",
+          "凸包"
+        ],
+        "prerequisites": [
+          "柯西不等式",
+          "单位根求和",
+          "三角恒等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》CMO 与 CTST第54题，PDF 第200页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v4.055",
@@ -11069,13 +13250,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "e154c373eaadbcd8974b5c7b8dc6cb228fa7a18788714ac31776a34eb4f47e40"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v4.055.proof.01",
+        "statement": "正整数 m,n，A₁,…,Aₘ 是某个 n 元集合的子集。证明 Σ_{i,j}|Aᵢ||Aᵢ∩Aⱼ|≥(Σᵢ|Aᵢ|)³/(mn)。",
+        "proof": "令 dᵢ=|Aᵢ|，rₓ 为元素 x 所属集合的个数，E={(i,x):x∈Aᵢ}。左边逐元素展开为 L=Σ_E dᵢrₓ。若 E 为空，两边均零；否则关联上的两个度数均正。由三因子赫尔德，\n|E|³=(Σ_E [(dᵢrₓ)·(1/dᵢ)·(1/rₓ)]^(1/3))³≤L(Σ_E 1/dᵢ)(Σ_E 1/rₓ)≤Lmn。\n最后两和分别数非空集合下标与被使用的元素，且 |E|=Σdᵢ，结论成立。\n非空时取等要求两侧均无孤点，且三列 dᵢrₓ、1/dᵢ、1/rₓ 在全部关联上成比例。因逐项乘积恒为 1，三列各自必须为常数。故所有集合等大，且每个元素被用相同次数。反之这两个条件也足够。",
+        "variant": "as_stated",
+        "knowledge": [
+          "集合系统",
+          "双计数",
+          "赫尔德不等式",
+          "等号分类"
+        ],
+        "prerequisites": [
+          "有限集合计数",
+          "三因子赫尔德及等号"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》CMO 与 CTST第55题，PDF 第200页。已逐页目视核对题面，v2.35 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v4.056",
@@ -11279,13 +13483,35 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "6da17e8b34bfaacf0a76672271c05c749112677137ac8dd5cc2be665c17f5887"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v4.062.proof.01",
+        "statement": "求最小实数 c，使任意 n≥3 及实数 x₁,…,xₙ 都有某个整数 1≤k≤n 满足 Σᵢ∥kxᵢ∥≤c(n+1)，其中 ∥·∥ 为到最近整数的距离。",
+        "proof": "设 N=n+1。对一个实数 x，把 0,x,…,(N−1)x 的小数部分按非降次序排列，重合点仍保留，记为 y₁,…,y_N，补 yᵢ₊_N=yᵢ+1。对 1≤r<N，各步距 dᵢ=yᵢ₊ᵣ−yᵢ∈[0,1] 之和为 r，故 Σᵢmin(dᵢ,1−dᵢ)≤min(r,N−r)。\n按排序步距求和与按原始指标差求和，计到同一批有序异指标对。于是\n2Σ_{k=1}^{N−1}(N−k)∥kx∥≤Σ_{r=1}^{N−1}min(r,N−r)=⌊N²/4⌋。\n对 n 个坐标相加，除以权重和 N(N−1)，可知某个 k 满足 Σᵢ∥kxᵢ∥≤⌊N²/4⌋/N≤N/4。\n反之取 n=3，x=(1/4,1/2,3/4)。k=1,2,3 的距离和均为 1，故最佳 c=1/4。",
+        "variant": "as_stated",
+        "knowledge": [
+          "圆周距离",
+          "双计数",
+          "最佳常数"
+        ],
+        "prerequisites": [
+          "小数部分",
+          "有限加权平均"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》CMO 与 CTST第62题，PDF 第207页。已逐页目视核对题面，v2.36 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v4.063",
@@ -11369,13 +13595,37 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "c7ae35dce1162f8449db3a1cce96af479f9c2f108631dbcdfa590cb23719208b"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v4.065.proof.01",
+        "statement": "n≥2，z₁,…,zₙ 为复数且 Σ|zᵢ|²≥n。设 eⱼ 为所有 j 元下标子集对应的 z 乘积之和，证明 Σⱼ₌₁ⁿ|eⱼ|²≥1。",
+        "proof": "令 P(X)=∏(X−zᵢ)=Xⁿ+c₁X^(n−1)+…+cₙ，故 cⱼ=(−1)ʲeⱼ。在次数小于 n 的多项式空间取系数标准内积，设 T 为乘 X 再模 P 取余。任一正交单位基下 Σ‖Tuⱼ‖² 相同，因为对每个输出坐标的线性泛函，其在该基上的模平方和等于其系数向量模平方，逐行相加即可。在幂基上此和为 n−1+Σ|cⱼ|²。\n记 P₀=1，Pⱼ=∏_{i≤j}(X−zᵢ)。依次正交单位化 Pₙ₋₁,…,P₀，所得向量对应记为 vₙ₋₁,…,v₀。由 (T−zⱼI)Pⱼ₋₁=Pⱼ mod P 知高下标张成的空间不变，故 Tvⱼ₋₁=zⱼvⱼ₋₁ 加上更高下标方向。因此上述和至少为 Σ|zⱼ|²≥n，得证。\n取等时更高方向全消失，T 在此正交基下对角，故 T*T=TT*（星号为共轭转置）。幂基中首列范数 1，首行范数 |cₙ|，两者相等。故 |cₙ|=1 且其余 c 为零，反之 Xⁿ+cₙ 的根都在单位圆上且取等。",
+        "variant": "as_stated",
+        "knowledge": [
+          "多项式根",
+          "伴随矩阵",
+          "正交化"
+        ],
+        "prerequisites": [
+          "复内积",
+          "多项式除法",
+          "正交单位化",
+          "帕塞瓦尔恒等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》CMO 与 CTST第65题，PDF 第208页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v4.066",
@@ -11429,13 +13679,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "c42d2acfbc8da5e2fdfccda5439af2b77b97d0edd93bf17b5acfa4af76346435"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v4.067.proof.01",
+        "statement": "n≥2，实数组 aᵢⱼ（0≤i,j≤n）四边为零。设 V=Σ_{i=1..n,j=0..n}|aᵢⱼ−aᵢ₋₁,ⱼ|，H=Σ_{i=0..n,j=1..n}(aᵢⱼ−aᵢ,ⱼ₋₁)²。证明 Σaᵢⱼ⁴≤V²H/8。",
+        "proof": "先取有限支撑实列 b，令 dₖ=|bₖ−bₖ₋₁|，S=Σ|bₖ|。在恒等式\nbⱼ²=Σ_{r≥0}(b_{j−r}b_{j+r}−b_{j−r−1}b_{j+r+1})\n中插入 b_{j−r−1}b_{j+r} 后取绝对值，得上界 Σ_{r≥0}(|b_{j+r}|d_{j−r}+|b_{j−r−1}|d_{j+r+1})=Σₖ|bₖ|d_{2j−k}。改插 b_{j−r}b_{j+r+1} 同理得 Σₖ|bₖ|d_{2j−k+1}。各用加权柯西再相加，得\n2bⱼ⁴≤SΣₖ|bₖ|(d_{2j−k}²+d_{2j−k+1}²)。对 j 求和时两类下标恰遍历全部整数，故 2Σbⱼ⁴≤S²Σdₖ²。\n逐行取 bⱼ=aᵢⱼ 并补零。各列从零到第 i 行再回到零，故 2S≤V。代入再加即得。\n一行若最左、最右非零位置 l<r，取 j=l 时第一组柯西中的 d_l>0 而 d_{2l−r}=0，必严格。故取等的非空行仅一个非零元，且须 2S=V。后一条件迫使其余列变差皆零，所在列从零到该值再回零均无折返。各非空行的绝对值又相同，故取等恰为全零或某一列一段连续相等的非零元、其余全零；直接代入可验。",
+        "variant": "as_stated",
+        "knowledge": [
+          "离散不等式",
+          "差分",
+          "望远镜求和"
+        ],
+        "prerequisites": [
+          "三角不等式",
+          "加权柯西",
+          "奇偶分类"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》CMO 与 CTST第67题，PDF 第210页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v4.068",
@@ -11759,13 +14032,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "347cd66899b55e489d9d4b08b96a55c357a27b407161ae26873833109d81a345"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v4.078.proof.01",
+        "statement": "n>2，实数 x₁,…,xₙ 互异。证明 Σ_{i<j}[(xᵢ−xⱼ)^(−2)+(xᵢ−xⱼ)²]≥n(n−1)√(2n)/2。",
+        "proof": "平移使 Σxᵢ=0。设 yᵢ=Σ_{j≠i}1/(xᵢ−xⱼ)。每个三元组 a,b,c 满足 Σ循环 1/[(a−b)(a−c)]=0（通分分子为三差之和）。展开得 Σyᵢ²=2Σ_{i<j}(xᵢ−xⱼ)^(−2)。而 Σxᵢyᵢ=n(n−1)/2，因为每对合计 1；Σ_{i<j}(xᵢ−xⱼ)²=nΣxᵢ²。\n故左减右恰为 Σ(√n xᵢ−yᵢ/√2)²。等号当且仅当中心化后 yᵢ=√(2n)xᵢ 对每个 i 成立。\n再证等号可达。在开区域 x₁<…<xₙ 上最小化\nV=√(2n)Σxᵢ²/2−Σ_{i<j}ln(xⱼ−xᵢ)。\n若向量长度 R 趋于无穷，因每个间距≤2R，V≥√(2n)R²/2−n(n−1)ln(2R)/2 趋于无穷。有界范围内若有间距趋零，V 也趋于无穷。故任一非空次水平集有界且避开碰撞边界，闭而紧，最小值在开区域内达到。二次项严格凸，负对数项凸，故驻点唯一。对各坐标求导得上述等号方程，求和自动给出零均值。因此所有等号构型相差排列与平移。",
+        "variant": "as_stated",
+        "knowledge": [
+          "三元恒等式",
+          "平方余量",
+          "严格凸性"
+        ],
+        "prerequisites": [
+          "通分",
+          "平方展开",
+          "双计数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》CMO 与 CTST第78题，PDF 第221页。已逐页目视核对题面，v2.36 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v4.079",
@@ -11909,13 +14205,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "e261249f09ee259523d23e29bd0cadfbbaa1f9cc519abd5610fc4f1dcbc030c8"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v4.083.proof.01",
+        "statement": "固定自然数 s≤t，置 aₙ=Σ_{k=s..t}C(n,k)，越界项为零。证明任意正整数 n 均有 aₙ²≥aₙ₊₁aₙ₋₁。",
+        "proof": "设 bⱼ=C(n−1,j)，Bᵣ=Σ_{j=s−r..t−r}bⱼ。由帕斯卡公式，依次 aₙ₋₁,aₙ,aₙ₊₁ 为 B₀,B₀+B₁,B₀+2B₁+B₂，故差为 B₁²−B₀B₂。令 u=s−1,v=t−1，由 B₁−B₀=bᵤ−b_{v+1}、B₁−B₂=bᵥ−b_{u−1}，差等于\nΣ_{j=u..v}[(bᵤbⱼ−b_{u−1}b_{j+1})+(bᵥb_{j+1}−b_{v+1}bⱼ)]。\n因 bᵢ/bᵢ₋₁=(n−i)/i 递减，两个括号各非负；若负项乘积正，则中间下标均在支撑内，可比较比值，否则显然。若 0≤u≤n−1，取 j=u 第一括号严格正。若 u=−1 且 0≤v≤n−1，取 j=v−1 第二括号严格正，均由相邻比严格递减或边界为零。其余情形为 s>n、t=0 或 s=0 且 t>n，直接代入分别由 aₙ=aₙ₋₁=0、常数列或三项均为 2 的对应次幂知等号成立。",
+        "variant": "as_stated",
+        "knowledge": [
+          "二项式系数",
+          "对数凹性",
+          "滑动窗口"
+        ],
+        "prerequisites": [
+          "帕斯卡公式",
+          "相邻比值",
+          "有限求和"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》CMO 与 CTST第83题，PDF 第226页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v4.084",
@@ -11969,13 +14288,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "bd3d943d1e9a980df2466b3058e109952d0faaa86141d3a9b46f01d335a7e4a1"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v4.085.proof.01",
+        "statement": "f(x)=Σ_{k=0..n}C(n,k)aₖxᵏ(1−x)^(n−k)，0≤aₖ≤1，0<x<1。证明 [f′(x)]²≤nf(x)(1−f(x))/[x(1−x)]。",
+        "proof": "取 pₖ=C(n,k)xᵏ(1−x)^(n−k)，比较 Σpₖ(1+t)ᵏ=(1+xt)ⁿ 的前三项可得 Σpₖ=1，Σkpₖ=nx，Σk(k−1)pₖ=n(n−1)x²，故 Σpₖ(k−nx)²=nx(1−x)。\n由 x(1−x)pₖ′=(k−nx)pₖ，\n[x(1−x)f′]²=[Σpₖ(k−nx)(aₖ−f)]²≤nx(1−x)(Σpₖaₖ²−f²)≤nx(1−x)f(1−f)。\n除去正因子即得。n≥1 时 pₖ 均正，等号等价于 aₖ 取值只在 {0,1} 且为 k 的仿射函数。n≥2 时只有全零或全一，n=1 时任意二进制端点均可。若 n=0 则恒等。",
+        "variant": "as_stated",
+        "knowledge": [
+          "伯恩斯坦多项式",
+          "方差",
+          "加权柯西"
+        ],
+        "prerequisites": [
+          "二项式定理",
+          "多项式求导",
+          "加权柯西"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》CMO 与 CTST第85题，PDF 第228页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v4.086",
@@ -12239,13 +14581,36 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "b3ecc9c0da4eab72404aa92189aba7f579b2a0ffb6f9a5dafbba812dea1c1dbb"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v4.094.proof.01",
+        "statement": "n≥3，对任意复数 z₁,…,zₙ（下标模 n），求使 λΣ|zₖ|²≥Σ|zₖ₊₁−zₖ+zₖ₋₁|² 恒成立的最小实数 λ。",
+        "proof": "令 ω=exp(2πi/n)，cⱼ=Σₖzₖω^(−jk)/n，0≤j<n。因 Σₖω^(hk) 在 n 整除 h 时为 n，否则为零，故 zₖ=Σⱼcⱼω^(jk)，且 Σ|zₖ|²=nΣ|cⱼ|²。右边序列在各频率上分别乘以 μⱼ=2cos(2πj/n)−1，平方和即 nΣ|cⱼ|²μⱼ²。\nμⱼ 最大为 1，最小在角度最接近 π 时达到，偶数 n 为 −3，奇数 n 为 −1−2cos(π/n)，后者也小于 −1。故最小 λ 偶数为 9，奇数为 (1+2cos(π/n))²。取 zₖ=ω^(⌊n/2⌋k) 可达；等号恰为仅频率 n/2（偶数）或 (n±1)/2（奇数）允许非零的序列。",
+        "variant": "as_stated",
+        "knowledge": [
+          "单位根",
+          "循环移位",
+          "最佳常数"
+        ],
+        "prerequisites": [
+          "复数模",
+          "单位根求和",
+          "余弦单调性"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》CMO 与 CTST第94题，PDF 第236页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   },
   {
     "id": "wang400.v4.095",
@@ -12419,12 +14784,38 @@
       "text_fidelity": "pdf_text_layer_non_authoritative",
       "sha256": "663924f0dc1dcae0e2904334e68544927873261123d87d5dd1f1df6c627beb01"
     },
-    "review_status": "pending",
+    "review_status": "AI_rederived_complete",
     "retrieval_scope": "research_only",
     "canonical_candidate_id": null,
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
-    "approved_proofs": []
+    "approved_proofs": [
+      {
+        "id": "wang400.v4.100.proof.01",
+        "statement": "正整数 n≥2，非负实数 x₁,…,xₙ 的和为 1。对所有 1≤i₁,…,iₙ≤n 且 n 整除 i₁+…+iₙ 的有序指标组（允许重复），求 S=Σxᵢ₁⋯xᵢₙ 的取值范围。",
+        "proof": "按概率 xᵢ 独立抽取 n 次下标，S 即总和为 0 模 n 的概率。先设 n 为素数。\n若某 a 的概率 p≥1/2，p=1 显然。否则各次先独立按其余下标的条件分布选候选 bᵢ，再以概率 p 取 a，否则取 bᵢ。固定候选，除全取 a 外，n 个差 bᵢ−a 的 n+1 个前缀和含零前缀，必有两个同余，故可将中间非空一段改取候选而仍整除。该种选择概率至少 (1−p)ⁿ，故 S≥pⁿ+(1−p)ⁿ≥2^(1−n)。\n若所有概率≤1/2，将 [0,1) 切成长为 xᵢ 的连续半开区间，标号 i。每次独立在 [0,1/2) 均匀取 t，再公平选择 t 或 t+1/2 的标号，二者不同且分布正确。固定前 n−1 次的所有候选对和最后一次结果。从 T={0} 开始，每加一对 u,v，可能和集变为 (T+u)∪(T+v)。若不增长则 T 对非零平移 u−v 不变，素数阶下只可能已是全集。因此前 n−1 次可实现任意余数，至少一个等概选择补足最后一次，概率≥2^(1−n)。\n合数 n=rs，r,s>1。按 n 强归纳，将抽样分成 s 组各 r 次，组和模 r 为零的概率各至少 2^(1−r)。条件于各组均满足，组和除以 r 后模 s 仍独立同分布，再用归纳得 S≥2^(s(1−r))·2^(1−s)=2^(1−n)。\n上界 1 显然。令 x₁=t,xₙ=1−t，其余零，则 S=tⁿ+(1−t)ⁿ 在 [1/2,1] 连续取遍 [2^(1−n),1]，两端均可达。",
+        "variant": "as_stated",
+        "knowledge": [
+          "模和概率",
+          "鸽巢原理",
+          "强归纳"
+        ],
+        "prerequisites": [
+          "独立抽样",
+          "条件概率",
+          "鸽巢原理",
+          "素数模运算",
+          "凸性",
+          "连续性"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "《王永喜代数不等式400题详解·合订本》CMO 与 CTST第100题，PDF 第242页。已逐页目视核对题面，v2.37 AI 复导，暂存研究。",
+        "source_ids": [
+          "wang400:4e50f7270c25f66c"
+        ]
+      }
+    ]
   }
 ]

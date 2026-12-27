@@ -1,0 +1,290 @@
+{
+  "schema": "olympiad-kb/342-research-batch-index@1",
+  "batch_id": "v2.35.0-342-batch-07",
+  "base_version": "2.34.0",
+  "target_version": "2.35.0",
+  "scope": "original_342_lecture_occurrences",
+  "records": [
+    {
+      "case_id": "lecture24.algebra100.002",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 54,
+        "line_end": 63
+      },
+      "discovery_id": "discovery.lecture24.algebra100.002.proof.01",
+      "proof_ref": "lecture24.algebra100.002.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "6b73f03150b783f1fdddb0bb7cabfb01aabd2c59478e3ff45820eecab9de5fd1",
+      "statement_sha256": "0213f0d23c927bba49954563ae184b1a47b4a74135803510fce5fd6a539d8c5f"
+    },
+    {
+      "case_id": "lecture24.algebra100.008",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 105,
+        "line_end": 111
+      },
+      "discovery_id": "discovery.lecture24.algebra100.008.proof.01",
+      "proof_ref": "lecture24.algebra100.008.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "a1d926f770d46a5ca68f19df866ef232b384276fcf80ea3412e02bf7bf151534",
+      "statement_sha256": "a91dce4a1f32db9010e44bfc509b5e8e890555b4c2e5c15904344bb04540f992"
+    },
+    {
+      "case_id": "lecture24.algebra100.010",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 126,
+        "line_end": 131
+      },
+      "discovery_id": "discovery.lecture24.algebra100.010.proof.01",
+      "proof_ref": "lecture24.algebra100.010.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "673b67c37fdae38555a751e01499a0e6530024eb11c0361fc0d6ea427ef99cd0",
+      "statement_sha256": "33124a8c30426e3ad9a9078ba0fc3373430ce4633b6f9fff920a1ca00a6e2b48"
+    },
+    {
+      "case_id": "lecture24.algebra100.011",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 132,
+        "line_end": 138
+      },
+      "discovery_id": "discovery.lecture24.algebra100.011.proof.01",
+      "proof_ref": "lecture24.algebra100.011.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "e5036f7a1dcb059ec70cd2467d189e0a00990488dde02f12f318c44e033b7464",
+      "statement_sha256": "538ba6ca146787c1b5ac76bac2bde4e5ad236a1581effbb67127da3c5beeb184"
+    },
+    {
+      "case_id": "lecture24.algebra100.016",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 164,
+        "line_end": 170
+      },
+      "discovery_id": "discovery.lecture24.algebra100.016.proof.01",
+      "proof_ref": "lecture24.algebra100.016.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "327272d2216271c7ae40ac88a64625960d86a8fbe44c568fb1582fe0f90e018a",
+      "statement_sha256": "160a75ab439637a80b7fb5d3a9d680538290d5f2c997a542c3a09396b71627dd"
+    },
+    {
+      "case_id": "lecture24.algebra100.017",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 171,
+        "line_end": 181
+      },
+      "discovery_id": "discovery.lecture24.algebra100.017.proof.01",
+      "proof_ref": "lecture24.algebra100.017.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "8f6fc802983109cb416f591ffe3d69ed79f5ced60e8d378dbec36e9e224e276c",
+      "statement_sha256": "cb16d73f8340374fbb9c67ce4df86c77e4e05f306470e5e9641ddf43cc8e74ec"
+    },
+    {
+      "case_id": "lecture24.algebra100.018",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 182,
+        "line_end": 187
+      },
+      "discovery_id": "discovery.lecture24.algebra100.018.proof.01",
+      "proof_ref": "lecture24.algebra100.018.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "0f2698670a6b9519afa02b24af5afbe3c065cf85ee5ac61f612bdec08b38467d",
+      "statement_sha256": "5aebe63e050492907a37449e9cd5ee53d5b3c250796b8b8b06634c2f5678f6b0"
+    },
+    {
+      "case_id": "lecture24.algebra100.027",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 242,
+        "line_end": 247
+      },
+      "discovery_id": "discovery.lecture24.algebra100.027.proof.01",
+      "proof_ref": "lecture24.algebra100.027.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "14d696d36281fd53575989bb3a8953d1224529575897ae785822566788964bdf",
+      "statement_sha256": "3f29a935ec3f4afc26368805233bb25024e037b29b270af25d4a55847318822a"
+    },
+    {
+      "case_id": "lecture24.algebra100.028",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 248,
+        "line_end": 257
+      },
+      "discovery_id": "discovery.lecture24.algebra100.028.proof.01",
+      "proof_ref": "lecture24.algebra100.028.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "635d8ae87f03369de95b12e846727b263c1fa839a9c19b65a695b5bc9bf734aa",
+      "statement_sha256": "151288db98ce94683581a3eca8ba87edaf4f129b3014eacbf0f5b821b0c6a6ae"
+    },
+    {
+      "case_id": "lecture24.algebra100.030",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 265,
+        "line_end": 271
+      },
+      "discovery_id": "discovery.lecture24.algebra100.030.proof.01",
+      "proof_ref": "lecture24.algebra100.030.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "3da705ae6551ca95c429cbf5c1a2e44325ae126fd40ee250fe240e239e5df47f",
+      "statement_sha256": "2a405937b1d26dc47a68d3d1aabb647225653a41ba4ec0790e836bb48efb45cb"
+    },
+    {
+      "case_id": "lecture24.algebra100.033",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 291,
+        "line_end": 300
+      },
+      "discovery_id": "discovery.lecture24.algebra100.033.proof.01",
+      "proof_ref": "lecture24.algebra100.033.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "98f4be73a73e41e8be569017a88229949576cb848d3aa39c3fe8244f353c184f",
+      "statement_sha256": "6f6d72daa861cf54b0a2836888cf28807a41d29f6a6495c8b89762a05c8d86f7"
+    },
+    {
+      "case_id": "lecture24.algebra100.049",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 426,
+        "line_end": 431
+      },
+      "discovery_id": "discovery.lecture24.algebra100.049.proof.01",
+      "proof_ref": "lecture24.algebra100.049.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "df29f203bd25a6235a92f986a7ef7973a5dfb5fb45d8d33ad60f50b84ca3f65b",
+      "statement_sha256": "6fcb6b1e4726d7b1c5e11adb0fd63d18e911bd6906f5161f0b836ced2566d1f9"
+    },
+    {
+      "case_id": "lecture24.algebra100.051",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 435,
+        "line_end": 440
+      },
+      "discovery_id": "discovery.lecture24.algebra100.051.proof.01",
+      "proof_ref": "lecture24.algebra100.051.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "49c4d96e0b9cd94bc7199e705ac1c5b04142b6bf74a582105d9e8fe1c98376b1",
+      "statement_sha256": "21e65e35b3247d939d265497ca6bf3b372988069f85982216c9d5cbcbc430807"
+    },
+    {
+      "case_id": "lecture24.algebra100.055",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 456,
+        "line_end": 465
+      },
+      "discovery_id": "discovery.lecture24.algebra100.055.proof.01",
+      "proof_ref": "lecture24.algebra100.055.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "237b37164c682317c93a0b746bf0d572a7ec3995cdf6fc457de7d523ddebe92b",
+      "statement_sha256": "40e0d9518d7cba6ccd1b04050386e84457beb16081fb4c1de5f5b9764459eb74"
+    },
+    {
+      "case_id": "lecture24.algebra100.068",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 550,
+        "line_end": 556
+      },
+      "discovery_id": "discovery.lecture24.algebra100.068.proof.01",
+      "proof_ref": "lecture24.algebra100.068.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "0a94dd2efc6d966bf1d999c46451ff0f5c4e555ba2a95072dce6eae422cfe59b",
+      "statement_sha256": "1f43021f74343b76cacfbc8a4cc8e17371bdcaa61d88847de7399b685705a619"
+    },
+    {
+      "case_id": "lecture24.algebra100.070",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 567,
+        "line_end": 573
+      },
+      "discovery_id": "discovery.lecture24.algebra100.070.proof.01",
+      "proof_ref": "lecture24.algebra100.070.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "cc05c77ee2ea57c55198bf9126ba700b7d2edf86cb4c0369cf68051b8396ce58",
+      "statement_sha256": "a130ddcb82c817d5326c0d495acaaeff7220fdda59dbf5295885efbc092a1d4c"
+    },
+    {
+      "case_id": "lecture24.algebra100.079",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 647,
+        "line_end": 660
+      },
+      "discovery_id": "discovery.lecture24.algebra100.079.proof.01",
+      "proof_ref": "lecture24.algebra100.079.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "93d57386eefadbb2f14328e5b1de2868c3a2b1eeeaac20043cfa2dd30d245b78",
+      "statement_sha256": "7757c7292bf49bec3b30b670e189b24f7a9bffbaa7e0797176231b8aca6b729f"
+    },
+    {
+      "case_id": "lecture24.algebra100.081",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 672,
+        "line_end": 681
+      },
+      "discovery_id": "discovery.lecture24.algebra100.081.proof.01",
+      "proof_ref": "lecture24.algebra100.081.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "f4b7fff683f4624702d4b4eb000abc1efa55a3daf403db8240793fffbab0115d",
+      "statement_sha256": "1189d1975d1683512055e0220459965671b8411a926e9710cda7d0234a47d5ed"
+    },
+    {
+      "case_id": "lecture24.algebra100.085",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 707,
+        "line_end": 713
+      },
+      "discovery_id": "discovery.lecture24.algebra100.085.proof.01",
+      "proof_ref": "lecture24.algebra100.085.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "81b2ef53d4d8ab14b293941ab82c0375bd26901ca633b265aa7ec0426b0b4b1a",
+      "statement_sha256": "ea6f5396b87feef663e41edd3f6da4e66217e7c0e203e53655de3414375f38f3"
+    },
+    {
+      "case_id": "lecture24.algebra100.088",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 733,
+        "line_end": 742
+      },
+      "discovery_id": "discovery.lecture24.algebra100.088.proof.01",
+      "proof_ref": "lecture24.algebra100.088.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "3bbae2f81a00797b16510b10e71f9a230dca93e506ba9b781e811eafbe1fbe99",
+      "statement_sha256": "4a80927319bb65d4a0cc4ba3e36d9611d2712f6cb2ba28003bf2cd37eae73c17"
+    }
+  ],
+  "review_policy": "AI rederived from TeX, pending independent expert review"
+}

@@ -19,10 +19,10 @@ class V225Research(unittest.TestCase):
             self.assertEqual(c["retrieval_scope"], "research_only")
             self.assertEqual(len(c["approved_proofs"]), 1)
             self.assertFalse(c["approved_proofs"][0]["independent_expert_review"])
-        self.assertEqual(self.manifest["counts"]["reviewed_staged_proofs"], 18)
-        self.assertEqual(self.manifest["counts"]["research_records"], 18)
-        self.assertEqual(self.manifest["counts"]["operations"], 43)
-        self.assertEqual(self.manifest["counts"]["pending_occurrences"], 381)
+        self.assertEqual(self.manifest["counts"]["reviewed_staged_proofs"], 122)
+        self.assertEqual(self.manifest["counts"]["research_records"], 122)
+        self.assertEqual(self.manifest["counts"]["operations"], 251)
+        self.assertEqual(self.manifest["counts"]["pending_occurrences"], 275)
 
     def test_diophantine_extremal_construction(self):
         for n in range(1, 30):

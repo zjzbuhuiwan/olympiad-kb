@@ -32,5 +32,37 @@
   "target_occurrence": "lingyu-ineq.089",
   "relationship": "related_mechanism_not_same_problem",
   "evidence": "共同利用相邻图的双计数与平方差，但本题使用正则图闭邻域容量，凌禹89的局部表达式及约束不同。"
+ },
+ {
+  "id": "wang400.link.053",
+  "source_occurrence": "wang400.v1.053",
+  "target_occurrence": "lecture24.algebra100.077",
+  "target_proof_ref": "lecture24.algebra100.077.proof.01",
+  "relationship": "equivalent_via_bijective_substitution",
+  "source_statement": "设 $a_1,a_2,\\cdots,a_n$ 是正整数, 求证\n\\[\n\\sum_{k=1}^n \\frac{\\sqrt{a_k}}{1 + a_1 + a_2 + \\cdots + a_k} \\le \\sum_{k=1}^n \\frac{1}{k}\n\\]",
+  "target_statement": "设 $a_1,a_2,\\cdots,a_n$ 是正整数, 求证\n\\[\n\\sum_{k=1}^n \\frac{\\sqrt{a_k}}{1 + a_1 + a_2 + \\cdots + a_k} \\le \\sum_{k=1}^n \\frac{1}{k}\n\\]",
+  "substitution": "恒等换元。正整数序列、根号分子、含初值 1 的前缀和及调和上界逐项一致。",
+  "target_proof_sha256": "26f596b52bfdbc1129ac951c006d33823bb1e97bd17671ba51bb2bc5f6bdbb51",
+  "target_statement_sha256": "669d5222a157ddedb9943e98ac6f36fe62abc962643de28ce2dd42fe8baf2d6e",
+  "source_text_sha256": "629c1370c84768463dd42f14aef4a2efd83c045fc707814961c1cee599ef3f10",
+  "proof_reuse": "仅引用同题主解，保留各自题源。",
+  "identity_status": "mathematical_equivalence_verified; collection affiliation pending identity merge",
+  "original_source_claim": null
+ },
+ {
+  "id": "wang400.link.096",
+  "source_occurrence": "wang400.v1.096",
+  "target_occurrence": "lecture24.algebra100.060",
+  "target_proof_ref": "lecture24.algebra100.060.proof.01",
+  "relationship": "equivalent_via_bijective_substitution",
+  "source_statement": "设 $n \\ge 3$ 是给定的正整数, 且 $x_i \\ge 0 (i = 1,2,\\cdots,n)$, 且 $x_1 + x_2 + \\cdots + x_n = 1$, 试求\n\\[\nF = x_1^3x_2^2 + x_2^3x_3^2 + \\cdots + x_n^3x_1^2 + n^{2(n-1)} x_1^3x_2^3\\cdots x_n^3\n\\]\n的最大可能值",
+  "target_statement": "设 $n \\ge 3$ 是给定的正整数, 且 $x_i \\ge 0 (i = 1,2,\\cdots,n)$, 且 $x_1 + x_2 + \\cdots + x_n = 1$, 试求\n\\[\nF = x_1^3x_2^2 + x_2^3x_3^2 + \\cdots + x_n^3x_1^2 + n^{2(n-1)} x_1^3x_2^3\\cdots x_n^3\n\\]\n的最大可能值",
+  "substitution": "恒等换元。n≥3、非负单纯形、有向相邻三次乘二次、全乘积的三次幂及 n 的指数均一致。",
+  "target_proof_sha256": "feb599ab4344ca1b9a06ba6495ab13de04b766b4913c780109977d33eebd8e7b",
+  "target_statement_sha256": "1fe0d54fdea380c01dca2dd41dc7c407b0d7cbe52d215023f9d16a46071b268f",
+  "source_text_sha256": "433dfa3b1c4529d69b9a2cddc1ce047925057bd64bfe1ac264347815597ab587",
+  "proof_reuse": "仅引用同题主解，保留各自题源。",
+  "identity_status": "mathematical_equivalence_verified; collection affiliation pending identity merge",
+  "original_source_claim": null
  }
 ]
