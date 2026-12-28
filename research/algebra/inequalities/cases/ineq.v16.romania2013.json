@@ -72,7 +72,7 @@
       "four_dimensions": {
         "knowledge": "三角不等式",
         "operation": "充分性：系数逐项求和抵消",
-        "discovery": null,
+        "discovery": "要使两个距离相加后恰好各保留一份端点距离，可先把 z−c 写成 z−a 与 z−b 的加权和。另一个点正好交换两个权重，因此两次三角不等式所得系数相加各为 1。",
         "understanding": "t在开区间"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -107,7 +107,7 @@
       "four_dimensions": {
         "knowledge": "线段坐标",
         "operation": "s+u=1",
-        "discovery": null,
+        "discovery": "只知道 c、d 在线段内，还不能保证它们关于中点对称。回看端点代入的两个不等式，总和取等迫使每式都取等。在 a 处把距离除以 |a−b| 就得到 s+u=1，互异性排除了端点。",
         "understanding": "两两不同排除端点"
       },
       "teaching_status": "research hypothesis; no student evidence"

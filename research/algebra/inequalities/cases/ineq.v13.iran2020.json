@@ -128,7 +128,7 @@
       "four_dimensions": {
         "knowledge": "三角不等式",
         "operation": "三组加权界的列权相消",
-        "discovery": null,
+        "discovery": "反解后每个原向量都由三个新向量按正权相加。先追踪 X 的范数，它在三条上界中的权重依次是 2/4、1/4、1/4，合计为 1，另两列也如此。",
         "understanding": "适用于任意范数，但等号刻画依赖严格凸性"
       },
       "teaching_status": "research hypothesis; no student evidence"

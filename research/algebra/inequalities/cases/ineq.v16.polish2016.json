@@ -70,7 +70,7 @@
       "four_dimensions": {
         "knowledge": "三角不等式",
         "operation": "L≥2|a+b|且≥2t|b|",
-        "discovery": null,
+        "discovery": "两个绝对值里的式子都以 a+b 为中心，偏移量是相反的 tb。相加能留下 a+b，相减能单独留下 b。第一条估计即使暂时减去了 2|b|，仍可用第二条补回。",
         "understanding": "第一界可为负仍可组合"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -105,7 +105,7 @@
       "four_dimensions": {
         "knowledge": "代入",
         "operation": "a=−(1+t)b",
-        "discovery": null,
+        "discovery": "两个下界要同时取等，需同时满足和与差的三角等号，故原来两个绝对值中应有一个为零。取 b≠0、a=−(1+t)b，还能使 |a+b|=|a|−|b|，正好检验常数不可提高。",
         "understanding": "原域满足"
       },
       "teaching_status": "research hypothesis; no student evidence"

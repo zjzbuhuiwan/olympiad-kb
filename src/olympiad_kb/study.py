@@ -111,6 +111,18 @@ def coverage(root=paths.REPO_ROOT):
         groups = defaultdict(list)
         for c in rows:
             groups[c["volume" if staged else "series"]].append(c)
+        resolved = set()
+        if staged:
+            from .collection_stage import _lecture_targets, _resolve
+            targets = _lecture_targets(root)
+            sources = {c["id"]: c for c in rows}
+            for link in load("links.json", root):
+                if link["relationship"] != "equivalent_via_bijective_substitution":
+                    continue
+                key = link["source_occurrence"]
+                if key in sources and _resolve(link, sources[key], targets) is not None:
+                    resolved.add(key)
+
         def counts(cases):
             direct = {c["id"] for c in cases if c.get("approved_proofs") or
                       (batch=="lecture25" and c["status"]=="reviewed_ai")}
@@ -118,7 +130,7 @@ def coverage(root=paths.REPO_ROOT):
             ids = {c["id"] for c in cases}
             records = [p for k in ids for p in by_occ.get(k,[])]
             covered = {p["occurrence_id"] for p in records}
-            return {"positions":len(cases),"direct_proofs":len(direct),
+            counts_by_status = {"positions":len(cases),"direct_proofs":len(direct),
                     "default_visible":0 if staged else len(direct|refs),
                     "research_positions":len(covered),
                     "version_only":len(covered-direct-refs),
@@ -126,6 +138,14 @@ def coverage(root=paths.REPO_ROOT):
                     "prerequisites_proposed":sum(p["prerequisite_status"]=="ai_proposed" for p in records),
                     "pending_without_record":sum(c.get("review_status",c.get("status")) in
                         ("pending","pending_review") and c["id"] not in covered for c in cases)}
+            if staged:
+                hits = resolved & ids
+                for variant in ("as_stated", "clarified_domain", "counterexample_and_corrected_statement"):
+                    counts_by_status[variant] = len({p["occurrence_id"] for p in records
+                                                    if p["statement_scope"] == variant})
+                counts_by_status["resolved_references"] = len(hits)
+                counts_by_status["positions_with_proof"] = len(direct | hits)
+            return counts_by_status
         result[batch] = {"total":counts(rows),"groups":{k:counts(v) for k,v in groups.items()}}
     return result
 
@@ -139,6 +159,9 @@ def gaps(kind, root=paths.REPO_ROOT):
         raise ValueError("unknown gap type")
     covered = {p["occurrence_id"] for p in records}
     for_review = []
+    flags = defaultdict(list)
+    for issue in read(root / "wang400-classification/issue_register.json")["issues"]:
+        flags[issue["occurrence_id"]].append(issue["kind"])
     for batch in ("lecture24", "lecture25", "wang400"):
         staged = batch == "wang400"
         cases = load("cases.json", root) if staged else read(
@@ -151,6 +174,9 @@ def gaps(kind, root=paths.REPO_ROOT):
             row = {"occurrence_id": c["id"], "batch": batch, "group": group,
                    "status": status, "title": c.get("title"), "scope":
                    "research_only" if staged else "lecture_discovery"}
+            if staged:
+                row["sources"] = [{"source_id": c["source_id"], "locator": c["locator"]}]
+                row["screening_flags"] = sorted(set(flags[c["id"]]))
             if batch == "lecture24":
                 row["sources"] = [{"source_id": s["source_id"], "locator": s["locator"]}
                                   for s in c["source_records"]]
@@ -174,26 +200,47 @@ def main():
     parser.add_argument("--status", choices=["ai_proposed","unknown"])
     parser.add_argument("--followups", action="store_true")
     parser.add_argument("--full", action="store_true")
+    parser.add_argument("--flagged", action="store_true",
+                        help="限 --gaps pending，筛出王永喜旧分类中带题面核查提示的待审位置")
+    parser.add_argument("--volume", choices=("v1", "v2", "v3", "v4"),
+                        help="只查王永喜指定册，适用于学习档案和缺口清单")
+    parser.add_argument("--offset", type=int, default=0, help="跳过匹配的前若干条，默认 0")
     parser.add_argument("--limit", type=int, default=10)
     args = parser.parse_args()
+    if args.flagged and (args.gaps != "pending" or args.scope == "lecture_discovery"):
+        parser.error("--flagged 只用于王永喜 --gaps pending")
+    if args.offset < 0:
+        parser.error("--offset 必须非负")
+    if args.volume and args.scope == "lecture_discovery":
+        parser.error("--volume 只适用于王永喜题集")
+    start = args.offset
+    stop = start + max(1, min(args.limit, 1000))
+
+    def in_volume(row):
+        return not args.volume or (row["scope"] == "research_only" and
+                                   row["occurrence_id"].startswith(f"wang400.{args.volume}."))
+
     if args.coverage:
-        if any((args.gaps,args.query,args.id,args.scope,args.prerequisite,args.status,args.followups,args.full)):
+        if any((args.volume,args.offset,args.gaps,args.query,args.id,args.scope,args.prerequisite,args.status,args.followups,args.full)):
             parser.error("--coverage 不接受检索条件")
         print(json.dumps(coverage(),ensure_ascii=False,indent=2))
         return
     q = args.query.strip().casefold()
     if args.gaps:
         if args.prerequisite or args.status or args.followups or args.full:
-            parser.error("--gaps 只支持关键词、--id、--scope、--limit")
+            parser.error("--gaps 只支持关键词、--id、--scope、--volume、--flagged、--offset、--limit")
         rows = [r for r in gaps(args.gaps)
-                if (not args.scope or r["scope"] == args.scope)
+                if (not args.flagged or r.get("screening_flags"))
+                and in_volume(r) and (not args.scope or r["scope"] == args.scope)
                 and (not args.id or args.id in (r["occurrence_id"], r.get("id"), r.get("proof_ref")))
                 and q in json.dumps(r, ensure_ascii=False).casefold()]
         print(json.dumps({"kind": args.gaps, "total": len(rows),
-                          "items": rows[:max(1, min(args.limit, 1000))]}, ensure_ascii=False, indent=2))
+                          "items": rows[start:stop]}, ensure_ascii=False, indent=2))
         return
     items = []
     for item, row in profiles():
+        if not in_volume(item):
+            continue
         if args.id and args.id not in (item["id"],item["occurrence_id"],item["proof_ref"]):
             continue
         if (args.scope and item["scope"] != args.scope) or (args.followups and not item["followups"]):
@@ -209,7 +256,7 @@ def main():
             item["record"] = row
         items.append(item)
     items.sort(key=lambda r: q not in [r[f].casefold() for f in ("id","occurrence_id","proof_ref")])
-    print(json.dumps({"total":len(items),"items":items[:max(1,min(args.limit,1000))],
+    print(json.dumps({"total":len(items),"items":items[start:stop],
                       "notice":"教学层为 AI 假设。unknown 表示未标注。暂存证明仅供研究，引用前须核对版本及题面。"},
                      ensure_ascii=False,indent=2))
 

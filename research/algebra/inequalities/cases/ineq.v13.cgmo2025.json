@@ -93,7 +93,7 @@
       "four_dimensions": {
         "knowledge": "强归纳；配方",
         "operation": "AB+(A²+B²)/6=S²/3−(A−B)²/6",
-        "discovery": null,
+        "discovery": "奇偶两列缩短后分别用归纳界，余下只涉及两组和。目标只看总量 S=A+B，故用 S²−4AB=(A−B)² 消掉乘积，剩下的是两组不平衡造成的损失。",
         "understanding": "两组长度都缩短"
       },
       "teaching_status": "research hypothesis; no student evidence"

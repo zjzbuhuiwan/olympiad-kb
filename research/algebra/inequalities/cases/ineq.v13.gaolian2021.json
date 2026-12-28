@@ -107,7 +107,7 @@
       "four_dimensions": {
         "knowledge": "数学归纳法",
         "operation": "Sₙ≥1+Sₙ₋₁≥n",
-        "discovery": null,
+        "discovery": "首项固定为 1 后，删去它既少一项又使总和减一，短列仍降序。若 a₁>1 且 a₂>0，替换有严格损失。还需保留 a₂=0 的情形，此时 (n,0,…,0) 同样取等。",
         "understanding": "严格差排除其他等号"
       },
       "teaching_status": "research hypothesis; no student evidence"

@@ -62,7 +62,7 @@
       "four_dimensions": {
         "knowledge": "余弦定理",
         "operation": "边长平方=x²+xy+y²等",
-        "discovery": null,
+        "discovery": "结论两端用的是不同线段，先把三条外边都用内点到顶点的距离表示。每个小三角形的夹角已知，余弦定理中 −2cos120° 恰等于 1，交叉项因此为正。",
         "understanding": "角度120°决定正交叉项"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -96,7 +96,7 @@
       "four_dimensions": {
         "knowledge": "线性求和",
         "operation": "相加；余项均正",
-        "discovery": null,
+        "discovery": "将右边系数先减半，得到 2、3/2、1。让 x 在两条相关边都取完整系数，y 取一次完整和一次半系数，z 两次各半。内点到各顶点距离为正，平方余项均不为零。",
         "understanding": "内点保证正距离"
       },
       "teaching_status": "research hypothesis; no student evidence"

@@ -86,7 +86,7 @@
       "four_dimensions": {
         "knowledge": "大小关系",
         "operation": "两分支恒等",
-        "discovery": null,
+        "discovery": "两数和已知，再加上大数减小数就得到大数的两倍。平方再开方能在不预判大小时给出这个非负差。分别代入 a−b 和 b−a 检查两种次序，相等时差为零也成立。",
         "understanding": "相等亦成立"
       },
       "teaching_status": "research hypothesis; no student evidence"

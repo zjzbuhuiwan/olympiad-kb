@@ -107,7 +107,7 @@
       "four_dimensions": {
         "knowledge": "线性组合",
         "operation": "显式六项组合给14",
-        "discovery": null,
+        "discovery": "想用右端为 1 的同奇偶数对凑出各下标权重，最大权不能超过同组其余之和。到 6 时偶组恰可配平，奇组却有 5>1+3。再添 7，先配 1 与 7，余下三点按剩余权重解配对数。",
         "understanding": "不能假定n=2时同型下界成立"
       },
       "teaching_status": "research hypothesis; no student evidence"

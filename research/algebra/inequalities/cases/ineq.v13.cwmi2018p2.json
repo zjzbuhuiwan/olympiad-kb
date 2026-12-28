@@ -130,7 +130,7 @@
       "four_dimensions": {
         "knowledge": "小数部分；单调性",
         "operation": "y∈[m,m+1)",
-        "discovery": null,
+        "discovery": "利用乘积条件消去较小的数后，只剩 y 和倒数。把 y 限在相邻整数之间可固定其整数部分，此时 y+1/y 在 y≥1 上严格递增，右端点又恰好不属于该段。",
         "understanding": "y=1时小数部分0"
       },
       "teaching_status": "research hypothesis; no student evidence"

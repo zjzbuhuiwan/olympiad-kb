@@ -88,7 +88,7 @@
       "four_dimensions": {
         "knowledge": "平方展开；归纳",
         "operation": "|v+u+w|²≥|v|²",
-        "discovery": null,
+        "discovery": "要保持奇数项，试去掉方向最外的一对。若两向量反向则和为零，否则和沿扇区中线，其余向量在此方向投影都非负，因此补回后长度不会缩短。",
         "understanding": "删两项保持奇数"
       },
       "teaching_status": "research hypothesis; no student evidence"

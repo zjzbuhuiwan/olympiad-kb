@@ -72,7 +72,7 @@
       "four_dimensions": {
         "knowledge": "正分母",
         "operation": "Lₙ=乘积×原和",
-        "discovery": null,
+        "discovery": "右端的变量全挤在同一个乘积里，乘过来后每个加数都恰好缺一个因子。单独看缺 xₙ 的一项，余项可整体提出 xₙ，正好露出少一个变量的原式。",
         "understanding": "不改变方向"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -107,7 +107,7 @@
       "four_dimensions": {
         "knowledge": "归纳",
         "operation": "n=2先证；n≥3应用",
-        "discovery": null,
+        "discovery": "若从一项开始，右端 √(n−1) 为零，故要另立二项基例。两项交叉搭配做柯西后，x²+1−x=1−x(1−x)<1，归纳时也靠同一因子保留严格性。",
         "understanding": "开区间保证严格"
       },
       "teaching_status": "research hypothesis; no student evidence"

@@ -107,7 +107,7 @@
       "four_dimensions": {
         "knowledge": "数学归纳法",
         "operation": "逐次合并并检查每一步等号",
-        "discovery": null,
+        "discovery": "合并两个比值后，新比值仍至少为 1，可以继续合并。若有两个比值大于 1，它们相遇时必有损失。唯一可能大于 1 的比值还须对应 aᵢ=A，且总积须达到 K。",
         "understanding": "K上界也须取等"
       },
       "teaching_status": "research hypothesis; no student evidence"

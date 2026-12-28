@@ -80,7 +80,7 @@
       "four_dimensions": {
         "knowledge": "符号；排序",
         "operation": "dᵢ=(−1)ⁱaᵢ",
-        "discovery": null,
+        "discovery": "要用偶端区间的 b 之和，先将交替符号收到 a 中。奇位变为非负数，邻偶位至少是该数。这样减去最低奇谷后，各项仍非负，又能在谷底切开。",
         "understanding": "偶峰非负来自邻奇谷"
       },
       "teaching_status": "research hypothesis; no student evidence"

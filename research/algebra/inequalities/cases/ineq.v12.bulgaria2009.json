@@ -83,7 +83,7 @@
       "four_dimensions": {
         "knowledge": "积分柯西",
         "operation": "∫f²∫g²≥(∫fg)²",
-        "discovery": null,
+        "discovery": "三个双和共用分母，混合项只换了一列系数。把它看成 ∫fg 后，两边恰好配出 ∫f² 和 ∫g²。因 cᵢ>0，平方中各幂的指数都大于 −1，可以使用积分柯西。",
         "understanding": "先证明三量对应"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -100,7 +100,7 @@
       "four_dimensions": {
         "knowledge": "线性相关",
         "operation": "等号取决于函数而非原向量",
-        "discovery": null,
+        "discovery": "若 c₁=c₂，函数中只能看见 a₁+a₂，给两项加上相反的数并不改变函数。故取等应检查两函数是否线性相关，包括一个恒为零，不能直接要求原向量成比例。",
         "understanding": "相同c可产生抵消"
       },
       "teaching_status": "research hypothesis; no student evidence"

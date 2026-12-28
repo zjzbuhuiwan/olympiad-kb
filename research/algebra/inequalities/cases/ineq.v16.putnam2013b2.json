@@ -124,7 +124,7 @@
       "four_dimensions": {
         "knowledge": "复数模平方",
         "operation": "|1+z+z²|²/3",
-        "discovery": null,
+        "discovery": "为使三点总量全归零角，另两点必须取零。用 1+z+z² 放置两根再取模平方归一化，适于 N≥2 或可选次数。若固定 N=1，非负性要求 |a₁|≤1，最大值为 2。",
         "understanding": "仅出现1,2次频率；全域非负"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -160,7 +160,7 @@
       "four_dimensions": {
         "knowledge": "正交；柯西",
         "operation": "Σ|Q_r|²=1⇒f(0)≤3",
-        "discovery": null,
+        "discovery": "旋转三分之一圈时，同余类内的单项式获得相同的相位。把多项式先分成三组，再把三次旋转的模平方相加，交叉项恰好抵消，便能对三个组和用柯西。",
         "understanding": "构造显式Q"
       },
       "teaching_status": "research hypothesis; no student evidence"

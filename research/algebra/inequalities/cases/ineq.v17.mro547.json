@@ -111,7 +111,7 @@
       "four_dimensions": {
         "knowledge": "二次函数；因式分解",
         "operation": "Φ递减，Φ(W)=非负分式",
-        "discovery": null,
+        "discovery": "虽然二次式开口向上，可行区间却完全在顶点左侧。先用统一上限 1/16 验证导数的符号，再用随 t 变化的精确右端点代入，才能把等边以外的严格余量保留下来。",
         "understanding": "t<1排除退化等号"
       },
       "teaching_status": "research hypothesis; no student evidence"

@@ -117,7 +117,7 @@
       "four_dimensions": {
         "knowledge": "排序；分情况",
         "operation": "ab=t≤1,cd=1/t；分别估计",
-        "discovery": null,
+        "discovery": "两对的最小值公式会在积为 1/4 时换段。把最小两数配在一起，另一对的积便至少为 1，永远落在同一段。只需对较小的积分类，并检验它很小时另一对能否补足差额。",
         "understanding": "小t情形严格"
       },
       "teaching_status": "research hypothesis; no student evidence"

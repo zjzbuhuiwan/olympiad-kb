@@ -109,7 +109,7 @@
       "four_dimensions": {
         "knowledge": "分式单调性",
         "operation": "u,w均随t下降",
-        "discovery": null,
+        "discovery": "先把 u 写成 2/(1+t³)−1，就知道它递减。要使乘积和不小于零，希望 w 也递减。把 w 的分子除到分母中，比较 t²/(1+t) 就容易了。",
         "understanding": "不要求每项均正，只要求配对同序。"
       },
       "teaching_status": "research hypothesis; no student evidence",
@@ -144,7 +144,7 @@
       "four_dimensions": {
         "knowledge": "线性求和",
         "operation": "Σ f≥(2/3)Σu=0",
-        "discovery": null,
+        "discovery": "由题设减去三个 1 得 Σu=0，故可从各项权重中减去相同常数。u 在 1 变号，选 w(1)=2/3，剩下两因子在变号点两侧总是同号。",
         "understanding": "逐项取等仅 t=1。"
       },
       "teaching_status": "research hypothesis; no student evidence",

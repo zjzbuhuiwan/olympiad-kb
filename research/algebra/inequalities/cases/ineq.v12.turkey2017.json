@@ -100,7 +100,7 @@
       "four_dimensions": {
         "knowledge": "隔板法",
         "operation": "扣除24×2后余1969，C(1992,23)",
-        "discovery": null,
+        "discovery": "非降排列由各值的重数唯一确定。要防止隔两步跳过一级，1 至 24 各须先放两份，固定的 x₀ 也计入其中。末位另留给 25，余下 1969 份用隔板法分给 24 个值。",
         "understanding": "包括固定x₀"
       },
       "teaching_status": "research hypothesis; no student evidence"

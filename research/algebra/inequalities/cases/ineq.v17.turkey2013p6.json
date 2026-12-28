@@ -109,7 +109,7 @@
       "four_dimensions": {
         "knowledge": "代入；最优常数",
         "operation": "a=z,b=x+y,c=1；分母正",
-        "discovery": null,
+        "discovery": "分式与 1 比较前先对分母配方，由 |x|<2 保证严格为正。再观察分子中 z²(x+y) 和 yz，试在二次型中放入 z、x+y 和 1，让交叉项生成这两项。",
         "understanding": "取等需原域见证"
       },
       "teaching_status": "research hypothesis; no student evidence"

@@ -125,7 +125,7 @@
       "four_dimensions": {
         "knowledge": "单位圆正交；傅里叶系数",
         "operation": "Σ|c|²=1",
-        "discovery": null,
+        "discovery": "因式分解后多出了未知系数，先找题中固定为 1 的量。展开模平方只有两项指数相同时才给常数项，这就把归一化条件转成了系数的平方和。",
         "understanding": "常数项不是c₀²"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -142,7 +142,7 @@
       "four_dimensions": {
         "knowledge": "柯西",
         "operation": "H(0)≤n+1；等系数Q取等",
-        "discovery": null,
+        "discovery": "在零角处每个指数项都变成 1，目标只看系数之和。平方和已定时柯西提示令所有系数相同，归一化几何和的模平方又自动满足非负条件。",
         "understanding": "实余弦系数验证"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -177,7 +177,7 @@
       "four_dimensions": {
         "knowledge": "非负和",
         "operation": "H(0)≤ΣH",
-        "discovery": null,
+        "discovery": "零角处正好出现所求系数和。要把它从未知函数值中单独留下，可把零角放进等距采样点集，让所有非常数频率总和消失，再利用其余取值非负。",
         "understanding": "不需要谱因子存在性"
       },
       "teaching_status": "research hypothesis; no student evidence"

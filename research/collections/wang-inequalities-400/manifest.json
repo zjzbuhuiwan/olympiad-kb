@@ -1,6 +1,6 @@
 {
   "schema": "olympiad-kb/staged-collection@1",
-  "version": "2.37.0",
+  "version": "2.43.0",
   "collection": "王永喜代数不等式400题详解·合订本",
   "source_id": "wang400:4e50f7270c25f66c",
   "original_filename": "00 王永喜代数不等式400题详解·合订本(1).pdf",
@@ -34,13 +34,13 @@
     "occurrences": 400,
     "pages": 242,
     "source_files": 1,
-    "reviewed_staged_proofs": 122,
-    "research_records": 122,
-    "operations": 251,
+    "reviewed_staged_proofs": 397,
+    "research_records": 397,
+    "operations": 801,
     "equivalent_proof_references": 3,
     "related_mechanism_links": 3,
-    "issues": 4,
-    "pending_occurrences": 275
+    "issues": 47,
+    "pending_occurrences": 0
   },
   "policy": "题集收录位置不是canonical题目；原始赛事出处待逐题核对。原文思路与证明仅供研究；人工/AI复导且身份合并后才进入主证明检索。"
 }

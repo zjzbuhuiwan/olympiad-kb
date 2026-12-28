@@ -88,7 +88,7 @@
       "four_dimensions": {
         "knowledge": "双重计数；柯西等号",
         "operation": "Σ_{i≠j}aᵢ=(n−1)t",
-        "discovery": null,
+        "discovery": "按第一个下标计数，每个 aᵢ 恰配 n−1 个 j。交叉积之和 t(t−1)>0，可直接除去。柯西中两列 √(aᵢ/aⱼ) 和 √(aᵢaⱼ) 对应项之比为 1/aⱼ，取等要求它恒定。",
         "understanding": "等号要求分母变量全等"
       },
       "teaching_status": "research hypothesis; no student evidence"

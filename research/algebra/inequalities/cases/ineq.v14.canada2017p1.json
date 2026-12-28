@@ -88,7 +88,7 @@
       "four_dimensions": {
         "knowledge": "AM-GM；极限",
         "operation": "u²+u⁻²>2",
-        "discovery": null,
+        "discovery": "最小元移到零后，两项正好互为倒数。均值取等会使两个非零差相等，违反互异。要检验常数能否提高，可固定 c=0、b=1，让 a 从大于 1 的一侧趋近 1。",
         "understanding": "不能取a=b，边界极限仅作见证"
       },
       "teaching_status": "research hypothesis; no student evidence"

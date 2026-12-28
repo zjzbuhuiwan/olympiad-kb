@@ -105,7 +105,7 @@
       "four_dimensions": {
         "knowledge": "均值等号",
         "operation": "x₁=1/(n+1)且新数组取等",
-        "discovery": null,
+        "discovery": "最后一次均值取等给出 x₁=1/(n+1)，但递归中用的是除以 1+x₁ 的新变量。必须把短列的取等值乘回此因子，例如两项时得到 1/2 和 3/2。",
         "understanding": "不是所有x都等于1"
       },
       "teaching_status": "research hypothesis; no student evidence"

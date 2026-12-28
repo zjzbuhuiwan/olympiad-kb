@@ -136,7 +136,7 @@
       "four_dimensions": {
         "knowledge": "柯西；平均",
         "operation": "交叉和≥2",
-        "discovery": null,
+        "discovery": "目标三项相加正好缺少同下标的乘积。把两组三项和相乘后，想用柯西扣掉对角项，再看每组三项和的平方比平方和多 2，便知道要补的坐标是 √2。",
         "understanding": "最大≥均值"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -172,7 +172,7 @@
       "four_dimensions": {
         "knowledge": "面积；和角",
         "operation": "4K=2 sin X sin Y sin Z",
-        "discovery": null,
+        "discovery": "要令面积估计产生余切和，先把 cot Y+cot Z 写成正弦比。乘上三个正弦的积后恰剩正弦平方，提示用三个正弦作边长，所乘的积也正好是两倍面积。",
         "understanding": "分母正"
       },
       "teaching_status": "research hypothesis; no student evidence"

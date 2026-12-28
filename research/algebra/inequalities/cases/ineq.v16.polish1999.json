@@ -107,7 +107,7 @@
       "four_dimensions": {
         "knowledge": "累计计数",
         "operation": "全部阈值计数相等",
-        "discovery": null,
+        "discovery": "差已写成各层计数差的平方和，要取等就得每个高度的计数都一样。再把超过 t−1 的个数减去超过 t 的个数，正好得到整数 t 的出现次数，所以恢复的是含重复次数的两组数。",
         "understanding": "差分恢复重数"
       },
       "teaching_status": "research hypothesis; no student evidence"

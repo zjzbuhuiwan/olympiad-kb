@@ -77,7 +77,7 @@
       "four_dimensions": {
         "knowledge": "线性求和",
         "operation": "A=3,B=4，Σt³=0推出4/3",
-        "discovery": null,
+        "discovery": "要让三次项求和后消失，试造 t³−At²+B。左端点可取单根 −1，正的内部接触点需取重根 r。展开 (t+1)(t−r)²，让一次项为零便得 r=2。",
         "understanding": "内点重根保证符号不变。"
       },
       "teaching_status": "research hypothesis; no student evidence",
@@ -95,7 +95,7 @@
       "four_dimensions": {
         "knowledge": "整数计数；代入",
         "operation": "−1与2的立方和抵消需要8:1",
-        "discovery": null,
+        "discovery": "余项只在 −1 和 2 处消失。先别平均分配这两种数，要按它们的立方来平衡。一个 2 正好抵消八个 −1，取这九项即可检验统一常数能否再降。",
         "understanding": "最优性来自实际可行见证。"
       },
       "teaching_status": "research hypothesis; no student evidence",

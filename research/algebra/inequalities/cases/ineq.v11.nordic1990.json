@@ -81,7 +81,7 @@
       "four_dimensions": {
         "knowledge": "符号判断",
         "operation": "t³≤t²，因为t²(1−t)≥0",
-        "discovery": null,
+        "discovery": "平方和化为 1 后，每个坐标都不超过 1。要把三次方压到已知的二次方，只需把 t≤1 乘上非负的 t²，这样连负坐标都不必另作分类。",
         "understanding": "负数同样适用；等号非任意单一非零项。"
       },
       "teaching_status": "research hypothesis; no student evidence",

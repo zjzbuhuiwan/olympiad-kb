@@ -95,7 +95,7 @@
       "four_dimensions": {
         "knowledge": "柯西",
         "operation": "|Σxi/(1+si)|²≤n·能量<n",
-        "discovery": null,
+        "discovery": "右端的 √n 提示先用柯西，把任务变成证明各项平方和小于 1。分子平方正是相邻部分和的增量，把一个分母换到前一步就能裂项，末端正数还给出严格性。",
         "understanding": "不需正的xi"
       },
       "teaching_status": "research hypothesis; no student evidence"

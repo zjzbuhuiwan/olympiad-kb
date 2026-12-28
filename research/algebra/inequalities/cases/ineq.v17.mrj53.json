@@ -90,7 +90,7 @@
       "four_dimensions": {
         "knowledge": "对称式；Gerretsen",
         "operation": "Σ差²=2s²−24Rr−6r²",
-        "discovery": null,
+        "discovery": "中点到切点的偏移带出三对边差。先把差平方和写成三倍边长平方和减周长平方，再用切线长恒等式统一为 s、R、r，才好与半径形式的右端比较。",
         "understanding": "保留加强结果"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -107,7 +107,7 @@
       "four_dimensions": {
         "knowledge": "Euler",
         "operation": "2R−r≥R+r",
-        "discovery": null,
+        "discovery": "先保留半周长估计给出的较强结果 r(2R−r)，再与题设右端作差。差只剩 r(R−2r)，由此识别最后一步仅需欧拉不等式。",
         "understanding": "等号末步要求R=2r"
       },
       "teaching_status": "research hypothesis; no student evidence"

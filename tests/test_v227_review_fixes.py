@@ -57,7 +57,7 @@ class ReviewMathTests(unittest.TestCase):
     def test_statement_fingerprints_bound_to_all_staged_proofs(self):
         cases = json.loads((W / "cases.json").read_text(encoding="utf-8"))
         proofs = {p["id"]: p for c in cases for p in c["approved_proofs"]}
-        self.assertEqual(len(self.rows), 122)
+        self.assertEqual(len(self.rows), 397)
         for r in self.rows:
             p = proofs[r["proof_ref"]]
             import hashlib
@@ -85,7 +85,7 @@ class ReviewMathTests(unittest.TestCase):
 
     def test_learning_layers_separate_minimal_prerequisites_from_optional_theory(self):
         layers = [r["learning_layers"] for r in self.rows if "learning_layers" in r]
-        self.assertEqual(len(layers), 122)
+        self.assertEqual(len(layers), 397)
         r8 = self.by["wang400.v1.008"]["learning_layers"]
         self.assertIn("均值不等式", "".join(r8["minimal_prerequisites"]))
         self.assertNotIn("拉格朗日乘子", "".join(r8["minimal_prerequisites"]))
@@ -209,12 +209,12 @@ class ReviewSnapshotTests(unittest.TestCase):
             db = sqlite3.connect(f)
             try:
                 self.assertEqual(db.execute("select count(*) from wang400_cases").fetchone()[0], 400)
-                self.assertEqual(db.execute("select count(*) from wang400_research").fetchone()[0], 122)
+                self.assertEqual(db.execute("select count(*) from wang400_research").fetchone()[0], 397)
                 self.assertEqual(db.execute("select count(*) from wang400_links").fetchone()[0], 6)
-                self.assertEqual(db.execute("select count(*) from wang400_issues").fetchone()[0], 4)
+                self.assertEqual(db.execute("select count(*) from wang400_issues").fetchone()[0], 47)
                 self.assertEqual(db.execute("select count(*) from lecture_trusted_cases").fetchone()[0], 264)
                 self.assertEqual(db.execute("select count(*) from wang400_classification").fetchone()[0], 400)
-                self.assertEqual(db.execute("select count(*) from study_profiles").fetchone()[0], 393)
+                self.assertEqual(db.execute("select count(*) from study_profiles").fetchone()[0], 668)
                 row = db.execute("select title, review_status, data from wang400_cases where id='wang400.v1.021'").fetchone()
                 self.assertEqual(row[0], "按下标奇偶递归分组")
                 self.assertIn("wang400.v1.021", row[2])
@@ -247,7 +247,7 @@ class ReviewDocsTests(unittest.TestCase):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         self.assertTrue(readme.startswith(f"# Olympiad-KB v{short}"))
         self.assertIn(f"当前主线版本：**{ver}**", readme)
-        self.assertIn("## v2.37.0 数据规模", readme)
+        self.assertIn("## v2.43.0 数据规模", readme)
         self.assertIn("264（lecture24 155 + lecture25 109）", readme)
         self.assertIn("**281**（lecture24 163 + lecture25 118）", readme)
         self.assertIn("**271** 份 / **715** 条四维操作 / **502** 标签 / **31** 份跨题方法", readme)

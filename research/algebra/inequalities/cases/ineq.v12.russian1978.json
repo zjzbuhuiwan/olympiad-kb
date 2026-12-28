@@ -100,7 +100,7 @@
       "four_dimensions": {
         "knowledge": "非负加权和",
         "operation": "1<k/(k−1)≤2",
-        "discovery": null,
+        "discovery": "将 D 写成与 C 同一批平方的加权和后，比较系数即可。k/(k−1)=1+1/(k−1) 在 k=2 最大，故上界取等只允许第 2 个残差非零或全零。",
         "understanding": "下界非零时严格"
       },
       "teaching_status": "research hypothesis; no student evidence"

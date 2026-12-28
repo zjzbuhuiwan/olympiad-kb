@@ -76,7 +76,7 @@
       "four_dimensions": {
         "knowledge": "AM–GM",
         "operation": "y(4−y³)≤3",
-        "discovery": null,
+        "discovery": "移项后要证 y⁴+3≥4y。右边的 4 提示把常数 3 拆作三个 1，与 y⁴ 组成四项，它们的几何平均恰是 y，等号在 y=1。",
         "understanding": "非负y允许直接用四项均值。"
       },
       "teaching_status": "research hypothesis; no student evidence",

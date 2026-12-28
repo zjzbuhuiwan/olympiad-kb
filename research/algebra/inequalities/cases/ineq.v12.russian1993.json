@@ -79,7 +79,7 @@
       "four_dimensions": {
         "knowledge": "完全平方",
         "operation": "u²+uv+v²=(u²+v²+(u+v)²)/2",
-        "discovery": null,
+        "discovery": "交叉项 uv 可正可负，试把两份原式合起来，使交叉项变成 2uv。恰好从 u²、v² 各取一份便能凑成 (u+v)²，剩下两份平方也都非负。",
         "understanding": "全部平方非负"
       },
       "teaching_status": "research hypothesis; no student evidence"

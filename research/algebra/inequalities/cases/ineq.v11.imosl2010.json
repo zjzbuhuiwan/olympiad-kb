@@ -148,7 +148,7 @@
       "four_dimensions": {
         "knowledge": "符号分类；线性和",
         "operation": "由Σx=2筛选两端构型",
-        "discovery": null,
+        "discovery": "估计四次和时只用到了平方和，等号暂时只能决定绝对值。把两端模型分别带回 Σx=2，便能给唯一非零项定正号，也能定出四个单位数中负号的个数。",
         "understanding": "范数等号还需满足剩余条件。"
       },
       "teaching_status": "research hypothesis; no student evidence",

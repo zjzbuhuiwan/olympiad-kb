@@ -107,7 +107,7 @@
       "four_dimensions": {
         "knowledge": "单射",
         "operation": "由单射f(t+1)=f(f(t))⇒f(t)=t+1",
-        "discovery": null,
+        "discovery": "取 x=t−n 使误差里的两个输入不再随 n 移动，才能把任意小的上界施加给同一个数。误差为零后才用单射消去外层函数，最后代回逐项检验。",
         "understanding": "必要性后反向验证"
       },
       "teaching_status": "research hypothesis; no student evidence"

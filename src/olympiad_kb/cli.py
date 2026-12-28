@@ -19,6 +19,7 @@ import sys
 from . import paths, store, version
 
 GROUPS = {
+    "algebra": "olympiad_kb.algebra",
     "problems": "olympiad_kb.problem_bank",
     "ratings": "olympiad_kb.ratings",
     "teaching": "olympiad_kb.teaching",
@@ -43,6 +44,7 @@ Groups:
              bank-read / bank-search / verify-db / methods / method-cases / audit
   lecture    讲义导入候选（v2.4/v2.5）：stats / verify / list / search / case / review / variants
   collection 新题集暂存层：stats / verify / list / search / case / page / filter
+  algebra    代数跨题迁移与练习（list / show / trace / search / gaps / additions / practice / contrast / paper / verify）
   study      讲义与暂存档案教学查询，支持 --coverage / --gaps / --prerequisite / --followups / --full
   search     跨板块统一检索：python3 kb.py search "柯西" [--limit N]
   lookup     跨模块题目身份联查：python3 kb.py lookup 加试:1025 [--full]

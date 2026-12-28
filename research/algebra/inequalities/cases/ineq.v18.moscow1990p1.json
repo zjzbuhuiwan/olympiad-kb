@@ -88,7 +88,7 @@
       "four_dimensions": {
         "knowledge": "严格不等式；极限",
         "operation": "Σai<3Σ端点；等值极限",
-        "discovery": null,
+        "discovery": "分母按每三项选最后一个，恰能分别控制三段。严格递增排除了三段同时取等，但可令所有相邻间距一起趋零，检验常数是否还有统一改进的余地。",
         "understanding": "严格域只能逼近"
       },
       "teaching_status": "research hypothesis; no student evidence"

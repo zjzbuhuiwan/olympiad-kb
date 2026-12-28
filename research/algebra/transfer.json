@@ -1,0 +1,236 @@
+{
+  "schema": "algebra-transfer-v1",
+  "snapshot": "2.43.0",
+  "review": "AI synthesis; no independent expert review",
+  "student_evidence": "none",
+  "cards": [
+    {
+      "id": "01",
+      "title": "把两个数的关系拆成每一层的计数",
+      "practice": "F",
+      "sources": [
+        {
+          "case": "ineq.v12.simon2018",
+          "operation": "ineq.v12.simon2018.op1",
+          "digest": "ba9879fcf5c86f29b2f861ea89d72fc169e48dd1c0d40ca241c00839179e548a"
+        },
+        {
+          "case": "ineq.v16.csemo2010",
+          "operation": "ineq.v16.csemo2010.op1",
+          "digest": "80286907d9a6f7e29b92c49f1674ddbe5d03c4dd7e8de28c55f1dd0186a7f68d"
+        },
+        {
+          "case": "ineq.v16.polish1999",
+          "operation": "ineq.v16.polish1999.op1",
+          "digest": "903f47e6e0158c0a646b43194aaba3678e5ed60d09c714426ec019be20ef45ef"
+        },
+        {
+          "case": "wang400.v2.048",
+          "operation": "discovery.wang400.v2.048.proof.01.op2",
+          "digest": "688fca7a245f5b850c3c5f73923f285828f84419dac66d04476855252bcb65d6"
+        },
+        {
+          "case": "wang400.v3.070",
+          "operation": "discovery.wang400.v3.070.proof.01.op1",
+          "digest": "a4e901284e6c010468183dc7ccbed971e4f9d7994b0119ea92d77ec947440563"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "把单调权重换成所有前缀",
+      "practice": "B",
+      "sources": [
+        {
+          "case": "ineq.v12.russian2000",
+          "operation": "ineq.v12.russian2000.op2",
+          "digest": "2d925f48d111933ae7266d8ebd8468abe0281e242ba2af7c344036976217caeb"
+        },
+        {
+          "case": "lingyu-ineq.081",
+          "operation": "discovery.lingyu-ineq.081.op2",
+          "digest": "b994591079d1fcd14c8c630da59fd90bde905cb2522ee470f5cbe62a9e5f51e1"
+        },
+        {
+          "case": "wang400.v3.015",
+          "operation": "discovery.wang400.v3.015.proof.01.op1",
+          "digest": "7e569799427c0dc197c282c089e32e736b74f34d3448c7618520d5ed56bf26e4"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "用已知的幂和设计一个辅助多项式",
+      "practice": "C",
+      "sources": [
+        {
+          "case": "wang400.v1.074",
+          "operation": "discovery.wang400.v1.074.proof.01.op1",
+          "digest": "8442fb76df8446ba91d94d18164be8918a7afc3892ea0f6f0cba4d026474e7a9"
+        },
+        {
+          "case": "wang400.v2.047",
+          "operation": "discovery.wang400.v2.047.proof.01.op1",
+          "digest": "c8e274c614b47c37650a83cf287b6e5ac956ade3b30337e9830e930f4b03360d"
+        },
+        {
+          "case": "wang400.v2.087",
+          "operation": "discovery.wang400.v2.087.proof.01.op2",
+          "digest": "f9d806597d0f84c11ea5f20ca9e75a333aa88c1f22674514405554289b9db0cf"
+        },
+        {
+          "case": "wang400.v4.075",
+          "operation": "discovery.wang400.v4.075.proof.01.op1",
+          "digest": "cfa3a11951443491c6abd5afce290f66d90a0c5cd23f38471f6bca5b0f980cde"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "保持总和，只动两项",
+      "practice": "D",
+      "sources": [
+        {
+          "case": "wang400.v2.049",
+          "operation": "discovery.wang400.v2.049.proof.01.op2",
+          "digest": "645d2769aefaa01683809a5680a6f7636cecba473a0d97c4784fb4416d2486ef"
+        },
+        {
+          "case": "lecture24.algebra100.029",
+          "operation": "discovery.lecture24.algebra100.029.proof.01.op1",
+          "digest": "df50ed9aee0bf3b13d39644bb6750ce9f2ad7a16efbd8d951a5b00eb66634002"
+        },
+        {
+          "case": "wang400.v2.050",
+          "operation": "discovery.wang400.v2.050.proof.01.op2",
+          "digest": "480d9747d04a8dab367a427de9f1bdf8c23a51926659a3c4b9e9143c5abc0ba4"
+        },
+        {
+          "case": "basic-ineq.162",
+          "operation": "discovery.basic-ineq.162.op1",
+          "digest": "ed1bae67ad43090e443ec5457a1efb67fbc589ad4f1c02fb398c60ed8d52aacd"
+        },
+        {
+          "case": "ineq.v13.imo1999p2",
+          "operation": "ineq.v13.imo1999p2.op2",
+          "digest": "682ce668ac52d6a0c7b265acd2ecd86e6b710ea6636d6ea38fdc80f714effc14"
+        },
+        {
+          "case": "ineq.v13.imosl2016a1",
+          "operation": "ineq.v13.imosl2016a1.op2",
+          "digest": "eda782d168af1bfde1f272ec03412910b3a175058095f88df09682266bb226a2"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "要求最佳常数时，先计算每一步损失",
+      "practice": "G",
+      "sources": [
+        {
+          "case": "lecture24.inequality_training.199",
+          "operation": "discovery.lecture24.inequality_training.199.proof.01.op2",
+          "digest": "4c7fe33d6c3a87e9eee41de2aac6d800e10ee2dd7c0addbf70fd5889159500fa"
+        },
+        {
+          "case": "wang400.v1.038",
+          "operation": "discovery.wang400.v1.038.proof.01.op1",
+          "digest": "6af4fa2528f75a97b51ae526732cfe7e818f8acbaf7f636bad263c2874e04482"
+        },
+        {
+          "case": "ineq.v12.imosl2006a4",
+          "operation": "ineq.v12.imosl2006a4.op1",
+          "digest": "a19fda6ac8dc705b43b98d394bb02b12da639a54a0447299bc3bf7d5aded1daf"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "让待证的差自己递推",
+      "practice": "E",
+      "sources": [
+        {
+          "case": "wang400.v1.030",
+          "operation": "discovery.wang400.v1.030.proof.01.op2",
+          "digest": "448166e3ad644fd7361a294fc619345fb7534b6708e7fd9191e3353f23d0257e"
+        },
+        {
+          "case": "wang400.v1.064",
+          "operation": "discovery.wang400.v1.064.proof.01.op1",
+          "digest": "863fdcea1b8ad96b981c34e1e59d17ac4356371b228ab87604d57dbf10939a0c"
+        },
+        {
+          "case": "lecture24.algebra100.046",
+          "operation": "discovery.lecture24.algebra100.046.proof.01.op1",
+          "digest": "6ef2c012e7cb93e5bda8093218bd0956757b721bcee54a6c021d58f0112a7214"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "先决定要消掉哪些次数，再选系数",
+      "practice": "H",
+      "sources": [
+        {
+          "case": "yipai-algebra.096",
+          "operation": "discovery.yipai-algebra.096.op1",
+          "digest": "66037a11dcfc86eb36327a21fafc299bb0bb44f2374a7a9febcbb8f000b9352a"
+        },
+        {
+          "case": "yipai-algebra.095",
+          "operation": "discovery.yipai-algebra.095.op2",
+          "digest": "49eccca1aa0532645128e1473769a851f373050d274772a526e19532086ab29b"
+        },
+        {
+          "case": "wang400.v4.075",
+          "operation": "discovery.wang400.v4.075.proof.01.op1",
+          "digest": "cfa3a11951443491c6abd5afce290f66d90a0c5cd23f38471f6bca5b0f980cde"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "沿同一条轨道反复放大偏差",
+      "practice": "I",
+      "sources": [
+        {
+          "case": "lecture24.functional.022",
+          "operation": "discovery.lecture24.functional.022.proof.01.op2",
+          "digest": "5c0ba5db023a427ccc33877ad6fe06977d54d6b2cfbd62f63c40d284b7804b28"
+        },
+        {
+          "case": "lecture24.functional.024",
+          "operation": "discovery.lecture24.functional.024.proof.01.op2",
+          "digest": "aab91604858720e8d3992b52ec6b13282df08be352aca754064fddd619ef220c"
+        },
+        {
+          "case": "lecture24.functional.036",
+          "operation": "discovery.lecture24.functional.036.proof.01.op3",
+          "digest": "405ac27fcf1c53244a13bc4903deac747a9a02e007ec78cacc6d6682aa58dcc2"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "让两个输入相等，再研究函数是否区分它们",
+      "practice": "A",
+      "sources": [
+        {
+          "case": "lecture24.functional.004",
+          "operation": "discovery.lecture24.functional.004.proof.01.op3",
+          "digest": "a22f9fb3950daa6df4ced81a7395204cfe5a89948185ed00ecf67afd067bb267"
+        },
+        {
+          "case": "lecture24.functional.014",
+          "operation": "discovery.lecture24.functional.014.proof.01.op1",
+          "digest": "446d4624c4f031032ec55378cf3890d9313c5ec8260cc5a367efe4155261c887"
+        },
+        {
+          "case": "lecture24.functional.005",
+          "operation": "discovery.lecture24.functional.005.proof.01.op1",
+          "digest": "4c7754d16d2ed95c7f85abf237951feb9658547061c8ad6c710eea461cfa015e"
+        }
+      ]
+    }
+  ]
+}

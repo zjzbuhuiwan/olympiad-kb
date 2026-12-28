@@ -28,7 +28,16 @@ def search(query,limit=20,root=paths.REPO_ROOT):
     q=query.strip().casefold()
     if not q: raise ValueError('query is empty')
     research={r['occurrence_id']:r for r in load('research.json',root)}
-    items=[summary(c) for c in load('cases.json',root) if q in json.dumps([c,research.get(c['id'])],ensure_ascii=False).casefold()]
+    notes = {}
+    for issue in load('issues.json', root):
+        notes.setdefault(issue['occurrence_id'], []).append(issue)
+    items = []
+    for c in load('cases.json', root):
+        row = research.get(c['id'])
+        flags = notes.get(c['id'], [])
+        if q in json.dumps([c, row, flags], ensure_ascii=False).casefold():
+            items.append(dict(summary(c), statement_scope=row['statement_scope'] if row else None,
+                              review_notes=[item['description'] for item in flags]))
     return {'total':len(items),'items':items[:max(1,min(int(limit),100))], 'notice':'仅研究候选；原书证明及暂存复导不进入默认可信证明检索。'}
 
 def _lecture_targets(root):
@@ -128,7 +137,50 @@ def verify(root=paths.REPO_ROOT):
     check(sorted(linked) == sorted(c["id"] for c in rows if c["review_status"]=="equivalent_proof_reference_staged"),
           "incomplete or duplicate equivalent proof links")
     check(all(i['occurrence_id'] in ix and ix[i['occurrence_id']]['locator']['page_start']==i['source_page'] for i in issues),'issue locator mismatch')
+    note_ids = {i['id']: i['occurrence_id'] for i in issues}
+    check(len(note_ids) == len(issues), 'duplicate review note id')
+    check(set(note_ids.values()) <= {r['occurrence_id'] for r in research}, 'review without research')
+    for flag in _screening(root):
+        cid = flag['occurrence_id']
+        check(cid in note_ids.values(), 'missing review note '+cid)
+        check(note_ids.get(flag['id'], cid) == cid, 'mismatched screening id '+flag['id'])
     return {'ok':not errors,'errors':errors,'counts':stats(root)}
+
+def _screening(root):
+    file = root / "wang400-classification/issue_register.json"
+    return json.loads(file.read_text(encoding="utf-8"))["issues"]
+
+
+def review(volume=None, scope=None, flagged=False, limit=100, root=paths.REPO_ROOT):
+    """Join the frozen screening snapshot and later notes by source position."""
+    notes, flags = {}, {}
+    for item in load("issues.json", root):
+        notes.setdefault(item["occurrence_id"], []).append(item)
+    for item in _screening(root):
+        flags.setdefault(item["occurrence_id"], []).append(
+            {k: item[k] for k in ("id", "kind", "issue")})
+    records = {r["occurrence_id"]: r for r in load("research.json", root)}
+    items = []
+    for c in load("cases.json", root):
+        cid = c["id"]
+        if cid not in notes or (flagged and cid not in flags):
+            continue
+        record = records[cid]
+        if volume and volume != c["volume"]:
+            continue
+        if scope and scope != record["statement_scope"]:
+            continue
+        items.append(dict(occurrence_id=cid, volume=c["volume"], locator=c["locator"],
+                          source_sha256=c["source_record"]["sha256"], title=record["title"],
+                          statement_scope=record["statement_scope"], proof_ref=record["proof_ref"],
+                          screening_flags=flags.get(cid, []), review_notes=notes[cid],
+                          retrieval_scope=c["retrieval_scope"],
+                          independent_expert_review=record["independent_expert_review"]))
+    return dict(total=len(items), historical_flags=sum(len(i["screening_flags"]) for i in items),
+                by_scope=dict(Counter(i["statement_scope"] for i in items)),
+                items=items[:max(1, min(int(limit), 400))],
+                notice="按题号合并。历史筛查仅作线索，复导说明见 review_notes，未获独立专家审核。")
+
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__);sub=ap.add_subparsers(dest='command',required=True)
@@ -142,9 +194,15 @@ def main():
     q.add_argument('--verdict',choices=['unrelated','related','same_statement','same_core_different_statement'])
     q.add_argument('--research',choices=['yes','no'])
     q.add_argument('--limit',type=int,default=20)
+    q=sub.add_parser('review',help='按题号联查暂存复核说明和历史筛查记录')
+    q.add_argument('--volume',choices=['v1','v2','v3','v4'])
+    q.add_argument('--scope',choices=['as_stated','clarified_domain','counterexample_and_corrected_statement'])
+    q.add_argument('--flagged',action='store_true',help='只列有历史筛查记录的位置')
+    q.add_argument('--limit',type=int,default=100)
     a=ap.parse_args()
     if a.command=='stats':r=load('manifest.json')
     elif a.command=='verify':r=verify()
+    elif a.command=='review':r=review(a.volume,a.scope,a.flagged,a.limit)
     elif a.command=='list':r=[summary(c) for c in load('cases.json')]
     elif a.command=='search':r=search(a.query,a.limit)
     elif a.command=='filter':

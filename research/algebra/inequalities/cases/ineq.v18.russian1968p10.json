@@ -88,7 +88,7 @@
       "four_dimensions": {
         "knowledge": "鸽巢；排序",
         "operation": "m对中至少一对两项都小",
-        "discovery": null,
+        "discovery": "第 m 对不一定两项都小，但只需在前 m 对中找到一对和够小。把目标 4/m 平分成两个门槛，在每个排列里分别数超过 2/m 的项，合起来仍盖不住前 m 对。",
         "understanding": "第m项由前段任意见证控制"
       },
       "teaching_status": "research hypothesis; no student evidence"

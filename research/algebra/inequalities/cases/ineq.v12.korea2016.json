@@ -93,7 +93,7 @@
       "four_dimensions": {
         "knowledge": "加权平均",
         "operation": "权为j(aⱼ−aⱼ₊₁)/Σa",
-        "discovery": null,
+        "discovery": "想把目标写成若干个前缀平均的加权平均，先将递减的 aᵢ 分解为从 i 起的相邻差之和。第 j 层覆盖前 j 项，改用均值时就须把权重放大 j 倍。",
         "understanding": "权和1"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -110,7 +110,7 @@
       "four_dimensions": {
         "knowledge": "加权平均等号",
         "operation": "所有正权对应最大前缀均值",
-        "discovery": null,
+        "discovery": "加权平均要达到最大值，每个真正分到权重的前缀都不能有损失。权重只在 aⱼ>aⱼ₊₁ 时为正，故只查这些位置的前缀均值，末位按 aₙ₊₁=0 处理。",
         "understanding": "不必所有b相等"
       },
       "teaching_status": "research hypothesis; no student evidence"

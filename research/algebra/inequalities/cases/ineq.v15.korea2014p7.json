@@ -111,7 +111,7 @@
       "four_dimensions": {
         "knowledge": "单调性；韦达",
         "operation": "差=(1−p)H(p)/9",
-        "discovery": null,
+        "discovery": "上端 p=1 对应三次式的重根，先在此试算得四次和为 3。减去 3 可提出 1−p，另一因子递增，只需在左界 −7/24 验正。取等时原三次式成为 (t−1)²(t+1)，可还原三根。",
         "understanding": "p=1回代根集"
       },
       "teaching_status": "research hypothesis; no student evidence"

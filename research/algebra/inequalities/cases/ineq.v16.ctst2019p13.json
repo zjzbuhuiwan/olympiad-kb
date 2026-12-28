@@ -115,7 +115,7 @@
       "four_dimensions": {
         "knowledge": "AM-GM",
         "operation": "乘积≤1",
-        "discovery": null,
+        "discovery": "单位根正交使三个新模平方之和恰为原来的三倍，即 3。目标是模的乘积，故对这三个平方用均值。只取一个原坐标为 1，其余为零，即可使三模相等。",
         "understanding": "三变换模相等"
       },
       "teaching_status": "research hypothesis; no student evidence"

@@ -116,7 +116,7 @@
       "four_dimensions": {
         "knowledge": "AM-GM",
         "operation": "g+ab/g≥2√ab",
-        "discovery": null,
+        "discovery": "倒数项已经含有几何平均 g，若把第一项压到 g，剩下两项的积就固定为 ab。倒推两次均值取等，三数都应取 √ab，它确实落在给定区间内。",
         "understanding": "两次等号同时成立"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -152,7 +152,7 @@
       "four_dimensions": {
         "knowledge": "因式分解；连续函数",
         "operation": "八顶点按重数归4类；对角线取遍",
-        "discovery": null,
+        "discovery": "对称性使八个顶点只需按 b 的个数分组。但值域还要排除中间有空缺。两端值在全 a 和全 √ab 时都能得到，沿三数相等的线段连续移动就能补全。",
         "understanding": "最大最小不自动说明所有中间值"
       },
       "teaching_status": "research hypothesis; no student evidence"

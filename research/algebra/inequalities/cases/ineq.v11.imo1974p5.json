@@ -60,7 +60,7 @@
       "four_dimensions": {
         "knowledge": "正分式比较",
         "operation": "S>Σa/T=1",
-        "discovery": null,
+        "discovery": "逐项看分母会遇到四种不同的三项和，但它们都从同一个总和中删去了一个正数。补回缺项后，四个分子再合成总和，立刻得到严格下界 1。",
         "understanding": "四个分母都严格缺一正项。"
       },
       "teaching_status": "research hypothesis; no student evidence",

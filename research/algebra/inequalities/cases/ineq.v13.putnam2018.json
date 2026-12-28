@@ -74,7 +74,7 @@
       "four_dimensions": {
         "knowledge": "三倍角公式；紧集",
         "operation": "z=cos x，4Σz³",
-        "discovery": null,
+        "discovery": "角度本身不受限制，但条件只给出了余弦的和。三倍角展开后一次项恰好消去，留下有界区间上的立方和。每个区间值都能取反余弦还原，故可以直接在闭区间内找最大点。",
         "understanding": "反解arccos可行"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -126,7 +126,7 @@
       "four_dimensions": {
         "knowledge": "代入",
         "operation": "枚举d=0..5",
-        "discovery": null,
+        "discovery": "其余坐标既已相同，零和就能由 1 的个数 d 反推每个余项。每项至多抵消一个 1，所以 d≤5。只需比较六个整数情形，最优时三个 1 配七个 −3/7。",
         "understanding": "d=3达到480/49"
       },
       "teaching_status": "research hypothesis; no student evidence"

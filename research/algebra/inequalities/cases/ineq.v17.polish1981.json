@@ -86,7 +86,7 @@
       "four_dimensions": {
         "knowledge": "非负和",
         "operation": "Σl²≤max(l)·L≤L²/2",
-        "discovery": null,
+        "discovery": "平方和与总长度平方之间差一个最大长度的控制。任一向量都能由其余向量之和取反得到，所以单项最多用去总长度的一半，再将每个平方的一份因子放大。",
         "understanding": "共同零点决定等号"
       },
       "teaching_status": "research hypothesis; no student evidence"

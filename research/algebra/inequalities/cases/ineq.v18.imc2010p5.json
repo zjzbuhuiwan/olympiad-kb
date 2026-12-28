@@ -150,7 +150,7 @@
       "four_dimensions": {
         "knowledge": "Gram矩阵；行列式",
         "operation": "det C^{∘n}≥0",
-        "discovery": null,
+        "discovery": "目标与条件只差把三个非对角元分别乘方。构造新向量后，单位长度保持主对角线为 1，内积乘方产生其余三项，取新矩阵的行列式即可恢复所求不等式。",
         "understanding": "不是普通矩阵幂"
       },
       "teaching_status": "research hypothesis; no student evidence"

@@ -65,7 +65,7 @@
       "four_dimensions": {
         "knowledge": "乘法展开；成对通分",
         "operation": "一次、二次配对、三次分式分离",
-        "discovery": null,
+        "discovery": "右端展开后每个变量至多出现一次，左端也可按选了几个分式分组。先保留分母的正负号，同一对下标交换后分母反号，合并就能约去差。",
         "understanding": "保留符号"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -100,7 +100,7 @@
       "four_dimensions": {
         "knowledge": "基本对称多项式；绝对值",
         "operation": "Σaⱼbⱼ=e₁+e₂+e₃",
-        "discovery": null,
+        "discovery": "先把右端减去 1，余下恰是三个一次项、三个两两乘积和一个三元积的绝对值之和。取等要所有非零项同号，互异保证至少两个非零，故不可能全负。",
         "understanding": "异号非零项导致严格"
       },
       "teaching_status": "research hypothesis; no student evidence"

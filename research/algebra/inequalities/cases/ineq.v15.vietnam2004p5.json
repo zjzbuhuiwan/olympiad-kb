@@ -111,7 +111,7 @@
       "four_dimensions": {
         "knowledge": "二次函数；等号",
         "operation": "Σa⁴随B严格递减，端点原域可达",
-        "discovery": null,
+        "discovery": "关于 B 的二次式对称轴在 16，远在可行区间右侧，故小端给最大值、大端给最小值。两端各由某项达到 2 或 L 导出，代回其余两数的和与积，判别式均为零，可恢复两组构型。",
         "understanding": "最值对应不同的两相等结构"
       },
       "teaching_status": "research hypothesis; no student evidence"

@@ -90,7 +90,7 @@
       "four_dimensions": {
         "knowledge": "平方和；有限下降",
         "operation": "Δ平方和=−2(u−v−1)",
-        "discovery": null,
+        "discovery": "调整后最大值未必立刻下降，因为可能还有另一个最大项。改看所有项的平方和，每次转移一单位都会使它减少 2(u−v−1)，故不可能在几个并列极值之间反复调整。",
         "understanding": "非负整数势函数"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -107,7 +107,7 @@
       "four_dimensions": {
         "knowledge": "整除余数",
         "operation": "n−r个q，r个q+1",
-        "discovery": null,
+        "discovery": "调整到相差至多 1 后，先给每项 q，余下 r 个单位只能分给不同的项。末步比目标多出因子 (q+1)ʳ，除 r=0 外还须保留 q=0 时 0! 与 1! 相等的情形。",
         "understanding": "0!=1!=1的退化"
       },
       "teaching_status": "research hypothesis; no student evidence"

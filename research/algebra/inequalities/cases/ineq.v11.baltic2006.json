@@ -77,7 +77,7 @@
       "four_dimensions": {
         "knowledge": "线性求和；整除",
         "operation": "Σa_i=0；等号计数19k=118无整数解",
-        "discovery": null,
+        "discovery": "上界 2006 正好是 59 份常数 34，故要利用零和消掉一次项。若再问能否达到，就把每项限制到两端，改用取 17 的项数检验总和能否为零。",
         "understanding": "给定上界与最佳常数应分开。"
       },
       "teaching_status": "research hypothesis; no student evidence",

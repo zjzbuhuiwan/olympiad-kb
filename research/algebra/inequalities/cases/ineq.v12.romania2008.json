@@ -79,7 +79,7 @@
       "four_dimensions": {
         "knowledge": "三角不等式",
         "operation": "|aₙ₊₁−aₖ|≤n+1−k",
-        "discovery": null,
+        "discovery": "题设只管相邻两项，相隔较远的差就插入所有中间项。由 aₖ 走到 aₙ₊₁ 恰走 n+1−k 步，每步至多贡献 1，同向走满时没有损失。",
         "understanding": "相同符号给等号"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -96,7 +96,7 @@
       "four_dimensions": {
         "knowledge": "等差和",
         "operation": "Σ(n+1−k)=n(n+1)/2",
-        "discovery": null,
+        "discovery": "若把每一段都按 n 步计算，只能得到 n/(n+1)，n>1 时比 1/2 大。保留实际步数 n,n−1,…,1，首尾配对恰得 n(n+1)/2。",
         "understanding": "常数不依赖n"
       },
       "teaching_status": "research hypothesis; no student evidence"

@@ -69,7 +69,7 @@
       "four_dimensions": {
         "knowledge": "算术平均",
         "operation": "y=x−a，Σy=0",
-        "discovery": null,
+        "discovery": "两边只用到各数偏离均值的程度，整体平移不改结果。把均值移到零，所有偏差的和就为零，恰好能把总绝对值平分给正负两组，解释系数 1/2。",
         "understanding": "目标不变"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -103,7 +103,7 @@
       "four_dimensions": {
         "knowledge": "非负交叉项",
         "operation": "各符号组至多一个非零",
-        "discovery": null,
+        "discovery": "每组用和的平方控制平方和，损失是所有不同位置的乘积之和的两倍。要使两组都没有损失，除全零外只可各留一个非零偏差，两者由零和条件互为相反数。",
         "understanding": "全零也取等"
       },
       "teaching_status": "research hypothesis; no student evidence"

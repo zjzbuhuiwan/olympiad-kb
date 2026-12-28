@@ -160,7 +160,7 @@
       "four_dimensions": {
         "knowledge": "均值不等式",
         "operation": "1/d²+d²/P²≥2/P",
-        "discovery": null,
+        "discovery": "重组后已有 2/P，若要凑到 4/P，还差同样一份。恰好剩下两项相乘能消掉 d，积为 1/P²，故用均值不等式且在 d²=P 时取等。",
         "understanding": "等号d²=P"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -177,7 +177,7 @@
       "four_dimensions": {
         "knowledge": "二次方程",
         "operation": "Q≥P且等号z=0",
-        "discovery": null,
+        "discovery": "先查更换分母这一步的损失。因 z 最小，Q−P 中的因子 2x+2y−z 严格为正，只能令 z=0。再将 (x−y)²=xy 除以 y²，比例满足 r²−3r+1=0。",
         "understanding": "所有排列均可"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -211,7 +211,7 @@
       "four_dimensions": {
         "knowledge": "平方差",
         "operation": "(A+B+C)²≥4A(B+C)=4/P",
-        "discovery": null,
+        "discovery": "设 z 最小，先试把 B 与 C 合并。其和为 (x−y)/[(x−z)(y−z)]，分子能与 A 的分母相消。因而用 (A−B−C)²≥0 留下 4A(B+C)，再比较两种分母。",
         "understanding": "与主解均利用同一差积"
       },
       "teaching_status": "research hypothesis; no student evidence"

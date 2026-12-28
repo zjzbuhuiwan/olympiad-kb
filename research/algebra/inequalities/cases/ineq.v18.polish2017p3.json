@@ -88,7 +88,7 @@
       "four_dimensions": {
         "knowledge": "柯西；平方展开",
         "operation": "(V−U)²≤U²+V²≤(n−1)Σxi²",
-        "discovery": null,
+        "discovery": "以中位数为原点后，平均数的偏移只取决于左右总量之差。两侧各自同号，差平方不超过两边总量各自的平方之和，再分别用两侧相同的项数作估计。",
         "understanding": "系数严格性排除非平凡等号"
       },
       "teaching_status": "research hypothesis; no student evidence"

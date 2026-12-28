@@ -90,7 +90,7 @@
       "four_dimensions": {
         "knowledge": "基本对称量；配方",
         "operation": "Σx²=s²−4s+8",
-        "discovery": null,
+        "discovery": "目标里的线性项只看总和 s，平方和与 s² 相差两倍的两两乘积和，恰能用新关系消去。配方得到 s=4 这个候选位置后，还需另找互异的原变量来实现它。",
         "understanding": "新条件仅是必要关系，不能无证反推任意新数组可实现"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -107,7 +107,7 @@
       "four_dimensions": {
         "knowledge": "最佳常数",
         "operation": "(4,1,−2)使s=4",
-        "discovery": null,
+        "discovery": "想凑 s=4，可先让 y=z 以减少参数，交叉相乘得 ab=c²。取 b=1、c=−t、a=t²，限定 t>1，则 s=2t²/(t²−1)+4/(1+t)，解得 t=2，三数确实互异。",
         "understanding": "平方下界必须原域可达"
       },
       "teaching_status": "research hypothesis; no student evidence"

@@ -86,7 +86,7 @@
       "four_dimensions": {
         "knowledge": "柯西",
         "operation": "Q≥2/3",
-        "discovery": null,
+        "discovery": "约掉非零的 |K| 后，常数由 Q 的最小值决定。总和固定时平方和在三数相等处最小，代入 −1/3 还须查三对和均不为零，否则该点只能说明 0≤0。",
         "understanding": "锐见证需K≠0"
       },
       "teaching_status": "research hypothesis; no student evidence"

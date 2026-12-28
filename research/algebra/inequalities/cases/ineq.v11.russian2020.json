@@ -110,7 +110,7 @@
       "four_dimensions": {
         "knowledge": "循环下标；最大公约数",
         "operation": "Σ差分=0，x_i=x_{i+2}",
-        "discovery": null,
+        "discovery": "基准分式拆成两个相邻和的倒数之差，每个倒数恰在前后两行各出现一次，故只需检查平方余项。取等要求隔一位相等，在九项环上每次走两格会遍历全部位置。",
         "understanding": "长度为奇数才强制全等。"
       },
       "teaching_status": "research hypothesis; no student evidence",

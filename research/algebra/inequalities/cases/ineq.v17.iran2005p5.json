@@ -109,7 +109,7 @@
       "four_dimensions": {
         "knowledge": "Jensen",
         "operation": "u=v=w=1/2⇒原全1/√2",
-        "discovery": null,
+        "discovery": "余弦和达到上界要求三个角相等。此时已知的是两两乘积而非原数，利用 a²=(ca)(ab)/(bc) 及正性，才能确定原来的等号组。",
         "understanding": "原域可达"
       },
       "teaching_status": "research hypothesis; no student evidence"

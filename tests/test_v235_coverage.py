@@ -136,7 +136,7 @@ class Integration(unittest.TestCase):
         self.assertEqual(stats["lecture25"]["total"]["pending_without_record"],0)
         self.assertEqual(stats["lecture25"]["total"]["direct_proofs"],109)
         self.assertEqual(stats["wang400"]["total"]["default_visible"],0)
-        self.assertEqual(stats["wang400"]["total"]["pending_without_record"],275)
+        self.assertEqual(stats["wang400"]["total"]["pending_without_record"],0)
         self.assertEqual(sum(s["total"]["positions"] for s in stats.values()),742)
         self.assertEqual(sum(s["total"]["default_visible"] for s in stats.values()),len(lecture.list_cases()))
 

@@ -109,7 +109,7 @@
       "four_dimensions": {
         "knowledge": "AM-GM",
         "operation": "q≥3r^(2/3)",
-        "discovery": null,
+        "discovery": "要从两两乘积和控制三数积，注意 xy、yz、zx 的积是 (xyz)²。只有排除两负一正的情形后，才能用这一步判定正的 xyz 至多为 1。三项均值取等又迫使 x=y=z=1。",
         "understanding": "全正等号唯一"
       },
       "teaching_status": "research hypothesis; no student evidence"

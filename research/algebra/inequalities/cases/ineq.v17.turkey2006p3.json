@@ -115,7 +115,7 @@
       "four_dimensions": {
         "knowledge": "Jensen；三角恒等式",
         "operation": "下界用凸性，上界S/P=(Σcos)²用凹性",
-        "discovery": null,
+        "discovery": "同一个中间量要服务于两个方向。求下界时展开根式以便使用正切和正割的凸性，求上界时先除以三因子之积，留下的是适合用凹性的余弦和。",
         "understanding": "两界等号一致"
       },
       "teaching_status": "research hypothesis; no student evidence"

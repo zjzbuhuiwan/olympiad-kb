@@ -94,7 +94,7 @@
       "four_dimensions": {
         "knowledge": "平方差；平行四边形恒等式",
         "operation": "|a²−b²|=mn，|a|+|b|≤√(m²+n²)",
-        "discovery": null,
+        "discovery": "右端的 mn 提示先造出 (a+b)(a−b)。把两个复数分别乘 a 与 b 再相减，公共的 abc 消失，代价是系数 |a|+|b|。展开 m²+n² 时交叉项也抵消，正好能控制这个系数。",
         "understanding": "共轭平方保持实非负"
       },
       "teaching_status": "research hypothesis; no student evidence"

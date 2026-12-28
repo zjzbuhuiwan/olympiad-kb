@@ -81,7 +81,7 @@
       "four_dimensions": {
         "knowledge": "平移不变性",
         "operation": "令Σx=0",
-        "discovery": null,
+        "discovery": "同时给所有数加一个常数，顺序和两边的差都不变。差平方展开会出现总和的平方，故先减去均值把这一项消掉，留下可供柯西直接使用的平方和。",
         "understanding": "无需假定原数列均值0"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -117,7 +117,7 @@
       "four_dimensions": {
         "knowledge": "柯西；拉格朗日恒等式",
         "operation": "Σ(2i−n−1)²=n(n²−1)/3；Σ差²=2nΣx²",
-        "discovery": null,
+        "discovery": "排序后绝对差总和变成系数为 2i−n−1 的线性式，另一边在中心化后是平方和，正好能配柯西。系数本身等距，取等时坐标也必须按同一比例等距排列。",
         "understanding": "比例条件给等差数列"
       },
       "teaching_status": "research hypothesis; no student evidence"

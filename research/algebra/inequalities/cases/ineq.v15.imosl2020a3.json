@@ -132,7 +132,7 @@
       "four_dimensions": {
         "knowledge": "二次方程；AM-GM",
         "operation": "a=c,b=d，4ab=a²+b²",
-        "discovery": null,
+        "discovery": "前一步出现 ac+bd，正好能换成两组和的积。分别取均值时要 a=c、b=d，此时最初两组配对也都取等。代回约束得 a/b+b/a=4，两个正根 2±√3 说明取等可行。",
         "understanding": "约束下取等可行"
       },
       "teaching_status": "research hypothesis; no student evidence"

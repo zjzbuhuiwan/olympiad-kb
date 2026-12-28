@@ -81,7 +81,7 @@
       "four_dimensions": {
         "knowledge": "复数幂次",
         "operation": "p(i)=1−b+d+(c−a)i",
-        "discovery": null,
+        "discovery": "已知量 b−d 正好只含偶次项的系数。代入 i 后偶次幂交替取正负一，奇次项落在虚部，故实部 1−b+d 单独就能控制模长。",
         "understanding": "模平方产生非负余项"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -98,7 +98,7 @@
       "four_dimensions": {
         "knowledge": "二项式展开",
         "operation": "(t−1)⁴满足所有条件",
-        "discovery": null,
+        "discovery": "要使两处估计同时取等，须有 c=a 且 b−d=5。先试四个根全为 1，展开得 a=c=−4、b=6、d=1，同时免去另查实根的麻烦。",
         "understanding": "系数满足不一定自动实根"
       },
       "teaching_status": "research hypothesis; no student evidence"

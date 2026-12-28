@@ -86,7 +86,7 @@
       "four_dimensions": {
         "knowledge": "配方",
         "operation": "y[(x−2y)²+y²]>0",
-        "discovery": null,
+        "discovery": "展开后把公因子 y 提出，余下 x²−4xy+5y² 中的交叉项提示补成 (x−2y)²。即使这个平方消失，仍剩下 y³，所以严格性来自 y>0，无须另求 x 的范围。",
         "understanding": "y>0保证严格"
       },
       "teaching_status": "research hypothesis; no student evidence"

@@ -78,7 +78,7 @@
       "four_dimensions": {
         "knowledge": "乘积约束；正分母",
         "operation": "a+Σ_{b,c,d}b⁵≥Q/a",
-        "discovery": null,
+        "discovery": "目标是倒数和不超过 1，希望把各项分母统一。已有 bcd≥1/a，故第五次幂的估计能改成其余三项的平方和除以 a，再把 a 写成 a²/a 就凑齐了 Q。",
         "understanding": "放缩后四个分母成为同一Q。"
       },
       "teaching_status": "research hypothesis; no student evidence",
@@ -96,7 +96,7 @@
       "four_dimensions": {
         "knowledge": "柯西；AM–GM",
         "operation": "Q≥(Σa)²/4≥Σa",
-        "discovery": null,
+        "discovery": "四项相加得到 Σa/Q，只需 Q≥Σa。单个变量可能小于 1，先用柯西把 Q 降到总和的平方除以 4，再由乘积条件保证总和至少为 4。",
         "understanding": "Σa≥4来自乘积条件，而非逐项a≥1。"
       },
       "teaching_status": "research hypothesis; no student evidence",

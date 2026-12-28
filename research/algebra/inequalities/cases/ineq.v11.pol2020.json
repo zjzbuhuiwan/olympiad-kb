@@ -76,7 +76,7 @@
       "four_dimensions": {
         "knowledge": "分式加法",
         "operation": "Σa/T=1",
-        "discovery": null,
+        "discovery": "右端 1 可以写成四个分子各除以总和 T 再相加。因此只需让分母都严格小于 T，且正分子保证换成这个共同分母后每项都严格变小。",
         "understanding": "严格局部界相加保持严格。"
       },
       "teaching_status": "research hypothesis; no student evidence",

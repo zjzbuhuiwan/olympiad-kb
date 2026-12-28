@@ -86,7 +86,7 @@
       "four_dimensions": {
         "knowledge": "有限求和",
         "operation": "ΣΣmin(i,j)xᵢxⱼ=ΣTₖ²",
-        "discovery": null,
+        "discovery": "把 min(i,j) 读作同时满足 k≤i 和 k≤j 的正整数 k 的个数。先固定 k，两下标就能独立地从 k 取到 n，两个相同的尾和相乘便是平方。",
         "understanding": "不依赖变量符号"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -103,7 +103,7 @@
       "four_dimensions": {
         "knowledge": "差分",
         "operation": "T=0⇒x=0",
-        "discovery": null,
+        "discovery": "平方和为零只先得到所有尾和为零。要检查是否丢掉原变量，给末尾补 Tₙ₊₁=0，再将相邻尾和相减，正好逐个还原 xₖ。",
         "understanding": "严格正定"
       },
       "teaching_status": "research hypothesis; no student evidence"

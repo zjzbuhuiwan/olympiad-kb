@@ -64,7 +64,7 @@
       "four_dimensions": {
         "knowledge": "柯西；实数平方根",
         "operation": "u,v,w；w≤uv",
-        "discovery": null,
+        "discovery": "题中三个求和式正好是两列数的平方和与交叉乘积和。若两列长度都小于 1，柯西给出的点积上界也小于 1，便可反过来给它到 1 的距离作下界。",
         "understanding": "三组和可通过范数和点积统一表达。"
       },
       "teaching_status": "research hypothesis; no student evidence",

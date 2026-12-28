@@ -88,7 +88,7 @@
       "four_dimensions": {
         "knowledge": "线性函数",
         "operation": "负权置0，正权置1",
-        "discovery": null,
+        "discovery": "排序后虽不能任意独立选坐标，但权重 2j−n−1 恰从负变正。负权取 0、正权取 1 正好符合排序，故各项可以同时达到上界。若中间权重为零，该坐标在整个区间内都可取。",
         "understanding": "零系数不限制"
       },
       "teaching_status": "research hypothesis; no student evidence"

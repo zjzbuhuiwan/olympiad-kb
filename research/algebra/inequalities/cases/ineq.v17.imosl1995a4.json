@@ -109,7 +109,7 @@
       "four_dimensions": {
         "knowledge": "循环；代入",
         "operation": "2Z²=a+b",
-        "discovery": null,
+        "discovery": "平方和为零时，优先挑不含正弦的线性关系。余弦本来就用成对根号定义，乘上对应坐标后分母都只剩同一个 Z，便能直接解出 z 而无需先求角。",
         "understanding": "正数允许除Z，反向代验"
       },
       "teaching_status": "research hypothesis; no student evidence"

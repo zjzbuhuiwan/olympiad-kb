@@ -150,7 +150,7 @@
       "four_dimensions": {
         "knowledge": "前缀和；单调性",
         "operation": "ΣA≥0，A₁>0",
-        "discovery": null,
+        "discovery": "Aₖ 本身可能变号，只知道前缀非负时，应把递减的 Bₖ 拆成相邻差。首个前缀 A₁ 必为正，乘 B₁−B₂ 就保住了严格性。若只有一项，直接用 A₁B₁。",
         "understanding": "n=1单证"
       },
       "teaching_status": "research hypothesis; no student evidence"

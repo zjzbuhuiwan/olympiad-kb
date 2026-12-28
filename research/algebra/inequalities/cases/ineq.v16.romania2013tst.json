@@ -107,7 +107,7 @@
       "four_dimensions": {
         "knowledge": "递推",
         "operation": "yᵢ∝sᵢ",
-        "discovery": null,
+        "discovery": "正权平均若等于最小或最大项，就要求所有 rᵢ 相等。此时 yᵢ 应满足与正弦权重相同的递推和端点条件。将 sᵢ 除以 s₀ 以得到 y₀=1，再取相邻比即可还原正数 xᵢ。",
         "understanding": "所有比值可达"
       },
       "teaching_status": "research hypothesis; no student evidence"

@@ -86,7 +86,7 @@
       "four_dimensions": {
         "knowledge": "平方和",
         "operation": "Q=Σ四数平方/2",
-        "discovery": null,
+        "discovery": "共因子 K 可能为正、负或零，不能直接相除。要比较符号，只需看多出的 Q。零和条件使其中的交叉项可以并入 d²，于是 Q 为四项平方和的一半，仅在全零时消失。",
         "understanding": "全零另处理"
       },
       "teaching_status": "research hypothesis; no student evidence"

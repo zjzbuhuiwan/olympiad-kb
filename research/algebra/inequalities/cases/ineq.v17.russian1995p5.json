@@ -88,7 +88,7 @@
       "four_dimensions": {
         "knowledge": "平方根",
         "operation": "C≤√(9−S²)≤√5",
-        "discovery": null,
+        "discovery": "条件与目标分别给出同一向量和的两个坐标。与其分别估计三个余弦，先用三个单位向量的总长度画出圆盘，纵横坐标之间便出现可交换的平方余量。",
         "understanding": "C可能负，但上界仍成立"
       },
       "teaching_status": "research hypothesis; no student evidence"

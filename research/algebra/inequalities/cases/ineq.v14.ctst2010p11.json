@@ -114,7 +114,7 @@
       "four_dimensions": {
         "knowledge": "整数计数；和约束",
         "operation": "(u,v)→(1,u+v−1)",
-        "discovery": null,
+        "discovery": "总和为 n，若还没全等于 1，就一定能找到跨过 1 的两项。把其中较小的一项补到 1，另一项仍为正，且积增加 (1−u)(v−1)。以后不动已到 1 的位置，就能有限步结束。",
         "understanding": "正性及非1数下降"
       },
       "teaching_status": "research hypothesis; no student evidence"

@@ -136,7 +136,7 @@
       "four_dimensions": {
         "knowledge": "代数通分",
         "operation": "C+2B=b(c−a)/(3cq)≥0",
-        "discovery": null,
+        "discovery": "把负系数 B 分摊到两段短差后，两处都要付出 −2B。只检查较小的 C 是否够用就行，给 C+2B 通分，分子恰剩 b(c−a)，由排序可定号。",
         "understanding": "不全等时严格"
       },
       "teaching_status": "research hypothesis; no student evidence"

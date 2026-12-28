@@ -82,7 +82,7 @@
       "four_dimensions": {
         "knowledge": "乘积约束",
         "operation": "1/a=bc",
-        "discovery": null,
+        "discovery": "希望把倒数的三次幂拆出一个平方作柯西分子。在分母中保留一个 a，另两个 1/a 用 bc 替换，分子开方后便有机会和分母出现相同的二次项。",
         "understanding": "仅为合法代换。"
       },
       "teaching_status": "research hypothesis; no student evidence",
@@ -127,7 +127,7 @@
       "four_dimensions": {
         "knowledge": "分式柯西",
         "operation": "原和≥q²/(2q)=q/2",
-        "discovery": null,
+        "discovery": "先试算分母总和。每个两两乘积在 Σa(b+c) 中出现两次，在 Σbc 中恰出现一次，故分式柯西留下的分子平方与分母有一个公共因子 q。",
         "understanding": "q>0可约分。"
       },
       "teaching_status": "research hypothesis; no student evidence",
@@ -149,7 +149,7 @@
       "four_dimensions": {
         "knowledge": "AM–GM",
         "operation": "q=ab+bc+ca≥3",
-        "discovery": null,
+        "discovery": "前一步给出 q/2，离目标只差 q≥3。三个求和项 ab、bc、ca 的乘积就是原乘积的平方，恰能确定几何平均，避免再逐一估计变量。",
         "understanding": "乘积(ab)(bc)(ca)=1。"
       },
       "teaching_status": "research hypothesis; no student evidence",

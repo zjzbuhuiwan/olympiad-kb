@@ -108,7 +108,7 @@
       "four_dimensions": {
         "knowledge": "归纳",
         "operation": "F₂=0；每个三元差正",
-        "discovery": null,
+        "discovery": "去掉末点一直退到两点时，来回两条边的贡献正好抵消。再按从小到大的顺序逐点添回，每次出现三个严格递增的数，故从第三点起每步都严格增加。",
         "understanding": "不能对任意无序环使用"
       },
       "teaching_status": "research hypothesis; no student evidence"

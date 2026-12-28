@@ -79,7 +79,7 @@
       "four_dimensions": {
         "knowledge": "非负和",
         "operation": "a+b+2=0,c−d=0",
-        "discovery": null,
+        "discovery": "两个平方不能互相抵消，取等须同时解 a+b=−2 和 c=d。还得把它们代回球面条件，例如写 a=−1+t、b=−1−t 后，就剩 t²+c²=1。",
         "understanding": "保留原约束"
       },
       "teaching_status": "research hypothesis; no student evidence"

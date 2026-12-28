@@ -86,7 +86,7 @@
       "four_dimensions": {
         "knowledge": "柯西",
         "operation": "(1−λ)S≤√(rn)",
-        "discovery": null,
+        "discovery": "先算小项总共最多占多少和，剩下的总量只能由超过门槛的项承担。平方和限制了 r 项合起来的最大贡献，倒推就得到 r 的下界，整数化时还可以向上取整。",
         "understanding": "整数性可上整而非仅下整"
       },
       "teaching_status": "research hypothesis; no student evidence"

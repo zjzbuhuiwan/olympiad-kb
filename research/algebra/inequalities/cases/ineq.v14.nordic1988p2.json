@@ -86,7 +86,7 @@
       "four_dimensions": {
         "knowledge": "完全平方",
         "operation": "差=(a−c)[(b−(a+c)/2)²+(a−c)²/12]",
-        "discovery": null,
+        "discovery": "左端不含 b，约去分母后，右端是 (a−c)b(a+c−b)。用配方比较它与中点处的二次式值。即使 a=−c 时中点零不可取，仍可用该值作上界，余下常数差为 (a−c)³/12。",
         "understanding": "a−c≥0决定符号"
       },
       "teaching_status": "research hypothesis; no student evidence"

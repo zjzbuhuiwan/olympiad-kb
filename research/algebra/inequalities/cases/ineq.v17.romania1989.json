@@ -88,7 +88,7 @@
       "four_dimensions": {
         "knowledge": "共线；同向",
         "operation": "det=ac−ab−bc=0",
-        "discovery": null,
+        "discovery": "等号要两段同向。先算行列式只处理共线性，再把解出的 b 与 a、c 分别比较。两段都落在第一象限，才排除了方向相反的可能。",
         "understanding": "共线不是同向的充分条件"
       },
       "teaching_status": "research hypothesis; no student evidence"

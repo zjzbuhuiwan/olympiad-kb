@@ -90,7 +90,7 @@
       "four_dimensions": {
         "knowledge": "AM-GM；循环求和",
         "operation": "十个因子乘积=a¹⁰；每比值累计10",
-        "discovery": null,
+        "discovery": "要让相邻平方比的几何平均为 a，把 a¹⁰ 改写为 a⁸/(bcde)²。沿 a 到 e 逐次分配指数，每经过一个中间字母就少取一个比值，得到 4、3、2、1 份，轮换后每个比值共取十份。",
         "understanding": "所有权重非负整数"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -107,7 +107,7 @@
       "four_dimensions": {
         "knowledge": "均值等号",
         "operation": "所有相邻比值相等，乘积1⇒全1",
-        "discovery": null,
+        "discovery": "单次均值只比较四个相邻比值，缺了一个。把同一条件轮换一格，重叠的比值就把第五个也连进来。五个正比值相等而连乘为 1，故都为 1，再用原乘积条件固定共同值。",
         "understanding": "循环覆盖连接全部变量"
       },
       "teaching_status": "research hypothesis; no student evidence"

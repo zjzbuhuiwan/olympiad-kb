@@ -86,7 +86,7 @@
       "four_dimensions": {
         "knowledge": "配方",
         "operation": "两平方和",
-        "discovery": null,
+        "discovery": "左边不含 c，先把右边看成关于 c² 的二次式，配方后上界为 4a²b²。它离左边恰差 (a²−b²)²，便可一次写出两处损失并核对共同零点。",
         "understanding": "代数法无需导数"
       },
       "teaching_status": "research hypothesis; no student evidence"

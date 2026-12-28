@@ -75,7 +75,7 @@
       "four_dimensions": {
         "knowledge": "单位复数；旋转",
         "operation": "使b,c正实",
-        "discovery": null,
+        "discovery": "若 bc=0 则乘积已为零。其余情形先整体旋转令常数项为正，再旋转输入令一次项为正，后一步不动常数项。圆盘和目标都不受这两次旋转影响。",
         "understanding": "整体旋转及自变量旋转独立"
       },
       "teaching_status": "research hypothesis; no student evidence"

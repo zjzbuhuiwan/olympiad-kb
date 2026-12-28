@@ -138,7 +138,7 @@
       "four_dimensions": {
         "knowledge": "抽屉原理；排序",
         "operation": "超额项至多k−1，选u≤a,v≤b且a≤b",
-        "discovery": null,
+        "discovery": "合并时不希望两个比值相乘反而放大超额。若有 k 个比值大于 1，选它们便违反子集条件。故可找两对均不超额的项，再取参考值的几何平均以保留原区间。",
         "understanding": "合并参考值也要保持范围"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -174,7 +174,7 @@
       "four_dimensions": {
         "knowledge": "归纳；正数比",
         "operation": "AX=uv,A²=ab",
-        "discovery": null,
+        "discovery": "目标是各个 xᵢ/aᵢ 的积，合并后应原样保留这两项比值的积，故要求 X/A=uv/(ab)。若归纳取等使 X/A=1，两个原比值都不超过 1，只能各自为 1。",
         "understanding": "X=A时两个比值均1"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -228,7 +228,7 @@
       "four_dimensions": {
         "knowledge": "线性不等式；AM-GM",
         "operation": "Σxᵢ/aᵢ≤n⇒乘积比≤1",
-        "discovery": null,
+        "discovery": "把乘积除以候选值 ∏aᵢ，均值不等式要求的是各比值之和至多 n。于是应让子集约束中第 i 项累计权重等于 1/aᵢ。要把乘积比推到 1，各比值还须相同。",
         "understanding": "同一上界适用于所有原约束，取等唯一"
       },
       "teaching_status": "research hypothesis; no student evidence"

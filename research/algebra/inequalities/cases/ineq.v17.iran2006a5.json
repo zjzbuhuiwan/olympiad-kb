@@ -70,7 +70,7 @@
       "four_dimensions": {
         "knowledge": "齐次性；勾股",
         "operation": "a²+b²=1",
-        "discovery": null,
+        "discovery": "两边都是三次齐次式，可自由选长度单位。把斜边定为 1 会让两直角边的平方和固定，分子下界与分母上界便能在同一等腰构型达到。",
         "understanding": "c须是斜边"
       },
       "teaching_status": "research hypothesis; no student evidence"

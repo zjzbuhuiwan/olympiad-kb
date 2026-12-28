@@ -109,7 +109,7 @@
       "four_dimensions": {
         "knowledge": "排列构造",
         "operation": "偶数交替，奇数三项连续递增再交替",
-        "discovery": null,
+        "discovery": "偶数时让大小两组交替，隔两步的差同号。奇数时把不能全交替的地方留给连续的 m、m+1、m+2，使开头两差均为 −1。余下从 1 开始小、大交替，隔两步仅首差与第三差、末差与第二差异号。",
         "understanding": "逐项验证两处损失"
       },
       "teaching_status": "research hypothesis; no student evidence"

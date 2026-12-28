@@ -69,7 +69,7 @@
       "four_dimensions": {
         "knowledge": "绝对值；平方单调性",
         "operation": "将三绝对值关系平方",
-        "discovery": null,
+        "discovery": "目标和为零，可试着从条件凑出这个和的平方。两边都是绝对值，平方不会改变不等号方向，且三式右边展开恰好让每个交叉乘积都出现两次。",
         "understanding": "只对非负两侧等价"
       },
       "teaching_status": "research hypothesis; no student evidence"

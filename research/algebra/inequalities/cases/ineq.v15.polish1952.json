@@ -93,7 +93,7 @@
       "four_dimensions": {
         "knowledge": "齐次性；对称性",
         "operation": "商一次对称，代入确定系数",
-        "discovery": null,
+        "discovery": "三个差的乘积已经占去三次，且交换两变量时与原式同时变号，所以商只能是一次齐次对称式。用互异且和非零的 0、1、2 试值，既确定倍数，也能检查差的排列方向。",
         "understanding": "注意因子排列符号"
       },
       "teaching_status": "research hypothesis; no student evidence"

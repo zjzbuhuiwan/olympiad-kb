@@ -95,7 +95,7 @@
       "four_dimensions": {
         "knowledge": "正性与排序",
         "operation": "aᵢ₊₁≥aₙ",
-        "discovery": null,
+        "discovery": "题目右端的分母只含首尾两项。先把回到首项的负贡献并入各段，下余分子 dᵢ(a₁−aᵢ₊₁) 非负，才可把分母中的 aᵢ₊₁ 降到 aₙ 以求上界。",
         "understanding": "仅严格下降处可能限制等号"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -112,7 +112,7 @@
       "four_dimensions": {
         "knowledge": "循环平方恒等式",
         "operation": "Σdᵢ(a₁−aᵢ₊₁)=半差平方和",
-        "discovery": null,
+        "discovery": "把 a₁−aᵢ₊₁ 看成前 i 个 d 的和。乘上 dᵢ 再求和，恰收集每个平方和每对交叉积各一次，故等于 [Σdᵢ²+(Σdᵢ)²]/2，末项补上回边。",
         "understanding": "与CMO2011同一二次型"
       },
       "teaching_status": "research hypothesis; no student evidence"

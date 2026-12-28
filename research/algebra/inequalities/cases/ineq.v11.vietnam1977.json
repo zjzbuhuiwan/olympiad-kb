@@ -98,7 +98,7 @@
       "four_dimensions": {
         "knowledge": "绝对值；对称性",
         "operation": "对−a重复得−a_k≤q_k",
-        "discovery": null,
+        "discovery": "上界已经只用到端点为零和二阶差的绝对值界。将整个序列取负并不改变这两个条件，所以同一套上界证明可直接给出原序列的下界。",
         "understanding": "±q给出最佳界见证。"
       },
       "teaching_status": "research hypothesis; no student evidence",

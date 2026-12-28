@@ -86,7 +86,7 @@
       "four_dimensions": {
         "knowledge": "最大公因数",
         "operation": "d=0,1不可行；d=2可行",
-        "discovery": null,
+        "discovery": "定和时乘积每离开中点一步都要下降，所以按偏离 45 的距离逐个检查互质性即可。首个可行距离已经决定全局最优，没必要枚举所有数对。",
         "understanding": "连续上界不能代替离散取等"
       },
       "teaching_status": "research hypothesis; no student evidence"

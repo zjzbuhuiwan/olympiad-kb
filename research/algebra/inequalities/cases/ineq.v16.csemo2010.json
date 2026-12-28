@@ -86,7 +86,7 @@
       "four_dimensions": {
         "knowledge": "有限求和",
         "operation": "ΣΔrₖ(Σ尾项)²",
-        "discovery": null,
+        "discovery": "固定高度增量 rₖ−rₖ₋₁，能贡献它的下标对只须 i、j 各自不小于 k，恰可分成两个相同尾和相乘。若两个高度相同，该层系数为零，无须相应尾和也为零，更不要求 aᵢ 排序。",
         "understanding": "a的排序实际不需要"
       },
       "teaching_status": "research hypothesis; no student evidence"

@@ -136,7 +136,7 @@
       "four_dimensions": {
         "knowledge": "Jensen",
         "operation": "Σcos≤3/2",
-        "discovery": null,
+        "discovery": "换元后角的总和固定，三个余弦的系数也相同。先确认三个角都落在余弦严格凹的区间，再作平均，这样不仅得到上界，也锁定了逆代所需的等角条件。",
         "understanding": "严格凹，三角相等"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -172,7 +172,7 @@
       "four_dimensions": {
         "knowledge": "代入；等号",
         "operation": "Q(1,1,1)=3−2Σcos",
-        "discovery": null,
+        "discovery": "要从非负二次型中读出没有权重的三个余弦，先让三个交叉项的系数相同。取三个坐标都为 1，平方项就恰好提供目标常数的两倍。",
         "understanding": "共同平方零点"
       },
       "teaching_status": "research hypothesis; no student evidence"

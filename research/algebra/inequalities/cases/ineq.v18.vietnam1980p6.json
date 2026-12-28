@@ -86,7 +86,7 @@
       "four_dimensions": {
         "knowledge": "AM-GM",
         "operation": "AB≤s²/4；补边为0",
-        "discovery": null,
+        "discovery": "分组后有两次放大。两组和相等只消除了第二次损失，还要让所有跨组却不相邻的乘积都消失。把质量只放在一对相邻位置即可同时满足两层要求。",
         "understanding": "取等支撑未必唯一"
       },
       "teaching_status": "research hypothesis; no student evidence"

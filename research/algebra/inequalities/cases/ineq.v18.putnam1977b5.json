@@ -86,7 +86,7 @@
       "four_dimensions": {
         "knowledge": "不等式传递",
         "operation": "b<全局余量≤2ai aj",
-        "discovery": null,
+        "discovery": "分母里的 n−1 提示把指定两项并成一个数。合并保留总和，平方和恰多出所求交叉项，柯西给的非严格比较接在题设的严格比较后便已足够。",
         "understanding": "无需非负性"
       },
       "teaching_status": "research hypothesis; no student evidence"

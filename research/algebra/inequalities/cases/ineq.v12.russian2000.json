@@ -124,7 +124,7 @@
       "four_dimensions": {
         "knowledge": "离散分部求和",
         "operation": "Σtᵢyᵢ=ΣTₖ(yₖ−yₖ₊₁)",
-        "discovery": null,
+        "discovery": "已知 tᵢ 先正后负而总和为零，能保证非负的是前缀和。为了利用 y 的递增性，写 tᵢ=Tᵢ−Tᵢ₋₁ 再错位相减，每个前缀便乘上一个负的相邻差。",
         "understanding": "前缀乘非正权"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -141,7 +141,7 @@
       "four_dimensions": {
         "knowledge": "符号估计",
         "operation": "T₁>0且y₁−y₂<0",
-        "discovery": null,
+        "discovery": "求和的各项都不正，要证严格只须锁定一项。严格递增的 x 不可能全为零，零和迫使 t 同时有正负，故首个前缀已严格为正，搭配 y₁−y₂ 足够。",
         "understanding": "不是每项都须严格"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -176,7 +176,7 @@
       "four_dimensions": {
         "knowledge": "零和",
         "operation": "Σt(y−h)<0",
-        "discovery": null,
+        "discovery": "因 Σt=0，所有 y 同减一个常数不改变加权和，故把分界点放在两组 y 之间。正 t 配负偏差、负 t 配正偏差，且两组都有成员，便不会只得到非严格界。",
         "understanding": "基准常数项消去"
       },
       "teaching_status": "research hypothesis; no student evidence"

@@ -157,7 +157,7 @@
       "four_dimensions": {
         "knowledge": "通分；多项式",
         "operation": "余项=(t−1)²乘非负系数和",
-        "discovery": null,
+        "discovery": "当 t=1 时，合并前后相等且一次变化抵消，故通分后先试除以 (t−1)²。商的第 j 项系数写成 (k−n)+(k+1)j，便能直接用 k≥n 判号。",
         "understanding": "n=1且k=1时系数为零"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -211,7 +211,7 @@
       "four_dimensions": {
         "knowledge": "单调量；计数",
         "operation": "不等于1的变量数至少减一；最终全1",
-        "discovery": null,
+        "discovery": "替换后多出的 1 可以永久保留，只在其余项中再选一小一大。非 1 项数逐次减少，所以要么遇到可直接估计的数对而停下，要么有限步到达全 1。",
         "understanding": "不是无限平均化"
       },
       "teaching_status": "research hypothesis; no student evidence"

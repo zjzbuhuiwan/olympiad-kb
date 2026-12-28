@@ -107,7 +107,7 @@
       "four_dimensions": {
         "knowledge": "二次方程",
         "operation": "a+b=7,ab=8，二根>1",
-        "discovery": null,
+        "discovery": "配方得到 t=2，只限定了 a+b=7、ab=8。因归一化时把最小值固定为 1，还得看较小根是否越界。两根为 (7±√17)/2，较小者也大于 1，故等号构型有效。",
         "understanding": "保持最小元身份"
       },
       "teaching_status": "research hypothesis; no student evidence"

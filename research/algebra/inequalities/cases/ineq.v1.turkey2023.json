@@ -146,7 +146,7 @@
       "four_dimensions": {
         "knowledge": "AM–GM",
         "operation": "两个非负比值和≤2⇒积≤1",
-        "discovery": null,
+        "discovery": "把两个已估计的比值相乘，恰得原式倒数的 6 倍。现有信息只控制它们的和，且二者非负，故先用和的一半的平方控制积，再取倒数。",
         "understanding": "目标为积的倒数。"
       },
       "teaching_status": "research hypothesis; no student evidence",
@@ -170,7 +170,7 @@
       "four_dimensions": {
         "knowledge": "比例等号；代入",
         "operation": "验证给定a,b,c,d使两柯西与AM–GM均取等",
-        "discovery": null,
+        "discovery": "取等须两比值都等于 1，且 a/A=b/B、d/(2A)=c/(3B)。取 d=1 并试令 2c²=3d²，两个比例再给 a/b=A/B=√(3/2)，代回即可定出 b。",
         "understanding": "证明最小值需实际可达。"
       },
       "teaching_status": "research hypothesis; no student evidence",

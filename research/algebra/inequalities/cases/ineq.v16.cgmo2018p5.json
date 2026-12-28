@@ -86,7 +86,7 @@
       "four_dimensions": {
         "knowledge": "AM-GM",
         "operation": "三份与两份使t系数抵消",
-        "discovery": null,
+        "discovery": "两个模平方关于 t 的斜率分别为 2 和 −3，想让算术平均与 t 无关，份数就得按 3 比 2 分配，恰与原幂次吻合。令两个模平方相等求出 t=1，确在单位圆允许的范围内。",
         "understanding": "等号t=1在合法区间"
       },
       "teaching_status": "research hypothesis; no student evidence"

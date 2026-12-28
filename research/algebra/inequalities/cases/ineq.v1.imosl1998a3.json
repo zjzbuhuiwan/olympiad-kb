@@ -99,7 +99,7 @@
       "four_dimensions": {
         "knowledge": "AM–GM",
         "operation": "s≥3且s+3≤2s",
-        "discovery": null,
+        "discovery": "先把下界写成 s·[s/(s+3)]²。乘积为 1 使 s 的最小值恰是分母多出的 3，故分式至少为一半，剩下的 s 再用同一界。",
         "understanding": "等号需要s=3。"
       },
       "teaching_status": "research hypothesis; no student evidence",
@@ -139,7 +139,7 @@
       "four_dimensions": {
         "knowledge": "循环求和",
         "operation": "Σ原式≥s/2−3/4",
-        "discovery": null,
+        "discovery": "补上的两项含 y、z，单看一行无法和右边的 x 合并。排出三行，数出每个字母在补项中恰出现两次，便能从 3s/4 中统一减去 (s+3)/4。",
         "understanding": "每个变量在补项中出现两次。"
       },
       "teaching_status": "research hypothesis; no student evidence",
@@ -161,7 +161,7 @@
       "four_dimensions": {
         "knowledge": "AM–GM",
         "operation": "s≥3",
-        "discovery": null,
+        "discovery": "移项后只剩 s/2−3/4，要达到 3/4 恰好需要 s≥3。回看尚未使用的 xyz=1，三数的几何平均为 1，而且全取 1 也使每行补出的三项相等。",
         "understanding": "全等点满足所有局部等号。"
       },
       "teaching_status": "research hypothesis; no student evidence",

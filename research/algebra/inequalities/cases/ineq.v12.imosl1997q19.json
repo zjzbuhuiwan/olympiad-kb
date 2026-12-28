@@ -119,7 +119,7 @@
       "four_dimensions": {
         "knowledge": "双重计数",
         "operation": "min(i,j)≤√ij",
-        "discovery": null,
+        "discovery": "右边平方里 xᵢxⱼ 的有序对系数为 √(ij)。左边只有同时含两项的尾和才作贡献，次数是 min(i,j)，不会超过该系数。各 x 非负使逐项比较可行。",
         "understanding": "此处只需要在非负锥上比较"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -136,7 +136,7 @@
       "four_dimensions": {
         "knowledge": "非负和",
         "operation": "不同下标的系数差严格正，至多一个非零x",
-        "discovery": null,
+        "discovery": "对 i<j，左边的系数 i 严格小于 √(ij)，故取等时每对不同位置的差分乘积必须为零。至多一处下降，原列只能是常数前缀接一串零，允许全零。",
         "understanding": "回到原数列是常数前缀"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -171,7 +171,7 @@
       "four_dimensions": {
         "knowledge": "范数三角不等式",
         "operation": "‖Σxv‖≤Σx‖v‖",
-        "discovery": null,
+        "discovery": "左边是平方根数列的欧氏长度，右边的 √k 恰是前 k 项为 1 的向量长度。把各下降量对应的台阶向量相加还原原列，就能用各段长度之和控制总长度。",
         "understanding": "不同v非平行，等号至多一项"
       },
       "teaching_status": "research hypothesis; no student evidence"

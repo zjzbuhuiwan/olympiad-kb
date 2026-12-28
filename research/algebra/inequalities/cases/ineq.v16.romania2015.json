@@ -88,7 +88,7 @@
       "four_dimensions": {
         "knowledge": "三角不等式等号",
         "operation": "z,z−5i同向或零",
-        "discovery": null,
+        "discovery": "三角不等式取等先要求两个非零向量同向。它们相差 5i，所以 z 必在虚轴上。写成 ti 后，t 与 t−5 同号就排除了开线段内部，两个端点有零向量，需单独代回。",
         "understanding": "线段外两射线，线段内反向"
       },
       "teaching_status": "research hypothesis; no student evidence"

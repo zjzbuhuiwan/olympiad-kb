@@ -91,7 +91,7 @@
       "four_dimensions": {
         "knowledge": "均值；乘积约束",
         "operation": "t²≥xy，zt≥1",
-        "discovery": null,
+        "discovery": "右端只看总和，均分 x,y 能保持它，却可能影响三条乘积限制。把限制分成两类，内部乘积满足 t²≥xy，对外的两个乘积都变成 zx 与 zy 的平均，故仍不小于 1。",
         "understanding": "只保持总和不够"
       },
       "teaching_status": "research hypothesis; no student evidence"

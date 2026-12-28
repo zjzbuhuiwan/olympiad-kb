@@ -107,7 +107,7 @@
       "four_dimensions": {
         "knowledge": "极值",
         "operation": "1,−1,2,−2，D=1,G=2",
-        "discovery": null,
+        "discovery": "要让贪心价恰为最优价两倍，可把大小为 2 的一步安排在 −1 与 1 之间，再加 1 和 −1 供进出。贪心不论先取哪个单位项，下一步都先抵消回零，只好从零跨出 2。",
         "understanding": "检查并列选择"
       },
       "teaching_status": "research hypothesis; no student evidence"

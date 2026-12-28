@@ -74,7 +74,7 @@
       "four_dimensions": {
         "knowledge": "符号；对称性",
         "operation": "x+1/x与x同号",
-        "discovery": null,
+        "discovery": "半角代换需要先确认角度范围。三个系数同为正，且 t+1/t 与 t 同号，故三变量同号。同步变号又保留两个条件，可先解正数情形再恢复负解。",
         "understanding": "全负通过同时变号"
       },
       "teaching_status": "research hypothesis; no student evidence"

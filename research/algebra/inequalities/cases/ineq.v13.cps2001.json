@@ -107,7 +107,7 @@
       "four_dimensions": {
         "knowledge": "Jensen等号",
         "operation": "相邻u相等⇒全等",
-        "discovery": null,
+        "discovery": "每条边的凸性估计都往同一方向，累加取等就要求每一条都取等。两权均为正，严格凸性迫使相邻对数相等，再沿环传递到所有变量。",
         "understanding": "循环连接所有点"
       },
       "teaching_status": "research hypothesis; no student evidence"

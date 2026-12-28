@@ -104,7 +104,7 @@
       "four_dimensions": {
         "knowledge": "二次不等式",
         "operation": "u+1/u≤5/2⇒u≤2",
-        "discovery": null,
+        "discovery": "交换极值的配对后，中间项各贡献 1，剩下的限额只给极值比的平方根及其倒数。利用这个平方根至少为 1，可将双侧二次约束直接读成上界。",
         "understanding": "取等需恢复其余项"
       },
       "teaching_status": "research hypothesis; no student evidence"

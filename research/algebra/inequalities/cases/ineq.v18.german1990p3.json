@@ -90,7 +90,7 @@
       "four_dimensions": {
         "knowledge": "线性期望；柯西",
         "operation": "ES=(1−Σai²)/4≤1/5",
-        "discovery": null,
+        "discovery": "要求存在一个低值排列，可以先算所有排列的平均。每个数只有两个邻居，另外四个位置上的候选机会相同，故每对权重相同，平均只依赖所有无序对的乘积和。",
         "understanding": "平均值保证存在而非每种排列"
       },
       "teaching_status": "research hypothesis; no student evidence"

@@ -93,7 +93,7 @@
       "four_dimensions": {
         "knowledge": "均值；排序",
         "operation": "b,d平均仍≥a，冻结a",
-        "discovery": null,
+        "discovery": "选最小项 a 后，给其余三项重新排序，最小与最大项的平均仍不小于 a。每轮只要重新认出中间项 c，就仍有 a+c≤1/2，能继续用同一个系数估计。",
         "understanding": "每步重新选后三项极值"
       },
       "teaching_status": "research hypothesis; no student evidence"

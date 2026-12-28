@@ -79,7 +79,7 @@
       "four_dimensions": {
         "knowledge": "因式分解；非负性",
         "operation": "t(t−1)²≥0；(1,0,0)可行",
-        "discovery": null,
+        "discovery": "连接端点的直线是否能给全域上界，须看通分后的差。两端已知是零点，先提出 t 和 t−1，余下又出现 t−1，故符号确定，且可用一个 1 和两个 0 同时取等。",
         "understanding": "有端点0单根、1重根的证书。"
       },
       "teaching_status": "research hypothesis; no student evidence",

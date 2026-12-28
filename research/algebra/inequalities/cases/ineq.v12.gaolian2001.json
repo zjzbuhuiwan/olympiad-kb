@@ -111,7 +111,7 @@
       "four_dimensions": {
         "knowledge": "柯西；单调性",
         "operation": "T=d/D⇒x≥0",
-        "discovery": null,
+        "discovery": "柯西取等要求尾和列与 d 同向，但原变量非负还要求尾和不增。把 dₖ 有理化为 1/(√k+√(k−1))，可见它递减，按平方和归一化后再作差就合法。",
         "understanding": "不能遗漏非负限制"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -128,7 +128,7 @@
       "four_dimensions": {
         "knowledge": "非负交叉项",
         "operation": "Σx≥1，恰一非零取等",
-        "discovery": null,
+        "discovery": "求最小值可直接拿条件跟 (Σxᵢ)² 比。每对不同下标的交叉系数都严格增大，除非两项乘积为零。因此要达到下界 1，只能留一个坐标，且其值为 1。",
         "understanding": "最小与最大机制不同"
       },
       "teaching_status": "research hypothesis; no student evidence"

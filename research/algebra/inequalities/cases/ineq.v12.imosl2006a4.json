@@ -102,7 +102,7 @@
       "four_dimensions": {
         "knowledge": "正分母",
         "operation": "S≥aᵢ+aⱼ",
-        "discovery": null,
+        "discovery": "将两侧都改写成差平方后，来自每一对的损失含相同分子。只需比较这一对的和与总和，故正数条件恰好管住倒数方向，也解释了只有两数时为什么恒等。",
         "understanding": "n≥3严格大于"
       },
       "teaching_status": "research hypothesis; no student evidence"

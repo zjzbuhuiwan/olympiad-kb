@@ -90,7 +90,7 @@
       "four_dimensions": {
         "knowledge": "和差化积；配方",
         "operation": "2t cos((A−B)/2)+1−2t²",
-        "discovery": null,
+        "discovery": "固定 C 时 A+B 随之固定，前两项余弦和含一个至多为 1 的角差因子。余下的 cos C 可用同一个半角正弦表示，于是只需配一个二次式。",
         "understanding": "等号角域可行"
       },
       "teaching_status": "research hypothesis; no student evidence"

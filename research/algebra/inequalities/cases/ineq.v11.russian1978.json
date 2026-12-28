@@ -109,7 +109,7 @@
       "four_dimensions": {
         "knowledge": "二元AM–GM",
         "operation": "4abST≤(S+abT)²",
-        "discovery": null,
+        "discovery": "现有上界控制的是 S+abT，目标需要乘积 ST。把 S 与 abT 的和平方，再减去两者差的平方，正好得到 4abST，也能读出取等要求 S=abT。",
         "understanding": "最后等号是两组总量相等。"
       },
       "teaching_status": "research hypothesis; no student evidence",
@@ -162,7 +162,7 @@
       "four_dimensions": {
         "knowledge": "二次配方；整数",
         "operation": "r(n−r)≤floor(n²/4)",
-        "discovery": null,
+        "discovery": "两个端点的同类配对贡献相同，只有异类配对带来额外增量，其系数为 (b−a)²/(ab)>0。故只要两类数量尽量接近，奇数时须保留一个的差距。",
         "understanding": "奇数n的最优常数比连续上界略小。"
       },
       "teaching_status": "research hypothesis; no student evidence",

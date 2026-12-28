@@ -138,7 +138,7 @@
       "four_dimensions": {
         "knowledge": "切比雪夫不等式",
         "operation": "Σu_iw_i≥Σu_iΣw_i/3=0",
-        "discovery": null,
+        "discovery": "各分子有正有负，逐项判正行不通。把分母倒数视作权重，它随分子一同增大，故正项相对得到更大权重。用同序乘积估计即可利用分子总和为零。",
         "understanding": "严格单调保证非全等时至少一对严格。"
       },
       "teaching_status": "research hypothesis; no student evidence",
@@ -174,7 +174,7 @@
       "four_dimensions": {
         "knowledge": "因式分解；正分母",
         "operation": "差值为非负平方×正因子",
-        "discovery": null,
+        "discovery": "在 1/3 处相切只管附近。先通分，切点的函数值和斜率都匹配，提示分子含 (3t−1)²。约出后还须核对 3t+1 与分母在整个区间均为正。",
         "understanding": "仅切线相切不能保证全域同向。"
       },
       "teaching_status": "research hypothesis; no student evidence",
@@ -209,7 +209,7 @@
       "four_dimensions": {
         "knowledge": "线性求和",
         "operation": "w(1/3)Σ(3a−1)=0",
-        "discovery": null,
+        "discovery": "分子之和为 3(a+b+c)−3=0，故从各个权重中减去同一常数不会改变总和。选 w(1/3) 作这个常数，减法后每项的两个因子在 1/3 处同时变号。",
         "understanding": "与切线证明同一局部界，不能计成第三种独立数学机制。"
       },
       "teaching_status": "research hypothesis; no student evidence",

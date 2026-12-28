@@ -63,7 +63,7 @@
       "four_dimensions": {
         "knowledge": "平方展开",
         "operation": "2E=Σ(aᵢ−aᵢ₊₁)²",
-        "discovery": null,
+        "discovery": "右端只看极差，故宜把左边变成各条边上的差。若每条边都写出差的平方，环上每个顶点恰好出现两次，交叉项也恰为相邻乘积的负两倍。",
         "understanding": "环首尾相接"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -98,7 +98,7 @@
       "four_dimensions": {
         "knowledge": "平方和比较",
         "operation": "合并同号差不减平方和",
-        "discovery": null,
+        "discovery": "奇数条边逐边估计会多算一条。环上无法处处严格起伏，可找两段同向的增量或含零的一对，合并后多出非负的 2uv，正好少算一条边。",
         "understanding": "与二值环构造互证"
       },
       "teaching_status": "research hypothesis; no student evidence"

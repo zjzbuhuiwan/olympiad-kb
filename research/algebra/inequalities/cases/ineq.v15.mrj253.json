@@ -95,7 +95,7 @@
       "four_dimensions": {
         "knowledge": "柯西；代数",
         "operation": "Σu/(1+u)=3−Σ1/(1+u)",
-        "discovery": null,
+        "discovery": "新变量的和固定为 1，分母 1+u 的总和也就固定为 4。把每项写成 1−1/(1+u)，即可用倒数和的下界控制原上界。取等时 u=v=w，而它们之比为 1∶a∶ab，故原三数全为 1。",
         "understanding": "等号返回原比例"
       },
       "teaching_status": "research hypothesis; no student evidence"

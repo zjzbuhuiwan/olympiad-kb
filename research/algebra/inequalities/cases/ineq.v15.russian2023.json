@@ -100,7 +100,7 @@
       "four_dimensions": {
         "knowledge": "正负数；抽屉",
         "operation": "三非零数至少两同号",
-        "discovery": null,
+        "discovery": "若三项都写成 |1+两数之积|，只需一个正积就能越过 1。三数都非零时只有两种符号，必能配出同号的一对。若新变量 d 是零，前两项本身就各为 1。",
         "understanding": "d=0另证"
       },
       "teaching_status": "research hypothesis; no student evidence"

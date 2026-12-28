@@ -88,7 +88,7 @@
       "four_dimensions": {
         "knowledge": "强归纳",
         "operation": "左右f≤2×S/2",
-        "discovery": null,
+        "discovery": "外层条件还会乘 2，因此传给左右子区间的边权总量必须各不超过 S/2。跨过半和的那条边单独留下，两侧才都能经归纳压到 S，空段用对角值零处理。",
         "understanding": "零长度用f(i,i)=0"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -105,7 +105,7 @@
       "four_dimensions": {
         "knowledge": "最大值",
         "operation": "2max≤2S",
-        "discovery": null,
+        "discovery": "中间那条边可能独占几乎全部权重，无须强求它也不超过半和。它本身就不超过 S，连同两侧各自的上界取最大值，恰好只需再付一个因子 2。",
         "understanding": "S=0也成立"
       },
       "teaching_status": "research hypothesis; no student evidence"

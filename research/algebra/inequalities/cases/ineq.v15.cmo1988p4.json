@@ -109,7 +109,7 @@
       "four_dimensions": {
         "knowledge": "锐常数；代入",
         "operation": "(1,1,2,√3,…)实现边界",
-        "discovery": null,
+        "discovery": "要判断严格号能否去掉，先让前三数恰成退化三角形，取 1、1、2，四次和 T=18。再逆推柯西取等，其余各项的平方须为 √T/√2=3，恰能同时卡住两步的边界。",
         "understanding": "不把严格条件改成≥"
       },
       "teaching_status": "research hypothesis; no student evidence"

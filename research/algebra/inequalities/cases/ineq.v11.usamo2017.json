@@ -135,7 +135,7 @@
       "four_dimensions": {
         "knowledge": "代入验证",
         "operation": "(2,2,0,0)",
-        "discovery": null,
+        "discovery": "最后一步要求奇偶位置和各为 2，单项余量又允许后一个数为 0 或 2。让相邻两格各放一个 2，余下全零，就能同时满足两组和的要求与局部等号。",
         "understanding": "零权重的项不必满足局部取等。"
       },
       "teaching_status": "research hypothesis; no student evidence",

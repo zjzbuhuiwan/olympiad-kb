@@ -108,7 +108,7 @@
       "four_dimensions": {
         "knowledge": "凸性；三角函数",
         "operation": "圆周扇区上2sin+2√3cos≤4",
-        "discovery": null,
+        "discovery": "圆心给出下界后，求上界可沿过待测点的弦把点推向圆周。三重对称把角限制在相邻顶点之间，三条弦的半角正弦于是都有确定的符号。",
         "understanding": "非全域以圆周代替需证明"
       },
       "teaching_status": "research hypothesis; no student evidence"

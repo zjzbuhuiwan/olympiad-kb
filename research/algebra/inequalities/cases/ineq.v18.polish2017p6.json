@@ -145,7 +145,7 @@
       "four_dimensions": {
         "knowledge": "非负性；乘法",
         "operation": "√(Aai)≥ai",
-        "discovery": null,
+        "discovery": "两条估计分别留下了根号和与另一列的最大项。相乘后交叉配对，让每个根号都乘上本列最大值的平方根，这个因子恰够把它放大到原项。",
         "understanding": "不需独立性假设"
       },
       "teaching_status": "research hypothesis; no student evidence"

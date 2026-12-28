@@ -73,7 +73,7 @@
       "four_dimensions": {
         "knowledge": "韦达；根与因式",
         "operation": "d<0且正根⇒a>0",
-        "discovery": null,
+        "discovery": "系数式的每一项都含三次首项系数，代入根与系数关系前先要判定除法方向。常数项等于 −a 乘三个正根之积，已知它为负，便能安全除以正数 a³。",
         "understanding": "除a³不反向"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -107,7 +107,7 @@
       "four_dimensions": {
         "knowledge": "平方和",
         "operation": "Σ(x−y)²(x+y)",
-        "discovery": null,
+        "discovery": "展开后 xyz 消失，剩下每个立方出现两次而每个 x²y 出现一次负号。按无序数对分配立方，恰好凑成 x³+y³−x²y−xy²，因式分解后根为正就保证各项非负。",
         "understanding": "根正保证系数正"
       },
       "teaching_status": "research hypothesis; no student evidence"

@@ -90,7 +90,7 @@
       "four_dimensions": {
         "knowledge": "匹配；计数",
         "operation": "剩余偶数链分成5对",
-        "discovery": null,
+        "discovery": "奇数圈不能直接两两配对，先找一个能单独给出强下界的位置。把单调三项中最大的那项抽出，剩下的链从端点开始配对，每对都仍是原来的邻居。",
         "understanding": "配对边仍是原邻边"
       },
       "teaching_status": "research hypothesis; no student evidence"

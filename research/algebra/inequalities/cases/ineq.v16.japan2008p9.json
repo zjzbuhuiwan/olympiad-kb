@@ -109,7 +109,7 @@
       "four_dimensions": {
         "knowledge": "递推",
         "operation": "−999递增到0再循环−1,0",
-        "discovery": null,
+        "discovery": "末项取 0 能使末端平方达到奇偶性允许的最小值。初项可取 −999，此后每步选加 1 的分支，恰在第 1000 项到零。剩余步数为偶数，用 0 到 −1 再回 0 的两步循环补齐。",
         "understanding": "验证每步绝对值"
       },
       "teaching_status": "research hypothesis; no student evidence"

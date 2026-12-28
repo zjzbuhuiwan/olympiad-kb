@@ -85,7 +85,7 @@
       "four_dimensions": {
         "knowledge": "平方展开；双重计数",
         "operation": "Σ差平方=5Σa²−(Σa)²",
-        "discovery": null,
+        "discovery": "最小间距能控制每一对的距离，已知的却是各点平方和。将所有差平方展开，交叉项恰合成总和的平方，便能把每对距离的下界与题设的 1 接起来。",
         "understanding": "平均值项决定尖锐性"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -102,7 +102,7 @@
       "four_dimensions": {
         "knowledge": "等差数列",
         "operation": "中心化等差列平方和1",
-        "discovery": null,
+        "discovery": "要让每对距离都恰是最小间距乘下标差，五数必须等距。又要消掉总和平方的损失，故把中点放在零，取 −2d、−d、0、d、2d，再由 10d²=1 定出间距。",
         "understanding": "间距达到界"
       },
       "teaching_status": "research hypothesis; no student evidence"

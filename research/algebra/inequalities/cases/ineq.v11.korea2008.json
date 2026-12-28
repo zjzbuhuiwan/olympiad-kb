@@ -125,7 +125,7 @@
       "four_dimensions": {
         "knowledge": "向量三角不等式；AM–GM",
         "operation": "向量和的两个坐标分别为Σu_i、Σi，平方后AM–GM",
-        "discovery": null,
+        "discovery": "分子是各向量长度之和的平方，分母却是第一坐标之和。先用向量和的长度把两个坐标总和同时留下，再把平方和压成两倍乘积，就能约去分母。",
         "understanding": "第一步将根式和变成整体可控对象。"
       },
       "teaching_status": "research hypothesis; no student evidence",

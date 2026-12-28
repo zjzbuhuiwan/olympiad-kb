@@ -111,7 +111,7 @@
       "four_dimensions": {
         "knowledge": "非负平方；求和",
         "operation": "Σ(i−c0)a_i²≥Σ(i−c0)b_i²=0",
-        "discovery": null,
+        "discovery": "让比较直线通过变号前最后一点及 (N,0)。因 aᵢ/(N−i) 非减，负权区原列不高于直线，正权区不低于直线，乘上权重后两边方向就一致了。",
         "understanding": "不需要整体逐项大于参考列"
       },
       "teaching_status": "research hypothesis; no student evidence"

@@ -24,9 +24,9 @@ class StudyTests(unittest.TestCase):
 
     def test_profiles(self):
         rows = list(study.profiles())
-        self.assertEqual(len(rows), 393)
-        self.assertEqual(sum(i["prerequisite_status"]=="ai_proposed" for i,_ in rows), 393)
-        self.assertEqual(sum(i["scope"]=="research_only" for i,_ in rows), 122)
+        self.assertEqual(len(rows), 668)
+        self.assertEqual(sum(i["prerequisite_status"]=="ai_proposed" for i,_ in rows), 668)
+        self.assertEqual(sum(i["scope"]=="research_only" for i,_ in rows), 397)
         self.assertEqual([len(i["followups"]) for i,_ in rows if i["followups"]], [5,5,5])
         self.assertEqual(cli("study","--status","unknown","--prerequisite","均值")["total"], 0)
         self.assertTrue(cli("study","--prerequisite","均值")["total"])
@@ -37,8 +37,8 @@ class StudyTests(unittest.TestCase):
         actual = cli("collection","filter","--tag","对称","--tag","分式","--limit","400")
         self.assertEqual({i["id"] for i in actual["items"]}, expected)
         self.assertTrue(expected)
-        self.assertEqual(len(study.candidates(researched=True)),122)
-        self.assertEqual(len(study.candidates(researched=False)),278)
+        self.assertEqual(len(study.candidates(researched=True)),397)
+        self.assertEqual(len(study.candidates(researched=False)),3)
 
     def test_reverse_candidate_does_not_change_identity(self):
         row = study.candidates(source_id="加试:418",verdict="same_statement")[0]

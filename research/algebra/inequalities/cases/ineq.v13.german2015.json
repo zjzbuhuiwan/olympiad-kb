@@ -75,7 +75,7 @@
       "four_dimensions": {
         "knowledge": "齐次性；紧集",
         "operation": "xyz=1，p子水平有界",
-        "discovery": null,
+        "discovery": "同倍缩放让两边同倍变化，故可固定乘积为 1。全 1 已给出函数值 2，只需在 F≤2 中找最小值。于是三数都不超过 6，又由乘积知都至少为 1/36，极小点不会逃到边界。",
         "understanding": "开域不能直接使用闭集极值定理"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -111,7 +111,7 @@
       "four_dimensions": {
         "knowledge": "导数；单调性",
         "operation": "f的对数导数符号由4u−1决定",
-        "discovery": null,
+        "discovery": "两数相等后取第三数与它们的比 u，固定乘积就能消去尺度。对正函数取对数求导可把分母的幂拆开。导数中的 (u−1)² 不改变符号，故应检查 1/4 而非停在全等点。",
         "understanding": "u=1孤立零不改变单调性"
       },
       "teaching_status": "research hypothesis; no student evidence"

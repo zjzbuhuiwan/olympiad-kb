@@ -76,7 +76,7 @@
       "four_dimensions": {
         "knowledge": "AM–GM",
         "operation": "平均(y_i)≥几何平均(y_i)=(n!)^(1/n)/G_n",
-        "discovery": null,
+        "discovery": "从目标中的 (n!)^(1/n)/Gₙ 反推，把它写成 i/xᵢ 的几何平均。前一步控制的是 Aₙ 乘这列数的算术平均，把后者换小仍保留原上界。",
         "understanding": "两个平均不等式的方向须一致。"
       },
       "teaching_status": "research hypothesis; no student evidence",

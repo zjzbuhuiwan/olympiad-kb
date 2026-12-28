@@ -91,7 +91,7 @@
       "four_dimensions": {
         "knowledge": "线性方程；乘子条件",
         "operation": "x₀=2bp/Δ等",
-        "discovery": null,
+        "discovery": "在候选点给 x 加一点、从 y 减去同样的量，若两项的一次变化系数不同，总有一边能增加目标。故三系数应相等，联立和为 1 求出 x₀=2bp/Δ 等，三角形条件保证它们全正。",
         "understanding": "正且和1"
       },
       "teaching_status": "research hypothesis; no student evidence"

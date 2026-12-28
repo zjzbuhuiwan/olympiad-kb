@@ -86,7 +86,7 @@
       "four_dimensions": {
         "knowledge": "外接圆面积公式",
         "operation": "16K²R²Σ1/(a³b³)=Σa²/(bc)",
-        "discovery": null,
+        "discovery": "左边各项的分母只有两个一次因子，权乘积却有两个三次因子。把 4KR 换成 abc 后，平方恰好分别抵消两次幂，并给未入权的第三条边补上平方。",
         "understanding": "平方前两侧非负"
       },
       "teaching_status": "research hypothesis; no student evidence"

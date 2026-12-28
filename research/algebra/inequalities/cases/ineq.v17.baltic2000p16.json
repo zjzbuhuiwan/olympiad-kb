@@ -90,7 +90,7 @@
       "four_dimensions": {
         "knowledge": "距离；线段等号",
         "operation": "AB+BC≥AC",
-        "discovery": null,
+        "discovery": "两个根式都含 b，目标却只剩 a 和 c，像是经过公共点的折线。由交叉项反推两次夹角各为六十度，首尾夹角一百二十度正好给右端。",
         "understanding": "等号要求B在线段内"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -107,7 +107,7 @@
       "four_dimensions": {
         "knowledge": "线性坐标",
         "operation": "b=ac/(a+c)",
-        "discovery": null,
+        "discovery": "三角不等式取等还要保证公共点在线段内部。把 B 写成 A 与 C 的凸组合，虚部先定出 C 的系数，再用实部求 b 并核对系数在零与一之间。",
         "understanding": "正数保证线段参数在(0,1)"
       },
       "teaching_status": "research hypothesis; no student evidence"

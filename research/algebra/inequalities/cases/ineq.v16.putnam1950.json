@@ -86,7 +86,7 @@
       "four_dimensions": {
         "knowledge": "区间交",
         "operation": "偶数中位区间，奇数额外距离0",
-        "discovery": null,
+        "discovery": "各对距离之和要同时最小，所选点便须属于每一个配对区间。首尾向内配出的区间层层包含，只需看最内一层。奇数个点还剩一项距离，必须选在那个点上，重合也不影响结论。",
         "understanding": "重复点允许"
       },
       "teaching_status": "research hypothesis; no student evidence"

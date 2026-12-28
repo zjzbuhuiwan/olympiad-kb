@@ -54,7 +54,7 @@ class V23(unittest.TestCase):
   ops=[o for c in C.values() for o in c['operations']]
   self.assertEqual(len(ops),723)
   self.assertTrue(all('four_dimensions' in o for o in ops))
-  self.assertEqual(sum(all(o['four_dimensions'].get(k) for k in ('knowledge','operation','discovery','understanding')) for o in ops),468)
+  self.assertEqual(sum(all(o['four_dimensions'].get(k) for k in ('knowledge','operation','discovery','understanding')) for o in ops),723)
  def test_snapshot(self):
   sys.path.insert(0,str(ROOT/'tools'))
   import build_release,build_database

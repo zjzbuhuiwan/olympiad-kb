@@ -88,7 +88,7 @@
       "four_dimensions": {
         "knowledge": "AM-GM；双重计数",
         "operation": "每个aⱼ出现n次，总指数1",
-        "discovery": null,
+        "discovery": "希望把分母积压到常数乘分子积，可以先数每个 aⱼ 在所有分母中出现几次。它只在自己的分母里缺席，其余 n 次各贡献 1/n 次幂，乘完恰好一次。n=1 时每组只有一项，恒等。",
         "understanding": "n=1的单元素均值恒等"
       },
       "teaching_status": "research hypothesis; no student evidence"

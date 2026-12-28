@@ -90,7 +90,7 @@
       "four_dimensions": {
         "knowledge": "韦达",
         "operation": "s=0，分母=−t",
-        "discovery": null,
+        "discovery": "公共三次式里还含未知的总和 s，但二次项恰好缺失。三个给定数互异，已经占满全部根，故 s=0。于是 y+z=−x，若 a=0 会出现零根，清分母时必须排除它。",
         "understanding": "零根不可接受"
       },
       "teaching_status": "research hypothesis; no student evidence"

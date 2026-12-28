@@ -81,7 +81,7 @@
       "four_dimensions": {
         "knowledge": "复数模",
         "operation": "∏(1+xⱼ²)=A²+B²",
-        "discovery": null,
+        "discovery": "左边每个因子都能拆成一对共轭因子。将所有形如 1+ixⱼ 的因子相乘得 A+iB，另一半自动是 A−iB，乘回去便消掉虚部。",
         "understanding": "模的乘法性"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -98,7 +98,7 @@
       "four_dimensions": {
         "knowledge": "平方差",
         "operation": "A²+B²−2|AB|=(|A|−|B|)²",
-        "discovery": null,
+        "discovery": "目标中的绝对值提示先把 A、B 都换成模，平方和并不改变。补出两倍乘积后只剩模之差的平方，也就能看出取等只要求两者等模。",
         "understanding": "完整等号条件"
       },
       "teaching_status": "research hypothesis; no student evidence"

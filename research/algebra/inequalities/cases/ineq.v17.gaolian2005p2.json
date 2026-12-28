@@ -159,7 +159,7 @@
       "four_dimensions": {
         "knowledge": "AM-GM；立方和",
         "operation": "1/√(XY)≤(1/X+1/Y)/2，负号反向",
-        "discovery": null,
+        "discovery": "负项需要上界。把根号的倒数看成两个倒数的几何平均，放大为算术平均后，每个分母都能与交换下标的项配成一对，分子立方和恰能约去它。",
         "understanding": "等号要求各余切相等"
       },
       "teaching_status": "research hypothesis; no student evidence"

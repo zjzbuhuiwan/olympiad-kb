@@ -131,7 +131,7 @@
       "four_dimensions": {
         "knowledge": "平均；Parseval",
         "operation": "n min≤Σ差²≤MΣ模²",
-        "discovery": null,
+        "discovery": "正交展开能处理整圈的差平方和，单条最短边却没有频率分解的便利。先用平均值控制最小值，并记住要使这一步不损失，构造时每条边必须等长。",
         "understanding": "最大频率系数依赖奇偶"
       },
       "teaching_status": "research hypothesis; no student evidence"

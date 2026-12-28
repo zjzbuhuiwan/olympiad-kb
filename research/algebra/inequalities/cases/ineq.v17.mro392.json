@@ -90,7 +90,7 @@
       "four_dimensions": {
         "knowledge": "平方差；正因子",
         "operation": "s²≥3q；q²≥3sXYZ",
-        "discovery": null,
+        "discovery": "旁切圆与高的分母都含面积。用切线长消去它们，再令 q=XY+YZ+ZX，两端分别要求比较 s² 与 3q、q² 与 3sXYZ。后者其实是对 XY、YZ、ZX 再做一遍前者。",
         "understanding": "右界平方前均正"
       },
       "teaching_status": "research hypothesis; no student evidence"

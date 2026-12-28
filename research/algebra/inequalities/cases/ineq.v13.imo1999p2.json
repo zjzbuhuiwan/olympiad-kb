@@ -135,7 +135,7 @@
       "four_dimensions": {
         "knowledge": "立方展开",
         "operation": "ab[3(a+b)T−a²−b²]>0",
-        "discovery": null,
+        "discovery": "总和固定，试把 a,b 合到一个位置，会丢掉两者间的 ab(a²+b²)。对外的一次项不变，立方项却多出 3ab(a+b)T。要使收益盖过损失，就选最小两正项，让其余和 T 至少为 b。",
         "understanding": "保持S"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -153,7 +153,7 @@
       "four_dimensions": {
         "knowledge": "二次函数；AM-GM",
         "operation": "p(S²−2p)≤S⁴/8",
-        "discovery": null,
+        "discovery": "每合并一次便少一个正项，但只剩两项时，对外收益消失，不能再合并。此时用积 p 表示对称式，配成 S⁴/8−2(p−S²/4)²，顶点恰对应两项相等。",
         "understanding": "严格调整确定等号"
       },
       "teaching_status": "research hypothesis; no student evidence"

@@ -77,7 +77,7 @@
       "four_dimensions": {
         "knowledge": "逆序数；有限排序",
         "operation": "相邻交换有限终止于非增排列",
-        "discovery": null,
+        "discovery": "若只知道交换一次不增，还要保证能走到目标排列。每次只交换相邻的逆序对，其他元素和这两项形成的逆序总数不变，故逆序数恰减一，过程必停。",
         "understanding": "局部改善如何推出全局最优。"
       },
       "teaching_status": "research hypothesis; no student evidence",

@@ -77,7 +77,7 @@
       "four_dimensions": {
         "knowledge": "乘法不等式；严格性",
         "operation": "至少一项严格且各因子正",
-        "discovery": null,
+        "discovery": "看到目标中指数 k 等于倒数和，就让每个因子贡献指数 1/aᵢ。连乘时各项为正，只需找一个 aᵢ>1 使二项式展开多出严格正项，就能排除全部正根。",
         "understanding": "求无正根等价于在正轴上建立严格符号。"
       },
       "teaching_status": "research hypothesis; no student evidence",

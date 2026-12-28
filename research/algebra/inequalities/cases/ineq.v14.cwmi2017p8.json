@@ -113,7 +113,7 @@
       "four_dimensions": {
         "knowledge": "一元单调；等号",
         "operation": "c₁=c₂=1，cₘ严格增(m≥2)",
-        "discovery": null,
+        "discovery": "以最大元断开后，各段长度不同，须用长段的系数统住短段。当 m≥2，把 4cₘ² 写成 m+1+1/(m−1) 即看出增势，单项另算。再让其余各项同为 t，反推 M=√(m−1)t 检验常数。",
         "understanding": "比较子问题规模"
       },
       "teaching_status": "research hypothesis; no student evidence"

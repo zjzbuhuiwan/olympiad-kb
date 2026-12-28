@@ -107,7 +107,7 @@
       "four_dimensions": {
         "knowledge": "极限",
         "operation": "任意ε选择上述N",
-        "discovery": null,
+        "discovery": "只找出任意小的某一项还不能保证收敛。选 N 时要求 x_N 与 1/N 同时小于 ε，随后每一步都是两个非负小量作差再取绝对值，故整个尾段都被 1/N 控住。",
         "understanding": "不要求单调"
       },
       "teaching_status": "research hypothesis; no student evidence"

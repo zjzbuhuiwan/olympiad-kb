@@ -76,7 +76,7 @@
       "four_dimensions": {
         "knowledge": "等比数列；单调性",
         "operation": "负轴函数负，正轴递增",
-        "discovery": null,
+        "discovery": "比较多项式前须知道根落在哪段。负数代入会交替变号，令 t=−s 后把等比和乘以 1+s，余下各项同为负。正轴上各幂都递增，再用两式差的正零点 9/10 试值。",
         "understanding": "不能直接假设根正"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -111,7 +111,7 @@
       "four_dimensions": {
         "knowledge": "严格单调函数",
         "operation": "G(u)<G(v)",
-        "discovery": null,
+        "discovery": "既然两式都要达到 8，就把第一式的根 u 送入第二式。已知 u 小于两图像相交的 9/10，故 G(u) 还差一截才到 8，沿递增的 G 只能向右找到 v。",
         "understanding": "比较函数值而非直接比较系数"
       },
       "teaching_status": "research hypothesis; no student evidence"

@@ -135,7 +135,7 @@
       "four_dimensions": {
         "knowledge": "柯西",
         "operation": "Σ1/(2−a_i)≥n²/(2n−1)",
-        "discovery": null,
+        "discovery": "原式先经同序估计留下倒数和。目标分母 2n−1 恰是各个 2−aᵢ 的总和，提示将两列互为倒数的正数开方后用柯西，使分子成为 n²。",
         "understanding": "分母和由条件固定。"
       },
       "teaching_status": "research hypothesis; no student evidence",
@@ -169,7 +169,7 @@
       "four_dimensions": {
         "knowledge": "柯西",
         "operation": "由Σ(2−a_i)=2n−1得到界",
-        "discovery": null,
+        "discovery": "拆成常数和倒数项后，要补回减掉的 n，先把目标改写成 2Σ1/(2−aᵢ)≥2n²/(2n−1)。这样正好能看出右边来自分母求和的柯西下界。",
         "understanding": "等号对应所有分母相等。"
       },
       "teaching_status": "research hypothesis; no student evidence",
@@ -204,7 +204,7 @@
       "four_dimensions": {
         "knowledge": "线性求和",
         "operation": "Σ(a_i−m)=0",
-        "discovery": null,
+        "discovery": "单项不一定大于均值点处的函数值，但允许保留同一倍数的一次偏差。因为 m 取全体平均，求和时正负偏差恰好抵消，只留下非负的二次余项。",
         "understanding": "局部取等全局可同时达到。"
       },
       "teaching_status": "research hypothesis; no student evidence",

@@ -67,7 +67,7 @@
       "four_dimensions": {
         "knowledge": "循环对称；排序",
         "operation": "通过循环移位令a最大",
-        "discovery": null,
+        "discovery": "原式每项都带有前后次序，交换两个字母会使循环方向反转。分解后只需让 a−b 与 a−c 同号，故只把最大边轮换到首位，不要求 b、c 谁大。",
         "understanding": "并不具有全对称性"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -102,7 +102,7 @@
       "four_dimensions": {
         "knowledge": "非负乘积",
         "operation": "首项迫使b=c，再由第二项迫使a=b",
-        "discovery": null,
+        "discovery": "严格三角形不等式使两项的边长因子都不为零。先看带平方的一项，它为零就有 b=c，此时另一项中的两个差相同，再令其为零便锁定三边相等。",
         "understanding": "严格三角形必要"
       },
       "teaching_status": "research hypothesis; no student evidence"

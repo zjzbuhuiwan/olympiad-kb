@@ -100,7 +100,7 @@
       "four_dimensions": {
         "knowledge": "极限；线性估计",
         "operation": "a+b+2c/n≤1；c→0⁺",
-        "discovery": null,
+        "discovery": "两个含最短边的根式各只用掉 c/n，故相加后能由周长控制。要看为何常数不能降低，让 c 趋零并取 a=b=(1−c)/2，三角形保持非退化且各处损失同时趋零。",
         "understanding": "上确界不一定达到"
       },
       "teaching_status": "research hypothesis; no student evidence"

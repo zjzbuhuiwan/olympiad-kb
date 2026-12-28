@@ -81,7 +81,7 @@
       "four_dimensions": {
         "knowledge": "等差数列",
         "operation": "3+6+…+99=1683",
-        "discovery": null,
+        "discovery": "每组三个位置只取中间下标作下界。选 3 的倍数作中心，末组恰能用上 100 号位置。中心依次从 3 到 99 共 33 个，平均为 51，故下界是 1683。",
         "understanding": "33项"
       },
       "teaching_status": "research hypothesis; no student evidence"

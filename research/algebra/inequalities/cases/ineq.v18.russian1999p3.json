@@ -88,7 +88,7 @@
       "four_dimensions": {
         "knowledge": "正底数；幂函数单调",
         "operation": "sign(x^k−1)=sign(x−1)",
-        "discovery": null,
+        "discovery": "由 xyz=1，原差等于 (1−x)(1−y)(1−z)。把变量分别换成 k 次幂后乘积依然为 1，每个因子的符号也不变，因此原差和新差同号，等号亦保留。",
         "understanding": "不是直接对原和式乘方"
       },
       "teaching_status": "research hypothesis; no student evidence"

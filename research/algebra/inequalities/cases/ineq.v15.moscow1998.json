@@ -86,7 +86,7 @@
       "four_dimensions": {
         "knowledge": "零乘积性质",
         "operation": "任一因子为零，反向也成立",
-        "discovery": null,
+        "discovery": "结论允许任意一个变量等于 1/2，恰好对应三个一次因子的零点。分解后不必除掉其中任何一个因子，否则会丢掉一整类解。反过来只要有一项为 1/2，等式就自动满足。",
         "understanding": "整个解集并集"
       },
       "teaching_status": "research hypothesis; no student evidence"

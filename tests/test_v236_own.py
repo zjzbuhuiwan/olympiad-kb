@@ -169,7 +169,7 @@ class Batch08(unittest.TestCase):
             return json.loads(subprocess.check_output([sys.executable, "kb.py", "study", "--gaps", *args],cwd=ROOT))
         out = cli("pending","--scope","lecture_discovery","--limit","1")
         self.assertEqual((out["total"], len(out["items"])),(28,1))
-        self.assertEqual(cli("pending","--scope","research_only")["total"],275)
+        self.assertEqual(cli("pending","--scope","research_only")["total"],0)
         self.assertEqual(cli("pending","--id","lecture24.algebra100.043")["total"],0)
         self.assertEqual(cli("prerequisites","--scope","research_only")["total"],0)
 

@@ -74,7 +74,7 @@
       "four_dimensions": {
         "knowledge": "单调性；计数",
         "operation": "F=Σ(n−i)f(xᵢ)",
-        "discovery": null,
+        "discovery": "f 在非负半轴递增，每对较小的输入就决定了贡献。按升序排好后，固定左端 i，右端有 n−i 种选法。即使两值相同，按位置计数也只算一次。",
         "understanding": "f在非负轴增"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -109,7 +109,7 @@
       "four_dimensions": {
         "knowledge": "单调数列",
         "operation": "不同正值种数严格减少；比较Fₖ",
-        "discovery": null,
+        "discovery": "移到合法区间的端点时，必有一组降到零或与邻组合并，故可数正值种数来保证停止。剩下 k 个相等正项后，只看 (k−1) 与 1−1/k 都随 k 增大即可。",
         "understanding": "严格凸排除旧构型最优"
       },
       "teaching_status": "research hypothesis; no student evidence"

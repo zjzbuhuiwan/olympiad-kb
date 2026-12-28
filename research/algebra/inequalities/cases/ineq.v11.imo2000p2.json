@@ -96,7 +96,7 @@
       "four_dimensions": {
         "knowledge": "有序实数；因式分解",
         "operation": "(x−y)²(x+y−z)+z(z−x)(z−y)≥0",
-        "discovery": null,
+        "discovery": "差式已对称，排序后只有中间数 y 对应的项可能为负。两大数对应的项都含 x−y，提取后又出现一个 x−y，恰把这个负项并进了平方。",
         "understanding": "正变量条件使等号仅全等。"
       },
       "teaching_status": "research hypothesis; no student evidence",

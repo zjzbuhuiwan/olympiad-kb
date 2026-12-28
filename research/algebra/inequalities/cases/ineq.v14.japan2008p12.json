@@ -111,7 +111,7 @@
       "four_dimensions": {
         "knowledge": "递推；等比数列",
         "operation": "M_s=3(1+M_{s−3}),M_7=22",
-        "discovery": null,
+        "discovery": "能把首项整理成 3，就可从每个前缀积中提取 3，单独的首项给出括号中的 1。反过来把 3 接在最优余列前才保证可达。2008 每次减 3，首次小于 8 正好到 7。",
         "understanding": "上界和构造下界都要证"
       },
       "teaching_status": "research hypothesis; no student evidence"

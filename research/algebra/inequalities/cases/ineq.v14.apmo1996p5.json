@@ -88,7 +88,7 @@
       "four_dimensions": {
         "knowledge": "平方根凹性；AM-GM",
         "operation": "√(x+y)≥(√2x+√2y)/2",
-        "discovery": null,
+        "discovery": "换元后 x+y 恰是 2x 与 2y 的平均，先对这两个数用根号的凹性。循环相加时每个根号出现两次，正好抵消系数 1/2。三处都取等就要求 x=y=z。",
         "understanding": "严格凹性等号"
       },
       "teaching_status": "research hypothesis; no student evidence"

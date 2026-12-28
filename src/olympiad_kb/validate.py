@@ -282,6 +282,11 @@ def run(mode: str = "dev"):
         study.verify()
     except (KeyError, ValueError, OSError) as exc:
         errors.append("study cross-reference: " + str(exc))
+    from . import algebra
+    try:
+        algebra.verify()
+    except (KeyError, ValueError, OSError, TypeError, IndexError) as exc:
+        errors.append("algebra transfer: " + str(exc))
     _cv = collection_stage.verify()
     if not _cv["ok"]:
         errors.extend("staged collection: " + e for e in _cv["errors"][:20])

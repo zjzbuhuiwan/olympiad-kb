@@ -112,7 +112,7 @@
       "four_dimensions": {
         "knowledge": "非负数；前缀和",
         "operation": "Σ_{i≤j}a_i S_i≤S_j²",
-        "discovery": null,
+        "discovery": "换序后右边留给 aⱼ² 的系数是 Sⱼ²。把它拆成 SⱼΣ_{i≤j}aᵢ 再与左边对照，只须将每个较早的前缀 Sᵢ 放大到 Sⱼ，非负性同时保证方向正确。",
         "understanding": "若a_i可负，前缀和不再单调。"
       },
       "teaching_status": "research hypothesis; no student evidence",

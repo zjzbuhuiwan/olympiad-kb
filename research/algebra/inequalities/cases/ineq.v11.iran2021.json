@@ -131,7 +131,7 @@
       "four_dimensions": {
         "knowledge": "AM–GM",
         "operation": "(a+c)(b+d)≤4",
-        "discovery": null,
+        "discovery": "线性估计后只剩循环相邻积。把含 a 的两项并在一起，含 c 的两项也会提出同一个 b+d。奇偶两组的和固定为 4，故其乘积至多为 4。",
         "understanding": "局部等号已强制所有变量1。"
       },
       "teaching_status": "research hypothesis; no student evidence",

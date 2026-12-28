@@ -107,7 +107,7 @@
       "four_dimensions": {
         "knowledge": "严格凸函数",
         "operation": "β=α；原前缀必须取最大前缀",
-        "discovery": null,
+        "discovery": "指数切线取等只说明排序后逐项相同。要判断原序列，注意任意 k 项的乘积不超过最大的 k 项之积，而题设要求原前缀至少这么大，故每个前缀都取等，相邻相除即可还原。",
         "understanding": "重排相等还需还原原约束"
       },
       "teaching_status": "research hypothesis; no student evidence"

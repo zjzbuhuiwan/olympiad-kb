@@ -106,7 +106,7 @@
       "four_dimensions": {
         "knowledge": "连乘相消",
         "operation": "∏k^k/(k−1)^(k−1)=n^n",
-        "discovery": null,
+        "discovery": "目标只留下末项 nⁿ，先把局部常数写成相邻两项 kᵏ 与 (k−1)^(k−1) 的商。从 k=2 起连乘，首个分母是 1，中间各项全约掉，变量因子也恰好乘成 1。",
         "understanding": "系数相消是局部设计成功的关键。"
       },
       "teaching_status": "research hypothesis; no student evidence",
@@ -129,7 +129,7 @@
       "four_dimensions": {
         "knowledge": "AM–GM等号；阶乘",
         "operation": "若全取等则∏a_k=1/(n−1)!<1",
-        "discovery": null,
+        "discovery": "每一步均值都可能取等，要找严格性就把各行的等号条件同时列出。它们会指定全部变量，此时只需核对乘积，n≥3 正好保证其中至少有一个值小于 1。",
         "understanding": "严格性不能由某一局部式直接断言。"
       },
       "teaching_status": "research hypothesis; no student evidence",

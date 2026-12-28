@@ -59,7 +59,7 @@
       "four_dimensions": {
         "knowledge": "代入；一次不等式",
         "operation": "全等代入给m≥27",
-        "discovery": null,
+        "discovery": "常数 m 对所有正数组都须有效，先代入对称且符合总和的全等组。此时立方和为 1/9，右端为 3，给出候选下限 27，还需检验其他数组是否也足够。",
         "understanding": "必要性不足以证明可行。"
       },
       "teaching_status": "research hypothesis; no student evidence",

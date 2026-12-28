@@ -81,7 +81,7 @@
       "four_dimensions": {
         "knowledge": "配方",
         "operation": "t(1−t)≤1/4",
-        "discovery": null,
+        "discovery": "两个相邻乘积共用的上界只依赖中间两项之和 t，配方可知 t=1/2 最好。再让 1/2 与 0 交替排列，既不违反任一三项限制，又让每组都达到 1/4。",
         "understanding": "t∈[0,1]"
       },
       "teaching_status": "research hypothesis; no student evidence"

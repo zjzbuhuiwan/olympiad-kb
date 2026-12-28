@@ -79,7 +79,7 @@
       "four_dimensions": {
         "knowledge": "幂函数；不等式",
         "operation": "a,b>1",
-        "discovery": null,
+        "discovery": "准备用同一个幂函数减去自变量来比较两根，先看它在哪一段递增。若 a≤1，则 aⁿ≤1<a+1。再用 a>1 排除 b≤1，两根就都落在可直接比较的区间。",
         "understanding": "全实域不一定单调"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -114,7 +114,7 @@
       "four_dimensions": {
         "knowledge": "严格单调",
         "operation": "F(a)>F(b)⇒a>b",
-        "discovery": null,
+        "discovery": "两个方程的指数相差一倍，先将 aⁿ=a+1 平方，就能在两边同时计算 t²ⁿ−t。代入 b 时只剩 3a，因而作差只含 a，化成 (a−1)² 后由 a>1 知严格为正。",
         "understanding": "无需计算根"
       },
       "teaching_status": "research hypothesis; no student evidence"

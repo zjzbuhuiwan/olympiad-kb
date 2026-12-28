@@ -110,7 +110,7 @@
       "four_dimensions": {
         "knowledge": "平方差；韦达",
         "operation": "p²>3q",
-        "discovery": null,
+        "discovery": "将目标平方并除以 (S+T)²，出现根和的平方与三倍两两乘积和。两者之差恰是三组差平方和的一半。三个根分别落在互不相交的区间，这比同号更直接地保证了严格性。",
         "understanding": "互异产生严格"
       },
       "teaching_status": "research hypothesis; no student evidence"

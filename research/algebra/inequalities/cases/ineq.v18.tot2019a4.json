@@ -109,7 +109,7 @@
       "four_dimensions": {
         "knowledge": "整数序列",
         "operation": "1≤bn≤k²且非减",
-        "discovery": null,
+        "discovery": "要把某一段长度上的改进传给任意长段，先用该长度把整段分块。几何衰减给出与段长无关的界，再向左添项保留最大值，非减的整数上界序列便只能跳升有限次。",
         "understanding": "有界实序列不必最终恒定"
       },
       "teaching_status": "research hypothesis; no student evidence"

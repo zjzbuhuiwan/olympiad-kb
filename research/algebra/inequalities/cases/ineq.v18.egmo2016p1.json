@@ -88,7 +88,7 @@
       "four_dimensions": {
         "knowledge": "平方单调；非负性",
         "operation": "a≤b≤c⇒a²+b²≤2bc",
-        "discovery": null,
+        "discovery": "两端分别取最小和最大，允许比较不同的相邻对。找到单调三项后，以中间项的两倍平方为共同标尺，就能连接较小一侧的平方和与较大一侧的乘积。",
         "understanding": "局部两条边足以控制全局极值"
       },
       "teaching_status": "research hypothesis; no student evidence"

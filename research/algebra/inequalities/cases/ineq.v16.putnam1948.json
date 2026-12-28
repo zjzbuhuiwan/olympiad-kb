@@ -114,7 +114,7 @@
       "four_dimensions": {
         "knowledge": "复数共轭；倍角",
         "operation": "模平方变余弦和",
-        "discovery": null,
+        "discovery": "单位圆上共轭就是倒数。把模平方写成原式乘共轭，每一对相反次数都能合成余弦，三角倍角公式就把优化范围压到一个闭区间。",
         "understanding": "使用共轭z=1/z"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -166,7 +166,7 @@
       "four_dimensions": {
         "knowledge": "单位根",
         "operation": "Q零点在单位圆为两非平凡三次单位根",
-        "discovery": null,
+        "discovery": "模平方给出上界后，关键是它能否达到。先排除根在圆外的因子 2−z，再把 1+z+z² 乘 z−1。所得三次方程只需剔除补入的根 1。",
         "understanding": "z=2不在域"
       },
       "teaching_status": "research hypothesis; no student evidence"

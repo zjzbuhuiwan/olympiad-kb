@@ -90,7 +90,7 @@
       "four_dimensions": {
         "knowledge": "Apollonius；行列式",
         "operation": "K′=3K/4；Σm²=3Σa²/4",
-        "discovery": null,
+        "discovery": "左端用中线，右端却用原三角形的面积和边长平方和。为使两边属于同一个三角形，先用重心向量算面积比例，再用中线公式求平方和比例。",
         "understanding": "面积比例需正确"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -107,7 +107,7 @@
       "four_dimensions": {
         "knowledge": "Hadwiger–Finsler",
         "operation": "2Σm_am_b≥Σm²+4√3K′",
-        "discovery": null,
+        "discovery": "把原式乘 3，右边变成 (3/4)Σa²+4√3·(3K/4)，正好是中线三角形的边长平方和加上 4√3 倍面积，由此辨认要用的加强不等式。",
         "understanding": "等号还原"
       },
       "teaching_status": "research hypothesis; no student evidence"

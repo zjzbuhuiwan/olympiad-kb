@@ -80,7 +80,7 @@
       "four_dimensions": {
         "knowledge": "有限求和交换",
         "operation": "ΣΣaᵢaⱼt^(i+j−2)=P²",
-        "discovery": null,
+        "discovery": "单看 aᵢaⱼ 不能判断符号。把指数 i+j−2 拆成 (i−1)+(j−1)，两层求和便各自给出同一个多项式，负系数也不妨碍整体成为平方。",
         "understanding": "负系数也可处理"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -98,7 +98,7 @@
       "four_dimensions": {
         "knowledge": "连续函数；多项式",
         "operation": "P≡0",
-        "discovery": null,
+        "discovery": "要从面积为零回到系数，先反问 P 能否在某点非零。若能，连续性使附近一段上的平方有正下界，积分就为正。故区间上处处为零，进而各系数皆零。",
         "understanding": "不能仅从某个积分点取零推结论"
       },
       "teaching_status": "research hypothesis; no student evidence"

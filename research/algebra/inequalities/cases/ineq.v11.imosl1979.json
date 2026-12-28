@@ -78,7 +78,7 @@
       "four_dimensions": {
         "knowledge": "非负和；必要条件",
         "operation": "k(k²−a)²x_k=0；若x_j>0则a=j²",
-        "discovery": null,
+        "discovery": "若某个 xⱼ 为正，它在三个方程中都有贡献。合成的平方和为零且各项非负，迫使这个位置的平方因子为零。正 a 又保证至少存在一个这样的位置。",
         "understanding": "非负权不能省。"
       },
       "teaching_status": "research hypothesis; no student evidence",
@@ -95,7 +95,7 @@
       "four_dimensions": {
         "knowledge": "代入验证",
         "operation": "x_j=j满足三式",
-        "discovery": null,
+        "discovery": "必要条件已把正权限制在唯一位置 j，构造时便只留 xⱼ。第一式给 jxⱼ=j²，后面每升两次幂就多乘 j²=a，因而另两式自动满足。",
         "understanding": "必要值域与实际可行性分开。"
       },
       "teaching_status": "research hypothesis; no student evidence",

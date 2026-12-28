@@ -183,7 +183,7 @@
       "four_dimensions": {
         "knowledge": "归纳法",
         "operation": "n减1至1",
-        "discovery": null,
+        "discovery": "右端所有平方都共用最小值 a，所以删点要保留 a，才能只扣掉一项。删最大元恰好合适。只剩两点时左右邻居虽重合，接回的是同一点的自比，仍可归到一项。",
         "understanding": "n=2时p=q也可用"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -236,7 +236,7 @@
       "four_dimensions": {
         "knowledge": "正分母",
         "operation": "t²/(1+t)≤t²",
-        "discovery": null,
+        "discovery": "估计里有两次放松，逐一追交叉项的等号很费力。直接看最后一步，t² 与 t²/(1+t) 相差 t³/(1+t)，任何一个正偏差就足以排除等号。",
         "understanding": "非零t严格"
       },
       "teaching_status": "research hypothesis; no student evidence"

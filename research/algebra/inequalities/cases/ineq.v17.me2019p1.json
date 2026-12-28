@@ -92,7 +92,7 @@
       "four_dimensions": {
         "knowledge": "三角恒等式；Jensen；AM-GM",
         "operation": "p∈[0,1/8]",
-        "discovery": null,
+        "discovery": "两个括号相加为 3，只需要确定其中一项的变化范围。三角形的余弦平方和可用余弦积表示，角域保证乘积非负，上端再用角和固定来找。",
         "understanding": "允许直角"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -109,7 +109,7 @@
       "four_dimensions": {
         "knowledge": "二次函数",
         "operation": "2−2p−4p²递减",
-        "discovery": null,
+        "discovery": "只看两个和的总和会误把均分当成可行。换成余弦积后，二次式的顶点在可行范围左侧，于是只需检查直角和等边两个端点能否由原变量取到。",
         "understanding": "最大等号p=0不要求另两数都1"
       },
       "teaching_status": "research hypothesis; no student evidence"

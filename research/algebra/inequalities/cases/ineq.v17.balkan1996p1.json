@@ -107,7 +107,7 @@
       "four_dimensions": {
         "knowledge": "Euler不等式",
         "operation": "R≥2r；根号非负",
-        "discovery": null,
+        "discovery": "目标是长度上界，平方后更适合代入重心公式。但最后必须确保右端可以开方，R≥2r 既保证根号有意义，也足以把中间的边长平方和下界再简化。",
         "understanding": "等边唯一"
       },
       "teaching_status": "research hypothesis; no student evidence"

@@ -93,7 +93,7 @@
       "four_dimensions": {
         "knowledge": "三角不等式；柯西",
         "operation": "|bₖ|²≤pE",
-        "discovery": null,
+        "discovery": "已知非零项的个数，要让它进入估计，就先删去所有零坐标再用柯西。单位根只改相位，所以不论选哪一个输出坐标，平方模都不超过同一个上限。",
         "understanding": "只在非零位置求和"
       },
       "teaching_status": "research hypothesis; no student evidence"
@@ -111,7 +111,7 @@
       "four_dimensions": {
         "knowledge": "整除；等比数列",
         "operation": "n≤pq；p|n取等",
-        "discovery": null,
+        "discovery": "总平方和已定，每个非零输出又有上限，两者相除就给出所需个数。若 p 整除 n，试取 p 个等距下标且系数相同，几何和只在频率为 p 的倍数时留下。",
         "understanding": "E>0才能消去"
       },
       "teaching_status": "research hypothesis; no student evidence"

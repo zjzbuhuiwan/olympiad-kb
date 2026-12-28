@@ -1,10 +1,22 @@
-# Olympiad-KB v2.37.0
+# Olympiad-KB v2.43.0
 
 > 中学奥林匹克数学知识库 · 单一当前版本 · 由 Git 管理历史
 
 Olympiad-KB 是面向数学研究者与 AI Agent 的共同基础：它把**原始资料**、**数学知识**、**专题研究**、**教学研究**与**调用程序**分开维护，所有检索只读。
 
-当前主线版本：**2.37.0**（2026-12-26）。
+当前主线版本：**2.43.0**（2026-12-28）。
+
+> **v2.43.0** [代数选路训练 · 只改一个条件](docs/algebra-contrasts.md)。九组对照题和独立练习模式。补齐 185 个不等式案例中 255 个操作的发现过程，保留 AI 教学假设标记。
+
+> **v2.42.0** [代数总览 · 看见题目，怎样写出第一行](docs/algebra-transfer.md)。九个跨题方法、九道混合练习、逐步提示与解答。运行 `python kb.py algebra list`。
+
+> **v2.41.0** 王永喜新增 57 份复导档案、114 条四维操作。397 份档案与 3 处等价引用共覆盖 400/400 个题号位置，待补位置清零。统计包括澄清版和反例，暂存内容仍待独立专家复核。[逐题索引和复核范围](docs/content-review-v241.md)
+
+> **v2.40.0** 王永喜新增 60 份复导档案、120 条四维操作。340 份档案与 3 处等价引用共覆盖 343/400 个题号位置，尚余 57 个待审。[逐题索引和复核范围](docs/content-review-v240.md)
+
+> **v2.39.0** 王永喜新增 82 份复导档案、164 条四维操作。280 份档案与 3 处等价引用共覆盖 283/400 个题号位置，尚余 117 个待审。[逐题索引和复核范围](docs/content-review-v239.md)
+
+> **v2.38.0** 王永喜四册新增 76 份暂存复导和 152 条四维操作。198 个位置已有研究档案，另有 3 个位置可追溯主解，199 个位置待审。[逐题索引和复核范围](docs/content-review-v238.md)
 
 > **v2.37.0** 王永喜四册新增 62 份暂存复导和 2 处同题引用。代数 029、060 补入主解。补齐 76 份旧档案的先修建议。[研究记录与复核边界](docs/content-review-v237.md)
 >
@@ -156,7 +168,7 @@ python3 kb.py research stats
 
 同时保留带版本号的资产（如 `Olympiad-KB-v2.5.0-offline.zip`）；最新版页面见 <https://github.com/zjzbuhuiwan/olympiad-kb/releases/latest>。
 
-## v2.37.0 数据规模
+## v2.43.0 数据规模
 
 | 内容 | 数量 | 位置 |
 |---|---:|---|
@@ -174,7 +186,7 @@ python3 kb.py research stats
 | 直接存证的主解（`approved_proofs` / `reviewed_ai`） | 264（lecture24 155 + lecture25 109） | `.../lecture-imports/lecture*/data/cases.json` |
 | 默认视图可用讲义主解（含17条 `primary_reference`） | **281**（lecture24 163 + lecture25 118） | 同上（默认 `lecture list`） |
 | 数学发现研究档案 | **271** 份 / **715** 条四维操作 / **502** 标签 / **31** 份跨题方法 / 7 份单列版本证明 | `research/lecture-imports/discovery/` |
-| 王永喜代数不等式400题（独立暂存层） | **400** 收录位置 / **122** 条复导及研究记录 / **251** 操作 / 242 页 / 275 pending | `research/collections/wang-inequalities-400/`、`wang400-classification/` |
+| 王永喜代数不等式400题（独立暂存层） | **400** 收录位置 / **397** 条复导及研究记录 / **801** 操作 / 242 页 / 3 等价引用 / 0 pending | `research/collections/wang-inequalities-400/`、`wang400-classification/` |
 | 王永喜分类层（AI候选） | 400 题五维标签 / 16 个同题候选簇 / 14 个研究优先级队列 / 54 同题面+21 题面差异+120 相似待裁决题源候选 / 400×top-5 本地题库相似题 | `wang400-classification/` |
 | 题目身份簇（identity） | 283（2 个教学↔研究已关联） | `identity/problems.json` |
 | 文献 | 7 份 PDF | `sources/literature/` |

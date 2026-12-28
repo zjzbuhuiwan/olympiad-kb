@@ -196,7 +196,7 @@ class Scope(unittest.TestCase):
 
     def test_lessons(self):
         rows=list(study.profiles())
-        self.assertEqual(len(rows),393)
+        self.assertEqual(len(rows),668)
         self.assertEqual(study.gaps('prerequisites'),[])
         self.assertEqual(len([r for r in study.gaps('pending') if r.get('check') and r["group"]=="algebra100"]),6)
         for item,r in rows:

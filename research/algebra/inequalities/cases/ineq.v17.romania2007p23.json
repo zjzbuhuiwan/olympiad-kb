@@ -87,7 +87,7 @@
       "four_dimensions": {
         "knowledge": "正交；勾股",
         "operation": "w=c−Aa−Bb；‖w‖²=n−A²−B²",
-        "discovery": null,
+        "discovery": "坐标和是与全一向量的内积。想知道两个投影占去了多少平方长度，直接从全一向量减去这两份投影，展开余下向量的模平方就能看见缺口。",
         "understanding": "可直接展开验证，不需高阶线代"
       },
       "teaching_status": "research hypothesis; no student evidence"

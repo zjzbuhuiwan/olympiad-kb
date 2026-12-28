@@ -68,7 +68,7 @@
       "four_dimensions": {
         "knowledge": "平方展开",
         "operation": "2E=Σ(xᵢ−xᵢ₊₁)²",
-        "discovery": null,
+        "discovery": "交叉项只含相邻两点，先给每条边配一个差平方。沿环求和时每个顶点恰属两条边，平方项自动补齐，二值时只须数两端不同的边，交替排就能达到不超过 n 的最大偶数条。",
         "understanding": "闭环使每个平方出现两次"
       },
       "teaching_status": "research hypothesis; no student evidence"

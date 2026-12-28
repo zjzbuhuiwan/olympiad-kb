@@ -70,7 +70,7 @@
       "four_dimensions": {
         "knowledge": "复数模；三角不等式",
         "operation": "|z|≤|x|+|y|",
-        "discovery": null,
+        "discovery": "所求子集允许自由挑选。先在一个投影方向只拿同号项就能避免抵消，再用横纵两轴的绝对投影之和覆盖每个模长，得到四个可供挑选的方向。",
         "understanding": "不要求z非零"
       },
       "teaching_status": "research hypothesis; no student evidence"
