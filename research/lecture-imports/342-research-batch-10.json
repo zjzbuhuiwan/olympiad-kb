@@ -1,0 +1,175 @@
+{
+  "schema": "olympiad-kb/342-research-batch-index@1",
+  "batch_id": "v2.46.0-342-batch-10",
+  "base_version": "2.45.0",
+  "target_version": "2.46.0",
+  "scope": "original_342_lecture_occurrences",
+  "records": [
+    {
+      "case_id": "lecture24.algebra100.001",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 48,
+        "line_end": 53
+      },
+      "discovery_id": "discovery.lecture24.algebra100.001.proof.01",
+      "proof_ref": "lecture24.algebra100.001.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "a076c0d0a0e672a4093f409b8f364304bbfb6a457e9f84e59094952e7a35ca85",
+      "statement_sha256": "61da2a6b4a0b91a33254744aaafbcc9c5238bb413951ff9fcd2b6400b7c6225a",
+      "source_record_sha256": "6b53fd1a404cbcdbaed98273d9b1526b29119eca451520f0270eab1b28272e0e"
+    },
+    {
+      "case_id": "lecture24.algebra100.003",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 64,
+        "line_end": 73
+      },
+      "discovery_id": "discovery.lecture24.algebra100.003.proof.01",
+      "proof_ref": "lecture24.algebra100.003.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "2ccb5ef32db51b00460f7ff6daa657cde8daf3f7b79a1456b73fcf4d302d77bc",
+      "statement_sha256": "439f4b5b9fd99c67a2102243f9a2881f3482faa6b52892b8422d21a6958fc8a4",
+      "source_record_sha256": "b5e94acaa8657ac8b59a411c913b42be1d5b7e19a42283478278759220062ecf"
+    },
+    {
+      "case_id": "lecture24.algebra100.004",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 74,
+        "line_end": 79
+      },
+      "discovery_id": "discovery.lecture24.algebra100.004.proof.01",
+      "proof_ref": "lecture24.algebra100.004.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "bd270b8808fd28d414f3de02ac9f2c7b8c557961f121014384c78dccd344cfd9",
+      "statement_sha256": "9a5a43e619a7b628b52561626c726c26fbfefe37099f17961684e7fd523ea698",
+      "source_record_sha256": "738792a8649953de9a2521cdbf6b58db4ae250d3266b6ec7e4614dd2881f8e0d"
+    },
+    {
+      "case_id": "lecture24.algebra100.012",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 139,
+        "line_end": 144
+      },
+      "discovery_id": "discovery.lecture24.algebra100.012.restricted_n_ge_3",
+      "proof_ref": "lecture24.algebra100.012.restricted_n_ge_3",
+      "statement_scope": "restricted_n_ge_3",
+      "proof_sha256": "6e9b1c11b9bdde4609b5e1b8d4e2883c30ac0066cfc5c23a97a4ea45c7a9e142",
+      "statement_sha256": "dc7cd8c28a1f5fc734ade70ebb44ecb420d7597dfadbef85868d4a7370e18eb4",
+      "source_record_sha256": "f657ec3486a1db6bcbf5683a31bb8f9d876f80727ca96e6cf6409ce446045c04"
+    },
+    {
+      "case_id": "lecture24.algebra100.013",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 145,
+        "line_end": 150
+      },
+      "discovery_id": "discovery.lecture24.algebra100.013.proof.01",
+      "proof_ref": "lecture24.algebra100.013.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "5b360f942a9f6edb19ef761c52f36a252315d6536a27e7e4ca8583b3bcdc313e",
+      "statement_sha256": "c5bcbc7a65e05ca8896daad75b387f3f3454496468b6e7774f6e33a1d82a9bc2",
+      "source_record_sha256": "b59c7bca9c0c20b4bdaa9d00e93921f2d92cbaa4166e074813e1f44c932c7871"
+    },
+    {
+      "case_id": "lecture24.algebra100.031",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 272,
+        "line_end": 279
+      },
+      "discovery_id": "discovery.lecture24.algebra100.031.proposed_reversed_divisibility_n_ge_3",
+      "proof_ref": "lecture24.algebra100.031.proposed_reversed_divisibility_n_ge_3",
+      "statement_scope": "proposed_reversed_divisibility_n_ge_3",
+      "proof_sha256": "8b4387ebd43b005b5f235fef55a21b314f40b3a3a6d223805212d1a32cbe3e2c",
+      "statement_sha256": "35b7f3429fc8059b8315ea5434ebb1f030853ac06f9b9575c79e27d1b56f1e74",
+      "source_record_sha256": "899b673110b28b998fa25f1a4e29b2b8c5c8de2516be58d155a92022fdb7771e"
+    },
+    {
+      "case_id": "lecture24.algebra100.035",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 308,
+        "line_end": 317
+      },
+      "discovery_id": "discovery.lecture24.algebra100.035.derivative_on_closed_interval_n_positive",
+      "proof_ref": "lecture24.algebra100.035.derivative_on_closed_interval_n_positive",
+      "statement_scope": "derivative_on_closed_interval_n_positive",
+      "proof_sha256": "ce728d059d39b48dc0568e42ebcc95876ac64ff9982b46aada85701a26291456",
+      "statement_sha256": "d1f2c46e96876867d24396cb7936474c2a733775bf30b3a02dfd17aa552dca1a",
+      "source_record_sha256": "47cbfa337b61f24c0865c2931878b45db2d5ea961e99a47eb869c27ca32caba4"
+    },
+    {
+      "case_id": "lecture24.algebra100.041",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 355,
+        "line_end": 360
+      },
+      "discovery_id": "discovery.lecture24.algebra100.041.constant_pair_continuous_extension",
+      "proof_ref": "lecture24.algebra100.041.constant_pair_continuous_extension",
+      "statement_scope": "constant_pair_continuous_extension",
+      "proof_sha256": "b2d5a30365b12d0d2c77d28dd85c633ccd8f38c3d4ed02ea047a5fccbce4f507",
+      "statement_sha256": "2421634ae2cff74dda8fba856393a073d81c21df7d91162cb33aab5acbae07fa",
+      "source_record_sha256": "9c1a21575a29c03d5ce071129f576bef2007422bc45a5c8ae17ecbf800b8922b"
+    },
+    {
+      "case_id": "lecture24.algebra100.044",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 374,
+        "line_end": 393
+      },
+      "discovery_id": "discovery.lecture24.algebra100.044.formal_reduction_only",
+      "proof_ref": "lecture24.algebra100.044.formal_reduction_only",
+      "statement_scope": "formal_reduction_only",
+      "proof_sha256": "37676a376fb891f9c4b01fed86971dc92934ff6609959ff84354bd6d2f399f51",
+      "statement_sha256": "b26c1aeb0961acda6921a49343932e6fa5414a82043a072c47c6685b03b4dc2b",
+      "source_record_sha256": "7adf61fc08d3f1d36250d5ec9086d82c2803a5976f689d2be21e2cf4a150a6f3"
+    },
+    {
+      "case_id": "lecture24.algebra100.074",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 604,
+        "line_end": 610
+      },
+      "discovery_id": "discovery.lecture24.algebra100.074.proof.01",
+      "proof_ref": "lecture24.algebra100.074.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "199893e3821add0685b2e90b5872c81afefa20043fa23788f18cb0ac9a8267c6",
+      "statement_sha256": "318475524f1b5479e91fca0b6468f2934deed5588d2fa0091cd7885156875fb5",
+      "source_record_sha256": "7a127a848b883ba58e9d54c0f4e26af1eb52e46f89936d9a838e7841935498f9"
+    },
+    {
+      "case_id": "lecture24.algebra100.086",
+      "collection": "lecture24",
+      "source_id": "lecture-2774d807bcd8480c",
+      "source_locator": {
+        "line_start": 714,
+        "line_end": 720
+      },
+      "discovery_id": "discovery.lecture24.algebra100.086.proof.01",
+      "proof_ref": "lecture24.algebra100.086.proof.01",
+      "statement_scope": "as_stated",
+      "proof_sha256": "d613a86311c6bcb372c4eb772002521a5d391588e6badf2d499e8bbf0e9b0ab4",
+      "statement_sha256": "73b37cb9cdb250961f1917a0b604e558c74909f4b93957a9e08bdf5d56fe8cb9",
+      "source_record_sha256": "6eb1709ad69340c00c7a2cb57b15f45216bebd7e5c099f5cecff095cee0dbcb4"
+    }
+  ],
+  "review_policy": "AI rederived and checked against TeX, pending independent expert review. Restricted statements require exact version scope."
+}

@@ -80,5 +80,90 @@
     ],
     "statement_sha256": "dea2dbac7f80581adf8b6b1586e68cae26aa567e4cb0a432a12d78b35b14185d",
     "proof_sha256": "aecd437d3f8263a2f0dcb4e35774e6d0d0dd016552a2980003231438d684b73d"
+  },
+  {
+    "id": "lecture24.algebra100.012.restricted_n_ge_3",
+    "parent_id": "lecture24.algebra100.012",
+    "source_id": "lecture-2774d807bcd8480c",
+    "status": "reviewed_ai",
+    "version_scope": "restricted_n_ge_3",
+    "statement": "设整数 n≥3，实数 x₁,…,xₙ 满足 ∏xᵢ=1。证明 ∑ xᵢ²/(xᵢ²−2xᵢ cos(2π/n)+1)≥1。",
+    "proof": "原文不限制 n。n=1 时分母为零，n=2 取两项均为 1，左端为 1/2。本证明只针对 n≥3 的版本。每项非零且分母为正。\n当 n=3，换成绝对值只会使分母变大。写 a,b,c 为三个绝对值，abc=1。正数版通分后左减右的分子为 ∑cyc 1/a²−(a+b+c)，因 ab=1/c，故等于 ∑cyc(1/a−1/b)²/2。等号要求原三项都是 1。\n当 n≥4，令 uᵢ=|xᵢ|，tᵢ=uᵢ/(1+uᵢ)，有 ∏[tᵢ/(1−tᵢ)]=1。因 |cos(2π/n)|<1，原和严格大于 ∑tᵢ²。只需证明后者至少是 1。\n反设 ∑tᵢ²<1，记 T=max tᵢ，L(t)=ln(t/(1−t))。\n若 T≤4/5，在 0<t≤4/5 上有 L(t)≤4t²−1。确实，右减左的导数符号为 8t²(1−t)−1，在 (0,1/2) 为负，在 (1/2,4/5] 为正，后一点可由 t²(1−t) 先增后减及两端值核对。相加得 0=∑L(tᵢ)<4−n≤0。\n若 T>4/5，删去一个 T，余下 m=n−1≥3 项均小于 3/5。函数 L(√v) 的导数是 1/[2v(1−√v)]，在 0<√v<2/3 内递减。对其余 m 个平方作凹函数均值，记 s=√((1−T²)/3)<7/20，可得\n∏其余 uᵢ ≤ (s/(1−s))^m ≤ (s/(1−s))³。\n而 T(1+T)s<7/10<3(13/20)³<3(1−s)³。用 3s²=1−T² 化简即 (s/(1−s))³<(1−T)/T。乘回最大项矛盾。",
+    "proof_origin": "v2.46.0 AI 复导，核对 algebra_100_problems.tex 第 12 题第 139–144 行，未经独立专家审定。",
+    "independent_expert_review": false,
+    "source_locator": {
+      "line_start": 139,
+      "line_end": 144
+    },
+    "statement_sha256": "dc7cd8c28a1f5fc734ade70ebb44ecb420d7597dfadbef85868d4a7370e18eb4",
+    "proof_sha256": "6e9b1c11b9bdde4609b5e1b8d4e2883c30ac0066cfc5c23a97a4ea45c7a9e142"
+  },
+  {
+    "id": "lecture24.algebra100.031.proposed_reversed_divisibility_n_ge_3",
+    "parent_id": "lecture24.algebra100.031",
+    "source_id": "lecture-2774d807bcd8480c",
+    "status": "reviewed_ai",
+    "version_scope": "proposed_reversed_divisibility_n_ge_3",
+    "statement": "对整数 n≥3，保留原题的 f(n) 与最近整数定义。证明 n−1 整除 ⟨f(n)⟩，且 n 不整除 ⟨f(n)⟩，同时 ⟨f(n)⟩ 不整除 n。\n原文供核对，结论以本版本为准。\n设 $\\langle x \\rangle$ 表示最接近实数 $x$ 的整数, 求证: $\\langle f(n) \\rangle$ 能整除 $n-1$, 但不能整除 $n$\n\n其中\n\\[\nf(n) = \\left( \\frac{n!}{e} \\left( \\tan\\frac{\\pi}{16} \\cdot \\frac{\\displaystyle\\sum_{k=1}^{n^2+2n} \\sqrt{\\sqrt{2n+2} + \\sqrt{n+1+\\sqrt{k}}}}{\\displaystyle\\sum_{k=1}^{n^2+2n} \\sqrt{\\sqrt{2n+2} - \\sqrt{n+1+\\sqrt{k}}}} \\right) \\right)\n\\]",
+    "proof": "令 m=n+1，取 θₖ∈(0,π/2) 使 cos θₖ=√k/m。则 √(m+√k)=√(2m)cos(θₖ/2)，上下两种外根分别为 √2(2m)^{1/4} 乘 cos(θₖ/4)、sin(θₖ/4)。下标 m²−k 仍在 1 到 m²−1 内，角变为 π/2−θₖ。每一对角的四分之一之和为 π/8，和差化积给这对余弦和与正弦和之比为 cot(π/16)。若下标自配，单项之比亦相同。故 f(n)=n!/e。\n令 Dₙ=∑_{j=0}^n(−1)^j n!/j!。交错级数给 |f(n)−Dₙ|<1/(n+1)，故最近整数为 Dₙ。D₀=1,D₁=0，且 Dₙ=nDₙ₋₁+(−1)^n，代入前一阶递推即得 Dₙ=(n−1)(Dₙ₋₁+Dₙ₋₂)。由 D₂=1,D₃=2 可知 n≥3 时 Dₙ≥2 且 n−1 整除 Dₙ。又 Dₙ≡(−1)^n (mod n)，故二者互素，两个方向都不能整除。\n原文方向在 n=4 失效，D₄=9 不能整除 3。n=2 又有 D₂=1 整除 2。此处反向命题只作为独立数学结论。",
+    "proof_origin": "v2.46.0 AI 复导，核对 algebra_100_problems.tex 第 31 题第 272–279 行，未经独立专家审定。",
+    "independent_expert_review": false,
+    "source_locator": {
+      "line_start": 272,
+      "line_end": 279
+    },
+    "statement_sha256": "35b7f3429fc8059b8315ea5434ebb1f030853ac06f9b9575c79e27d1b56f1e74",
+    "proof_sha256": "8b4387ebd43b005b5f235fef55a21b314f40b3a3a6d223805212d1a32cbe3e2c"
+  },
+  {
+    "id": "lecture24.algebra100.035.derivative_on_closed_interval_n_positive",
+    "parent_id": "lecture24.algebra100.035",
+    "source_id": "lecture-2774d807bcd8480c",
+    "status": "reviewed_ai",
+    "version_scope": "derivative_on_closed_interval_n_positive",
+    "statement": "正整数 n≥1，实多项式 P 次数不超过 n。若对 −1≤x≤1 有 |P(x)|≤√(1−x²)，证明在同一闭区间上 |P′(x)|≤2(n−1)。",
+    "proof": "按题面给出的区间 −1≤x≤1 求证，n 为正整数。令 P=πₙ。端点必有 P(1)=P(−1)=0。若 n=1 则 P=0。以下 m=n−1≥1，写 P(x)=(1−x²)Q(x)，deg Q≤m−1。令 H(t)=sin t·Q(cos t)，则 |H|≤1，且 H 为次数至多 m 的实三角多项式。\n先证 |H′(t)|≤m√(1−H(t)²)。若一点 t₀ 违反，取振幅 R>1 充分接近 1，选 C(t)=R cos(mt+φ)，使 C(t₀)=H(t₀)，C′(t₀) 与 H′(t₀) 同号且绝对值更小。因 |C′(t₀)|=m√(R²−H(t₀)²)，选择可行。在一个周期内，C 的 2m 个相邻极值间隔两端，H−C 的符号严格相反。含 t₀ 的区间内，H−C 在 t₀ 的穿越方向却与两端要求相反，故该区间至少有三个不同零点。总数至少 2m+2，矛盾，因为乘 e^{imt} 后是关于 e^{it} 的次数至多 2m 的非零多项式。\n特别地 |H′|≤m。还需 |H(t)|≤m sin t (0≤t≤π)。令 δ=min(t,π−t)。对 0<ρ<1，arcsin(ρH) 的导数绝对值至多 m，且两端为零。因此令 ρ 趋于 1 得 |arcsin H(t)|≤mδ。当 mδ≤π/2，有 |H(t)|≤sin(mδ)≤m sin δ，末步由正弦加法公式归纳。否则 m sin δ≥2mδ/π≥1，亦成立。\n由 P(cos t)=sin t H(t)，在内部有 |P′(cos t)|≤|H′(t)|+|cot t·H(t)|≤m(1+|cos t|)≤2m。端点由连续性补齐。取 Q(cos t)=sin(mt)/sin t，正弦递推表明 Q 为 m−1 次多项式，Q(1)=m，故 |P′(1)|=2m，常数不可降低。区间外不作断言，例如 n=2 时 P=1−x² 在 x=2 处不满足该界。",
+    "proof_origin": "v2.46.0 AI 复导，核对 algebra_100_problems.tex 第 35 题第 308–317 行，未经独立专家审定。",
+    "independent_expert_review": false,
+    "source_locator": {
+      "line_start": 308,
+      "line_end": 317
+    },
+    "statement_sha256": "d1f2c46e96876867d24396cb7936474c2a733775bf30b3a02dfd17aa552dca1a",
+    "proof_sha256": "ce728d059d39b48dc0568e42ebcc95876ac64ff9982b46aada85701a26291456"
+  },
+  {
+    "id": "lecture24.algebra100.041.constant_pair_continuous_extension",
+    "parent_id": "lecture24.algebra100.041",
+    "source_id": "lecture-2774d807bcd8480c",
+    "status": "reviewed_ai",
+    "version_scope": "constant_pair_continuous_extension",
+    "statement": "保留原第 41 题的全部正数、共轭指数和逆向不等式。若 A=B=1，系数按连续延拓定义为 1。其余情形按原分式。\n原文供核对，结论以本版本为准。\n设 $a_i > 0, b_i > 0$, 其中 $i = 1,\\cdots,n$, 记 $A = \\frac{\\max a_k}{\\min a_k}, B = \\frac{\\max b_k}{\\min b_k}$ 和 $\\frac{1}{p} + \\frac{1}{q} = 1, p > 1$. 求证:\n\\[\n\\left( \\sum_{i=1}^n a_i^p \\right)^{1/p} \\left( \\sum_{i=1}^n b_i^q \\right)^{1/q} \\le \\frac{1}{p^{1/p}} \\frac{1}{q^{1/q}} \\frac{A^p B^q - 1}{(BA^p - A)^{1/q}(AB^q - B)^{1/p}} \\sum_{i=1}^n a_i b_i\n\\]",
+    "proof": "与 algebra100.041 同题，另按 wang400.v4.090 的端点路线复算。两列分别除以最小值，不改变所求比值。令 C=AB^q−B，D=BA^p−A，E=A^p B^q−1。若 A,B 不同时为 1，则 C,D>0。\n取 t=aᵢ^{p−1}/bᵢ∈[1/B,A^{p−1}]。因 (p−1)(q−1)=1，严格凸函数 Ct+Dt^{1−q} 在两端都等于 E，内部小于 E。乘 aᵢbᵢ 后求和得 E∑aᵢbᵢ≥C∑aᵢ^p+D∑bᵢ^q≥(pC∑aᵢ^p)^{1/p}(qD∑bᵢ^q)^{1/q}。整理即证。取等需且只需归一化后每对为 (1,B) 或 (A,1)，并且 pC∑aᵢ^p=qD∑bᵢ^q。\n若两列都是常数，原系数为 0/0。令 u=A^{p−1}B，系数化为 (u^q−1)/[p^{1/p}q^{1/q}u^{1/p}(u−1)^{1/q}(u^{q−1}−1)^{1/p}]。用 (u^r−1)/(u−1)→r 得极限为 q/[p^{1/p}q^{1/q}(q−1)^{1/p}]=1，延拓后恰取等。",
+    "proof_origin": "v2.46.0 AI 复导，核对 algebra_100_problems.tex 第 41 题第 355–360 行，未经独立专家审定。",
+    "independent_expert_review": false,
+    "source_locator": {
+      "line_start": 355,
+      "line_end": 360
+    },
+    "statement_sha256": "2421634ae2cff74dda8fba856393a073d81c21df7d91162cb33aab5acbae07fa",
+    "proof_sha256": "b2d5a30365b12d0d2c77d28dd85c633ccd8f38c3d4ed02ea047a5fccbce4f507"
+  },
+  {
+    "id": "lecture24.algebra100.044.formal_reduction_only",
+    "parent_id": "lecture24.algebra100.044",
+    "source_id": "lecture-2774d807bcd8480c",
+    "status": "reviewed_ai",
+    "version_scope": "formal_reduction_only",
+    "statement": "对整数 n≥1，在只允许删除相邻 xx、yy 的形式字规则下，求 ((1+x)(1+y))^n 中化为空字的展开项数。",
+    "proof": "与 algebra100.044 的路径法对照，这里只采用题例的相邻消去规则。取形式变量 t，令 X 的两行为 (0,1),(1,0)，Y 的两行为 (0,t),(t⁻¹,0)。X²=Y²=I。删光相邻重复字母后，奇长交替字为反对角矩阵，迹为零。非空偶长交替字为 (XY)^j 或 (YX)^j，迹为 t^j+t^{−j}，j≥1。空字的迹为 2。因此所求恰是矩阵迹的 t⁰ 系数的一半。这个判据也说明不可能通过不同的合法消去顺序同时得到空字与非空字。\n令 M=(I+X)(I+Y)，两行均为 (1+t⁻¹,1+t)。于是 M²=(2+t+t⁻¹)M，tr(Mⁿ)=(2+t+t⁻¹)^n=t^{−n}(1+t)^{2n}。取常数项并除以 2，得 C(2n,n)/2=C(2n−1,n−1)。\n若只给抽象元素的两个对合关系与不交换，未禁止额外关系，答案不一定相同。例如对称群 S₃ 中取 x=(12),y=(23)，有 (xy)³=1，n=3 展开时这个字也会被算入单位元，而按形式消去不能消掉。",
+    "proof_origin": "v2.46.0 AI 复导，核对 algebra_100_problems.tex 第 44 题第 374–393 行，未经独立专家审定。",
+    "independent_expert_review": false,
+    "source_locator": {
+      "line_start": 374,
+      "line_end": 393
+    },
+    "statement_sha256": "b26c1aeb0961acda6921a49343932e6fa5414a82043a072c47c6685b03b4dc2b",
+    "proof_sha256": "37676a376fb891f9c4b01fed86971dc92934ff6609959ff84354bd6d2f399f51"
   }
 ]

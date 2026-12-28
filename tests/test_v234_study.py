@@ -24,8 +24,8 @@ class StudyTests(unittest.TestCase):
 
     def test_profiles(self):
         rows = list(study.profiles())
-        self.assertEqual(len(rows), 668)
-        self.assertEqual(sum(i["prerequisite_status"]=="ai_proposed" for i,_ in rows), 668)
+        self.assertEqual(len(rows), 679)
+        self.assertEqual(sum(i["prerequisite_status"]=="ai_proposed" for i,_ in rows), 679)
         self.assertEqual(sum(i["scope"]=="research_only" for i,_ in rows), 397)
         self.assertEqual([len(i["followups"]) for i,_ in rows if i["followups"]], [5,5,5])
         self.assertEqual(cli("study","--status","unknown","--prerequisite","均值")["total"], 0)

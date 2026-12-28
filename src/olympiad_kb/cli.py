@@ -19,8 +19,12 @@ import sys
 from . import paths, store, version
 
 GROUPS = {
+    "pricing": "olympiad_kb.pricing",
+    "coach": "olympiad_kb.coach",
     "algebra": "olympiad_kb.algebra",
     "problems": "olympiad_kb.problem_bank",
+    "difficulty": "olympiad_kb.difficulty",
+    "transfer": "olympiad_kb.transfer",
     "ratings": "olympiad_kb.ratings",
     "teaching": "olympiad_kb.teaching",
     "inequality": "olympiad_kb.inequality",
@@ -35,7 +39,11 @@ HELP = """Olympiad-KB {version} — unified read-only CLI
 Usage: python3 kb.py <group> [args...]
 
 Groups:
+  coach      解完题后备课（search / source / lesson / paper / report / observe）
+  pricing    七分制估分（anchors / slots / fit / estimate / report / cases / verify）
   problems   考题库：search-problems / get-problem / similar-problems / scope-evidence / catalog
+  difficulty 评分审查与候选锚题（summary / anchors / audit / scale / pilot）
+  transfer   代数迁移盲测（paper / parent / key / results / review）
   ratings    数之谜评分查询：python3 kb.py ratings 高联2024AP1 ...
   teaching   教学层：search / profile / get / compare / ladder / audit-db / validate
   inequality 115 节方法目录与出处映射：catalog / section / crosswalk / search / problem / stats
@@ -44,7 +52,7 @@ Groups:
              bank-read / bank-search / verify-db / methods / method-cases / audit
   lecture    讲义导入候选（v2.4/v2.5）：stats / verify / list / search / case / review / variants
   collection 新题集暂存层：stats / verify / list / search / case / page / filter
-  algebra    代数跨题迁移与练习（list / show / trace / search / gaps / additions / practice / contrast / paper / verify）
+  algebra    代数跨题迁移与练习（list / show / trace / search / gaps / additions / practice / contrast / paper / derive / moments / fit / five / verify）
   study      讲义与暂存档案教学查询，支持 --coverage / --gaps / --prerequisite / --followups / --full
   search     跨板块统一检索：python3 kb.py search "柯西" [--limit N]
   lookup     跨模块题目身份联查：python3 kb.py lookup 加试:1025 [--full]

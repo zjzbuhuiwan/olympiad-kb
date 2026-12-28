@@ -24,8 +24,8 @@ class TransferIndex(unittest.TestCase):
         self.assertEqual(algebra.verify()["references"], 33)
         rows = list(algebra.operations())
         self.assertEqual(Counter(r["group"] for r in rows),
-                         dict(wang400=801, lectures=715, inequalities=723))
-        self.assertEqual(len({x["record"] for x in rows}), 914)
+                         dict(wang400=801, lectures=748, inequalities=723))
+        self.assertEqual(len({x["record"] for x in rows}), 925)
         self.assertEqual(len({x["operation"] for x in rows}), len(rows))
         self.assertEqual(len(cli("list")["items"]), 9)
 

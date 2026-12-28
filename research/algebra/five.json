@@ -1,0 +1,237 @@
+{
+  "schema": "algebra-five-v1",
+  "source_snapshot": "2.44.0",
+  "methods": [
+    "调整",
+    "归纳",
+    "不妨设",
+    "消元",
+    "倒推"
+  ],
+  "anchor": {
+    "id": "main",
+    "sources": [
+      {
+        "case": "ineq.v13.imo1999p2",
+        "operation": "ineq.v13.imo1999p2.op1",
+        "digest": "6185b3b794896dcda6e805bbedf206fbe8a0749c6063bd9a159b83acaf931b54"
+      },
+      {
+        "case": "ineq.v13.imo1999p2",
+        "operation": "ineq.v13.imo1999p2.op2",
+        "digest": "682ce668ac52d6a0c7b265acd2ecd86e6b710ea6636d6ea38fdc80f714effc14"
+      },
+      {
+        "case": "ineq.v13.imo1999p2",
+        "operation": "ineq.v13.imo1999p2.op3",
+        "digest": "fde043bc8ee4301f11a284e87761a94dc59db011bb1b0261da0da1abd1fde6b3"
+      },
+      {
+        "case": "wang400.v2.049",
+        "operation": "discovery.wang400.v2.049.proof.01.op2",
+        "digest": "645d2769aefaa01683809a5680a6f7636cecba473a0d97c4784fb4416d2486ef"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "01",
+      "methods": [
+        "不妨设",
+        "倒推"
+      ],
+      "sources": [
+        {
+          "case": "basic-ineq.167",
+          "operation": "discovery.basic-ineq.167.op1",
+          "digest": "b65f3bcc87e43baf72d1e4f6e025ab85b797b6a8e3ab59db117d826a6f2c7a2b"
+        },
+        {
+          "case": "basic-ineq.167",
+          "operation": "discovery.basic-ineq.167.op2",
+          "digest": "f73d45feec53f7a43a047293004c9ae269ff2b39be7f2b9b3d9d258fe9db2657"
+        },
+        {
+          "case": "ineq.v12.imo1983p6",
+          "operation": "ineq.v12.imo1983p6.op1",
+          "digest": "4cd64b63104d8adae5bcb6eb69dc66b99189f284b8ddbc48fb3712e753936ae4"
+        }
+      ],
+      "note": "沿用第一份讲义的循环三次式，改成单位和闭域，第二份只借轮换选元。"
+    },
+    {
+      "id": "02",
+      "methods": [
+        "消元"
+      ],
+      "sources": [
+        {
+          "case": "lecture24.functional.001",
+          "operation": "discovery.lecture24.functional.001.proof.01.op2",
+          "digest": "360b729fcffd25221435ccf3d83681f6428840981e4b97bf5c2d7c962e6258db"
+        }
+      ],
+      "note": "新编。借从倍增关系恢复可加性的操作，原档案为整数域。"
+    },
+    {
+      "id": "03",
+      "methods": [
+        "调整",
+        "归纳"
+      ],
+      "sources": [
+        {
+          "case": "wang400.v2.049",
+          "operation": "discovery.wang400.v2.049.proof.01.op2",
+          "digest": "645d2769aefaa01683809a5680a6f7636cecba473a0d97c4784fb4416d2486ef"
+        },
+        {
+          "case": "lecture24.algebra100.029",
+          "operation": "discovery.lecture24.algebra100.029.proof.01.op1",
+          "digest": "df50ed9aee0bf3b13d39644bb6750ce9f2ad7a16efbd8d951a5b00eb66634002"
+        }
+      ],
+      "note": "新编五边形版本。只借不共处一项的位置压缩，王永喜档案限非负修正版。"
+    },
+    {
+      "id": "04",
+      "methods": [
+        "倒推",
+        "消元"
+      ],
+      "sources": [
+        {
+          "case": "wang400.v1.074",
+          "operation": "discovery.wang400.v1.074.proof.01.op1",
+          "digest": "8442fb76df8446ba91d94d18164be8918a7afc3892ea0f6f0cba4d026474e7a9"
+        },
+        {
+          "case": "wang400.v1.074",
+          "operation": "discovery.wang400.v1.074.proof.01.op2",
+          "digest": "dd5d50f1a0909045b4e1836d29dd3cba2264398c941ba4875498b528efc73a9b"
+        }
+      ],
+      "note": "二阶矩变式。原档案使用三阶矩，借设计零点与反求重数。"
+    },
+    {
+      "id": "05",
+      "methods": [
+        "归纳",
+        "倒推",
+        "消元"
+      ],
+      "sources": [
+        {
+          "case": "wang400.v1.030",
+          "operation": "discovery.wang400.v1.030.proof.01.op1",
+          "digest": "bf5bd29f4af2b4cd3c79b0d87e3f90bbcc0b518b322613b94187a69b8ca33b66"
+        },
+        {
+          "case": "wang400.v1.030",
+          "operation": "discovery.wang400.v1.030.proof.01.op2",
+          "digest": "448166e3ad644fd7361a294fc619345fb7534b6708e7fd9191e3353f23d0257e"
+        }
+      ],
+      "note": "递推题改为具体数值并增加上界最佳性的证明。"
+    },
+    {
+      "id": "06",
+      "methods": [
+        "不妨设",
+        "调整"
+      ],
+      "sources": [
+        {
+          "case": "ineq.v13.imosl2016a1",
+          "operation": "ineq.v13.imosl2016a1.op2",
+          "digest": "eda782d168af1bfde1f272ec03412910b3a175058095f88df09682266bb226a2"
+        },
+        {
+          "case": "ineq.v13.imosl2016a1",
+          "operation": "ineq.v13.imosl2016a1.op1",
+          "digest": "83522442818b1f6859fe678929cc3fe727066dfc241b59ab6cf19900f918f253"
+        }
+      ],
+      "note": "IMOSL 2016 A1 的固定总和改述，代数不等式校对用稿第 365 页。"
+    },
+    {
+      "id": "07",
+      "methods": [
+        "倒推",
+        "不妨设"
+      ],
+      "sources": [
+        {
+          "case": "ineq.v11.imo2000p2",
+          "operation": "ineq.v11.imo2000p2.op2",
+          "digest": "bc8340073cfa4634f8b180535a43a41af11adb7ffbbf5ddd6d7ba58af8a3ba57"
+        },
+        {
+          "case": "ineq.v11.imo2000p2",
+          "operation": "ineq.v11.imo2000p2.op3",
+          "digest": "dbd57f81345832429175460ecb2bc556cfaf10928e0e926f38b637ec99400dbb"
+        }
+      ],
+      "note": "最佳常数变式，只借识别舒尔差式及排序合并。"
+    },
+    {
+      "id": "08",
+      "methods": [
+        "消元",
+        "倒推"
+      ],
+      "sources": [
+        {
+          "case": "yipai-algebra.094",
+          "operation": "discovery.yipai-algebra.094.proof.01.op1",
+          "digest": "d34291bbeadd21588e0d473f13de5a2aeb71e8b67b2614beda3961e0a64361d7"
+        },
+        {
+          "case": "yipai-algebra.096",
+          "operation": "discovery.yipai-algebra.096.op1",
+          "digest": "66037a11dcfc86eb36327a21fafc299bb0bb44f2374a7a9febcbb8f000b9352a"
+        }
+      ],
+      "note": "新编不等距四点题。借插值首项与差分消元，改用最大绝对误差。"
+    },
+    {
+      "id": "09",
+      "methods": [
+        "调整",
+        "归纳"
+      ],
+      "sources": [
+        {
+          "case": "ineq.v18.iran2020p2",
+          "operation": "ineq.v18.iran2020p2.op2",
+          "digest": "fc9d63982c9978b96f2bd5686d2d9dee8225de8163a7f3e9a61bb6bd4f8a1e69"
+        }
+      ],
+      "note": "新编。只借离散均化。"
+    },
+    {
+      "id": "10",
+      "methods": [
+        "归纳",
+        "倒推"
+      ],
+      "sources": [
+        {
+          "case": "basic-ineq.171",
+          "operation": "discovery.basic-ineq.171.op1",
+          "digest": "e84d54b45c62d21572b20d486cf52a823f7ad1c1e3208fc6512eb8b21de9f64d"
+        },
+        {
+          "case": "basic-ineq.171",
+          "operation": "discovery.basic-ineq.171.op2",
+          "digest": "77c7adb20286c7c130e919a38434d558165a7f1f5d4843763f2784352a3f9a92"
+        }
+      ],
+      "note": "间隔至少为 1 的题改用严格递增正整数，并追问等号。"
+    }
+  ],
+  "annotation_origin": "AI synthesis based on teacher proposal",
+  "math_review": "AI checked; no independent expert review",
+  "teaching_review": "proposed",
+  "student_evidence": "none"
+}

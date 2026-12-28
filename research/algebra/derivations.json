@@ -1,0 +1,200 @@
+{
+  "schema": "algebra-derivations-v1",
+  "source_snapshot": "2.43.0",
+  "methods": {
+    "C": "配权柯西",
+    "P": "辅助多项式",
+    "T": "切线",
+    "I": "插值",
+    "D": "有限差分"
+  },
+  "relations": [
+    {
+      "id": "CT",
+      "title": "配权柯西与切线",
+      "kind": "同一余项",
+      "sources": [
+        {
+          "case": "ineq.v11.balkan1984",
+          "operation": "ineq.v11.balkan1984.op4",
+          "digest": "14de17ac592e6de8f6b2c84c7b3142a489ad165339b1b9b37d423f0a49fdd69e"
+        },
+        {
+          "case": "ineq.v11.balkan1984",
+          "operation": "ineq.v11.balkan1984.op5",
+          "digest": "baaae1a0745518fe24381e619a20b9f9aba92b715a63f3d364052a3e1d8186fb"
+        },
+        {
+          "case": "wang400.v2.057",
+          "operation": "discovery.wang400.v2.057.proof.01.op1",
+          "digest": "b2185c6a1523eacebbdf1441453ed75e504d34896c2fcc2fcc4ba05e2c183db2"
+        }
+      ]
+    },
+    {
+      "id": "CP",
+      "title": "从配权柯西反找非负多项式",
+      "kind": "参数消去",
+      "sources": [
+        {
+          "case": "wang400.v2.047",
+          "operation": "discovery.wang400.v2.047.proof.01.op2",
+          "digest": "bc1226522b6d4ada4f8819f985369278aa6071e0a0f44d0fa9842ec2380fa448"
+        },
+        {
+          "case": "wang400.v2.087",
+          "operation": "discovery.wang400.v2.087.proof.01.op2",
+          "digest": "f9d806597d0f84c11ea5f20ca9e75a333aa88c1f22674514405554289b9db0cf"
+        }
+      ]
+    },
+    {
+      "id": "CI",
+      "title": "从插值首项权生成柯西权",
+      "kind": "增加误差指标",
+      "sources": [
+        {
+          "case": "yipai-algebra.094",
+          "operation": "discovery.yipai-algebra.094.proof.01.op1",
+          "digest": "d34291bbeadd21588e0d473f13de5a2aeb71e8b67b2614beda3961e0a64361d7"
+        },
+        {
+          "case": "yipai-algebra.094",
+          "operation": "discovery.yipai-algebra.094.proof.01.op2",
+          "digest": "e31b4a1b66a131103d100731d4f517fde6034e7941c2d1c3cc227e4033d9180b"
+        },
+        {
+          "case": "yipai-algebra.095",
+          "operation": "discovery.yipai-algebra.095.op2",
+          "digest": "49eccca1aa0532645128e1473769a851f373050d274772a526e19532086ab29b"
+        }
+      ]
+    },
+    {
+      "id": "CD",
+      "title": "从有限差分得到最省平方误差",
+      "kind": "等距特例",
+      "sources": [
+        {
+          "case": "yipai-algebra.096",
+          "operation": "discovery.yipai-algebra.096.op1",
+          "digest": "66037a11dcfc86eb36327a21fafc299bb0bb44f2374a7a9febcbb8f000b9352a"
+        },
+        {
+          "case": "algebra-four-202611.001",
+          "operation": "discovery.algebra-four-202611.001.proof.01.op1",
+          "digest": "e794fb77a4f02b51a05d9bc8aa203fcb3305944ccf3ad10c493af16f537cae27"
+        }
+      ]
+    },
+    {
+      "id": "TP",
+      "title": "从切线得到带重根的辅助多项式",
+      "kind": "全域验号",
+      "sources": [
+        {
+          "case": "ineq.v11.csemo2006",
+          "operation": "ineq.v11.csemo2006.op2",
+          "digest": "d59438ea1ede8d47da09c3a957c40f2ccbd3d7bd8a72b46c56a7589426797d5e"
+        },
+        {
+          "case": "ineq.v11.russian2003",
+          "operation": "ineq.v11.russian2003.op4",
+          "digest": "992ecaffb2fdd5b8a199eb1637e5bfc76daba6a816c7d3a68a0320a19a22e7bc"
+        }
+      ]
+    },
+    {
+      "id": "TI",
+      "title": "从两个插值点合并到一个切点",
+      "kind": "合流",
+      "sources": [
+        {
+          "case": "wang400.v4.008",
+          "operation": "discovery.wang400.v4.008.proof.01.op2",
+          "digest": "4a6e1e40e7503735e0f63ee87a06753130cab716a1c1c779cf4d21078474f7f8"
+        },
+        {
+          "case": "wang400.v4.014",
+          "operation": "discovery.wang400.v4.014.proof.01.op2",
+          "digest": "8c4964fed6b6f75fe773ddcdc52a4c74da82bc0a6ca31564d4e0ccb400caa7da"
+        }
+      ]
+    },
+    {
+      "id": "TD",
+      "title": "离散切线如何由二阶差分生成",
+      "kind": "斜率单调",
+      "sources": [
+        {
+          "case": "ineq.v11.vietnam1977",
+          "operation": "ineq.v11.vietnam1977.op2",
+          "digest": "d3da39ea8620c16ad28c43c7d5972a82fe0eb291d90dabdf8be585dc20ccc9e3"
+        },
+        {
+          "case": "ineq.v18.middle2008p1",
+          "operation": "ineq.v18.middle2008p1.op1",
+          "digest": "693369b8a426832e94b369d9dcfbb97c51dd655b1735f1c8970d10e1b6904554"
+        }
+      ]
+    },
+    {
+      "id": "PI",
+      "title": "插值给出候选，辅助多项式还要验号",
+      "kind": "接触点选择",
+      "sources": [
+        {
+          "case": "wang400.v1.074",
+          "operation": "discovery.wang400.v1.074.proof.01.op1",
+          "digest": "8442fb76df8446ba91d94d18164be8918a7afc3892ea0f6f0cba4d026474e7a9"
+        },
+        {
+          "case": "wang400.v4.014",
+          "operation": "discovery.wang400.v4.014.proof.01.op2",
+          "digest": "8c4964fed6b6f75fe773ddcdc52a4c74da82bc0a6ca31564d4e0ccb400caa7da"
+        }
+      ]
+    },
+    {
+      "id": "PD",
+      "title": "用根的重数生成消去权",
+      "kind": "系数与函数对调",
+      "sources": [
+        {
+          "case": "wang400.v4.075",
+          "operation": "discovery.wang400.v4.075.proof.01.op1",
+          "digest": "cfa3a11951443491c6abd5afce290f66d90a0c5cd23f38471f6bca5b0f980cde"
+        },
+        {
+          "case": "lecture24.algebra100.049",
+          "operation": "discovery.lecture24.algebra100.049.proof.01.op1",
+          "digest": "483e7c9a981f9d461ede1946e21e472c8c9558d52e5cad01c80bae8b8da02e37"
+        }
+      ]
+    },
+    {
+      "id": "ID",
+      "title": "首项插值与差分的双向恢复",
+      "kind": "等距与不等距",
+      "sources": [
+        {
+          "case": "lecture24.algebra100.027",
+          "operation": "discovery.lecture24.algebra100.027.proof.01.op1",
+          "digest": "95227b081e0dafbd2c92e47bf067227fcf21dbee836fc8e2143ec5d30ce30284"
+        },
+        {
+          "case": "yipai-algebra.095",
+          "operation": "discovery.yipai-algebra.095.op2",
+          "digest": "49eccca1aa0532645128e1473769a851f373050d274772a526e19532086ab29b"
+        },
+        {
+          "case": "yipai-algebra.096",
+          "operation": "discovery.yipai-algebra.096.op1",
+          "digest": "66037a11dcfc86eb36327a21fafc299bb0bb44f2374a7a9febcbb8f000b9352a"
+        }
+      ]
+    }
+  ],
+  "review": "AI synthesis; no independent expert review",
+  "student_evidence": "none"
+}

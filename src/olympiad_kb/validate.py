@@ -287,6 +287,16 @@ def run(mode: str = "dev"):
         algebra.verify()
     except (KeyError, ValueError, OSError, TypeError, IndexError) as exc:
         errors.append("algebra transfer: " + str(exc))
+    from . import coach
+    try:
+        coach.verify()
+    except (KeyError, ValueError, OSError, TypeError, IndexError) as exc:
+        errors.append("coach: " + str(exc))
+    from . import pricing
+    try:
+        pricing.verify()
+    except (KeyError, ValueError, OSError, TypeError, IndexError, ArithmeticError) as exc:
+        errors.append("pricing: " + str(exc))
     _cv = collection_stage.verify()
     if not _cv["ok"]:
         errors.extend("staged collection: " + e for e in _cv["errors"][:20])

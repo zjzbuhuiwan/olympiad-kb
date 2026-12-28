@@ -97,7 +97,7 @@ class ReviewMathTests(unittest.TestCase):
         # The old unknown values remain in a historical field, alongside new AI proposals.
         disc = json.loads((ROOT / "research/lecture-imports/discovery/cases.json").read_text(encoding="utf-8"))
         dl = [d["learning_layers"] for d in disc if "learning_layers" in d]
-        self.assertEqual(len(dl), 271)
+        self.assertEqual(len(dl), 282)
         old_wang_numbers = {1,2,3,4,5,6,7,8,9,10,11,12,14,15,16,17,18,21}
         old_wang = {f"wang400.v1.{n:03}" for n in old_wang_numbers}
         other = [r["learning_layers"] for r in self.rows
@@ -129,7 +129,7 @@ class ReviewMathTests(unittest.TestCase):
         }
         prior = [d["learning_layers"] for d in disc if d["proof_ref"] in old_refs]
         self.assertEqual(len(prior), 22)
-        self.assertEqual(sum(bool(x["minimal_prerequisites"]) for x in dl), 271)
+        self.assertEqual(sum(bool(x["minimal_prerequisites"]) for x in dl), 282)
         self.assertTrue(all(x["previous_v234"]["minimal_prerequisites"] is None for x in other + prior))
         self.assertTrue(all(x["minimal_prerequisites"] and x["classroom_prompt"] and x["teacher_check"]
                             and not set(x["minimal_prerequisites"]) & set(x["optional_theory"]) for x in other + prior))
@@ -212,9 +212,9 @@ class ReviewSnapshotTests(unittest.TestCase):
                 self.assertEqual(db.execute("select count(*) from wang400_research").fetchone()[0], 397)
                 self.assertEqual(db.execute("select count(*) from wang400_links").fetchone()[0], 6)
                 self.assertEqual(db.execute("select count(*) from wang400_issues").fetchone()[0], 47)
-                self.assertEqual(db.execute("select count(*) from lecture_trusted_cases").fetchone()[0], 264)
+                self.assertEqual(db.execute("select count(*) from lecture_trusted_cases").fetchone()[0], 270)
                 self.assertEqual(db.execute("select count(*) from wang400_classification").fetchone()[0], 400)
-                self.assertEqual(db.execute("select count(*) from study_profiles").fetchone()[0], 668)
+                self.assertEqual(db.execute("select count(*) from study_profiles").fetchone()[0], 679)
                 row = db.execute("select title, review_status, data from wang400_cases where id='wang400.v1.021'").fetchone()
                 self.assertEqual(row[0], "按下标奇偶递归分组")
                 self.assertIn("wang400.v1.021", row[2])
@@ -247,10 +247,10 @@ class ReviewDocsTests(unittest.TestCase):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         self.assertTrue(readme.startswith(f"# Olympiad-KB v{short}"))
         self.assertIn(f"当前主线版本：**{ver}**", readme)
-        self.assertIn("## v2.43.0 数据规模", readme)
-        self.assertIn("264（lecture24 155 + lecture25 109）", readme)
-        self.assertIn("**281**（lecture24 163 + lecture25 118）", readme)
-        self.assertIn("**271** 份 / **715** 条四维操作 / **502** 标签 / **31** 份跨题方法", readme)
+        self.assertIn("## v2.50.0 数据规模", readme)
+        self.assertIn("270（lecture24 161 + lecture25 109）", readme)
+        self.assertIn("**287**（lecture24 169 + lecture25 118）", readme)
+        self.assertIn("**282** 份 / **748** 条四维操作 / **502** 标签 / **31** 份跨题方法", readme)
 
     def test_skill_matches_manifest_counts_in_its_current_stats_line(self):
         manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))

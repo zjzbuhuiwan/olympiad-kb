@@ -16,16 +16,47 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.001.proof.01",
+        "variant": "as_stated",
+        "statement": "设 $a,b,c > 0$, 求证\n\\[\n\\sqrt{\\frac{a}{a+2b+c}} + \\sqrt{\\frac{b}{a+b+2c}} + \\sqrt{\\frac{c}{2a+b+c}} \\le \\frac{3}{2}\n\\]",
+        "proof": "设 S=a+b+c。把三个根式各乘 2，分别等于 √(A/B)，其中 A=4a，B=S+b，其余循环。要证三项之和至多 3。\n正数 t 满足 4t(t+1)/(t²+6t+1) ≤ √t ≤ (t²+6t+1)/(4(t+1))。右式减 √t 的分子是 (√t−1)⁴，左界由两界相乘为 t 得到。取四次接触是为了让估计在全等点附近也足够紧。\n取上界，令 N=A²+6AB+B²，D=4B(A+B)。\n循环给出三组 Nᵢ,Dᵢ。每个 Dᵢ 均正。由轮换可把最大数放在第一位，余下两项仍需分开讨论。两种情形都是 x,y,z≥0，分别代入\n(a,b,c)=(x+y+z,x+y,x) 和 (x+y+z,x,x+y)。\n下面给出有限整系数验算。令\nF=3D₁D₂D₃−∑cyc N₁D₂D₃。\n对两种次序，F 都是 6 次齐次式，28 个系数中 25 正、3 零。零系数对应 y,z 总次数小于 2。这里给出复算全部系数的算法，完整整数实现见 tests/test_v246_batch.py。\n把 x,y,z 分别记成仅有键 (1,0,0),(0,1,0),(0,0,1) 且值为 1 的表。加减按键进行。乘法先将新表清零，对两表的每对键 u,v，在 u+v 处累加两系数之积。依次构造 S、三个 A,B、三个 N,D 和 F。对每个 i=0,…,d 和 j=0,…,d−i，取键 (d−i−j,i,j) 的系数，缺项记零。按 i+j=0,1,…,d 分组，正系数个数依次为 0,0,3,4,5,6,7，无负数。故 F≥0，且 y,z 只要有一个非零，就有正的纯幂项。还原并直接代回，全等恰好取等。这是一份依赖有限展开的证明，没有用随机代值代替验号。",
+        "knowledge": [
+          "根式补项",
+          "有理式差",
+          "最小元平移",
+          "等号条件"
+        ],
+        "prerequisites": [
+          "均值不等式",
+          "分式通分",
+          "多项式乘法"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.46.0 AI 复导，核对 algebra_100_problems.tex 第 1 题第 48–53 行，未经独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.001",
     "collection_tags": [
       "Algebra 100 Problems"
+    ],
+    "research_batch": "v2.46.0-342-batch-10",
+    "tags": [
+      "根式补项",
+      "有理式差",
+      "最小元平移",
+      "等号条件"
     ]
   },
   {
@@ -105,16 +136,45 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.003.proof.01",
+        "variant": "as_stated",
+        "statement": "求证:\n\\[\n\\begin{gathered}\n(a_1^2+b_2^2+b_3^2)(a_2^2+b_3^2+b_1^2)(a_3^2+b_1^2+b_2^2) \\ge (b_1^2+b_2^2+b_3^2)(a_1b_1+a_2b_2+a_3b_3)^2 \\\\\n+ \\frac{1}{2}(b_1a_2b_3 - b_1b_2a_3)^2 + \\frac{1}{2}(b_1b_2a_3 - a_1b_2b_3)^2 + \\frac{1}{2}(a_1b_2b_3 - b_1a_2b_3)^2\n\\end{gathered}\n\\]\n其中 $a_i, b_i \\in R, i = 1,2,3$",
+        "proof": "记 (a₁,a₂,a₃)=(a,b,c)，(b₁,b₂,b₃)=(x,y,z)。左减右展开可整理为\nD=∑cyc (x²+y²)(ab−xy)² + a²b²c²+2x²y²z²−∑cyc abxyz²，\n循环同时移动两组三元组。若 xyz=0，最后三项的循环和全零，结论已成。下设 xyz≠0。除以 x²y²z²，令 u=ab/(xy)，v=bc/(yz)，w=ca/(zx)，得到\n∑cyc [(x²+y²)/z²](u−1)²+uvw+2−u−v−w。\nuvw≥0，把 u,v,w 各换成绝对值只会使这个表达式不增。以下均取非负值。平方和中取出 x²(u−1)²/z² 与 z²(v−1)²/x²，至少得 2|(u−1)(v−1)|。另两对循环取，六个单项恰好各用一次。\n若 u,v,w 都大于 1，展开 (1+(u−1))(1+(v−1))(1+(w−1)) 可知 uvw+2−u−v−w≥0。否则循环使 w≤1。写 U=u−1,V=v−1,W=w−1，末项就是 wUV+WU+WV，不小于 −|UV|−|WU|−|WV|，已由上面的平方和覆盖。故原式成立。",
+        "knowledge": [
+          "平方和分解",
+          "交叉项符号",
+          "均值比较"
+        ],
+        "prerequisites": [
+          "多项式展开",
+          "绝对值",
+          "三元均值不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.46.0 AI 复导，核对 algebra_100_problems.tex 第 3 题第 64–73 行，未经独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.003",
     "collection_tags": [
       "Algebra 100 Problems"
+    ],
+    "research_batch": "v2.46.0-342-batch-10",
+    "tags": [
+      "平方和分解",
+      "交叉项符号",
+      "均值比较"
     ]
   },
   {
@@ -134,16 +194,47 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.004.proof.01",
+        "variant": "as_stated",
+        "statement": "设 $a,b,c > 0$, 且满足 $a+b+c = 3$, 求证\n\\[\n\\sqrt{3a+\\frac{1}{b}} + \\sqrt{3b+\\frac{1}{c}} + \\sqrt{3c+\\frac{1}{a}} \\ge 6\n\\]",
+        "proof": "为清分母，先用任意正数 a,b,c 代替原三元组，令 S=a+b+c，原三元组正是 3a/S,3b/S,3c/S。把原根式各除以 2，成为 √(A/B)，其中 A=27ab+S²，B=12Sb，其余循环。要证三项之和至少为 3。\n正数 t 满足 4t(t+1)/(t²+6t+1) ≤ √t ≤ (t²+6t+1)/(4(t+1))。右式减 √t 的分子是 (√t−1)⁴，左界由两界相乘为 t 得到。取四次接触是为了让估计在全等点附近也足够紧。\n取下界，令 N=4A(A+B)，D=A²+6AB+B²。\n循环给出三组 Nᵢ,Dᵢ。每个 Dᵢ 均正。由轮换可把最大数放在第一位，余下两项仍需分开讨论。两种情形都是 x,y,z≥0，分别代入\n(a,b,c)=(x+y+z,x+y,x) 和 (x+y+z,x,x+y)。\n下面给出有限整系数验算。令\nF=∑cyc N₁D₂D₃−3D₁D₂D₃。\n对两种次序，F 都是 12 次齐次式，91 个系数中 88 正、3 零。零系数对应 y,z 总次数小于 2。这里给出复算全部系数的算法，完整整数实现见 tests/test_v246_batch.py。\n把 x,y,z 分别记成仅有键 (1,0,0),(0,1,0),(0,0,1) 且值为 1 的表。加减按键进行。乘法先将新表清零，对两表的每对键 u,v，在 u+v 处累加两系数之积。依次构造 S、三个 A,B、三个 N,D 和 F。对每个 i=0,…,d 和 j=0,…,d−i，取键 (d−i−j,i,j) 的系数，缺项记零。按 i+j=0,1,…,d 分组，正系数个数依次为 0,0,3,4,5,6,7,8,9,10,11,12,13，无负数。故 F≥0，且 y,z 只要有一个非零，就有正的纯幂项。还原并直接代回，全等恰好取等。这是一份依赖有限展开的证明，没有用随机代值代替验号。",
+        "knowledge": [
+          "根式补项",
+          "有理式差",
+          "最小元平移",
+          "等号条件"
+        ],
+        "prerequisites": [
+          "均值不等式",
+          "分式通分",
+          "多项式乘法"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.46.0 AI 复导，核对 algebra_100_problems.tex 第 4 题第 74–79 行，未经独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.004",
     "collection_tags": [
       "Algebra 100 Problems"
+    ],
+    "research_batch": "v2.46.0-342-batch-10",
+    "tags": [
+      "根式补项",
+      "有理式差",
+      "最小元平移",
+      "等号条件"
     ]
   },
   {
@@ -575,7 +666,7 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
+    "review_status": "counterexample_verified",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
     "approved_proofs": [],
@@ -586,7 +677,8 @@
     "collection_tags": [
       "Algebra 100 Problems"
     ],
-    "review_check": "按现有文字，n=2、两数均为 1 时左端为 1/2。n=1 分母为零。先核对 n 的范围，再另证相应版本。"
+    "review_check": "按现有文字，n=2、两数均为 1 时左端为 1/2。n=1 分母为零。先核对 n 的范围，再另证相应版本。",
+    "research_batch": "v2.46.0-342-batch-10"
   },
   {
     "id": "lecture24.algebra100.013",
@@ -605,16 +697,47 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.013.proof.01",
+        "variant": "as_stated",
+        "statement": "设 $a_1,a_2,\\cdots,a_n > 0, n \\ge 3$, 求证\n\\[\n\\frac{a_1}{a_2+a_3} + \\frac{a_2}{a_3+a_4} + \\cdots + \\frac{a_n}{a_1+a_2} > 0.45n\n\\]",
+        "proof": "下标循环。设 bᵢ=aᵢ+aᵢ₊₁，rᵢ=aᵢ/bᵢ，tᵢ=bᵢ/bᵢ₊₁，原和 S=∑rᵢtᵢ。关键是同一个 aᵢ₊₁ 在相邻两条边各出现一次，故 (1−rᵢ)tᵢ=rᵢ₊₁，且 ∏tᵢ=1。设 m=∑rᵢ/n。于是\n2S+nm=∑(1+rᵢ)tᵢ≥n(∏(1+rᵢ))^(1/n)≥n·2^m。\n最后一步用 0≤r≤1 时 2^r≤1+r，即凸函数的端点弦。故只需 2^m−m>9/10。\n在 1/2 处作切线，得 2^m−m≥√2[1+(m−1/2)ln2]−m。右端仿射，只查 m=0,1。由 √2>707/500 及 69/100<ln2<7/10，两端分别大于 (707/500)(13/20) 和 (707/500)(269/200)−1，均超过 9/10。上述对数界可由 ln2=2∫₀^{1/3}dt/(1−t²) 得到，取 1+t² 作下界，余项 t⁴/(1−t²)≤9t⁴/8。因而 S>0.45n。",
+        "knowledge": [
+          "循环",
+          "均值比较",
+          "乘积约束",
+          "严格不等式"
+        ],
+        "prerequisites": [
+          "算术几何平均",
+          "凸性",
+          "对数级数"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.46.0 AI 复导，核对 algebra_100_problems.tex 第 13 题第 145–150 行，未经独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.013",
     "collection_tags": [
       "Algebra 100 Problems"
+    ],
+    "research_batch": "v2.46.0-342-batch-10",
+    "tags": [
+      "循环",
+      "均值比较",
+      "乘积约束",
+      "严格不等式"
     ]
   },
   {
@@ -1622,7 +1745,7 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
+    "review_status": "counterexample_verified",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
     "approved_proofs": [],
@@ -1633,7 +1756,8 @@
     "collection_tags": [
       "Algebra 100 Problems"
     ],
-    "review_check": "原稿整除方向不成立。n=6 时分子和逐项大于分母和，tan(π/16)>π/16>1/6 且 e<3，故 f(6)>40，最近整数不可能整除 5。不得据此直接颠倒整除方向。"
+    "review_check": "原稿整除方向不成立。n=6 时分子和逐项大于分母和，tan(π/16)>π/16>1/6 且 e<3，故 f(6)>40，最近整数不可能整除 5。不得据此直接颠倒整除方向。",
+    "research_batch": "v2.46.0-342-batch-10"
   },
   {
     "id": "lecture24.algebra100.032",
@@ -1835,7 +1959,7 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
+    "review_status": "revised_variant_only",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
     "approved_proofs": [],
@@ -1846,7 +1970,8 @@
     "collection_tags": [
       "Algebra 100 Problems"
     ],
-    "review_check": "导数界未写区间。若要求全实轴，n=2 且 π₂(x)=1−x² 满足原假设，但在 x=2 处导数绝对值为 4>2。需确认区间和 n 的下限。"
+    "review_check": "导数界未写区间。若要求全实轴，n=2 且 π₂(x)=1−x² 满足原假设，但在 x=2 处导数绝对值为 4>2。需确认区间和 n 的下限。",
+    "research_batch": "v2.46.0-342-batch-10"
   },
   {
     "id": "lecture24.algebra100.036",
@@ -2114,7 +2239,7 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
+    "review_status": "revised_variant_only",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
     "approved_proofs": [],
@@ -2125,7 +2250,8 @@
     "collection_tags": [
       "Algebra 100 Problems"
     ],
-    "review_check": "两列各自恒定时 A=B=1，原稿系数为 0/0。参看 algebra100.041 的单列约定。"
+    "review_check": "两列各自恒定时 A=B=1，原稿系数为 0/0。参看 algebra100.041 的单列约定。",
+    "research_batch": "v2.46.0-342-batch-10"
   },
   {
     "id": "lecture24.algebra100.042",
@@ -2204,7 +2330,7 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
+    "review_status": "revised_variant_only",
     "retrieval_scope": "research_only",
     "official_identity_status": "unverified",
     "approved_proofs": [],
@@ -2215,7 +2341,8 @@
     "collection_tags": [
       "Algebra 100 Problems"
     ],
-    "review_check": "只消去 xx 与 yy 时可参看 algebra100.044。若附加 (xy)³=1，n=3 时展开中的 xyxyxy 也贡献常数，题给前两例无法排除这种关系。"
+    "review_check": "只消去 xx 与 yy 时可参看 algebra100.044。若附加 (xy)³=1，n=3 时展开中的 xyxyxy 也贡献常数，题给前两例无法排除这种关系。",
+    "research_batch": "v2.46.0-342-batch-10"
   },
   {
     "id": "lecture24.algebra100.045",
@@ -3750,16 +3877,47 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.074.proof.01",
+        "variant": "as_stated",
+        "statement": "设 $k,n$ 是正整数, 且 $v_1,v_2,\\cdots,v_n$ 是 $n$ 个单位向量, 满足对任意 $k$ 个中都存在两个是正交的, 求证\n\\[\n\\left| \\sum_{i=1}^n v_i \\right| \\le e n^{1 - \\frac{1}{k}}\n\\]\n这里的 $e = 2.718\\cdots$, 正交的定义: 若向量 $a,b$ 满足 $a \\cdot b = 0$, 则称 $a,b$ 为正交的",
+        "proof": "证更强命题。对任意单位向量 u，置 tᵢ=|⟨u,vᵢ⟩|，则 S=∑tᵢ^k≤k−1。非空向量组的条件排除 k=1。k=2 时向量两两正交，贝塞尔不等式即给结论。以下 k≥3，若 S=0 无需再证。\n给每个 vᵢ 选符号得 wᵢ，使 ⟨u,wᵢ⟩=tᵢ。记 gᵢⱼ=|⟨vᵢ,vⱼ⟩|，Nᵢ={j≠i:gᵢⱼ>0}。Nᵢ 内任意 k−1 个必有一对正交，否则连同 i 就违反条件。因此归纳假设分别用于方向 u、vᵢ，给出 ∑_{j∈Nᵢ}tⱼ^{k−1}≤k−2 和 ∑_{j∈Nᵢ}gᵢⱼ^{k−1}≤k−2。由赫尔德，\n∑_{j∈Nᵢ} tⱼ^{k−2}gᵢⱼ≤k−2。\n构造 W=∑ tᵢ^{k−1}wᵢ，则 S²=⟨u,W⟩²≤‖W‖²。展开右端，对角项 ∑tᵢ^{2k−2}≤S。每条无向边的两个交叉项合计至多\ngᵢⱼ(tᵢ^k tⱼ^{k−2}+tⱼ^k tᵢ^{k−2})，\n因为 2tᵢtⱼ≤tᵢ²+tⱼ²。按首下标重新求和，交叉项总量不超过 (k−2)S。故 S≤k−1。\n若向量和非零，取其方向为 u，得 ‖∑vᵢ‖≤∑tᵢ≤n^{1−1/k}(k−1)^{1/k}≤e n^{1−1/k}。末步用 ln(k−1)≤k。零和显然。",
+        "knowledge": [
+          "向量内积",
+          "归纳",
+          "加强界",
+          "双计数"
+        ],
+        "prerequisites": [
+          "内积与正交",
+          "贝塞尔不等式",
+          "赫尔德不等式"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.46.0 AI 复导，核对 algebra_100_problems.tex 第 74 题第 604–610 行，未经独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.074",
     "collection_tags": [
       "Algebra 100 Problems"
+    ],
+    "research_batch": "v2.46.0-342-batch-10",
+    "tags": [
+      "向量内积",
+      "归纳",
+      "加强界",
+      "双计数"
     ]
   },
   {
@@ -4373,16 +4531,48 @@
         "text_fidelity": "exact_tex_source"
       }
     ],
-    "review_status": "pending",
-    "retrieval_scope": "research_only",
+    "review_status": "AI_rederived_complete",
+    "retrieval_scope": "trusted_proof",
     "official_identity_status": "unverified",
-    "approved_proofs": [],
+    "approved_proofs": [
+      {
+        "id": "lecture24.algebra100.086.proof.01",
+        "variant": "as_stated",
+        "statement": "给定整数 $n \\ge 2$, 求最大的实数 $\\lambda$, 使得对任意模不大于 $1$ 的复数 $z_i$, 都有\n\\[\n1 + |\\sigma_1| + |\\sigma_2| + \\cdots + |\\sigma_n| \\ge \\lambda(|z_1| + |z_2| + \\cdots + |z_n|)\n\\]\n其中对 $1 \\le k \\le n, \\sigma_k = \\sum_{1 \\le i_1 < i_2 < \\cdots < i_k \\le n} z_{i_1}z_{i_2}\\cdots z_{i_k}$",
+        "proof": "设 R=max |zᵢ|，A=∑_{j=1}^n |σⱼ|。取一个模为 R 的根 w，代入 ∏(X−zᵢ)=Xⁿ+∑_{j=1}^n(−1)^j σⱼX^{n−j}。于是 Rⁿ≤∑|σⱼ|R^{n−j}≤A，第二步用 R≤1，零次幂按 1 计。对 n 个数 Rⁿ 与 n−1 份 1/(n−1) 用均值不等式，\n1+A≥1+Rⁿ≥nR/(n−1)^{(n−1)/n}≥∑|zᵢ|/(n−1)^{(n−1)/n}。\n取 R=(n−1)^{−1/n}，让 zᵢ 为 Xⁿ−Rⁿ 的全部根。中间系数全零，故最佳 λ=(n−1)^{−(n−1)/n}。\n若 n>2，取等要求所有根同模且 R<1，故 σ₁ 至 σₙ₋₁ 都为零。根组恰为上述正 n 边形的任意整体旋转及排列。n=2 时必须两根都在单位圆上，|σ₂|=1 又迫使 σ₁=0，仍是旋转后的对径两点。",
+        "knowledge": [
+          "基本对称和",
+          "最大模",
+          "最佳常数",
+          "单位根"
+        ],
+        "prerequisites": [
+          "韦达定理",
+          "三角不等式",
+          "算术几何平均",
+          "单位根"
+        ],
+        "review_status": "AI_rederived_complete",
+        "independent_expert_review": false,
+        "proof_origin": "v2.46.0 AI 复导，核对 algebra_100_problems.tex 第 86 题第 714–720 行，未经独立专家审定。",
+        "source_ids": [
+          "lecture-2774d807bcd8480c"
+        ]
+      }
+    ],
     "original_source": null,
     "original_bank_id": null,
     "original_source_status": "unconfirmed",
     "canonical_candidate_id": "lecture24.algebra100.086",
     "collection_tags": [
       "Algebra 100 Problems"
+    ],
+    "research_batch": "v2.46.0-342-batch-10",
+    "tags": [
+      "基本对称和",
+      "最大模",
+      "最佳常数",
+      "单位根"
     ]
   },
   {

@@ -6,6 +6,7 @@ from collections import Counter
 import hashlib
 import json
 import re
+import sys
 
 from .paths import REPO_ROOT
 
@@ -205,6 +206,84 @@ def check_additions(root):
     return len(found)
 
 
+DERIVATIONS = "research/algebra/derivations.json"
+ARTICLE = "docs/algebra-derivations.md"
+
+
+def _relations(root):
+    meta = read(root / DERIVATIONS)
+    parts = re.split(r"(?m)^### ([A-Z]{2}) ([^\n]+)\n",
+                     (root / ARTICLE).read_text(encoding="utf-8"))
+    sections = {}
+    for key, heading, body in zip(parts[1::3], parts[2::3], parts[3::3]):
+        if key in sections:
+            raise ValueError("重复推导编号 " + key)
+        sections[key] = (heading, body.split("\n## ")[0].strip())
+    return meta, sections
+
+
+def verify_derivations(root=REPO_ROOT):
+    from itertools import combinations
+
+    meta, sections = _relations(root)
+    cards = meta["relations"]
+    keys = [c["id"] for c in cards]
+    methods = meta["methods"]
+    if (meta["schema"] != "algebra-derivations-v1" or set(methods) != set("CPTID")
+            or len(set(methods.values())) != 5 or len(keys) != 10 or set(keys) != set(sections)
+            or set(map(frozenset, keys)) != set(map(frozenset, combinations(methods, 2)))):
+        raise ValueError("方法对或推导章节不一致")
+    linked = resolve(cards, root)
+    cases = set()
+    for card in cards:
+        key = card["id"]
+        heading, body = sections[key]
+        refs = list(dict.fromkeys(r["case"] for r in linked[key]))
+        if (heading != card["title"] + "｜" + card["kind"]
+                or re.findall(r"(?m)^\*\*(.+?)\*\*　", body) != ["出发点", "推导", "限制", "操作索引"]
+                or len(refs) < 2 or refs != re.findall(r"`([^`]+)`", body.split("**操作索引**")[-1])):
+            raise ValueError("推导标题、字段或证据不一致 " + key)
+        cases.update(refs)
+    return dict(pairs=len(cards), references=sum(map(len, linked.values())), source_cases=len(cases))
+
+
+def derive(key=None, method=None, case=None, evidence=False, root=REPO_ROOT):
+    """Index an unordered pair. Only the article specifies valid directions."""
+    meta, sections = _relations(root)
+    names = meta["methods"]
+    if key is not None:
+        key = key.strip().upper()
+        if key not in sections:
+            key = key[::-1]
+        if key not in sections:
+            raise ValueError("未知方法对，请先运行 algebra derive")
+    if method is not None:
+        aliases = {v: k for k, v in names.items()}
+        aliases.update({"柯西": "C", "拉格朗日插值": "I", "切线法": "T", "差分": "D"})
+        method = method.strip().upper()
+        method = aliases.get(method, method)
+        if method not in names:
+            raise ValueError("未知方法，可选 " + "、".join(names.values()))
+    cards = [c for c in meta["relations"]
+             if (key is None or c["id"] == key) and (method is None or method in c["id"])
+             and (case is None or any(case in (r["case"], r["operation"]) for r in c["sources"]))]
+    linked = resolve(cards, root) if evidence else {}
+    items = []
+    for card in cards:
+        k = card["id"]
+        body = sections[k][1]
+        entry = dict(id=k, title=card["title"], kind=card["kind"], methods=[names[x] for x in k],
+                     cases=list(dict.fromkeys(r["case"] for r in card["sources"])),
+                     limit=body.split("**限制**")[-1].split("**操作索引**")[0].strip())
+        if key or evidence:
+            entry["text"] = body
+        if evidence:
+            entry["evidence"] = linked[k]
+        items.append(entry)
+    return dict(article=ARTICLE, research_only=True, review=meta["review"],
+                student_evidence=meta["student_evidence"], count=len(items), items=items)
+
+
 def verify(root=REPO_ROOT):
     index = read(root / INDEX)
     cards = index["cards"]
@@ -229,7 +308,8 @@ def verify(root=REPO_ROOT):
     prompts, _ = contrasts(root)
     if prompts.keys() != bodies.keys():
         raise ValueError("对照题和方法章节不匹配")
-    return dict(ok=True, contrast_pairs=len(prompts), additions=check_additions(root), chapters=len(cards), exercises=len(questions), source_cases=len(cases),
+    from .algebra_five import verify_five
+    return dict(ok=True, five=verify_five(root), derivations=verify_derivations(root), contrast_pairs=len(prompts), additions=check_additions(root), chapters=len(cards), exercises=len(questions), source_cases=len(cases),
                 references=sum(map(len, linked.values())), review=index["review"],
                 student_evidence=index["student_evidence"])
 
@@ -259,6 +339,22 @@ def main():
     sub = p.add_subparsers(dest="command", required=True)
     sub.add_parser("list")
     sub.add_parser("verify")
+    from .algebra_five import add_parser, run
+    add_parser(sub)
+    q = sub.add_parser("derive", help="查询五种方法之间的推导与限制")
+    q.add_argument("key", nargs="?")
+    q.add_argument("--method")
+    q.add_argument("--case")
+    q.add_argument("--evidence", action="store_true")
+    q = sub.add_parser("moments", help="固定总和、平方和下的倒数和最大值与零项数")
+    q.add_argument("n", type=int)
+    q.add_argument("total", type=int)
+    q.add_argument("squares", type=int)
+    q.add_argument("--shift", type=int, default=1)
+    q = sub.add_parser("fit", help="有限有理节点上的最佳一致逼近")
+    q.add_argument("degree", type=int)
+    q.add_argument("--nodes", nargs="+", required=True)
+    q.add_argument("--values", nargs="+", required=True)
     q = sub.add_parser("show")
     q.add_argument("key")
     q.add_argument("--evidence", action="store_true")
@@ -283,10 +379,27 @@ def main():
         q.add_argument("--role")
         q.add_argument("--offset", type=int, default=0)
         q.add_argument("--limit", type=int, default=10)
-    a = p.parse_args()
+    args = sys.argv[1:]
+    if args[:1] == ["fit"]:
+        # argparse treats negative fractions as options. The rational parser strips spaces.
+        args = [" " + v if re.fullmatch(r"-[0-9]+/[0-9]+", v) else v for v in args]
+    a = p.parse_args(args)
     try:
         if a.command == "verify":
             result = verify()
+        elif a.command == "five":
+            result = run(a)
+            if isinstance(result, str):
+                print(result)
+                return
+        elif a.command == "derive":
+            result = derive(a.key, a.method, a.case, a.evidence)
+        elif a.command == "moments":
+            from .algebra_moments import moments
+            result = moments(a.n, a.total, a.squares, a.shift)
+        elif a.command == "fit":
+            from .algebra_fit import fit
+            result = fit(a.nodes, a.values, a.degree)
         elif a.command == "show":
             result = browse(key=a.key.zfill(2), evidence=a.evidence)
         elif a.command == "trace":

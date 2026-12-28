@@ -279,5 +279,40 @@
     "case_id": "lecture24.algebra100.075",
     "kind": "counterexample_verified",
     "note": "按原题取 α=0, β=1, m=11, q=x^9, p=x^11+x^9；x²+1无非负实根，(x²+1)q=p，p,q系数非负且属于P_11，但结论要求11≤10。若原意是最小可行m的上界，须重新确认题面，不直接补写。"
+  },
+  {
+    "case_id": "lecture24.algebra100.012",
+    "kind": "counterexample_verified",
+    "note": "原题无 n 的下界。n=1 时 x₁=1 导致分母为零。n=2 时取 (1,1) 得左边 1/2<1。另存 n≥3 版本，不认定为出题人原意。",
+    "version_id": "lecture24.algebra100.012.restricted_n_ge_3",
+    "independent_expert_review": false
+  },
+  {
+    "case_id": "lecture24.algebra100.031",
+    "kind": "counterexample_verified",
+    "note": "原文要求最近整数整除 n−1。互补下标配对得 f(n)=n!/e，n=4 的最近整数为 9，不能整除 3。反向整除是候选修订，非原文证明。",
+    "version_id": "lecture24.algebra100.031.proposed_reversed_divisibility_n_ge_3",
+    "independent_expert_review": false
+  },
+  {
+    "case_id": "lecture24.algebra100.035",
+    "kind": "scope_clarification",
+    "note": "原文导数界未重新标注区间。n=2、P(x)=1−x² 在 x=2 时 |P′(2)|=4>2。另存 n≥1 且结论限于 [−1,1] 的版本。",
+    "version_id": "lecture24.algebra100.035.derivative_on_closed_interval_n_positive",
+    "independent_expert_review": false
+  },
+  {
+    "case_id": "lecture24.algebra100.041",
+    "kind": "scope_clarification",
+    "note": "原分式在 A=B=1 时为 0/0。延拓版本与原始档案分列，另见 algebra100.041 及 wang400.v4.090。",
+    "version_id": "lecture24.algebra100.041.constant_pair_continuous_extension",
+    "independent_expert_review": false
+  },
+  {
+    "case_id": "lecture24.algebra100.044",
+    "kind": "scope_clarification",
+    "note": "题例对应形式空字。仅给两个不交换的对合不能排除其他群关系，须限定消去规则。与 algebra100.044 分属同一题号族。",
+    "version_id": "lecture24.algebra100.044.formal_reduction_only",
+    "independent_expert_review": false
   }
 ]

@@ -12,10 +12,10 @@ from olympiad_kb import lecture  # noqa: E402
 class LectureImportTests(unittest.TestCase):
     def test_combined_manifest_counts(self):
         st = lecture.combined_stats()
-        self.assertEqual(st["totals"], {"cases": 342, "sources": 38, "issues": 80,
-                                         "variants": 9, "trusted_proofs": 264})
+        self.assertEqual(st["totals"], {"cases": 342, "sources": 38, "issues": 85,
+                                         "variants": 9, "trusted_proofs": 270})
         self.assertEqual(st["batches"]["lecture24"]["cases"], 209)
-        self.assertEqual(st["batches"]["lecture24"]["trusted_proofs"], 155)
+        self.assertEqual(st["batches"]["lecture24"]["trusted_proofs"], 161)
         self.assertEqual(st["batches"]["lecture25"]["cases"], 133)
         self.assertEqual(st["batches"]["lecture25"]["trusted_proofs"], 109)
         self.assertEqual(st["batches"]["lecture25"]["variants"], 9)
@@ -29,15 +29,15 @@ class LectureImportTests(unittest.TestCase):
     def test_default_gate_and_research_view(self):
         default = lecture.list_cases()
         research = lecture.list_cases(research=True)
-        self.assertEqual(len(default), 281)
+        self.assertEqual(len(default), 287)
         self.assertEqual(len(research), 342)
         self.assertTrue(all(x["proof_available"] for x in default))
-        self.assertEqual(sum(x["default_proof_visible"] for x in default), 264)
-        self.assertEqual(sum(x["batch"] == "lecture24" for x in default), 163)
+        self.assertEqual(sum(x["default_proof_visible"] for x in default), 270)
+        self.assertEqual(sum(x["batch"] == "lecture24" for x in default), 169)
         self.assertEqual(sum(x["batch"] == "lecture25" for x in default), 118)
         self.assertEqual(sum(x["proof_available"] and not x["default_proof_visible"] for x in default), 17)
         ids = {x["id"] for x in default}
-        self.assertNotIn("lecture24.algebra100.001", ids)
+        self.assertNotIn("lecture24.algebra100.020", ids)
         self.assertNotIn("basic-ineq.170", ids)
         # 17 records reuse a primary_reference and are now discoverable in the default view.
         self.assertIn("algebra100.038", ids)
@@ -47,14 +47,14 @@ class LectureImportTests(unittest.TestCase):
         a = lecture.search_cases("抽屉原理")
         self.assertIn("lecture24.polynomial.048", {x["id"] for x in a})
         with self.assertRaises(ValueError):
-            lecture.get_case("lecture24.algebra100.001", research=False)
-        c = lecture.get_case("lecture24.algebra100.001", research=True)
+            lecture.get_case("lecture24.algebra100.020", research=False)
+        c = lecture.get_case("lecture24.algebra100.020", research=True)
         self.assertEqual(c["batch"], "lecture24")
         self.assertEqual(c["case"]["review_status"], "pending")
 
     def test_review_and_variants(self):
         rv = lecture.review()
-        self.assertEqual(len(rv), 80)
+        self.assertEqual(len(rv), 85)
         self.assertEqual({x["batch"] for x in rv}, {"lecture24", "lecture25"})
         self.assertEqual(len(lecture.variants()), 9)
 
@@ -73,12 +73,12 @@ class LectureImportTests(unittest.TestCase):
             try:
                 self.assertEqual(db.execute("select count(*) from lecture_cases").fetchone()[0], 342)
                 self.assertEqual(db.execute("select count(*) from lecture_sources").fetchone()[0], 38)
-                self.assertEqual(db.execute("select count(*) from lecture_issues").fetchone()[0], 80)
+                self.assertEqual(db.execute("select count(*) from lecture_issues").fetchone()[0], 85)
                 self.assertEqual(db.execute("select count(*) from lecture_variants").fetchone()[0], 9)
                 n = db.execute("select count(*) from lecture_cases where batch='lecture25'").fetchone()[0]
                 self.assertEqual(n, 133)
                 self.assertEqual(db.execute("select count(*) from lecture_bank_matches").fetchone()[0], 85)
-                self.assertEqual(db.execute("select count(*) from lecture_trusted_cases").fetchone()[0], 264)
+                self.assertEqual(db.execute("select count(*) from lecture_trusted_cases").fetchone()[0], 270)
                 self.assertEqual(db.execute("select count(*) from lecture_external_source_evidence").fetchone()[0], 23)
                 self.assertEqual(db.execute("select count(*) from lecture_related_bank_origins").fetchone()[0], 17)
                 self.assertEqual(db.execute("select count(*) from lecture_corroborating_bank_records").fetchone()[0], 13)

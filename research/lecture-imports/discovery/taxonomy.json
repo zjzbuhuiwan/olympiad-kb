@@ -1,5 +1,5 @@
 {
-  "version": "2.43.0",
+  "version": "2.50.0",
   "created": "2026-12-25",
   "status": "AI-proposed controlled vocabulary; not independently reviewed",
   "note": "原始 record.tags 保留。canonical_tags 是合并同义/近义检索词后的受控词；tag_themes 是更粗的主题层。kind: knowledge/theory, object, operation, discovery, obligation, boundary, specific(未强行归类的叶节点).",
@@ -3575,18 +3575,18 @@
     "Schur不等式": "Schur不等式"
   },
   "stats": {
-    "records": 271,
-    "raw_tag_annotations": 1186,
+    "records": 282,
+    "raw_tag_annotations": 1228,
     "raw_unique_tags": 502,
-    "raw_singleton_tags": 230,
-    "raw_reused_tags": 272,
+    "raw_singleton_tags": 223,
+    "raw_reused_tags": 279,
     "canonical_unique_tags": 402,
-    "canonical_singleton_tags": 185,
-    "canonical_reused_tags": 217,
-    "canonical_annotations": 1168,
+    "canonical_singleton_tags": 179,
+    "canonical_reused_tags": 223,
+    "canonical_annotations": 1210,
     "theme_count": 16,
     "themed_tags": 402,
-    "theme_record_annotations": 925
+    "theme_record_annotations": 965
   },
   "query_aliases": {
     "共同辅助变量": "共同辅助值",

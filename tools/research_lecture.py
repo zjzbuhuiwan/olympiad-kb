@@ -24,6 +24,50 @@ def proof_index(root=ROOT):
         if v["status"]=="reviewed_ai" and v.get("statement") and v.get("proof"):
             out[v["id"]]=(v["parent_id"],v["version_scope"],v["proof"],canonical[v["parent_id"]],{v["source_id"]})
     return out
+def verify_batch_10(root, discovery):
+    """Check stored source lines and separate direct proofs from restricted versions."""
+    errors = []
+    batch = load(root, PREFIX+"342-research-batch-10.json")
+    cases = {c["id"]: c for c in load(root, PREFIX+"lecture24/data/cases.json")
+             if c.get("research_batch") == batch["batch_id"]}
+    versions = {v["id"]: v for v in load(root, D+"statement-versions.json")}
+    raw = (root / PREFIX / "lecture24/sources/algebra_100_problems.tex").read_text(encoding="utf-8")
+    lines = raw.splitlines()
+    def digest(s):
+        return hashlib.sha256(s.encode("utf-8")).hexdigest()
+    if (not cases or len(cases) != len(batch["records"])
+            or set(cases) != {i["case_id"] for i in batch["records"]}):
+        return ["incomplete lecture research batch 10"]
+    for item in batch["records"]:
+        cid, ref = item["case_id"], item["proof_ref"]
+        case = cases[cid]
+        row = discovery.get(item["discovery_id"], {})
+        loc = item["source_locator"]
+        source = [s["text"] for s in case["source_records"]
+                  if s["source_id"] == item["source_id"] and s["locator"] == loc]
+        original = "\n".join(lines[loc["line_start"]-1:loc["line_end"]]).strip()
+        if (len(source) != 1 or source[0].strip() != original or digest(source[0]) != item["source_record_sha256"]
+                or row.get("proof_ref") != ref or row.get("occurrence_id") != cid
+                or row.get("statement_scope") != item["statement_scope"]
+                or row.get("source_ids") != [item["source_id"]]):
+            errors.append("batch 10 source mismatch "+cid)
+            continue
+        if item["statement_scope"] == "as_stated":
+            proof = next((p for p in case["approved_proofs"] if p["id"] == ref), {})
+            if proof.get("statement") != original.partition("\\item")[2].strip():
+                errors.append("batch 10 statement not extracted from source "+cid)
+        else:
+            proof = versions.get(ref, {})
+            if (case["approved_proofs"] or case.get("primary_reference") or proof.get("parent_id") != cid
+                    or proof.get("source_locator") != loc or proof.get("version_scope") != item["statement_scope"]):
+                errors.append("batch 10 restricted scope mismatch "+cid)
+        for field in ("proof", "statement"):
+            fingerprint = digest(proof.get(field, ""))
+            if any(x.get(field+"_sha256") != fingerprint for x in (row, item)):
+                errors.append("batch 10 "+field+" mismatch "+ref)
+    return errors
+
+
 def verify(root=ROOT):
     records,methods,tags=assets(root)
     proofs=proof_index(root)
@@ -32,6 +76,7 @@ def verify(root=ROOT):
     direct = {p["id"]: (c, p) for c in load(root, PREFIX+"lecture24/data/cases.json")
               for p in c.get("approved_proofs", [])}
     discovery = {r["id"]: r for r in records}
+    errors.extend(verify_batch_10(root, discovery))
     claimed = set()
     for number in ("07", "08", "09"):
         batch = load(root, PREFIX+"342-research-batch-"+number+".json")

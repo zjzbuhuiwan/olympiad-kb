@@ -1,0 +1,722 @@
+[
+  {
+    "test": "T01",
+    "source_id": "加试:3729",
+    "source": "俄罗斯数学奥林匹克2023第16题",
+    "raw_score": 3.2,
+    "A": {
+      "pre": 4.1,
+      "solve": 3.9,
+      "scale": 3.5,
+      "status": "complete",
+      "bottleneck": "先把每个分量限制在a以上，再用带权平方。",
+      "attempt": "任取分量t，由柯西得(n+a−t)(n+1/a−1/t)≥n²；乘t移项即(t−a)[n+a−(n+1/a)t]≥0，故t≥a。于是0≤∑(x_i−1)²(1−a/x_i)=∑x_i²−n−a²；取a及n个1可达。",
+      "transfer": "none",
+      "blind": "T01Y",
+      "grade": 3,
+      "idea": 2,
+      "review": "乘t后括号常数应为(n+a)/a，所写分解错误且所写第二根可小于1。改正后下界和取等成立。"
+    },
+    "B": {
+      "pre": 4.5,
+      "solve": 3.9,
+      "scale": 3.6,
+      "status": "complete",
+      "bottleneck": "先限制每一项的下界才能使用带倒数的平方余量。",
+      "attempt": "若某项为t，则柯西给出(n+a−t)(n+1/a−1/t)≥n²，化为(t−a)[n+a−(n+1/a)at]≥0（两边已乘at），故t≥a。于是Σ(x_i−a)(x_i−1)²/x_i≥0，展开用两条件即Σx_i²≥n+a²。一项a、其余均1取等。",
+      "transfer": "M01 以两个已知和消去带权平方展开后的低次项。",
+      "blind": "T01X",
+      "grade": 4,
+      "idea": 2,
+      "review": "乘at后分解无误，第二根大于a，逐项非负式与取等例俱成立。"
+    },
+    "C": {
+      "pre": 4.6,
+      "scale": 4.2
+    }
+  },
+  {
+    "test": "T02",
+    "source_id": "加试:204",
+    "source": "西部2019第6题",
+    "raw_score": 3.2,
+    "A": {
+      "pre": 5.2,
+      "solve": 4.7,
+      "scale": 4.4,
+      "status": "complete",
+      "bottleneck": "将单调向量分解为末段指示向量后检验交叉系数。",
+      "attempt": "记w_i=i⁻²，W_v为末v项权重和，W=W_n。展开左减右得W∑a_i²+2(∑a_i)(∑w_i a_i)−3n∑w_i a_i²。a为各末段指示向量的非负线性组合。取长度u≥v的两个末段，其对应对称双线性型值为vW+uW_v+vW_u−3nW_v≥v(W−W_v)−3(n−v)W_v。若k=n−v>0，则W−W_v≥1，W_v≤∑_{i>k}^n1/[i(i−1)]=v/(kn)，故n≥3时成立；n=2时直接用1≥3/4，k=0时为零。",
+      "transfer": "none",
+      "blind": "T02X",
+      "grade": 4,
+      "idea": 2,
+      "review": "二次型展开与末段配对正确，kW_v≤v/n使n≥3成立，边界已覆盖。"
+    },
+    "B": {
+      "pre": 4.8,
+      "solve": 4.4,
+      "scale": 4.3,
+      "status": "complete",
+      "bottleneck": "单对贡献可能为负，须按相邻平方差汇总跨界项。",
+      "attempt": "对i<j记x=a_i,y=a_j。两边按对相减为(y−x)[(y+3x)/i²−(x+3y)/j²]≥(y²−x²)(1/i²−3/j²)。将y²−x²按相邻平方差展开，第k个差a_{k+1}²−a_k²的总系数为(n−k)Σ_{i≤k}1/i²−3kΣ_{j>k}1/j²≥(n−k)[1−3k/(k+1)²]≥0，得证。",
+      "transfer": "M09 将递增平方列拆为各段末尾指示函数的非负线性组合，再算跨段系数。",
+      "blind": "T02Y",
+      "grade": 4,
+      "idea": 2,
+      "review": "逐对放缩余量为2x(y−x)(i⁻²+j⁻²)，相邻差系数下界非负。"
+    },
+    "C": {
+      "pre": 4.8,
+      "scale": 4.5
+    }
+  },
+  {
+    "test": "T03",
+    "source_id": "加试:558",
+    "source": "东南2017第6题",
+    "raw_score": 2.4,
+    "A": {
+      "pre": 3.5,
+      "solve": 3.1,
+      "scale": 2.7,
+      "status": "complete",
+      "bottleneck": "用相邻比消去齐次递推。",
+      "attempt": "令r_n=a_{n+1}/a_n，则r_1=3/4，递推给出r_{n+1}=(2−r_n)/(3−2r_n)，故归纳得r_n=(2n+1)/(2n+2)，分母始终非零且各项正。于是a_n=∏_{j=1}^n(2j−1)/(2j)。因(2j−1)²/(2j)²<(2j−1)/(2j+1)，连乘即得结论。",
+      "transfer": "none",
+      "blind": "T03X",
+      "grade": 4,
+      "idea": 2,
+      "review": "比值递推和归纳均成立，乘积平方放缩后逐项约去得所求。"
+    },
+    "B": {
+      "pre": 3.6,
+      "solve": 3.2,
+      "scale": 3.0,
+      "status": "complete",
+      "bottleneck": "用相邻比消去齐次二次结构。",
+      "attempt": "设r_n=a_{n+1}/a_n。初值r_1=3/4，由原式r_{n+1}=(2−r_n)/(3−2r_n)，归纳得r_n=(2n+1)/(2n+2)，各步分母非零且项为正，故a_n=∏_{k=1}^n(2k−1)/(2k)=C(2n,n)/4^n。因(2k−1)²/(2k)²<(2k−1)/(2k+1)，连乘得a_n²<1/(2n+1)。",
+      "transfer": "none",
+      "blind": "T03Y",
+      "grade": 4,
+      "idea": 2,
+      "review": "比值归纳确保正性，组合数表达与连乘严格界均正确。"
+    },
+    "C": {
+      "pre": 3.1,
+      "scale": 2.8
+    }
+  },
+  {
+    "test": "T04",
+    "source_id": "加试:580",
+    "source": "东南2019第1题",
+    "raw_score": 1.9,
+    "A": {
+      "pre": 3.3,
+      "solve": 2.9,
+      "scale": 2.1,
+      "status": "complete",
+      "bottleneck": "先固定b，再对单变量作均值估计。",
+      "attempt": "所求比值=(1+b)(1+b²+b(a+1/a))/b²≥(1+b)³/b²≥27/4，末步对1,b/2,b/2用均值，a=1,b=2取等。",
+      "transfer": "none",
+      "blind": "T04X",
+      "grade": 4,
+      "idea": 2,
+      "review": "先对a及倒数放缩，再对1、b/2、b/2取均值，两次可同时取等。"
+    },
+    "B": {
+      "pre": 3.2,
+      "solve": 2.8,
+      "scale": 2.3,
+      "status": "complete",
+      "bottleneck": "先对a取等再匹配b的权重。",
+      "attempt": "(a+b)(ab+1)/a=b(a+1/a)+1+b²≥(b+1)²。又b+1=b/2+b/2+1≥3(b²/4)^{1/3}，故k最大为27/4，由a=1,b=2取等。",
+      "transfer": "none",
+      "blind": "T04Y",
+      "grade": 4,
+      "idea": 2,
+      "review": "两步均值给出27/4，a=1、b=2确实达到下界。"
+    },
+    "C": {
+      "pre": 2.4,
+      "scale": 2.0
+    }
+  },
+  {
+    "test": "T05",
+    "source_id": "加试:2953",
+    "source": "美国TSTST2025第7题",
+    "raw_score": 3.3,
+    "A": {
+      "pre": 5.1,
+      "solve": 3.4,
+      "scale": 2.8,
+      "status": "complete",
+      "bottleneck": "第三项给出的必要条件正好能推动归纳。",
+      "attempt": "a₂=c²，a₃=c³+c⁴，故必须c+c²<1，即0<c<(√5−1)/2。反之此时a₂<a₁，若已递减至a_n，n≥2，则a_{n+1}≤c a_n+a_n²≤(c+c²)a_n<a_n，成立。",
+      "transfer": "none",
+      "blind": "T05Y",
+      "grade": 4,
+      "idea": 2,
+      "review": "由定义逐项比较可得所列递推上界，a_n≤c²使严格递减成立。"
+    },
+    "B": {
+      "pre": 4.9,
+      "solve": 3.1,
+      "scale": 2.9,
+      "status": "complete",
+      "bottleneck": "把新项与其余幂分开，前三项给出的条件已经充分。",
+      "attempt": "a_2=c²,a_3=c³+c⁴，故必要c+c²<1。反之此时a_2<a_1，若已递减至a_n(n≥2)，原式中旧项各多乘一个不超过c的数，故a_{n+1}≤ca_n+a_n²≤(c+c²)a_n<a_n，归纳即得0<c<(√5−1)/2。",
+      "transfer": "none",
+      "blind": "T05X",
+      "grade": 4,
+      "idea": 2,
+      "review": "第三项给必要条件，旧项乘子均≤c且新项为a_n²，足以归纳。"
+    },
+    "C": {
+      "pre": 5.0,
+      "scale": 4.7
+    }
+  },
+  {
+    "test": "T06",
+    "source_id": "加试:1",
+    "source": "北方2017第1题",
+    "raw_score": 1.6,
+    "A": {
+      "pre": 2.7,
+      "solve": 2.4,
+      "scale": 2.0,
+      "status": "complete",
+      "bottleneck": "记录与下方平方的差。",
+      "attempt": "若a=m²+r，1≤r≤2m，则a_j=(m+j−1)²+r−j+1对1≤j≤r+1成立，因为余量非负且始终小于相邻平方差，故每步余量减一。首个平方对应r+1，8=2²+4得5，2017=44²+81得82。",
+      "transfer": "none",
+      "blind": "T06X",
+      "grade": 4,
+      "idea": 2,
+      "review": "余量公式在首次为零之前一直有效，初始余量4、81对应下标5、82。"
+    },
+    "B": {
+      "pre": 2.8,
+      "solve": 2.4,
+      "scale": 2.1,
+      "status": "complete",
+      "bottleneck": "跟踪到下方平方数的距离。",
+      "attempt": "若a_n=t²+r，1≤r≤2t，则a_{n+1}=(t+1)²+r−1，余量恰减1且未越过再下一个平方。因此最小下标为初始余量加1，分别为8−4+1=5和2017−1936+1=82。",
+      "transfer": "none",
+      "blind": "T06Y",
+      "grade": 4,
+      "idea": 2,
+      "review": "每步平方根整数部分增一且余量减一，两个最小下标计算准确。"
+    },
+    "C": {
+      "pre": 2.6,
+      "scale": 2.3
+    }
+  },
+  {
+    "test": "T07",
+    "source_id": "加试:2411",
+    "source": "欧洲女子数学奥林匹克2023第1题",
+    "raw_score": 2.1,
+    "A": {
+      "pre": 2.3,
+      "solve": 1.9,
+      "scale": 1.5,
+      "status": "complete",
+      "bottleneck": "在极值点利用同序。",
+      "attempt": "a最大处b最大且≤2，a最小处b最小且≥2，故b全相等，由题设反推a全相等。",
+      "transfer": "none",
+      "blind": "T07Y",
+      "grade": 4,
+      "idea": 2,
+      "review": "极值处上、下界与同序条件迫使b恒定，逆推有效。"
+    },
+    "B": {
+      "pre": 2.4,
+      "solve": 1.9,
+      "scale": 1.6,
+      "status": "complete",
+      "bottleneck": "取最大和最小项即可比较两端。",
+      "attempt": "取a_i最大、a_j最小，则2≥b_i≥b_j≥2，故b_i=b_j，题设反推a_i=a_j，结论成立。",
+      "transfer": "none",
+      "blind": "T07X",
+      "grade": 4,
+      "idea": 2,
+      "review": "最大最小处之比均被迫为2，再用题设逆向即得极值相等。"
+    },
+    "C": {
+      "pre": 2.2,
+      "scale": 1.9
+    }
+  },
+  {
+    "test": "T08",
+    "source_id": "加试:2322",
+    "source": "欧洲杯数学奥林匹克2020第4题",
+    "raw_score": 5.3,
+    "A": {
+      "pre": 5.3,
+      "solve": 5.1,
+      "scale": 5.0,
+      "status": "complete",
+      "bottleneck": "先证单射，再用x=1得对合，从而控制零点右侧极限。",
+      "attempt": "写F(x)=f(xf(x))，则对t>x有f(t)<F(x)/x，故各远离0的尾段有界。若f(u)=f(v)，u<v，则f在(u,∞)以v−u为周期。固定y>0并令x沿该周期从某个x₀>u递增，则xf(x+y)无界而F(x)有界，矛盾。由x=1得f(1+y)+f(1+f(y))=F(1)，换y为f(y)并用单射得f(f(y))=y。若有任意大的h使hf(h)≥1，则对t>h有f(t)≤sup_{[1,∞)}f/h；否则最终f(h)<1/h。故f(t)→0(t→∞)。以y=f(t)代入得f(1+xt)=F(x)−x f(x+f(t))<F(x)。取t=f(n)→0，则右边趋F(x)，故F(x)=limsup_{u→1+}f(u)与x无关。由单射得xf(x)为常数，又由对合及原式（将f(x)=k/x代入并令y→∞得k=1）可知仅f(x)=1/x，验算满足。",
+      "transfer": "none",
+      "blind": "T08X",
+      "grade": 4,
+      "idea": 2,
+      "review": "尾段有界排除周期，对合及衰减证明有效。沿t=f(n)逼近1的右极限上确界锁定F，代回定常数。"
+    },
+    "B": {
+      "pre": 5.5,
+      "solve": 6.1,
+      "scale": 6.1,
+      "status": "partial",
+      "bottleneck": "需在无连续性条件下控制靠近1的函数值。",
+      "attempt": "f(t)=1/t代入成立。记F(x)=f(xf(x))，则t>x时f(t)<F(x)/x。若x>1且f(x)>1，取t=xf(x)矛盾。故x>1时f(x)≤1，原式给出t>x时(F(x)−1)/x<f(t)<F(x)/x，尾部振幅趋零，设极限L。若L>0，充分大x有xf(x)>1，故F(x)≤1与F(x)≥xL矛盾。于是L=0，令y趋于无穷得F(x)≤1，再由x从左趋于t知f(t)≤1/t。尚缺反向界。",
+      "transfer": "none",
+      "blind": "T08Y",
+      "grade": 2,
+      "idea": 1,
+      "review": "尾部振幅、极限为零及上界成立，但未证反向界或唯一性。"
+    },
+    "C": {
+      "pre": 5.5,
+      "scale": 5.2
+    }
+  },
+  {
+    "test": "T09",
+    "source_id": "加试:2344",
+    "source": "欧洲杯数学奥林匹克2025第4题",
+    "raw_score": 5.0,
+    "A": {
+      "pre": 5.1,
+      "solve": 4.7,
+      "scale": 4.1,
+      "status": "complete",
+      "bottleneck": "相邻严格上升或下降都会锁定随后的两项。",
+      "attempt": "记H(t)=1/t−t，r=1/√2，依次四项为a,b,c,d。若a<b，则c≥b会给c=H(a)>H(b)=max(c,d)，故c<b且b=H(a)。若a>b，则max(c,d)≥H(b)>1/b−a=max(b,c)，故d>c,b。由c<d知d=H(c)，而b+ d=1/min(b,c)；若b>c立即矛盾，若b≤c则H(b)=H(c)，故c=b，a=d=H(b)>r。于是任何严格变化都迫使从该处按(t,t,H(t))的某个相位循环，0<t<r。若a=b且c>b，则c=H(b)；若c<b则b=r与下降首项>r矛盾；若c=b则b=r，继而恒定。故解为上述周期列及常列r，代回三种相位均成立。",
+      "transfer": "none",
+      "blind": "T09Y",
+      "grade": 4,
+      "idea": 2,
+      "review": "上升后必降，下降后强制同值再上升，等值起步亦已处理，三周期及常列均满足。"
+    },
+    "B": {
+      "pre": 5.3,
+      "solve": 4.7,
+      "scale": 4.4,
+      "status": "complete",
+      "bottleneck": "连续上升与下降都被隔项的最大值限制。",
+      "attempt": "设g(t)=1/t−t，r=1/√2。若某相邻对u<v，则v≤g(u)，且v后的一项≤g(u)。实际上任何相邻上升对u<v必有v=g(u)，否则第三项w=g(u)>v，而由v<w得w≤g(v)<g(u)，矛盾。若某对x>y，第三项z满足max(y,z)=g(y)−(x−y)<g(y)，由上升对性质知z≤y，从而x=g(y), y<r。若z<y，重复上述论证得y=g(z)>g(y)=x，矛盾。故每个下降对x>y必接y，且y<r。每个相等对y,y有y≤r，若y<r则必接g(y)，否则只能接不超过r的数，而r不可能开始下降对。综上，若出现小于r的项y，其后只能为y或x=g(y)，且不能连续三次为y；同时x之后必须为y。任一大于r的项也必接较小项且满足同一关系；等于r则只能接r。故全部解为常数r或任选0<y<r，以y和x=g(y)组成、每个x必接两个y且无连续三个y的无限串，逐对代入即验。",
+      "transfer": "none",
+      "blind": "T09X",
+      "grade": 3,
+      "idea": 2,
+      "review": "已证下降对x,y后必再接y，却在结论放宽为可交替。三项x,y,x要求2x=1/y=x+y，故交替不成立。沿已证转移应限定为三周期。"
+    },
+    "C": {
+      "pre": 5.7,
+      "scale": 5.4
+    }
+  },
+  {
+    "test": "T10",
+    "source_id": "加试:222",
+    "source": "西部2024第8题",
+    "raw_score": 3.6,
+    "A": {
+      "pre": 4.5,
+      "solve": 3.8,
+      "scale": 3.4,
+      "status": "complete",
+      "bottleneck": "把最大列下界与行最大值合并。",
+      "attempt": "重标使C₁最大。每行除去最大元后余和≥∑_{j≥2}C_j，故∑R_i≤1−n∑_{j≥2}C_j=nM，其中M=1/n−∑_{j≥2}C_j≥C₁。所求≤nM²∏_{j≥2}C_j≤4n/[n(n+1)]^{n+1}，因M/2,M/2,C₂,…,C_n之和为1/n。每行均取(2,1,…,1)/[n(n+1)]可达。",
+      "transfer": "none",
+      "blind": "T10Y",
+      "grade": 4,
+      "idea": 2,
+      "review": "列最小值之和≤1/n保证M≥C₁，拆分M的均值界及等号矩阵均正确。"
+    },
+    "B": {
+      "pre": 4.2,
+      "solve": 3.9,
+      "scale": 3.8,
+      "status": "complete",
+      "bottleneck": "每行扣去最大项后还须覆盖其余列的最小值。",
+      "attempt": "记S=ΣR_i，M=max C_j。每行去掉一个最大项后余和至少为ΣC_j−M，且M≤S/n。故目标≤(S²/n)[(1−S)/(n(n−1))]^{n−1}，由S/2,S/2及n−1个(1−S)/(n−1)的均值不等式，最大为4/[n^n(n+1)^{n+1}]。每行第一项取2/[n(n+1)]，其余均取1/[n(n+1)]即达。",
+      "transfer": "M25 用各行极值和列下界分开预算，再按剩余列均分。",
+      "blind": "T10X",
+      "grade": 4,
+      "idea": 2,
+      "review": "去行最大元后控制其余列最小值和，M≤S/n及均值推得所述上界，构造取等。"
+    },
+    "C": {
+      "pre": 4.0,
+      "scale": 3.7
+    }
+  },
+  {
+    "test": "T11",
+    "source_id": "加试:3226",
+    "source": "中国TST2017第16题",
+    "raw_score": 4.2,
+    "A": {
+      "pre": 4.8,
+      "solve": 4.3,
+      "scale": 4.2,
+      "status": "complete",
+      "bottleneck": "让每项在相应尺度压倒其他各项。",
+      "attempt": "令B=2017，a_k=(−1)^{⌊k/2⌋}B^{118k−k²}，含k=0。取t_j=B^{118−2j}，j=0,…,58。在±t_j处第k项绝对值与第j项之比为B^{−(k−j)²}，故第j项决定符号。正侧符号为(−1)^{⌊j/2⌋}，负侧再乘(−1)^j，各变号29次。介值定理及次数保证恰好各29根，各指数符合要求。",
+      "transfer": "none",
+      "blind": "T11X",
+      "grade": 4,
+      "idea": 2,
+      "review": "主项外58项合计至多主项绝对值的58/2017，正负侧各有29个变号区间，指数合法。"
+    },
+    "B": {
+      "pre": 5.4,
+      "solve": 4.8,
+      "scale": 4.9,
+      "status": "complete",
+      "bottleneck": "用严格凹的指数安排每一项依次主导正负两轴上的符号。",
+      "attempt": "令B=2017，取a_k=(−1)^{⌊k/2⌋}B^{k(118−k)}，含a_0=1。在x=±B^{118−2j}（0≤j≤58）处第k项绝对值与第j项之比为B^{−(k−j)²}，故其余项之和的绝对值至多为主项的58/B，符号由第j项决定。正轴上相邻符号变29次，负轴多因子(−1)^j而恰在另外29处变号。介值定理给出全部58个异根。",
+      "transfer": "none",
+      "blind": "T11Y",
+      "grade": 4,
+      "idea": 2,
+      "review": "项比及变号计数正确，正负区间共给出58个异根，首一且各非首项指数为正整数。"
+    },
+    "C": {
+      "pre": 4.8,
+      "scale": 4.6
+    }
+  },
+  {
+    "test": "T12",
+    "source_id": "加试:2675",
+    "source": "美国数学奥林匹克2022第3题",
+    "raw_score": 5.5,
+    "A": {
+      "pre": 5.5,
+      "solve": 6.0,
+      "scale": 5.9,
+      "status": "complete",
+      "bottleneck": "先由尾部比较推出三次迭代等于一次，再把重值关系从值域扩展到整条尾段。",
+      "attempt": "写g=f∘f。由t>g(x)时f(t)<f(x)知g(x)≥x且f(∞)=inf f=L；若L>0则原式令y→∞给f(x)≥L+L²矛盾。故g(f(n))=f(g(n))→0，进而f在每个远离零的尾段有界。原式令y=f(n)→0，因f(y)=g(n)≥n，得f(g(x)+f(n))→f(x)。令z=g(x)，则f(z)=g(f(x))≥f(x)，又因g(z)≥z，f(g(z)+f(n))<f(x)，取极限知f(z)=f(x)。故在值域A上g为恒等，f(A)=A。若f(u)=f(v)，先以x∈A及y=u,v比较原式得f(x+u)=f(x+v)；再以x=u,v及y∈A比较得f(ut)=f(vt)对所有t∈A成立。于是以x=u,v及任意y比较得f(u+y)=f(v+y)，由正性及无穷处极限知u=v。故g(x)=x，原式取x=1得f(1+y)=f(1)/(1+y)；再取y=f(1)得f(x+f(1))=f(x)/(1+f(x))，迭代得1/f(x+mf(1))=1/f(x)+m，取m足够大即f(x)=f(1)/x。任意正系数的此类函数均满足。",
+      "transfer": "none",
+      "blind": "T12Y",
+      "grade": 4,
+      "idea": 2,
+      "review": "尾部极限和有界性保证替换极限正确，值域对合再消去同值点可得单射。平移迭代确定f(x)=f(1)/x，任意正系数均成立。"
+    },
+    "B": {
+      "pre": 6.1,
+      "solve": 5.6,
+      "scale": 5.6,
+      "status": "complete",
+      "bottleneck": "利用远处严格变小排除平移重值，进而推出对合和齐次性。",
+      "attempt": "以下f²等表复合。t>f²(x)即有f(t)<f(x)，故f²(x)≥x，f³(x)≥f(x)。若f⁴(x)>f²(x)则f⁵(x)<f(x)矛盾，故f⁴=f²。若f(y)=f(z),y<z，先令x取f²的像中任意值，得f(x+y)=f(x+z)；再对任意x将原式比较，因首项已相同，仍得f(x+y)=f(x+z)。这与任取u>y属f²的像时f(u+z−y)<f(u)矛盾。故单射且f²=id，f严格递减，f(x)/f(x+y)=1+f(xf(y))。取y=x得f(2x)=f(x)/D，D=1+f(1)；同时倍增x,y由单射知D=2。故f(1)=1，再取x=1得f(1+y)=1/(1+y)，由对合推及全域，f(x)=1/x代回成立。",
+      "transfer": "M14 通过轨道比较先得四次与二次迭代相同，再用单射消去迭代得到对合。",
+      "blind": "T12X",
+      "grade": 2,
+      "idea": 2,
+      "review": "对合与单射论证有效，但取y=x分母应为1+f(xf(x))，对合不推出xf(x)=1，漏掉如2/x等解。"
+    },
+    "C": {
+      "pre": 6.1,
+      "scale": 5.9
+    }
+  },
+  {
+    "test": "T13",
+    "source_id": "加试:399",
+    "source": "女子2023第3题",
+    "raw_score": 3.2,
+    "A": {
+      "pre": 4.2,
+      "solve": 3.2,
+      "scale": 2.7,
+      "status": "complete",
+      "bottleneck": "对边配对且利用变量上界。",
+      "attempt": "令u=√(ab),v=√(cd)，则两对边的倒数和≤1/(1+2u)+1/(1+2v)≤2/(1+2uv)，交叉相乘后只需u+v+2uv≥2uv(u+v)，因u+v≥2uv且u+v≤2即得。另两边同理，求和即可。",
+      "transfer": "none",
+      "blind": "T13X",
+      "grade": 4,
+      "idea": 2,
+      "review": "相对两项先用均值，再通分，u+v≥2uv且u+v≤2保证所需不等式，含零边界。"
+    },
+    "B": {
+      "pre": 4.1,
+      "solve": 3.3,
+      "scale": 3.0,
+      "status": "complete",
+      "bottleneck": "将相对的两项配对并利用变量上界。",
+      "attempt": "令u=2√(ab),v=2√(cd)，均在[0,2]。前后相对两项之和≤1/(1+u)+1/(1+v)≤2/(1+uv/2)，后式通分只需u+v+uv≥(u+v)uv/2，因u+v≥uv及u+v≤4成立。另两项同理。",
+      "transfer": "none",
+      "blind": "T13Y",
+      "grade": 4,
+      "idea": 2,
+      "review": "通分式无误，0≤u,v≤2给出uv≤u+v≤4，故成对放缩成立。"
+    },
+    "C": {
+      "pre": 3.4,
+      "scale": 3.0
+    }
+  },
+  {
+    "test": "T14",
+    "source_id": "加试:389",
+    "source": "女子2021第8题",
+    "raw_score": 3.4,
+    "A": {
+      "pre": 3.8,
+      "solve": 3.7,
+      "scale": 3.3,
+      "status": "complete",
+      "bottleneck": "发现商满足高斯二项式递推。",
+      "attempt": "记商H(m,n)=g/f，边界H(0,n)=H(m,0)=1。通分得H(m,n)=H(m−1,n)+x^m H(m,n−1)，因(x^m−1)+x^m(x^n−1)=x^{m+n}−1。按m+n归纳，两项正整数系数分别覆盖[0,(m−1)n]与[m,mn]的全部整数次幂，无缺口。",
+      "transfer": "none",
+      "blind": "T14Y",
+      "grade": 4,
+      "idea": 2,
+      "review": "通分恒等式和边界正确，(m−1)n≥m−1保证归纳支集连续。"
+    },
+    "B": {
+      "pre": 4.3,
+      "solve": 3.6,
+      "scale": 3.6,
+      "status": "complete",
+      "bottleneck": "商的双参数递推还需验证指数区间无缺口。",
+      "attempt": "记H(m,n)=g/f，直接通分得H(m,n)=H(m−1,n)+x^m H(m,n−1)，参数之一为0时值1。按m+n归纳，两项正整数系数的支集分别为[0,(m−1)n]和[m,mn]中的整数，因(m−1)n≥m−1无缺口。",
+      "transfer": "none",
+      "blind": "T14X",
+      "grade": 4,
+      "idea": 2,
+      "review": "商递推正确，归纳两段次数相接或重合，最高次mn且无系数抵消。"
+    },
+    "C": {
+      "pre": 4.0,
+      "scale": 3.7
+    }
+  },
+  {
+    "test": "T15",
+    "source_id": "加试:382",
+    "source": "女子2021第1题",
+    "raw_score": 2.2,
+    "A": {
+      "pre": 2.6,
+      "solve": 2.3,
+      "scale": 1.9,
+      "status": "complete",
+      "bottleneck": "补入差额作为新变量。",
+      "attempt": "设t=(x_{n+1}^p−∑_{i≤n}x_i^p)^{1/p}>0，将x₁,…,x_n,t各除以x_{n+1}，所得均在(0,1)且p次幂和为1，故q次幂和小于1。于是x_{n+1}^q>∑_{i≤n}x_i^q+t^q，同时给出两结论。",
+      "transfer": "none",
+      "blind": "T15Y",
+      "grade": 4,
+      "idea": 2,
+      "review": "所补余量及原各项与末项之比严格介于0和1，升幂直接得到两问。"
+    },
+    "B": {
+      "pre": 2.6,
+      "solve": 2.1,
+      "scale": 1.9,
+      "status": "complete",
+      "bottleneck": "用差额补出一个额外变量即可同时推出两问。",
+      "attempt": "令t=(x_{n+1}^p−Σ_{i≤n}x_i^p)^{1/p}。t及前n项均严格小于x_{n+1}，各除以x_{n+1}后p次幂和为1，换成q次幂和严格变小。于是x_{n+1}^q−Σ_{i≤n}x_i^q>t^q>0，得两问。",
+      "transfer": "none",
+      "blind": "T15X",
+      "grade": 4,
+      "idea": 2,
+      "review": "补入正数t后归一化，每项升幂严格减小，故差大于t的q次幂。"
+    },
+    "C": {
+      "pre": 2.0,
+      "scale": 1.6
+    }
+  },
+  {
+    "test": "T16",
+    "source_id": "加试:2326",
+    "source": "欧洲杯数学奥林匹克2021第4题",
+    "raw_score": 4.1,
+    "A": {
+      "pre": 4.3,
+      "solve": 2.9,
+      "scale": 2.8,
+      "status": "complete",
+      "bottleneck": "注意Q没有实根。",
+      "attempt": "deg Q=d−1，且Q无实根，故d为奇数。反之对奇数d，形式展开(x+√(x²+1))^d=P+Q√(x²+1)，与共轭式相乘得P²−(x²+1)Q²=(−1)^d。P各偶指标展开项均有正的d次首项，故次数为d。",
+      "transfer": "none",
+      "blind": "T16Y",
+      "grade": 4,
+      "idea": 2,
+      "review": "Q无实根保证d−1为偶数，奇次幂构造的共轭乘积及首项检查均无误。"
+    },
+    "B": {
+      "pre": 4.1,
+      "solve": 3.9,
+      "scale": 4.1,
+      "status": "complete",
+      "bottleneck": "将二次关系转为有限Laurent多项式的乘积。",
+      "attempt": "取x=(t−t⁻¹)/2,u=(t+t⁻¹)/2，则A=P(x)+uQ(x)满足A(t)A(−1/t)=−1。比较最高最低幂得A只能为ct^j，否则乘积有非零正次幂。故j为奇数且c=±1，2P=A(t)+A(−1/t)给出d=|j|。反之对每个正奇数d，展开(x+√(x²+1))^d=P+√(x²+1)Q，首项同号得deg P=d，与共轭相乘即验。",
+      "transfer": "M23 以互逆幂代换使二次根式进入有限Laurent多项式。",
+      "blind": "T16X",
+      "grade": 4,
+      "idea": 2,
+      "review": "共轭乘积为−1，最高最低幂迫使单项式且指数奇，反向展开次数及恒等式成立。"
+    },
+    "C": {
+      "pre": 4.5,
+      "scale": 4.0
+    }
+  },
+  {
+    "test": "T17",
+    "source_id": "加试:2277",
+    "source": "亚太地区数学奥林匹克2023第4题",
+    "raw_score": 4.2,
+    "A": {
+      "pre": 4.7,
+      "solve": 3.6,
+      "scale": 3.1,
+      "status": "complete",
+      "bottleneck": "由自变量相等的矛盾给出下界，反复迭代误差。",
+      "attempt": "若f(y)<2y，取x=(2y−f(y))/c使两自变量相同，矛盾。故g(t)=f(t)−2t≥0。固定y，对t>2y令T(t)=(c+1)(t−2y)+f(y)>t，原式给g(T(t))=g(t)−2g(y)。不断迭代见g(y)=0，故仅f(t)=2t，代入成立。",
+      "transfer": "none",
+      "blind": "T17X",
+      "grade": 4,
+      "idea": 2,
+      "review": "重合自变量得到非负偏差，迭代自变量严格增大而偏差恒量递减，只能偏差处处为零。"
+    },
+    "B": {
+      "pre": 4.3,
+      "solve": 3.1,
+      "scale": 3.1,
+      "status": "complete",
+      "bottleneck": "先避免两输入相等，再沿仿射映射反复减去同一个量。",
+      "attempt": "若f(y)<2y，取cx=2y−f(y)矛盾。令g(t)=f(t)−2t≥0，则对t>2y有g((c+1)(t−2y)+f(y))=g(t)−2g(y)。左侧自变量大于t，可反复迭代，故g(y)=0。唯一解f(t)=2t代回成立。",
+      "transfer": "M18 令两输入重合排除f(y)<2y，再用扩张映射迭代。",
+      "blind": "T17Y",
+      "grade": 4,
+      "idea": 2,
+      "review": "偏差恒非负且每次迭代减少2g(y)，可无限迭代故g(y)=0，代回成立。"
+    },
+    "C": {
+      "pre": 4.6,
+      "scale": 4.5
+    }
+  },
+  {
+    "test": "T18",
+    "source_id": "加试:2677",
+    "source": "美国数学奥林匹克2022第5题",
+    "raw_score": 4.4,
+    "A": {
+      "pre": 5.9,
+      "solve": 4.8,
+      "scale": 4.6,
+      "status": "complete",
+      "bottleneck": "用二进制枚举旧函数的支集，让新增函数吸收误差。",
+      "attempt": "取严格递减的正数列，各点非零函数集合必须互异且非空，故2^k−1≥2022，k≥11。归纳证k个可表示任意长2^k−1的序列，k=1显然。前2^{k−1}−1项用旧k−1个函数表示，新函数为零。余下2^{k−1}项依次配整数j从2^{k−1}−1降至0，旧函数第i个在j的第i个二进制位为1时取M·2^{i−1}，否则取零，新函数取该项减Mj。M大于所有旧值绝对值及原数列极差，则各函数非零部分递增不减。域外补零，2022项可先补至2047项，故答案11。",
+      "transfer": "none",
+      "blind": "T18X",
+      "grade": 4,
+      "idea": 2,
+      "review": "非空支集计数给下界，后段旧函数非零值固定且足够大，新函数由j递减而严格递增，归纳有效。"
+    },
+    "B": {
+      "pre": 5.8,
+      "solve": 5.0,
+      "scale": 5.2,
+      "status": "complete",
+      "bottleneck": "按子集平均值排序，使同一函数在每次出现时严格增加。",
+      "attempt": "对严格递减正数列，每个位置取非零值的函数下标集合非空且两两不同，故2^k−1≥2022，即k≥11。取b_j=12^j(1≤j≤11)，非空子集均值均不同（交叉相乘后比较十二进制数字）。选2022个非空子集S_i按均值m_i递增排列。对j∈S_i令f_j(i)=M(m_i−b_j)+x_i/|S_i|，其余处全为零。各位置和为x_i，有限多个正均值差允许取充分大M使每个j在被选位置严格递增。故最小11。",
+      "transfer": "none",
+      "blind": "T18Y",
+      "grade": 4,
+      "idea": 2,
+      "review": "交叉乘后的十二进制各位不进位，确保均值互异。按均值排序可统一取大M，求和及下界均正确。"
+    },
+    "C": {
+      "pre": 5.5,
+      "scale": 5.4
+    }
+  },
+  {
+    "test": "T19",
+    "source_id": "加试:33",
+    "source": "北方2023第1题",
+    "raw_score": 2.0,
+    "A": {
+      "pre": 4.3,
+      "solve": 3.1,
+      "scale": 2.5,
+      "status": "complete",
+      "bottleneck": "奇偶相邻配对即可同时达到各组上界。",
+      "attempt": "对奇数i=1,3,…,9，置t=a_i∈[1/i,i+1]，则ia_i+(i+1)a_{i+1}≤it+(i+1)/t。此凸函数在两端均为1+i(i+1)，故总和≤195。各奇数i取a_i=1/i，a_{i+1}=i，跨组乘积i/(i+2)≤1，故可达。",
+      "transfer": "none",
+      "blind": "T19X",
+      "grade": 4,
+      "idea": 2,
+      "review": "各对的凸函数两个端点同值，总和195，给定构造满足跨组约束。"
+    },
+    "B": {
+      "pre": 4.2,
+      "solve": 3.2,
+      "scale": 3.1,
+      "status": "complete",
+      "bottleneck": "相邻配对后要同时检查每组端点可达。",
+      "attempt": "对奇数i令t=a_i，有ia_i+(i+1)a_{i+1}≤it+(i+1)/t。i≥3时1/i≤t≤i−1，凸性知端点最大值为1+i(i+1)（另一端为i(i−1)+(i+1)/(i−1)）；i=1时1≤t≤2，两端均3。全取a_i=1/i,a_{i+1}=i（i奇）满足各条件，故最大3+13+31+57+91=195。",
+      "transfer": "M16 将成对上界的等号构型拼合，再核对跨对约束。",
+      "blind": "T19Y",
+      "grade": 4,
+      "idea": 2,
+      "review": "用前一项下界控制奇数项上界，凸性端点比较有效，所给交替取值可同时取等。"
+    },
+    "C": {
+      "pre": 3.7,
+      "scale": 3.6
+    }
+  },
+  {
+    "test": "T20",
+    "source_id": "加试:2660",
+    "source": "美国数学奥林匹克2019第6题",
+    "raw_score": 5.0,
+    "A": {
+      "pre": 4.5,
+      "solve": 4.0,
+      "scale": 3.9,
+      "status": "complete",
+      "bottleneck": "固定一元，令另一元趋于无穷并比较次高项。",
+      "attempt": "设P次数n≥1，前两系数A,B。固定y>0令x→∞，z=(x+y)/(2xy−1)→1/(2y)。左边因1/(yz)=2x/(x+y+z)，为2Ax^n+[2B−2A(y+1/(2y))]x^{n−1}+O(x^{n−2})。右边首项系数为(1+(−1)^n)A，故n偶且≥2，次项为−nA(y+1/(2y))。故n=2,B=0。又常数项C满足x=y=z=√(3/2)时2P(x)=3C，即C=3A。核验∑x²/(yz)=∑x³/(xyz)=2(x+y+z)²−6(xy+yz+zx)+3=∑(x−y)²+3，且∑1/(yz)=2，故P=A(x²+3)均可，常数解仅0亦含。",
+      "transfer": "none",
+      "blind": "T20Y",
+      "grade": 4,
+      "idea": 2,
+      "review": "渐近展开正确，偶次时右侧次高次的B项抵消，改变y即定次数及B，对称点定常数且代回成立。"
+    },
+    "B": {
+      "pre": 4.5,
+      "solve": 4.2,
+      "scale": 4.0,
+      "status": "complete",
+      "bottleneck": "选择两变量同比放大，比较最高次项限制次数。",
+      "attempt": "非恒定解次数d。取x=t,y=kt,z=(1+k)t/(2kt²−1)，k>0，令t趋无穷比较t^d系数得2(1+k^{d+1})/(1+k)=(1−k)^d+k^d+(−1)^d。k=1排除奇数d，再在k=0比较一阶系数得−2=−d。由Σx³=(Σx)(Σx²−Σxy)+3xyz知P=x²时左减右为3，P=1时为−1。故减去适当倍数的x²+3后仅余常数解0，全部解为任意实倍数的x²+3。",
+      "transfer": "M24 选同比趋于无穷的参数，用最高次项与奇偶性消去不可能的次数。",
+      "blind": "T20X",
+      "grade": 4,
+      "idea": 2,
+      "review": "比例代入的最高次恒等式正确，排除奇次后比较一次项得d=2。二次与常数的差值分别为3和−1，线性消元完整。"
+    },
+    "C": {
+      "pre": 4.4,
+      "scale": 4.0
+    }
+  }
+]

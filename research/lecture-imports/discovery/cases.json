@@ -28352,5 +28352,1144 @@
       "source_basis": "v2.37.0 AI 教学假设，限本解法。",
       "student_evidence": "none"
     }
+  },
+  {
+    "id": "discovery.lecture24.algebra100.001.proof.01",
+    "occurrence_id": "lecture24.algebra100.001",
+    "canonical_id": "lecture24.algebra100.001",
+    "proof_ref": "lecture24.algebra100.001.proof.01",
+    "proof_sha256": "a076c0d0a0e672a4093f409b8f364304bbfb6a457e9f84e59094952e7a35ca85",
+    "statement_sha256": "61da2a6b4a0b91a33254744aaafbcc9c5238bb413951ff9fcd2b6400b7c6225a",
+    "statement_scope": "as_stated",
+    "source_ids": [
+      "lecture-2774d807bcd8480c"
+    ],
+    "title": "循环根式的四次接触上界",
+    "tags": [
+      "根式补项",
+      "有理式差",
+      "最小元平移",
+      "等号条件"
+    ],
+    "obstacle": "用普通切线会损失什么阶的量？",
+    "operations": [
+      {
+        "id": "discovery.lecture24.algebra100.001.proof.01.op1",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "四次接触",
+          "operation": "把每个根式乘 2，构造在 1 处取等的有理上界。",
+          "discovery": "普通切线在 1 附近损失二阶项，试让分子出现 (√t−1)⁴。",
+          "understanding": "分母 4(t+1) 始终为正。"
+        }
+      },
+      {
+        "id": "discovery.lecture24.algebra100.001.proof.01.op2",
+        "role": "breakthrough",
+        "four_dimensions": {
+          "knowledge": "循环与排序",
+          "operation": "固定最大项后分别按两种次序引入最小元和相邻差。",
+          "discovery": "轮换不能任意翻转，非负差能把全域符号化成系数问题。",
+          "understanding": "次序有交叠无妨，但漏掉一支就没有覆盖整个正域。"
+        }
+      },
+      {
+        "id": "discovery.lecture24.algebra100.001.proof.01.op3",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "整系数展开",
+          "operation": "枚举非负差的齐次项，按差的总次数核对系数并看纯幂。",
+          "discovery": "消掉分母后只需有限次整数乘加，便于复核。",
+          "understanding": "非负系数是充分条件，展开出现负项本身不能否定原命题。"
+        }
+      }
+    ],
+    "transfer": "先把等号点的根式化为 1，再按所需方向试高阶有理界。",
+    "boundary": "只在正分母下通分，两个循环次序都须验算。",
+    "exploration": "用普通切线会损失什么阶的量？",
+    "discovery_status": "AI reconstructed rationale; not historical attribution",
+    "teaching_status": "research hypothesis; no student evidence",
+    "independent_expert_review": false,
+    "canonical_tags": [
+      "平移与中心化",
+      "有理式差",
+      "根式补项",
+      "等号条件"
+    ],
+    "tag_themes": [
+      "不等式与比较",
+      "多项式、根与单位根",
+      "换元、归一化与平移",
+      "等号与最优性"
+    ],
+    "learning_layers": {
+      "review_status": "AI_proposed_unreviewed; minimal prerequisites NOT human-verified",
+      "human_unknown": [
+        "minimal_prerequisites",
+        "expert_grade_of_difficulty",
+        "classroom_effectiveness"
+      ],
+      "minimal_prerequisites": [
+        "均值不等式",
+        "分式通分",
+        "多项式乘法"
+      ],
+      "target_operations": [
+        {
+          "operation_id": "discovery.lecture24.algebra100.001.proof.01.op1",
+          "operation": "把每个根式乘 2，构造在 1 处取等的有理上界。",
+          "discovery": "普通切线在 1 附近损失二阶项，试让分子出现 (√t−1)⁴。"
+        },
+        {
+          "operation_id": "discovery.lecture24.algebra100.001.proof.01.op2",
+          "operation": "固定最大项后分别按两种次序引入最小元和相邻差。",
+          "discovery": "轮换不能任意翻转，非负差能把全域符号化成系数问题。"
+        },
+        {
+          "operation_id": "discovery.lecture24.algebra100.001.proof.01.op3",
+          "operation": "枚举非负差的齐次项，按差的总次数核对系数并看纯幂。",
+          "discovery": "消掉分母后只需有限次整数乘加，便于复核。"
+        }
+      ],
+      "optional_theory": [],
+      "advanced_extensions": "用普通切线会损失什么阶的量？",
+      "source_basis": "v2.46.0 AI 教学假设，限本证明版本。",
+      "student_evidence": "none"
+    }
+  },
+  {
+    "id": "discovery.lecture24.algebra100.003.proof.01",
+    "occurrence_id": "lecture24.algebra100.003",
+    "canonical_id": "lecture24.algebra100.003",
+    "proof_ref": "lecture24.algebra100.003.proof.01",
+    "proof_sha256": "2ccb5ef32db51b00460f7ff6daa657cde8daf3f7b79a1456b73fcf4d302d77bc",
+    "statement_sha256": "439f4b5b9fd99c67a2102243f9a2881f3482faa6b52892b8422d21a6958fc8a4",
+    "statement_scope": "as_stated",
+    "source_ids": [
+      "lecture-2774d807bcd8480c"
+    ],
+    "title": "六次式先按变量的奇偶性收平方",
+    "tags": [
+      "平方和分解",
+      "交叉项符号",
+      "均值比较"
+    ],
+    "obstacle": "最后的三次项真需要单独估计吗？",
+    "operations": [
+      {
+        "id": "discovery.lecture24.algebra100.003.proof.01.op1",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "收平方",
+          "operation": "把含 a²b² 的项与 ab 的交叉项配成 (x²+y²)(ab−xy)²。",
+          "discovery": "每个 aᵢ 在原乘积中至多二次，先收含两个平方的单项。",
+          "understanding": "余下的负交叉项还未消失。"
+        }
+      },
+      {
+        "id": "discovery.lecture24.algebra100.003.proof.01.op2",
+        "role": "breakthrough",
+        "four_dimensions": {
+          "knowledge": "倒数系数",
+          "operation": "除去 x²y²z² 后按互逆比值将六个平方分成三对。",
+          "discovery": "要控制相邻两项的乘积，只需找到系数乘积为 1 的那两个平方。",
+          "understanding": "零分母先代回原恒等式单独处理。"
+        }
+      },
+      {
+        "id": "discovery.lecture24.algebra100.003.proof.01.op3",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "三元余量",
+          "operation": "若有一个比值不超过 1，就让它乘在另外两个偏差的乘积上。",
+          "discovery": "把三次项与一个二次项合并，系数从偏差还原为非负比值。",
+          "understanding": "改成绝对值时三项乘积不变是关键。"
+        }
+      }
+    ],
+    "transfer": "多元高次式先按次数配方，再找互为倒数的系数。",
+    "boundary": "不能直接假定原变量都正。",
+    "exploration": "最后的三次项真需要单独估计吗？",
+    "discovery_status": "AI reconstructed rationale; not historical attribution",
+    "teaching_status": "research hypothesis; no student evidence",
+    "independent_expert_review": false,
+    "canonical_tags": [
+      "交叉项符号",
+      "均值比较",
+      "平方结构与配方"
+    ],
+    "tag_themes": [
+      "代数恒等式与平方结构",
+      "局部放缩与比较"
+    ],
+    "learning_layers": {
+      "review_status": "AI_proposed_unreviewed; minimal prerequisites NOT human-verified",
+      "human_unknown": [
+        "minimal_prerequisites",
+        "expert_grade_of_difficulty",
+        "classroom_effectiveness"
+      ],
+      "minimal_prerequisites": [
+        "多项式展开",
+        "绝对值",
+        "三元均值不等式"
+      ],
+      "target_operations": [
+        {
+          "operation_id": "discovery.lecture24.algebra100.003.proof.01.op1",
+          "operation": "把含 a²b² 的项与 ab 的交叉项配成 (x²+y²)(ab−xy)²。",
+          "discovery": "每个 aᵢ 在原乘积中至多二次，先收含两个平方的单项。"
+        },
+        {
+          "operation_id": "discovery.lecture24.algebra100.003.proof.01.op2",
+          "operation": "除去 x²y²z² 后按互逆比值将六个平方分成三对。",
+          "discovery": "要控制相邻两项的乘积，只需找到系数乘积为 1 的那两个平方。"
+        },
+        {
+          "operation_id": "discovery.lecture24.algebra100.003.proof.01.op3",
+          "operation": "若有一个比值不超过 1，就让它乘在另外两个偏差的乘积上。",
+          "discovery": "把三次项与一个二次项合并，系数从偏差还原为非负比值。"
+        }
+      ],
+      "optional_theory": [],
+      "advanced_extensions": "最后的三次项真需要单独估计吗？",
+      "source_basis": "v2.46.0 AI 教学假设，限本证明版本。",
+      "student_evidence": "none"
+    }
+  },
+  {
+    "id": "discovery.lecture24.algebra100.004.proof.01",
+    "occurrence_id": "lecture24.algebra100.004",
+    "canonical_id": "lecture24.algebra100.004",
+    "proof_ref": "lecture24.algebra100.004.proof.01",
+    "proof_sha256": "bd270b8808fd28d414f3de02ac9f2c7b8c557961f121014384c78dccd344cfd9",
+    "statement_sha256": "9a5a43e619a7b628b52561626c726c26fbfefe37099f17961684e7fd523ea698",
+    "statement_scope": "as_stated",
+    "source_ids": [
+      "lecture-2774d807bcd8480c"
+    ],
+    "title": "循环根式的四次接触下界",
+    "tags": [
+      "根式补项",
+      "有理式差",
+      "最小元平移",
+      "等号条件"
+    ],
+    "obstacle": "用普通切线会损失什么阶的量？",
+    "operations": [
+      {
+        "id": "discovery.lecture24.algebra100.004.proof.01.op1",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "反向估计",
+          "operation": "把原变量换成 3a/S，把三个根式除以 2，取接触上界的倒数再乘 t。",
+          "discovery": "要估下界时，先问上界乘什么恰好回到 t。",
+          "understanding": "归一化时 1/b 也必须随之缩放。"
+        }
+      },
+      {
+        "id": "discovery.lecture24.algebra100.004.proof.01.op2",
+        "role": "breakthrough",
+        "four_dimensions": {
+          "knowledge": "循环与排序",
+          "operation": "固定最大项后分别按两种次序引入最小元和相邻差。",
+          "discovery": "轮换不能任意翻转，非负差能把全域符号化成系数问题。",
+          "understanding": "次序有交叠无妨，但漏掉一支就没有覆盖整个正域。"
+        }
+      },
+      {
+        "id": "discovery.lecture24.algebra100.004.proof.01.op3",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "整系数展开",
+          "operation": "枚举非负差的齐次项，按差的总次数核对系数并看纯幂。",
+          "discovery": "消掉分母后只需有限次整数乘加，便于复核。",
+          "understanding": "非负系数是充分条件，展开出现负项本身不能否定原命题。"
+        }
+      }
+    ],
+    "transfer": "先把等号点的根式化为 1，再按所需方向试高阶有理界。",
+    "boundary": "只在正分母下通分，两个循环次序都须验算。",
+    "exploration": "用普通切线会损失什么阶的量？",
+    "discovery_status": "AI reconstructed rationale; not historical attribution",
+    "teaching_status": "research hypothesis; no student evidence",
+    "independent_expert_review": false,
+    "canonical_tags": [
+      "平移与中心化",
+      "有理式差",
+      "根式补项",
+      "等号条件"
+    ],
+    "tag_themes": [
+      "不等式与比较",
+      "多项式、根与单位根",
+      "换元、归一化与平移",
+      "等号与最优性"
+    ],
+    "learning_layers": {
+      "review_status": "AI_proposed_unreviewed; minimal prerequisites NOT human-verified",
+      "human_unknown": [
+        "minimal_prerequisites",
+        "expert_grade_of_difficulty",
+        "classroom_effectiveness"
+      ],
+      "minimal_prerequisites": [
+        "均值不等式",
+        "分式通分",
+        "多项式乘法"
+      ],
+      "target_operations": [
+        {
+          "operation_id": "discovery.lecture24.algebra100.004.proof.01.op1",
+          "operation": "把原变量换成 3a/S，把三个根式除以 2，取接触上界的倒数再乘 t。",
+          "discovery": "要估下界时，先问上界乘什么恰好回到 t。"
+        },
+        {
+          "operation_id": "discovery.lecture24.algebra100.004.proof.01.op2",
+          "operation": "固定最大项后分别按两种次序引入最小元和相邻差。",
+          "discovery": "轮换不能任意翻转，非负差能把全域符号化成系数问题。"
+        },
+        {
+          "operation_id": "discovery.lecture24.algebra100.004.proof.01.op3",
+          "operation": "枚举非负差的齐次项，按差的总次数核对系数并看纯幂。",
+          "discovery": "消掉分母后只需有限次整数乘加，便于复核。"
+        }
+      ],
+      "optional_theory": [],
+      "advanced_extensions": "用普通切线会损失什么阶的量？",
+      "source_basis": "v2.46.0 AI 教学假设，限本证明版本。",
+      "student_evidence": "none"
+    }
+  },
+  {
+    "id": "discovery.lecture24.algebra100.012.restricted_n_ge_3",
+    "occurrence_id": "lecture24.algebra100.012",
+    "canonical_id": "lecture24.algebra100.012",
+    "proof_ref": "lecture24.algebra100.012.restricted_n_ge_3",
+    "proof_sha256": "6e9b1c11b9bdde4609b5e1b8d4e2883c30ac0066cfc5c23a97a4ea45c7a9e142",
+    "statement_sha256": "dc7cd8c28a1f5fc734ade70ebb44ecb420d7597dfadbef85868d4a7370e18eb4",
+    "statement_scope": "restricted_n_ge_3",
+    "source_ids": [
+      "lecture-2774d807bcd8480c"
+    ],
+    "title": "小维反例之后用乘积排除平方和过小",
+    "tags": [
+      "反例构造",
+      "乘积约束",
+      "对数换元",
+      "凸性"
+    ],
+    "obstacle": "为什么要单独拿出三维和最大项？",
+    "operations": [
+      {
+        "id": "discovery.lecture24.algebra100.012.restricted_n_ge_3.op1",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "核对量词",
+          "operation": "代 n=1,2 后单列 n≥3 的版本。",
+          "discovery": "余弦在低维取端点，分母与方向都可能改变。",
+          "understanding": "修订证明不能用于无维数限制的原文。"
+        }
+      },
+      {
+        "id": "discovery.lecture24.algebra100.012.restricted_n_ge_3.op2",
+        "role": "breakthrough",
+        "four_dimensions": {
+          "knowledge": "乘积换元",
+          "operation": "设 t=u/(1+u)，把乘积约束改成对数和为零。",
+          "discovery": "分母以 (1+u)² 控制，平方和与连乘由同一变量承接。",
+          "understanding": "三维必须保留原余弦值。"
+        }
+      },
+      {
+        "id": "discovery.lecture24.algebra100.012.restricted_n_ge_3.op3",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "大项分离",
+          "operation": "以 4/5 为界，若存在大项，只在剩余项上用凹性。",
+          "discovery": "全域的对数函数会变曲率，大项迫使其余平方和小。",
+          "understanding": "使用 m≥3 和底数小于 1 时指数放缩的方向。"
+        }
+      }
+    ],
+    "transfer": "当变换后的函数只在局部凹时，用假设的总预算限制其余点。",
+    "boundary": "原始题面未写 n≥3，修订范围须随证明返回。",
+    "exploration": "为什么要单独拿出三维和最大项？",
+    "discovery_status": "AI reconstructed rationale; not historical attribution",
+    "teaching_status": "research hypothesis; no student evidence",
+    "independent_expert_review": false,
+    "canonical_tags": [
+      "乘积约束",
+      "凸性",
+      "反证与反例",
+      "换元与归一化"
+    ],
+    "tag_themes": [
+      "参数、边界与严格性",
+      "反证、构造与存在性",
+      "对称、排序与凸性",
+      "换元、归一化与平移"
+    ],
+    "learning_layers": {
+      "review_status": "AI_proposed_unreviewed; minimal prerequisites NOT human-verified",
+      "human_unknown": [
+        "minimal_prerequisites",
+        "expert_grade_of_difficulty",
+        "classroom_effectiveness"
+      ],
+      "minimal_prerequisites": [
+        "对数求导",
+        "凹函数均值不等式",
+        "三元对称式"
+      ],
+      "target_operations": [
+        {
+          "operation_id": "discovery.lecture24.algebra100.012.restricted_n_ge_3.op1",
+          "operation": "代 n=1,2 后单列 n≥3 的版本。",
+          "discovery": "余弦在低维取端点，分母与方向都可能改变。"
+        },
+        {
+          "operation_id": "discovery.lecture24.algebra100.012.restricted_n_ge_3.op2",
+          "operation": "设 t=u/(1+u)，把乘积约束改成对数和为零。",
+          "discovery": "分母以 (1+u)² 控制，平方和与连乘由同一变量承接。"
+        },
+        {
+          "operation_id": "discovery.lecture24.algebra100.012.restricted_n_ge_3.op3",
+          "operation": "以 4/5 为界，若存在大项，只在剩余项上用凹性。",
+          "discovery": "全域的对数函数会变曲率，大项迫使其余平方和小。"
+        }
+      ],
+      "optional_theory": [],
+      "advanced_extensions": "为什么要单独拿出三维和最大项？",
+      "source_basis": "v2.46.0 AI 教学假设，限本证明版本。",
+      "student_evidence": "none"
+    }
+  },
+  {
+    "id": "discovery.lecture24.algebra100.013.proof.01",
+    "occurrence_id": "lecture24.algebra100.013",
+    "canonical_id": "lecture24.algebra100.013",
+    "proof_ref": "lecture24.algebra100.013.proof.01",
+    "proof_sha256": "5b360f942a9f6edb19ef761c52f36a252315d6536a27e7e4ca8583b3bcdc313e",
+    "statement_sha256": "c5bcbc7a65e05ca8896daad75b387f3f3454496468b6e7774f6e33a1d82a9bc2",
+    "statement_scope": "as_stated",
+    "source_ids": [
+      "lecture-2774d807bcd8480c"
+    ],
+    "title": "相邻和之比与边内份额共同消去循环项",
+    "tags": [
+      "循环",
+      "均值比较",
+      "乘积约束",
+      "严格不等式"
+    ],
+    "obstacle": "为什么把原式乘 2 后再加一圈份额？",
+    "operations": [
+      {
+        "id": "discovery.lecture24.algebra100.013.proof.01.op1",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "循环份额",
+          "operation": "把分母记成 bᵢ₊₁，再以 bᵢ 作中介分出 rᵢ 和 tᵢ。",
+          "discovery": "相邻和的比值连乘为 1，但直接对原项用均值会留下失控的 ∏rᵢ。",
+          "understanding": "同一项在下一条边的份额正是 (1−rᵢ)tᵢ。"
+        }
+      },
+      {
+        "id": "discovery.lecture24.algebra100.013.proof.01.op2",
+        "role": "breakthrough",
+        "four_dimensions": {
+          "knowledge": "补足权重",
+          "operation": "把 ∑rᵢ₊₁ 加到 2S，得到 ∑(1+rᵢ)tᵢ。",
+          "discovery": "想把连乘中的 rᵢ 替换成有正下界的 1+rᵢ，就要补上 1−rᵢ。",
+          "understanding": "移位求和依赖闭环。"
+        }
+      },
+      {
+        "id": "discovery.lecture24.algebra100.013.proof.01.op3",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "一元比较",
+          "operation": "先以端点弦得乘积下界，再以半点切线证明严格常数。",
+          "discovery": "系数 0.45 允许一点余量，直线估计足够。",
+          "understanding": "凸函数弦在上，切线在下，二者方向相反。"
+        }
+      }
+    ],
+    "transfer": "相邻分母重复出现时，先试把一项写成份额乘比值。",
+    "boundary": "严格性来自一元余量，不依赖排除全等。",
+    "exploration": "为什么把原式乘 2 后再加一圈份额？",
+    "discovery_status": "AI reconstructed rationale; not historical attribution",
+    "teaching_status": "research hypothesis; no student evidence",
+    "independent_expert_review": false,
+    "canonical_tags": [
+      "乘积约束",
+      "均值比较",
+      "循环",
+      "最佳常数与锐性"
+    ],
+    "tag_themes": [
+      "参数、边界与严格性",
+      "对称、排序与凸性",
+      "局部放缩与比较",
+      "等号与最优性"
+    ],
+    "learning_layers": {
+      "review_status": "AI_proposed_unreviewed; minimal prerequisites NOT human-verified",
+      "human_unknown": [
+        "minimal_prerequisites",
+        "expert_grade_of_difficulty",
+        "classroom_effectiveness"
+      ],
+      "minimal_prerequisites": [
+        "算术几何平均",
+        "凸性",
+        "对数级数"
+      ],
+      "target_operations": [
+        {
+          "operation_id": "discovery.lecture24.algebra100.013.proof.01.op1",
+          "operation": "把分母记成 bᵢ₊₁，再以 bᵢ 作中介分出 rᵢ 和 tᵢ。",
+          "discovery": "相邻和的比值连乘为 1，但直接对原项用均值会留下失控的 ∏rᵢ。"
+        },
+        {
+          "operation_id": "discovery.lecture24.algebra100.013.proof.01.op2",
+          "operation": "把 ∑rᵢ₊₁ 加到 2S，得到 ∑(1+rᵢ)tᵢ。",
+          "discovery": "想把连乘中的 rᵢ 替换成有正下界的 1+rᵢ，就要补上 1−rᵢ。"
+        },
+        {
+          "operation_id": "discovery.lecture24.algebra100.013.proof.01.op3",
+          "operation": "先以端点弦得乘积下界，再以半点切线证明严格常数。",
+          "discovery": "系数 0.45 允许一点余量，直线估计足够。"
+        }
+      ],
+      "optional_theory": [],
+      "advanced_extensions": "为什么把原式乘 2 后再加一圈份额？",
+      "source_basis": "v2.46.0 AI 教学假设，限本证明版本。",
+      "student_evidence": "none"
+    }
+  },
+  {
+    "id": "discovery.lecture24.algebra100.031.proposed_reversed_divisibility_n_ge_3",
+    "occurrence_id": "lecture24.algebra100.031",
+    "canonical_id": "lecture24.algebra100.031",
+    "proof_ref": "lecture24.algebra100.031.proposed_reversed_divisibility_n_ge_3",
+    "proof_sha256": "8b4387ebd43b005b5f235fef55a21b314f40b3a3a6d223805212d1a32cbe3e2c",
+    "statement_sha256": "35b7f3429fc8059b8315ea5434ebb1f030853ac06f9b9575c79e27d1b56f1e74",
+    "statement_scope": "proposed_reversed_divisibility_n_ge_3",
+    "source_ids": [
+      "lecture-2774d807bcd8480c"
+    ],
+    "title": "互补下标消去嵌套根式，再校验整除方向",
+    "tags": [
+      "反例构造",
+      "区间配对",
+      "函数加法公式",
+      "归纳"
+    ],
+    "obstacle": "若直接按原文代入 n=4 会得到什么？",
+    "operations": [
+      {
+        "id": "discovery.lecture24.algebra100.031.proposed_reversed_divisibility_n_ge_3.op1",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "反推配对",
+          "operation": "把上限写成 (n+1)²−1，用平方余量把余弦改为正弦。",
+          "discovery": "常数 π/16 暗示连续半角以及两个角的和。",
+          "understanding": "自配下标不能漏掉。"
+        }
+      },
+      {
+        "id": "discovery.lecture24.algebra100.031.proposed_reversed_divisibility_n_ge_3.op2",
+        "role": "breakthrough",
+        "four_dimensions": {
+          "knowledge": "最近整数",
+          "operation": "用 e⁻¹ 的交错展开得到带严格余项的整数 Dₙ。",
+          "discovery": "直接比较阶乘和 e 无法读出整除性，截到 n 次正好清掉分母。",
+          "understanding": "必须严格落在半整数以内。"
+        }
+      },
+      {
+        "id": "discovery.lecture24.algebra100.031.proposed_reversed_divisibility_n_ge_3.op3",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "校勘方向",
+          "operation": "用一阶递推查模 n，再消去交替符号查因子 n−1。",
+          "discovery": "同一递推的两种写法各自处理一个模数。",
+          "understanding": "Dₙ 含有因子 n−1，不能写成 Dₙ 整除 n−1。"
+        }
+      }
+    ],
+    "transfer": "根式上限接近平方时，检查互补下标能否把整段求和变成常数比。",
+    "boundary": "取 n≥3 并反转第一处整除方向，两项改动都已明示。",
+    "exploration": "若直接按原文代入 n=4 会得到什么？",
+    "discovery_status": "AI reconstructed rationale; not historical attribution",
+    "teaching_status": "research hypothesis; no student evidence",
+    "independent_expert_review": false,
+    "canonical_tags": [
+      "函数加法公式",
+      "区间配对",
+      "反证与反例",
+      "归纳法"
+    ],
+    "tag_themes": [
+      "函数、迭代与值域",
+      "反证、构造与存在性",
+      "归纳、递推与离散",
+      "组合、计数与极值"
+    ],
+    "learning_layers": {
+      "review_status": "AI_proposed_unreviewed; minimal prerequisites NOT human-verified",
+      "human_unknown": [
+        "minimal_prerequisites",
+        "expert_grade_of_difficulty",
+        "classroom_effectiveness"
+      ],
+      "minimal_prerequisites": [
+        "半角公式",
+        "交错级数余项",
+        "整除与同余"
+      ],
+      "target_operations": [
+        {
+          "operation_id": "discovery.lecture24.algebra100.031.proposed_reversed_divisibility_n_ge_3.op1",
+          "operation": "把上限写成 (n+1)²−1，用平方余量把余弦改为正弦。",
+          "discovery": "常数 π/16 暗示连续半角以及两个角的和。"
+        },
+        {
+          "operation_id": "discovery.lecture24.algebra100.031.proposed_reversed_divisibility_n_ge_3.op2",
+          "operation": "用 e⁻¹ 的交错展开得到带严格余项的整数 Dₙ。",
+          "discovery": "直接比较阶乘和 e 无法读出整除性，截到 n 次正好清掉分母。"
+        },
+        {
+          "operation_id": "discovery.lecture24.algebra100.031.proposed_reversed_divisibility_n_ge_3.op3",
+          "operation": "用一阶递推查模 n，再消去交替符号查因子 n−1。",
+          "discovery": "同一递推的两种写法各自处理一个模数。"
+        }
+      ],
+      "optional_theory": [],
+      "advanced_extensions": "若直接按原文代入 n=4 会得到什么？",
+      "source_basis": "v2.46.0 AI 教学假设，限本证明版本。",
+      "student_evidence": "none"
+    }
+  },
+  {
+    "id": "discovery.lecture24.algebra100.035.derivative_on_closed_interval_n_positive",
+    "occurrence_id": "lecture24.algebra100.035",
+    "canonical_id": "lecture24.algebra100.035",
+    "proof_ref": "lecture24.algebra100.035.derivative_on_closed_interval_n_positive",
+    "proof_sha256": "ce728d059d39b48dc0568e42ebcc95876ac64ff9982b46aada85701a26291456",
+    "statement_sha256": "d1f2c46e96876867d24396cb7936474c2a733775bf30b3a02dfd17aa552dca1a",
+    "statement_scope": "derivative_on_closed_interval_n_positive",
+    "source_ids": [
+      "lecture-2774d807bcd8480c"
+    ],
+    "title": "端点因子把代数导数变为两个三角估计",
+    "tags": [
+      "三角交错",
+      "根计数",
+      "导数",
+      "最佳常数"
+    ],
+    "obstacle": "锐常数为什么出现在端点？",
+    "operations": [
+      {
+        "id": "discovery.lecture24.algebra100.035.derivative_on_closed_interval_n_positive.op1",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "端点因子",
+          "operation": "先提出 1−x²，令 H(t)=sin t·Q(cos t)。",
+          "discovery": "直接对 P 作代换再除以 sin t 会在端点丢失控制。",
+          "understanding": "先说明一次及以下只能是零多项式。"
+        }
+      },
+      {
+        "id": "discovery.lecture24.algebra100.035.derivative_on_closed_interval_n_positive.op2",
+        "role": "breakthrough",
+        "four_dimensions": {
+          "knowledge": "交错比较",
+          "operation": "用振幅略大于 1 的余弦在假设违规处穿过 H。",
+          "discovery": "振幅放大保证端点符号严格，违规的导数迫使同一区间多出两个零点。",
+          "understanding": "一个周期的首尾视为同一点。"
+        }
+      },
+      {
+        "id": "discovery.lecture24.algebra100.035.derivative_on_closed_interval_n_positive.op3",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "恢复端点",
+          "operation": "对 arcsin(ρH) 估导数后令 ρ 趋于 1，分近端点和中间两段。",
+          "discovery": "只估导数的绝对值 不足以控制 cot t 的奇性。",
+          "understanding": "ρ 小于 1 避免反正弦在极值处求导。"
+        }
+      }
+    ],
+    "transfer": "有端点消失的多项式可先提因子，再寻找有界的三角多项式。",
+    "boundary": "导数界只在原闭区间内成立。",
+    "exploration": "锐常数为什么出现在端点？",
+    "discovery_status": "AI reconstructed rationale; not historical attribution",
+    "teaching_status": "research hypothesis; no student evidence",
+    "independent_expert_review": false,
+    "canonical_tags": [
+      "三角交错",
+      "最佳常数与锐性",
+      "根计数",
+      "积分与导数"
+    ],
+    "tag_themes": [
+      "复数与几何",
+      "多项式、根与单位根",
+      "生成函数、级数与积分",
+      "等号与最优性"
+    ],
+    "learning_layers": {
+      "review_status": "AI_proposed_unreviewed; minimal prerequisites NOT human-verified",
+      "human_unknown": [
+        "minimal_prerequisites",
+        "expert_grade_of_difficulty",
+        "classroom_effectiveness"
+      ],
+      "minimal_prerequisites": [
+        "因式定理",
+        "三角加法公式",
+        "多项式根数",
+        "微分"
+      ],
+      "target_operations": [
+        {
+          "operation_id": "discovery.lecture24.algebra100.035.derivative_on_closed_interval_n_positive.op1",
+          "operation": "先提出 1−x²，令 H(t)=sin t·Q(cos t)。",
+          "discovery": "直接对 P 作代换再除以 sin t 会在端点丢失控制。"
+        },
+        {
+          "operation_id": "discovery.lecture24.algebra100.035.derivative_on_closed_interval_n_positive.op2",
+          "operation": "用振幅略大于 1 的余弦在假设违规处穿过 H。",
+          "discovery": "振幅放大保证端点符号严格，违规的导数迫使同一区间多出两个零点。"
+        },
+        {
+          "operation_id": "discovery.lecture24.algebra100.035.derivative_on_closed_interval_n_positive.op3",
+          "operation": "对 arcsin(ρH) 估导数后令 ρ 趋于 1，分近端点和中间两段。",
+          "discovery": "只估导数的绝对值 不足以控制 cot t 的奇性。"
+        }
+      ],
+      "optional_theory": [],
+      "advanced_extensions": "锐常数为什么出现在端点？",
+      "source_basis": "v2.46.0 AI 教学假设，限本证明版本。",
+      "student_evidence": "none"
+    }
+  },
+  {
+    "id": "discovery.lecture24.algebra100.041.constant_pair_continuous_extension",
+    "occurrence_id": "lecture24.algebra100.041",
+    "canonical_id": "lecture24.algebra100.041",
+    "proof_ref": "lecture24.algebra100.041.constant_pair_continuous_extension",
+    "proof_sha256": "b2d5a30365b12d0d2c77d28dd85c633ccd8f38c3d4ed02ea047a5fccbce4f507",
+    "statement_sha256": "2421634ae2cff74dda8fba856393a073d81c21df7d91162cb33aab5acbae07fa",
+    "statement_scope": "constant_pair_continuous_extension",
+    "source_ids": [
+      "lecture-2774d807bcd8480c"
+    ],
+    "title": "极差比端点配权与常数列的连续延拓",
+    "tags": [
+      "端点弦",
+      "凸性",
+      "等号条件",
+      "参数比较"
+    ],
+    "obstacle": "等号中为何要同时核对两步？",
+    "operations": [
+      {
+        "id": "discovery.lecture24.algebra100.041.constant_pair_continuous_extension.op1",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "变量配对",
+          "operation": "将 aᵢ^p 和 bᵢ^q 同除以 aᵢbᵢ。",
+          "discovery": "两种比值恰好是一个变量的共轭幂。",
+          "understanding": "两列各自缩放必须同步更新归一化数值。"
+        }
+      },
+      {
+        "id": "discovery.lecture24.algebra100.041.constant_pair_continuous_extension.op2",
+        "role": "breakthrough",
+        "four_dimensions": {
+          "knowledge": "端点反求",
+          "operation": "要求 Ct+Dt^{1−q} 在两端同高，确定正系数之比。",
+          "discovery": "此时凸性一次控制全区间。",
+          "understanding": "等号还要满足加权均值中的比例。"
+        }
+      },
+      {
+        "id": "discovery.lecture24.algebra100.041.constant_pair_continuous_extension.op3",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "退化检查",
+          "operation": "用 u=A^{p−1}B 把双参数极限化成单参数极限。",
+          "discovery": "分式两因子同时为零，须确认延拓与路径无关。",
+          "understanding": "原系数在常数列上不能直接代入。"
+        }
+      }
+    ],
+    "transfer": "先消去共同权，再通过两端等高寻找加权系数。",
+    "boundary": "原式在 A=B=1 时无定义，极限是补充约定。",
+    "exploration": "等号中为何要同时核对两步？",
+    "discovery_status": "AI reconstructed rationale; not historical attribution",
+    "teaching_status": "research hypothesis; no student evidence",
+    "independent_expert_review": false,
+    "canonical_tags": [
+      "凸性",
+      "参数比较",
+      "端点化",
+      "等号条件"
+    ],
+    "tag_themes": [
+      "对称、排序与凸性",
+      "局部放缩与比较",
+      "等号与最优性"
+    ],
+    "learning_layers": {
+      "review_status": "AI_proposed_unreviewed; minimal prerequisites NOT human-verified",
+      "human_unknown": [
+        "minimal_prerequisites",
+        "expert_grade_of_difficulty",
+        "classroom_effectiveness"
+      ],
+      "minimal_prerequisites": [
+        "凸函数端点界",
+        "加权算术几何平均",
+        "共轭指数"
+      ],
+      "target_operations": [
+        {
+          "operation_id": "discovery.lecture24.algebra100.041.constant_pair_continuous_extension.op1",
+          "operation": "将 aᵢ^p 和 bᵢ^q 同除以 aᵢbᵢ。",
+          "discovery": "两种比值恰好是一个变量的共轭幂。"
+        },
+        {
+          "operation_id": "discovery.lecture24.algebra100.041.constant_pair_continuous_extension.op2",
+          "operation": "要求 Ct+Dt^{1−q} 在两端同高，确定正系数之比。",
+          "discovery": "此时凸性一次控制全区间。"
+        },
+        {
+          "operation_id": "discovery.lecture24.algebra100.041.constant_pair_continuous_extension.op3",
+          "operation": "用 u=A^{p−1}B 把双参数极限化成单参数极限。",
+          "discovery": "分式两因子同时为零，须确认延拓与路径无关。"
+        }
+      ],
+      "optional_theory": [],
+      "advanced_extensions": "等号中为何要同时核对两步？",
+      "source_basis": "v2.46.0 AI 教学假设，限本证明版本。",
+      "student_evidence": "none"
+    }
+  },
+  {
+    "id": "discovery.lecture24.algebra100.044.formal_reduction_only",
+    "occurrence_id": "lecture24.algebra100.044",
+    "canonical_id": "lecture24.algebra100.044",
+    "proof_ref": "lecture24.algebra100.044.formal_reduction_only",
+    "proof_sha256": "37676a376fb891f9c4b01fed86971dc92934ff6609959ff84354bd6d2f399f51",
+    "statement_sha256": "b26c1aeb0961acda6921a49343932e6fa5414a82043a072c47c6685b03b4dc2b",
+    "statement_scope": "formal_reduction_only",
+    "source_ids": [
+      "lecture-2774d807bcd8480c"
+    ],
+    "title": "用二阶矩阵的迹识别空字",
+    "tags": [
+      "非交换约简",
+      "二项式系数",
+      "对合"
+    ],
+    "obstacle": "为什么只取迹仍不能认出空字？",
+    "operations": [
+      {
+        "id": "discovery.lecture24.algebra100.044.formal_reduction_only.op1",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "空字检测",
+          "operation": "让两个反射矩阵的乘积成为对角元 t,t⁻¹ 的矩阵。",
+          "discovery": "奇长和偶长交替字分成反对角与对角两类，取迹可一次排除奇长。",
+          "understanding": "非空偶字的迹非零，必须再取 t⁰ 项。"
+        }
+      },
+      {
+        "id": "discovery.lecture24.algebra100.044.formal_reduction_only.op2",
+        "role": "breakthrough",
+        "four_dimensions": {
+          "knowledge": "幂次降维",
+          "operation": "利用两行相同把 Mⁿ 的迹化成标量的 n 次幂。",
+          "discovery": "每次乘 M 都只产生同一个行和倍数。",
+          "understanding": "空字的迹是 2，最后要除以 2。"
+        }
+      },
+      {
+        "id": "discovery.lecture24.algebra100.044.formal_reduction_only.op3",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "语义分离",
+          "operation": "用 S₃ 中的两换位演示加入额外关系的后果。",
+          "discovery": "不交换只排除长度四的某种关系，并未排除长度六的关系。",
+          "understanding": "结论只针对形式空字，不对任意群中单位元计数。"
+        }
+      }
+    ],
+    "transfer": "用矩阵表示提取指定类别的字，先验证检测器对每种约简形的值。",
+    "boundary": "规则仅删除相邻 xx 或 yy。",
+    "exploration": "为什么只取迹仍不能认出空字？",
+    "discovery_status": "AI reconstructed rationale; not historical attribution",
+    "teaching_status": "research hypothesis; no student evidence",
+    "independent_expert_review": false,
+    "canonical_tags": [
+      "二项式与系数提取",
+      "对合",
+      "非交换约简"
+    ],
+    "tag_themes": [
+      "函数、迭代与值域",
+      "生成函数、级数与积分",
+      "组合、计数与极值"
+    ],
+    "learning_layers": {
+      "review_status": "AI_proposed_unreviewed; minimal prerequisites NOT human-verified",
+      "human_unknown": [
+        "minimal_prerequisites",
+        "expert_grade_of_difficulty",
+        "classroom_effectiveness"
+      ],
+      "minimal_prerequisites": [
+        "交替字",
+        "矩阵乘法",
+        "二项式定理",
+        "洛朗多项式"
+      ],
+      "target_operations": [
+        {
+          "operation_id": "discovery.lecture24.algebra100.044.formal_reduction_only.op1",
+          "operation": "让两个反射矩阵的乘积成为对角元 t,t⁻¹ 的矩阵。",
+          "discovery": "奇长和偶长交替字分成反对角与对角两类，取迹可一次排除奇长。"
+        },
+        {
+          "operation_id": "discovery.lecture24.algebra100.044.formal_reduction_only.op2",
+          "operation": "利用两行相同把 Mⁿ 的迹化成标量的 n 次幂。",
+          "discovery": "每次乘 M 都只产生同一个行和倍数。"
+        },
+        {
+          "operation_id": "discovery.lecture24.algebra100.044.formal_reduction_only.op3",
+          "operation": "用 S₃ 中的两换位演示加入额外关系的后果。",
+          "discovery": "不交换只排除长度四的某种关系，并未排除长度六的关系。"
+        }
+      ],
+      "optional_theory": [],
+      "advanced_extensions": "为什么只取迹仍不能认出空字？",
+      "source_basis": "v2.46.0 AI 教学假设，限本证明版本。",
+      "student_evidence": "none"
+    }
+  },
+  {
+    "id": "discovery.lecture24.algebra100.074.proof.01",
+    "occurrence_id": "lecture24.algebra100.074",
+    "canonical_id": "lecture24.algebra100.074",
+    "proof_ref": "lecture24.algebra100.074.proof.01",
+    "proof_sha256": "199893e3821add0685b2e90b5872c81afefa20043fa23788f18cb0ac9a8267c6",
+    "statement_sha256": "318475524f1b5479e91fca0b6468f2934deed5588d2fa0091cd7885156875fb5",
+    "statement_scope": "as_stated",
+    "source_ids": [
+      "lecture-2774d807bcd8480c"
+    ],
+    "title": "沿非正交邻域归纳方向投影的幂和",
+    "tags": [
+      "向量内积",
+      "归纳",
+      "加强界",
+      "双计数"
+    ],
+    "obstacle": "权重为何取 k−1 次而不直接相加？",
+    "operations": [
+      {
+        "id": "discovery.lecture24.algebra100.074.proof.01.op1",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "邻域降阶",
+          "operation": "对每个 i 取与 vᵢ 不正交的其余向量。",
+          "discovery": "把 i 固定进禁止的 k 元组，邻域自动继承 k−1 条件。",
+          "understanding": "按下标计数，相等的向量不能合并。"
+        }
+      },
+      {
+        "id": "discovery.lecture24.algebra100.074.proof.01.op2",
+        "role": "breakthrough",
+        "four_dimensions": {
+          "knowledge": "加强命题",
+          "operation": "对任意方向控制投影绝对值的 k 次幂和。",
+          "discovery": "结论的 n 指数提示先用赫尔德把项数提走，邻域上还需换投影方向。",
+          "understanding": "只对向量和方向归纳不足以代入 vᵢ。"
+        }
+      },
+      {
+        "id": "discovery.lecture24.algebra100.074.proof.01.op3",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "交叉项分摊",
+          "operation": "用 tᵢ 的 k−1 次幂加权，再把边项拆成 k 次与 k−2 次。",
+          "discovery": "邻域中还剩一个内积因子，正好凑成 k−1 次。",
+          "understanding": "对角项另算，每条无向边的两个方向都要计入。"
+        }
+      }
+    ],
+    "transfer": "禁用某种 k 元组时，固定一个成员并在其邻域降阶。",
+    "boundary": "归纳假设要对所有投影方向同时成立。",
+    "exploration": "权重为何取 k−1 次而不直接相加？",
+    "discovery_status": "AI reconstructed rationale; not historical attribution",
+    "teaching_status": "research hypothesis; no student evidence",
+    "independent_expert_review": false,
+    "canonical_tags": [
+      "加强界",
+      "双重计数与抽屉",
+      "向量内积",
+      "归纳法"
+    ],
+    "tag_themes": [
+      "局部放缩与比较",
+      "归纳、递推与离散",
+      "线性代数与内积",
+      "组合、计数与极值"
+    ],
+    "learning_layers": {
+      "review_status": "AI_proposed_unreviewed; minimal prerequisites NOT human-verified",
+      "human_unknown": [
+        "minimal_prerequisites",
+        "expert_grade_of_difficulty",
+        "classroom_effectiveness"
+      ],
+      "minimal_prerequisites": [
+        "内积与正交",
+        "贝塞尔不等式",
+        "赫尔德不等式"
+      ],
+      "target_operations": [
+        {
+          "operation_id": "discovery.lecture24.algebra100.074.proof.01.op1",
+          "operation": "对每个 i 取与 vᵢ 不正交的其余向量。",
+          "discovery": "把 i 固定进禁止的 k 元组，邻域自动继承 k−1 条件。"
+        },
+        {
+          "operation_id": "discovery.lecture24.algebra100.074.proof.01.op2",
+          "operation": "对任意方向控制投影绝对值的 k 次幂和。",
+          "discovery": "结论的 n 指数提示先用赫尔德把项数提走，邻域上还需换投影方向。"
+        },
+        {
+          "operation_id": "discovery.lecture24.algebra100.074.proof.01.op3",
+          "operation": "用 tᵢ 的 k−1 次幂加权，再把边项拆成 k 次与 k−2 次。",
+          "discovery": "邻域中还剩一个内积因子，正好凑成 k−1 次。"
+        }
+      ],
+      "optional_theory": [],
+      "advanced_extensions": "权重为何取 k−1 次而不直接相加？",
+      "source_basis": "v2.46.0 AI 教学假设，限本证明版本。",
+      "student_evidence": "none"
+    }
+  },
+  {
+    "id": "discovery.lecture24.algebra100.086.proof.01",
+    "occurrence_id": "lecture24.algebra100.086",
+    "canonical_id": "lecture24.algebra100.086",
+    "proof_ref": "lecture24.algebra100.086.proof.01",
+    "proof_sha256": "d613a86311c6bcb372c4eb772002521a5d391588e6badf2d499e8bbf0e9b0ab4",
+    "statement_sha256": "73b37cb9cdb250961f1917a0b604e558c74909f4b93957a9e08bdf5d56fe8cb9",
+    "statement_scope": "as_stated",
+    "source_ids": [
+      "lecture-2774d807bcd8480c"
+    ],
+    "title": "最大模根把所有系数压成一个实参数",
+    "tags": [
+      "基本对称和",
+      "最大模",
+      "最佳常数",
+      "单位根"
+    ],
+    "obstacle": "极值半径为何通常不在单位圆上？",
+    "operations": [
+      {
+        "id": "discovery.lecture24.algebra100.086.proof.01.op1",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "多项式编码",
+          "operation": "以给定复数为根构造首一多项式，选最大模根代入。",
+          "discovery": "把对称和看成系数，代根让最高次项独立站在一边。",
+          "understanding": "用模不超过 1 才能去掉低次幂。"
+        }
+      },
+      {
+        "id": "discovery.lecture24.algebra100.086.proof.01.op2",
+        "role": "breakthrough",
+        "four_dimensions": {
+          "knowledge": "常数分拆",
+          "operation": "把常数 1 拆成 n−1 份与 Rⁿ 一起取几何平均。",
+          "discovery": "目标为根模的一次量，需要恰好 n 个因子。",
+          "understanding": "取等半径由 Rⁿ=1/(n−1) 决定。"
+        }
+      },
+      {
+        "id": "discovery.lecture24.algebra100.086.proof.01.op3",
+        "role": "support",
+        "four_dimensions": {
+          "knowledge": "反造根组",
+          "operation": "令全部中间系数为零，再检查 n=2。",
+          "discovery": "低次幂被放宽，要锐就尽量让相应系数消失。",
+          "understanding": "半径为 1 时不能只靠低次幂严格来判断。"
+        }
+      }
+    ],
+    "transfer": "给定根而要求系数范数时，先代入最不利的根。",
+    "boundary": "不能把单位圆盘条件丢掉后照搬同一估计。",
+    "exploration": "极值半径为何通常不在单位圆上？",
+    "discovery_status": "AI reconstructed rationale; not historical attribution",
+    "teaching_status": "research hypothesis; no student evidence",
+    "independent_expert_review": false,
+    "canonical_tags": [
+      "单位根与单位圆",
+      "基本对称和",
+      "最佳常数与锐性",
+      "最大模"
+    ],
+    "tag_themes": [
+      "多项式、根与单位根",
+      "对称、排序与凸性",
+      "数论与整除",
+      "等号与最优性"
+    ],
+    "learning_layers": {
+      "review_status": "AI_proposed_unreviewed; minimal prerequisites NOT human-verified",
+      "human_unknown": [
+        "minimal_prerequisites",
+        "expert_grade_of_difficulty",
+        "classroom_effectiveness"
+      ],
+      "minimal_prerequisites": [
+        "韦达定理",
+        "三角不等式",
+        "算术几何平均",
+        "单位根"
+      ],
+      "target_operations": [
+        {
+          "operation_id": "discovery.lecture24.algebra100.086.proof.01.op1",
+          "operation": "以给定复数为根构造首一多项式，选最大模根代入。",
+          "discovery": "把对称和看成系数，代根让最高次项独立站在一边。"
+        },
+        {
+          "operation_id": "discovery.lecture24.algebra100.086.proof.01.op2",
+          "operation": "把常数 1 拆成 n−1 份与 Rⁿ 一起取几何平均。",
+          "discovery": "目标为根模的一次量，需要恰好 n 个因子。"
+        },
+        {
+          "operation_id": "discovery.lecture24.algebra100.086.proof.01.op3",
+          "operation": "令全部中间系数为零，再检查 n=2。",
+          "discovery": "低次幂被放宽，要锐就尽量让相应系数消失。"
+        }
+      ],
+      "optional_theory": [],
+      "advanced_extensions": "极值半径为何通常不在单位圆上？",
+      "source_basis": "v2.46.0 AI 教学假设，限本证明版本。",
+      "student_evidence": "none"
+    }
   }
 ]

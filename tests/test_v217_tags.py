@@ -35,13 +35,13 @@ class V217TagTaxonomyTests(unittest.TestCase):
     def test_merge_statistics(self):
         s = self.tax["stats"]
         self.assertEqual(s["raw_unique_tags"], 502)
-        self.assertEqual(s["raw_singleton_tags"], 230)
+        self.assertEqual(s["raw_singleton_tags"], 223)
         self.assertEqual(s["canonical_unique_tags"], 402)
-        self.assertEqual(s["canonical_singleton_tags"], 185)
-        self.assertEqual(s["canonical_reused_tags"], 217)
-        self.assertEqual(s["canonical_annotations"], 1168)
+        self.assertEqual(s["canonical_singleton_tags"], 179)
+        self.assertEqual(s["canonical_reused_tags"], 223)
+        self.assertEqual(s["canonical_annotations"], 1210)
         self.assertEqual(s["theme_count"], 16)
-        self.assertEqual(s["theme_record_annotations"], 925)
+        self.assertEqual(s["theme_record_annotations"], 965)
         self.assertEqual(len(self.tax["nodes"]), 402)
         self.assertEqual(len(self.raw), 502)
 

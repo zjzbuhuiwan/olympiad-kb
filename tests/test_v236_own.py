@@ -150,7 +150,7 @@ class Batch08(unittest.TestCase):
         gaps = study.gaps("pending")
         for b,v in cov.items():
             self.assertEqual(sum(r["batch"]==b for r in gaps),v["total"]["pending_without_record"])
-        self.assertEqual(sum("check" in r for r in gaps),16)
+        self.assertEqual(sum("check" in r for r in gaps),11)
         self.assertEqual(len({r["occurrence_id"] for r in gaps}),len(gaps))
         self.assertEqual(cov["lecture24"]["total"]["records"],cov["lecture24"]["total"]["prerequisites_proposed"])
         self.assertEqual(len(study.gaps("prerequisites")),0)
@@ -168,7 +168,7 @@ class Batch08(unittest.TestCase):
         def cli(*args):
             return json.loads(subprocess.check_output([sys.executable, "kb.py", "study", "--gaps", *args],cwd=ROOT))
         out = cli("pending","--scope","lecture_discovery","--limit","1")
-        self.assertEqual((out["total"], len(out["items"])),(28,1))
+        self.assertEqual((out["total"], len(out["items"])),(17,1))
         self.assertEqual(cli("pending","--scope","research_only")["total"],0)
         self.assertEqual(cli("pending","--id","lecture24.algebra100.043")["total"],0)
         self.assertEqual(cli("prerequisites","--scope","research_only")["total"],0)

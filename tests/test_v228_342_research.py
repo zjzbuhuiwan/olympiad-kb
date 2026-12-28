@@ -65,8 +65,8 @@ class V228ResearchTests(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
         data = json.loads(r.stdout)
         self.assertTrue(data["ok"])
-        self.assertEqual(data["counts"]["research_records"], 271)
-        self.assertEqual(data["counts"]["operations"], 715)
+        self.assertEqual(data["counts"]["research_records"], 282)
+        self.assertEqual(data["counts"]["operations"], 748)
         self.assertEqual(data["counts"]["tags"], 502)
 
     def test_four_new_proofs_are_bound_to_sources_and_occurrences(self):

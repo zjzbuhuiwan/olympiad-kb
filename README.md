@@ -1,10 +1,24 @@
-# Olympiad-KB v2.43.0
+# Olympiad-KB v2.50.0
 
 > 中学奥林匹克数学知识库 · 单一当前版本 · 由 Git 管理历史
 
 Olympiad-KB 是面向数学研究者与 AI Agent 的共同基础：它把**原始资料**、**数学知识**、**专题研究**、**教学研究**与**调用程序**分开维护，所有检索只读。
 
-当前主线版本：**2.43.0**（2026-12-28）。
+当前主线版本：**2.50.0**（2026-12-28）。
+
+> **v2.50.0** [七分制难度校准](docs/pricing-250.md) · 120 条四科估分记录，分开发、初验、复验三批。用 `python kb.py pricing report` 复查结果。
+
+> **v2.49.0** [从学生停笔处写解析](docs/coach-249.md) · 4 道旧题回测、8 组代数教学诊断和 1 组递进命题。先独立求解，再用 `python kb.py coach lesson 05` 备课，`python kb.py coach report` 查实验。
+
+> **v2.48.0** [代数跨题迁移对照](docs/transfer-248.md) · 12 组 36 问，题库开放与关闭各两次。用 `python kb.py transfer paper` 只看试卷。
+
+> **v2.47.0** [难度审查与代数盲测](docs/difficulty-247.md) · 3,321 条原分、300 道候选锚题、20 题双组同卷。运行 `python kb.py difficulty summary`。原始分与 AI 估计分开保存。
+
+> **v2.46.0** 代数 100 题补入 6 份主解、5 份限定或修订版本，增加 33 条操作记录。原始 TeX 不变。第 012、031 题有反例，第 035、041、044 题需明确约定。使用 `python kb.py lecture proof-versions lecture24.algebra100.031` 核对版本。
+
+> **v2.45.0** [Aster 五板斧](docs/algebra-five.md) 从 IMO 1999 第 2 题试讲调整、归纳、不妨设、消元与倒推，附十道混合题及教师选读。运行 `python kb.py algebra five --paper` 出学生卷。
+
+> **v2.44.0** [竞赛代数方法是怎样生成的](docs/algebra-derivations.md)。五种方法的十组关系、固定矩的倒数和与有限节点最佳逼近。用 python kb.py algebra derive 检索，moments 与 fit 复算。
 
 > **v2.43.0** [代数选路训练 · 只改一个条件](docs/algebra-contrasts.md)。九组对照题和独立练习模式。补齐 185 个不等式案例中 255 个操作的发现过程，保留 AI 教学假设标记。
 
@@ -94,7 +108,7 @@ Olympiad-KB 是面向数学研究者与 AI Agent 的共同基础：它把**原�
 - 某个数学知识（如 AM–GM、柯西不等式）有哪些已标注的教学操作、先修与证据？
 - 《数竞史学》代数不等式方法目录的 115 节分别讲了什么、对应哪些原始题目？
 - 不等式专题的 246 道研究案例里，有没有可复用的机制、适用边界、换元证书或增补证明？
-- 两批讲义导入的 342 个题号位置里，哪些有默认可见的 AI 复导证明（264 条直接证明 +17 条引用主解 =281），哪些只是待核候选或已确认原题错误？
+- 两批讲义导入的 342 个题号位置里，哪些有默认可见的 AI 复导证明（270 条直接证明 +17 条引用主解 =287），哪些只是待核候选或已确认原题错误？
 
 ## 目录结构
 
@@ -168,7 +182,7 @@ python3 kb.py research stats
 
 同时保留带版本号的资产（如 `Olympiad-KB-v2.5.0-offline.zip`）；最新版页面见 <https://github.com/zjzbuhuiwan/olympiad-kb/releases/latest>。
 
-## v2.43.0 数据规模
+## v2.50.0 数据规模
 
 | 内容 | 数量 | 位置 |
 |---|---:|---|
@@ -182,10 +196,10 @@ python3 kb.py research stats
 | 跨题研究专题 | 87 | `.../profiles.json` |
 | 增补记录 / 数学工具 / 方法档案 / 证明依赖试点 | 15 / 9 / 36 / 3 | `.../supplements.json`、`.../tools.json`、`.../method-research.json`、`.../reviews/proof-research-pilot.json` |
 | 已覆盖方法小节 | 115 / 115 | `.../catalog/sections.json` 的 `research_case_ids` |
-| 讲义导入候选（lecture24 + lecture25） | **342** 题号位置（209 + 133） / 38 来源 / 80 问题 / 9 修订线索 | `research/lecture-imports/` |
-| 直接存证的主解（`approved_proofs` / `reviewed_ai`） | 264（lecture24 155 + lecture25 109） | `.../lecture-imports/lecture*/data/cases.json` |
-| 默认视图可用讲义主解（含17条 `primary_reference`） | **281**（lecture24 163 + lecture25 118） | 同上（默认 `lecture list`） |
-| 数学发现研究档案 | **271** 份 / **715** 条四维操作 / **502** 标签 / **31** 份跨题方法 / 7 份单列版本证明 | `research/lecture-imports/discovery/` |
+| 讲义导入候选（lecture24 + lecture25） | **342** 题号位置（209 + 133） / 38 来源 / 85 问题 / 9 修订线索 | `research/lecture-imports/` |
+| 直接存证的主解（`approved_proofs` / `reviewed_ai`） | 270（lecture24 161 + lecture25 109） | `.../lecture-imports/lecture*/data/cases.json` |
+| 默认视图可用讲义主解（含17条 `primary_reference`） | **287**（lecture24 169 + lecture25 118） | 同上（默认 `lecture list`） |
+| 数学发现研究档案 | **282** 份 / **748** 条四维操作 / **502** 标签 / **31** 份跨题方法 / 12 份单列版本证明 | `research/lecture-imports/discovery/` |
 | 王永喜代数不等式400题（独立暂存层） | **400** 收录位置 / **397** 条复导及研究记录 / **801** 操作 / 242 页 / 3 等价引用 / 0 pending | `research/collections/wang-inequalities-400/`、`wang400-classification/` |
 | 王永喜分类层（AI候选） | 400 题五维标签 / 16 个同题候选簇 / 14 个研究优先级队列 / 54 同题面+21 题面差异+120 相似待裁决题源候选 / 400×top-5 本地题库相似题 | `wang400-classification/` |
 | 题目身份簇（identity） | 283（2 个教学↔研究已关联） | `identity/problems.json` |
