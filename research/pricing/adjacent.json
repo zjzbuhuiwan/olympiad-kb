@@ -1,0 +1,578 @@
+[
+  {
+    "id": "A1",
+    "contrast": "两题都有等差数列。前题固定自变量后配对看正负，后题要让每一个下标共用同一条直线，再反向安排五个根。",
+    "items": [
+      {
+        "source_id": "加试:3489",
+        "source": "俄罗斯数学奥林匹克2011第10题",
+        "raw_score": 2.5,
+        "question_sha256": "78949a07eaa974bed1bf3fd5aac53c185a041c384baf71f5f632e04849636124",
+        "title": "九个二次式的中项",
+        "cue": "把总和的根交给四对多项式",
+        "proof": "记九式为 $P_i$。每个固定 $x$ 下函数值成等差数列，故总和为 $9P_5(x)$。取中项的实根 $t$。对 $1\\le i\\le4$，$P_i(t)+P_{10-i}(t)=0$。其中至少一项非正，因开口向上，该式有实根。至多四式无实根。取 $P_i=x^2+i-5$ 可达四个。",
+        "note": "九个判别式之间有二次关系，改在同一点看函数值便恢复线性。要达到上界还需给出构造。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      },
+      {
+        "source_id": "加试:3534",
+        "source": "俄罗斯数学奥林匹克2013第14题",
+        "raw_score": 2.8,
+        "question_sha256": "19f888554705fc4e7ee780f4b1f6b823dc367b365a6c8dec7c5baa468d238fe4",
+        "title": "五次式与一条直线",
+        "cue": "从下标上的等差反推自变量上的公共直线",
+        "proof": "等差条件写成 $f_i(n+i)=ui+v$。每个固定的 $f$ 至多提供五个不同下标，因为 $f(n+x)-ux-v$ 是五次式，故 $k\\le50$。反过来把 $1,\\ldots,50$ 分成十组，每组五个下标。每组取 $f(x)=x+\\prod_{j\\text{ 属于该组}}(x-n-j)$，该组对应的位置都给出 $n+i$。十式互异且全为五次，故最大值为 50。",
+        "note": "必须先把不同多项式放进同一个零点计数框架。构造时允许一个多项式使用五次。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      }
+    ]
+  },
+  {
+    "id": "A2",
+    "contrast": "两题都能用均值不等式。前题拆成两两和后分子自动合并，后题必须先选对合并的两项，并核算多出来的交叉项。",
+    "items": [
+      {
+        "source_id": "加试:1295",
+        "source": "IMOSL代数2009第2题",
+        "raw_score": 3.0,
+        "question_sha256": "ac7b085c220f386d19bd6f2b7f31579edb44f64855708fce2aca444ed8bda725",
+        "title": "倒数和等于原数和",
+        "cue": "把三个线性式拆成同一组三个两两和",
+        "proof": "令 $s=a+b+c,q=ab+bc+ca,r=abc$。条件给 $q=rs$。由 $q^2\\ge3rs$ 知 $q\\ge3$，由 $s^2\\ge3q$ 知 $s\\ge3$。于是 $(a+b)(b+c)(c+a)=sq-r=sq(1-1/s^2)\\ge8s/3$。又 $(2a+b+c)^2\\ge4(a+b)(a+c)$，三项相加至多 $2s/[4(a+b)(b+c)(c+a)]\\le3/16$。$a=b=c=1$ 取等。",
+        "note": "拆错一项，通分后就看不到分子恰好等于两倍的和。条件还要同时控制两个对称量。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      },
+      {
+        "source_id": "加试:3609",
+        "source": "俄罗斯数学奥林匹克2016第8题",
+        "raw_score": 3.3,
+        "question_sha256": "a65fff0ea03ae25fb3276e54df1add11b1e1c0ef43f6fddd3f6cec75794a050c",
+        "title": "四个倒数平方",
+        "cue": "排序后把最小两数合成一项",
+        "proof": "清分母后要证四个三元乘积的平方和不超过 1。按 $a\\ge b\\ge c\\ge d$ 排序。由 $cd\\le b^2\\le a^2$，有 $(a^2+b^2)cd\\le2a^2b^2$，所以原平方和 $a^2b^2(c^2+d^2)+(a^2+b^2)c^2d^2\\le a^2b^2(c+d)^2$。而 $a+b+(c+d)=3$，故 $ab(c+d)\\le1$。",
+        "note": "平均值不等式用在三个量上。要先解释为何合并小的两项后出现的交叉项足够大。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      }
+    ]
+  },
+  {
+    "id": "A3",
+    "contrast": "前题用三个方向的平方和控制最大偏差。后题要让两组权重尽量重合，再证明未抵消的总量趋于零。能否识别该比较方向比展开多少项更值得追问。",
+    "items": [
+      {
+        "source_id": "加试:1272",
+        "source": "IMOSL代数2005第3题",
+        "raw_score": 3.6,
+        "question_sha256": "e98de9dd77609875c24c7fad9b02920e354000abfd68515c3e7eff2306179cef",
+        "title": "四个实数重新配对",
+        "cue": "用三个二二分组的平方和找出一个大差",
+        "proof": "将四数记为 $p\\ge q\\ge r\\ge s$。二二分组的三个和差 $p+q-r-s,p+r-q-s,p+s-q-r$ 的平方和为 $4\\cdot21-9^2=3$。首个和差是其中绝对值最大的，故至少为 1，推出 $p+q\\ge5$。于是 $21+2(pq-rs)=(p+q)^2+(r-s)^2\\ge25$。",
+        "note": "仅仅排序不提供定量信息。常数 2 要先反推到两项和至少为 5，再把已知二阶矩耗尽。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      },
+      {
+        "source_id": "加试:2806",
+        "source": "美国TST2018第2题",
+        "raw_score": 3.9,
+        "question_sha256": "63e6213aa402e9adee9cc91d799ded94627372280cc4e055399309b63b3f7e13",
+        "title": "格点上的有界平均",
+        "cue": "反复展开后比较平移一步的二项权重",
+        "proof": "迭代 $n$ 次，$f(x,y)=\\sum_{i=0}^n p_i f(x-i,y-n+i)$，$p_i=2^{-n}\\binom ni$，越界补零。与 $f(x-1,y+1)$ 的展开比较，两值之差的绝对值不超过 $\\sum_{i=0}^{n+1}\\lvert p_i-p_{i-1}\\rvert=2\\max_i p_i$，因为权重先增后减。取 $n=2m$，最大权重为 $\\prod_{j=1}^m(1-1/(2j))\\le\\exp(-\\sum_{j=1}^m1/(2j))\\to0$。故同一条 $x+y$ 等值线上的函数值相同，代回原式即相邻等值线也相同。任意 $[0,1]$ 中常数均可。",
+        "note": "有界不保证在无穷格点上能取到最大值。比较两条展开式时必须选使支撑重合的斜向平移。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      }
+    ]
+  },
+  {
+    "id": "A4",
+    "contrast": "前题把单位平移推广到任意步长。后题即便看出复根的相位限制，也要在临界次数倒造非负系数，并同时检查商式。",
+    "items": [
+      {
+        "source_id": "加试:3304",
+        "source": "中国TST2021第17题",
+        "raw_score": 4.2,
+        "question_sha256": "da22ef6b3b0e04686332622546487d261fe4cfae8278281ac78419d08b7c44c6",
+        "title": "从单位平移到任意步长",
+        "cue": "比较同一参数下的 $x$ 与 $x+1$",
+        "proof": "常值解仅零。非常值时取 $y=0$ 得 $f(0)=0$，若 $a\\ne0$ 且 $f(a)=0$，取 $y=a$ 即矛盾。由 $x=0$ 得 $f(y^{2021})=f(y)^{2021}$，故 $f(1)=\\pm1$，取 $x=y=1$ 排除负号。取 $y=1$ 得 $f(x+1)=f(x)+1$。固定非零 $y$，把 $x$ 换成 $x+1$ 再相减，因 $xf(y)+y^{2021}$ 遍历实数，有 $f(t+f(y))=f(t)+y$，对零也成立。令 $t=0$ 得对合，遂得加法性。代回给出 $f(xf(y))=yf(x)$，再用对合得乘法性。正数是非零平方，故其像为正，函数严格递增。它固定有理数，故为恒等。零函数和恒等函数均满足。",
+        "note": "得到单位平移仍不能假设线性。关键是制造任意步长，再用乘法性证明保序。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      },
+      {
+        "source_id": "加试:2883",
+        "source": "美国TSTST2017第3题",
+        "raw_score": 4.5,
+        "question_sha256": "d627417ed692ff3e4e914b04f1c38ea963c7d831e0c42c4fb713cf7b2dd5f290",
+        "title": "非负系数与共轭根",
+        "cue": "从复根相位推次数，再倒造非负商式",
+        "proof": "$c\\ge2$ 时二次式有正根，不可能。对 $0<c<2$ 写 $c=2\\cos\\theta$，$0<\\theta<\\pi/2$。若 $n=\\deg f<\\pi/\\theta$，则 $f(e^{i\\theta})$ 的虚部为正，与整除矛盾。令 $n=\\lceil\\pi/\\theta\\rceil$，取 $g(x)=\\sum_{j=1}^{n-1}\\sin(j\\theta)x^{n-1-j}$，系数全正。由正弦递推，乘积为 $\\sin\\theta\\,x^n-\\sin(n\\theta)x+\\sin((n-1)\\theta)$。因 $\\pi\\le n\\theta<\\pi+\\theta$，系数非负。故最小次数恰为 $n$。",
+        "note": "找到下界只完成一半。构造还必须同时保证商式非负，且兼容 $n\\theta=\\pi$。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      }
+    ]
+  },
+  {
+    "id": "G1",
+    "contrast": "前题借直径锁定对应点，后题需把内外切的区别落实到位似比的正负，才能从平行推进到同一点。",
+    "items": [
+      {
+        "source_id": "加试:3659",
+        "source": "俄罗斯数学奥林匹克2008第14题",
+        "raw_score": 2.5,
+        "question_sha256": "1ec404978526d67bf087ed81736f6d92d11bcdab84ad93de139bdf4f84b75834",
+        "title": "高足三角形与直径",
+        "cue": "找出同一反相似下的两对点",
+        "proof": "令 $B'$ 为 $B$ 的对径点。以 $B$ 为中心，先关于 $B$ 角平分线反射再缩放 $\\cos B$，把 $A,C$ 分别送到 $A_1,C_1$。因 $BA_1HC_1$ 共圆且直径为 $BH$，该变换也把原圆的直径 $BB'$ 送到 $BH$，从而把 $P$ 送到 $Q$。有 $BP/BB'=BQ/BH$，故 $PQ\\parallel B'H$。又 $AH\\parallel CB',CH\\parallel AB'$，所以 $B_0$ 也是 $HB'$ 中点，结论成立。",
+        "note": "两个三角形相似后还要认出直径也对应。只比较边长无法直接得到待证的平行线。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      },
+      {
+        "source_id": "加试:2372",
+        "source": "欧洲女子数学奥林匹克2016第4题",
+        "raw_score": 2.8,
+        "question_sha256": "1c8abdc04fb0472c551b1e04b9b162a97e8a6720a142344eaed5fee56ebfa7fe",
+        "title": "两个等圆与内外切",
+        "cue": "用有向半径区分内切与外切",
+        "proof": "记两等圆中心为 $O_1,O_2$，半径 $r$，第三圆中心为 $O$，半径 $R$。四点 $O_1,X_1,O_2,X_2$ 构成菱形，故 $X_1-O_1=-(X_2-O_2)$。以 $T_1$ 为中心的外切位似比为 $-R/r$，以 $T_2$ 为中心的内切位似比为 $R/r$，均把相应等圆送到第三圆。因此两像分别为 $O-(R/r)(X_1-O_1)$ 和 $O+(R/r)(X_2-O_2)$，是同一点。该点在两条指定直线上，也在第三圆上。",
+        "note": "若只证两处切线平行，还可能是对径点。两个位似比的符号消除了这个歧义。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      }
+    ]
+  },
+  {
+    "id": "G2",
+    "contrast": "前题要让两个网格的小块尺度相容，后题要识别同一个点的三次反射。若已经熟悉斯坦纳线，后题的证明成本会明显改变。",
+    "items": [
+      {
+        "source_id": "加试:2190",
+        "source": "亚太地区数学奥林匹克2005第3题",
+        "raw_score": 3.0,
+        "question_sha256": "6f07b5d94dc7e289310a732e09e55347bc243594bb5e940a252be7e4df2170e1",
+        "title": "把三角形切成 2005 份",
+        "cue": "让平方和分解成为相似比",
+        "proof": "$2005=22^2+39^2$。取直角边为 22、39 的直角三角形，作斜边上的高，分得两个相似直角三角形，其斜边分别为 22、39。分别把小三角形各边作 22、39 等分，过分点作平行于各边的网格，各得 $22^2,39^2$ 个全等小三角形。它们均与母三角形相似且斜边长 1，故跨两部分也全等。",
+        "note": "平方数份的网格容易构造，新增的一步是让两个网格产生完全相同的基本块。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      },
+      {
+        "source_id": "加试:3077",
+        "source": "中国TST2008第4题",
+        "raw_score": 3.3,
+        "question_sha256": "678f6a10f1ef85dfd4d4ec5f8ab96bbedb4136a018b60a36ef85806d6307f463",
+        "title": "截线与三个外心",
+        "cue": "把共线三点恢复为同一点的三次镜像",
+        "proof": "按题中各三角形非退化理解。由完全四边形的密克定理，三圆有公共点 $U$。每对圆的两个交点关于连心线对称，故 $D,E,F$ 是 $U$ 对外心三角形三边的镜像（相切时镜像不动）。下面直接证明三镜像共线时该线过垂心。令外心三角形外接圆为单位圆，三顶点为 $a,b,c$，垂心 $h=a+b+c$，点 $U$ 为 $u$。关于 $bc$ 的反射为 $z\\mapsto b+c-bc\\bar z$，因为它反向保距且固定 $b,c$。故第一个镜像为 $h-(a+abc\\bar u\\bar a)$，其余轮换。实线性映射 $z\\mapsto z+abc\\bar u\\bar z$ 将三个非共线点送到共线点，像空间至多一维。故三个不同镜像所在直线经过 $h$。",
+        "note": "关键是连心线与镜像。掌握西姆松逆定理及斯坦纳线时也可直接收尾，评分参照要看允许调用的定理。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      }
+    ]
+  },
+  {
+    "id": "G3",
+    "contrast": "一题把弧段位置统一为一个循环偏移，另一题把内心和垂心处的两组垂直统一为等幂，再单独安放弧中点。题材相近程度有限。",
+    "items": [
+      {
+        "source_id": "加试:3531",
+        "source": "俄罗斯数学奥林匹克2013第10题",
+        "raw_score": 3.6,
+        "question_sha256": "3a364249915d1af6f76b1dc5d9c8b25b0c0d7d21563db25f01757d6901ed9bc9",
+        "title": "旋转后的新弧",
+        "cue": "从严格交错推出整数落在相邻整数之间",
+        "proof": "按旋转方向排列旧点，将 $k$ 模 $n$，余数为零即得。否则若无新弧被旧弧包含，每段闭旧弧至多含一个新点，否则含一对连续新点及其中间的新弧。计数迫使每段恰含一新点且无新点位于端点。于是存在固定 $0\\le j<n$，使每个 $B_i$ 都在 $A_{i+j}$ 到 $A_{i+j+1}$ 的开弧上。把从 $A_i$ 起沿正向经过 $j$ 段、$j+1$ 段的弧长分别求和，单位圆上得 $2\\pi j<2\\pi k<2\\pi(j+1)$，矛盾。",
+        "note": "闭弧的端点会被数两次。排除端点之后，才可以把局部次序变成同一个循环偏移。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      },
+      {
+        "source_id": "加试:2358",
+        "source": "欧洲女子数学奥林匹克2014第2题",
+        "raw_score": 3.9,
+        "question_sha256": "c25d9e43838eb79bcad16c1e3df2a7e90984588f4910906b498e079b5ea5bc19",
+        "title": "内心、垂心与弧中点",
+        "cue": "将两组垂直改写成相等的圆幂",
+        "proof": "记 $X,Y$ 为 $BD,CE$ 中点。由 $BD=BC=CE$ 知 $BI\\perp CD,CI\\perp BE$。又 $HD\\perp BE,HE\\perp CD$。故对 $P=I,H$ 都有 $(P-B)\\cdot(P-D)=(P-C)\\cdot(P-E)$。对 $I$ 两式均等于 $(I-B)\\cdot(I-C)$，对 $H$ 均等于 $(H-E)\\cdot(H-D)$。这是对以 $BD,CE$ 为直径的两等圆的幂相等，故 $PX=PY$。又 $MB=MC,BX=CY$，由同弧 $MA$ 所对角相等知 $\\angle MBX=\\angle MCY$，故 $MX=MY$（若 $M=A$，由对称性直接得）。所以三点同在 $XY$ 中垂线上。",
+        "note": "两组垂直分别来自不同三角形，需统一成同一条中垂线的判据，并另验弧中点。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      }
+    ]
+  },
+  {
+    "id": "G4",
+    "contrast": "前题将一次反射分解为线性部分与平移。后题需要先发现所求外心随圆心仿射变化，才有理由只验两个特殊位置。",
+    "items": [
+      {
+        "source_id": "加试:3517",
+        "source": "俄罗斯数学奥林匹克2012第16题",
+        "raw_score": 4.2,
+        "question_sha256": "981cf8a356cfdb159c260e1a057e591bffb239100cd4402fcfb7d8103df5c6b4",
+        "title": "切点弦反射中点",
+        "cue": "把镜像写成关于内心、外心的仿射组合",
+        "proof": "以 $A$ 为原点，将各点与向量等同。设 $J$ 为关于 $AI$ 的反射，$R$ 为外接圆半径。因 $AH$ 和 $AO$ 关于角平分线对称（两线与对应边夹角均为 $90^\\circ-C$），且 $AH=2R\\cos A$，故 $E=\\cos A\\,J(O)$。切点弦垂直于 $AI$，垂足为切点到 $AI$ 的投影，其位置向量 $U=\\cos^2(A/2)I$，由直角三角形投影即得。关于切点弦的反射写为 $F=2U-J(E)=(1+\\cos A)I-\\cos A\\,O$，故共线。",
+        "note": "必须区分过顶点的轴反射与关于偏移直线的反射。丢掉平移项会得到错误的直线。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      },
+      {
+        "source_id": "加试:1193",
+        "source": "IMOSL几何2016第5题",
+        "raw_score": 4.5,
+        "question_sha256": "f98e71a4412e9151fc37d2976f09ebe5850b46226959293268d01b5a4120086b",
+        "title": "动圆与等距的外心",
+        "cue": "证明所求圆心是动圆心的仿射函数",
+        "proof": "以 $A$ 为原点，$J$ 为角平分线反射，记目标外心为 $T$。$X-S,Y-S$ 分别是 $S$ 关于 $AB,AC$ 的反射，故二者之和为 $2\\cos A\\,J(S)$，长度均为 $\\lvert S\\rvert$。于是 $T=S+J(S)/(2\\cos A)$，因为 $T-S$ 与这两个向量的点积均为 $\\lvert S\\rvert^2/2$。$S$ 沿 $AD$ 中垂线移动，$T$ 是其仿射像，只需验证两个不同的 $S$。设 $O,K$ 为原三角形外心、垂心。取 $AO,AK$ 中点均满足圆过 $A,D$，因 $AD\\perp OK$。前一位置的 $X,Y$ 为两边中点，$XY$ 与 $HM$ 的中垂线相同（投影到 $BC$ 看两中点的平均位置）。后一位置的 $X,Y$ 为两高足，$S,X,Y,H,M$ 同在九点圆上。故两位置都有 $TH=TM$，由仿射性对所有位置成立。",
+        "note": "动点取两个特例只能提出猜想。须先证像随参数仿射变化，并允许两个像重合。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      }
+    ]
+  },
+  {
+    "id": "N1",
+    "contrast": "前题在现成因子上按奇偶分类，后题需要主动选出指数，让它同时满足模 p 和模 p−1 的要求。",
+    "items": [
+      {
+        "source_id": "加试:59",
+        "source": "西部2001第3题",
+        "raw_score": 2.5,
+        "question_sha256": "78f624d76dfb8a8fb934d7cc073aa43b52e578775fc5e1bdb2109c8d869ccc20",
+        "title": "指数幂差的平方商",
+        "cue": "按奇偶分开检查平方因子",
+        "proof": "$x=\\pm1$ 无定义，$x=0$ 合法。余下情形商为 $\\prod_{i=m}^{n-1}(x^{2^i}+1)$。若 $x$ 奇，每个因子模 4 余 2，因子个数为奇数，故 2 的指数为奇数。若 $x$ 偶，各因子为奇数，任一因子模意义下后面的因子均余 2，故两两互质。第一因子是非零平方加一，严格夹在相邻平方之间。积不可能为平方，故仅有 $0$。",
+        "note": "约去公因子前先排除分母为零。奇数情形不能照搬互质性。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      },
+      {
+        "source_id": "加试:1426",
+        "source": "IMOSL数论2005第6题",
+        "raw_score": 2.8,
+        "question_sha256": "4c28247175756dc8296dbf316bfcc0db114b4ced421382db3da8e07111d0d6b3",
+        "title": "指数与下标同时取余",
+        "cue": "挑一个下标同时控制两个模数",
+        "proof": "若 $a\\ne b$，取质数 $p>\\max(a,b)$，令 $n=1+(a+1)(p-1)$。此时 $n\\equiv1\\pmod{p-1}$ 且 $n\\equiv-a\\pmod p$。由费马小定理 $a^n+n\\equiv0\\pmod p$，故 $b^n+n\\equiv b-a\\equiv0\\pmod p$，矛盾。",
+        "note": "费马小定理只管指数。还要用同一个自由下标消去加数，两个余数条件才有用。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      }
+    ]
+  },
+  {
+    "id": "N2",
+    "contrast": "前题生成第二张完整因数表，再由个数迫出相等。后题要把允许的指数写成一行行前缀，并说明贪心选出的乘积合法。",
+    "items": [
+      {
+        "source_id": "加试:1540",
+        "source": "IMOSL数论2021第3题",
+        "raw_score": 3.0,
+        "question_sha256": "9ab426f1a6b09ce4fcc718ac452a4aad0c96557dae4e45e6afd3c8a2eb605f54",
+        "title": "平方前缀与全体因数",
+        "cue": "从平方差中取出第二份完整因数表",
+        "proof": "写前缀和为 $u_i^2$，$0=u_0<u_1<\\cdots<u_k$。每个 $v_i=u_i+u_{i-1}$ 都整除 $d_i$，从而整除 $n$。这些 $v_i$ 严格递增，故恰好用尽全部 $k$ 个因数。由 $v_i\\le d_i$ 和两列和相等知逐项相等，故 $u_i=i$，$d_i=2i-1$。若 $k\\ge2$，有 $2k-3\\mid2k-1$，故 $k=2$。$n=1,3$ 都可行。",
+        "note": "发现新因数后仍要利用个数恰好相同，才能从逐项比较得到等号。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      },
+      {
+        "source_id": "加试:1461",
+        "source": "IMOSL数论2011第1题",
+        "raw_score": 3.3,
+        "question_sha256": "6ed365e3664a361651a281df70be0ce08aaffdbcf104ddb05c3da3b6b6ceaf0c",
+        "title": "最小的指定约数个数",
+        "cue": "将质数指数拆成逐次购买的因子",
+        "proof": "若约数个数为 $2^k$，每个素数的指数为 $2^{b_p}-1$，且 $\\sum b_p=k$。原数是从每行 $p,p^2,p^4,p^8,\\ldots$ 中取前 $b_p$ 项的乘积。全表最小的 $k$ 项自动在每行取前缀，因为行内严格递增，且不同质数幂不相等。故它们的积就是 $f(2^k)$。再取下一项得 $f(2^{k+1})$，含 $k=0$ 的空积情形。",
+        "note": "贪心不能直接声称成立。重新拆因子后，要证明最小的若干项自动对应合法指数。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      }
+    ]
+  },
+  {
+    "id": "N3",
+    "contrast": "前题把指数的素因子送回原乘积并制造平方因子。后题要反向固定所有旧素因子的指数，才能迫使新素因子出现。",
+    "items": [
+      {
+        "source_id": "加试:3539",
+        "source": "俄罗斯数学奥林匹克2013第19题",
+        "raw_score": 3.6,
+        "question_sha256": "4e9c55c39dfe057a2d05d42b9a0cc9d6d284d82e045422d37230ec3c47e3e39c",
+        "title": "前若干奇质数的乘积减一",
+        "cue": "先限制指数，再让指数的素因子重复出现",
+        "proof": "前两项为 2、14，均不行。设 $k\\ge3$，$P=p_1\\cdots p_k=a^n+1$，$n>1$。模 3 看 $n$ 必奇。模 7 时 $a^n\\equiv-1$，而 2 的幂模 7 只取 1、2、4，故 $a$ 有奇素因子，它大于 $p_k$。由 $a^n<P\\le p_k^k$ 知 $n<k$。取奇素数 $q\\mid n$，于是 $q\\mid P$。令 $b=a^{n/q}$，由 $b^q+1\\equiv b+1\\pmod q$ 得 $q\\mid b+1$。将 $b=-1+qt$ 代入二项式即得 $q^2\\mid b^q+1=P$，与无平方因子矛盾。故无解。",
+        "note": "模 7 的作用是逼出足够大的底数。若没有指数上界，就无法把指数的素因子送回原乘积。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      },
+      {
+        "source_id": "加试:895",
+        "source": "CMO2011第6题",
+        "raw_score": 3.9,
+        "question_sha256": "e7bf77b71d5e7b00ef5be4e15356491a35e5711faa5f6d5a39c4136cfc0370be",
+        "title": "两指数的整除构造",
+        "cue": "先造无穷多个素因子，再把指数降到允许范围",
+        "proof": "若 $mn=1$，取 $a=1$ 与任意正整数 $b$ 即可。否则 $U_t=m^t n^{t-1}-1$（$t\\ge2$）为正且无界。若所有项合起来的素因子只有有限多个，则它们都与 $mn$ 互素。对每个这样的 $p$ 记 $e_p=v_p(U_2)$。可取任意大的 $t$ 使 $t-2$ 是所有 $\\varphi(p^{e_p+1})$ 的公倍数。由欧拉定理 $U_t\\equiv U_2\\pmod{p^{e_p+1}}$，故每个指数都与 $U_2$ 相同，迫使 $U_t=U_2$，矛盾。于是有无穷多个不同的素数整除某项。对每个这样的素因子 $p\\mid U_t$，取 $1\\le a\\le p-1$ 同余于 $t$ 模 $p-1$，$b=p-a$。则 $(mn)^a\\equiv n\\pmod p$，故 $m^a\\equiv n^{1-a}\\equiv n^b\\pmod p$。因 $a+b=p$，两数互素，且 $am^a+bn^b\\equiv(a+b)n^b\\equiv0\\pmod p$。",
+        "note": "只控制旧素数能否整除还不够。要升到恰好多一层的素数幂，固定每个旧素数的指数。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      }
+    ]
+  },
+  {
+    "id": "N4",
+    "contrast": "前题挑一个最大公约数，除一个下标外就可全局比较。后题要把整个因数集分链，同时控制链内奇偶和总链数。",
+    "items": [
+      {
+        "source_id": "加试:3546",
+        "source": "俄罗斯数学奥林匹克2013第3题",
+        "raw_score": 4.2,
+        "question_sha256": "52748da58965907769aebec5364f4537982ba4a8a3255c7127b0966454cd1362",
+        "title": "删一项的最大公约数",
+        "cue": "把最大的公约数当作统一模数",
+        "proof": "取 $d_k$ 最大。若 $i,j\\ne k$ 且 $b_i=b_j$，则 $d_k\\mid(a_i-a_j)=d_j-d_i$。因 $0<d_i,d_j\\le d_k$，差只能为零，与 $a_i$ 互异矛盾。故至少 99 个值。令前两项为 1、2，其余为 4 至 198 的全部偶数。则 $d_1=2$，其余 $d_i=1$，恰有 $b_1=b_2=3$ 这一处重复。",
+        "note": "最大公约数的下标反而要先排除。余下各项同时取得同余与严格大小两个限制。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      },
+      {
+        "source_id": "加试:3176",
+        "source": "中国TST2014第12题",
+        "raw_score": 4.5,
+        "question_sha256": "bd1e10d65080e4f812b2bc090c88ff2282f065fa921df9a59e547b4c422e6bb8",
+        "title": "区间内奇偶因数的差",
+        "cue": "按包含关系把因数表拆成对称链",
+        "proof": "将因数对应到质因子子集。$k$ 元集的子集可分成若干条逐次增加一个元素的链，每条首末大小和为 $k$。归纳证明如下。从零元集开始，唯一的链只含空集。从旧链 $A_r,\\ldots,A_s$（下标为大小）扩到多一个元素 $x$ 时，原链末尾加 $A_s\\cup\\{x\\}$，另将 $A_r,\\ldots,A_{s-1}$ 分别并入 $x$ 作第二链，空链舍去。两链首末大小和均为 $r+s+1$，无重无漏。每条最终链恰过中层一次，链数为 $\\binom{k}{k/2}$。链上因数严格递增，区间只截取连续一段，奇偶交替贡献至多 1，求和即证。",
+        "note": "集合链必须逐次只增一个元素，而且总条数要受控。任意按整除排序不保证奇偶交替。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": "tex_escape"
+      }
+    ]
+  },
+  {
+    "id": "C1",
+    "contrast": "前题只数一个联盟的出场次数就有矛盾。后题排除五点团之后仍需证明全图上界可达。熟悉图论极值定理会省掉中间一步。",
+    "items": [
+      {
+        "source_id": "加试:3610",
+        "source": "俄罗斯数学奥林匹克2016第9题",
+        "raw_score": 2.5,
+        "question_sha256": "4971d6ac94bcbc5fa3d84d64e79b45b06a7b1d84db6c98ea2730e7abb4547906",
+        "title": "跨联盟比赛的奇偶性",
+        "cue": "只在一个联盟内加总出场次数",
+        "proof": "总场数为 $30\\cdot82/2=1230$，跨联盟须为 615 场。设东部有 $k$ 队，东部内部有 $x$ 场，则东部出场数 $82k=2x+615$，奇偶矛盾。故不能。",
+        "note": "不必假设联盟人数相同。把两边一起加总会消掉需要的奇偶信息。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      },
+      {
+        "source_id": "加试:2869",
+        "source": "美国TSTST2014第5题",
+        "raw_score": 2.8,
+        "question_sha256": "232d4077593b0af539fdf0eeaf07aecfa6fae266a3dbf8ce308312ce0d4a8e53",
+        "title": "禁同色三圈与五圈",
+        "cue": "从完全五点子图转到全图边数",
+        "proof": "若有 $K_5$，任一顶点不可能发出三条同色边，否则三邻点间要么产生同色三角形，要么构成另一色三角形。故每点两红两蓝，红边形成五圈，矛盾。于是团大小至多 4。给顶点非负权且总和 1，若正权中两点不邻，把二者的权全移给邻点权和较大者，边权积之和不减。反复后正权点成团，边权积和为 $(1-\\sum w_i^2)/2\\le3/8$。由初始等权得边数至多 $60^2\\cdot3/8=1350$。四组各 15 点，组间全连，组号 13、24 间染红，其余染蓝，两色均二分，达到上界。",
+        "note": "局部排除五点团之后还需全局边数界和合法染色。若熟悉图论极值定理，中间一段可直接调用。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      }
+    ]
+  },
+  {
+    "id": "C2",
+    "contrast": "前题直接配出不相交数对。后题必须决定什么算一条线段，才能把点数同小矩形数放在同一条等式里。",
+    "items": [
+      {
+        "source_id": "加试:477",
+        "source": "东南2011第3题",
+        "raw_score": 3.0,
+        "question_sha256": "d088d2d5366290322289e5b8bd6a44963b556701b2733be9b9b02e4ff3e3db1e",
+        "title": "三十五元集中的和或差",
+        "cue": "把允许遗漏的十五个点换成十六对",
+        "proof": "取前 35 个数知 $n\\le69$。设所选为 $A$。当 $1\\le n\\le19$ 时，$A$ 与 $A+n$ 共计 70 次出现却都在 $[1,69]$ 内，必有差为 $n$ 的两数。其余情形只需给出 16 对互不相交的合法数对，因只缺 15 个数。$20\\le n\\le34$ 取 $(i,n+i)$。$35\\le n\\le51$ 取 $(i,n-i)$，两处均为 $1\\le i\\le16$。$52\\le n\\le69$ 取 $(i,n-i)$，$35\\le i\\le50$。每段两列均在 1 至 50 且互不相交。故恰为 1 至 69。",
+        "note": "抽屉原理只用一次，主要工作是让各段可用同一个不重叠计数。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      },
+      {
+        "source_id": "加试:1641",
+        "source": "IMOSL组合2014第1题",
+        "raw_score": 3.3,
+        "question_sha256": "0771cc5df7310efb4e2ee1a8147dfc43ba2bf2e4d68e6a8d643ac80bb7c86963",
+        "title": "矩形分割的极长线段",
+        "cue": "把所有内部边延伸到不能再延伸",
+        "proof": "设小矩形数为 $k$。把内部边并成极长的水平或竖直线段。记 T 形结点数为 $u$，含外边界上的端点，十字结点数为 $v$。数小矩形的角得 $4k=4+2u+4v$。每条极长段有两个端点，每个 T 形结点仅结束一段，十字结点不结束任何段，故有 $u/2$ 段。原矩形内部每个给定点必落在某段上，任意两点横、纵坐标都不同，故 $n\\le u/2\\le k-1$。",
+        "note": "必须先合并共线的短边。按小矩形逐条数边会把同一条约束重复计算。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      }
+    ]
+  },
+  {
+    "id": "C3",
+    "contrast": "前题需逐项核对一条边的三种角色。后题的证明反而更短，入口是把题目问的和暂时放下，改看每次至少翻四倍的乘积。",
+    "items": [
+      {
+        "source_id": "加试:1659",
+        "source": "IMOSL组合2016第3题",
+        "raw_score": 3.6,
+        "question_sha256": "b8dee824de5eeaee40b274541fff6ca645d7a08652cad583bf15d199163838aa",
+        "title": "三色正多边形",
+        "cue": "按异色边和等腰三角形两次计数",
+        "proof": "给顶点模 $n$ 编号。固定异色边 $ij$，它作底时顶点由 $2k=i+j$ 唯一确定。作腰时第三点分别为 $2i-j,2j-i$。因 $n$ 与 6 互素，这三点有效且互异。故每条异色边贡献三次。三色点数 $x,y,z$ 都奇，故总数 $3(xy+yz+zx)$ 为奇。若无三色等腰三角形，每个等腰三角形贡献零或二，矛盾。",
+        "note": "底边的中点同余要可解，三种角色还不能重合。这分别用掉与 2、3 互素。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      },
+      {
+        "source_id": "加试:1642",
+        "source": "IMOSL组合2014第2题",
+        "raw_score": 3.9,
+        "question_sha256": "e29d232ddbd6961c6815bcde18c41fa0a38637ef16bf8cf08a5f8afcf6edd862",
+        "title": "卡片同时替换",
+        "cue": "用乘积跟踪要求的总和",
+        "proof": "设卡片数 $N=2^m$。一次操作使乘积乘上 $(a+b)^2/(ab)\\ge4$。故操作 $mN/2$ 次后乘积至少为 $4^{mN/2}$，总和至少为 $N(4^{mN/2})^{1/N}=4^m$。",
+        "note": "跟踪总和时每次增量不同，跟踪乘积才有统一倍数。发现统计量之后只有一次平均值估计。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      }
+    ]
+  },
+  {
+    "id": "C4",
+    "contrast": "两题都用匹配。前题拆点后偶圈自动提供二选一。后题取极大匹配只能直接得到 4kn，须利用最大匹配不能一换二，才将上界降到 3kn。",
+    "items": [
+      {
+        "source_id": "加试:2888",
+        "source": "美国TSTST2018第2题",
+        "raw_score": 4.2,
+        "question_sha256": "9354e836795d6147a93af41c0166bcc240cc2ad0a983b2709c53901bf15af40e",
+        "title": "二进二出的有向图",
+        "cue": "拆出点与入点，把保留边视为匹配",
+        "proof": "按非空有限有向图理解。每点拆为左边的出点和右边的入点，每条弧从左端连到右端。新二分图处处度二，是若干互不相交的偶圈。留下的边必须在每点恰取一条，即完美匹配。每圈有两种交替选法，故若有 $h$ 个分量，去边方法数恰为 $2^h$，$h\\ge1$。",
+        "note": "原图同时约束入度和出度。拆点之后才出现独立的二选一分量。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      },
+      {
+        "source_id": "加试:3197",
+        "source": "中国TST2015第3题",
+        "raw_score": 4.5,
+        "question_sha256": "9e1dad07730c92a77a68e238723baaa49a7090a2dadb5fa7f90566a16851e3dd",
+        "title": "两色糖果与最大匹配",
+        "cue": "控制同一条匹配边向外发出的边数",
+        "proof": "用颜色作点、小孩作边，允许平行边，最大度不超过 $2n$。取最大匹配，大小 $l\\le k$，端点集为 $X$。外部无边。每条匹配边的两个端点若都向外连，则外邻点只能是同一个，否则可一换二。因此两端合计向外至多 $2n$ 条，包括仅一端有外邻点的情形。记外连边总数为 $e\\le2nl$，则总边数为 $(\\sum_{v\\in X}d(v)+e)/2\\le3nl$。用 $k$ 个互不相交三角形，每对相邻顶点连 $n$ 条边即可达到 $3kn$。",
+        "note": "任意极大匹配只保证外部无边。要从粗界压到最优，必须排除能把一条边换成两条的增广。",
+        "math_review": "ai_rederived",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI",
+        "display_fix": null
+      }
+    ]
+  }
+]

@@ -343,6 +343,9 @@ def main():
     sub = parser.add_subparsers(dest='cmd', required=True)
     for c in ['report', 'verify', 'fit', 'slots']:
         sub.add_parser(c)
+    b = sub.add_parser('band', help='目标段筛选与局部分辨能力')
+    b.add_argument('--predictions', type=Path)
+    b.add_argument('--truth', type=Path)
     sub.add_parser('estimate').add_argument('input', type=Path)
     sub.add_parser('cases').add_argument('part', choices=('D', 'T', 'V'))
     a = sub.add_parser('anchors')
@@ -351,7 +354,16 @@ def main():
     a.add_argument('--questions', action='store_true')
     opt = parser.parse_args()
     try:
-        if opt.cmd == 'report':
+        if opt.cmd == 'band':
+            from . import bands
+            if bool(opt.predictions) != bool(opt.truth):
+                raise ValueError('外部复核须同时给出预测文件和原分文件')
+            if opt.predictions:
+                out = bands.external(json.loads(opt.predictions.read_text(encoding='utf-8-sig')),
+                                     json.loads(opt.truth.read_text(encoding='utf-8-sig')))
+            else:
+                out = bands.backtest(*model())
+        elif opt.cmd == 'report':
             out = report()
         elif opt.cmd == 'verify':
             out = verify()

@@ -1,0 +1,2623 @@
+{
+ "schema": "olympiad-kb/decisions@1",
+ "annotation_origin": "AI",
+ "student_evidence": null,
+ "teaching_review": "hypothesis",
+ "math_review": "route_sketch",
+ "plan": "以 v2.55 已揭分的 F01–F16 为探索集，F13 仍单列。检验给构造后被直接提供的选择点数与组织降幅 O 的秩相关。并列列出全部选择点数、最长依赖链、并行分出数、汇合数、节点数与 O、只给方法时的估分及给构造后估分的关系。\n另取 v2.53 完整复算且未作为上述母题来源的每科前十个题号。阅读匿名题面、入口和复算检查点，编码后合并旧分。这批是内部复查，库内旧分先前公开，未对历史接触设盲。\n基本工具 B 按路线所需的成品定理划界。含初等代数与因式分解、基本不等式含柯西及算几、递推归纳、初等整除同余和唯一分解、直接计数与双计数、抽屉容斥、基础三角及平面几何。需要专门公式、射影结论、特殊多项式工具等列 T。自行构造的中间引理即使困难也不据此改为 T。\n对 B 子集以选择点数与数之谜原分的 Spearman 为主复查，原分减旧路线估分为次，报告深度、节点、汇合和分出作对照，并重复全部40题。至少观察一个与方向相反的个案。逐题删除检查相关方向。历史分只衡量总体难度。禁止用结果回调标注或修改定价。",
+ "routes": {
+  "F01": {
+   "band": "T",
+   "tools": "插值与根数界",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "改用平方作自变量",
+     "contrast": "直接用 k 会使清分母后次数界翻倍",
+     "supplied": true
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "把两边的差乘公共分母",
+     "contrast": "只清左边仍有 1/x 的极点",
+     "supplied": true
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "用五个根与次数界锁定到常数倍",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "在零点代入求常数项",
+     "contrast": "代已知五点只会得到零",
+     "supplied": false
+    },
+    {
+     "needs": [
+      3,
+      4
+     ],
+     "goal": "由常数项定倍数并在36还原分式",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "F02": {
+   "band": "B",
+   "tools": "容斥与等距计数",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "把两个对称条件拆成事件",
+     "contrast": null,
+     "supplied": true
+    },
+    {
+     "needs": [],
+     "goal": "把横纵选择分离",
+     "contrast": "先固定整个十字的外框还需找两个中轴",
+     "supplied": true
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "自由轴按端点与中心三格计数",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "对称轴按臂长计数",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1,
+      3,
+      4
+     ],
+     "goal": "交集用两轴同时对称并扣重",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "F03": {
+   "band": "B",
+   "tools": "因式分解与模分类",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "第一式提出三数和",
+     "contrast": null,
+     "supplied": true
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "排除模9的3与6",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "用相邻三元组及重复数覆盖允许类",
+     "contrast": "只用两数相同遗漏9的正倍数",
+     "supplied": false
+    },
+    {
+     "needs": [],
+     "goal": "第二式三因子同奇偶",
+     "contrast": null,
+     "supplied": true
+    },
+    {
+     "needs": [
+      4
+     ],
+     "goal": "判断奇数或8的倍数",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      4
+     ],
+     "goal": "由两两半和还原变量",
+     "contrast": "自由取三个因子可能给出非整数",
+     "supplied": true
+    },
+    {
+     "needs": [
+      5,
+      6
+     ],
+     "goal": "分别构造两类正值",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      3,
+      7
+     ],
+     "goal": "按互素模数合并并处理尾段",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "F04": {
+   "band": "B",
+   "tools": "半角与圆的弦长",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "切点弦长写成半角余弦",
+     "contrast": "把圆心角当成原角会误用正弦",
+     "supplied": true
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "由弦长和外接半径表示小三角形面积",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "将三个半角余弦乘积化成边长与原面积",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2,
+      3
+     ],
+     "goal": "代入内切半径关系",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "F05": {
+   "band": "B",
+   "tools": "根方程与递推",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "把目标扩充为各次幂和",
+     "contrast": null,
+     "supplied": true
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "将根方程乘幂相加",
+     "contrast": "直接把三根之和代入根方程不成立",
+     "supplied": true
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "由韦达求前三个初值并计重数",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2,
+      3
+     ],
+     "goal": "从三次开始递推",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "F06": {
+   "band": "B",
+   "tools": "逆序奇偶与配对",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "改求偶类与奇类之差",
+     "contrast": "仅数偶类时交换后的负贡献无法表达",
+     "supplied": true
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "交换固定的前两项",
+     "contrast": "交换首尾会受中间相等项影响",
+     "supplied": true
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "验证不等时配对自逆且奇偶翻转",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "相等时删去首两项",
+     "contrast": "忽略固定点会漏掉有贡献的序列",
+     "supplied": true
+    },
+    {
+     "needs": [
+      4
+     ],
+     "goal": "验证跨界逆序成双并补单项和空尾",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      3,
+      5
+     ],
+     "goal": "写出差数递推",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [],
+     "goal": "用隔板求全部序列数",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      6,
+      7
+     ],
+     "goal": "由和差恢复偶类",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "F07": {
+   "band": "T",
+   "tools": "模生成函数",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "把二项式系数放入幂展开",
+     "contrast": null,
+     "supplied": true
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "按三进制拆成模3的因子积",
+     "contrast": "只拆指数未模化仍会有多次进位",
+     "supplied": true
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "验证每个局部系数非零",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "用表示唯一性排除指数碰撞",
+     "contrast": "只查局部系数未排除合并抵消",
+     "supplied": false
+    },
+    {
+     "needs": [
+      3,
+      4
+     ],
+     "goal": "相乘各位可选数",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "F08": {
+   "band": "B",
+   "tools": "角平分线与相交弦",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "用分边比确定两段之积",
+     "contrast": null,
+     "supplied": true
+    },
+    {
+     "needs": [],
+     "goal": "确定内交点处相乘的是哪两段",
+     "contrast": "把整弦与内段相乘套错了点幂位置",
+     "supplied": true
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "由分边比与余弦定理消去角求内段",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2,
+      3
+     ],
+     "goal": "解出另一段并平方",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "F09": {
+   "band": "T",
+   "tools": "多项式分解与求导",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "以变元保留倒数和",
+     "contrast": "先代3再求导会丢失变元",
+     "supplied": true
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "再次求导并取负",
+     "contrast": "平方整个和会多出交叉项",
+     "supplied": false
+    },
+    {
+     "needs": [],
+     "goal": "核对3不是根",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2,
+      3
+     ],
+     "goal": "代入多项式及两阶导数",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "F10": {
+   "band": "B",
+   "tools": "递推与容斥",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "先允许缺色，固定首色",
+     "contrast": "逐步强制四色齐全会删掉可延长的前缀",
+     "supplied": true
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "以末端是否同首分状态",
+     "contrast": "只保留链总数无法直接判断能否闭环",
+     "supplied": true
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "补出同首与异首的转移及初值",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      3
+     ],
+     "goal": "保留异首并乘回首色选择数",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      4
+     ],
+     "goal": "用容斥扣除缺色并查奇环二染",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "F11": {
+   "band": "T",
+   "tools": "模逆元与平方剩余",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "以比值和倒数合成无序类",
+     "contrast": "单个比值依赖书写顺序",
+     "supplied": true
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "把禁配条件译为相反类",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "数普通类及自逆类",
+     "contrast": "直接除以二会把自逆项一并折半",
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "排除类与自身相反并单验负一",
+     "contrast": "只排除 t 等于负 t 会漏掉负倒数",
+     "supplied": false
+    },
+    {
+     "needs": [
+      3,
+      4
+     ],
+     "goal": "每对给出容量上界并同时取满",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "F12": {
+   "band": "B",
+   "tools": "面积比与直角坐标",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "归一到单位直角三角形并保留面积比",
+     "contrast": "只保留分点却忘记面积随尺度变",
+     "supplied": true
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "按分点写三线",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "求三对交点",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      3
+     ],
+     "goal": "算面积比再还原",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "F13": {
+   "band": "T",
+   "tools": "高阶差分与下降阶乘",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "识别九阶差分与起点",
+     "contrast": null,
+     "supplied": true
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "改用下降阶乘并丢弃低次",
+     "contrast": "把普通幂直接当下降阶乘会漏低阶贡献",
+     "supplied": true
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "按像大小计数，少两块可为三合一或两对",
+     "contrast": "只计两对会漏去一个三元组",
+     "supplied": false
+    },
+    {
+     "needs": [
+      3
+     ],
+     "goal": "代差分降阶式并求值",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "F14": {
+   "band": "B",
+   "tools": "双计数与柯西",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "改按元素出现次数计数",
+     "contrast": "用11个集合大小做平方和看不见并集大小",
+     "supplied": true
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "由集合大小求一次和",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "把交集转为重复出现的有序对再补对角",
+     "contrast": "只数不同集合得到的是 m(m−1)",
+     "supplied": false
+    },
+    {
+     "needs": [
+      2,
+      3
+     ],
+     "goal": "用柯西得并集下界与等次数条件",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      4
+     ],
+     "goal": "把出现三次反读成三个集合的编号",
+     "contrast": "仅让总次数可整除尚未保证两两交数",
+     "supplied": false
+    },
+    {
+     "needs": [
+      5
+     ],
+     "goal": "取全部三元组，逐一核查容量及两个度数",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "F15": {
+   "band": "T",
+   "tools": "勒让德公式",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "分别计2和3的指数并减分母",
+     "contrast": null,
+     "supplied": true
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "按两个2和一个3成组取较小值",
+     "contrast": "直接比较两个指数忽略底数中的平方因子",
+     "supplied": false
+    }
+   ]
+  },
+  "F16": {
+   "band": "T",
+   "tools": "投影与半角半径关系",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "选最短边为单位沿底边分解",
+     "contrast": "以两腰分别为轴时两分量不正交",
+     "supplied": true
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "确定横向扣两投影、纵向取差",
+     "contrast": "纵向求和会把同侧点当成异侧",
+     "supplied": true
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "平方相加用角和化为三余弦之和",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [],
+     "goal": "由半角和面积公式建立余弦和与半径比关系",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      3,
+      4
+     ],
+     "goal": "消角后代入半径比",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z002": {
+   "band": "B",
+   "tools": "整除与平移",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "把映射连续作用两次得平移",
+     "contrast": "一次反射的中心随输入变，不能直接当周期",
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "交换两中心得到双向周期",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [],
+     "goal": "排除所有平方相等的退化情形",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2,
+      3
+     ],
+     "goal": "取最小正周期并令素因子整除各平方差",
+     "contrast": "任取一个周期未必整除其他周期",
+     "supplied": false
+    },
+    {
+     "needs": [
+      4
+     ],
+     "goal": "让 x 和 x²−x 的平方同余，迫两指定数同为0或同为2模该素数",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      5
+     ],
+     "goal": "用两条互素条件排除，周期只能是1",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z003": {
+   "band": "T",
+   "tools": "调和线束",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "以两切线识别底边调和点列",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "从 F 投到切线，以平行把一束送到无穷",
+     "contrast": "改从 A 投射不再有 FC 平行的条件",
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "中点给出等幂与等角",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [],
+     "goal": "由切线弦角得到另一角关系",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      3,
+      4
+     ],
+     "goal": "用补角完成",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z005": {
+   "band": "B",
+   "tools": "贪心与整除",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "依次在从原数起的 i 个连续整数中补空余数",
+     "contrast": "预先硬派余数时单项增量可能达到 n−1",
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "累加增量得上界",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "由完整余数系得总和的模 n 余数",
+     "contrast": "直接把实数上界向下取整没有得到 n 的倍数",
+     "supplied": false
+    },
+    {
+     "needs": [
+      2,
+      3
+     ],
+     "goal": "先减余数系总和再整除取整",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z006": {
+   "band": "B",
+   "tools": "双计数与平均",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "固定一色点集，平移另一色对齐",
+     "contrast": "只看原位时异色交集为空",
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "按有序点对累计所有非零转动下的交数",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "用平均向上取整选取一个转动",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      3
+     ],
+     "goal": "保留已有公共点再逐色重复得28、8、3",
+     "contrast": "分别找三组与首色重合的点未必共享同一三点",
+     "supplied": false
+    },
+    {
+     "needs": [
+      4
+     ],
+     "goal": "逆转回各色并验证全等",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z008": {
+   "band": "B",
+   "tools": "平方余数与整除",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "模4排偶数并限制奇数",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "令 n+2 提供3模4素因子",
+     "contrast": "取 n+1 时偶因子妨碍保证该类素因子",
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "把常数补到128，形成平方和",
+     "contrast": "只看 n⁷+7 无法直接提取 n+2",
+     "supplied": false
+    },
+    {
+     "needs": [
+      3
+     ],
+     "goal": "由平方和中3模4素数指数为偶得限制",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      3
+     ],
+     "goal": "查共同因子只能是11，代入−2验商与11互素",
+     "contrast": "乘积中指数为偶不保证因子中也为偶",
+     "supplied": false
+    },
+    {
+     "needs": [
+      4,
+      5
+     ],
+     "goal": "与 n+2 的剩余类矛盾",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z009": {
+   "band": "T",
+   "tools": "三因子赫尔德",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "把递推改写为相邻差与相邻 b 的乘积守恒",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "由初值与正性推非零常数时倒积级数有界",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [],
+     "goal": "挑选倍增区间",
+     "contrast": "只估前 n 项得到常数下界不推出发散",
+     "supplied": false
+    },
+    {
+     "needs": [
+      3
+     ],
+     "goal": "控制区间中两列 b 的和",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      4
+     ],
+     "goal": "用三因子赫尔德给每段倒积和统一正下界",
+     "contrast": "用全段最大值替换每项会损失区间长度因子",
+     "supplied": false
+    },
+    {
+     "needs": [
+      2,
+      5
+     ],
+     "goal": "累加矛盾故所有差为零",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z010": {
+   "band": "B",
+   "tools": "奇偶与强归纳",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "先单独压奇数下标的下界",
+     "contrast": "直接用绝对值归纳会把界翻倍",
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "在最优拆分中选小下标 k 再拆大项",
+     "contrast": "拆两项时无法保证都超过递推门槛",
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "复用 k 抵消并归到更小奇下标",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [],
+     "goal": "扩大基例覆盖二倍门槛",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      3,
+      4
+     ],
+     "goal": "由拆1或2把余数送回奇下标取得一般上界",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      5
+     ],
+     "goal": "回代得一般下界",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z011": {
+   "band": "B",
+   "tools": "因子与奇偶",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "改写成两步整除链",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "用奇偶迫底数偶且后两指数之一为零",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "排除中间指数为零",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "末指数零时以2016的偶因子计第一指数为零的解",
+     "contrast": "按底数与幂指数计数可能重复同一组三元组",
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "末指数零时另排第一指数为一与更大的情形",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      3,
+      4,
+      5
+     ],
+     "goal": "用指数一反造每个合格因子并汇总",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z012": {
+   "band": "B",
+   "tools": "恒等变形与柯西",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "引入 s 与 q，改写分母为 as+2q",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "逐项取补改求下界",
+     "contrast": "直接对倒数和用柯西方向相反",
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "拆出 s 后以 a 作平方分子的底",
+     "contrast": "直接用根号 a 会出现无已知约束的根式和",
+     "supplied": false
+    },
+    {
+     "needs": [
+      3
+     ],
+     "goal": "把加权分母和化成 s³",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      4
+     ],
+     "goal": "核验零项并得到补和至少一",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z013": {
+   "band": "B",
+   "tools": "同余与抽屉",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "挑乘积大于5000的互素模数17、18、19",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "利用两问交叠辨认三个标签",
+     "contrast": "问两个互不相交的多元集合不能逐个恢复标签",
+     "supplied": false
+    },
+    {
+     "needs": [],
+     "goal": "一次只问一个下标时构造同余的两数",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [],
+     "goal": "多下标时按循环错配返回值",
+     "contrast": "原下标逐项相配会要求差为所有模数的公倍数",
+     "supplied": false
+    },
+    {
+     "needs": [
+      4
+     ],
+     "goal": "利用不同下标公因数至多10，以2520作差并取不同正代表",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2,
+      3,
+      5
+     ],
+     "goal": "合并下界和可行方案",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z014": {
+   "band": "B",
+   "tools": "柯西与算几",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "取循环相邻比之和为共同参数",
+     "contrast": "只估两个因子的简单独立下界无法利用乘积补偿",
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "第一因子配比值做柯西",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "第二因子令比值作分子底数",
+     "contrast": "分子只补原变量平方不会自动出现同一参数",
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "用循环积为一得比值和至少 n",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2,
+      3,
+      4
+     ],
+     "goal": "合并为 t/(1+t) 并比较",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z015": {
+   "band": "B",
+   "tools": "极大集与抽屉",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "从不能再添人的无组集合出发",
+     "contrast": "任取无组集合并不保证外点会补全小组",
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "每个外点选择一对内部见证人",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "用两组交至多一人保证不同外点见证对不同",
+     "contrast": "一个外点有多对可能见证，不能反向声称唯一",
+     "supplied": false
+    },
+    {
+     "needs": [
+      3
+     ],
+     "goal": "比较外点数与内部对数排除至多九人",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z016": {
+   "band": "T",
+   "tools": "有限域多项式根数",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "只取大于次数且避开首系数因子的素数",
+     "contrast": "小素数上函数相等未必多项式相等",
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "系数逐项同余，分出常数情形",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "最高项确定共同次数和首系数",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      3
+     ],
+     "goal": "次高项给固定有理平移",
+     "contrast": "平移量随素数改变不能直接取其中之一",
+     "supplied": false
+    },
+    {
+     "needs": [
+      4
+     ],
+     "goal": "清分母后用无穷多素数整除推出恒等",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z017": {
+   "band": "B",
+   "tools": "平行与圆周角",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "由平行和角平分得到两段等于 AB",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [],
+     "goal": "取含 C 的弧 AB 中点 N 得等边三角形",
+     "contrast": "取另一弧中点时所对圆周角变为120度",
+     "supplied": false
+    },
+    {
+     "needs": [
+      1,
+      2
+     ],
+     "goal": "用等长与半角和验证两辅助点和 N 共线",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "交换标号定角序并取近弧 NC 的中点 T",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      3,
+      4
+     ],
+     "goal": "以角关系确认第二交点即 T，故等腰",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z018": {
+   "band": "B",
+   "tools": "单调与数位估计",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "证明减数码和的映射单调不减",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "选十进制幂的跳跃作为像集缺口",
+     "contrast": "只证第一步不满射不能推出第 n 步仍有缺口",
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "构造跳跃两侧的两条轨道",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      3
+     ],
+     "goal": "选择位数远大于累计误差，控制前 n+1 次损失",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      4
+     ],
+     "goal": "比较第 n 步两值及第 n+1 步相邻边界",
+     "contrast": "只比较同一步的距离不能排除多一个前驱",
+     "supplied": false
+    },
+    {
+     "needs": [
+      5
+     ],
+     "goal": "用单调性排除更长的前驱链",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z019": {
+   "band": "T",
+   "tools": "完全四边形对合",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "识别三对对边截点的对合",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "用同一中心的有向积相等推出共轴",
+     "contrast": "用绝对值而不核对符号会丢掉幂的方向",
+     "supplied": false
+    },
+    {
+     "needs": [],
+     "goal": "由端点交错确认前两圆真正相交",
+     "contrast": "共轴本身不保证有实公共点",
+     "supplied": false
+    },
+    {
+     "needs": [
+      2,
+      3
+     ],
+     "goal": "用根轴让交点落入第三圆",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z020": {
+   "band": "B",
+   "tools": "取整与同余",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "按首次越过模数的位置划分商区间",
+     "contrast": "只看 m=1 永远满足条件",
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "在相邻商之间取 m=k 造反例",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "等于商时先核实前 k 项",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      3
+     ],
+     "goal": "让 m 每次增加 k，余数至多回绕一次",
+     "contrast": "若逐次加1，回绕损失可能大于补偿",
+     "supplied": false
+    },
+    {
+     "needs": [
+      2,
+      4
+     ],
+     "goal": "合并必要性与充分性",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z021": {
+   "band": "B",
+   "tools": "整除与离散介值",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "把项写成最大素因子 p 乘整数 b",
+     "contrast": "只追原项的增加量会跳过平方数",
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "若 b 不超过 p，按步长 p 走到 p²",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "反设 b 总大于 p 则 b 无界",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "由旧素因子仍整除新项得 b 每次至多增一",
+     "contrast": "不能假设 b 总是递增",
+     "supplied": false
+    },
+    {
+     "needs": [
+      3,
+      4
+     ],
+     "goal": "强制命中大素数，违反 p 最大",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2,
+      5
+     ],
+     "goal": "完成分情形论证",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z022": {
+   "band": "B",
+   "tools": "因子分解与裂项",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "用正因子对和表示 m",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "相邻和差为一，消去大因子得双参数乘积",
+     "contrast": "只枚举相邻小因子会遗漏间距大于一的情形",
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "逆验参数构造无穷多解",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "放宽为双重和并裂项控制重复",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "取两个相邻间距让两种参数表达共用中间因子",
+     "contrast": "两次单独构造不保证同一个 n",
+     "supplied": false
+    },
+    {
+     "needs": [
+      5
+     ],
+     "goal": "检验三组因子和相邻且 n 无界",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      3,
+      4,
+      6
+     ],
+     "goal": "合并两问",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z024": {
+   "band": "B",
+   "tools": "二次根式与整数界",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "把函数值写为整数加整数倍根号三",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "乘共轭得到整数",
+     "contrast": "仅凭原数很小不能推出恰为零",
+     "supplied": false
+    },
+    {
+     "needs": [],
+     "goal": "估计共轭点处函数的绝对值",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2,
+      3
+     ],
+     "goal": "乘积绝对值小于一，只能为零",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      4
+     ],
+     "goal": "用根号三无理排除只有共轭为零",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z025": {
+   "band": "B",
+   "tools": "三次多项式与非负性",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "从右端幂和识别候选支集1、2、n",
+     "contrast": "只消元四个变量还留有大量自由元",
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "配三次式在三个候选点消失",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "核查整数网格上其余值同号",
+     "contrast": "要求整个实区间同号会错弃可用的多项式",
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "把四式线性组合得到加权和为零",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      3,
+      4
+     ],
+     "goal": "由非负性排掉其他坐标",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      5
+     ],
+     "goal": "解余下三元并验四式",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z026": {
+   "band": "T",
+   "tools": "弧中点与圆系",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "用两内心引入对应弧中点 X,Y",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "建立 X、P、Y 共线",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [],
+     "goal": "从角关系得到 PE=PF",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "把内心到 XY 的高改写为同圆正弦比",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      3,
+      4
+     ],
+     "goal": "比较同侧高度导出 IJ 平行 XY",
+     "contrast": "只比无向距离需排除内心在两侧",
+     "supplied": false
+    },
+    {
+     "needs": [
+      5
+     ],
+     "goal": "转回目标圆周角",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z027": {
+   "band": "B",
+   "tools": "幂和与平方差",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "把指数减少一级提出 x+1",
+     "contrast": "仅提出这一因子不能保证每次多两个因子",
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "把余商配为立方的平方减 7x 倍的平方",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [],
+     "goal": "验证 7x 为平方",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2,
+      3
+     ],
+     "goal": "分成两个整数因子",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      4
+     ],
+     "goal": "检查较小因子也大于一",
+     "contrast": "整数因子分解可能含单位因子",
+     "supplied": false
+    },
+    {
+     "needs": [
+      5
+     ],
+     "goal": "从8开始归纳累计因子",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z028": {
+   "band": "B",
+   "tools": "定向图与计数",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "模8选三个步长组成闭圈",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "验证八个三圈边不交，未用边任意定向",
+     "contrast": "只数圈不排共享边会高估必要翻转数",
+     "supplied": false
+    },
+    {
+     "needs": [],
+     "goal": "选出度最小的四点分块",
+     "contrast": "任意平分时跨组反向边未必至多六条",
+     "supplied": false
+    },
+    {
+     "needs": [
+      3
+     ],
+     "goal": "出度和扣内部边得到跨组翻转上界",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      3
+     ],
+     "goal": "每块取传递三点再让余点置首或尾",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      4,
+      5
+     ],
+     "goal": "统一跨组方向并处理两块内部",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2,
+      6
+     ],
+     "goal": "比较两个界",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z029": {
+   "band": "T",
+   "tools": "不交见证事件的归纳",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "把问题推广到两个可不同的递增事件",
+     "contrast": "只用同一个事件归纳时黑白截面不再相同",
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "按末格颜色切为两个截面",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "白格给共同基础事件",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "黑格至多归属一份见证，列出两个混合事件",
+     "contrast": "把末格同时交给两条路破坏不交性",
+     "supplied": false
+    },
+    {
+     "needs": [
+      3,
+      4
+     ],
+     "goal": "用交集包含基础事件抵消白格项",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      5
+     ],
+     "goal": "代归纳假设并用两事件单调性比较乘积",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      6
+     ],
+     "goal": "将两事件均取为通路",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z032": {
+   "band": "B",
+   "tools": "点度与配对",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "每点需覆盖11条边，先按点向上取整",
+     "contrast": "只数总边得22，遗漏每点的奇数缺口",
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "按三角形的三个顶点分摊得24",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [],
+     "goal": "把12点分为三个四元组循环配对",
+     "contrast": "只取组内三角形覆盖不到组间边",
+     "supplied": false
+    },
+    {
+     "needs": [
+      3
+     ],
+     "goal": "对下一组的每个点配本组一个完美匹配",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      4
+     ],
+     "goal": "让三种匹配全出现且重复一种",
+     "contrast": "始终用同一匹配会漏掉组内边",
+     "supplied": false
+    },
+    {
+     "needs": [
+      2,
+      5
+     ],
+     "goal": "验证组内和跨组都覆盖并达界",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z033": {
+   "band": "B",
+   "tools": "中点与圆内接四边形",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "反射两点使 A 与 C 成为中点",
+     "contrast": "只画已知中点 K 不能同时利用垂心两条高",
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "用二倍平行关系认出 D 为中点",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "由等角证新四点共圆",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [],
+     "goal": "从中点平行四边形中心反射对边垂线成中垂线",
+     "contrast": "对边垂线本身不是对应边的中垂线",
+     "supplied": false
+    },
+    {
+     "needs": [
+      3,
+      4
+     ],
+     "goal": "将两条垂线交点识为 H 并推出第三条",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z034": {
+   "band": "B",
+   "tools": "整除与连通计数",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "由总人时及整除确定最少候选18人，每人55分钟",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "把换人连为边，按连通分量统计总人时",
+     "contrast": "只数替补上场会漏重复换人",
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "每分量人数是18的倍数故全连通，至少17边",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "把18段55分钟顺排后按90分钟折回",
+     "contrast": "若把整段都塞在一个场位便浪费末段",
+     "supplied": false
+    },
+    {
+     "needs": [
+      4
+     ],
+     "goal": "核对跨段不重叠、接缝互异并可同时在场11人",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      3,
+      5
+     ],
+     "goal": "上下界同时实现",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z036": {
+   "band": "B",
+   "tools": "唯一分解与同余",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "令乘 n 变为模15的整体平移",
+     "contrast": "直接按整数模15取类在 n 为15的倍数时失效",
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "给素因子的指数分配可加权重",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "用合数的因子关系安排1至15余数全异",
+     "contrast": "独立给每个整数编号未必满足乘法可加",
+     "supplied": false
+    },
+    {
+     "needs": [
+      3
+     ],
+     "goal": "查表后取零类，对任意 n 平移仍唯一",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z037": {
+   "band": "B",
+   "tools": "位似与双计数",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "将交叠目标改成每对至少一方有顶点入另一方",
+     "contrast": "一般凸多边形相交不保证含对方顶点",
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "分离包含情形",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "对非包含情形沿位似中心方向退至接触，同尺度用平移",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      3
+     ],
+     "goal": "沿射线比较截段端点次序保证恢复后仍含顶点",
+     "contrast": "仅找接触时刻不能自动推出原来仍含该顶点",
+     "supplied": false
+    },
+    {
+     "needs": [
+      2,
+      4
+     ],
+     "goal": "每对指派一个顶点事件",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      5
+     ],
+     "goal": "除以 nk 并补顶点自身所在图形",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z039": {
+   "band": "B",
+   "tools": "凸性与极值",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "把四边形对应到唯一对角交点",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [],
+     "goal": "选一般高度方向避开等高",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1,
+      2
+     ],
+     "goal": "在两条上升射线之间的邻面取近点",
+     "contrast": "任取一个邻面可能被多个交点重复选中",
+     "supplied": false
+    },
+    {
+     "needs": [
+      3
+     ],
+     "goal": "用唯一最低顶点证明面互异",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      3
+     ],
+     "goal": "以充分小邻域保证点在四边形内且避开对角线",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      4,
+      5
+     ],
+     "goal": "不同面间的线段必穿过对角线",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z042": {
+   "band": "B",
+   "tools": "递归与反射配对",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "用长度刚好的单调路径排除大 m",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [],
+     "goal": "加强为所有长度至少 n 的路径数均偶",
+     "contrast": "只证2012步不能对子段归纳",
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "按中点访问次数分零、一次、多次",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      3
+     ],
+     "goal": "未访问或只访问一次时在一侧找到够长子段并归纳",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      3
+     ],
+     "goal": "多次时反射头两次之间的子段并配对",
+     "contrast": "反射整条路径可能改变指定端点",
+     "supplied": false
+    },
+    {
+     "needs": [
+      4,
+      5
+     ],
+     "goal": "核验基例并归并三个情形",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1,
+      6
+     ],
+     "goal": "合并上界及可行值",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z043": {
+   "band": "B",
+   "tools": "互素与抽屉",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "取大于 A 所有元素的素数 p",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "找与 p 互素且吸收邻近非 p 整数的模数",
+     "contrast": "直接取整阶乘会连 p 也包含",
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "由余类条件固定无穷多表示中的同一 a",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      3
+     ],
+     "goal": "更换为另一个 a′ 使新数有固定非平凡公因子",
+     "contrast": "只取同一余类的原数不能保证有共同因子",
+     "supplied": false
+    },
+    {
+     "needs": [
+      4
+     ],
+     "goal": "保留充分大的不同数导出矛盾",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z044": {
+   "band": "B",
+   "tools": "投影与柯西",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "把周长乘积分解成三个对应边的局部目标",
+     "contrast": "直接逐周长比较无法得到所需的乘积比例",
+     "supplied": false
+    },
+    {
+     "needs": [],
+     "goal": "把垂足三角形的边长表示成原边乘余弦",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "选垂直于高的方向比较 QR 的投影",
+     "contrast": "沿高作投影不一定能把两侧距离相加",
+     "supplied": false
+    },
+    {
+     "needs": [
+      3
+     ],
+     "goal": "用垂足关系算得投影为原边乘余弦平方",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2,
+      4
+     ],
+     "goal": "轮换后以柯西汇总",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z045": {
+   "band": "B",
+   "tools": "奇偶与指数估计",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "模4排除一奇一偶及同奇",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "对同偶的幂差再用模8逼出 n 为4的倍数",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "按平方差保留较大的正因子",
+     "contrast": "只估两幂之差无法控制相互接近的情形",
+     "supplied": false
+    },
+    {
+     "needs": [
+      3
+     ],
+     "goal": "将指数增长和多项式增长分离并限制两参数",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      4
+     ],
+     "goal": "逐对检查整除并验解",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z046": {
+   "band": "T",
+   "tools": "欧拉线与反射圆系",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "先对一般点 P 由等距和角关系找三个圆的公共点",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "用一个定角条件刻画外接圆上的交点",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [],
+     "goal": "把欧拉线反射并定位垂心镜像",
+     "contrast": "逐个找重心和外心的交点后仍须证明两点重合",
+     "supplied": false
+    },
+    {
+     "needs": [
+      2,
+      3
+     ],
+     "goal": "取反射直线另一交点，同时核对两个定角条件",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z051": {
+   "band": "T",
+   "tools": "单位根最小多项式",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "用各边方向将闭合写成多项式在本原单位根为零",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "素数时由有理系数与最小多项式得到系数相等",
+     "contrast": "只有根的个数而没有有理性不能直接推出整除",
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "合数时取等间隔真子圈同时加长",
+     "contrast": "只加长一边会破坏闭合",
+     "supplied": false
+    },
+    {
+     "needs": [
+      3
+     ],
+     "goal": "验证正长、等角、凸而不等边",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2,
+      4
+     ],
+     "goal": "合并两向",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z052": {
+   "band": "T",
+   "tools": "多项式同余",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "假设两集合相同，由命中1推出互素",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [],
+     "goal": "将两组指数编码为模 xᶜ−1 的几何和",
+     "contrast": "直接当整式相等丢掉指数回绕",
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "两边同乘两分母并展开",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      3
+     ],
+     "goal": "检查指数 b 的正负项配对",
+     "contrast": "在商环约掉可能为零因子的分母不合法",
+     "supplied": false
+    },
+    {
+     "needs": [
+      1,
+      4
+     ],
+     "goal": "用互素与范围排除三种同余",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z055": {
+   "band": "B",
+   "tools": "整除与平方界",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "将 k 规约为1到 p−1 的代表",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1
+     ],
+     "goal": "令 a+c=p 且 c 取所选代表",
+     "contrast": "照搬原 k 可能给出负数",
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "由整除性解出整数 b",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "用 ac≤p²/4<n 保证 b 正",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      3
+     ],
+     "goal": "用奇偶排 a=c，用平方自由排另两种相等",
+     "contrast": "构造三个正数还没有证明互异",
+     "supplied": false
+    },
+    {
+     "needs": [
+      4,
+      5
+     ],
+     "goal": "回代完成",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  },
+  "Z058": {
+   "band": "B",
+   "tools": "因式分解与奇偶",
+   "nodes": [
+    {
+     "needs": [],
+     "goal": "对二幂合数反复用平方差验全部真因数",
+     "contrast": "只查最大真因数不足以覆盖定义",
+     "supplied": false
+    },
+    {
+     "needs": [],
+     "goal": "其余合数以奇素因子作商选 d>1",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      2
+     ],
+     "goal": "对和因子取余推其为二幂",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      3
+     ],
+     "goal": "提出 a 中的2后迫剩余底数为奇数",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      4
+     ],
+     "goal": "按 d 奇偶分别用非平凡奇因子或模4排除",
+     "contrast": null,
+     "supplied": false
+    },
+    {
+     "needs": [
+      1,
+      5
+     ],
+     "goal": "合并充要性",
+     "contrast": null,
+     "supplied": false
+    }
+   ]
+  }
+ },
+ "sha256": "47795c480450f8a2a9e964efa7297c031f997640805f423f0b8bdcc4aa5f47fd"
+}

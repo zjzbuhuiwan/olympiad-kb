@@ -1,0 +1,2606 @@
+[
+  {
+    "id": "A5",
+    "topic": "同参比较",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:2115",
+        "source": "罗马尼亚大师杯预选题2019第1题",
+        "raw_score": 3.1,
+        "question_sha256": "09140b758f976881f9f0571821dca46de05125d74a2ee722068dd9ac3d5576dc",
+        "display_fix": null,
+        "title": "换成负的两数和保持二次式不变",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:2347",
+        "source": "欧洲女子数学奥林匹克2012第3题",
+        "raw_score": 3.4,
+        "question_sha256": "9c465b86c957edc3def14a05aa6a9de728c886749355c7e1a5dd23bf76d9b761",
+        "display_fix": null,
+        "title": "先由二次迭代取得单射再消去复合",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "A6",
+    "topic": "逐项上界",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:1303",
+        "source": "IMOSL代数2010第3题",
+        "raw_score": 3.1,
+        "question_sha256": "9a63d1e1bc4eae285746a2eee470114d4b1a46c24f3b89e649d0f5bee7c8e321",
+        "display_fix": null,
+        "title": "隔项乘积先试奇偶交替取值",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:375",
+        "source": "女子2020第2题",
+        "raw_score": 3.4,
+        "question_sha256": "d2f71529e183da0f9763e3bdadcf37585f70d15fb37c2c297f30297e3ea11e21",
+        "display_fix": null,
+        "title": "取整后的二元误差还需兼顾全体数对",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "A7",
+    "topic": "阶乘整除",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:2616",
+        "source": "美国数学奥林匹克2012第4题",
+        "raw_score": 3.3,
+        "question_sha256": "6a4eddf65210ab71a68ec5cc6356f988e6e728cd3c62b0d9b304200eaeba66b2",
+        "display_fix": null,
+        "title": "从一和二的函数值递推",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:3105",
+        "source": "中国TST2010第17题",
+        "raw_score": 3.6,
+        "question_sha256": "104885bb0aec7fbe225d5070c17311c2641034da0a419c15676bef6b0dd702db",
+        "display_fix": null,
+        "title": "用威尔逊定理补全阶乘并控制质因子间距",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "A8",
+    "topic": "符号",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:1276",
+        "source": "IMOSL代数2006第2题",
+        "raw_score": 3.3,
+        "question_sha256": "a36cffd891cc57773c4ef2de0355b51a8e47b9f271f669eca3fc97ee75934ed5",
+        "display_fix": null,
+        "title": "首个非正项处比较相邻卷积",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:3108",
+        "source": "中国TST2010第1题",
+        "raw_score": 3.6,
+        "question_sha256": "847430770d3615a6a5465220b78565146350e4e5fa7e50b1615b80b95e90f075",
+        "display_fix": null,
+        "title": "吸收交替号后重排求和",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "A9",
+    "topic": "一阶差分",
+    "method_overlap": true,
+    "items": [
+      {
+        "source_id": "加试:860",
+        "source": "CMO2006第1题",
+        "raw_score": 3.1,
+        "question_sha256": "d53da9889a4951da2b32ef01710b8fe5745a5fd3ad83263331c4ac8242f28faa",
+        "display_fix": null,
+        "title": "由零和消去首项再估计系数平方和",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:556",
+        "source": "东南2017第4题",
+        "raw_score": 3.4,
+        "question_sha256": "93bd50ea998a91a231b59b75a66ee498ecc34d4fff7df7c5362391c56b125c48",
+        "display_fix": null,
+        "title": "把二阶限制降为相邻差上界，排序后还要构造达到极值的区间和",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "A10",
+    "topic": "平移集合",
+    "method_overlap": true,
+    "items": [
+      {
+        "source_id": "加试:3135",
+        "source": "中国TST2011第7题",
+        "raw_score": 3.7,
+        "question_sha256": "2ce832363e4c6e002b16eb00fada72cc8d83fdee4d6177b587f42a3f6b0b349d",
+        "display_fix": null,
+        "title": "同一函数增量对应两个步长时相减得到周期",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:3152",
+        "source": "中国TST2012第6题",
+        "raw_score": 4.0,
+        "question_sha256": "d179be0471465abdb4e3d885ca4f2618d9c2d72d3a2d596ab29d9ccc5695eeaa",
+        "display_fix": null,
+        "title": "整数域上分零参数和非零参数，周期支还须刻画剩余类",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "A11",
+    "topic": "函数交换",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:1311",
+        "source": "IMOSL代数2011第3题",
+        "raw_score": 3.7,
+        "question_sha256": "a819faa0c3b08572b1b640ecbff098305cfa31d06746214f881ae7c6f1291b89",
+        "display_fix": null,
+        "title": "交换两变量保留复合函数左端",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:2640",
+        "source": "美国数学奥林匹克2016第4题",
+        "raw_score": 4.0,
+        "question_sha256": "55429bdf5f3ba643eb38960a528461583c7223f69d644808a93bb30530d22f1d",
+        "display_fix": null,
+        "title": "先从零代入讨论正负自变量的关系及零点",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "A12",
+    "topic": "正整数函数",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:3297",
+        "source": "中国TST2021第10题",
+        "raw_score": 3.7,
+        "question_sha256": "496ae51df6f696fd7054bfd4bf30a7d16d6d7800e100a4a941290a0a311eaabf",
+        "display_fix": null,
+        "title": "利用欧拉函数把乘法关系拆到单个素因子",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:1312",
+        "source": "IMOSL代数2011第4题",
+        "raw_score": 4.0,
+        "question_sha256": "ca7a3d5adce9823d387ef2f70755487d5540663c353b9062d4ab2a7272eafc69",
+        "display_fix": null,
+        "title": "先用正性约束两个迭代项的可能大小",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "A13",
+    "topic": "根式",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:1340",
+        "source": "IMOSL代数2016第1题",
+        "raw_score": 3.4,
+        "question_sha256": "43bf76e086434901d997a003fb355687c3ddbbe70f0008f347da3d5ec091ea92",
+        "display_fix": null,
+        "title": "乘积下界提示先做二元合并",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:88",
+        "source": "西部2004第8题",
+        "raw_score": 3.7,
+        "question_sha256": "823305b0ac0a19cfb623b7f644fdaa601becf1395e8d1acdfd972f26ddf85d92",
+        "display_fix": null,
+        "title": "用相邻平方比代换后兼顾严格下界与上界",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "A14",
+    "topic": "函数递推",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:2720",
+        "source": "美国TST2003第4题",
+        "raw_score": 3.7,
+        "question_sha256": "7ddd2017f69b0e20bd2ffd0ccc527ee2bffbb92d9f91e6bf637cd4fa5c83d1e1",
+        "display_fix": null,
+        "title": "用不同的和差分拆得到同一函数值",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:3044",
+        "source": "中国TST2007第22题",
+        "raw_score": 4.0,
+        "question_sha256": "b295748b5e7e633d3915a22b71dae34a666cc3aec51bde28cdcc6ee0919918b6",
+        "display_fix": null,
+        "title": "从单位元出发还需在有理数上延伸",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "A15",
+    "topic": "复合消元",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:3280",
+        "source": "中国TST2019第5题",
+        "raw_score": 4.2,
+        "question_sha256": "4e1a6c5acacfe2db99f21d03c6a20f729719415871f7c38a4b70df6034a6106a",
+        "display_fix": null,
+        "title": "交换自变量得到偶性",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:2362",
+        "source": "欧洲女子数学奥林匹克2014第6题",
+        "raw_score": 4.5,
+        "question_sha256": "4f684010e1bcd7201c22444739f72188869d1d12441ca3cf6b66447e3115f515",
+        "display_fix": null,
+        "title": "令右侧因子为零来制造并约束零点",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "A16",
+    "topic": "乘积极值",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:930",
+        "source": "CMO2017第6题",
+        "raw_score": 4.2,
+        "question_sha256": "d912c2be7218d842b2426d8bcfcc6a51d4c223f0b2731d11b01621c7468dfd26",
+        "display_fix": null,
+        "title": "先试所有分量都取给定上界的构形",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:3123",
+        "source": "中国TST2011第12题",
+        "raw_score": 4.5,
+        "question_sha256": "9cd3c7f9135f4d780ef8625c69c3bd18eff1479a42aede63e622f5124f8919f6",
+        "display_fix": null,
+        "title": "再看全相等情形如何提示最优常数",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "A17",
+    "topic": "整数函数",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:1027",
+        "source": "IMO2012第4题",
+        "raw_score": 3.8,
+        "question_sha256": "57b444c645c0b900db107e0fbc08c33fc5982c77578a8f73e0d82da0e7c070fa",
+        "display_fix": null,
+        "title": "从全零和重复变量寻找递推",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:1332",
+        "source": "IMOSL代数2014第4题",
+        "raw_score": 4.1,
+        "question_sha256": "a7bdb48e1fc6a6274b28892e0db279fa6bffaa83df63fc5fcefa37e3cffc2b5c",
+        "display_fix": null,
+        "title": "由零值引出非零增量的整步平移",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "A18",
+    "topic": "多项式",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:3015",
+        "source": "中国TST2006第14题",
+        "raw_score": 4.1,
+        "question_sha256": "f64a79f2f9585206d897357f8bc89046c10c0c54f594f2ce77322079bb83694f",
+        "display_fix": null,
+        "title": "前几项猜黄金比例后验证嵌套取整并证唯一",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:2867",
+        "source": "美国TSTST2014第3题",
+        "raw_score": 4.4,
+        "question_sha256": "e0587f5cc6e5446cb2b8017e7c2920e10b7ed931c7b6ba77cac7267a6bb262f9",
+        "display_fix": null,
+        "title": "互换根式和变量使函数值相同，再分析奇偶部分",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "A19",
+    "topic": "根式估计",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:3013",
+        "source": "中国TST2006第11题",
+        "raw_score": 4.0,
+        "question_sha256": "92de7df5ef27b5223b271d2606434cceb012e3227ea23e4e5bb1b7ab4b7998e2",
+        "display_fix": null,
+        "title": "柯西拆分后利用和为一",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:2201",
+        "source": "亚太地区数学奥林匹克2007第4题",
+        "raw_score": 4.3,
+        "question_sha256": "9508f12aba1f638a069f24b7e32ce6653645e2139957e84af2f636c338ad2c10",
+        "display_fix": null,
+        "title": "需按平方根之和的归一化重新配分子",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "A20",
+    "topic": "整系数",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:2042",
+        "source": "罗马尼亚大师杯2017第2题",
+        "raw_score": 4.1,
+        "question_sha256": "bf04b0ddbb862fc76f1c595d0b6ce451944ebe28442806a490aabc5beb663e6a",
+        "display_fix": null,
+        "title": "先用特殊首一多项式排除低次数",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:2579",
+        "source": "美国数学奥林匹克2006第3题",
+        "raw_score": 4.4,
+        "question_sha256": "080eb85078097f17fd2b18c781b1877f7ac023c1a5dc436ba35be1ef95d635ec",
+        "display_fix": null,
+        "title": "反推代入平方后大质因子受限时可能的因式",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "A21",
+    "topic": "多项式分类",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:2053",
+        "source": "罗马尼亚大师杯2018第2题",
+        "raw_score": 4.2,
+        "question_sha256": "3bcdc655d7f32b42ce89f1736a6de98a74b106486ba74b6f7c0ae91b411c5fb6",
+        "display_fix": null,
+        "title": "比较次数后考察相邻多项式的互素性",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:2254",
+        "source": "亚太地区数学奥林匹克2018第5题",
+        "raw_score": 4.5,
+        "question_sha256": "f8eef639ee28b1c4d0d95f04acc8b8b1c8aeec2f1a4c223de1fa0f61287f986f",
+        "display_fix": null,
+        "title": "把整数值原像的乘法封闭转成结构限制",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "A22",
+    "topic": "求和",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:196",
+        "source": "西部2018第6题",
+        "raw_score": 2.9,
+        "question_sha256": "292e04d116a94c64037298479aa0947ae2160098ddf654025fffa3e909d4d4c3",
+        "display_fix": null,
+        "title": "利用有序性分离首尾差",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:1278",
+        "source": "IMOSL代数2006第4题",
+        "raw_score": 3.2,
+        "question_sha256": "0bc5f31cb8a6752c3468f03888ed2e8a054c9db361d04dd45e45a5345879e461",
+        "display_fix": null,
+        "title": "乘开总和后再按重合下标分组",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "A23",
+    "topic": "均值",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:1070",
+        "source": "IMO2020第2题",
+        "raw_score": 2.8,
+        "question_sha256": "b72a4f2683f071d94ab7b373b455c16c1375cf8ed9d4384fe0a868975cf74a46",
+        "display_fix": null,
+        "title": "以变量本身为权把幂积化成平方和",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:2760",
+        "source": "美国TST2010第2题",
+        "raw_score": 3.1,
+        "question_sha256": "731e0087a5870c4927a724157f3458139bae8e937acd5d69d4cc3beb18136f5f",
+        "display_fix": null,
+        "title": "用乘积为一改写高次幂以便统一分母",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "A24",
+    "topic": "根式不等式",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:462",
+        "source": "东南2009第3题",
+        "raw_score": 2.5,
+        "question_sha256": "81de47c9054a7c7240437ecd06227966aca234853838618d270e97efdf263d9a",
+        "display_fix": null,
+        "title": "排序后比较一个根式与另外两个的和",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:371",
+        "source": "女子2019第6题",
+        "raw_score": 2.8,
+        "question_sha256": "39dcdf1108cd1b5ac57266604e800b7dd98a7d10d86552ec460ca3ff62014545",
+        "display_fix": null,
+        "title": "用赫尔德先处理内部项并保留两端",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "A25",
+    "topic": "整数递推",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:2366",
+        "source": "欧洲女子数学奥林匹克2015第4题",
+        "raw_score": 2.9,
+        "question_sha256": "77a5d92f6354efed6eee26ee640693895c1ad595f0039a99d5be818194429481",
+        "display_fix": null,
+        "title": "用相邻差吸收根号并检查连续平方",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:24",
+        "source": "北方2019第8题",
+        "raw_score": 3.2,
+        "question_sha256": "790ef5f1dc0b6303993ded29aae9f7887c7a6b2d9add0d0901012f388f906808",
+        "display_fix": null,
+        "title": "最小不整除数是素数幂，还要判断最终周期",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "G5",
+    "topic": "内心共圆",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:1156",
+        "source": "IMOSL几何2011第5题",
+        "raw_score": 3.3,
+        "question_sha256": "6d347ec5bb545d292185295d9f71976f6cd8b84eba9e8b4ec36b029cbf754dec",
+        "display_fix": null,
+        "title": "用内心角关系找两组辅助圆",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:3257",
+        "source": "中国TST2018第3题",
+        "raw_score": 3.6,
+        "question_sha256": "c86565db1693b26cf01ec87f05aabd27afd60572153c794598dcdfb6d80e3fd8",
+        "display_fix": null,
+        "title": "从相等切线段寻找四个等距点再定位共线",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "G6",
+    "topic": "角平分线",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:2121",
+        "source": "罗马尼亚大师杯预选题2019第7题",
+        "raw_score": 3.3,
+        "question_sha256": "373dc611ca526d8f62b5d228ac7b0c634f592f962f93d2ba20cb352363a0123f",
+        "display_fix": null,
+        "title": "作垂足把待加的一段转移到同一直线",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:933",
+        "source": "CMO2018第3题",
+        "raw_score": 3.6,
+        "question_sha256": "54db93e781f19863ee4b6fa174fdb4b18fe959d40ed536af41776120a49f214e",
+        "display_fix": null,
+        "title": "借角平分线改写外心相关角后证切线",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "G7",
+    "topic": "中点",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:1190",
+        "source": "IMOSL几何2016第2题",
+        "raw_score": 3.1,
+        "question_sha256": "c20999082e1701eea07e2f326dcde6baaee1de71c8d1971d07df22a80a3361bf",
+        "display_fix": null,
+        "title": "由中线目标倒推所需圆周角",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:478",
+        "source": "东南2011第4题",
+        "raw_score": 3.4,
+        "question_sha256": "eac921150ab50a90f8da475de212e78ca553a4f32da85f5680449fda73bba41e",
+        "display_fix": null,
+        "title": "再补一个中点把目标变成外心与辅助圆的位置关系",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "G8",
+    "topic": "构点",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:2656",
+        "source": "美国数学奥林匹克2019第2题",
+        "raw_score": 3.3,
+        "question_sha256": "653d33dd291b916bc7f62b77d3db4ae859eb6ca50f1a149f28ca6d44263207ee",
+        "display_fix": null,
+        "title": "把平方和条件分配到边上的分点",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:2809",
+        "source": "美国TST2018第5题",
+        "raw_score": 3.6,
+        "question_sha256": "42ce9ec753fa7002e2c7fd7692c4a4b2542a6d03e1e5a9148bf1ae6239d2f4da",
+        "display_fix": null,
+        "title": "由两处直角先确定直径圆再寻找同时满足角条件的点",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "G9",
+    "topic": "倒构垂足",
+    "method_overlap": true,
+    "items": [
+      {
+        "source_id": "加试:7",
+        "source": "北方2017第7题",
+        "raw_score": 3.0,
+        "question_sha256": "0984be602142c18ae674c699628aa3a6618919bbfca59153c33963832e05c57e",
+        "display_fix": null,
+        "title": "先按结论作垂线，转证共线，可用退化帕斯卡",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:296",
+        "source": "女子2010第2题",
+        "raw_score": 3.3,
+        "question_sha256": "9f94b6ba23b524ec21ccbe88adb896b5da8519d7ab266f4ea7e7d5226fae6ede",
+        "display_fix": null,
+        "title": "也按结论作垂线，转证共圆，还要认准所在弧",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "G10",
+    "topic": "第二交点",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:2900",
+        "source": "美国TSTST2019第5题",
+        "raw_score": 3.7,
+        "question_sha256": "8afd845511c9cea05282801f47fb7233ef1f6a9710cf0cb2219168e0373c122d",
+        "display_fix": null,
+        "title": "两个过垂心的圆借密克点回到外接圆",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:2141",
+        "source": "罗马尼亚大师杯预选题2021第7题",
+        "raw_score": 4.0,
+        "question_sha256": "5582a1755dc4128111d013f78278676423172cec5fbe52ae7f7c77038eccd9d7",
+        "display_fix": null,
+        "title": "先从一条指定直线取第二交点再同时验证两个圆",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "G11",
+    "topic": "圆切线",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:3282",
+        "source": "中国TST2019第7题",
+        "raw_score": 3.7,
+        "question_sha256": "a0716e5e9ab5c5342ad451825ef1da7f5df3def7ce5931637254a5c71ef254d6",
+        "display_fix": null,
+        "title": "定点问题先用切线角找辅助共圆",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:3104",
+        "source": "中国TST2010第16题",
+        "raw_score": 4.0,
+        "question_sha256": "a4de7f3aead7d9ae2302937d68776ff87387f8d87015c87848d730488e3e9ba8",
+        "display_fix": null,
+        "title": "半圆构形补对称圆再识别切点连线",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "G12",
+    "topic": "圆交点",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:2811",
+        "source": "美国TST2019第1题",
+        "raw_score": 3.6,
+        "question_sha256": "19cf6c6ff97d94d7f5e5173cbbf7f7e3d23a473d20552c9bfb5d4f3200f10fb6",
+        "display_fix": null,
+        "title": "先定一个圆与底边的交点再验证另一圆",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:2234",
+        "source": "亚太地区数学奥林匹克2014第5题",
+        "raw_score": 3.9,
+        "question_sha256": "a10fe47a46b8b6c1dfe41312f518095776a78b5fde2825cc515f977938963855",
+        "display_fix": null,
+        "title": "把三边还原成交点后需建立新圆的相切判据",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "G13",
+    "topic": "圆心",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:1211",
+        "source": "IMOSL几何2018第7题",
+        "raw_score": 3.4,
+        "question_sha256": "be5a0e776fcde3ecb0541b1a4cc8943c3ff8eb32dfcaecf66766e47723afc050",
+        "display_fix": null,
+        "title": "探索各辅助圆心所在的公共中垂线",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:3555",
+        "source": "俄罗斯数学奥林匹克2014第12题",
+        "raw_score": 3.7,
+        "question_sha256": "578444af9d528e9e6edd84ee488d9da058bbf501b9314991dfb5d870cb082517",
+        "display_fix": null,
+        "title": "从弧中点的等距关系出发比较两旁心",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "G14",
+    "topic": "三角形中心",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:3695",
+        "source": "俄罗斯数学奥林匹克2021第6题",
+        "raw_score": 3.5,
+        "question_sha256": "a56158abaa4c204e2a6775ba89654470141f2651f95501bc21731dbd9f5e9adb",
+        "display_fix": null,
+        "title": "利用六十度把费马点与圆周角联结",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:2022",
+        "source": "罗马尼亚大师杯2012第2题",
+        "raw_score": 3.8,
+        "question_sha256": "489c7e264950ca7b3af4dc7386b5d17ea7a8a4c1db3d6ae8b3378492605c2cf2",
+        "display_fix": null,
+        "title": "将三条中线长引入重心共圆问题",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "G15",
+    "topic": "共圆与轴",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:3209",
+        "source": "中国TST2016第15题",
+        "raw_score": 4.2,
+        "question_sha256": "826f3bc91edf5aeb07819b26002655c0f7f4ed7dac3a65c925e2773efbe454ec",
+        "display_fix": null,
+        "title": "对称结论拆成垂直和平分",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:1038",
+        "source": "IMO2014第3题",
+        "raw_score": 4.5,
+        "question_sha256": "ec5b545fffdf2f4f04d56b41418571766eaa7da0d49be37c3232d178ca6d401a",
+        "display_fix": null,
+        "title": "从辅助三角形的外心位置入手建立切线",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "G16",
+    "topic": "反演",
+    "method_overlap": true,
+    "items": [
+      {
+        "source_id": "加试:3544",
+        "source": "俄罗斯数学奥林匹克2013第24题",
+        "raw_score": 4.1,
+        "question_sha256": "33d920b32adfd4e303d13fb3ef95434a8b1c5cbf792a1ff6f81a2156741b8089",
+        "display_fix": null,
+        "title": "选过两交点的圆反演，外接圆化成底边，余下定位位似中心的像",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:1217",
+        "source": "IMOSL几何2019第6题",
+        "raw_score": 4.4,
+        "question_sha256": "1ccf4151ee853f0a9b8ecbcdcd2a68117eb018d047ec797b96b52086dc911a8f",
+        "display_fix": null,
+        "title": "内切圆反演后要识别接触三角形九点圆并重组角和",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "G17",
+    "topic": "坐标极值",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:1229",
+        "source": "IMOSL几何2021第3题",
+        "raw_score": 3.9,
+        "question_sha256": "9a947691f197a4234612237c4cf4ac1f8b43d840b62f2221fa1b2088ee60725e",
+        "display_fix": null,
+        "title": "围绕点集中心估计各多边形面积",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:289",
+        "source": "女子2009第3题",
+        "raw_score": 4.2,
+        "question_sha256": "f08d9cf1bb9609233d05c7f8cd4c7a0c58a0a5e62e2f279bf580d7d8a3a281a7",
+        "display_fix": null,
+        "title": "把平方距离的和按坐标拆开再兼顾排列约束",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "G18",
+    "topic": "内心",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:2588",
+        "source": "美国数学奥林匹克2007第6题",
+        "raw_score": 4.2,
+        "question_sha256": "e0ba63d7d959d24ff2b29380418e852311f43eeaa801ff07cb041e6205ef3c25",
+        "display_fix": null,
+        "title": "长度化为相切圆半径之差再估乘积",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:1143",
+        "source": "IMOSL几何2009第7题",
+        "raw_score": 4.5,
+        "question_sha256": "34b5b28ac367e22974c06465fa994c5d153c1755aef756f2944aa47734006787",
+        "display_fix": null,
+        "title": "多次内分角提示用四分之一角表示并反推相等",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "G19",
+    "topic": "逆向定位",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:3115",
+        "source": "中国TST2010第4题",
+        "raw_score": 4.2,
+        "question_sha256": "41ca59af2cd5faf1fd18b5150e7ebe8d9657192e8cb592f0d4189ee8b97edc8f",
+        "display_fix": null,
+        "title": "先把投影猜作弧中点并反求原点",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:3203",
+        "source": "中国TST2015第9题",
+        "raw_score": 4.5,
+        "question_sha256": "cd904624984ac617d54479e91626951177add5d2f0f267998ce2598c613f4c5a",
+        "display_fix": null,
+        "title": "引入垂心和欧拉线连接圆的切触条件",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "G20",
+    "topic": "切圆",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:2762",
+        "source": "美国TST2010第4题",
+        "raw_score": 3.8,
+        "question_sha256": "a59802b870b3f2616c0ee6b2fd11502d9c1fd8b60fda824abdcb419bc2853653",
+        "display_fix": null,
+        "title": "找出以内切圆为对象的位似",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:3608",
+        "source": "俄罗斯数学奥林匹克2016第7题",
+        "raw_score": 4.1,
+        "question_sha256": "d43940dfe37537dd82af76167d2f334f877a7ded3cca8ed43c055fc7c06469ab",
+        "display_fix": null,
+        "title": "补旁切圆将变动的长度和转成固定切线段",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "G21",
+    "topic": "圆内接四边形",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:1106",
+        "source": "IMOSL几何2004第8题",
+        "raw_score": 3.8,
+        "question_sha256": "0c8fd563ce23083e083457b8230b5d7631e0ea0c0802a330e17a65a2c470e1cd",
+        "display_fix": null,
+        "title": "先在目标线上取两个圆的第二交点",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:2172",
+        "source": "罗马尼亚大师杯2013第3题",
+        "raw_score": 4.1,
+        "question_sha256": "f29743d1982d883227c50ec30df92703434ab27e912b43a9d9525914021dd616",
+        "display_fix": null,
+        "title": "利用极线和垂足把相切转为点线关系",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "G22",
+    "topic": "平行四边形",
+    "method_overlap": true,
+    "items": [
+      {
+        "source_id": "加试:203",
+        "source": "西部2019第5题",
+        "raw_score": 2.9,
+        "question_sha256": "0d7da630e1e468e2442d99db2ab7e1920529da3476677d1d6fe09d9663aad98a",
+        "display_fix": null,
+        "title": "把平行四边形的等长与反射等长拼接",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:3658",
+        "source": "俄罗斯数学奥林匹克2019第3题",
+        "raw_score": 3.2,
+        "question_sha256": "985a480b2a95a102563ba1b3655087a3130f430a745fb0bd5439b64ac5ca5cfb",
+        "display_fix": null,
+        "title": "先反射外心以补出含垂心的平行四边形",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "G23",
+    "topic": "密克点",
+    "method_overlap": true,
+    "items": [
+      {
+        "source_id": "加试:3482",
+        "source": "俄罗斯数学奥林匹克2010第3题",
+        "raw_score": 2.6,
+        "question_sha256": "91ffd16a2fda2df69498c736330926e7dd10e86c5c07d06179276be6cd7dcf93",
+        "display_fix": null,
+        "title": "先找密克点，外心共线归结为三圆共弦",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:3195",
+        "source": "中国TST2015第1题",
+        "raw_score": 2.9,
+        "question_sha256": "0011c54d3a5ee19944623e8cd5db301708b3e6f30f4ed9a415c9745e748fc8c5",
+        "display_fix": null,
+        "title": "用密克点把反射改写成等弦，证明两个方向都可逆",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "G24",
+    "topic": "中线",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:359",
+        "source": "女子2018第2题",
+        "raw_score": 2.7,
+        "question_sha256": "879770d8d9bbf5b1bd77c2b4df5c194896aa55ffd9442c69bb012a584fb32ed0",
+        "display_fix": null,
+        "title": "把中点判据改写为正弦之比",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:2590",
+        "source": "美国数学奥林匹克2008第2题",
+        "raw_score": 3.0,
+        "question_sha256": "01c0140859055838ce05aca78e6ad7fe38179ae4bef25e380331b47cee3806d2",
+        "display_fix": null,
+        "title": "从所求圆反取点再证明与交点重合",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "G25",
+    "topic": "中点",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:599",
+        "source": "东南2020第6题",
+        "raw_score": 2.8,
+        "question_sha256": "f515d710e2a741e4d47c9038cc49b7f7e6fd9f7aa109b6826d04a1c7a3462718",
+        "display_fix": null,
+        "title": "先把两半段转成三角形中位线找等距",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:3580",
+        "source": "俄罗斯数学奥林匹克2015第15题",
+        "raw_score": 3.1,
+        "question_sha256": "5f98752645bba4196d6d5e14d1398416277bb37a629235dcee366937a175623a",
+        "display_fix": null,
+        "title": "通过弦长与正弦计算中点到第二交点的距离",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "N5",
+    "topic": "无穷集合",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:205",
+        "source": "西部2019第7题",
+        "raw_score": 3.2,
+        "question_sha256": "cceb4be0b5478c02cdf3e4e785979c75e1586a9d85baff41cf3433aac3bf1853",
+        "display_fix": null,
+        "title": "从任意大的最大质因子逆推依赖关系",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:875",
+        "source": "CMO2008第4题",
+        "raw_score": 3.5,
+        "question_sha256": "e48f76e3466fddd859822ac60463ed6d97968a6a445b7a65a10ee2262776faee",
+        "display_fix": null,
+        "title": "对模数中各素因子寻找无穷同余子列",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "N6",
+    "topic": "因子指数",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:1456",
+        "source": "IMOSL数论2010第2题",
+        "raw_score": 3.2,
+        "question_sha256": "97d4583b918d691dd960ce3ae63dd0c30cde3f09b3694b425f1c5217a7cb9698",
+        "display_fix": null,
+        "title": "先限制第一个未知数只能含二和三",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:1516",
+        "source": "IMOSL数论2018第1题",
+        "raw_score": 3.5,
+        "question_sha256": "765775558a24e99be31161eeeaabd17adb0aa9814256d9f0fd03e8f98fb4c1bf",
+        "display_fix": null,
+        "title": "再考虑同乘一个数如何改变两边的因数个数",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "N7",
+    "topic": "同余",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:1464",
+        "source": "IMOSL数论2011第4题",
+        "raw_score": 3.3,
+        "question_sha256": "63ebfa574975f805cfb1cbd276d8f5542d4c00669cd63c17037a77bdce5434cf",
+        "display_fix": null,
+        "title": "分类讨论去掉二因子后的模四余数",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:1510",
+        "source": "IMOSL数论2017第3题",
+        "raw_score": 3.6,
+        "question_sha256": "f8e1d9fbc5db5dbfff3bdb3ae134501974327e5f71ed70457f00f8b429efc89f",
+        "display_fix": null,
+        "title": "合数先按真因子构造，质数情形再看循环和",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "N8",
+    "topic": "乘性与周期",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:1449",
+        "source": "IMOSL数论2009第2题",
+        "raw_score": 3.3,
+        "question_sha256": "b2a805351864d66e505a3092df64e2d279031684509eb0bacc33d6a68d878a0c",
+        "display_fix": null,
+        "title": "用完全积性符号记录质因子总数的奇偶",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:1452",
+        "source": "IMOSL数论2009第5题",
+        "raw_score": 3.6,
+        "question_sha256": "c3b5a786a799ed0921e4ce6ba23dca043ae321799d88c69b50ab26a00c148e11",
+        "display_fix": null,
+        "title": "把迭代不动点按最小周期分层",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "N9",
+    "topic": "整数解",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:189",
+        "source": "西部2017第7题",
+        "raw_score": 3.0,
+        "question_sha256": "60359e8cc449dcfb0b134ef38f22e4c6d376a2186806ab74f84499408522e073",
+        "display_fix": null,
+        "title": "按非零项数分类利用符号对称",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:504",
+        "source": "东南2014第15题",
+        "raw_score": 3.3,
+        "question_sha256": "70ba0662259131af62d75dd2e888c905666fcb331476a164bed87643610adcf5",
+        "display_fix": null,
+        "title": "将四次幂差拆成两因子还要保持相邻互素",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "N10",
+    "topic": "素因子集合",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:2011",
+        "source": "罗马尼亚大师杯2010第1题",
+        "raw_score": 3.7,
+        "question_sha256": "8fe1a729b544b157153cbececea120cd355324c13475c24891719912bbfde844",
+        "display_fix": null,
+        "title": "按最小质数和集合大小组织界",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:1511",
+        "source": "IMOSL数论2017第4题",
+        "raw_score": 4.0,
+        "question_sha256": "4b16e8e01ef7f2823078ca6d958aba94a4542a8b98aca05da4ec6dfa53ba97be",
+        "display_fix": null,
+        "title": "去掉二和五再看十进有限性对分母的限制",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "N11",
+    "topic": "集合极值",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:2353",
+        "source": "欧洲女子数学奥林匹克2013第3题",
+        "raw_score": 3.6,
+        "question_sha256": "d6ad240d0a02d0ad5fd1a216325c12f13fcfa7435b8fd7b93c5aef0e5818b618",
+        "display_fix": null,
+        "title": "利用偶数降低最小公倍数",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:3022",
+        "source": "中国TST2006第23题",
+        "raw_score": 3.9,
+        "question_sha256": "ee375f14619526df8f9f0991ec45beb4a3e73f3331c60c25014eb1b5c3287706",
+        "display_fix": null,
+        "title": "再把两个倍数的覆盖限制转成选点",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "N12",
+    "topic": "整除",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:1463",
+        "source": "IMOSL数论2011第3题",
+        "raw_score": 3.5,
+        "question_sha256": "439062f07c30bb8f4f1deabda680c9646157d82a706f6b7a0e7012527fd3c98a",
+        "display_fix": null,
+        "title": "先用奇次幂单射再作平移归一化",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:867",
+        "source": "CMO2007第2题",
+        "raw_score": 3.8,
+        "question_sha256": "b9a4d939eb9b0aa395c68da51baaa3bf5dd2a0fcfb9196a5cfa3c63f4cd39780",
+        "display_fix": null,
+        "title": "先除去全体公因数，再分质数情形和合数构造",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "N13",
+    "topic": "二的幂",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:2241",
+        "source": "亚太地区数学奥林匹克2016第2题",
+        "raw_score": 3.5,
+        "question_sha256": "779a85f6b790a4a0a0ec633de6bfd6ad2f9788a4bee44460136f197b4e69f231",
+        "display_fix": null,
+        "title": "指数在梅森数模下循环折叠",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:1525",
+        "source": "IMOSL数论2019第3题",
+        "raw_score": 3.8,
+        "question_sha256": "0cab8bdb3deaa8f7c043da118792953b4e6f36e4b5d77e6a8aee651d701ce83b",
+        "display_fix": null,
+        "title": "从正负二出发考察集合闭包",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "N14",
+    "topic": "存在性",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:271",
+        "source": "女子2007第1题",
+        "raw_score": 3.5,
+        "question_sha256": "7db58fe78d9fb6ddccd15decada40e3e3b5bbabd7edbf64c2c86441655cffc4b",
+        "display_fix": null,
+        "title": "用互素乘法构造约数个数之商再排除十八",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:1472",
+        "source": "IMOSL数论2012第4题",
+        "raw_score": 3.8,
+        "question_sha256": "222937bc4111937df748354ca1c1117a9f1e445cfe60dfb246abae4764fd9911",
+        "display_fix": null,
+        "title": "先取线性参数批量构造，再单独判断二",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "N15",
+    "topic": "不同质因子",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:2359",
+        "source": "欧洲女子数学奥林匹克2014第3题",
+        "raw_score": 4.2,
+        "question_sha256": "6fe3b226a79007378b27a942c384fc74cabd6c30a37960b5ddaf802e20336a1b",
+        "display_fix": null,
+        "title": "指定质数指数控制因数个数",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:3189",
+        "source": "中国TST2014第7题",
+        "raw_score": 4.5,
+        "question_sha256": "6099cb13249a600c8c72f584233d3b71b5b9b64692dba1d2c222d15f106029cf",
+        "display_fix": null,
+        "title": "对不同质因子个数的矩寻找更强平均估计",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "N16",
+    "topic": "完全平方",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:1480",
+        "source": "IMOSL数论2013第4题",
+        "raw_score": 4.1,
+        "question_sha256": "8476fe934a09046d7a6ff7d9d72b7204388ea3149ddba08b49897f80fa517c48",
+        "display_fix": null,
+        "title": "连续两长度的平方相减后因式分解",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:3144",
+        "source": "中国TST2012第16题",
+        "raw_score": 4.4,
+        "question_sha256": "1b8a3d49ef986a5d6aeab4bed77f72c7e6b6c29a2488268866d359b9f12003a9",
+        "display_fix": null,
+        "title": "比较两行两列交叉乘积间的平方根间隙",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "N17",
+    "topic": "模数分类",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:1527",
+        "source": "IMOSL数论2019第5题",
+        "raw_score": 4.0,
+        "question_sha256": "d819ebec283d8405a8e2c8c281779281bb53ff096c0acee8c6c6bccd03354272",
+        "display_fix": null,
+        "title": "先抽出组合数整除对小质数的要求",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:1458",
+        "source": "IMOSL数论2010第4题",
+        "raw_score": 4.3,
+        "question_sha256": "dcdf27ac4b1779d211d5ccc00cfb862d0bcf69f4fb50aea88dda03538979f9a8",
+        "display_fix": null,
+        "title": "把三次式在合数模下的单射性分拆后再构造无穷模数",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "N18",
+    "topic": "递推",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:3180",
+        "source": "中国TST2014第16题",
+        "raw_score": 4.1,
+        "question_sha256": "b7da9de0fae4f57961d6c0ffb5d90e5753cb1658e41ebe3d75768a84cfa99079",
+        "display_fix": null,
+        "title": "同时代入两因子的和以消去原变量",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:1534",
+        "source": "IMOSL数论2020第4题",
+        "raw_score": 4.4,
+        "question_sha256": "b1005354c7379f3f2b295b87851036eefaeda1ea76979cb2c4f85227e7b78d39",
+        "display_fix": null,
+        "title": "用二的阶描述反复加余数时的同步",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "N19",
+    "topic": "因数函数",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:3151",
+        "source": "中国TST2012第5题",
+        "raw_score": 4.1,
+        "question_sha256": "b65c6c99541f8a6323c2b4e064d0c13deede87d26df5066c7ae5eb725a76f251",
+        "display_fix": null,
+        "title": "追踪极值整数上固定质数的指数",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:3100",
+        "source": "中国TST2010第12题",
+        "raw_score": 4.4,
+        "question_sha256": "65f3a21190565841dd48c95733a295e17bebe69fb6c09bae7c507af5b09ed769",
+        "display_fix": null,
+        "title": "加强归纳让合适的一族倍数都能迭代增长",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "N20",
+    "topic": "整数集",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:2567",
+        "source": "美国数学奥林匹克2004第2题",
+        "raw_score": 3.9,
+        "question_sha256": "55d43d0b00c9ed9216ccc6f10954e567402078951a77f9aad725e665d9df3faf",
+        "display_fix": null,
+        "title": "归纳目标加强到最大公因数的所有倍数",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:1437",
+        "source": "IMOSL数论2007第3题",
+        "raw_score": 4.2,
+        "question_sha256": "0b5780c8a2838cdc3ce1fd66d57a29d14592019d35cf1af3e2ff3adef1b8b053",
+        "display_fix": null,
+        "title": "反向构造避免给定线性关系的大子集",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "N21",
+    "topic": "平方与余数",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:548",
+        "source": "东南2017第12题",
+        "raw_score": 3.8,
+        "question_sha256": "80acfa1aa22015b549a3cf77213cec436ce0641c69a44e3a05e343c45ba97766",
+        "display_fix": null,
+        "title": "按质数模四余数整理约数分类",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:1457",
+        "source": "IMOSL数论2010第3题",
+        "raw_score": 4.1,
+        "question_sha256": "aa9191cec96b16f0df6bc231a109bf7e2ed4edf877ff8b0522650956ddde4e10",
+        "display_fix": null,
+        "title": "有理系数平方和先给构造再清分母排除更少项",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "N22",
+    "topic": "取整",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:1430",
+        "source": "IMOSL数论2006第3题",
+        "raw_score": 2.9,
+        "question_sha256": "2db8ad196c8e710f8b5d07c646458a86291f0b96cb4e106c25a292806be7c6ad",
+        "display_fix": null,
+        "title": "逐项作差只在整除时跳变",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:1487",
+        "source": "IMOSL数论2014第4题",
+        "raw_score": 3.2,
+        "question_sha256": "50d3d42a58ec3b980546e50ca639605ab35597b98805dd3c8d24de0421638410",
+        "display_fix": null,
+        "title": "先选底数幂处理奇数，偶数另控制商的奇偶",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "N23",
+    "topic": "指数整除",
+    "method_overlap": true,
+    "items": [
+      {
+        "source_id": "加试:879",
+        "source": "CMO2009第2题",
+        "raw_score": 2.9,
+        "question_sha256": "39131dbc0b8d008af44a0352ebe29e172f49e74ebc937167fdbfad5dbca70b3d",
+        "display_fix": null,
+        "title": "分离二和五后用费马小定理降低指数",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:2224",
+        "source": "亚太地区数学奥林匹克2012第3题",
+        "raw_score": 3.2,
+        "question_sha256": "f918fddbd6010ff5fa53f819f38c106e260b5fa6b38e2179c487cd669acc15fb",
+        "display_fix": null,
+        "title": "先对小素数用增长速度限界，再查指数与底数互换",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "N24",
+    "topic": "统一被除数",
+    "method_overlap": true,
+    "items": [
+      {
+        "source_id": "加试:3505",
+        "source": "俄罗斯数学奥林匹克2011第4题",
+        "raw_score": 2.7,
+        "question_sha256": "8c06709020f7485e22a0adb453071929075990c235afabac1cfc2215768cba01",
+        "display_fix": null,
+        "title": "给两数和补项使其都整除总和的平方，再证两两互素",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:476",
+        "source": "东南2011第2题",
+        "raw_score": 3.0,
+        "question_sha256": "c2d620472cd33cda4de4255d53fee01c4e8dcb1a1c7fd0cb6434d2e7809c774a",
+        "display_fix": null,
+        "title": "补成立方和后用已知互素合并整除，再处理大小和小值",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "N25",
+    "topic": "剩余系",
+    "method_overlap": true,
+    "items": [
+      {
+        "source_id": "加试:379",
+        "source": "女子2020第6题",
+        "raw_score": 2.8,
+        "question_sha256": "0090dbef9ab6a1e4bf9626abd5d952068cf4531b7a1d6335ced86639449ae6e9",
+        "display_fix": null,
+        "title": "互素乘法置换余数以计算平方和",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:603",
+        "source": "东南2021第10题",
+        "raw_score": 3.1,
+        "question_sha256": "4632b703ced7542c3cc93247ee28631b867336ed55ca34ccdefd139f3d66be5c",
+        "display_fix": null,
+        "title": "把模逆元视为置换再处理取整后的加权和",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "C5",
+    "topic": "极值构造",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:104",
+        "source": "西部2006第8题",
+        "raw_score": 3.1,
+        "question_sha256": "b694b7c4128d6e533b76d34d03ceb9b3134500db6ecdbd9d21aa99f3449c40cb",
+        "display_fix": null,
+        "title": "先在少一个元素的集合上制造反例",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:3286",
+        "source": "中国TST2017第10题",
+        "raw_score": 3.4,
+        "question_sha256": "a6e5228e7dd76f87133f9bdbb060e4e7244c34ab9c33d0c709bc3337352e9a8e",
+        "display_fix": null,
+        "title": "取一与二给下界，再证明任意系数都能找到短组合",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "C6",
+    "topic": "二三元子集",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:131",
+        "source": "西部2010第3题",
+        "raw_score": 3.3,
+        "question_sha256": "9be26e8a9353cec0c9ba48d1e6460897a12350863740d497da665e9a4618bcf1",
+        "display_fix": null,
+        "title": "固定一组三元集并看非空交的形状",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:3248",
+        "source": "中国TST2018第16题",
+        "raw_score": 3.6,
+        "question_sha256": "d7c6d8026b164e71e86e386315dbcad4ae6f917ce7be54820671716007ccdc1b",
+        "display_fix": null,
+        "title": "二元集的和集若重复会限制各对的间距",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "C7",
+    "topic": "染色",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:2548",
+        "source": "美国数学奥林匹克2001第1题",
+        "raw_score": 3.0,
+        "question_sha256": "64ee98fa60ea047342112838b7fbec85802bafa9f85f53639fb310d61fa3ec66",
+        "display_fix": null,
+        "title": "按颜色统计共享该颜色的盒子对",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:3685",
+        "source": "俄罗斯数学奥林匹克2021第1题",
+        "raw_score": 3.3,
+        "question_sha256": "3f798a10bb656df5c589c026a1715d0a3de62d7b22d040c1ddb9c6b910d2eb2a",
+        "display_fix": null,
+        "title": "由过多同色点构造违规十点再排出可行次序",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "C8",
+    "topic": "子集",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:2637",
+        "source": "美国数学奥林匹克2016第1题",
+        "raw_score": 3.3,
+        "question_sha256": "62cd310872a3c7087c5f549e233b804430e84dfa749eab186580df096d6603e5",
+        "display_fix": null,
+        "title": "先数非空子集再排相邻关系",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:3056",
+        "source": "中国TST2008第12题",
+        "raw_score": 3.6,
+        "question_sha256": "05e6a8f1e9b685b9f58d147ff0ce374d2232d5c57aecf9ce50c523048ef510ee",
+        "display_fix": null,
+        "title": "对禁含子集逐个归纳还要解释比例界",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "C9",
+    "topic": "分拆",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:873",
+        "source": "CMO2008第2题",
+        "raw_score": 3.1,
+        "question_sha256": "028db7f5a343b628aa69341fd0dd9e978cb3dfcbdd66a5c767304f1b648633a2",
+        "display_fix": null,
+        "title": "以相邻平方附近的区间组织分组",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:2382",
+        "source": "欧洲女子数学奥林匹克2018第2题",
+        "raw_score": 3.4,
+        "question_sha256": "744cada36f219949971cc67d5069071e752bc3e08908de6e69e0f31ade009b3b",
+        "display_fix": null,
+        "title": "先把整数写成望远镜乘积，再考虑最短表示",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "C10",
+    "topic": "和集",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:3034",
+        "source": "中国TST2007第12题",
+        "raw_score": 3.4,
+        "question_sha256": "7e14515874c0c4c8c6cbf3f304235da570f4b0153dd58d73d8f37d538a98c053",
+        "display_fix": null,
+        "title": "按相邻二的幂分段归纳估计无解时容量",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:2066",
+        "source": "罗马尼亚大师杯2020第4题",
+        "raw_score": 3.7,
+        "question_sha256": "a7f368cb0b1e9eb83dc6ffa8fef78211f0d2c12f532f7b231dbf557bb5655e13",
+        "display_fix": null,
+        "title": "由满射寻找二倍像的原像，用无和条件限制它",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "C11",
+    "topic": "对角线极值",
+    "method_overlap": true,
+    "items": [
+      {
+        "source_id": "加试:3504",
+        "source": "俄罗斯数学奥林匹克2011第3题",
+        "raw_score": 3.6,
+        "question_sha256": "98dd55b45739a31324463be08333ac0859e4e7daf97b00c93b902c7faa06eed2",
+        "display_fix": null,
+        "title": "记录添加顺序，每条新弦至多交一条旧弦",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:1661",
+        "source": "IMOSL组合2016第5题",
+        "raw_score": 3.9,
+        "question_sha256": "8a99ae20ac83acbbfd0abaa82d90ad7bb1bf2f11c6ff4453863d29e965fa5c02",
+        "display_fix": null,
+        "title": "正多边形先按奇偶判断能否垂直，再控制所有交叉",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "C12",
+    "topic": "极端构造",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:2586",
+        "source": "美国数学奥林匹克2007第4题",
+        "raw_score": 3.7,
+        "question_sha256": "31eeec049b23e54b50a33224401dadf1222fb7fabd6f7e69b08a7d38ddb61150",
+        "display_fix": null,
+        "title": "从中心格伸出四条长臂试不可分构形",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:1614",
+        "source": "IMOSL组合2010第2题",
+        "raw_score": 4.0,
+        "question_sha256": "7f5eea5666237172afc2f358a42a18fc90946446dbc007f06a34fd08d7866132",
+        "display_fix": null,
+        "title": "将旗子编码为二进制串再找完美子集",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "C13",
+    "topic": "多项式计数",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:1587",
+        "source": "IMOSL组合2006第3题",
+        "raw_score": 3.5,
+        "question_sha256": "60c6ad7279ac99fc6f640ab7bc5d59a973aedf9ae68c7e8bba3b427cb6272f76",
+        "display_fix": null,
+        "title": "独立随机选点，按凸包分割事件",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:3116",
+        "source": "中国TST2010第5题",
+        "raw_score": 3.8,
+        "question_sha256": "8e33d3820df83e26a0757387ff7416cbff475b6a195f4ee8f5abf23e7cece1eb",
+        "display_fix": null,
+        "title": "再用三类生成多项式筛出和被模数整除的三元组",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "C14",
+    "topic": "操作次数",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:1674",
+        "source": "IMOSL组合2018第3题",
+        "raw_score": 3.7,
+        "question_sha256": "2f8aea70cdceb01fd222b87d22a6cf501e724a11d17291393d0a4f3f957abdab",
+        "display_fix": null,
+        "title": "利用石子不可区分重排移动记录",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:1667",
+        "source": "IMOSL组合2017第3题",
+        "raw_score": 4.0,
+        "question_sha256": "6659687317423fbe88ca269b3de9c0a1729fda1051a3f2db4db48b0603e8f7da",
+        "display_fix": null,
+        "title": "同时记录箱数和目标指数建立递推",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "C15",
+    "topic": "关联计数",
+    "method_overlap": true,
+    "items": [
+      {
+        "source_id": "加试:3117",
+        "source": "中国TST2010第6题",
+        "raw_score": 4.1,
+        "question_sha256": "717ada7ee2e4915f46bb0eac3ed0c1067f97c0de2242857bd7ff7cea60adb45f",
+        "display_fix": null,
+        "title": "枚举被同一集合覆盖的元素对并比较上下界",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:3291",
+        "source": "中国TST2018第6题",
+        "raw_score": 4.4,
+        "question_sha256": "3c518b83bbf237c0c88e5906b4b8f4672b14742ab07f6d32952eb569d5eb4838",
+        "display_fix": null,
+        "title": "把交集按元素展开，再处理每个集合大小的权重",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "C16",
+    "topic": "归纳",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:2808",
+        "source": "美国TST2018第4题",
+        "raw_score": 3.9,
+        "question_sha256": "bf96e77666a7cdef1d6d6d85ade52fb035f1b72edd9e4ac56a784e494a6c63ab",
+        "display_fix": null,
+        "title": "对坐标数降维后拼成多数串",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:278",
+        "source": "女子2007第8题",
+        "raw_score": 4.2,
+        "question_sha256": "6388eacd1a1c7e275ab4edd64edc7f89327b81fdc23f7cd01f86917c52e52b28",
+        "display_fix": null,
+        "title": "从局部赛况推出全胜者再删除归纳",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "C17",
+    "topic": "极值",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:2991",
+        "source": "中国TST2005第12题",
+        "raw_score": 4.0,
+        "question_sha256": "bc31dbf9a31f27a62b0d08f64272d8c3608e956311dd83883be9312bb8369152",
+        "display_fix": null,
+        "title": "编码按最后一位分类后看距离总量",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:1636",
+        "source": "IMOSL组合2013第4题",
+        "raw_score": 4.3,
+        "question_sha256": "9e6806c45ecbc3b0c7a06a47d7159328f614c3f3fdb13de623ed028d8118b0ca",
+        "display_fix": null,
+        "title": "固定最短分拆考察能否用更少项替换",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "C18",
+    "topic": "比赛",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:135",
+        "source": "西部2010第7题",
+        "raw_score": 3.8,
+        "question_sha256": "fe568ad5bff35c93e6ec1b3c95727766cb5aefca22fb58f5b68c46ce9c57036f",
+        "display_fix": null,
+        "title": "先排除小规模例外再构造循环胜负",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:1589",
+        "source": "IMOSL组合2006第5题",
+        "raw_score": 4.1,
+        "question_sha256": "9baae064b1aa3fe25ce2d01218e24c159459858693dc20f21d69d6c989808b28",
+        "display_fix": null,
+        "title": "逐轮加边并追踪各分量如何合并",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "C19",
+    "topic": "集合极值",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:1652",
+        "source": "IMOSL组合2015第3题",
+        "raw_score": 3.9,
+        "question_sha256": "b14046e2b2c9097ddf42d36e6c20dc1a191d289f32599f8cc81ab9cebf82b33d",
+        "display_fix": null,
+        "title": "有序列出元素再给分拆指定代表",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:206",
+        "source": "西部2019第8题",
+        "raw_score": 4.2,
+        "question_sha256": "075ecc4ecaaccbefafb28d46244a92f5844833905bcf2bb5b3b743e26cb8bc43",
+        "display_fix": null,
+        "title": "将二倍与三倍关系编码成两个指数方向",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "C20",
+    "topic": "排列",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:597",
+        "source": "东南2020第4题",
+        "raw_score": 3.8,
+        "question_sha256": "971c6c360b156b73c2d5afd32bd45e7d4d95d04dd2cd94b8c810d358682d0856",
+        "display_fix": null,
+        "title": "约束循环相邻差的乘积",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:3689",
+        "source": "俄罗斯数学奥林匹克2021第23题",
+        "raw_score": 4.1,
+        "question_sha256": "267c771a5caf8e116fcd922751ba326cb5527d9f022a872b89bbd9d49e8476b8",
+        "display_fix": null,
+        "title": "对非恒等排列挑平移量使最大公因数过大",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "C21",
+    "topic": "博弈",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:186",
+        "source": "西部2017第4题",
+        "raw_score": 4.1,
+        "question_sha256": "3c583c6a1be91d23c47880be751f1437d04f675c6a4fd00259d0fd61046bf172",
+        "display_fix": null,
+        "title": "通过对称应手分析最后一个空白窗口",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:1653",
+        "source": "IMOSL组合2015第4题",
+        "raw_score": 4.4,
+        "question_sha256": "609b74f7916ce200343b7c61d0bce9e507a59fd07635376b2e0814339d695ae8",
+        "display_fix": null,
+        "title": "再考虑双方禁选集合不同对镜像应手的影响",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "C22",
+    "topic": "末项递推",
+    "method_overlap": true,
+    "items": [
+      {
+        "source_id": "加试:1688",
+        "source": "IMOSL组合2020第1题",
+        "raw_score": 2.6,
+        "question_sha256": "e5b0bac8ba913f88459f138ece817aff5e1dc67353396cccb503cd26974ff5e1",
+        "display_fix": null,
+        "title": "限制最大元素只能出现在最后两位，得到两项递推",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:1600",
+        "source": "IMOSL组合2008第2题",
+        "raw_score": 2.9,
+        "question_sha256": "09714e4df4be7eab03c0d49f992dc159059d063aaabfc45330ef04ae85377b0a",
+        "display_fix": null,
+        "title": "从倒数第二个前缀推出末项有三种候选，须另验中间值",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "C23",
+    "topic": "和的极值",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:430",
+        "source": "东南2005第3题",
+        "raw_score": 2.8,
+        "question_sha256": "11854410038b440125e36f8a9cc3a1e712115d3d64422a212694b490e93ed49c",
+        "display_fix": null,
+        "title": "取一段大数构造达不到指定和的反例",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:901",
+        "source": "CMO2012第6题",
+        "raw_score": 3.1,
+        "question_sha256": "ca5a532446ff16960b8e5f3e8a3ee8c6cd3e7b6f0c1900b8fd83c82b3a83fe8d",
+        "display_fix": null,
+        "title": "三个两两和反解时还要满足奇偶和严格三角不等式",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "C24",
+    "topic": "计数",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:363",
+        "source": "女子2018第6题",
+        "raw_score": 2.7,
+        "question_sha256": "e9bc013799d06240000c4a3dfcc8bcedfc8c96a70602b4687887c2b8e703cd55",
+        "display_fix": null,
+        "title": "把整数集合链改写成固定数的因子链",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:2006",
+        "source": "罗马尼亚大师杯2009第2题",
+        "raw_score": 3.0,
+        "question_sha256": "e281995a31158ea8f701938dd95a82dbce2e4f8327e44e55c59fca65f8de45c1",
+        "display_fix": null,
+        "title": "空间点对按距离平方计数并进一步利用坐标",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  },
+  {
+    "id": "C25",
+    "topic": "禁形",
+    "method_overlap": false,
+    "items": [
+      {
+        "source_id": "加试:138",
+        "source": "西部2011第2题",
+        "raw_score": 2.6,
+        "question_sha256": "21dbc613a347519bbbdecb78ebfc71fa740a89a3ce21749b5b221855a9705f20",
+        "display_fix": null,
+        "title": "用两条按二倍增长的链构造",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      },
+      {
+        "source_id": "加试:560",
+        "source": "东南2017第8题",
+        "raw_score": 2.9,
+        "question_sha256": "871d55a174a68d06c6f3ba185ee3f1db874534a64f761251a1e077eff9a01d1e",
+        "display_fix": null,
+        "title": "再看每行两端和某一整列如何规避禁形",
+        "math_review": "unverified",
+        "teaching_review": "hypothesis",
+        "student_evidence": null,
+        "annotation_origin": "AI"
+      }
+    ]
+  }
+]

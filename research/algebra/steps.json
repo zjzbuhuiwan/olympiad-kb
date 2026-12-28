@@ -1,0 +1,1761 @@
+{
+ "schema": "olympiad-kb/steps@1",
+ "annotation_origin": "AI_curated",
+ "student_evidence": null,
+ "math_review": "source_status_unchanged",
+ "teaching_review": "hypothesis",
+ "families": {
+  "C": "柯西",
+  "N": "归一与中心化",
+  "V": "线性估计与端点",
+  "S": "求和与差分",
+  "P": "多项式",
+  "F": "函数关系与迭代",
+  "A": "调整与合并",
+  "R": "归纳与递推",
+  "O": "排序",
+  "D": "计数与换序",
+  "E": "等号与锐性",
+  "M": "算术几何平均"
+ },
+ "cards": {
+  "B1": {
+   "title": "先查能否相除",
+   "check": [],
+   "probe": "分母为零时，原式还有意义吗？",
+   "practice": "实数 a,b 满足 a²+b²≤3(a²+b²)，可直接约去平方和吗？",
+   "answer": "不行。a=b=0 单验，其余可约。",
+   "transfer": "非负数 u,v 满足 u(u+v)=u，能推出 u+v=1 吗？",
+   "solution": "u>0 时能。u=0 时 v 任意。"
+  },
+  "B2": {
+   "title": "算出剩余总量",
+   "check": [],
+   "probe": "拿走指定的几项，剩下多少项、和多少？",
+   "practice": "六数和为 7，拿走 2 和 −3，余项的个数与和是多少？",
+   "answer": "4 项，和为 8。",
+   "transfer": "十次测量均值为 8，其中一次为 17，其他九次的平均是多少？",
+   "solution": "(80−17)/9=7。"
+  },
+  "B3": {
+   "title": "标明相邻差的首尾",
+   "check": [],
+   "probe": "展开三项，还剩哪两端？",
+   "practice": "写出 (a₂−a₁)+(a₃−a₂)+(a₄−a₃)。",
+   "answer": "a₄−a₁。",
+   "transfer": "六个正数满足每个后项是前项的 2 倍，末项是首项的几倍？",
+   "solution": "五个相邻比连乘，得 32。"
+  },
+  "B4": {
+   "title": "固定对象查重数",
+   "check": [],
+   "probe": "对角项和非对角项各出现几次？",
+   "practice": "四元集合有多少有序对，允许相同？其中同点几对？",
+   "answer": "16 对，其中 4 对同点。",
+   "transfer": "五个人各与其余每人握手一次，若按人记录共几条，实际几次？",
+   "solution": "20 条，每次记两条，实际 10 次。"
+  },
+  "B5": {
+   "title": "固定一个量再改写另一个",
+   "check": [],
+   "probe": "变动后哪些等式仍然成立？",
+   "practice": "x+y=6，x 增加 t 后 y 应怎样动？",
+   "answer": "减少 t。",
+   "transfer": "两数均为非负，且 2x+3y=12。从 (3,2) 出发令 x=3+3t，求 y 和 t 的范围。",
+   "solution": "y=2−2t，−1≤t≤1。"
+  },
+  "B6": {
+   "title": "找出展开式的指定项",
+   "check": [],
+   "probe": "哪几种选法会贡献目标项？",
+   "practice": "求 (1+2t)(1+3t) 中 t 的系数。",
+   "answer": "2+3=5。",
+   "transfer": "求 (1+t)(1−2t)(1+4t) 中 t² 的系数。",
+   "solution": "选两因子的一次项，−2+4−8=−6。"
+  },
+  "B7": {
+   "title": "逐条回代条件",
+   "check": [],
+   "probe": "候选点满足所有原限制吗？",
+   "practice": "已知 x>0 且 x²=9，哪些根可取？",
+   "answer": "仅 3。",
+   "transfer": "正整数 a,b 满足 a+b=5，能取 a=b 吗？",
+   "solution": "均为 5/2，违反整数要求。"
+  },
+  "C1": {
+   "title": "合并平方分式",
+   "check": [
+    "B1"
+   ],
+   "probe": "你希望分母相加得到什么？分子怎样补成平方？",
+   "practice": "x,y>0，证 x²/2+y²/3≥(x+y)²/5。",
+   "answer": "乘 30 后差为 (3x−2y)²。",
+   "transfer": "a,b,c>0，和为 1。证 Σ循环 a³≥(a²+b²+c²)²。",
+   "solution": "a³=(a²)²/a，三分母和为 1，分式柯西即得。"
+  },
+  "C2": {
+   "title": "按目标平方和拆成两列",
+   "check": [
+    "B1"
+   ],
+   "probe": "各项拆成哪两个因子，平方后才正好用上已知量？",
+   "practice": "a,b>0，给 1+2 配两列，使第一列平方和为 a+4b，第二列为 1/a+1/b。",
+   "answer": "(√a,2√b) 与 (1/√a,1/√b)。",
+   "transfer": "正数 aₖ 的前缀和为 Sₖ，k 从 1 到 n。用 Σ k²aₖ/Sₖ² 和 Σ1/aₖ 控制 (Σ k/Sₖ)²。",
+   "solution": "拆成 k√aₖ/Sₖ 与 1/√aₖ，所求不超过两和之积。"
+  },
+  "C3": {
+   "title": "留出特殊项再估余项",
+   "check": [
+    "B2"
+   ],
+   "probe": "整列平均会丢掉什么？余下几项的和被谁决定？",
+   "practice": "五个实数和为零，第一项为 −4，求平方和最小值。",
+   "answer": "余四项和 4，平方和至少 4，总计 20，余项全 1 达到。",
+   "transfer": "六人共得 30 分，最低分恰为 2。求六人成绩与均分之差的平方和最小值。成绩可为实数。",
+   "solution": "偏差有一个 −3，其余和 3，下界 9+9/5=54/5。其余均为 28/5 可达。"
+  },
+  "C4": {
+   "title": "按不同组和分别用柯西",
+   "check": [
+    "B2",
+    "B4"
+   ],
+   "probe": "哪两类位置各有已知总和？混在一起何时会损失？",
+   "practice": "四个实数，前两项和 2，后两项和 6，求平方和最小值。",
+   "answer": "2²/2+6²/2=20，取 1,1,3,3。",
+   "transfer": "三阶实矩阵对角和 9，全部元素和 15。求九个元素平方和最小值。",
+   "solution": "对角 3 项和 9，非对角 6 项和 6，至少 27+6=33，各组分别全 3、全 1。"
+  },
+  "N1": {
+   "title": "选公共尺度归一",
+   "check": [
+    "B1"
+   ],
+   "probe": "除以什么？原目标怎样还原？",
+   "practice": "a,b>0，令 x=a/(a+b)，用 x 表示 ab/(a+b)²。",
+   "answer": "x(1−x)，0<x<1。",
+   "transfer": "非零实向量满足 Σaᵢ²=Q，证明 Σaᵢ⁴≤Q²。",
+   "solution": "令 uᵢ=aᵢ/√Q，Σuᵢ²=1，各 uᵢ⁴≤uᵢ²，再乘回 Q²。"
+  },
+  "N2": {
+   "title": "减均值消掉交叉项",
+   "check": [
+    "B2"
+   ],
+   "probe": "平方展开后，哪一项的和为零？",
+   "practice": "三个实数均值为 4，证明 Σ(xᵢ−1)²=Σ(xᵢ−4)²+27。",
+   "answer": "写成 (xᵢ−4)+3，交叉项和为零。",
+   "transfer": "n 个实数 xᵢ 中选一实数 t 使 Σ(xᵢ−t)² 最小，说明唯一性。",
+   "solution": "设均值 m，原式为 Σ(xᵢ−m)²+n(m−t)²，唯一取 t=m。"
+  },
+  "N3": {
+   "title": "把贡献比例变成权重",
+   "check": [
+    "B1"
+   ],
+   "probe": "权重和为一吗？加权的对象是哪一列？",
+   "practice": "把 (2a+3b)/5 写成凸组合。",
+   "answer": "权重 2/5，3/5。",
+   "transfer": "正数 aᵢ 满足 Σaᵢ³=8。证 Σaᵢ⁴/8 介于最小与最大 aᵢ 之间。",
+   "solution": "取权 aᵢ³/8，总和 1，加权对象为 aᵢ。"
+  },
+  "V1": {
+   "title": "取接触点作切线",
+   "check": [
+    "B7"
+   ],
+   "probe": "切点由哪个候选等号决定？差式在全域什么符号？",
+   "practice": "x>0，写出 1/x 在 2 处的切线并验证方向。",
+   "answer": "1−x/4，原式减切线为 (x−2)²/(4x)。",
+   "transfer": "正数 xᵢ 均值为 3，给出 1/xᵢ 的统一一次下界并证 Σ1/xᵢ≥n/3。",
+   "solution": "在 3 处取 2/3−x/9，差为 (x−3)²/(9x)，求和即得。"
+  },
+  "V2": {
+   "title": "用两端点决定弦线",
+   "check": [
+    "B7"
+   ],
+   "probe": "自变量在弦的两端之间还是外侧？",
+   "practice": "1≤x≤3，求连接 x² 两端的直线并比较。",
+   "answer": "4x−3，差 (x−1)(x−3)≤0。",
+   "transfer": "正数 t 满足 t≤1 或 t≥4。证明 1/t≥(5−t)/4。",
+   "solution": "右侧过 1 和 4 两点，差 (t−1)(t−4)/(4t)≥0。"
+  },
+  "V3": {
+   "title": "固定其余坐标推到端点",
+   "check": [
+    "V2"
+   ],
+   "probe": "单独移动这一项还可行吗？要找的是最大还是最小？",
+   "practice": "0≤x,y≤1，固定 y，说明 x²−xy+y² 的最大值可在 x 的端点取得。",
+   "answer": "对 x 凸，弦值不超过两端较大者。",
+   "transfer": "x,y,z 各在 [0,1]，求 (x−y)²+(y−z)²+(z−x)² 最大值。",
+   "solution": "逐坐标凸，依次推到端点不减。三个坐标相同时为 0，否则为 2，故最大 2。"
+  },
+  "S1": {
+   "title": "用前缀和与权差配对",
+   "check": [
+    "B3"
+   ],
+   "probe": "最后一个前缀和的系数是什么？",
+   "practice": "令 Aᵢ=a₁+…+aᵢ，用 Aᵢ 表示 5a₁+3a₂+2a₃。",
+   "answer": "2A₁+A₂+2A₃。",
+   "transfer": "每天收支可正可负，累计结余 Aₖ 始终非负。权 w₁≥…≥wₙ≥0，证明加权收支和非负。",
+   "solution": "A₀=0，代入 aₖ=Aₖ−Aₖ₋₁，得 Σ_{k<n}Aₖ(wₖ−wₖ₊₁)+Aₙwₙ≥0。"
+  },
+  "S2": {
+   "title": "把单调列拆成阶梯",
+   "check": [
+    "B3"
+   ],
+   "probe": "最后补什么值才能把降幅从后往前加回来？",
+   "practice": "用 (1,0,0),(1,1,0),(1,1,1) 线性表示 (7,4,1)。",
+   "answer": "系数为 3,3,1。",
+   "transfer": "设 a₁≥…≥aₙ≥0，和为 1。将其写为前 k 项各为 1/k、其余为零的向量的凸组合。",
+   "solution": "补 aₙ₊₁=0，取权 k(aₖ−aₖ₊₁)。第 i 坐标由降幅累加得到 aᵢ，各向量与目标坐标和都为 1，故权和 1。"
+  },
+  "S3": {
+   "title": "构造相邻项相消",
+   "check": [
+    "B3"
+   ],
+   "probe": "抵消后还剩哪几项？",
+   "practice": "求从 1 到 n 的 Σ1/[k(k+1)]。",
+   "answer": "拆为 1/k−1/(k+1)，得 1−1/(n+1)。",
+   "transfer": "正数 x₀,…,xₙ 满足 xₖ₊₁=xₖ/(1+xₖ)。求 xₙ。",
+   "solution": "1/xₖ₊₁−1/xₖ=1，相加得 xₙ=x₀/(1+nx₀)。"
+  },
+  "S4": {
+   "title": "用有限差分消去低次项",
+   "check": [
+    "B6"
+   ],
+   "probe": "作一次差后最高次项怎样变化？",
+   "practice": "求首项为 2x³ 的三次多项式的三阶单位前向差分。",
+   "answer": "每次降一次，首项系数依次 6,12,12，结果 12。",
+   "transfer": "P 为首一四次多项式。求 P(0)−4P(1)+6P(2)−4P(3)+P(4)。",
+   "solution": "这是四阶单位前向差分，等于 4!=24。"
+  },
+  "P1": {
+   "title": "比较次数并查首项抵消",
+   "check": [
+    "B6"
+   ],
+   "probe": "最高次只出现一次，能抵消吗？",
+   "practice": "非常数 P 满足 P(P(x))=P(x)²，求可能次数。",
+   "answer": "d²=2d 且 d>0，故 d=2，P=x² 可行。",
+   "transfer": "三个非零多项式 A+B+C=0，证明次数最高者至少两个。",
+   "solution": "若唯一，最高次项无法被另两项抵消。"
+  },
+  "P2": {
+   "title": "用节点值重建多项式",
+   "check": [
+    "B6"
+   ],
+   "probe": "哪个基函数只在指定节点取 1？",
+   "practice": "写出次数至多 2，在 0、1、2 处依次为 0、1、0 的多项式。",
+   "answer": "x(2−x)，唯一性由差多项式有三个零点。",
+   "transfer": "二次多项式 P 在 −1、0、2 的值分别为 a,b,c。求二次项系数。",
+   "solution": "拉格朗日基的首项系数为节点差乘积的倒数，故为 a/3−b/2+c/6。"
+  },
+  "P3": {
+   "title": "用重根安排接触",
+   "check": [
+    "B7",
+    "B6"
+   ],
+   "probe": "内点两侧都非负，零点重数有什么要求？",
+   "practice": "实多项式在 1 的邻域非负且 P(1)=0，P 不恒零。说明重数。",
+   "answer": "提取 (x−1)^m，余因子局部同号，故 m 为偶数。",
+   "transfer": "求实数 a,b 使 x³−ax+b 在 x≥0 上非负且在 2 处为零。",
+   "solution": "2 必为二重根，无二次项故商为 x+4。展开得 a=12,b=16，乘积在原域非负。"
+  },
+  "P4": {
+   "title": "比较同次幂系数",
+   "check": [
+    "B6"
+   ],
+   "probe": "你比较的系数来自恒等式，还是只知道某处大小？",
+   "practice": "若 (1+at)(1+bt)=1+5t+6t² 恒成立，求 a+b 与 ab。",
+   "answer": "分别为 5 和 6。",
+   "transfer": "P(t)=∏(1+xᵢt)，求 P′(t) 的一次项系数。",
+   "solution": "P 的二次项系数为 Σ_{i<j}xᵢxⱼ，求导后一次项系数是它的两倍。"
+  },
+  "F1": {
+   "title": "追踪两个输入同值的后果",
+   "check": [
+    "B7"
+   ],
+   "probe": "凭什么能消去最外层函数？",
+   "practice": "实函数 f 满足 f(f(x))=x+1，证明单射。",
+   "answer": "f(a)=f(b) 后再施 f 得 a+1=b+1。",
+   "transfer": "实函数 f 满足 f(f(x)+1)=3x。证明 f(x+1) 与 f(x) 不相等。",
+   "solution": "若相等，加一再施 f，得 3(x+1)=3x，矛盾。"
+  },
+  "F2": {
+   "title": "从平移中分离周期项",
+   "check": [
+    "B3"
+   ],
+   "probe": "每移动一步会多出多少？能减去哪一项？",
+   "practice": "实函数 f 满足 f(x+3)=f(x)+6。给出斜率 k 使 f(x)−kx 以 3 为周期。",
+   "answer": "6−3k=0，故 k=2。",
+   "transfer": "整数列满足 aₙ₊₄=aₙ+12。证明 aₙ/n 趋于 3。",
+   "solution": "aₙ−3n 以 4 为周期，只有有限多个值，有界，除以 n 后趋零。"
+  },
+  "F3": {
+   "title": "沿迭代轨道检查限制",
+   "check": [
+    "B7"
+   ],
+   "probe": "反复作用会离开允许集合吗？能否重复？",
+   "practice": "有限实数集 S 满足 x∈S 推出 x²∈S。能有 x>1 吗？",
+   "answer": "不能，否则反复平方严格增大，得到无穷多个元素。",
+   "transfer": "非零实多项式 P 满足 P(t)=0 推出 P(2t+1)=0。求可能的实根。",
+   "solution": "迭代后等于 2ⁿ(t+1)−1，除 −1 外均产生无穷多个不同根。−1 可行，取 P=x+1。"
+  },
+  "A1": {
+   "title": "保持总和作两元调整",
+   "check": [
+    "B5"
+   ],
+   "probe": "允许移动到哪里？沿这条线目标怎样变？",
+   "practice": "非负 x,y 和为 6，写成 3+t,3−t，求乘积最大值。",
+   "answer": "−3≤t≤3，积为 9−t²，最大 9。",
+   "transfer": "0≤u,v≤4，u+v=5。求 u²+v² 最大值。",
+   "solution": "u 在 [1,4]，u²+(5−u)² 凸，端点最大为 17。"
+  },
+  "A2": {
+   "title": "比较合并前后的局部损失",
+   "check": [
+    "B7"
+   ],
+   "probe": "合并后还在允许范围内吗？差只涉及哪两项？",
+   "practice": "a,b≥0，证明 (1+a)(1+b)≥1+a+b。",
+   "answer": "差为 ab≥0。",
+   "transfer": "xᵢ≥0 且和不超过 1，证明 ∏(1−xᵢ)≥1−Σxᵢ。",
+   "solution": "把 a,b 合并为 a+b，仍在 [0,1]，局部乘积减少 ab，其余因子非负，反复合并。"
+  },
+  "A3": {
+   "title": "固定两阶矩看三元乘积",
+   "check": [
+    "B5",
+    "B6"
+   ],
+   "probe": "三根多项式中哪两个系数已被锁定？",
+   "practice": "x+y+z=6，平方和为 14，写出以它们为根的首一三次式。",
+   "answer": "两两积之和为 11，故为 t³−6t²+11t−xyz。",
+   "transfer": "实数 x,y,z 的和 s 与平方和 q 固定。三次幂和增加 3，乘积改变多少？",
+   "solution": "三次幂和为 s³−3s(s²−q)/2+3xyz，故乘积增加 1。"
+  },
+  "R1": {
+   "title": "切出满足原条件的较小问题",
+   "check": [
+    "B2",
+    "B7"
+   ],
+   "probe": "删去一项以后，原假设还成立吗？",
+   "practice": "从 n 个正数中删掉最小项 m，若总和为 S，怎样把剩余项的和重新化为 1？n≥2。",
+   "answer": "各除以 S−m>0。",
+   "transfer": "一排 n 个座位中任取若干不相邻的座位，可不选。设计递推并说明两个分支。",
+   "solution": "末位空时留下 n−1 位，末位选时倒数第二位必空，留下 n−2 位。f₀=1,f₁=2，n≥2 时 fₙ=fₙ₋₁+fₙ₋₂。"
+  },
+  "R2": {
+   "title": "找出递推保持的范围或量",
+   "check": [
+    "B7"
+   ],
+   "probe": "从哪一步开始？一步递推会把边界送到哪里？",
+   "practice": "a₁=1，aₙ₊₁=√(2+aₙ)，证 1≤aₙ≤2。",
+   "answer": "首项成立，区间映到 [√3,2]，仍在原区间内。",
+   "transfer": "从 (1,0) 开始，每次把 (x,y) 换成 (y,2y−x)。证明两坐标始终不同。",
+   "solution": "新差 y−(2y−x)=x−y，恒为初始差 1。"
+  },
+  "R3": {
+   "title": "从逐步取等反求数列",
+   "check": [
+    "B7"
+   ],
+   "probe": "哪些误差要同时消失？算出的首末项可行吗？",
+   "practice": "x₁=1，Σ_{k=1}³(xₖ₊₁−2xₖ)²=0，求 x₄。",
+   "answer": "三项分别零，依次 2,4,8。",
+   "transfer": "正数 x₁,…,x₄ 满足 x₁=1,x₄=27，求三个相邻后项与前项之比的和的最小值。",
+   "solution": "三个比之积为 27，和至少 9。同时取 3 得 1,3,9,27，满足首末限制。"
+  },
+  "O1": {
+   "title": "算交换差并消除逆序",
+   "check": [
+    "B5"
+   ],
+   "probe": "一次交换改变量的符号是什么？为什么能停？",
+   "practice": "a≤b，u≤v，比较 au+bv 与 av+bu。",
+   "answer": "前者减后者为 (b−a)(v−u)≥0。",
+   "transfer": "有 n 个时长不同的任务依次做，求总完成时刻最小的顺序，起点为 0 且无空闲。",
+   "solution": "相邻长 a 在短 b 前，对调使两完成时刻和减少 a−b，后续不变。每次消一逆序，最终由短到长。"
+  },
+  "O2": {
+   "title": "确认同序或反序再估乘积和",
+   "check": [
+    "B4"
+   ],
+   "probe": "两列相应差的乘积同号吗？",
+   "practice": "若 a≤b 且 u≤v，证明 2(au+bv)≥(a+b)(u+v)。",
+   "answer": "差为 (a−b)(u−v)≥0。",
+   "transfer": "正数 x₁,…,xₙ 满足 Σxᵢ=n，证明 Σxᵢ³≥Σxᵢ²。",
+   "solution": "x 与 x² 同序，nΣxᵢ³−ΣxᵢΣxᵢ²=Σ_{i<j}(xᵢ−xⱼ)(xᵢ²−xⱼ²)≥0。"
+  },
+  "O3": {
+   "title": "排序后按名次计算差值",
+   "check": [
+    "B3",
+    "B4"
+   ],
+   "probe": "第 i 项当较大者和较小者各几次？",
+   "practice": "x₁≤x₂≤x₃，求三对绝对差的和。",
+   "answer": "2x₃−2x₁。",
+   "transfer": "n 个不同整数，证明无序对距离之和至少 n(n²−1)/6。",
+   "solution": "递增排列，跨第 k 个间距的数对有 k(n−k) 个，每个间距至少 1，累加即得。"
+  },
+  "D1": {
+   "title": "换序后固定一项数贡献",
+   "check": [
+    "B4"
+   ],
+   "probe": "指定第 j 项，它在原和中出现几次？",
+   "practice": "求 a₁+(a₁+a₂)+(a₁+a₂+a₃) 中各项系数。",
+   "answer": "依次 3,2,1。",
+   "transfer": "n≥3，求所有三元子集内各元素权重和的总和，元素权重为 wᵢ。",
+   "solution": "每个元素另配两个，共 C(n−1,2) 次，故为 C(n−1,2)Σwᵢ。"
+  },
+  "D2": {
+   "title": "把最小值或距离拆成阈值贡献",
+   "check": [
+    "B4"
+   ],
+   "probe": "一个高度被谁跨过？每层应该算几次？",
+   "practice": "正整数 a,b，1≤t≤a 且 t≤b 的整数 t 有几个？",
+   "answer": "min(a,b) 个。",
+   "transfer": "非负整数 xᵢ，Nₜ 为 xᵢ≥t 的个数。用 Nₜ 表示所有无序异下标对的绝对差之和。",
+   "solution": "每对在一高一低的层贡献 1，故为 Σ_{t=1}^{max x} Nₜ(n−Nₜ)。"
+  },
+  "D3": {
+   "title": "把平方换成共同出现的有序对",
+   "check": [
+    "B4"
+   ],
+   "probe": "平方中同一点重复选要算吗？不同点又算几次？",
+   "practice": "集合有 5 个点。把其大小的平方解释成点对，对角和非对角各多少？",
+   "answer": "5 个对角，20 个非对角，合计 25。",
+   "transfer": "有限集合族 A₁,…,Aₙ，mₓ 是含 x 的集合数。求 Σ_{i,j} |Aᵢ∩Aⱼ|，包含 i=j。",
+   "solution": "按元素 x 选一对含它的有序集合指标，可重复，共 Σₓmₓ²。"
+  },
+  "E1": {
+   "title": "联立每一步的等号",
+   "check": [
+    "B7"
+   ],
+   "probe": "哪两个条件必须同时成立？",
+   "practice": "a,b>0，若 a=b 且 ab=9，求二者。",
+   "answer": "a=b=3。",
+   "transfer": "x>0，说明 (x+1/x)+(x+4/x)>6。",
+   "solution": "两项组下界分别为 2,4，取等分别要求 x=1,2，无法同时成立。"
+  },
+  "E2": {
+   "title": "检查整数重数和排列的可行性",
+   "check": [
+    "B2",
+    "B7"
+   ],
+   "probe": "等号要求的个数是整数吗？排列能闭合吗？",
+   "practice": "五个数各为 ±1，和能为 0 吗？",
+   "answer": "正项数需为 5/2，不能。",
+   "transfer": "七个实数在 [−1,2] 内且和为 0，平方和能为 14 吗？",
+   "solution": "x²≤x+2，取等只能为两端。若有 r 个 2，须 3r=7，故达不到。"
+  },
+  "E3": {
+   "title": "区分取到与逼近",
+   "check": [
+    "B7"
+   ],
+   "probe": "每个逼近点都合法吗？极限点合法吗？",
+   "practice": "0<x<1，求 x² 的上确界，能否取到？",
+   "answer": "上界 1，取 x=1−1/n，n≥2，趋于 1 但取不到。",
+   "transfer": "正数 x,y,z 的和为 1，求平方和上确界并判断是否有最大值。",
+   "solution": "平方和严格小于和的平方。取 (1−2t,t,t)，0<t<1/2，令 t 趋于 0 得 1，无最大值。"
+  },
+  "M1": {
+   "title": "拆成若干份再取均值",
+   "check": [
+    "B7"
+   ],
+   "probe": "常数要拆几份才能开方得到目标幂？",
+   "practice": "x>0，证 x³+2≥3x。",
+   "answer": "对 x³,1,1 取算术几何平均。",
+   "transfer": "正数 a,t 满足 a⁵/t⁴+4t≤15，求 a 最大值。",
+   "solution": "对 a⁵/t⁴ 和四份 t 取均值，得 5a≤15。a=t=3 可达。"
+  },
+  "M2": {
+   "title": "反推权重使指数配平",
+   "check": [
+    "B5"
+   ],
+   "probe": "各底数的指数加权后应是多少？",
+   "practice": "x>0，求权 p 使 (x²)^p(x⁻³)^(1−p)=1 对所有 x 成立。",
+   "answer": "2p−3(1−p)=0，p=3/5。",
+   "transfer": "x>0，求 2x³+3/x² 最小值。",
+   "solution": "取权 2/5 与 3/5，幂次抵消，故至少 5，x=1 取等。"
+  },
+  "M3": {
+   "title": "在子集乘积中数每个因子的指数",
+   "check": [
+    "B4"
+   ],
+   "probe": "把所有局部乘积再相乘，同一因子出现几次？",
+   "practice": "写出四个正数所有两两乘积的总乘积。",
+   "answer": "每个与另三个配对，得 (abcd)³。",
+   "transfer": "n≥3，正数 xᵢ 之积为 1。证明所有三元子集的元素乘积之和至少 C(n,3)。",
+   "solution": "每项因子出现 C(n−1,2) 次，各三元积连乘为 1，算术几何平均即得。"
+  }
+ },
+ "links": {
+  "ineq.v1.pol2001.op1": [
+   "M1"
+  ],
+  "ineq.v1.pol1995.op1": [
+   "M1"
+  ],
+  "ineq.v1.imo2012p2.op1": [
+   "M1"
+  ],
+  "ineq.v1.imo2012p2.op2": [
+   "S3"
+  ],
+  "ineq.v1.imo2012p2.op3": [
+   "E1"
+  ],
+  "ineq.v1.imo2012p2.annotated2": [
+   "S3"
+  ],
+  "ineq.v1.imo2012p2.annotated3": [
+   "E1"
+  ],
+  "ineq.v1.pol2024.op1": [
+   "M1"
+  ],
+  "ineq.v1.apmo2012.op4": [
+   "D1"
+  ],
+  "ineq.v1.zhautykov2019.op4": [
+   "E3"
+  ],
+  "ineq.v1.nordic2005.op1": [
+   "C1"
+  ],
+  "ineq.v1.imo1995p2.op3": [
+   "C1"
+  ],
+  "ineq.v1.imo1995p2.annotated3": [
+   "C1"
+  ],
+  "ineq.v1.pol1998.op2": [
+   "C4"
+  ],
+  "ineq.v1.japan2010.op1": [
+   "C2"
+  ],
+  "ineq.v1.imo2005p3.annotated2": [
+   "C2"
+  ],
+  "ineq.v1.turkey2023.op2": [
+   "C1"
+  ],
+  "ineq.v1.turkey2023.op4": [
+   "E1"
+  ],
+  "ineq.v1.turkey2023.annotated2": [
+   "C1"
+  ],
+  "ineq.v1.turkey2023.annotated4": [
+   "E1"
+  ],
+  "ineq.v1.moscow1990.op1": [
+   "C2"
+  ],
+  "ineq.v1.imosl2018.op4": [
+   "E1"
+  ],
+  "ineq.v1.csemo2017.op2": [
+   "C1"
+  ],
+  "ineq.v1.korea2005.op3": [
+   "S3"
+  ],
+  "ineq.v1.korea2005.op4": [
+   "C2"
+  ],
+  "ineq.v11.pol2020.op2": [
+   "N1"
+  ],
+  "ineq.v11.imo1974p5.op3": [
+   "E3"
+  ],
+  "ineq.v11.imo1975p1.op1": [
+   "O1"
+  ],
+  "ineq.v11.imo1975p1.op2": [
+   "O1"
+  ],
+  "ineq.v11.silk2014.op1": [
+   "O2"
+  ],
+  "ineq.v11.ctst2015.op1": [
+   "O2"
+  ],
+  "ineq.v11.russian2003.op2": [
+   "O2"
+  ],
+  "ineq.v11.balkan1984.op1": [
+   "O2"
+  ],
+  "ineq.v11.romania2022.op2": [
+   "O2"
+  ],
+  "ineq.v11.russian1978.op3": [
+   "E2"
+  ],
+  "ineq.v11.nordic1990.op1": [
+   "N1"
+  ],
+  "ineq.v11.imosl2010.op3": [
+   "E1",
+   "E2"
+  ],
+  "ineq.v11.iran2021.v23.s1.op1": [
+   "C1"
+  ],
+  "ineq.v11.cwmi2004.op2": [
+   "P3"
+  ],
+  "ineq.v11.baltic2006.op2": [
+   "E2"
+  ],
+  "ineq.v11.romania2018tst.op2": [
+   "P3"
+  ],
+  "ineq.v11.romania2018tst.op3": [
+   "E2"
+  ],
+  "ineq.v11.csemo2006.op2": [
+   "P3"
+  ],
+  "ineq.v11.cwmi2016.op1": [
+   "D1"
+  ],
+  "ineq.v11.cwmi2016.v23.s1.op1": [
+   "S1"
+  ],
+  "ineq.v11.russian2020.op3": [
+   "S3"
+  ],
+  "ineq.v12.romania2000.op2": [
+   "V3"
+  ],
+  "ineq.v12.imosl1974q4.op1": [
+   "O3"
+  ],
+  "ineq.v12.imosl1974q4.op3": [
+   "N2"
+  ],
+  "ineq.v12.imo2003p5.op1": [
+   "N2"
+  ],
+  "ineq.v12.russian2000.op2": [
+   "S1"
+  ],
+  "ineq.v12.korea2016.op1": [
+   "S2"
+  ],
+  "ineq.v12.korea2016.op2": [
+   "N3",
+   "S2"
+  ],
+  "ineq.v12.usamo2014.op3": [
+   "E1"
+  ],
+  "ineq.v12.korea2006.op2": [
+   "P2"
+  ],
+  "ineq.v12.bulgaria2009.op2": [
+   "C2"
+  ],
+  "ineq.v12.imo1983p6.op3": [
+   "E1"
+  ],
+  "ineq.v12.simon2018.op1": [
+   "D2"
+  ],
+  "ineq.v12.simon2018.op2": [
+   "D1",
+   "D3"
+  ],
+  "ineq.v12.imosl1997q19.op1": [
+   "S2"
+  ],
+  "ineq.v12.imosl1997q19.op4": [
+   "S2"
+  ],
+  "ineq.v12.gaolian2001.op2": [
+   "S1"
+  ],
+  "ineq.v12.gaolian2001.op3": [
+   "E1"
+  ],
+  "ineq.v13.gaolian2018.op2": [
+   "A2"
+  ],
+  "ineq.v13.gaolian2018.op3": [
+   "A2",
+   "E1"
+  ],
+  "ineq.v13.ctst2010p1.op3": [
+   "R1"
+  ],
+  "ineq.v13.polish2021.op2": [
+   "R1"
+  ],
+  "ineq.v13.cgmo2015.op2": [
+   "C2"
+  ],
+  "ineq.v13.romania1999.op2": [
+   "N1"
+  ],
+  "ineq.v13.russian2007.op3": [
+   "R3"
+  ],
+  "ineq.v13.cwmi2018p2.op3": [
+   "A2"
+  ],
+  "ineq.v13.cmo2012p4.op1": [
+   "O3"
+  ],
+  "ineq.v13.cmo2012p4.op2": [
+   "A1"
+  ],
+  "ineq.v13.baltic1997.op1": [
+   "N2"
+  ],
+  "ineq.v13.cps2001.op3": [
+   "E1"
+  ],
+  "ineq.v13.german2015.op1": [
+   "N1"
+  ],
+  "ineq.v14.romania2016.op3": [
+   "A2"
+  ],
+  "ineq.v14.cwmi2017p8.op2": [
+   "R1"
+  ],
+  "ineq.v14.ctst2017p2.op3": [
+   "R1"
+  ],
+  "ineq.v14.cmo2017p6.op3": [
+   "A2"
+  ],
+  "ineq.v14.cmo2017p6.op6": [
+   "A1"
+  ],
+  "ineq.v14.japan2008p12.op1": [
+   "O1"
+  ],
+  "ineq.v14.romania2012.op2": [
+   "V3"
+  ],
+  "ineq.v14.apmo2002p1.op3": [
+   "E2"
+  ],
+  "ineq.v14.miklos1953.op2": [
+   "V1"
+  ],
+  "ineq.v15.imosl1998a1.op2": [
+   "M3"
+  ],
+  "ineq.v15.open2392013.op1": [
+   "M2"
+  ],
+  "ineq.v15.open2392013.op2": [
+   "D1",
+   "M3"
+  ],
+  "ineq.v15.open2392013.op3": [
+   "E1"
+  ],
+  "ineq.v15.imosl2020a3.op2": [
+   "E1"
+  ],
+  "ineq.v15.usamo2018p1.op3": [
+   "E1"
+  ],
+  "ineq.v15.turkey2006p4.op2": [
+   "D1"
+  ],
+  "ineq.v16.korea2024.op3": [
+   "E2"
+  ],
+  "ineq.v16.polish1999.op1": [
+   "D2"
+  ],
+  "ineq.v16.cgmo2018p5.op2": [
+   "M2"
+  ],
+  "ineq.v17.putnam1984.op3": [
+   "E1"
+  ],
+  "ineq.v17.iran2006a5.op1": [
+   "N1"
+  ],
+  "ineq.v18.csemo2014p4.op4": [
+   "R1"
+  ],
+  "ineq.v18.romania2021p10.op2": [
+   "S1"
+  ],
+  "ineq.v18.imosl2015a1.op1": [
+   "S3"
+  ],
+  "ineq.v18.romania2012p15.op2": [
+   "M2"
+  ],
+  "ineq.v18.vietnam1980p6.op2": [
+   "E1"
+  ],
+  "ineq.v18.polish2017p6.op3": [
+   "N1"
+  ],
+  "ineq.v18.moscow1990p1.op2": [
+   "E3"
+  ],
+  "ineq.v18.balkan2016p1.op3": [
+   "F1"
+  ],
+  "discovery.lecture24.inequality_training.150.proof.01.op1": [
+   "C2"
+  ],
+  "discovery.lingyu-ineq.081.op2": [
+   "S1",
+   "S2"
+  ],
+  "discovery.basic-ineq.222.op1": [
+   "C2"
+  ],
+  "discovery.basic-ineq.222.op2": [
+   "D1"
+  ],
+  "discovery.basic-ineq.212.op1": [
+   "C1"
+  ],
+  "discovery.basic-ineq.212.op2": [
+   "D1"
+  ],
+  "discovery.yipai-algebra.095.op1": [
+   "P2"
+  ],
+  "discovery.yipai-algebra.095.op2": [
+   "O3"
+  ],
+  "discovery.yipai-algebra.096.op1": [
+   "S4"
+  ],
+  "discovery.yipai-algebra.097.op1": [
+   "S4"
+  ],
+  "discovery.complex-poly-l6.005.op1": [
+   "F3"
+  ],
+  "discovery.complex-poly-l6.006.op1": [
+   "P1"
+  ],
+  "discovery.complex-poly-l6.006.op2": [
+   "P1"
+  ],
+  "discovery.lecture24.inequality_training.149.proof.01.op2": [
+   "C1"
+  ],
+  "discovery.lecture24.complex61_80.068.proof.01.op2": [
+   "C2"
+  ],
+  "discovery.lecture24.functional.004.proof.01.op3": [
+   "F1"
+  ],
+  "discovery.lecture24.functional.024.proof.01.op2": [
+   "F3"
+  ],
+  "discovery.lecture24.functional.036.proof.01.op1": [
+   "F2"
+  ],
+  "discovery.lecture24.functional.036.proof.01.op2": [
+   "F2"
+  ],
+  "discovery.lecture24.functional.036.proof.01.op3": [
+   "F3"
+  ],
+  "discovery.lecture24.inequality_training.142.proof.01.op1": [
+   "N1"
+  ],
+  "discovery.basic-ineq.190.op1": [
+   "M2"
+  ],
+  "discovery.basic-ineq.190.op3": [
+   "E1"
+  ],
+  "discovery.basic-ineq.206.op2": [
+   "C2"
+  ],
+  "discovery.lingyu-ineq.094.op1": [
+   "C2"
+  ],
+  "discovery.lingyu-ineq.094.op2": [
+   "C2"
+  ],
+  "discovery.yipai-algebra.091.op1": [
+   "P3"
+  ],
+  "discovery.yipai-algebra.091.op3": [
+   "P1"
+  ],
+  "discovery.lecture24.functional.007.proof.01.op2": [
+   "F2"
+  ],
+  "discovery.basic-ineq.162.op1": [
+   "V3"
+  ],
+  "discovery.basic-ineq.162.op3": [
+   "E2"
+  ],
+  "discovery.basic-ineq.185.op1": [
+   "C1"
+  ],
+  "discovery.lingyu-ineq.093.op1": [
+   "S3"
+  ],
+  "discovery.lingyu-ineq.099.op2": [
+   "D1"
+  ],
+  "discovery.lingyu-ineq.099.op3": [
+   "E1"
+  ],
+  "discovery.lecture24.complex61_80.062.proof.01.op1": [
+   "N2"
+  ],
+  "discovery.lecture24.complex61_80.062.proof.01.op2": [
+   "C2",
+   "N2"
+  ],
+  "discovery.lecture24.complex61_80.062.proof.01.op3": [
+   "C2"
+  ],
+  "discovery.lecture24.inequality_training.141.proof.01.op2": [
+   "C1"
+  ],
+  "discovery.lecture24.inequality_training.141.proof.01.op3": [
+   "E1"
+  ],
+  "discovery.basic-ineq.218.op2": [
+   "C1"
+  ],
+  "discovery.basic-ineq.220.op1": [
+   "O3"
+  ],
+  "discovery.lecture24.algebra100.082.proof.01.op1": [
+   "N1"
+  ],
+  "discovery.lecture24.functional.032.proof.01.op2": [
+   "F2"
+  ],
+  "discovery.lecture24.inequality_training.143.proof.01.op1": [
+   "M2"
+  ],
+  "discovery.lecture24.inequality_training.144.proof.01.op1": [
+   "M2"
+  ],
+  "discovery.yipai-algebra.092.op1": [
+   "P1"
+  ],
+  "discovery.yipai-algebra.092.op3": [
+   "P1"
+  ],
+  "discovery.complex-poly-l6.008.op1": [
+   "P1"
+  ],
+  "discovery.lecture24.algebra100.021.proof.01.op1": [
+   "N1"
+  ],
+  "discovery.lecture24.algebra100.025.proof.01.op2": [
+   "C2"
+  ],
+  "discovery.lecture24.algebra100.025.proof.01.op3": [
+   "D1"
+  ],
+  "discovery.lecture24.algebra100.036.proof.01.op1": [
+   "M3"
+  ],
+  "discovery.lecture24.algebra100.036.proof.01.op2": [
+   "M3"
+  ],
+  "discovery.lecture24.algebra100.036.proof.01.op3": [
+   "D1"
+  ],
+  "discovery.basic-ineq.211.op2": [
+   "E1"
+  ],
+  "discovery.basic-ineq.215.op1": [
+   "M1"
+  ],
+  "discovery.basic-ineq.215.op2": [
+   "M1"
+  ],
+  "discovery.lecture24.algebra100.040.proof.01.op2": [
+   "R2"
+  ],
+  "discovery.lecture24.algebra100.073.proof.01.op1": [
+   "M2"
+  ],
+  "discovery.lecture24.functional.038.proof.01.op2": [
+   "F3"
+  ],
+  "discovery.basic-ineq.161.op2": [
+   "C2"
+  ],
+  "discovery.lingyu-ineq.080.op1": [
+   "O3"
+  ],
+  "discovery.basic-ineq.176.op1": [
+   "S3"
+  ],
+  "discovery.basic-ineq.176.op2": [
+   "S3"
+  ],
+  "discovery.complex-poly-l6.002.op2": [
+   "P1",
+   "S4"
+  ],
+  "discovery.basic-ineq.166.op2": [
+   "R2"
+  ],
+  "discovery.basic-ineq.173.op1": [
+   "C1"
+  ],
+  "discovery.basic-ineq.173.op2": [
+   "D1"
+  ],
+  "discovery.basic-ineq.183.op2": [
+   "V2"
+  ],
+  "discovery.basic-ineq.184.op1": [
+   "C1"
+  ],
+  "discovery.basic-ineq.207.op2": [
+   "O1"
+  ],
+  "discovery.lingyu-ineq.076.op2": [
+   "S3"
+  ],
+  "discovery.lingyu-ineq.078.op1": [
+   "M3"
+  ],
+  "discovery.lingyu-ineq.078.op2": [
+   "M1"
+  ],
+  "discovery.lecture24.functional.009.proof.01.op1": [
+   "N1"
+  ],
+  "discovery.lecture24.functional.017.proof.01.op1": [
+   "F3"
+  ],
+  "discovery.lecture24.functional.017.proof.01.op2": [
+   "F1"
+  ],
+  "discovery.lecture24.functional.034.proof.01.op1": [
+   "F1"
+  ],
+  "discovery.lecture24.functional.030.proof.01.op1": [
+   "F3"
+  ],
+  "discovery.lecture24.polynomial.058.proof.01.op3": [
+   "C4"
+  ],
+  "discovery.lecture24.functional.008.proof.01.op3": [
+   "P4"
+  ],
+  "discovery.lecture24.functional.003.proof.01.op1": [
+   "F1"
+  ],
+  "discovery.lecture24.functional.012.proof.01.op1": [
+   "F2"
+  ],
+  "discovery.basic-ineq.210.proof.01.op2": [
+   "C4"
+  ],
+  "discovery.algebra-four-202611.001.proof.01.op1": [
+   "S4"
+  ],
+  "discovery.algebra-four-202611.002.proof.01.op1": [
+   "V3"
+  ],
+  "discovery.algebra-four-202611.004.proof.01.op1": [
+   "A3"
+  ],
+  "discovery.algebra100.041.proof.01.op2": [
+   "V2"
+  ],
+  "discovery.algebra100.098.proof.01.op1": [
+   "V1"
+  ],
+  "discovery.yipai-algebra.094.proof.01.op1": [
+   "P2"
+  ],
+  "discovery.yipai-algebra.094.proof.01.op2": [
+   "C2"
+  ],
+  "discovery.algebra100.097.op1": [
+   "A1"
+  ],
+  "discovery.algebra100.097.op3": [
+   "V1"
+  ],
+  "discovery.basic-ineq.172.op2": [
+   "O2"
+  ],
+  "discovery.basic-ineq.172.op3": [
+   "O1"
+  ],
+  "discovery.basic-ineq.182.op2": [
+   "D1"
+  ],
+  "discovery.basic-ineq.182.op3": [
+   "O2"
+  ],
+  "discovery.lingyu-ineq.077.op3": [
+   "E3",
+   "O2"
+  ],
+  "discovery.lingyu-ineq.083.op2": [
+   "M1"
+  ],
+  "discovery.lingyu-ineq.083.op3": [
+   "R3"
+  ],
+  "discovery.yipai-algebra.093.op3": [
+   "P1"
+  ],
+  "discovery.yipai-algebra.099.op2": [
+   "F3"
+  ],
+  "discovery.lecture24.algebra100.002.proof.01.op2": [
+   "V2"
+  ],
+  "discovery.lecture24.algebra100.002.proof.01.op3": [
+   "E1"
+  ],
+  "discovery.lecture24.algebra100.010.proof.01.op3": [
+   "N1"
+  ],
+  "discovery.lecture24.algebra100.017.proof.01.op2": [
+   "P2"
+  ],
+  "discovery.lecture24.algebra100.027.proof.01.op1": [
+   "S4"
+  ],
+  "discovery.lecture24.algebra100.051.proof.01.op3": [
+   "C2",
+   "N2"
+  ],
+  "discovery.lecture24.algebra100.068.proof.01.op2": [
+   "S4"
+  ],
+  "discovery.lecture24.algebra100.068.proof.01.op3": [
+   "S4"
+  ],
+  "discovery.lecture24.algebra100.070.proof.01.op1": [
+   "N3"
+  ],
+  "discovery.lecture24.algebra100.070.proof.01.op3": [
+   "C2"
+  ],
+  "discovery.lecture24.algebra100.079.proof.01.op3": [
+   "E3"
+  ],
+  "discovery.lecture24.complex61_80.063.proof.01.op3": [
+   "E1"
+  ],
+  "discovery.lecture24.complex61_80.065.proof.01.op1": [
+   "N1"
+  ],
+  "discovery.lecture24.complex61_80.066.proof.01.op2": [
+   "V3"
+  ],
+  "discovery.lecture24.complex61_80.067.proof.01.op3": [
+   "E1"
+  ],
+  "discovery.lecture24.complex61_80.072.proof.01.op2": [
+   "N2"
+  ],
+  "discovery.lecture24.complex61_80.076.proof.01.op2": [
+   "M1"
+  ],
+  "discovery.lecture24.complex61_80.076.proof.01.op3": [
+   "E1"
+  ],
+  "discovery.lecture24.complex61_80.077.proof.01.op3": [
+   "A2"
+  ],
+  "discovery.lecture24.complex61_80.079.proof.01.op1": [
+   "P1"
+  ],
+  "discovery.lecture24.complex61_80.079.proof.01.op2": [
+   "P1"
+  ],
+  "discovery.lecture24.complex61_80.080.proof.01.op2": [
+   "M2"
+  ],
+  "discovery.lecture24.complex61_80.080.proof.01.op3": [
+   "P4"
+  ],
+  "discovery.lecture24.inequality_training.131.proof.01.op2": [
+   "O2"
+  ],
+  "discovery.lecture24.inequality_training.148.proof.01.op2": [
+   "C1"
+  ],
+  "discovery.lecture24.algebra100.024.proof.01.op2": [
+   "D1",
+   "D3"
+  ],
+  "discovery.lecture24.algebra100.062.proof.01.op3": [
+   "S3"
+  ],
+  "discovery.lecture24.algebra100.077.proof.01.op1": [
+   "C2"
+  ],
+  "discovery.lecture24.algebra100.077.proof.01.op2": [
+   "S3"
+  ],
+  "discovery.lecture24.algebra100.077.proof.01.op3": [
+   "S1"
+  ],
+  "discovery.lecture24.algebra100.080.proof.01.op1": [
+   "D2",
+   "S2"
+  ],
+  "discovery.lecture24.algebra100.029.proof.01.op1": [
+   "A1",
+   "A2"
+  ],
+  "discovery.lecture24.algebra100.013.proof.01.op3": [
+   "V1",
+   "V2"
+  ],
+  "discovery.wang400.v1.007.proof.01.op2": [
+   "M2"
+  ],
+  "discovery.wang400.v1.015.proof.01.op1": [
+   "D1"
+  ],
+  "discovery.wang400.v1.017.proof.01.op2": [
+   "C2"
+  ],
+  "discovery.wang400.v1.024.proof.01.op2": [
+   "S4"
+  ],
+  "discovery.wang400.v1.045.proof.01.op1": [
+   "O3"
+  ],
+  "discovery.wang400.v1.087.proof.01.op2": [
+   "E1"
+  ],
+  "discovery.wang400.v1.020.proof.01.op2": [
+   "D1"
+  ],
+  "discovery.wang400.v3.074.proof.01.op1": [
+   "S1"
+  ],
+  "discovery.wang400.v3.074.proof.01.op2": [
+   "N2"
+  ],
+  "discovery.wang400.v3.098.proof.01.op1": [
+   "D2"
+  ],
+  "discovery.wang400.v4.055.proof.01.op1": [
+   "D1",
+   "D3"
+  ],
+  "discovery.wang400.v1.019.proof.01.op2": [
+   "D1"
+  ],
+  "discovery.wang400.v2.032.proof.01.op2": [
+   "C1"
+  ],
+  "discovery.wang400.v2.081.proof.01.op2": [
+   "C1",
+   "C4"
+  ],
+  "discovery.wang400.v3.014.proof.01.op1": [
+   "O2"
+  ],
+  "discovery.wang400.v4.062.proof.01.op1": [
+   "D1"
+  ],
+  "discovery.wang400.v4.078.proof.01.op2": [
+   "N2"
+  ],
+  "discovery.wang400.v1.031.proof.01.op1": [
+   "D1"
+  ],
+  "discovery.wang400.v1.031.proof.01.op2": [
+   "O2"
+  ],
+  "discovery.wang400.v1.034.proof.01.op2": [
+   "O2"
+  ],
+  "discovery.wang400.v1.047.proof.01.op1": [
+   "N2"
+  ],
+  "discovery.wang400.v1.048.proof.01.op1": [
+   "V2"
+  ],
+  "discovery.wang400.v1.067.proof.01.op2": [
+   "P3"
+  ],
+  "discovery.wang400.v1.072.proof.01.op2": [
+   "R2"
+  ],
+  "discovery.wang400.v1.074.proof.01.op1": [
+   "P2"
+  ],
+  "discovery.wang400.v1.077.proof.01.op1": [
+   "V2"
+  ],
+  "discovery.wang400.v1.078.proof.01.op1": [
+   "V3"
+  ],
+  "discovery.wang400.v1.084.proof.01.op2": [
+   "S3"
+  ],
+  "discovery.wang400.v2.003.proof.01.op2": [
+   "V3"
+  ],
+  "discovery.wang400.v2.007.proof.01.op1": [
+   "C2"
+  ],
+  "discovery.wang400.v2.014.proof.01.op1": [
+   "N2"
+  ],
+  "discovery.wang400.v2.014.proof.01.op2": [
+   "C3"
+  ],
+  "discovery.wang400.v2.018.proof.01.op1": [
+   "D3"
+  ],
+  "discovery.wang400.v2.018.proof.01.op2": [
+   "C4"
+  ],
+  "discovery.wang400.v2.030.proof.01.op2": [
+   "C2"
+  ],
+  "discovery.wang400.v2.060.proof.01.op1": [
+   "N2"
+  ],
+  "discovery.wang400.v2.062.proof.01.op2": [
+   "S1"
+  ],
+  "discovery.wang400.v2.084.proof.01.op1": [
+   "S1"
+  ],
+  "discovery.wang400.v2.084.proof.01.op2": [
+   "C2",
+   "N2"
+  ],
+  "discovery.wang400.v3.002.proof.01.op1": [
+   "E1"
+  ],
+  "discovery.wang400.v3.002.proof.01.op2": [
+   "R2"
+  ],
+  "discovery.wang400.v3.003.proof.01.op2": [
+   "R3"
+  ],
+  "discovery.wang400.v3.008.proof.01.op2": [
+   "M1"
+  ],
+  "discovery.wang400.v3.018.proof.01.op1": [
+   "N2",
+   "N3"
+  ],
+  "discovery.wang400.v3.049.proof.01.op1": [
+   "S1"
+  ],
+  "discovery.wang400.v3.087.proof.01.op1": [
+   "R2"
+  ],
+  "discovery.wang400.v4.010.proof.01.op1": [
+   "S3"
+  ],
+  "discovery.wang400.v4.025.proof.01.op2": [
+   "A2"
+  ],
+  "discovery.wang400.v4.046.proof.01.op1": [
+   "N3"
+  ],
+  "discovery.wang400.v4.047.proof.01.op1": [
+   "D2"
+  ],
+  "discovery.wang400.v4.067.proof.01.op1": [
+   "S3"
+  ],
+  "discovery.wang400.v1.026.proof.01.op2": [
+   "A2"
+  ],
+  "discovery.wang400.v1.046.proof.01.op2": [
+   "V3"
+  ],
+  "discovery.wang400.v1.050.proof.01.op1": [
+   "M3"
+  ],
+  "discovery.wang400.v1.057.proof.01.op1": [
+   "V1"
+  ],
+  "discovery.wang400.v1.059.proof.01.op1": [
+   "N3"
+  ],
+  "discovery.wang400.v1.059.proof.01.op2": [
+   "V2"
+  ],
+  "discovery.wang400.v1.076.proof.01.op2": [
+   "V1"
+  ],
+  "discovery.wang400.v1.099.proof.01.op1": [
+   "C2"
+  ],
+  "discovery.wang400.v2.017.proof.01.op2": [
+   "N3"
+  ],
+  "discovery.wang400.v2.028.proof.01.op1": [
+   "D1"
+  ],
+  "discovery.wang400.v2.028.proof.01.op2": [
+   "C2"
+  ],
+  "discovery.wang400.v2.036.proof.01.op2": [
+   "C2"
+  ],
+  "discovery.wang400.v2.043.proof.01.op1": [
+   "N1"
+  ],
+  "discovery.wang400.v2.052.proof.01.op1": [
+   "D1",
+   "D2"
+  ],
+  "discovery.wang400.v2.053.proof.01.op1": [
+   "R3"
+  ],
+  "discovery.wang400.v2.056.proof.01.op2": [
+   "S1"
+  ],
+  "discovery.wang400.v2.069.proof.01.op2": [
+   "V2"
+  ],
+  "discovery.wang400.v2.077.proof.01.op2": [
+   "S3"
+  ],
+  "discovery.wang400.v3.015.proof.01.op1": [
+   "S1",
+   "S2"
+  ],
+  "discovery.wang400.v3.032.proof.01.op2": [
+   "D1"
+  ],
+  "discovery.wang400.v3.035.proof.01.op1": [
+   "N2"
+  ],
+  "discovery.wang400.v3.050.proof.01.op2": [
+   "S1"
+  ],
+  "discovery.wang400.v3.070.proof.01.op1": [
+   "D2"
+  ],
+  "discovery.wang400.v3.073.proof.01.op1": [
+   "D1"
+  ],
+  "discovery.wang400.v3.096.proof.01.op1": [
+   "R3"
+  ],
+  "discovery.wang400.v4.011.proof.01.op1": [
+   "V1"
+  ],
+  "discovery.wang400.v4.037.proof.01.op1": [
+   "S1"
+  ],
+  "discovery.wang400.v4.041.proof.01.op1": [
+   "D2"
+  ],
+  "discovery.wang400.v4.050.proof.01.op1": [
+   "N3"
+  ],
+  "discovery.wang400.v4.056.proof.01.op2": [
+   "N1"
+  ],
+  "discovery.wang400.v4.081.proof.01.op2": [
+   "D1"
+  ],
+  "discovery.wang400.v1.037.proof.01.op1": [
+   "M2"
+  ],
+  "discovery.wang400.v1.054.proof.01.op1": [
+   "N3"
+  ],
+  "discovery.wang400.v1.071.proof.01.op2": [
+   "S3"
+  ],
+  "discovery.wang400.v1.079.proof.01.op1": [
+   "V3"
+  ],
+  "discovery.wang400.v1.079.proof.01.op2": [
+   "M1"
+  ],
+  "discovery.wang400.v1.081.proof.01.op1": [
+   "S3"
+  ],
+  "discovery.wang400.v1.081.proof.01.op2": [
+   "E2"
+  ],
+  "discovery.wang400.v1.090.proof.01.op2": [
+   "A1"
+  ],
+  "discovery.wang400.v2.011.proof.01.op1": [
+   "S1"
+  ],
+  "discovery.wang400.v2.033.proof.01.op1": [
+   "V3"
+  ],
+  "discovery.wang400.v2.033.proof.01.op2": [
+   "D2"
+  ],
+  "discovery.wang400.v2.037.proof.01.op1": [
+   "N1"
+  ],
+  "discovery.wang400.v2.037.proof.01.op2": [
+   "C3"
+  ],
+  "discovery.wang400.v2.045.proof.01.op2": [
+   "E3"
+  ],
+  "discovery.wang400.v2.054.proof.01.op1": [
+   "N1"
+  ],
+  "discovery.wang400.v2.058.proof.01.op1": [
+   "S2"
+  ],
+  "discovery.wang400.v2.061.proof.01.op1": [
+   "P4"
+  ],
+  "discovery.wang400.v2.082.proof.01.op2": [
+   "P4"
+  ],
+  "discovery.wang400.v2.100.proof.01.op2": [
+   "O3"
+  ],
+  "discovery.wang400.v3.007.proof.01.op2": [
+   "P4"
+  ],
+  "discovery.wang400.v3.017.proof.01.op2": [
+   "C2"
+  ],
+  "discovery.wang400.v3.040.proof.01.op2": [
+   "A2"
+  ],
+  "discovery.wang400.v3.047.proof.01.op2": [
+   "F3"
+  ],
+  "discovery.wang400.v3.048.proof.01.op2": [
+   "V3"
+  ],
+  "discovery.wang400.v3.052.proof.01.op2": [
+   "P2"
+  ],
+  "discovery.wang400.v3.054.proof.01.op2": [
+   "V1"
+  ],
+  "discovery.wang400.v3.058.proof.01.op2": [
+   "N2"
+  ],
+  "discovery.wang400.v3.067.proof.01.op2": [
+   "S3"
+  ],
+  "discovery.wang400.v3.071.proof.01.op2": [
+   "M3"
+  ],
+  "discovery.wang400.v3.093.proof.01.op1": [
+   "C1"
+  ],
+  "discovery.wang400.v3.093.proof.01.op2": [
+   "R3"
+  ],
+  "discovery.wang400.v3.097.proof.01.op2": [
+   "V1"
+  ],
+  "discovery.wang400.v4.017.proof.01.op2": [
+   "E1"
+  ],
+  "discovery.wang400.v4.023.proof.01.op1": [
+   "N1"
+  ],
+  "discovery.wang400.v4.060.proof.01.op2": [
+   "S1",
+   "V1"
+  ],
+  "discovery.wang400.v4.087.proof.01.op1": [
+   "D1",
+   "D3"
+  ],
+  "discovery.wang400.v2.012.proof.01.op1": [
+   "A1",
+   "A2"
+  ],
+  "discovery.wang400.v2.021.proof.01.op1": [
+   "D1",
+   "D2",
+   "O3"
+  ],
+  "discovery.wang400.v2.027.proof.01.op1": [
+   "O2"
+  ],
+  "discovery.wang400.v2.042.proof.01.op1": [
+   "V1"
+  ],
+  "discovery.wang400.v2.042.proof.01.op2": [
+   "V3"
+  ],
+  "discovery.wang400.v2.044.proof.01.op1": [
+   "N1"
+  ],
+  "discovery.wang400.v2.055.proof.01.op2": [
+   "C1"
+  ],
+  "discovery.wang400.v2.093.proof.01.op1": [
+   "D2"
+  ],
+  "discovery.wang400.v3.011.proof.01.op2": [
+   "S1"
+  ],
+  "discovery.wang400.v3.024.proof.01.op1": [
+   "N1",
+   "N2"
+  ],
+  "discovery.wang400.v3.044.proof.01.op1": [
+   "N1"
+  ],
+  "discovery.wang400.v3.056.proof.01.op2": [
+   "S3"
+  ],
+  "discovery.wang400.v3.075.proof.01.op2": [
+   "R1"
+  ],
+  "discovery.wang400.v3.080.proof.01.op1": [
+   "N2",
+   "S2"
+  ],
+  "discovery.wang400.v3.090.proof.01.op1": [
+   "N1"
+  ],
+  "discovery.wang400.v3.091.proof.01.op2": [
+   "C1",
+   "C3"
+  ],
+  "discovery.wang400.v3.100.proof.01.op1": [
+   "D1"
+  ],
+  "discovery.wang400.v4.004.proof.01.op2": [
+   "A1",
+   "A2"
+  ],
+  "discovery.wang400.v4.008.proof.01.op2": [
+   "P3"
+  ],
+  "discovery.wang400.v4.013.proof.01.op1": [
+   "C3"
+  ],
+  "discovery.wang400.v4.014.proof.01.op2": [
+   "P3"
+  ],
+  "discovery.wang400.v4.022.proof.01.op1": [
+   "D1"
+  ],
+  "discovery.wang400.v4.032.proof.01.op2": [
+   "E3"
+  ],
+  "discovery.wang400.v4.043.proof.01.op2": [
+   "D2"
+  ],
+  "discovery.wang400.v4.045.proof.01.op2": [
+   "C2"
+  ],
+  "discovery.wang400.v4.051.proof.01.op2": [
+   "R2"
+  ],
+  "discovery.wang400.v4.076.proof.01.op2": [
+   "P1"
+  ],
+  "discovery.wang400.v4.099.proof.01.op1": [
+   "N3"
+  ],
+  "discovery.wang400.v2.015.proof.01.op2": [
+   "R1"
+  ],
+  "discovery.wang400.v2.050.proof.01.op2": [
+   "E3"
+  ],
+  "discovery.wang400.v2.057.proof.01.op1": [
+   "V1"
+  ],
+  "discovery.wang400.v2.057.proof.01.op2": [
+   "D1"
+  ],
+  "discovery.wang400.v3.027.proof.01.op1": [
+   "A3"
+  ],
+  "discovery.wang400.v3.027.proof.01.op2": [
+   "M1"
+  ],
+  "discovery.wang400.v3.038.proof.01.op2": [
+   "D2"
+  ],
+  "discovery.wang400.v3.045.proof.01.op2": [
+   "A1"
+  ],
+  "discovery.wang400.v3.051.proof.01.op1": [
+   "D2"
+  ],
+  "discovery.wang400.v3.072.proof.01.op2": [
+   "E1"
+  ],
+  "discovery.wang400.v3.092.proof.01.op1": [
+   "C3"
+  ],
+  "discovery.wang400.v3.092.proof.01.op2": [
+   "V1"
+  ],
+  "discovery.wang400.v4.005.proof.01.op2": [
+   "R1"
+  ],
+  "discovery.wang400.v4.027.proof.01.op2": [
+   "A1"
+  ],
+  "discovery.wang400.v4.068.proof.01.op1": [
+   "A3"
+  ],
+  "discovery.wang400.v4.086.proof.01.op2": [
+   "E3"
+  ]
+ }
+}

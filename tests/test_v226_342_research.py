@@ -51,7 +51,7 @@ class V226342ResearchTests(unittest.TestCase):
 
     def test_manifest_counts(self):
         m = json.loads(ROOT_MANIFEST.read_text(encoding="utf-8"))
-        self.assertEqual(m["version"], "2.50.0")
+        self.assertEqual(m["version"], "2.60.0")
         self.assertEqual(m["counts"]["lecture_import_cases"], 342)
         self.assertEqual(m["counts"]["lecture_import_trusted_proofs"], 270)
         self.assertEqual(m["counts"]["lecture_discovery_records"], 282)

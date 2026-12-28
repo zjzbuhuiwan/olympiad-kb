@@ -297,6 +297,56 @@ def run(mode: str = "dev"):
         pricing.verify()
     except (KeyError, ValueError, OSError, TypeError, IndexError, ArithmeticError) as exc:
         errors.append("pricing: " + str(exc))
+    from . import adjacent
+    try:
+        adjacent.verify()
+    except (KeyError, ValueError, OSError, TypeError, IndexError, AttributeError) as exc:
+        errors.append("adjacent: " + str(exc))
+    from . import ladder
+    try:
+        ladder.verify()
+    except (KeyError, ValueError, OSError, TypeError, IndexError, AttributeError) as exc:
+        errors.append("ladder: " + str(exc))
+    from . import execution
+    try:
+        execution.verify()
+    except (KeyError, ValueError, OSError, TypeError, IndexError, AttributeError) as exc:
+        errors.append("execution: " + str(exc))
+    from . import split
+    try:
+        split.verify()
+    except (KeyError, ValueError, OSError, TypeError, IndexError, AttributeError) as exc:
+        errors.append("split: " + str(exc))
+    from . import organize
+    try:
+        organize.verify()
+    except (KeyError, ValueError, OSError, TypeError, IndexError, AttributeError) as exc:
+        errors.append("organize: " + str(exc))
+    from . import bridge
+    try:
+        bridge.verify()
+    except (KeyError, ValueError, OSError, TypeError, IndexError, AttributeError) as exc:
+        errors.append("bridge: " + str(exc))
+    from . import steps
+    try:
+        steps.verify()
+    except (KeyError, ValueError, OSError, TypeError, IndexError, AttributeError) as exc:
+        errors.append("steps: " + str(exc))
+    from . import decisions
+    try:
+        decisions.verify()
+    except (KeyError, ValueError, OSError, TypeError, IndexError, AttributeError) as exc:
+        errors.append("decisions: " + str(exc))
+    from . import genesis
+    try:
+        genesis.verify()
+    except (KeyError, ValueError, OSError, TypeError, IndexError, AttributeError) as exc:
+        errors.append("genesis: " + str(exc))
+    from . import direction
+    try:
+        direction.verify()
+    except (KeyError, ValueError, OSError, TypeError, IndexError, AttributeError) as exc:
+        errors.append("direction: " + str(exc))
     _cv = collection_stage.verify()
     if not _cv["ok"]:
         errors.extend("staged collection: " + e for e in _cv["errors"][:20])

@@ -1,5 +1,5 @@
 {
-  "version": "2.50.0",
+  "version": "2.60.0",
   "created": "2026-12-25",
   "status": "AI-proposed controlled vocabulary; not independently reviewed",
   "note": "原始 record.tags 保留。canonical_tags 是合并同义/近义检索词后的受控词；tag_themes 是更粗的主题层。kind: knowledge/theory, object, operation, discovery, obligation, boundary, specific(未强行归类的叶节点).",

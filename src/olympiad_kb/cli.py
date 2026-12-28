@@ -19,6 +19,16 @@ import sys
 from . import paths, store, version
 
 GROUPS = {
+    "direction": "olympiad_kb.direction",
+    "genesis": "olympiad_kb.genesis",
+    "decisions": "olympiad_kb.decisions",
+    "steps": "olympiad_kb.steps",
+    "bridge": "olympiad_kb.bridge",
+    "organize": "olympiad_kb.organize",
+    "split": "olympiad_kb.split",
+    "execution": "olympiad_kb.execution",
+    "ladder": "olympiad_kb.ladder",
+    "adjacent": "olympiad_kb.adjacent",
     "pricing": "olympiad_kb.pricing",
     "coach": "olympiad_kb.coach",
     "algebra": "olympiad_kb.algebra",
@@ -40,7 +50,17 @@ Usage: python3 kb.py <group> [args...]
 
 Groups:
   coach      解完题后备课（search / source / lesson / paper / report / observe）
-  pricing    七分制估分（anchors / slots / fit / estimate / report / cases / verify）
+  direction  Z036 四版盲测（prompt / show / report / verify）
+  genesis    对象生成（question / show / report / table / weights / plan / verify）
+  decisions  解题决策（show / next / table / report / plan / lab / cover / analyze / verify）
+  steps      跨题操作（case / examples / path / plan / card / report / trial / verify）
+  bridge     分步练习（key / card / diagnose / sheet / generate / check / replay / verify）
+  organize   六版试验（paper / reveal / variants / key / report / card / classroom / verify）
+  split      四版试验（paper / reveal / variants / key / pilot / report / template / analyze / verify）
+  execution  计算负担与难度估计（list / show / report / verify）
+  ladder     200 题参照（list / show / paper / key / grade / report / trial / compare / verify）
+  adjacent   四科相邻锚题（list / show / paper / key / grade / verify）
+  pricing    七分制估分（anchors / slots / fit / estimate / band / report / cases / verify）
   problems   考题库：search-problems / get-problem / similar-problems / scope-evidence / catalog
   difficulty 评分审查与候选锚题（summary / anchors / audit / scale / pilot）
   transfer   代数迁移盲测（paper / parent / key / results / review）

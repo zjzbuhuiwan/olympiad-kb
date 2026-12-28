@@ -1,0 +1,306 @@
+[
+  {
+    "id": "F01",
+    "method": "插值法",
+    "construction": "把 $k^2$ 换成 $x$，构造 $P(x)=x\\prod_{i=1}^5(x+i)\\big(\\sum_{j=1}^5 a_j/(x+j)-1/x\\big)$。",
+    "first": "把五个数据点变成同一多项式的根",
+    "remaining": "用次数和常数项定倍数，再还原目标值",
+    "prompt": "你能用一个在五个已知位置同时为零的式子，把五个未知数一起消掉吗？",
+    "annotation_origin": "AI",
+    "teaching_review": "hypothesis",
+    "student_evidence": null,
+    "math_review": "ai_self_check",
+    "arms": "CEDF",
+    "order": [
+      10,
+      8,
+      9,
+      3
+    ]
+  },
+  {
+    "id": "F02",
+    "method": "容斥原理",
+    "construction": "设 $H$ 为左右等长的集合、$V$ 为上下等长的集合，把横向和纵向的端点与中心分别计数。",
+    "first": "把二维图形拆成两条轴上的独立选择",
+    "remaining": "对称轴长分奇偶，减去两向都对称的图形",
+    "prompt": "某一行内若选定三个不同的位置，中心和两端还有几种排法？",
+    "annotation_origin": "AI",
+    "teaching_review": "hypothesis",
+    "student_evidence": null,
+    "math_review": "ai_self_check",
+    "arms": "EFDC",
+    "order": [
+      15,
+      1,
+      3,
+      2
+    ]
+  },
+  {
+    "id": "F03",
+    "method": "同余分类法",
+    "construction": "令 $s=a+b+c$，第一式写作 $s(s^2-3(ab+bc+ca))$。第二式的三个因子同奇偶，已知三因子可用两两半和还原变量。",
+    "first": "从两个值域分别得到模 9 与模 8 的限制",
+    "remaining": "逐类构造证明充分性，最后合并计数",
+    "prompt": "你找到的是必要条件，能给每种允许的余数类造出对应的三个数吗？",
+    "annotation_origin": "AI",
+    "teaching_review": "hypothesis",
+    "student_evidence": null,
+    "math_review": "ai_self_check",
+    "arms": "EFCD",
+    "order": [
+      6,
+      15,
+      5,
+      4
+    ]
+  },
+  {
+    "id": "F04",
+    "method": "半角公式",
+    "construction": "连接内心与切点，夹角 $A$ 对应的切点弦长为 $2r\\cos(A/2)$，其中 $r$ 为原三角形内切圆半径。",
+    "first": "由切点弦长引入半角",
+    "remaining": "用三边积与外接半径求面积，消掉半角",
+    "prompt": "切点三角形的外接圆是哪一个圆？",
+    "annotation_origin": "AI",
+    "teaching_review": "hypothesis",
+    "student_evidence": null,
+    "math_review": "ai_self_check",
+    "arms": "CDEF",
+    "order": [
+      1,
+      14,
+      15,
+      9
+    ]
+  },
+  {
+    "id": "F05",
+    "method": "递推法",
+    "construction": "设 $S_n=x^n+y^n+z^n$，将根方程两边乘以 $t^{n-3}$，分别代入三个根再求和。",
+    "first": "把每个根的方程合成为幂和关系",
+    "remaining": "定齐三个初值与递推范围",
+    "prompt": "递推第一次使用时需要哪几个初值？",
+    "annotation_origin": "AI",
+    "teaching_review": "hypothesis",
+    "student_evidence": null,
+    "math_review": "ai_self_check",
+    "arms": "EDFC",
+    "order": [
+      3,
+      3,
+      13,
+      8
+    ]
+  },
+  {
+    "id": "F06",
+    "method": "配对抵消法",
+    "construction": "用偶数类减奇数类，把序列的前两项互换。前两项相同时，删去这两项考察剩下的序列。",
+    "first": "造出改变逆序奇偶性的配对",
+    "remaining": "处理相等对、单项和空列，最后由和与差恢复答案",
+    "prompt": "还有哪些序列没有被你的交换配走？",
+    "annotation_origin": "AI",
+    "teaching_review": "hypothesis",
+    "student_evidence": null,
+    "math_review": "ai_self_check",
+    "arms": "CEFD",
+    "order": [
+      13,
+      2,
+      4,
+      6
+    ]
+  },
+  {
+    "id": "F07",
+    "method": "生成函数法",
+    "construction": "在模 3 下把 $(1+x)^{2026}$ 写为 $\\prod_i(1+x^{3^i})^{d_i}$，其中 $d_i$ 为 2026 的三进制各位。",
+    "first": "将二项式指数按三进制拆开",
+    "remaining": "证明不同选择不会合并，非零系数不会消失",
+    "prompt": "从每个因子各取一项，指数相同的选择会有两种吗？",
+    "annotation_origin": "AI",
+    "teaching_review": "hypothesis",
+    "student_evidence": null,
+    "math_review": "ai_self_check",
+    "arms": "DEFC",
+    "order": [
+      2,
+      9,
+      12,
+      12
+    ]
+  },
+  {
+    "id": "F08",
+    "method": "相交弦定理",
+    "construction": "令 $u=BD\\cdot DC$。在 $D$ 处有 $AD\\cdot DE=u$，并且 $BD:DC=AB:AC$。",
+    "first": "把目标长度转为已知分段积和角平分线长度",
+    "remaining": "再求角平分线长并代回平方",
+    "prompt": "还差的那一段长度能用哪条三角形度量关系得到？",
+    "annotation_origin": "AI",
+    "teaching_review": "hypothesis",
+    "student_evidence": null,
+    "math_review": "ai_self_check",
+    "arms": "EFDC",
+    "order": [
+      16,
+      6,
+      10,
+      7
+    ]
+  },
+  {
+    "id": "F09",
+    "method": "对数求导法",
+    "construction": "从 $f'(x)/f(x)=\\sum_i1/(x-r_i)$ 出发，把分母从一次变成二次。",
+    "first": "把根的倒数和换成系数可算的函数",
+    "remaining": "再次求导并处理负号与代入点",
+    "prompt": "把一次分母变成平方时，符号会发生什么变化？",
+    "annotation_origin": "AI",
+    "teaching_review": "hypothesis",
+    "student_evidence": null,
+    "math_review": "ai_self_check",
+    "arms": "FCED",
+    "order": [
+      9,
+      11,
+      1,
+      14
+    ]
+  },
+  {
+    "id": "F10",
+    "method": "递推法",
+    "construction": "先允许缺色，用 $q$ 色并固定首色。逐个加入顶点，按末端与首端同色或异色记录两个数量。",
+    "first": "为闭环选择能保留首尾信息的状态",
+    "remaining": "给出初值和转移，闭环后容斥去掉缺色",
+    "prompt": "已数出只要求相邻异色的环，怎样排除没用全四种颜色的情况？",
+    "annotation_origin": "AI",
+    "teaching_review": "hypothesis",
+    "student_evidence": null,
+    "math_review": "ai_self_check",
+    "arms": "DCEF",
+    "order": [
+      7,
+      7,
+      7,
+      10
+    ]
+  },
+  {
+    "id": "F11",
+    "method": "同余分类法",
+    "construction": "模 43 下把 $\\{a,b\\}$ 归入 $\\{t,t^{-1}\\}$ 类，其中 $t=a/b$。先将禁配关系翻译成类之间的关系。",
+    "first": "把无序对压缩成逆元类",
+    "remaining": "处理特殊类与自冲突，证明上界能达到",
+    "prompt": "某个类会不会恰好是自己的冲突对象？",
+    "annotation_origin": "AI",
+    "teaching_review": "hypothesis",
+    "student_evidence": null,
+    "math_review": "ai_self_check",
+    "arms": "FCDE",
+    "order": [
+      8,
+      13,
+      6,
+      11
+    ]
+  },
+  {
+    "id": "F12",
+    "method": "坐标法",
+    "construction": "作仿射变换令 $A=(0,0), B=(1,0), C=(0,1)$，利用分点比和面积比不变。",
+    "first": "将一般三角形放到简洁的坐标系中",
+    "remaining": "写三线、求交点，构造正确的面积比",
+    "prompt": "坐标变换后哪些量保留了，最后需要乘回什么？",
+    "annotation_origin": "AI",
+    "teaching_review": "hypothesis",
+    "student_evidence": null,
+    "math_review": "ai_self_check",
+    "arms": "DCFE",
+    "order": [
+      12,
+      12,
+      8,
+      16
+    ]
+  },
+  {
+    "id": "F13",
+    "method": "有限差分法",
+    "construction": "将原式写成 $\\Delta^9 x^{11}$ 在 $x=2$ 的值，改用下降阶乘 $x(x-1)\\cdots(x-m+1)$ 展开。",
+    "first": "把交错和写成高阶差分",
+    "remaining": "求最高三个基底系数，注意取值点",
+    "prompt": "次数低于九的项做完九次差分还剩什么？",
+    "annotation_origin": "AI",
+    "teaching_review": "hypothesis",
+    "student_evidence": null,
+    "math_review": "ai_self_check",
+    "arms": "DFCE",
+    "order": [
+      14,
+      16,
+      11,
+      1
+    ]
+  },
+  {
+    "id": "F14",
+    "method": "柯西不等式",
+    "construction": "对并集中的每个元素 $u$，记它出现的次数为 $m_u$，把 $\\sum m_u$ 和 $\\sum m_u^2$ 分别解释为计数。",
+    "first": "选出出现次数并算出前两阶矩",
+    "remaining": "证明最小值能够取到，构造满足所有交集条件的集合",
+    "prompt": "如果取等，每个元素应恰好落在几个集合中？能反过来用集合编号定义元素吗？",
+    "annotation_origin": "AI",
+    "teaching_review": "hypothesis",
+    "student_evidence": null,
+    "math_review": "ai_self_check",
+    "arms": "FDCE",
+    "order": [
+      5,
+      5,
+      2,
+      5
+    ]
+  },
+  {
+    "id": "F15",
+    "method": "勒让德公式（阶乘中的素因子指数）",
+    "construction": "先对 $p=2,3$ 分别用 $v_p(n!)=\\sum_{j\\ge1}\\lfloor n/p^j\\rfloor$，再作分子与三个分母的指数差。",
+    "first": "分解进位制并分别计算两个素数的指数",
+    "remaining": "把两个指数转换为完整的 12 因子数",
+    "prompt": "写出一个末尾零各要消耗几个 2 和几个 3？",
+    "annotation_origin": "AI",
+    "teaching_review": "hypothesis",
+    "student_evidence": null,
+    "math_review": "ai_self_check",
+    "arms": "CDEF",
+    "order": [
+      11,
+      4,
+      16,
+      13
+    ]
+  },
+  {
+    "id": "F16",
+    "method": "投影法",
+    "construction": "以 $BC$ 为单位长度，沿 $BC$ 和垂线方向分解 $MN$，两分量可取 $1-\\cos B-\\cos C$ 和 $\\sin C-\\sin B$。",
+    "first": "选择投影方向并写出两个分量",
+    "remaining": "把平方和化成三角形余弦和，再消去未知角",
+    "prompt": "展开后，能把交叉项化成第三个内角的余弦吗？",
+    "annotation_origin": "AI",
+    "teaching_review": "hypothesis",
+    "student_evidence": null,
+    "math_review": "ai_self_check",
+    "arms": "FECD",
+    "order": [
+      4,
+      10,
+      14,
+      15
+    ]
+  }
+]
