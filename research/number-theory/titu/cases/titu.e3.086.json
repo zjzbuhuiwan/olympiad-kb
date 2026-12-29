@@ -1,0 +1,18 @@
+{
+  "id": "titu.e3.086",
+  "source_position": "titu.e3.086",
+  "statement_paraphrase": "记 p_i 为第 i 个素数，P_i 为前 i 个素数之积。求使 1+k(p−1) 在每个正整数 k≤(p−1)/2 处均为素数的奇素数 p。",
+  "cue": "用素数积下界将检验缩成有限项。",
+  "first_hint": "若小素数 q 不整除 p−1，能否选 k 使某项被 q 整除？",
+  "proof": "奇素数 p 时，每个素数 q≤(p−1)/2 必整除 p−1，否则取 k∈[1,q−1] 解 k(p−1)≡−1 (mod q)，所得项大于 q。若 p≥15，设 p_m≤(p−1)/2<p_{m+1}，则 m≥4，p−1≥P_m>p_{m+1}²>((p−1)/2)²，矛盾。余下 5,11,13 在 k=2 给出9,21,25。3 给3，7 给7,13,19。故所求为3,7。",
+  "boundary": "原题限定奇素数，p=2 不属于候选。",
+  "next_prompt": "为何小素数只需检验到半长？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "Bonse不等式",
+    "完全剩余系"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.092",
+  "source_position": "titu.e1.092",
+  "statement_paraphrase": "x₁=1,x₂=0,x₃=2，n≥3 时 xₙ₊₁=xₙ₋₂+2xₙ₋₁。证任给正整数 m，有无穷多对相邻项都被 m 整除。",
+  "cue": "单项不能决定下一步，改看连续三项。",
+  "first_hint": "若三项状态重复，能否倒推到开头以前？",
+  "proof": "模 m 下 (a,b,c)→(b,c,a+2b)，由末状态能唯一恢复 a，故有限状态上为置换，双向纯周期。向前补 x₀=x₃−2x₁=0，x₋₁=x₂−2x₀=0，这对零随周期在正下标无穷重现。",
+  "boundary": "一般有限递推只保最终周期，须验可逆。",
+  "next_prompt": "若最早一项的系数不是1，需要什么条件？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.q4.018",
+  "source_position": "titu.q4.018",
+  "statement_paraphrase": "举出两个素数 p 满足 p²∣(p−1)!+1。",
+  "cue": "直接把具体因子重排成多个平方减一。",
+  "first_hint": "试 p=13 时，把12! 分成三个都比169的倍数少1的积。",
+  "proof": "p=5 有 4!+1=25。p=13 时拆 10=2·5，12=3·4，得 12!=(2·3·4·7)(6·11·8·2·4)(5·9·5·3)。三组依次为 169−1，65²−1，26²−1，故乘积模169余 −1。",
+  "boundary": "威尔逊本身只保证一个 p。",
+  "next_prompt": "第二、三组如何想到凑相邻偶数或奇数的积？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "威尔逊素数",
+    "配对",
+    "模平方"
+  ]
+}

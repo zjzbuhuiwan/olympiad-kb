@@ -1,0 +1,20 @@
+{
+  "id": "titu.e3.094",
+  "source_position": "titu.e3.094",
+  "statement_paraphrase": "1或偶数个素数的积称平衡数。P(x)=(x+a)(x+b)，a,b 正。证 a≠b 可使前50项全平衡；若所有正整数项平衡，证 a=b。",
+  "cue": "先把一整段的符号当成一个对象，再用完全积性破坏周期。",
+  "first_hint": "第一问允许多大的 a,b？第二问若平移 d 后不变，比较 d 的一个大倍数与它的两倍。",
+  "proof": "令 λ 为计重素因子数的奇偶符号。a 从1到2⁵⁰+1 时，(λ(a+i))_{i=1}^{50} 必有重复，取两个起点即得第一问。若 d=绝对值(a−b)>0 且全平衡，则充分大 t 有 λ(t)=λ(t+d)。令 t 为充分大的 d 的倍数，反复平移得 λ(t)=λ(2t)，与 λ(2t)=−λ(t) 矛盾。",
+  "boundary": "有限段重现只依赖二染色；排除最终周期则用到了完全积性和 λ(2)=−1。",
+  "next_prompt": "若改变50为任意给定正整数，需要改变哪一步？",
+  "annotation_origin": "ai_review_after_teacher_discussion",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "抽屉原理",
+    "二染色",
+    "完全积性",
+    "周期"
+  ]
+}

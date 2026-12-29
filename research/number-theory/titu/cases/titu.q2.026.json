@@ -1,0 +1,19 @@
+{
+  "id": "titu.q2.026",
+  "source_position": "titu.q2.026",
+  "statement_paraphrase": "整系数多项式 f 在不同整数 a,b 处的绝对值均为1。证距离大于2时无有理根，等于2时唯一可能的有理根是中点。",
+  "cue": "用两个单位值同时钉住该因子的取值。",
+  "first_hint": "若有最简根 p/q，一次因子在两个点的绝对值各能多大？",
+  "proof": "由例2.65写 f=(qX−p)g，g 整系数，q>0。故 qa−p,qb−p 均为±1，因不同只能异号。于是 q·∣a−b∣=2。距离大于2不可能，等于2则 q=1 且 p=(a+b)/2。",
+  "boundary": "中点是必要候选，不保证一定为根，常数1就是反例。",
+  "next_prompt": "距离为1时，候选分母是多少？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "有理根定理",
+    "因式分解",
+    "极值"
+  ]
+}

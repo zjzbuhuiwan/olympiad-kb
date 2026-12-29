@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.073",
+  "source_position": "titu.e5.073",
+  "statement_paraphrase": "把 1 至 2n 分为 n 对，每一对的和均为素数。",
+  "cue": "按目标和反射切出偶长后缀。",
+  "first_hint": "先让最大数和谁配成素数？",
+  "proof": "取 2n<p<4n 的素数 p。区间 [p−2n,2n] 在 x↦p−x 下封闭，因 p 奇无不动点，两两配对。剩下 1,…,p−2n−1 长度为更小偶数，空集终止，否则递归。",
+  "boundary": "一开始不必要求所有数对有相同的和。",
+  "next_prompt": "为什么剩下的是完整前缀？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "强归纳",
+    "对称配对"
+  ]
+}

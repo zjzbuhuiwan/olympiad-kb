@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.066",
+  "source_position": "titu.e3.066",
+  "statement_paraphrase": "n 个非零整数中可取至少 n/3 个，使任意两选中数之和不在所选集中，允许两数相同。",
+  "cue": "同时缩放全体并对缩放参数平均。",
+  "first_hint": "在模 3k+2 中取中间的 k+1 个余数，和会落在哪？",
+  "proof": "由例3.58取超过各数绝对值的素数 p=3k+2。I=[k+1,2k+1] 内两数之和模 p 在 [2k+2,3k+1] 或 [0,k]。令 j 遍历非零余数，保留 ja 模 p 在 I 的 a。每个 a 恰被选 k+1 次，平均入选数 n(k+1)/(p−1)>n/3。取达到平均的 j，乘法保持加法关系，故成立。",
+  "boundary": "零不能被均匀地搬到各类中。",
+  "next_prompt": "为什么任意平移不能代替乘法？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "无和集",
+    "平均法",
+    "剩余类"
+  ]
+}

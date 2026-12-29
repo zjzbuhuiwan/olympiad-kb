@@ -1,0 +1,18 @@
+{
+  "id": "titu.q6.007",
+  "source_position": "titu.q6.007",
+  "statement_paraphrase": "非常数整系数多项式 f，给定 n,k，找正整数 a 使 f(a) 至 f(a+n−1) 每项至少有 k 个不同素因子。",
+  "cue": "先由函数值来源保证根存在。",
+  "first_hint": "先挑确实能整除某个函数值的素数。",
+  "proof": "由舒尔定理取 nk 个不同素数 p_ij，各有根 r_ij 模 p_ij。规定 a≡r_ij−i 模 p_ij，其中 0≤i<n，1≤j≤k。取大正解避开全部零点，逐格代回即可。",
+  "boundary": "任意选素数未必能找到局部根。",
+  "next_prompt": "若 f(X)=X²+1，哪些奇素数不能用？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "舒尔定理",
+    "中国剩余定理"
+  ]
+}

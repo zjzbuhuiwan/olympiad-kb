@@ -1,0 +1,18 @@
+{
+  "id": "titu.q5.001",
+  "source_position": "titu.q5.001",
+  "statement_paraphrase": "将正整数分成100类，使 a+99b=c 时至少两个数同类。",
+  "cue": "把层数当作颜色。",
+  "first_hint": "99 是哪个素数的单位？",
+  "proof": "按 v₂(x) 模100染色，2的各次幂保证满色。若 a 与 b 赋值相同则已成。否则 v₂(c)=min(v₂(a),v₂(b))，故 c 与其中一项同色。",
+  "boundary": "不要把赋值同余误当成赋值相等。",
+  "next_prompt": "99 换成其他奇数有何变化？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "赋值染色",
+    "唯一最低项"
+  ]
+}

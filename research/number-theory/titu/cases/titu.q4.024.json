@@ -1,0 +1,19 @@
+{
+  "id": "titu.q4.024",
+  "source_position": "titu.q4.024",
+  "statement_paraphrase": "求所有整系数多项式 f，使对每个素数 p 均有 f(p)∣(p−1)!+1。",
+  "cue": "在指定同余类内换到更大素数，最后以次数锁定幂。",
+  "first_hint": "若某个素数 q≠p 整除 f(p)，怎样换到大于 q 的素数下标仍保留它？",
+  "proof": "常数由 p=2,3 得仅 ±1。非常数时可先换号使首项系数正。若 q≠p 为 f(p) 的素因子，由狄利克雷等差数列素数定理取素数 r>q 且 r≡p (mod q)，则 q∣f(r) 而 q 不整除 (r−1)!+1，矛盾。故大素数上 f(p)=p^j，j≥1。由增长 j≤deg f+1 对充分大 p 成立，故某 j 出现无穷次，f=X^j。代 p=2 得 j=1。恢复符号，±1,±X 均成立。",
+  "boundary": "本解显式依赖等差数列素数定理，不能把任意大整数代入仅对素数的条件。",
+  "next_prompt": "若只知有无穷多素数，哪一步还缺保证？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "狄利克雷定理",
+    "多项式同余",
+    "威尔逊定理"
+  ]
+}

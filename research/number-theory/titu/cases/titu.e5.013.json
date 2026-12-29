@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.013",
+  "source_position": "titu.e5.013",
+  "statement_paraphrase": "m>1。证 m 是平方数当且仅当任意 n≥1 都有某个 1≤i≤n 使 n∣(m+i)²−m。",
+  "cue": "令差比已知项多一层以强迫赋值相等。",
+  "first_hint": "让模数比 m 在某素数处的重数高一层。",
+  "proof": "若 m=d²，取 i≡d−m (mod n)。反向取 p∣m，令 k=v_p(m)，n=p^(k+1)。两项差的赋值高于 k，若两项赋值不同便至多 k，故 k=2v_p(m+i)，必偶。逐素即得。",
+  "boundary": "只取模 p 无法读出奇偶重数。",
+  "next_prompt": "为什么选 k+1 而非 k？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "反设",
+    "赋值判平方"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.q4.049",
+  "source_position": "titu.q4.049",
+  "statement_paraphrase": "奇素数 p，χ 为勒让德符号。对 f=∑_{i=1}^{p−1}χ(i)X^(i−1)，证1为单根恰当 p 模4余3，且模8余5时恰为二重根。",
+  "cue": "把矩转成整数多项式根的重数。",
+  "first_hint": "在1处求导会得到什么矩？",
+  "proof": "f(1)=0，f′(1)=∑iχ(i)。p 模4余3时此和为奇数，余1时按 i,p−i 配对等于0。若模8余5，f″(1)=∑i²χ(i)。奇项平方模8为1，奇项符号和因与偶项符号和相同而为0。偶项贡献模8为4乘1至 (p−1)/2 中奇数的个数，该个数为奇，故二阶导非零。",
+  "boundary": "这里在整数上判重，不能只看模 p 导数。",
+  "next_prompt": "为何模8比模2多看见一阶？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "重根",
+    "配对",
+    "配权求和"
+  ]
+}

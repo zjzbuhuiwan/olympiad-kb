@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.054",
+  "source_position": "titu.e1.054",
+  "statement_paraphrase": "证正整数 n 有 n+1 | C(2n,n)。",
+  "cue": "组合数是整数，可以先引入邻项。",
+  "first_hint": "哪一个邻项乘 n+1 后能得到原项的整倍数？",
+  "proof": "由 (n+1)C(2n+1,n)=(2n+1)C(2n,n)，模 n+1 时右边系数为−1，结论成立。",
+  "boundary": "需说明邻项本身整数。",
+  "next_prompt": "用两个同排相邻组合数的差也能得到商吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

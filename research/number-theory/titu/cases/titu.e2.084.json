@@ -1,0 +1,19 @@
+{
+  "id": "titu.e2.084",
+  "source_position": "titu.e2.084",
+  "statement_paraphrase": "构造无穷多递增正整数等差三元组 a,b,c，使 ab+1、bc+1、ca+1 均为平方。",
+  "cue": "先配对称的两个平方，再检查第三项。",
+  "first_hint": "设三项为 2y−x,2y,2y+x，若两边的平方根为 x±y，缺少什么？",
+  "proof": "取 x²−3y²=1 的正解且 y>1。令 a=2y−x,b=2y,c=2y+x。因 x²<4y² 得 a>0。直接有 ab+1=(x−y)²，bc+1=(x+y)²，ca+1=y²。这样的 y 无穷。",
+  "boundary": "最小正解 (2,1) 给首项0，必须舍去。",
+  "next_prompt": "怎么从两个对称的乘积之差推测根之差？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "Pell方程",
+    "对称构造",
+    "配方"
+  ]
+}

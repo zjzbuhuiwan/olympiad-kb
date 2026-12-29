@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.085",
+  "source_position": "titu.e1.085",
+  "statement_paraphrase": "是否存在整数 a,b 使 a⁵b+3、ab⁵+3 都为整数立方？",
+  "cue": "两个未知数分别不好控，但乘起来是六次幂。",
+  "first_hint": "先排除3整除某个变量，再把两个立方各减3。",
+  "proof": "若3整除 a 或 b，则相应五次幂所在式模9余3，不是立方。否则 a⁵b、ab⁵ 均为单位，由立方余数知各为−4或−2。乘积模9只能为7、8、4，而 (ab)^6≡1（例1.83 的非零余数平方），矛盾。故不存在。",
+  "boundary": "排除3的倍数后才能略去−3。",
+  "next_prompt": "只看一个式子的立方余数为什么不够？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

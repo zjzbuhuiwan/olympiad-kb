@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.058",
+  "source_position": "titu.q4.058",
+  "statement_paraphrase": "素数 p，奇整数 k，p−1 不整除 k+1。证 ∑_{j=1}^{p−1}j^(−k)≡0 (mod p²)。",
+  "cue": "把一次项留给相邻指数的幂和。",
+  "first_hint": "把 j 与 p−j 配对后哪一次项留下？",
+  "proof": "条件排除2。记 S_r=∑j^(−r)。由 (1−p/j)^(−k)≡1+kp/j 模 p²，配对得 2S_k≡−kpS_{k+1}，右端因倒数幂和消失而为零。展开只用单位的乘法和求逆，负 k 也适用。",
+  "boundary": "若 p−1 整除 k+1，余项可能不消失。",
+  "next_prompt": "为什么指数提高一阶？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "配对",
+    "局部展开"
+  ]
+}

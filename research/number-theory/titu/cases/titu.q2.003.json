@@ -1,0 +1,18 @@
+{
+  "id": "titu.q2.003",
+  "source_position": "titu.q2.003",
+  "statement_paraphrase": "求整数 n>1，使存在两两不同的正整数 a_i，循环和 Σa_i/a_{i+1} 为整数，其中 a_{n+1}=a₁。",
+  "cue": "让分母与等比段的长度相等。",
+  "first_hint": "让前 n−1 个分数相等且合起来为1。",
+  "proof": "n≥3 取 a_i=(n−1)^(i−1)，前段和为1，末项为整数。n=2 时约掉公因数，记两数为互素 u,v。由 uv∣u²+v² 得 u∣v² 且 v∣u²，故 u=v=1，矛盾。",
+  "boundary": "n=2 的构造底数为1，不满足相异。",
+  "next_prompt": "若只要求正整数而允许重复，结论怎样变？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "等比构造",
+    "互素消去"
+  ]
+}

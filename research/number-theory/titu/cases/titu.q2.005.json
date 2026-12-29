@@ -1,0 +1,18 @@
+{
+  "id": "titu.q2.005",
+  "source_position": "titu.q2.005",
+  "statement_paraphrase": "正整数 m,n,k 满足 5^m−2^m 同时整除 5^n−2 和 2^k−5。证明 gcd(m,n)=1。",
+  "cue": "交叉升幂消去中间量。",
+  "first_hint": "将两条同余分别升到 k 次和 n 次。",
+  "proof": "置 d=gcd(m,n)，D=5^d−2^d。模 D 有 5^(nk)≡2^k≡5，2^(nk)≡5^n≡2。由于 d∣nk，左侧两幂同余，得 D∣3，故 d=1。",
+  "boundary": "这里缩小模数到 D 才能利用 d∣nk。",
+  "next_prompt": "为什么不必知道 k 与 m 的最大公因数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "幂差分解",
+    "同余"
+  ]
+}

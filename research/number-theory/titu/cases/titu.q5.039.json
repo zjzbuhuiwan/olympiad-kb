@@ -1,0 +1,18 @@
+{
+  "id": "titu.q5.039",
+  "source_position": "titu.q5.039",
+  "statement_paraphrase": "n>1，证明 −6<Σ_{p≤n}(ln p)/p−ln n<4。",
+  "cue": "对数加权后分别控制取整误差和高次幂尾项。",
+  "first_hint": "对 ln(n!) 的素因子展开分别使用上下界。",
+  "proof": "记和为 A。由 v_p(n!)>n/p−1 得 nA<ln(n!)+Σ ln p<n ln n+n ln4。又 v_p(n!)<n/(p−1)，故 ln(n!)/n<A+Σ ln p/[p(p−1)]。因 ln x≤√x（比值最大为 2/e），误差和≤Σ_{k≥2}1/[√k(k−1)]≤2Σ_{k≥2}k^(−3/2)≤4，末步用从1起的积分。由 ln(n!)≥∫₁ⁿ ln x dx>n ln n−n，得 A>ln n−5，足够。",
+  "boundary": "逐素取整损失须用素数乘积界控制。",
+  "next_prompt": "若将 Σ ln p 换为 n ln n，会失去哪边？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "勒让德公式",
+    "误差估计"
+  ]
+}

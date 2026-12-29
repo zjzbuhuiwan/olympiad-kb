@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.042",
+  "source_position": "titu.e3.042",
+  "statement_paraphrase": "正整数列满足：a_m+a_n 的每个素因子都整除 m+n。求此列。",
+  "cue": "输入和取成一个素数幂，迫使输出和只有某一个素因子。",
+  "first_hint": "若 p 整除 a_i−a_j，能否补同一项使 i 加补标为 p 的幂？",
+  "proof": "选 p^k>i，令 h=p^k−i。a_i+a_h>1 的素因子只能是 p。故若 p 整除 a_i−a_j，就有 p 整除 a_j+a_h，进而 p 整除 j−i。于是不同项不能相等，否则所有素数都整除同一非零差；相邻差只能为±1。单射使方向不能反转，正性排除递减，故 a_n=n+c。取 m=n，a_n 的素因子均整除2n。对任意大奇素数 p 取 n=p−c，可知 p 整除 c，故 c=0。原列合用。",
+  "boundary": "从素因子包含反推整除时，须先将输入和限制成素数幂。",
+  "next_prompt": "同一补标为何能把输出的差搬回下标的差？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "素因子集合",
+    "补项",
+    "函数方程"
+  ]
+}

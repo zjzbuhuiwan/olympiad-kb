@@ -1,0 +1,19 @@
+{
+  "id": "titu.q2.029",
+  "source_position": "titu.q2.029",
+  "statement_paraphrase": "令 L=lcm(x,y+1)lcm(x+1,y)。证每个正整数 y 都有无穷多个正整数 x 使 L=x(x+1)，并存在正整数 y 使至少2014个正整数 x 满足 L=y(y+1)。",
+  "cue": "用一条平方链同时容纳许多相邻整除要求。",
+  "first_hint": "等号迫使两个最小公倍数各自等于哪个因子？",
+  "proof": "第一问等价于 y+1∣x 且 y∣x+1，取 x=(ry−1)(y+1)，r≥2。第二问等价于 x∣y+1 且 x+1∣y。取 y=2^(2^2015)−1，x=2^(2^j)，0≤j≤2013。因 y+1 为 x 的正偶次幂，两个整除同时成立，且 x 互异。",
+  "boundary": "第二问要先固定同一个 y，不能把第一问里的量词互换。",
+  "next_prompt": "为什么第二问要让幂次之比是偶数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "最小公倍数",
+    "同余",
+    "幂差"
+  ]
+}

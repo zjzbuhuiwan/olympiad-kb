@@ -1,0 +1,19 @@
+{
+  "id": "titu.e2.094",
+  "source_position": "titu.e2.094",
+  "statement_paraphrase": "整数 1<a₁<…<a_k<n，k≥1 且任意两项的最小公倍数大于 n。证 Σ1/a_i<3/2。",
+  "cue": "再按奇数部分限制不相交的行数。",
+  "first_hint": "把每个 a_i 在1到 n 内的倍数放在一行，不同行能相交吗？",
+  "proof": "各行互斥，故 Σ⌊n/a_i⌋≤n，得 Σ1/a_i<1+k/n。又两数若奇数部分相同则一个整除另一个，矛盾。因此每个奇数部分至多一次，k≤⌈(n−1)/2⌉≤n/2。",
+  "boundary": "倍数计数给出的是带 k 的界，还需利用 a_i<n 限制行数。",
+  "next_prompt": "为什么分解成奇数乘2幂正好省下一半？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "倍数计数",
+    "互斥",
+    "奇数部分"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.055",
+  "source_position": "titu.q3.055",
+  "statement_paraphrase": "给定正整数 k，证存在正整数 n 使 φ(n)=φ(n+k)。",
+  "cue": "用最小缺失素数适应指定间距。",
+  "first_hint": "把间距 k 写成 pk−(p−1)k，怎样选 p 才不引入意外素因子？",
+  "proof": "取最小不整除 k 的素数 p。于是 p−1 的所有素因子已在 k 内。故 φ((p−1)k)=(p−1)φ(k)，又 φ(pk)=(p−1)φ(k)。取 n=(p−1)k 即可。",
+  "boundary": "只要求 p−1 的素因子都出现，不要求 p−1∣k。",
+  "next_prompt": "若 k 为奇数，构造简化成什么？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉函数",
+    "最小选择",
+    "逆像构造"
+  ]
+}

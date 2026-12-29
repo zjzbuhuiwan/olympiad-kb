@@ -1,0 +1,21 @@
+{
+  "id": "titu.q6.020",
+  "source_position": "titu.q6.020",
+  "statement_paraphrase": "整数 a_i,x_i（0≤i≤n）满足 S_k=∑a_i x_i^k 在1≤k≤r 时均为零，r 为正整数。证 r+1≤m≤2r+1 时 m 整除 S_m。",
+  "cue": "让降到的幂次既落入已知区间，又让指数差是欧拉函数的倍数。",
+  "first_hint": "对 p^α 恰整除 m，试把 m 除以一个因子。如何同时满足新指数≤r 和相差 φ(p^α) 的倍数？",
+  "proof": "逐个 p^α∥m。若 p 不整除 x，因 m−m/p=(m/p^α)φ(p^α)，由欧拉定理 x^m≡x^(m/p)（模 p^α）。若 p 整除 x，因 m/p≥p^(α−1)≥α，两项同余于零。逐项相加有 S_m≡S_{m/p}=0，因为 1≤m/p≤⌊m/2⌋≤r。合并各素数幂即得。",
+  "boundary": "若直接套欧拉定理，可能漏掉底数不是单位的情形。上界不可统一延至2r+2，r=1 取 a=(−2,1)，x=(1,2)，S₁=0 而 S₄=14。",
+  "next_prompt": "假如给出目标指数 m/p，剩下哪些条件仍需逐个检查？",
+  "annotation_origin": "ai_review_after_teacher_discussion",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉定理",
+    "Euler",
+    "降次",
+    "非互素",
+    "素数幂"
+  ]
+}

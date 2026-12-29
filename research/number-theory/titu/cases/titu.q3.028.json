@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.028",
+  "source_position": "titu.q3.028",
+  "statement_paraphrase": "是否有无穷多正整数不能写作 (x²−1)/(y²−1)，其中整数 x,y>1？",
+  "cue": "在平方数中再挑奇素数平方，让两个相邻因子不能分摊它。",
+  "first_hint": "若 p² 整除 (x−1)(x+1) 且 p 是奇素数，x 至少多大？",
+  "proof": "有。若比值为 p²，p 奇素，则 p² 整除 x−1 或 x+1，故 x≥p²−1。但 (py−x)(py+x)=p²−1，左侧为正，两因子都是正整数，第二因子已大于 p²−1，矛盾。",
+  "boundary": "不能排除所有平方数，例如 x=7,y=2 得16。",
+  "next_prompt": "能否把 p 换成奇素数的一次以上幂？",
+  "annotation_origin": "ai_review_after_teacher_discussion",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "奇素数幂",
+    "平方差",
+    "整除与大小"
+  ]
+}

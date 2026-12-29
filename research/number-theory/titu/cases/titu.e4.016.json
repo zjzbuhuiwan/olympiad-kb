@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.016",
+  "source_position": "titu.e4.016",
+  "statement_paraphrase": "求所有整系数多项式 f，使每个正整数 n 都满足 f(n)∣2ⁿ−1。",
+  "cue": "让多项式保留因子，逼指数项同时满足两个同余。",
+  "first_hint": "若 p∣f(n)，在哪个新下标必能再次找到 p？",
+  "proof": "若某个值有素因子 p，则 p 奇且也整除 f(n+p)。故 2ⁿ 与 2^(n+p) 模 p 都为1，推出 2ᵖ≡1，与 2ᵖ≡2 矛盾。零值不可能，故 f(n)²−1 有无穷多根，f 恒为1或−1，均成立。",
+  "boundary": "平移量是 p，由多项式保因子决定。",
+  "next_prompt": "把底数2改成3，哪一个素数会逃过矛盾？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "多项式同余",
+    "费马小定理",
+    "平移"
+  ]
+}

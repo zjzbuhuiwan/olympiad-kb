@@ -1,0 +1,20 @@
+{
+  "id": "titu.e5.015",
+  "source_position": "titu.e5.015",
+  "statement_paraphrase": "非常值函数 f 从正整数到正整数，且 a−b 整除 f(a)−f(b)（a≠b）。证所有函数值的素因子合起来有无穷多个。",
+  "cue": "把 Schur 证明中“保住整除且排除旧素数”的做法搬到保同余函数。",
+  "first_hint": "假设素因子乘积为 P，怎样使 f(n)/f(a) 既是整数又模 P 余1？",
+  "proof": "反设有限，令 P 为所有这些素数的积。固定 a，取 n=a+tPf(a)，t 为正整数。则 f(n)/f(a) 是正整数且模 P 余1，若大于1必含 P 之外的新素因子。故 f(n)=f(a)。任取 b，令 t 足够大，则 n−b 整除 f(a)−f(b)，故此差为零，矛盾。",
+  "boundary": "多项式增长性在这里不能预设，要另用保同余条件排除无限常值子列。",
+  "next_prompt": "为什么只需要在一条等差数列上得到常值？",
+  "annotation_origin": "ai_review_after_teacher_discussion",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "Schur",
+    "舒尔定理",
+    "保同余",
+    "整除与大小"
+  ]
+}

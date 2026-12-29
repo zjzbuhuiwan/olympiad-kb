@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.126",
+  "source_position": "titu.e4.126",
+  "statement_paraphrase": "证 n≥1 时 2ⁿ+1 无模8余7的素因子。",
+  "cue": "比较整幂与目标的符号。",
+  "first_hint": "在这种素数下2和−1各是什么符号？",
+  "proof": "若 p≡7 (mod 8)，则2为平方而−1非平方，不可能有 2ⁿ≡−1。",
+  "boundary": "指数奇偶在此无需另分。",
+  "next_prompt": "改为余3还能这样排除吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "平方剩余",
+    "奇偶"
+  ]
+}

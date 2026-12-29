@@ -1,0 +1,18 @@
+{
+  "id": "titu.e3.089",
+  "source_position": "titu.e3.089",
+  "statement_paraphrase": "若 24∣n+1，证 24∣σ(n)，其中 σ 为正因子和。",
+  "cue": "把乘积同余变成和同余。",
+  "first_hint": "模24的可逆元的平方是什么？",
+  "proof": "n≡−1 (mod 24) 不是平方（模3）。因子无不动点地配成 ab=n。a 是与3互素的奇数，故 a² 模8和模3均为1，模24也为1。于是 b≡a²b≡−a，每对之和被24整除。",
+  "boundary": "要先排除中央单项。",
+  "next_prompt": "换成模8 是否仍成立？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "因子配对",
+    "模24"
+  ]
+}

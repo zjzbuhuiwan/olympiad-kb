@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.062",
+  "source_position": "titu.e1.062",
+  "statement_paraphrase": "互异正整数 a₁,…,aₙ 的积 P 整除所有正整数 k 对应的 ∏(k+aᵢ)。证它们恰为1到 n 的排列。",
+  "cue": "同一除数控制连续多次取值。",
+  "first_hint": "如何让 k 从1开始的条件正好覆盖前题的0到 n？",
+  "proof": "取首一 f(X)=∏(X+1+aᵢ)。由例1.61 得 P | n!。将 aᵢ 递增重排则 aᵢ≥i，故 P≥n!，只能逐项取等。",
+  "boundary": "互异和正性都用于乘积下界。",
+  "next_prompt": "只要求前 n+1 个 k 时证明有变化吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

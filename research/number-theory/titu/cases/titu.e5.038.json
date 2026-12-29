@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.038",
+  "source_position": "titu.e5.038",
+  "statement_paraphrase": "若 n>k+L，L=lcm(1,…,k)，证 C(n,k) 至少有 k 个不同素因子。",
+  "cue": "先为分母逐层预留素因子。",
+  "first_hint": "从 n−i 中去掉与 L 重叠的部分。",
+  "proof": "令 x_i=(n−i)/gcd(n−i,L)，0≤i<k，均大于1。若两项同含 p，则对应差含 p^(v_p(L)+1)>k，不可能。被去掉的 k 个因子之积在每层 p^j≤k 都至少含 ⌊k/p^j⌋ 个该层倍数，故足付 k!。余下的两两互素 x_i 的积整除组合数。",
+  "boundary": "不能直接断言分母与剩下的积互素。",
+  "next_prompt": "怎样证明删掉的部分已经支付全部分母？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "互素分解",
+    "分层计数"
+  ]
+}

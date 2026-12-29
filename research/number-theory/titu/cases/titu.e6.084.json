@@ -1,0 +1,19 @@
+{
+  "id": "titu.e6.084",
+  "source_position": "titu.e6.084",
+  "statement_paraphrase": "若 n≥1 且 aⁿ≡1 模 n，证 a^i+i（1≤i≤n）构成模 n 完系。",
+  "cue": "选一个同时整除原模数的周期来排除碰撞。",
+  "first_hint": "把碰撞先投影到更小的指数周期 d。",
+  "proof": "n=1 显然。令 d 为 a 模 n 的阶，则 d∣n 且 d<n，a^d≡1 模 d。由归纳，模 d 下任一整段 d 个下标的输出为完系，且只依赖下标模 d。若两项模 n 相同，先得 i≡j 模 d，于是幂项模 n 相同，故 i≡j 模 n。",
+  "boundary": "归纳应用前须验证新模数也满足假设。",
+  "next_prompt": "为何不直接对模 φ(n) 归纳？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "阶",
+    "强归纳",
+    "置换"
+  ]
+}

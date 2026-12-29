@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.041",
+  "source_position": "titu.q4.041",
+  "statement_paraphrase": "若素数 p=a²+b² 且 a 为奇数，证 a 模 p 是平方剩余。",
+  "cue": "用表示式同时照顾全部素因子。",
+  "first_hint": "对 a 的每个奇素因子观察 p。",
+  "proof": "p=2 显然。否则 p≡1 (mod 4)。对 q∣a 的奇素因子有 p≡b²≠0 (mod q)，互反得 q 是模 p 的平方。−1 也是平方，乘回即得。",
+  "boundary": "负 a 还需看符号。",
+  "next_prompt": "奇性省去了哪个素因子？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "二次互反律",
+    "素因子分解"
+  ]
+}

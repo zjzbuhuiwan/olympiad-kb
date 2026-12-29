@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.050",
+  "source_position": "titu.e1.050",
+  "statement_paraphrase": "证每个充分大的正整数可写为2004项严格递增、相邻前项整除后项的正整数之和。",
+  "cue": "先把2004换成可归纳的长度，已有链可整体放大。",
+  "first_hint": "如何使一个大数扣去首项后，剩下的数正好能调用短链？",
+  "proof": "长度1取阈值1。设长度 k 阈值 M≥3，写 n=2^(2q+r)(2m+1)，r=0或1。若 m≥M，给 m 的链乘2再前置1，整体乘 2^(2q+r)。若 2^q≥M，用 2^(2q)=1+(2^q−1)(2^q+1)，给 2^q+1 的链乘 2^q−1 再前置1，整体乘 2^r(2m+1)。两条件均失则 n<4M³，故阈值取4M³，起步可把1提高到3。",
+  "boundary": "放大倍数必须大于1，保证第二项大于首项。",
+  "next_prompt": "为什么只处理奇数部分很大会漏掉无穷多个数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

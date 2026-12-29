@@ -1,0 +1,18 @@
+{
+  "id": "titu.q5.017",
+  "source_position": "titu.q5.017",
+  "statement_paraphrase": "哪些组合数 C(n,k) 是素数的正整数次幂？",
+  "cue": "与第二小的非端点值比较。",
+  "first_hint": "若只含一种素数，数值能超过 n 吗？",
+  "proof": "勒让德取整差各层至多1，故若 C(n,k)=p^h，则 p^h≤n。内侧 2≤k≤n−2 时 C(n,k)≥n(n−1)/2>n。只余 k=1 或 n−1 且 n 自身为素数幂，反之显然。",
+  "boundary": "不含零次幂1。",
+  "next_prompt": "为什么要将整个组合数和最高素幂区分？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "素幂界",
+    "单峰性"
+  ]
+}

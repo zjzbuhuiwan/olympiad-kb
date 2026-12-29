@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.023",
+  "source_position": "titu.e5.023",
+  "statement_paraphrase": "a,n≥2，若某个正整数 k 使 n∣(a−1)^k，证 n∣1+a+…+a^(n−1)。",
+  "cue": "从素因子包含得到足够的重数。",
+  "first_hint": "对 p∣n，条件提供了哪个初始根？",
+  "proof": "每个 p∣n 都整除 a−1。升幂下界给 v_p(aⁿ−1)≥v_p(a−1)+v_p(n)，除去 a−1 后逐素合并。",
+  "boundary": "这里包括2，只需下界。",
+  "next_prompt": "是否用到了 k 的具体大小？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "升幂",
+    "局部整除"
+  ]
+}

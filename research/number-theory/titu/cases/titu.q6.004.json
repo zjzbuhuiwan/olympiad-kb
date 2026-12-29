@@ -1,0 +1,19 @@
+{
+  "id": "titu.q6.004",
+  "source_position": "titu.q6.004",
+  "statement_paraphrase": "给定 n，构造正整数 a 使 a,2a,…,na 都是完全高次幂。再构造 n 元正整数集，任取 k≤n 个元素（可重复）的平均值都是完全高次幂。",
+  "cue": "用公倍数保护已有指数再增加新条件。",
+  "first_hint": "先让不同倍数使用不同幂次。",
+  "proof": "从 a=4 开始。若 ia 在 i≤r 时分别是 y_i 次幂，取 m 为这些 y_i 的公倍数，改用 b=a[(r+1)a]^m。旧幂次保留，(r+1)b=[(r+1)a]^(m+1)。再将第一问用到 n·n!，取集合 {i·n!·a:1≤i≤n}，每个平均值均为该范围内的整数倍 a。",
+  "boundary": "要求所有倍数共用同一个幂次通常不可能。",
+  "next_prompt": "如何在扩大倍数上界时保留以前的幂次？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "指数同余",
+    "归纳",
+    "放缩"
+  ]
+}

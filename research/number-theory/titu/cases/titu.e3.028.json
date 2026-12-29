@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.028",
+  "source_position": "titu.e3.028",
+  "statement_paraphrase": "证有无穷多个正整数 n，使 n⁴+n²+1 和相邻的下一个四次式值具有相同的最大素因子。",
+  "cue": "把公共因子的最大素因子排成数列，改求局部峰。",
+  "first_hint": "令 f(t)=t²−t+1。除了 f(n)f(n+1)，四次式还可写成哪个单独的 f 值？",
+  "proof": "令 q(t) 为 f(t) 的最大素因子，t≥2。因 f(n)f(n+1)=f(n²+1)，两相邻四次值的最大素因子分别为 max(q(n),q(n+1)) 和 max(q(n+1),q(n+2))。若只有有限个弱局部峰，取尾段一对不下降项（正整数不能无限严格下降）。其后每一步只能严格上升，否则出现弱峰。但 q(n²+1)=max(q(n),q(n+1)) 排除了最终严格上升。故有无穷多个中间项不小于两邻，满足要求。",
+  "boundary": "不必证明公共因子为素，也不能仅从因式相交就断言最大素因子相同。",
+  "next_prompt": "若只有有限个峰，为何连平台也不能保留？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "局部峰",
+    "最大素因子",
+    "因式分解"
+  ]
+}

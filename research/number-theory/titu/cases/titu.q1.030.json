@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.030",
+  "source_position": "titu.q1.030",
+  "statement_paraphrase": "设 n 为正整数。证明（a）10^n−1 的任一不超过 10^n(10^n−1) 的正倍数，其十进制数码和等于 9n。（b）10^n−1 的任一正倍数，其十进制数码和至少为 9n。",
+  "cue": "小倍数写成两块逐位互补的数，大倍数按每 n 位分块后将各块相加。",
+  "first_hint": "把 k(10^n−1) 写成 (k−1)10^n+(10^n−k)，两个 n 位块相加有什么特点？",
+  "proof": "记 B=10^n，s(x) 为非负整数 x 的十进制数码和。（a）写 N=k(B−1)，其中 1≤k≤B。则 N=(k−1)B+(B−k)。两块 k−1 和 B−k 都在 0 至 B−1 之间，分别补足 n 位后首尾拼接就得到 N。由于 B−k=(B−1)−(k−1)，从 n 个 9 中逐位减去 k−1 的数字无须借位，所以两块的对应数字之和均为 9，故 s(N)=9n。（b）对正整数 k 作强归纳，k≤B 时由（a）成立。设 k>B，且结论对所有较小的正倍数成立。按每 n 位一块写 N=k(B−1)=Σ_{i=0}^d b_i B^i，0≤b_i<B，b_d>0。此时 d≥1，故 T=Σ_{i=0}^d b_i 满足 0<T<N。又 B≡1 (mod B−1)，所以 T≡N≡0 (mod B−1)，即 T=j(B−1)，其中 1≤j<k。由归纳假设 s(T)≥9n。将各块相加时，每把某一位的 10 个单位进为高一位的 1 个单位，数码总和就减少 9，因此 s(T)≤Σ_{i=0}^d s(b_i)。原数由各块拼接而成，故 s(N)=Σ_{i=0}^d s(b_i)≥s(T)≥9n。",
+  "boundary": "原书所说的“倍数”须理解为正倍数，若计入 0 则两问都不成立。（a）中 k=B 时低位块为全零，仍符合互补关系。",
+  "next_prompt": "当 s(N)=9n 且 N>B(B−1) 时，第一次分块求和的过程中能否出现进位？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

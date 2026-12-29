@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.165",
+  "source_position": "titu.e4.165",
+  "statement_paraphrase": "H_n=∑_{j=1}ⁿ1/j=A(n)/B(n) 为最简正分数。证无穷多个 A(n) 不是素数幂。",
+  "cue": "用两个越来越可整除的截点夹出固定尾和。",
+  "first_hint": "比较 p^k−1 与 p^k−p 两个截点的分子。",
+  "proof": "反设最终均为素数幂，取足够大素数 p>3。H_{p−1} 分子含 p²，故为 p 幂。若 2^s≤n<2^(s+1)，唯一的最大2幂分母迫使 2^s∣B(n)，故 n>1 时 A(n)>n/2。归纳 H_{p^k−1} 分子为 p 幂且至少 p²。下一层抽出 p 倍下标得 H_{p^k−1}/p，其余按模 p 分块和为零类，故新分子含 p，又大于 p。对 k≥2 减末 p−1 项后仍为零类模 p，故 A(p^k−p) 也为 p 幂。两处分子的指数随 k 无界趋大，故两个调和数之差被任意固定 p 幂整除（k 足够大）。但尾和模 p^k 为 −H_{p−1}，非零定有理数不可能如此。",
+  "boundary": "讨论的是有理数差，须保证约分后分母与 p 互素。",
+  "next_prompt": "指数为什么会随 k 增长？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "反证",
+    "赋值",
+    "分块"
+  ]
+}

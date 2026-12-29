@@ -1,0 +1,19 @@
+{
+  "id": "titu.e6.054",
+  "source_position": "titu.e6.054",
+  "statement_paraphrase": "不全相等的正整数 a_i 给出幂和 S_k=∑a_i^k，k≥1。证所有 S_k 的素因子合起来无穷多。",
+  "cue": "再多保一层使所有旧赋值同时不变。",
+  "first_hint": "先约去整体最大公因数。每个旧素数处要固定的是哪一层？",
+  "proof": "归一后仍有底数大于1。假设素因子只有有限个 p。设 b_p 为不被 p 整除的底数个数，均正，h_p=v_p(b_p)+1。令 k 取所有 φ(p^h_p) 的充分大公倍数，则 S_k≡b_p 模 p^h_p，故各 v_p(S_k) 恒定。这样 S_k 恒定，与增长矛盾。",
+  "boundary": "只保模 p 余数，遇 p∣b_p 就无法定值。",
+  "next_prompt": "为何每个 p 只多取一层？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉定理",
+    "赋值",
+    "幂和"
+  ]
+}

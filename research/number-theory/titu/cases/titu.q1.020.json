@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.020",
+  "source_position": "titu.q1.020",
+  "statement_paraphrase": "正整数 n 及其十进制数码反序所得的数都被 81 整除。证明 n 的各位数字之和也被 81 整除。",
+  "cue": "模 81 将 10 的幂写成指数的一次式，让正序与反序的位权相加。",
+  "first_hint": "某个数码正序时乘 10^i，反序时乘 10^(k−i)，这两个权数的和模 81 是否与 i 有关？",
+  "proof": "写 n=Σ_{i=0}^k a_i10^i，a_k≠0，反序数为 n′=Σ_{i=0}^k a_i10^(k−i)，令 S=Σ_{i=0}^k a_i。对任意整数 j≥0，展开 (1+9)^j 得 10^j≡1+9j (mod 81)，因为从二次项起均含 9²。因此 n+n′≡Σ_{i=0}^k a_i[1+9i+1+9(k−i)]=(2+9k)S (mod 81)。由题设 81∣(2+9k)S，而 2+9k≡2 (mod 3)，与 81 互素，故 81∣S。",
+  "boundary": "k 是最高位的指数。若 n 末尾有零，反序后允许前导零，仍按原来的 k+1 位配对。",
+  "next_prompt": "在 b 进制下，若 b 为偶数且正反序数均被 (b−1)² 整除，同样的结论是否成立？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

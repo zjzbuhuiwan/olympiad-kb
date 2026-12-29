@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.011",
+  "source_position": "titu.e6.011",
+  "statement_paraphrase": "n>1，分别求模 n 的 x²=x 和 x²=1 的解数。",
+  "cue": "用两个因子的差确定二进分配。",
+  "first_hint": "把 x−1 和 x+1 的共同因子2单独处理。",
+  "proof": "设 n=2^a m，m 奇，有 s 个不同奇素因子。幂等式因相邻数互素，每个素幂有2解，合计 2^ω(n)，ω 数不同素因子。第二式在奇素幂有±1 两解。二幂因子 a=0,1 时贡献1，a=2 贡献2，a≥3 时 x±1 一个恰含一个2，另一个被 2^(a−1) 整除，即 x≡±1 模 2^(a−1)，共4解。总数为该贡献乘 2^s。",
+  "boundary": "两根在模2下重合。",
+  "next_prompt": "为什么从模8起有四个根？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "局部计数",
+    "二进赋值"
+  ]
+}

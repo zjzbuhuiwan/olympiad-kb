@@ -1,0 +1,18 @@
+{
+  "id": "titu.q5.031",
+  "source_position": "titu.q5.031",
+  "statement_paraphrase": "有限连续正整数段含至少一个素数，证明其中有一项与其余每一项互素。",
+  "cue": "用最大性反推所选素数只有一个倍数。",
+  "first_hint": "取段中最大的素数 p，比较末项和 2p。",
+  "proof": "若末项≥2p，Bertrand 定理给出 p 与 2p 之间的素数，也在段内，矛盾。因此整个区间没有 p 以外的 p 倍数，p 即所求。",
+  "boundary": "不能任取素数，所取者可能有倍数也在段内。",
+  "next_prompt": "把结论应用到 2,…,2n，为什么合数不能成为这一项？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "极端原理",
+    "Bertrand假设"
+  ]
+}

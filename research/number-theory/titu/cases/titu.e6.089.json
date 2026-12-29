@@ -1,0 +1,19 @@
+{
+  "id": "titu.e6.089",
+  "source_position": "titu.e6.089",
+  "statement_paraphrase": "n>2。证 2^(2^n)+1 有素因子大于 (n+1)2^(n+2)。",
+  "cue": "折算一次项为数量与大小的冲突。",
+  "first_hint": "把所有素因子写成 1+Hq，H=2^(n+2)，再模 H²。",
+  "proof": "n=3 时 257 为素数。n≥4 时 2^n≥2n+4，故原数模 H² 余1。由例6.61，各素因子按重数写成 1+Hq_i，展开得 H∣∑q_i。若各 q_i≤n，则因子个数至少 H/n，乘积大于 H^(H/n)=2^((n+2)H/n)>2^(2^n)+1，矛盾。故有 q_i≥n+1。",
+  "boundary": "必须按重数计入一次项。",
+  "next_prompt": "多保留一层同余如何转成因子个数下界？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "费马数",
+    "一阶展开",
+    "增长比较"
+  ]
+}

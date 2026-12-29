@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.074",
+  "source_position": "titu.e4.074",
+  "statement_paraphrase": "素数 p≥5，整数 a,b,c 模 p 互异，非负整数 i,j,k 之和被 p−1 整除。若所有整数 x 都使 (x−a)(x−b)(x−c)[(x−a)^i(x−b)^j(x−c)^k−1]≡0 (mod p)，证三指数均为 p−1 的倍数。",
+  "cue": "用最大指数的补数降次，补回三个例外点。",
+  "first_hint": "在三个例外点外把指数模 p−1 化简。能否移一项降低次数？",
+  "proof": "取指数最小非负余数。若不全零，和为 p−1 或 2(p−1)，后者三者均正，取倒数换成各自补数，归到前者。设 i 最大，则 j+k>0。非例外点有 (x−b)^j(x−c)^k=(x−a)^(j+k)。两边差乘三个一次因子后处处为零，次数≤j+k+2≤2(p−1)/3+2<p，故为零多项式。约掉三因子，再代 a 得矛盾。",
+  "boundary": "不能直接在例外点取倒数。",
+  "next_prompt": "选最大指数为何有利？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "降次",
+    "数根",
+    "消因子"
+  ]
+}

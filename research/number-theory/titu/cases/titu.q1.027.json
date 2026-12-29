@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.027",
+  "source_position": "titu.q1.027",
+  "statement_paraphrase": "证明对每个整数 n>1，都存在 n 个两两不同的正整数，使其中每两个不同的数 a、b 都满足 (a−b)∣(a+b)。",
+  "cue": "平移已构造的数，并把平移量本身作为新元素。",
+  "first_hint": "若把旧数 a_i 全部加上 M，再加入 M，旧数之间的差以及它们与新数的差分别是什么？",
+  "proof": "对 n 归纳。n=2 时取 1、2。设已有符合要求的 0<a₁<⋯<a_n。取正整数 M 为所有 a_i 以及所有正差 a_j−a_i（i<j）的公倍数，例如取它们的乘积。令 b₀=M，b_i=M+a_i（1≤i≤n），则 b₀<b₁<⋯<b_n。对含 b₀ 的一对，b_i−b₀=a_i，而 b_i+b₀=2M+a_i 是 a_i 的倍数。对 1≤i<j≤n，b_j−b_i=a_j−a_i 由归纳假设整除 a_i+a_j，又整除 M，故整除 2M+a_i+a_j=b_i+b_j。两类数对都合格，归纳完成。",
+  "boundary": "平移保持差，却把和增加了 2M。选 M 时还要照顾新元素与旧元素之间的数对。",
+  "next_prompt": "若要求每对数的差能同时整除这两个数本身，同一构造能否从 1、2 开始继续归纳？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.091",
+  "source_position": "titu.e1.091",
+  "statement_paraphrase": "a,b,c 为整数，a 偶 b 奇。证对每个正整数 n 存在整数 x 使 2ⁿ | ax²+bx+c。",
+  "cue": "在同样大小的输入输出集合中，想命中0可先排除碰撞。",
+  "first_hint": "若两个函数值同余，差里除 (x−y) 外的因子是奇是偶？",
+  "proof": "在0至 2ⁿ−1 取 x。若两值同余，则 2ⁿ | (x−y)(a(x+y)+b)，后因子奇，故 x=y。值遍历全部余数，必有0。",
+  "boundary": "奇因子才可消去，结论还给出解模 2ⁿ 唯一。",
+  "next_prompt": "只改变 c 会影响单射吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

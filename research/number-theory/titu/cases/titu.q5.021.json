@@ -1,0 +1,18 @@
+{
+  "id": "titu.q5.021",
+  "source_position": "titu.q5.021",
+  "statement_paraphrase": "求 n>1 及其素因子 p，使 v_p(n!) 整除 n−1。",
+  "cue": "用整除把数码和压到最小值。",
+  "first_hint": "把 (n−1)/v_p(n!) 夹在两个相邻整数之间。",
+  "proof": "令 t=v_p(n!)。因 p∣n，有 t≥n/p，又 t=(n−S_p(n))/(p−1)≤(n−1)/(p−1)。故 p−1≤(n−1)/t<p。取整数必须 S_p(n)=1，即 n=p^k，k≥1，反代均可。",
+  "boundary": "上界严格依赖 p∣n。",
+  "next_prompt": "当 n 的末位非零时第一层还等于 n/p 吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "数码和",
+    "整数夹逼"
+  ]
+}

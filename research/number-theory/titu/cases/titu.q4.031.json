@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.031",
+  "source_position": "titu.q4.031",
+  "statement_paraphrase": "3p 对整数两个坐标各自总和都被素数 p 整除。证可选恰 p 对使两坐标和仍各被 p 整除。",
+  "cue": "删去一项排除全选，补集消掉第二种长度。",
+  "first_hint": "删去末项后，非空且大小为 p 的倍数的集合有几种长度？",
+  "proof": "对前3p−1项以 Xᵢ^(p−1) 为选择量，令其和及按两坐标加权的和均为0。总次数至多3(p−1)，故有非零解。选中数为 p 或2p，后者在原全集取补。",
+  "boundary": "取补要把删掉的一项算回来。",
+  "next_prompt": "为什么不直接用3p 个变量？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "指示函数",
+    "补集"
+  ]
+}

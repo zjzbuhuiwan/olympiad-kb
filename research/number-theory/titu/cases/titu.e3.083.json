@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.083",
+  "source_position": "titu.e3.083",
+  "statement_paraphrase": "记 P_n 为前 n 个素数积。n≥4 时证明 P_n≥p_{p_n+n−2}+P_{n−1}+p_n。",
+  "cue": "变化系数并用差排除重复素因子。",
+  "first_hint": "让 kP_{n−1}−p_n 的 k 从2变化到 p_n−1，公因子会整除什么？",
+  "proof": "P_{n−1}−1>1 的素因子至少为 p_n，故各 x_k=kP_{n−1}−p_n>1。它们模前 n−1 个素数均非零，且 p_n∤kP_{n−1}。若两项共素因子 q，则 q>p_n 又整除二下标之差，不可能。故产生 p_n−2 个不同且大于 p_n 的素数，最大项 (p_n−1)P_{n−1}−p_n 至少为 p_{n+p_n−2}。",
+  "boundary": "下标终点不能取 p_n。",
+  "next_prompt": "为何一次产生许多素数比只造一个有用？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧几里得构造",
+    "互素族",
+    "素数计数"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.028",
+  "source_position": "titu.e6.028",
+  "statement_paraphrase": "有限个模数大于1且互异的同余类覆盖全部整数，证其中两个相交。",
+  "cue": "把不交覆盖转成多项式因式分解。",
+  "first_hint": "若刚好无重叠，把一周期编码成根集。",
+  "proof": "设 N 是模数最小公倍数，ζ 是 N 次本原单位根。若不交，类 a_i 模 n_i 对应的根 ζ^x 正好是 X^(N/n_i)−ζ^(a_iN/n_i) 的全部根。故这些二项式之积等于 X^N−1。最小正次数 N/max n_i 只能由一项贡献，系数非零，矛盾。",
+  "boundary": "模数重复时最低正次数的项可能相消。",
+  "next_prompt": "只看最低正次项为什么够？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "单位根",
+    "系数比较"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.058",
+  "source_position": "titu.e5.058",
+  "statement_paraphrase": "证充分大时 n! 以内有连续 2n 个合数。",
+  "cue": "把阶乘换为无平方因子的乘积来控制大小。",
+  "first_hint": "用什么比 (2n+1)! 更小的数作平移起点？",
+  "proof": "取 P 为不超过 2n+1 的素数之积。对 2≤i≤2n+1，P+i 含 i 的某素因子且大于它。由素数乘积界 P<4^(2n)，故 P+2n+1<n! 最终成立，因 n! 与 16ⁿ 的比值最终每步至少翻倍。",
+  "boundary": "只要产生公因子，毋须令每个 i 都整除 P。",
+  "next_prompt": "哪些重复素因子可以删去？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "素数乘积",
+    "构造"
+  ]
+}

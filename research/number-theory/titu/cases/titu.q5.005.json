@@ -1,0 +1,19 @@
+{
+  "id": "titu.q5.005",
+  "source_position": "titu.q5.005",
+  "statement_paraphrase": "奇素数 p，n 个不同正整数中选至少 ⌈n/2⌉ 个，使任意两不同选中数之和的赋值恰为两赋值的较小者。",
+  "cue": "把同层风险改写成避免相反数。",
+  "first_hint": "不同层已经安全，同层只需避免什么？",
+  "proof": "写 a=p^k u，按 u 的最小正余数属于上半或下半分组。取较大组。异层直接成立，同层两单位余数在同一半区，和不可能为 p，故不升层。",
+  "boundary": "p=2 时同层两单位必抵消。",
+  "next_prompt": "为什么按单位部分而非 a 的余数分组？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "单位部分",
+    "二分",
+    "赋值"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.017",
+  "source_position": "titu.e4.017",
+  "statement_paraphrase": "整系数多项式 f 满足所有正整数 n 均有 n∣f(2ⁿ)。证 f 恒零。",
+  "cue": "给指数保留一个自由乘数，生成无穷多个根。",
+  "first_hint": "若 n 只取素数，能得到几个根？",
+  "proof": "固定任意正整数 m，令 n=mp，p 遍历素数。则 0≡f(2^(mp))≡f(2ᵐ) (mod p)。一个固定整数被所有素数整除只能为零。故 f 在所有 2ᵐ 处取零。",
+  "boundary": "仅取 n=p 只能直接推出 f(2)=0。",
+  "next_prompt": "m 和 p 中哪个得先固定？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "多项式同余",
+    "无穷多素因子",
+    "费马小定理"
+  ]
+}

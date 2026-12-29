@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.004",
+  "source_position": "titu.e3.004",
+  "statement_paraphrase": "构造严格递增正整数列，使其与任一正整数等差数列逐项相加，最终各项均合成数。",
+  "cue": "让增长快的序列同时照顾所有线性增长的除数。",
+  "first_hint": "如果公差为零且首项为1，还能用首项作真因子吗？",
+  "proof": "取 a_n=(n²)!+1。固定 b_n=b₁+(n−1)d，正整数无限序列要求 d≥0。充分大时 2≤b_n+1≤n²，故 b_n+1 整除 (n²)!，也整除 a_n+b_n 且小于它。",
+  "boundary": "原书以 b_n>1 为前提；平移1后也覆盖恒等于1的等差列。",
+  "next_prompt": "对正整数值的二次多项式列应如何改？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "连续合数",
+    "阶乘",
+    "整除与大小"
+  ]
+}

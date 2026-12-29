@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.085",
+  "source_position": "titu.e4.085",
+  "statement_paraphrase": "重证奇素数下的 Lerch 同余 S=∑_{j=1}^{p−1}j^(p−1)≡p+(p−1)! (mod p²)。",
+  "cue": "目标是幂和，可以先让求和点全部成为多项式的根。",
+  "first_hint": "取首一消根多项式时，哪些系数和幂和各自带一个 p？",
+  "proof": "令 F(X)=∏_{i=1}^{p−1}(X−i)。模 p 有 F=X^(p−1)−1。对 j=1,…,p−1 求和 F(j)=0。中间各项的系数被 p 整除，对应的幂和亦被 p 整除（推论 4.77），故模 p² 仅剩 S+(p−1)(p−1)!≡0。用 (p−1)!≡−1 (mod p) 即得结论。",
+  "boundary": "只把多项式化到模 p 会丢失目标精度，关键是中间项获得两个 p。",
+  "next_prompt": "用相同模板检查何时常数项也可以删去。",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "幂和",
+    "系数比较"
+  ]
+}

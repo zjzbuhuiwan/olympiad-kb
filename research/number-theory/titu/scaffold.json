@@ -1,0 +1,1001 @@
+{
+  "annotation_origin": "AI",
+  "student_evidence": false,
+  "scope": "中文版2021年版，v2.71.0教学图中题到题的带页记录。页码指向后题，提示由本次研究拟写，仅供教师。详见 docs/titu-272.md。",
+  "items": [
+    {
+      "source": "titu.e1.013",
+      "target": "titu.e1.014",
+      "reference_printed": 5,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "模9与模11的数码检验",
+      "ask": "若数码和只剩10这个候选，怎样让总和变奇数而不引起借位？"
+    },
+    {
+      "source": "titu.e1.036",
+      "target": "titu.e1.037",
+      "reference_printed": 13,
+      "pointer": "题号",
+      "transfer": "操作",
+      "entry": "固定商后换根",
+      "ask": "哪一条只含两数的对称整除关系能让交换两根成为可能？"
+    },
+    {
+      "source": "titu.e1.051",
+      "target": "titu.e1.052",
+      "reference_printed": 21,
+      "pointer": "相邻",
+      "transfer": "结论",
+      "entry": "高斯二项式取十",
+      "ask": "全是1的数写成幂差后，分子分母中有几份9可以抵消？"
+    },
+    {
+      "source": "titu.e1.061",
+      "target": "titu.e1.062",
+      "reference_printed": 25,
+      "pointer": "相邻",
+      "transfer": "结论",
+      "entry": "首一多项式的连续值",
+      "ask": "让所有因子一起移动一步，哪一项始终保持系数为1？",
+      "ladder": {
+        "direction": "把所有平移写进同一个自变量，观察次数和最高次项。",
+        "give": "取 f(X)=∏(X+aᵢ+1)，在0至n考察，再用 aᵢ 互异。",
+        "check": "能解释为何有 n+1 个连续取值、首一在整除界中起什么作用，以及排序后相反方向的不等式。"
+      }
+    },
+    {
+      "source": "titu.e1.083",
+      "target": "titu.e1.085",
+      "reference_printed": 35,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "立方剩余两次使用",
+      "ask": "分别检查还留下哪些可能？两式相乘能多读出什么？"
+    },
+    {
+      "source": "titu.e1.089",
+      "target": "titu.e1.090",
+      "reference_printed": 36,
+      "pointer": "相邻",
+      "transfer": "结论",
+      "entry": "非空零和块",
+      "ask": "把选中的一组压成新卡，除以组的模数后，新卡最大能写几？",
+      "ladder": {
+        "direction": "先只看写着1到n−1的卡片。",
+        "give": "由非空零和子集得到总和 nr，压成权为 r 的新卡。原来写 n 的卡另作处理。",
+        "check": "说明 1≤r≤n−1，剩下不足 n 张时用总和条件收尾，并能还原分组。"
+      },
+      "before_solution": "题前指向上一例",
+      "cue_printed": 36
+    },
+    {
+      "source": "titu.e1.054",
+      "target": "titu.q1.021",
+      "reference_printed": 342,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "中心组合数的指定因子",
+      "ask": "若要得到同一个因子的平方，原式能拆出几份相同的组合数？"
+    },
+    {
+      "source": "titu.e1.054",
+      "target": "titu.q1.035",
+      "reference_printed": 349,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "用中心组合数启动递推",
+      "ask": "先固定一个变量为1，约完阶乘还剩哪个分母？"
+    },
+    {
+      "source": "titu.e1.089",
+      "target": "titu.q1.046",
+      "reference_printed": 354,
+      "pointer": "题号",
+      "transfer": "证明中间结果",
+      "entry": "前缀差给出连续块",
+      "ask": "如果被选中的数彼此隔开，中间的数能放在哪里？",
+      "ladder": {
+        "direction": "用两段从同一端开始的和相减，观察差中留下的下标。",
+        "give": "在每个长 p 的区间中找非空连续段使和被 p 整除。把左右非空余段的和乘进去。",
+        "check": "处理从首项开始、止于末项及整段三种边界，并能解释为什么按重数切块恰用101项。"
+      },
+      "before_solution": "未点明此前题",
+      "cue_printed": 46
+    },
+    {
+      "source": "titu.e2.043",
+      "target": "titu.e2.045",
+      "reference_printed": 62,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "有限生成元覆盖大倍数",
+      "ask": "从无限集中不断加入新数，已有公因数能严格下降多少次？"
+    },
+    {
+      "source": "titu.e2.053",
+      "target": "titu.e2.054",
+      "reference_printed": 67,
+      "pointer": "相邻",
+      "transfer": "结论",
+      "entry": "相邻因子分配四次幂",
+      "ask": "哪一支能直接写成前例已排除的方程？另一支还剩什么？"
+    },
+    {
+      "source": "titu.e2.054",
+      "target": "titu.e2.055",
+      "reference_printed": 68,
+      "pointer": "相邻",
+      "transfer": "结论",
+      "entry": "配方回到八倍四次加一",
+      "ask": "两直角边相差1，代入参数后哪个二次式适合整体平方？"
+    },
+    {
+      "source": "titu.e2.053",
+      "target": "titu.e2.056",
+      "reference_printed": 68,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "奇数支归约到四次式",
+      "ask": "奇数边写成平方差，两因子互素后各能开几次方？"
+    },
+    {
+      "source": "titu.e2.054",
+      "target": "titu.e2.056",
+      "reference_printed": 68,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "偶数支归约到八倍四次加一",
+      "ask": "偶数边拆开后，怎样将残余的混合项收进同一个平方？"
+    },
+    {
+      "source": "titu.e2.056",
+      "target": "titu.e2.057",
+      "reference_printed": 69,
+      "pointer": "相邻",
+      "transfer": "结论",
+      "entry": "四项和分解后代回",
+      "ask": "因子只共用一个2时，先由一次因子解出原变量会得到什么？",
+      "ladder": {
+        "direction": "先拆成一次因子与二次因子，比较它们的最大公因数。",
+        "give": "正整数 x>1 为奇数时写 x+1=2a²，x²+1=2b²，代回例2.56。",
+        "check": "能先排偶数支，再由 a 恢复 x，另查 x≤1，不漏掉平方根的正负号。"
+      }
+    },
+    {
+      "source": "titu.e2.087",
+      "target": "titu.e2.089",
+      "reference_printed": 84,
+      "pointer": "题号",
+      "transfer": "证明中间结果",
+      "entry": "负常数方程的解列",
+      "ask": "哪个坐标必须是纯3幂？要追踪它的每一项还是只追踪下标？",
+      "ladder": {
+        "direction": "设平方为 u²。先按模8排除偶指数，再把奇指数中的平方提出。",
+        "give": "把 v=3^((n−1)/2) 放进 u²−3v²=−2，调用例2.87解列。",
+        "check": "能区分方程全部正解和第二坐标为3幂的子列，指出还需对后者筛选。"
+      }
+    },
+    {
+      "source": "titu.e2.105",
+      "target": "titu.e2.106",
+      "reference_printed": 90,
+      "pointer": "相邻",
+      "transfer": "结论",
+      "entry": "两数的和与公倍数",
+      "ask": "将一行的两个相邻下标错开一位，哪两个数的和不再依赖下标？"
+    },
+    {
+      "source": "titu.e2.106",
+      "target": "titu.e2.107",
+      "reference_printed": 90,
+      "pointer": "相邻",
+      "transfer": "结论",
+      "entry": "整行组合数公倍数公式",
+      "ask": "若只知道一行的总和，至少有一个数能保证多大？"
+    },
+    {
+      "source": "titu.e2.065",
+      "target": "titu.q2.026",
+      "reference_printed": 365,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "整系数一次因子",
+      "ask": "多项式在两点都取单位值，它的每个整系数因子在这两点能取什么？"
+    },
+    {
+      "source": "titu.q2.033",
+      "target": "titu.q2.035",
+      "reference_printed": 370,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "用两两公因数估计公倍数",
+      "ask": "误差在若干固定点为零后，任意两个必需的除数之差还随自变量增长吗？"
+    },
+    {
+      "source": "titu.q1.036",
+      "target": "titu.q2.038",
+      "reference_printed": 371,
+      "pointer": "题号",
+      "transfer": "证明中间结果",
+      "entry": "部分分式恒等式",
+      "ask": "要把连续分母变成等差分母，变量先按什么比例缩放？",
+      "ladder": {
+        "direction": "把每个分母都除以公差，再与连续单位间隔的分式比较。",
+        "give": "在题1.36的部分分式恒等式中取 x=a₁/d，通分后保留 d 的 n−1 次方。",
+        "check": "能说明 d 与每一项互素，故从整除关系中消去 d 的幂，并能解释 n−1 的来源。"
+      }
+    },
+    {
+      "source": "titu.q2.038",
+      "target": "titu.q2.039",
+      "reference_printed": 372,
+      "pointer": "相邻",
+      "transfer": "结论",
+      "entry": "互素等差数列的整除界",
+      "ask": "必须一次用完整列吗？若只取前一段，能留出哪个可调下标？"
+    },
+    {
+      "source": "titu.e3.028",
+      "target": "titu.e3.029",
+      "reference_printed": 109,
+      "pointer": "相邻",
+      "transfer": "证明中间结果",
+      "entry": "最大素因子序列的局部峰",
+      "ask": "怎样让左右两个相邻对的最大值同时等于中间那一项？",
+      "ladder": {
+        "direction": "记 q(n) 为 n²+1 的最大素因子，尝试在更远的下标重现相邻最大值。",
+        "give": "用 (n²+n+1)²+1=(n²+1)((n+1)²+1)，对 n 和 n−1 各用一次。",
+        "check": "能证明非严格局部峰无穷多，并在 n>1 时给出三个不同的下标。"
+      }
+    },
+    {
+      "source": "titu.e3.040",
+      "target": "titu.e3.041",
+      "reference_printed": 114,
+      "pointer": "相邻",
+      "transfer": "结论",
+      "entry": "非零增量的子集和",
+      "ask": "怎样把选或不选改成一换一，使所选数的总个数不变？",
+      "ladder": {
+        "direction": "先在素数情形固定一项，剩余元素尝试两两配对。",
+        "give": "排序后将其余2p−2项前后半一一配对，每对取一个。若有 p 项同余则直接完成。",
+        "check": "能说明配对差为何非零，且选某些差相加为何恰好对应 p 项，不把素数情形误作一般结论。"
+      }
+    },
+    {
+      "source": "titu.e3.052",
+      "target": "titu.e3.053",
+      "reference_printed": 118,
+      "pointer": "定理名",
+      "transfer": "结论",
+      "entry": "短于项数的素数约束公差",
+      "ask": "若这些素数全整除公差，它们的乘积与下一素数谁更大？"
+    },
+    {
+      "source": "titu.e3.058",
+      "target": "titu.e3.066",
+      "reference_printed": 124,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "选足够大的模3余2素数",
+      "ask": "哪种模数允许把非零余数的中段取到至少三分之一，又不让任意两项之和回到中段？",
+      "before_solution": "未点明此前题",
+      "cue_printed": 124
+    },
+    {
+      "source": "titu.e3.083",
+      "target": "titu.e3.084",
+      "reference_printed": 131,
+      "pointer": "相邻",
+      "transfer": "结论",
+      "entry": "素数积下界",
+      "ask": "要超过一个平方，能把乘积分成哪两段分别比较？"
+    },
+    {
+      "source": "titu.e3.084",
+      "target": "titu.e3.085",
+      "reference_printed": 132,
+      "pointer": "定理名",
+      "transfer": "结论",
+      "entry": "Bonse不等式",
+      "ask": "若小素数的平方也在检查范围内，它的底数必须去哪里？",
+      "before_solution": "题组前点名Bonse",
+      "cue_printed": 131
+    },
+    {
+      "source": "titu.e3.084",
+      "target": "titu.e3.086",
+      "reference_printed": 132,
+      "pointer": "定理名",
+      "transfer": "结论",
+      "entry": "Bonse不等式",
+      "ask": "每个小素数能在哪一步截住等差列？若都没截住，步长至少多大？",
+      "before_solution": "题组前点名Bonse",
+      "cue_printed": 131
+    },
+    {
+      "source": "titu.e3.088",
+      "target": "titu.e3.098",
+      "reference_printed": 138,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "全部因子的乘积公式",
+      "ask": "公共乘积中各素数的指数怎样还原两组指数的比例？"
+    },
+    {
+      "source": "titu.e3.099",
+      "target": "titu.e3.100",
+      "reference_printed": 139,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "阶乘因子数增长估计",
+      "ask": "换到新的一项，哪些素数的指数变动能压过此前的增量？"
+    },
+    {
+      "source": "titu.e3.115",
+      "target": "titu.e3.116",
+      "reference_printed": 147,
+      "pointer": "相邻",
+      "transfer": "结论",
+      "entry": "欧拉函数取整卷积",
+      "ask": "把商翻倍前后各取一次整，差值什么时候恰为1？"
+    },
+    {
+      "source": "titu.e3.079",
+      "target": "titu.e3.122",
+      "reference_printed": 150,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "素数倒数平方和上界",
+      "ask": "因子和与欧拉函数相乘后，每个素数对应的最小损失从几次幂开始？",
+      "before_solution": "未点明此前题",
+      "cue_printed": 149
+    },
+    {
+      "source": "titu.e3.136",
+      "target": "titu.e3.138",
+      "reference_printed": 156,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "线性式同时无平方因子",
+      "ask": "如何让相邻两数中尚未固定的因子都只贡献指数1？"
+    },
+    {
+      "source": "titu.q3.001",
+      "target": "titu.q3.003",
+      "reference_printed": 373,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "幂加一为素数的必要条件",
+      "ask": "如果指数含奇因子，两种底数各会发生什么？"
+    },
+    {
+      "source": "titu.e3.084",
+      "target": "titu.q3.032",
+      "reference_printed": 385,
+      "pointer": "定理名",
+      "transfer": "结论",
+      "entry": "Bonse不等式",
+      "ask": "所有小素数都整除两数之积时，该积的下界能否超过平方和？",
+      "before_solution": "未点明此前题",
+      "cue_printed": 159
+    },
+    {
+      "source": "titu.e3.058",
+      "target": "titu.q3.035",
+      "reference_printed": 386,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "无穷多非1类素数",
+      "ask": "在有限个余数里，能否找到两枚不同的素数扮演同一个角色？",
+      "before_solution": "未点明此前题",
+      "cue_printed": 160
+    },
+    {
+      "source": "titu.q3.043",
+      "target": "titu.q3.044",
+      "reference_printed": 391,
+      "pointer": "相邻",
+      "transfer": "结论",
+      "entry": "完全积性函数的分类",
+      "ask": "还差哪一类不互素的输入，才能把前题的结论搬过来？"
+    },
+    {
+      "source": "titu.e4.003",
+      "target": "titu.e4.079",
+      "reference_printed": 197,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "逐素数的充分条件反向使用",
+      "ask": "已知对每个底数成立，怎样让一个素因子看到所有非零余数？"
+    },
+    {
+      "source": "titu.e4.044",
+      "target": "titu.e4.085",
+      "reference_printed": 200,
+      "pointer": "题号",
+      "transfer": "再证",
+      "entry": "Lerch同余再证",
+      "ask": "若把所有非零余数放进同一个多项式，在哪些点求值会自动为零？",
+      "ladder": {
+        "direction": "把非零余数作根，关注首项和常数项以外的系数。",
+        "give": "取 ∏(X−i)，i 从1到 p−1。在这些根处求值再求和。",
+        "check": "指出哪些项由系数和幂和各贡献一个 p，单独保留常数项和最高次项。"
+      }
+    },
+    {
+      "source": "titu.e4.105",
+      "target": "titu.e4.107",
+      "reference_printed": 208,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "平方剩余的整数和",
+      "ask": "固定根号下方的整数再数一次，哪一批余数会出现？"
+    },
+    {
+      "source": "titu.e4.142",
+      "target": "titu.e4.144",
+      "reference_printed": 224,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "非零组合数计数公式",
+      "ask": "若非零位置仅在两端，各个数位能贡献几个选择？"
+    },
+    {
+      "source": "titu.e4.144",
+      "target": "titu.e4.145",
+      "reference_printed": 224,
+      "pointer": "相邻",
+      "transfer": "结论",
+      "entry": "整行全奇判据",
+      "ask": "哪两个相邻位置相加，能把奇偶交替变成整行全奇？"
+    },
+    {
+      "source": "titu.e4.146",
+      "target": "titu.e4.147",
+      "reference_printed": 225,
+      "pointer": "相邻",
+      "transfer": "结论",
+      "entry": "中心组合数无进位判据",
+      "ask": "不被3整除以后，还差哪一位信息才能确定正负号？",
+      "before_solution": "未点明此前题",
+      "cue_printed": 225
+    },
+    {
+      "source": "titu.e4.018",
+      "target": "titu.e4.155",
+      "reference_printed": 228,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "取幂提升同余精度",
+      "ask": "三次单位根的关系只在模素数下成立，哪一步需要多留一层精度？"
+    },
+    {
+      "source": "titu.e4.151",
+      "target": "titu.e4.162",
+      "reference_printed": 232,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "倒数平方和消去",
+      "ask": "混合乘积总和写成一次和的平方后，必须扣掉哪些项？"
+    },
+    {
+      "source": "titu.e4.170",
+      "target": "titu.e4.171",
+      "reference_printed": 237,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "平方根提升",
+      "ask": "一个非零平方类有多少种提升？正负两个根会不会被重复计数？"
+    },
+    {
+      "source": "titu.e2.012",
+      "target": "titu.q4.005",
+      "reference_printed": 405,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "不同费马数互素",
+      "ask": "要把逐因子成立合成乘积成立，先要排除什么重复？",
+      "before_solution": "未点明此前题",
+      "cue_printed": 239
+    },
+    {
+      "source": "titu.q4.017",
+      "target": "titu.q4.020",
+      "reference_printed": 411,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "非零余数总积",
+      "ask": "配对方式有很多种，有哪个量完全看不见排列？",
+      "note": "沿用原题卡的奇素数条件，p=2时总积的两个符号无法区分，结论也不成立。"
+    },
+    {
+      "source": "titu.q4.027",
+      "target": "titu.q4.030",
+      "reference_printed": 416,
+      "pointer": "题号",
+      "transfer": "证明中间结果",
+      "entry": "从前解截取必要条件的分类",
+      "ask": "原问题的条件只拿到了一部分，还可以沿用前解的哪一步？",
+      "ladder": {
+        "direction": "给和式补上1，按模每个素因子分成完整块。",
+        "give": "若 p 整除 n，先证 p−1 整除 n 且 n/p 模 p 余负一。再利用题4.27证明中的无平方因子分类。",
+        "check": "先从块和排除 p² 整除 n，再筛旧名单。说明仅凭 p−1 整除 n 还不够，并验证剩余候选。"
+      }
+    },
+    {
+      "source": "titu.e4.131",
+      "target": "titu.q4.048",
+      "reference_printed": 425,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "指定模8余类有无穷多素数",
+      "ask": "要让2成为非平方，能否在指定余类中取到任意大的素数？",
+      "note": "书中另列狄利克雷定理，故这条回指给出一种可用来源，不是唯一依赖。"
+    },
+    {
+      "source": "titu.e4.157",
+      "target": "titu.q4.055",
+      "reference_printed": 433,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "两素数相同的特例",
+      "ask": "两个素数相同时，分别模它们检验会损失哪一层信息？"
+    },
+    {
+      "source": "titu.e4.157",
+      "target": "titu.q4.061",
+      "reference_printed": 435,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "端点的中心组合数同余",
+      "ask": "中间项都已含一个素因子，哪个端点还必须单独算到平方？"
+    },
+    {
+      "source": "titu.e4.146",
+      "target": "titu.q4.064",
+      "reference_printed": 436,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "中心组合数的数码判据",
+      "ask": "能否把每项写成相邻两项之差，使最后只需要检查一个下标？",
+      "before_solution": "未点明此前题",
+      "cue_printed": 246
+    },
+    {
+      "source": "titu.q4.058",
+      "target": "titu.q4.065",
+      "reference_printed": 437,
+      "pointer": "疑误",
+      "transfer": "结论",
+      "entry": "倒数三次幂和的精度",
+      "ask": "待消项外面已有多少个素因子？还差几层精度才可舍去？",
+      "note": "第437页印作例4.58，按倒数三次幂和的内容对应实战题4.58。保留疑误，不按准确编号统计。"
+    },
+    {
+      "source": "titu.e5.007",
+      "target": "titu.e5.008",
+      "reference_printed": 249,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "公倍数中每种素数的最高幂",
+      "ask": "每个素数只留最高幂，这个幂与区间右端有什么关系？",
+      "before_solution": "未点明此前题",
+      "cue_printed": 249
+    },
+    {
+      "source": "titu.e5.017",
+      "target": "titu.e5.018",
+      "reference_printed": 254,
+      "pointer": "未见明引",
+      "transfer": "操作",
+      "entry": "用过多平移迫使高素幂重复",
+      "ask": "如果可用素数只有有限种，该先固定多少项，再让哪一项变得很大？",
+      "note": "第254页相邻两证都以高素幂重复迫使固定差过大。未见文字回指，仅列作相似操作。"
+    },
+    {
+      "source": "titu.e5.028",
+      "target": "titu.e5.031",
+      "reference_printed": 259,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "幂差与底减一的素因子集",
+      "ask": "两个幂差的最大公因数提示把什么看作新的底？"
+    },
+    {
+      "source": "titu.e5.007",
+      "target": "titu.e5.038",
+      "reference_printed": 262,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "公倍数记录短区间的最高素幂",
+      "ask": "用哪条统一的上界刻画小于等于区间长度的素幂？",
+      "before_solution": "未点明此前题",
+      "cue_printed": 262
+    },
+    {
+      "source": "titu.e5.019",
+      "target": "titu.e5.038",
+      "reference_printed": 262,
+      "pointer": "题号",
+      "transfer": "操作",
+      "entry": "短区间内大素幂不能重合",
+      "ask": "连续乘积还要除以阶乘，怎样看出每个位置保留的素因子没有被约净？",
+      "ladder": {
+        "direction": "先将连续各项中能被短区间公倍数吸收的部分拿走。",
+        "give": "设 L=lcm(1,…,k)，从 n−i 中除去 gcd(n−i,L)，比较两个剩余部分的公素因子。",
+        "check": "解释为何剩余部分均大于1且两两互素，还要证明拿走的部分足以支付 k!。"
+      }
+    },
+    {
+      "source": "titu.e5.007",
+      "target": "titu.e5.046",
+      "reference_printed": 265,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "公倍数的逐素赋值",
+      "ask": "整行能取得的最大赋值，较区间最高层少掉的部分来自哪个固定因子？",
+      "before_solution": "未点明此前题",
+      "cue_printed": 265
+    },
+    {
+      "source": "titu.e5.008",
+      "target": "titu.e5.047",
+      "reference_printed": 266,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "公倍数受素数计数约束",
+      "ask": "若已知公倍数很大，至少需要多少个至多等于区间右端的因子？"
+    },
+    {
+      "source": "titu.e5.046",
+      "target": "titu.e5.047",
+      "reference_printed": 266,
+      "pointer": "相邻",
+      "transfer": "结论",
+      "entry": "整行组合数公倍数公式",
+      "ask": "能否用一个共同的上界控制整行，再把所有项加起来？"
+    },
+    {
+      "source": "titu.e5.007",
+      "target": "titu.e5.048",
+      "reference_printed": 266,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "公倍数中各素数的最高幂",
+      "ask": "哪些底数在公倍数中有机会多出现一次？",
+      "before_solution": "未点明此前题",
+      "cue_printed": 266
+    },
+    {
+      "source": "titu.e5.047",
+      "target": "titu.e5.048",
+      "reference_printed": 266,
+      "pointer": "相邻",
+      "transfer": "结论",
+      "entry": "公倍数的指数下界",
+      "ask": "删掉重复的素因子，原先的下界最多要除以多大的数？"
+    },
+    {
+      "source": "titu.e5.053",
+      "target": "titu.e5.056",
+      "reference_printed": 268,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "二幂行的逐项赋值",
+      "ask": "多项相加可能抵消，哪一个下标给出的最低层只有一次？"
+    },
+    {
+      "source": "titu.e5.007",
+      "target": "titu.e5.059",
+      "reference_printed": 270,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "公倍数的逐素分解",
+      "ask": "将各个最高幂按指数分层，哪些层可以用同一个素数积估计？",
+      "before_solution": "未点明此前题",
+      "cue_printed": 269
+    },
+    {
+      "source": "titu.e5.048",
+      "target": "titu.e5.077",
+      "reference_printed": 276,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "素数连乘指数下界",
+      "ask": "固定一轴后，另一轴上的多少素数足以迫使一个有大小上界的整数为零？"
+    },
+    {
+      "source": "titu.e5.031",
+      "target": "titu.q5.013",
+      "reference_printed": 444,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "同底幂差的素因子集判据",
+      "ask": "消去公比之后，负指数引入的分母会改变哪些奇素因子？"
+    },
+    {
+      "source": "titu.q5.005",
+      "target": "titu.q5.016",
+      "reference_printed": 445,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "取至少一半元素使赋值不增加",
+      "ask": "每排除一种奇素数引起的额外整除后，还能剩下多少个数？"
+    },
+    {
+      "source": "titu.e5.064",
+      "target": "titu.q5.032",
+      "reference_printed": 454,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "第n个素数的增长上界",
+      "ask": "若从某处起差分严格增大，连续求和两次会逼出怎样的增长速度？"
+    },
+    {
+      "source": "titu.e3.079",
+      "target": "titu.q5.038",
+      "reference_printed": 458,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "素数倒数平方和界",
+      "ask": "一个小素数在行、列两个方向各能覆盖多少位置？合计会占满方格吗？",
+      "before_solution": "未点明此前题",
+      "cue_printed": 280
+    },
+    {
+      "source": "titu.e6.002",
+      "target": "titu.e6.005",
+      "reference_printed": 283,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "非互素同余组的相容条件",
+      "ask": "两条新约束相减，能不能看见已经处理过的一段和？"
+    },
+    {
+      "source": "titu.e4.170",
+      "target": "titu.e6.016",
+      "reference_printed": 289,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "单位平方根向素数幂提升",
+      "ask": "对不同素数，必须始终让同一个因子为零吗？"
+    },
+    {
+      "source": "titu.e6.017",
+      "target": "titu.e6.018",
+      "reference_printed": 290,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "局部禁用类的乘法计数",
+      "ask": "怎样用一个乘积同时记录两个数都与模数互素？"
+    },
+    {
+      "source": "titu.e6.017",
+      "target": "titu.e6.019",
+      "reference_printed": 291,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "按约数统计倍数",
+      "ask": "先把最大公因数拆成约数贡献，固定一个约数以后要数哪些输入？"
+    },
+    {
+      "source": "titu.e1.012",
+      "target": "titu.e6.026",
+      "reference_printed": 294,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "641提供额外的费马数因子",
+      "ask": "最后一层需要两个不同的余类，能否把同一个合数拆给它们？"
+    },
+    {
+      "source": "titu.e2.012",
+      "target": "titu.e6.026",
+      "reference_printed": 294,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "不同费马数互素",
+      "ask": "各类指数要分别安排条件，怎样确保这些条件互不干扰？",
+      "before_solution": "未点明此前题",
+      "cue_printed": 294
+    },
+    {
+      "source": "titu.e6.028",
+      "target": "titu.e6.029",
+      "reference_printed": 296,
+      "pointer": "相邻",
+      "transfer": "结论",
+      "entry": "覆盖必有相交类",
+      "ask": "假如一个数都避不开，前题迫使哪两类相交？"
+    },
+    {
+      "source": "titu.e6.030",
+      "target": "titu.e6.031",
+      "reference_printed": 297,
+      "pointer": "题号",
+      "transfer": "证明中间结果",
+      "entry": "覆盖乘积的子集频率展开",
+      "ask": "展开后哪一项恒为1？其余各项若都能在整周期内消失，会怎样？",
+      "ladder": {
+        "direction": "把每个同余类写作一个在类内为零的因子，相乘后看展开式。",
+        "give": "展开 ∏(1−exp(2πi(n−aⱼ)/nⱼ))，对模数的公倍数长的一段求和。",
+        "check": "能把频率解释成子集倒数和，并说明若没有非空整数频率，空集项为何无法抵消。"
+      }
+    },
+    {
+      "source": "titu.e6.046",
+      "target": "titu.e6.047",
+      "reference_printed": 301,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "欧拉函数加权幂和",
+      "ask": "在指数中固定一个公因数，有多少个下标给出它？"
+    },
+    {
+      "source": "titu.e6.052",
+      "target": "titu.e6.053",
+      "reference_printed": 303,
+      "pointer": "相邻",
+      "transfer": "结论",
+      "entry": "模4余3的素因子族",
+      "ask": "若每次都产生这样的素数，它们最终都必须整除哪一个固定整数？"
+    },
+    {
+      "source": "titu.e6.061",
+      "target": "titu.e6.072",
+      "reference_printed": 310,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "费马数因子处的阶",
+      "ask": "当因子恰是整个素数，第一次出现负一时能确定几层整除？"
+    },
+    {
+      "source": "titu.e6.077",
+      "target": "titu.e6.080",
+      "reference_printed": 314,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "素指数幂差商的因子限制",
+      "ask": "两个素数交换角色后，哪两个大小关系无法同时成立？"
+    },
+    {
+      "source": "titu.e6.077",
+      "target": "titu.e6.081",
+      "reference_printed": 315,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "幂差商的素因子分类",
+      "ask": "若一侧所有素因子都落在指定余类，另一侧的任意因子也继承吗？"
+    },
+    {
+      "source": "titu.e6.077",
+      "target": "titu.e6.082",
+      "reference_printed": 315,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "幂差商的素因子分类",
+      "ask": "先盯住最大的素因子，还能允许产生比它更大的新因子吗？"
+    },
+    {
+      "source": "titu.e6.077",
+      "target": "titu.e6.083",
+      "reference_printed": 315,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "幂差商的素因子限制",
+      "ask": "对小于素指数的素因子，分解后它能落进商的部分吗？"
+    },
+    {
+      "source": "titu.e2.012",
+      "target": "titu.e6.086",
+      "reference_printed": 316,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "不同费马数互素",
+      "ask": "从相邻两层分别取一个素因子，如何保证它们不同且能不断更新？",
+      "before_solution": "未点明此前题",
+      "cue_printed": 316
+    },
+    {
+      "source": "titu.e6.061",
+      "target": "titu.e6.086",
+      "reference_printed": 317,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "费马数素因子的周期",
+      "ask": "两层分别需要哪一级的2幂整除对方的指数？"
+    },
+    {
+      "source": "titu.e6.079",
+      "target": "titu.e6.088",
+      "reference_printed": 317,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "二幂次和的奇因子",
+      "ask": "从选定指数换到素数减一，新增倍数会不会改变该素数的赋值？"
+    },
+    {
+      "source": "titu.e6.061",
+      "target": "titu.e6.089",
+      "reference_printed": 318,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "费马数因子的共同余类",
+      "ask": "把各因子都写成1加同一个模数的倍数，乘开后最低一层告诉你什么？"
+    },
+    {
+      "source": "titu.e6.060",
+      "target": "titu.e6.091",
+      "reference_printed": 319,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "5在二幂模下的阶",
+      "ask": "哪一半奇数能用5的幂表示？除掉共同因子以前要多留几位？"
+    },
+    {
+      "source": "titu.e6.075",
+      "target": "titu.e6.116",
+      "reference_printed": 328,
+      "pointer": "题号",
+      "transfer": "操作",
+      "entry": "利用循环移位保持数码频次",
+      "ask": "怎样让好几个乘数都对应同一串数字的移位？"
+    },
+    {
+      "source": "titu.e2.012",
+      "target": "titu.q6.009",
+      "reference_printed": 464,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "费马数互素分解",
+      "ask": "去掉特殊因子3以后，其余各层能分别给出负一的平方根吗？",
+      "before_solution": "未点明此前题",
+      "cue_printed": 329
+    },
+    {
+      "source": "titu.e6.008",
+      "target": "titu.q6.013",
+      "reference_printed": 466,
+      "pointer": "题号",
+      "transfer": "操作",
+      "entry": "改变偏移上界后沿用素因子包含论证",
+      "ask": "把公因数取成1时，前题给出了哪一方向的素因子包含？",
+      "note": "按例6.8的证明把偏移上界2012换成2014，所用输入均大于1。只能从互素输入推出互素输出。"
+    },
+    {
+      "source": "titu.e5.007",
+      "target": "titu.q6.022",
+      "reference_printed": 470,
+      "pointer": "题号",
+      "transfer": "结论",
+      "entry": "公倍数中的最高素幂",
+      "ask": "给定一个素数时，目标上界等价于排除多大的一次整除？",
+      "before_solution": "未点明此前题",
+      "cue_printed": 331
+    },
+    {
+      "source": "titu.e6.055",
+      "target": "titu.q6.023",
+      "reference_printed": 470,
+      "pointer": "题号",
+      "transfer": "操作",
+      "entry": "先固定指数周期再调线性项",
+      "ask": "改变未知数时，怎样让幂项保持不动而线性项仍能调节？"
+    },
+    {
+      "source": "titu.q6.037",
+      "target": "titu.q6.038",
+      "reference_printed": 477,
+      "pointer": "相邻",
+      "transfer": "证明中间结果",
+      "entry": "前题证明中10在7的各次幂下的阶",
+      "ask": "哪些数字可以随意增加而不改变数码积？它们的个数能调节什么？",
+      "ladder": {
+        "direction": "只用1和7，取 7ᵏ>10²⁰¹⁶，先固定 k 个7，再调前面的1的个数。",
+        "give": "若 a 为 k 位全6的数，目标数可写成 (10ⁿ−1)/9+a。令 10ⁿ≡1−9a (mod 7ᵏ)。",
+        "check": "说明 1−9a=7−6·10ᵏ 与7互素，能选 n>k，个位起恰有 k 个7，其他位全为1。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.008",
+  "source_position": "titu.e5.008",
+  "statement_paraphrase": "n≥2，π(n) 为不超过 n 的素数个数。证 L(n)=lcm(1,…,n)≤n^π(n)。",
+  "cue": "把逐素上界相乘。",
+  "first_hint": "每个素数连同它的全部重数贡献多少？",
+  "proof": "L(n)=∏_{p≤n}p^⌊log_p n⌋，每个因子至多 n，共 π(n) 个，相乘得证。",
+  "boundary": "不可把不同素因子数当作含重数的因子数。",
+  "next_prompt": "若已知 L(n) 的指数型下界，能推出什么？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "最小公倍数",
+    "素数计数"
+  ]
+}

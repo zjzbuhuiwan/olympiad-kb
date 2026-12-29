@@ -1,0 +1,18 @@
+{
+  "id": "titu.e3.032",
+  "source_position": "titu.e3.032",
+  "statement_paraphrase": "求所有 n>1，使每个正因子 a 都满足 a+1 整除 n+1。",
+  "cue": "取最大的真因子，使约分后的乘积过大。",
+  "first_hint": "若 a≥√n 且 a<n，n−a 同时被哪两个互素数整除？",
+  "proof": "取 a=1 得 n 奇。若 n 合成，取 a=n/p，p 为最小素因子，则 a≥√n。a 与 a+1 同时整除 n−a，故 n−a 为正且 n−a≥a(a+1)>n，矛盾。奇素数显然合用。",
+  "boundary": "用 a=n 会使被除数为零。",
+  "next_prompt": "能否只检验1和最大真因子？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "最小素因子",
+    "最大真因子"
+  ]
+}

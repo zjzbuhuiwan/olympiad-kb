@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.010",
+  "source_position": "titu.e4.010",
+  "statement_paraphrase": "若正整数 n 满足素数 p∣2ⁿ+1，证 v₂(p−1)>v₂(n)。再求满足 pq∣2ᵖ+2ᑫ 的素数对。",
+  "cue": "保留原式排除短周期，精确跟踪因子2。",
+  "first_hint": "阶整除 2n 却不整除 n，差在哪个素因子？",
+  "proof": "p 奇，2 的阶整除 2n 和 p−1 而不整除 n，故其二进赋值恰为 v₂(n)+1。第二问一方为2时，另一素数 q 必整除 4+2=6，验得 (2,2),(2,3),(3,2)。若均奇且相等则该奇素数不整除和。若 p>q>2，两者均整除 2^(p−q)+1，故两者减一的赋值都大于 v₂(p−q)，与两数相减矛盾。",
+  "boundary": "第一问只能锁定阶的2部分，未必有 2n∣p−1。",
+  "next_prompt": "两奇素数相等时能直接用第一问吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "阶",
+    "二进赋值",
+    "费马小定理"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.135",
+  "source_position": "titu.e4.135",
+  "statement_paraphrase": "证两列 2^(2ⁿ)+1 和 6^(2ⁿ)+1 合起来有无穷多个合数。",
+  "cue": "用一列的素数生成另一列的合数。",
+  "first_hint": "若第一列某项是素数，能整除第二列哪一项？",
+  "proof": "对 n≥2，若 p=2^(2ⁿ)+1 为素数，则模8余1且模3余2，故2是平方而3非平方。于是 p∣6^((p−1)/2)+1，指数为 2^(2ⁿ−1)，此项大于 p。若第一列合数不够多，上述构造给出第二列无穷多项。",
+  "boundary": "这不分别保证两列各自的结论。",
+  "next_prompt": "如何核对所得下标不同？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉准则",
+    "二次互反律"
+  ]
+}

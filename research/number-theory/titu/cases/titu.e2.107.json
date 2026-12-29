@@ -1,0 +1,19 @@
+{
+  "id": "titu.e2.107",
+  "source_position": "titu.e2.107",
+  "statement_paraphrase": "证 n>1 时 lcm(1,…,n)≥2^(n−1)。",
+  "cue": "前一例将最小公倍数换到二项式行。",
+  "first_hint": "一个正数列的最大值与平均值有什么关系？",
+  "proof": "取第 n−1 行，其 n 个系数之和为 2^(n−1)。最小公倍数至少等于最大项，后者至少等于平均值。按例 2.106 乘 n 即得。n=2 可直接验证。",
+  "boundary": "平均值给的是下界，无需证明某个数整除平均值。",
+  "next_prompt": "把刚得到的量再用素数分解估上界。",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "组合数",
+    "最小公倍数",
+    "平均值"
+  ]
+}

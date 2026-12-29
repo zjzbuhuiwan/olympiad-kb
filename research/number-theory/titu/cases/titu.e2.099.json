@@ -1,0 +1,19 @@
+{
+  "id": "titu.e2.099",
+  "source_position": "titu.e2.099",
+  "statement_paraphrase": "正整数 1≤a₀<…<a_n，证 Σ_{i=0}^{n−1}1/lcm(a_i,a_{i+1})≤1−2^(−n)。",
+  "cue": "按末项大小切换裂项与截尾归纳。",
+  "first_hint": "若按相邻倒数差裂项，哪种末项大小会让估计不够？",
+  "proof": "由 gcd(a,b)≤b−a 得 1/lcm(a,b)≤1/a−1/b。对 n 归纳，空和为0。若 a_n≤2^n，裂项得至多 1/a₀−1/a_n≤1−2^(−n)。否则末项小于 2^(−n)，前段由归纳至多 1−2^(1−n)，相加得证。",
+  "boundary": "大末项使裂项尾差太小，却使最后一个原加数恰好足够小。",
+  "next_prompt": "为什么分界点正是 2^n？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "裂项求和",
+    "归纳",
+    "最小公倍数"
+  ]
+}

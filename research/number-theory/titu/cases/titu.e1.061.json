@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.061",
+  "source_position": "titu.e1.061",
+  "statement_paraphrase": "首一整系数多项式 f 次数 n≥1，非零整数 d 同时整除 f(0),…,f(n)，证 d | n!。",
+  "cue": "连续整数点上的整性可转为组合基底系数。",
+  "first_hint": "要把 d 送进首项系数，先对哪个多项式换基？",
+  "proof": "展开 f/d=∑bₖC(X,k)。依次代入0至 n，因 C(k,k)=1 而更高项为零，逐个推出 bₖ 为整数。比较最高项得 1/d=bₙ/n!，故 d | n!。",
+  "boundary": "首系数若为 A，只能直接推出 d | A·n!。",
+  "next_prompt": "把采样点整体平移后，首项系数会变吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

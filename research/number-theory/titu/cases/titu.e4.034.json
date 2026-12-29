@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.034",
+  "source_position": "titu.e4.034",
+  "statement_paraphrase": "求素数 p,q,r 使 p³=p²+q²+r²。",
+  "cue": "先用模3把一个变量固定为3，再分流。",
+  "first_hint": "模3看三个平方能否都非零。",
+  "proof": "若三者均非3，则右边模3为0，迫使 p=3。若 p=3，由 q²+r²=18 得 q=r=3。p=2 显然不行。其余设 r=3，得 p²(p−1)=q²+9。p≡1 (mod 4) 时右边不能被4整除。p≡3 (mod 4) 时 p∣q²+3² 强迫 p∣3，均矛盾。故仅 (3,3,3)。",
+  "boundary": "p 模4的两支需要不同的理由。",
+  "next_prompt": "为什么不一开始就对 p 用平方和结论？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "模3",
+    "平方和",
+    "分类"
+  ]
+}

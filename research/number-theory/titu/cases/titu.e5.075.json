@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.075",
+  "source_position": "titu.e5.075",
+  "statement_paraphrase": "将正整数二分，使同类不同数的和总为合数，求全部分法。",
+  "cue": "从整段匹配改为一条连向旧点的边。",
+  "first_hint": "把和为素数的数连边，能否逐项强制颜色？",
+  "proof": "1 与2 必异色，3 与2 异色。对 m≥4，取 m<p<2m 的素数。则 1≤p−m<m，且 p−m 与 m 异奇偶，颜色必须相反。归纳知只有按奇偶分组（可互换）。同奇偶的两不同正整数之和为大于2的偶数，确实可行。",
+  "boundary": "相同元素不在约束之内。",
+  "next_prompt": "需要每个数连到所有旧数吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "归纳",
+    "二染色"
+  ]
+}

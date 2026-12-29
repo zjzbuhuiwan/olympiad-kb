@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.074",
+  "source_position": "titu.e5.074",
+  "statement_paraphrase": "从 1 至 2n 中选超过 n 个数，证其中两不同数的和为素数。",
+  "cue": "把配对作为抽屉。",
+  "first_hint": "先给全体数固定一个好配对。",
+  "proof": "用例5.73 将全体分成 n 个和为素数的二元组。若每组至多取一个，总共至多 n 个，矛盾。",
+  "boundary": "取全部偶数说明门槛不能降。",
+  "next_prompt": "这个界可以达到吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "配对",
+    "抽屉原理"
+  ]
+}

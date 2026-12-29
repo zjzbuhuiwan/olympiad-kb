@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.102",
+  "source_position": "titu.e4.102",
+  "statement_paraphrase": "求模素数 p 周期且完全积性的整数值函数 f，定义域为整数。",
+  "cue": "整数值把可能的像压到两个符号。",
+  "first_hint": "先看 f(0),f(1)，再看单位上的幂。",
+  "proof": "常数解0,1。非常数时 f(0)=0,f(1)=1，单位值的 p−1 次幂为1，故为±1，平方上为1。若有负值，乘该元把所有非零平方送到非平方且遍历，故为勒让德符号。否则为非零类指示函数。均满足。p=2 仅有非零类指示函数及两个常数。",
+  "boundary": "勒让德符号只用于奇素数。",
+  "next_prompt": "一个负值如何决定全部负值？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "完全积性",
+    "平方剩余"
+  ]
+}

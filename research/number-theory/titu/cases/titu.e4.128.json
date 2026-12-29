@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.128",
+  "source_position": "titu.e4.128",
+  "statement_paraphrase": "正整数 a 给出 x₁=a，xᵢ₊₁=2xᵢ+1。求可使从首项起 2^xᵢ−1 连续为素数的最大长度。",
+  "cue": "让后一指数充当前一项的因子。",
+  "first_hint": "若前三项全素，第三个指数能否整除第二项？",
+  "proof": "a=2 前两项为3,31，第三项2047=23·89。若三项皆素，各指数必素，故其余情形 a≥3 为奇素数。q=4a+3 为模8余7的素数，故 q∣2^((q−1)/2)−1=2^(2a+1)−1，且后者严格大于 q（2^(2a−1)>a+1），矛盾。最大2。",
+  "boundary": "指数为素仅是必要条件。",
+  "next_prompt": "如何从递推看见半指数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "指数分解",
+    "欧拉准则"
+  ]
+}

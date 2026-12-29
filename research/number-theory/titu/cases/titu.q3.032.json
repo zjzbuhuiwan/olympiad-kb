@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.032",
+  "source_position": "titu.q3.032",
+  "statement_paraphrase": "记 p_i 为第 i 个素数，P_i 为前 i 个素数之积。求整数 n=a²+b²，其中 a,b 为互素正整数且每个 p≤√n 的素数都整除 ab。",
+  "cue": "把整除压力转到两数之积。",
+  "first_hint": "这些素数可能整除 n 吗？",
+  "proof": "小素数若整除 n，则由其整除 ab 可知同时整除 a,b，故 n 为素数。若有 m≥4 个这样的素数，ab≥P_m>p_{m+1}²>n，矛盾。故 n<49。若 n≥25，30∣ab 使 n≥2ab≥60。余下 n<25，按 a≤b 枚举互素平方和中的素数为 2,5,13,17。17=1²+4² 缺3，其余由 (1,1),(1,2),(2,3) 满足。",
+  "boundary": "n=2 时小素数集合为空。",
+  "next_prompt": "用 n≥2ab 能否提前一档排除？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "Bonse不等式",
+    "互素",
+    "有限缩界"
+  ]
+}

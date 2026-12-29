@@ -1,0 +1,19 @@
+{
+  "id": "titu.q6.036",
+  "source_position": "titu.q6.036",
+  "statement_paraphrase": "m,n>1。证 1ⁿ 到 mⁿ 的模 m 余数互异当且仅当 m 无平方因子且 gcd(n,φ(m))=1。",
+  "cue": "补查零类并把局部碰撞拼回。",
+  "first_hint": "先看哪些非零类会和0碰撞。",
+  "proof": "若 p²∣m，则 m/p 与 m 的 n 次幂同余于0。若 m 无平方因子，按各素数独立考察。模 p 下0单独映到0，非零幂映射为置换当且仅当 gcd(n,p−1)=1。任一分量碰撞可保持别的分量不变而拼成整体碰撞。各条件合并等价于题设。",
+  "boundary": "只检验单位会漏掉平方因子。",
+  "next_prompt": "模4的立方映射在单位和全集上有什么不同？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "置换",
+    "中国剩余定理",
+    "原根"
+  ]
+}

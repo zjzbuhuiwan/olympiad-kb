@@ -1,0 +1,27 @@
+{
+  "id": "titu.e4.082",
+  "source_position": "titu.e4.082",
+  "statement_paraphrase": "素数 p，整系数非常数 f 在0至 p−1 的取值都是整数的 p−1 次幂。辨析书中次数下界，并求附加首项系数不被 p 整除时的最小次数。",
+  "cue": "检查约化后是否仍有非零高次项。",
+  "first_hint": "整数上非常数，约化后还一定非常数吗？",
+  "proof": "按译者脚注的反例，原条件不足以一概断言最小次数为 p−1。p=3 时 24X+1 取1,25,49，最小次数为1。补条件后若次数小于 p−1，函数值模 p 为0或1，全域和为零迫使全同。减该常数得到 p 个根且首项仍非零，矛盾。X^(p−1) 达界。",
+  "boundary": "修订命题的结论不能当作原题的一般解。",
+  "next_prompt": "只要求模 p 后仍非常数多项式够吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "反例",
+    "幂和",
+    "数根"
+  ],
+  "review": {
+    "printed_pages": [
+      198
+    ],
+    "printed_claim": "题面仅要求整数上非常数。译者脚注已经指出反例并建议限定首一。",
+    "correction": "保留译注反例 p=3，24X+1 取三个平方值。首一可放宽为模 p 约化后仍非常数，结论仅对修订条件成立。",
+    "status": "ai_checked_not_independent"
+  }
+}

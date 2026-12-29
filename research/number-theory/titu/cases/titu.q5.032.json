@@ -1,0 +1,19 @@
+{
+  "id": "titu.q5.032",
+  "source_position": "titu.q5.032",
+  "statement_paraphrase": "p_n 表示第 n 个素数，证 2p_{n+1}≥p_n+p_{n+2} 对无穷多 n 成立。",
+  "cue": "两次累加正的整数二阶差。",
+  "first_hint": "反设素数列最终严格凸，整数间距能有多小？",
+  "proof": "若最终反向严格成立，取 N≥2 使 n≥N 时 d_n=p_{n+1}−p_n 严格递增。各差均为正偶数，故 d_{N+j}≥2(j+1)。求和得 p_{N+k}≥p_N+k(k+1)，与例5.64 的 p_n<6n ln n 矛盾。",
+  "boundary": "实数严格递增的差不一定每步至少增加一个固定量。",
+  "next_prompt": "若只反设最终非严格凸，增长结论还成立吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "二阶差分",
+    "反证",
+    "增长比较"
+  ]
+}

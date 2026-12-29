@@ -1,0 +1,18 @@
+{
+  "id": "titu.q2.001",
+  "source_position": "titu.q2.001",
+  "statement_paraphrase": "对正整数 a,b,c，证 gcd(a,bc)∣gcd(a,b)gcd(a,c)。",
+  "cue": "同时展开两个公因数。",
+  "first_hint": "把右边两个公因数分别写成线性组合。",
+  "proof": "展开 (ua+vb)(sa+tc)，其中两个括号分别等于 gcd(a,b)、gcd(a,c)。每一项都含 a 或 bc，故都被 gcd(a,bc) 整除。",
+  "boundary": "a=b=c=2 时不取等。",
+  "next_prompt": "乘积多一个因子时怎样递推？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "裴蜀定理",
+    "整除"
+  ]
+}

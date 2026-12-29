@@ -1,0 +1,27 @@
+{
+  "id": "titu.q4.051",
+  "source_position": "titu.q4.051",
+  "statement_paraphrase": "是否存在无有理根的整系数五次式，模每个素数都有根？",
+  "cue": "用立方置换补齐二次因子的空缺。",
+  "first_hint": "让二次因子与三次因子分工。",
+  "proof": "取 (X²+3)(X³+2)，无有理根。p=3 取0。p 模3余1时−3为平方，余2时立方是置换，含 p=2。",
+  "boundary": "不能由逐素数有根反推有共同有理根。",
+  "next_prompt": "三次因子需要覆盖哪些素数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "因式构造",
+    "平方剩余",
+    "置换"
+  ],
+  "review": {
+    "printed_pages": [
+      428
+    ],
+    "printed_claim": "按 p=2 以及模3余1或2分类。",
+    "correction": "补 p=3，直接取 x=0。",
+    "status": "ai_checked_not_independent"
+  }
+}

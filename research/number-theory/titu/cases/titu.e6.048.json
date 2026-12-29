@@ -1,0 +1,19 @@
+{
+  "id": "titu.e6.048",
+  "source_position": "titu.e6.048",
+  "statement_paraphrase": "整数列满足 ∑_{d∣n}a_d=2ⁿ。证 n∣a_n。",
+  "cue": "通过归纳把约数集合自动缩到 n/p。",
+  "first_hint": "固定 p^k∥n，哪些约数没有拿满 k 层 p？",
+  "proof": "对 n 强归纳，从 n=1 起。真约数 d 若含 p^k 则 a_d 已被 p^k 整除，其余约数恰为 n/p 的全部约数。故 a_n≡2ⁿ−2^(n/p) 模 p^k。奇素数时指数差是 φ(p^k) 的倍数，p=2 时 n/p≥2^(k−1)≥k。合并即得。",
+  "boundary": "剩下的约数不是所有不含 p 的约数。",
+  "next_prompt": "为什么只除一次 p？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉定理",
+    "强归纳",
+    "约数分层"
+  ]
+}

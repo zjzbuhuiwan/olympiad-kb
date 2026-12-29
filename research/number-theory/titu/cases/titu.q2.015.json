@@ -1,0 +1,19 @@
+{
+  "id": "titu.q2.015",
+  "source_position": "titu.q2.015",
+  "statement_paraphrase": "设 D(n)=gcd(n,⌊n√2⌋)。证对正整数 n 有 D(n)<(8n²)^(1/4)，且无穷多个 n 有 D(n)>(7.99n²)^(1/4)。",
+  "cue": "把取整误差化为整数范数并取最小值。",
+  "first_hint": "约掉公因数写 n=kd，⌊n√2⌋=md，哪个正整数最小会让界接近等号？",
+  "proof": "令 d=D(n)。由 0<d(k√2−m)<1 和 2k²−m²≥1 得 d<k√2+m<2√2 k，所以 d⁴<8n²。取 m+k√2=(1+√2)^(2j+1)，则 2k²−m²=1 且 k 趋于无穷。置 d=2m，n=kd，因 d<k√2+m 得 ⌊n√2⌋=md，又 gcd(k,m)=1，故 D(n)=d。此时 d⁴/n²=4m²/k²=8−4/k²，终将大于7.99。",
+  "boundary": "逼近方向要保证向下取整，不能任取 Pell 方程的正负号。",
+  "next_prompt": "为什么 d=2m 就足够接近上界？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "Pell方程",
+    "有理逼近",
+    "最大公因数"
+  ]
+}

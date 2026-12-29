@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.022",
+  "source_position": "titu.e6.022",
+  "statement_paraphrase": "2004 个非负整数的每个正次幂和都是平方数，最少有几个0？",
+  "cue": "用指数消去各项大小只留下计数。",
+  "first_hint": "用什么指数能把所有正项变成1？",
+  "proof": "设 k 项为正。取大于各项的素数 p，令指数 p−1，幂和模 p 等于 k。对所有充分大的素数成立，故 k 为整数平方，至多44²=1936。取1936个1及68个0达到界。",
+  "boundary": "指数可以随素数变化，正项个数必须固定。",
+  "next_prompt": "只挑一个很大的素数够不够？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "费马小定理",
+    "局部整体"
+  ]
+}

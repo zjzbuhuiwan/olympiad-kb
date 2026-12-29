@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.134",
+  "source_position": "titu.e4.134",
+  "statement_paraphrase": "正整数 m,n 使 ((m+3)ⁿ+1)/(3m) 为整数。证商为奇数。",
+  "cue": "先由2的重数确定奇部分的作用。",
+  "first_hint": "若商偶，先追踪 m 的2因子。",
+  "proof": "设商偶。m 必偶，故底数奇，模4 迫使 n 奇且 m≡0 (mod 4)。此时分子含2次数等于 m+4 含2次数（奇次幂加一的余因子奇），故 m 恰含两个2。又3∤m。每个奇素因子 p∣m 使 (−3)ⁿ≡1，故−3 是平方，p≡1 (mod 3)。于是 m≡1 (mod 3)，分子不含3，矛盾。",
+  "boundary": "m=4 时奇素因子集合为空，仍成立。",
+  "next_prompt": "偶商如何把信息从模4送到模3？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "二进赋值",
+    "二次互反律"
+  ]
+}

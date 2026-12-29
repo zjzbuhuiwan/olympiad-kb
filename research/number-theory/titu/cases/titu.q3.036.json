@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.036",
+  "source_position": "titu.q3.036",
+  "statement_paraphrase": "a_1=1，a_{n+1}=a_n⁴−a_n³+2a_n²+1。证无穷多个素数不整除任何项。",
+  "cue": "让两条递推的整除时刻相遇。",
+  "first_hint": "取 b_n=a_n²+1，能否让它整除下一项 b 并永远避开 a？",
+  "proof": "记 a=a_n，b=b_n，则 a_{n+1}=b²−a(b−1)，故 b_{n+1}≡b(1−2a²) (mod b²)。于是 b_{n+1}=bc_n，且 (b,c_n)=1，因公因子整除3而3∤a²+1。a_n 严增，故 c_n>1，每步有不在此前 b 中的新素因子。若某 p∣b_n 也整除 a_k，从 a_{k+1}≡1 (mod p) 得序列模 p 每 k 步重启，故 p∣a_{jk}。取 jk≥n，又 p∣b_{jk}，矛盾。",
+  "boundary": "单有整除链不能保证新素因子，要再看模 b²。",
+  "next_prompt": "为何只需把两个下标推到同一远处？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "辅助数列",
+    "强整除",
+    "周期"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.e2.058",
+  "source_position": "titu.e2.058",
+  "statement_paraphrase": "证 x²y²=z²(z²−x²−y²) 无正整数解。",
+  "cue": "把可见的平方与判别式生成的平方相乘。",
+  "first_hint": "令 A=x²+y²，B=2xy；A²−B² 已是平方，怎样得到加号？",
+  "proof": "视为关于 z² 的首一二次方程，故 A²+B²=(2z²−A)²。又 A²−B²=(x²−y²)²，乘得 A⁴−B⁴ 为平方。由定理2.51和 A,B>0 得 A=B，即 x=y。此时 A²+B²=2A² 不可能为平方。",
+  "boundary": "判别式是平方还要与另一个平方配合使用。",
+  "next_prompt": "若把每个 z² 同时换成整数 t，论证是否改变？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "判别式",
+    "平方差",
+    "四次方程"
+  ]
+}

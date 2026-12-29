@@ -1,0 +1,21 @@
+{
+  "id": "titu.q3.048",
+  "source_position": "titu.q3.048",
+  "statement_paraphrase": "每个正整数 a 都有无穷多 n 使 σ(an)<σ(an+1)。",
+  "cue": "用等差数列素数同时安排两侧。",
+  "first_hint": "让 n 为大素数压低左边，同时给 an+1 预装多少小素数？",
+  "proof": "素数倒数和发散，去掉整除 a 者仍发散，故可选有限组 p∤a 使 ∏(1+1/p)>2σ(a)/a。记乘积模数 M=∏p。取 n≡−a^(−1) (mod M)，该类与 M 互素，由狄利克雷定理有无穷个素数 n>a。于是 σ(an)=σ(a)(n+1)≤2nσ(a)，而 σ(an+1)/(an+1)≥∏(1+1/p)>2σ(a)/a，得证。 也可不用等差数列素数定理。保留 M 和剩余类，取该类最小正代表 r，考虑 n=r+Mt（1≤t≤T）。对这些 n 求 σ(n)/n=∑_{d∣n}1/d 的平均值。与 M 不互素的 d 无贡献，其他 d 至多出现 T/d+1 次。故均值至多 ∑_{d≥1}1/d²+H_{r+MT}/T，极限上界小于2（从 d=3 起用 1/[d(d−1)] 即得总和≤7/4）。所以无穷多个 n 满足 σ(n)<2n，否则均值下极限至少2。逐素数幂展开得 σ(an)≤σ(a)σ(n)，仍有 σ(an)<2nσ(a)，右侧估计不变。",
+  "boundary": "原书纸页393取等差数列中的素数。补充路线用平均值，只保证无穷多合适的普通整数，并不保证它们是素数。",
+  "next_prompt": "若不要求 n 为素数，左侧真正需要的只是哪个上界？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "狄利克雷定理",
+    "欧拉乘积",
+    "因子和",
+    "平均值",
+    "因子计数"
+  ]
+}

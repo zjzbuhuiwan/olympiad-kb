@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.172",
+  "source_position": "titu.e4.172",
+  "statement_paraphrase": "能否找到严格递增的正平方数 a_k，使每个 13^k 都整除 a_k+1？",
+  "cue": "利用代表元自由度安排大小。",
+  "first_hint": "先解 x²≡−1 (mod 13)。",
+  "proof": "可以。5 是初根，导数10可逆，故每层有根。给该层代表加足够大的13^k 倍数，再平方即可超过上一项。",
+  "boundary": "剩余类不自带大小顺序。",
+  "next_prompt": "如何单独满足递增要求？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "亨泽尔提升",
+    "构造"
+  ]
+}

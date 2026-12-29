@@ -1,0 +1,19 @@
+{
+  "id": "titu.e2.079",
+  "source_position": "titu.e2.079",
+  "statement_paraphrase": "证明不存在正整数 a,b 使 2a²+1、2b²+1、2a²b²+1 全为平方数。",
+  "cue": "用大小排序决定哪两个平方相乘。",
+  "first_hint": "设 a≥b，把第一与第三个平方的乘积乘4，最高次项开方后补哪一项？",
+  "proof": "由题意 a≥b≥2。取 T=4a²b+b，则 4(2a²+1)(2a²b²+1)=T²+8a²−b²+4。余量为正且小于 2T+1（b≥2），落在相邻平方之间，矛盾。",
+  "boundary": "要选含较大变量的第一项，才有余量为正。",
+  "next_prompt": "若乘的是第二和第三项，余量符号还能保证吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "夹逼",
+    "配方",
+    "对称性"
+  ]
+}

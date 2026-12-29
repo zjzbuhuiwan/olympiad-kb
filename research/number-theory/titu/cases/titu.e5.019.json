@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.019",
+  "source_position": "titu.e5.019",
+  "statement_paraphrase": "正整数 a,n 满足 a≥lcm(1,…,n−1)。证可为每个 a+i（1≤i≤n）各选一个素因子且两两不同。",
+  "cue": "按各素数能共享的最大层数统一剥离。",
+  "first_hint": "先一次性去掉任意两项之差所能含的素数幂。",
+  "proof": "n=1 直接。记 L=lcm(1,…,n−1)。每项除以它与 L 的最大公因数，商仍大于1。若两商同含 p，原两项都被 p^(v_p(L)+1) 整除，差也被它整除，与差整除 L 矛盾。各商任取素因子即可。",
+  "boundary": "不能只删去所有不超过 n 的素数，可能需要保留高次幂中的一部分。",
+  "next_prompt": "为什么剥离后各项仍大于1？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "最小公倍数",
+    "剥离公因子"
+  ]
+}

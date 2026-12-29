@@ -1,0 +1,18 @@
+{
+  "id": "titu.q6.021",
+  "source_position": "titu.q6.021",
+  "statement_paraphrase": "设 a_i 为模 n>1 的标准正缩系，gcd(a,n)=1。证 (a^φ(n)−1)/n≡∑⌊aa_i/n⌋/(aa_i) 模 n。",
+  "cue": "把欧拉定理的证明多保留一层。",
+  "first_hint": "最终要除以 n，先保留到哪一层？",
+  "proof": "写 aa_i=nq_i+r_i，余数是原缩系的排列。模 n² 将乘积展开，只保留常数及一次项，得 (a^φ(n)−1)∏a_i≡n∑q_i∏_{j≠i}r_j。两边除 n 后模 n 消去单位 ∏a_i，再用 r_i≡aa_i 即得。",
+  "boundary": "除 n 后精度降低一层。负 a 也用向下取整。",
+  "next_prompt": "若先模 n 再展开会丢失什么？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "缩系置换",
+    "一阶展开"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "titu.q5.025",
+  "source_position": "titu.q5.025",
+  "statement_paraphrase": "求正整数 x,y 满足 x^2007−y^2007=x!−y!。",
+  "cue": "同时用多个模数放大变量差。",
+  "first_hint": "设 x>y，先迫使 y 大，再迫使差大。",
+  "proof": "若 y=1，则 x!=x^2007，故 x−1∣x^2006，迫使 x=2 也不合。若 p∣y，则 p∣x，因而 2007≤v_p(y!(x!/y!−1))=v_p(y!)<y。对 q=2,5,11,17,23，均有 q−1 与2007互素，模 q 的幂映射为双射，故 q∣x−y。其积>2007。于是 x!−y!≥((x−2007)!−1)∏_{j=0}^{2006}(x−j)>x^2007，因 x>4014 且 y!≤(x−2007)!，(x−2007)!−1>2^2007。矛盾，只余 x=y。",
+  "boundary": "取差足够大时还要为减去 y! 留余量。",
+  "next_prompt": "如何保证最后的阶乘下界仍成立？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "赋值",
+    "指数互素",
+    "增长"
+  ],
+  "review": {
+    "printed_pages": [
+      449
+    ],
+    "printed_claim": "由 x−y>2007 比较阶乘差和幂。",
+    "correction": "保留减去 y! 的余量，再估计乘积。",
+    "status": "ai_checked_not_independent"
+  }
+}

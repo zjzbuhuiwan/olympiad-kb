@@ -1,0 +1,19 @@
+{
+  "id": "titu.q4.006",
+  "source_position": "titu.q4.006",
+  "statement_paraphrase": "求整系数多项式 f，使任意正整数 n 都有 gcd(f(n),f(2ⁿ))=1。",
+  "cue": "从一个已知因子反推两个输入的同步条件。",
+  "first_hint": "若已知 p∣f(2ᴺ)，怎样让 n 和 2ⁿ 同时落到 2ᴺ 的剩余类？",
+  "proof": "若非常数，取大正整数 N 使 f(2ᴺ) 的绝对值大于1，取其素因子 p。令 n=2ᴺ+kp，取正整数 k≡N−2ᴺ (mod p−1)。则 n≡2ᴺ (mod p)，且 n≡N (mod p−1)，故 2ⁿ≡2ᴺ (mod p)，p=2 时也成立。两值有公因子 p，矛盾。常数恰为 ±1。",
+  "boundary": "先固定 N 再选 p，否则目标剩余类没有来源。",
+  "next_prompt": "为何同时要模 p 和模 p−1？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "多项式同余",
+    "指数选择",
+    "费马小定理"
+  ]
+}

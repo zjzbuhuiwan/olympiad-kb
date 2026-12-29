@@ -1,0 +1,18 @@
+{
+  "id": "titu.q6.014",
+  "source_position": "titu.q6.014",
+  "statement_paraphrase": "若 gcd(n,2(2^1386−1))=1，证任一模 n 缩系的 1386 次幂和被 n 整除。",
+  "cue": "利用给定可逆差消去幂和。",
+  "first_hint": "哪一个乘数的幂减1已知可逆？",
+  "proof": "设幂和 S。2 与 n 互素，倍乘2置换缩系，故 S≡2^1386 S 模 n。移项后由另一互素条件消去 2^1386−1。",
+  "boundary": "缺第二个条件时只能推出乘积为0 模 n。",
+  "next_prompt": "还能换用哪些乘数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "缩系置换",
+    "消因"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.q6.043",
+  "source_position": "titu.q6.043",
+  "statement_paraphrase": "α≥log(10)/log(5)。证明任意长 n≥1 的数码串可作为连续块出现在某个2的幂的末 ⌈αn⌉ 位内。",
+  "cue": "把数码块转成短区间，再用最小性保住单位条件。",
+  "first_hint": "预留 s 位尾巴，让整段数既含指定块又被足够高的2幂整除。",
+  "proof": "设该串含前导零时仍按 n 位读作 A。令 r=⌈αn⌉−n，则 10^r>2^(n+r)（等号因素因子不同不可能）。故开区间 (A·10^r,(A+1)10^r) 中有 2^(n+r) 的倍数。取最小可行 s≥1 代替 r，并取相应 B。若 5∣B，除10得到更小可行 s，s=1 时则在相邻整数间得到整数，均矛盾。2 是模 5^(n+s) 原根，故取任意大 k≥n+s 使 2^k≡B 模 5^(n+s)。二幂部分同余于0，故末 n+s 位是补足位数的 B。",
+  "boundary": "开区间与最小 s 共同确保 B 不被5整除。",
+  "next_prompt": "区间长度条件如何生成 α 的界？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "区间构造",
+    "原根",
+    "最小性"
+  ]
+}

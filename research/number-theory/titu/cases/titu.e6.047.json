@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.047",
+  "source_position": "titu.e6.047",
+  "statement_paraphrase": "整数 a、正整数 n。证 n∣∑_{i=1}^n a^gcd(i,n)。",
+  "cue": "从重数反推权重。",
+  "first_hint": "以最大公因数为分组标签。",
+  "proof": "gcd(i,n)=d 等价于 i=dj，1≤j≤n/d 且 j 与 n/d 互素，故有 φ(n/d) 项。换元 n/d=e 后恰得例6.46 的 F_n(a)。",
+  "boundary": "d=n 时也有一项。",
+  "next_prompt": "权重为什么是 φ(n/d)？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉函数",
+    "分类计数"
+  ]
+}

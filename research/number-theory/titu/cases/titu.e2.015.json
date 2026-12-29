@@ -1,0 +1,19 @@
+{
+  "id": "titu.e2.015",
+  "source_position": "titu.e2.015",
+  "statement_paraphrase": "能否找到100项递增正整数等差数列，使任意两项互素？",
+  "cue": "先列尽可能的素因子再固定首项余数。",
+  "first_hint": "公素因子若整除下标差，最大能有多大？",
+  "proof": "取 a_i=1+i·99!，0≤i≤99。若素数 p 整除两项，就整除 (j−i)99!，故 p∣99!，但各项模 p 都为1，矛盾。",
+  "boundary": "不需要每一项都是素数。",
+  "next_prompt": "改成每项为素数，哪些对公差的限制仍必要？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "等差数列",
+    "两两互素",
+    "阶乘构造"
+  ]
+}

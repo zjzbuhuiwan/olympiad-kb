@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.029",
+  "source_position": "titu.q3.029",
+  "statement_paraphrase": "是否存在无限素数列，满足每个 n 都有 ∣p_{n+1}−2p_n∣=1？",
+  "cue": "先锁定递推符号再回到起始素数取模。",
+  "first_hint": "首个大于3的项出现后，两个符号还都能选吗？",
+  "proof": "不存在。列严格增长，取一项 p>3，令 ε=±1 与 p 模3同余。2p+ε 为大于3的3倍数，只能选 2p−ε，余数仍为 ε。故 k 步后为 2^k(p−ε)+ε，取 k=p−1 得大于 p 的 p 倍数，矛盾。",
+  "boundary": "先越过3再固定方向。",
+  "next_prompt": "若只要求任意长的有限列，此证能排除吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "模3",
+    "递推",
+    "费马小定理"
+  ]
+}

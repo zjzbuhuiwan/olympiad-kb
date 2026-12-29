@@ -63,6 +63,9 @@ def show(code):
     if code in ('Z015', 'Z036'):
         out['also'] = ('逐个加人，数每一步被排除的人' if code == 'Z015'
                        else '原库解法二用模31的正负配对，另见 weights 15')
+    if code == 'Z063':
+        from . import titu
+        out['teacher_feedback'] = titu.read('teacher-notes.json')['titu.q5.024']
     out.update(teacher_notes=DOC, student_evidence=None)
     return out
 

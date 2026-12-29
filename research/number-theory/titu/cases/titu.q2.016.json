@@ -1,0 +1,19 @@
+{
+  "id": "titu.q2.016",
+  "source_position": "titu.q2.016",
+  "statement_paraphrase": "正整数集合 D 的最大公因数为1。构造整数到整数的双射 f，使每对相邻下标的函数值之差的绝对值均属 D。",
+  "cue": "用新增步长排列陪集并反向衔接。",
+  "first_hint": "先用部分步长遍历某个子群，再把新步长产生的剩余类排成往返的行。",
+  "proof": "取 gcd 为1的有限子集（有限子集的最小 gcd 整除全体）。归纳证明有限步长集能双射遍历其 gcd 的全部倍数。单步长 b 取 f(n)=bn。已有双射 g 遍历 h 的倍数，加入 b，置 d=gcd(h,b)，k=h/d。写 n=qk+r，0≤r<k。q 偶取 f(n)=g(q)+rb，奇取 g(q)+(k−1−r)b。因 b/d 与 k 互素，各行偏移 0,b,…,(k−1)b 对应模 h 下全部 d 倍数类，各类由 g 平移恰遍历一次。行内步长 b，换行偏移相同，步长由 g 保证。",
+  "boundary": "负下标也用非负余数。若只求单射，固定一个步长即够。",
+  "next_prompt": "不反向走奇数行，行与行之间会出现什么跳跃？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "归纳构造",
+    "剩余类",
+    "蛇形遍历"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.014",
+  "source_position": "titu.e4.014",
+  "statement_paraphrase": "能否选2002个不同正整数 kᵢ，使每个 n>2001 都有某个 kᵢ·2ⁿ+1 为素数？",
+  "cue": "把全称覆盖问题改写成同时合成的反例。",
+  "first_hint": "否定命题只需给整张名单找同一个 n。",
+  "proof": "不能。任取名单，为每个 2kᵢ+1 选素因子 pᵢ。令 n=1+t∏(pᵢ−1)>2001，t 为正整数，则每式仍被对应奇素数 pᵢ 整除且严格更大。",
+  "boundary": "若分别选不同 nᵢ，不能反驳题设。",
+  "next_prompt": "2002 换成任意有限正数如何？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "公共周期",
+    "量词",
+    "费马小定理"
+  ]
+}

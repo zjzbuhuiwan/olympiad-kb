@@ -1,0 +1,205 @@
+{
+  "titu.e4.116": {
+    "source_id": "加试:2879",
+    "annotation_origin": "任课教师对该题课堂考试的回顾，2026-12-28",
+    "student_evidence": {
+      "type": "teacher_report",
+      "setting": "该教师曾用原题考查所教学生",
+      "reported_guessed_exists": 0,
+      "class_size": null,
+      "correct_solutions": null,
+      "note": "老师回忆无人猜存在。没有逐份答卷，未表态与明确猜不存在的人数未知。"
+    },
+    "teacher_judgment": {
+      "main_obstacle": "敢于猜测存在并投入时间构造",
+      "change": "将是否存在改为证明存在，其余条件保持原样",
+      "estimated_drop_at_least": 1.5,
+      "measured_paired_difference": null
+    },
+    "teaching_review": "先区分尚未决定、试证不存在、尝试构造。记录哪一条数学事实促使学生改变方向，再讨论给出方向以后能否构造。",
+    "math_review": "docs/titu-2641.md",
+    "use_for_calibration": false
+  },
+  "titu.q5.024": {
+    "source_id": "加试:911",
+    "annotation_origin": "曾在考场作答该题的竞赛教师回顾，2026-12-28",
+    "student_evidence": null,
+    "teacher_judgment": {
+      "rating_interval": [
+        3.5,
+        3.8
+      ],
+      "reference_assessment": "数之谜原分偏低",
+      "possible_factors": [
+        "经典题已有较多接触机会",
+        "学过 Kummer 定理可显著缩短解题路线"
+      ],
+      "actual_exposure_rate": null
+    },
+    "prior_review": {
+      "code": "Z063",
+      "path": "research/pricing/execution.json"
+    },
+    "teaching_review": "先单独问是否见过题、能否使用 Kummer。再观察能否主动令 n+k 为 2 的幂。会定理、能生成构造和记住原题分开记录。",
+    "math_review": "docs/titu-2641.md",
+    "use_for_calibration": false
+  },
+  "titu.e1.037": {
+    "source_id": "加试:998",
+    "annotation_origin": "教师在 Titu-15 逐题讨论中的自述，2026-12-28",
+    "student_evidence": null,
+    "teacher_judgment": {
+      "observation": "经典必修题，受过韦达跳跃训练后入口熟悉；没学过会更难。"
+    },
+    "teaching_review": "先问是否见过原题，再让学生在不提示方法名时解释为什么乘 b²。",
+    "math_review": "docs/titu-265.md",
+    "use_for_calibration": false
+  },
+  "titu.q1.044": {
+    "source_id": "加试:984",
+    "annotation_origin": "教师在 Titu-15 逐题讨论中的自述，2026-12-28",
+    "student_evidence": null,
+    "teacher_judgment": {
+      "observation": "认为不简单，至少约3.5。"
+    },
+    "teaching_review": "区分想到用差作模数与证明覆盖所有整数。",
+    "math_review": "docs/titu-265.md",
+    "use_for_calibration": false
+  },
+  "titu.e3.028": {
+    "source_id": "加试:1479",
+    "annotation_origin": "教师在 Titu-15 逐题讨论中的自述，2026-12-28",
+    "student_evidence": null,
+    "teacher_judgment": {
+      "observation": "认为不简单，至少约3.5。"
+    },
+    "teaching_review": "把寻找公共因子和证明出现无穷多个局部峰分两步记录。",
+    "math_review": "docs/titu-265.md",
+    "use_for_calibration": false
+  },
+  "titu.e3.064": {
+    "source_id": "加试:1463",
+    "annotation_origin": "教师在 Titu-15 逐题讨论中的自述，2026-12-28",
+    "student_evidence": null,
+    "teacher_judgment": {
+      "observation": "好像没见过，暂不评价。"
+    },
+    "teaching_review": "不要从未见过推断没有套路。",
+    "math_review": "docs/titu-265.md",
+    "use_for_calibration": false
+  },
+  "titu.e3.092": {
+    "source_id": "加试:2018",
+    "annotation_origin": "教师在 Titu-15 逐题讨论中的自述，2026-12-28",
+    "student_evidence": null,
+    "teacher_judgment": {
+      "observation": "好像没见过，暂不评价。"
+    },
+    "teaching_review": "暂缺用户解答原文，不能据补写的 Pell 解法判熟悉度。",
+    "math_review": "docs/titu-265.md",
+    "use_for_calibration": false
+  },
+  "titu.e3.094": {
+    "source_id": "加试:1449",
+    "annotation_origin": "教师在 Titu-15 逐题讨论中的自述，2026-12-28",
+    "student_evidence": null,
+    "teacher_judgment": {
+      "observation": "约3.5。自述两问合计约5分钟，在看到回复前独立想到抽屉；第一问相对更费思考。",
+      "approx_rating": 3.5,
+      "independent": true,
+      "approx_minutes_for_both": 5
+    },
+    "teaching_review": "先让学生自行决定一个抽屉装什么。消息先后与思考时长分开。",
+    "math_review": "docs/titu-265.md",
+    "use_for_calibration": false
+  },
+  "titu.e4.042": {
+    "source_id": "加试:2616",
+    "annotation_origin": "教师在 Titu-15 逐题讨论中的自述，2026-12-28",
+    "student_evidence": null,
+    "teacher_judgment": {
+      "observation": "初看约2分钟没有明确路线，想到先压低界再用阶乘提供因子。自评3.5以上，之后又提出由前两项出发归纳。"
+    },
+    "teaching_review": "保留初次估计和后来的归纳建议，不推断复议后的新分数。",
+    "math_review": "docs/titu-265.md",
+    "use_for_calibration": false
+  },
+  "titu.e5.015": {
+    "source_id": "加试:1450",
+    "annotation_origin": "教师在 Titu-15 逐题讨论中的自述，2026-12-28",
+    "student_evidence": null,
+    "teacher_judgment": {
+      "observation": "第一反应为 Schur 定理证明和卡大小，好像见过。"
+    },
+    "teaching_review": "请说明放弃多项式条件后，什么能替代增长性。",
+    "math_review": "docs/titu-265.md",
+    "use_for_calibration": false
+  },
+  "titu.e5.017": {
+    "source_id": "加试:1462",
+    "annotation_origin": "教师在 Titu-15 逐题讨论中的自述，2026-12-28",
+    "student_evidence": null,
+    "teacher_judgment": {
+      "observation": "教师澄清与06第一问近似，不与第07题比较。",
+      "comparison_to": "titu.e3.094.part1"
+    },
+    "teaching_review": "追问是否能从9和20读出8个素数的数量提示。",
+    "math_review": "docs/titu-265.md",
+    "use_for_calibration": false
+  },
+  "titu.e6.051": {
+    "source_id": "加试:3018",
+    "annotation_origin": "教师在 Titu-15 逐题讨论中的自述，2026-12-28",
+    "student_evidence": null,
+    "teacher_judgment": {
+      "observation": "第一反应是欧拉定理，调整指数使旧素因子保留，再增加新素因子。"
+    },
+    "teaching_review": "追问模 A 为什么不够，是否能自行提升到模 A²。",
+    "math_review": "docs/titu-265.md",
+    "use_for_calibration": false
+  },
+  "titu.q3.028": {
+    "source_id": "加试:3486",
+    "annotation_origin": "教师在 Titu-15 逐题讨论中的自述，2026-12-28",
+    "student_evidence": null,
+    "teacher_judgment": {
+      "observation": "先想到 Pell 与完全平方数，随后指出平方数情形比预想难。"
+    },
+    "teaching_review": "请区分排除非平方数的猜测与构造一个无穷反例族。",
+    "math_review": "docs/titu-265.md",
+    "use_for_calibration": false
+  },
+  "titu.q3.049": {
+    "source_id": "加试:1414",
+    "annotation_origin": "教师在 Titu-15 逐题讨论中的自述，2026-12-28",
+    "student_evidence": null,
+    "teacher_judgment": {
+      "observation": "思考约半分钟，先想到构造高次幂，尚未确定指数。"
+    },
+    "teaching_review": "不能将方向记为已独立完成。让学生自行选择指数和底数的关系。",
+    "math_review": "docs/titu-265.md",
+    "use_for_calibration": false
+  },
+  "titu.q5.027": {
+    "source_id": "加试:3204",
+    "annotation_origin": "教师在 Titu-15 逐题讨论中的自述，2026-12-28",
+    "student_evidence": null,
+    "teacher_judgment": {
+      "observation": "讲授过。判断学过 Legendre 后难点主要在计算。"
+    },
+    "teaching_review": "分开检查按层计数、求和次序与最终估计。",
+    "math_review": "docs/titu-265.md",
+    "use_for_calibration": false
+  },
+  "titu.q6.020": {
+    "source_id": "加试:3005",
+    "annotation_origin": "教师在 Titu-15 逐题讨论中的自述，2026-12-28",
+    "student_evidence": null,
+    "teacher_judgment": {
+      "observation": "起初想到 Newton 恒等式证明，翻阅讨论后认为 Euler 降次更常见，并指出可能存在专家盲区。"
+    },
+    "teaching_review": "教师目测和局部截图不可混合计数。先问降到哪一阶，再问不互素怎么处理。",
+    "math_review": "docs/titu-265.md",
+    "use_for_calibration": false
+  }
+}

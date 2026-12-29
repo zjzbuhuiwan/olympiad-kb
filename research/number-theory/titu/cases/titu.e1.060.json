@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.060",
+  "source_position": "titu.e1.060",
+  "statement_paraphrase": "a₀,…,aₙ 均为整数。证 ∑aₖC(X,k) 为整系数多项式当且仅当每个 k! | aₖ。",
+  "cue": "整数点取整值较弱，需读出每一级的首项。",
+  "first_hint": "最高次项的系数是多少？减去哪一个完整多项式能安全降次？",
+  "proof": "令 Bₖ=X(X−1)…(X−k+1)，B₀=1。原式为 ∑(aₖ/k!)Bₖ，充分性显然。若整系数，比较 Xⁿ 得 aₙ/n! 整。减去此整数倍的 Bₙ 后仍为整系数，逐级得到结论。",
+  "boundary": "C(X,2) 已是整值但非整系数的反例。",
+  "next_prompt": "若改用差分怎样读出 aₖ？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

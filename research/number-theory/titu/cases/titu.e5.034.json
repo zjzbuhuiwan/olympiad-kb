@@ -1,0 +1,27 @@
+{
+  "id": "titu.e5.034",
+  "source_position": "titu.e5.034",
+  "statement_paraphrase": "求正整数 n 使 (2ⁿ−1)(3ⁿ−1) 为平方数。",
+  "cue": "保留商的首个非零类来排除平方。",
+  "first_hint": "先迫使4∣n，再剥去5的全部幂。",
+  "proof": "无解。因3ⁿ−1 的2进赋值为正偶数，先得 n 偶，再由8∣3ⁿ−1 得16∣3ⁿ−1，故4∣n。写 n=4·5^k u，5∤u。对 B=16,81，写 B=1+5c，逐次五次方可知 B^(5^k)≡1+5^(k+1)c (mod 5^(k+2))，再取 u 次幂，商 (B^(5^k u)−1)/5^(k+1) 模5为 cu。两商之积模5为3·16u²，是非平方，矛盾。",
+  "boundary": "两因子的赋值相同，单查总赋值奇偶不会排除平方。",
+  "next_prompt": "确定指数以后还应保留哪一位？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "升幂",
+    "首个非零系数",
+    "平方剩余"
+  ],
+  "review": {
+    "printed_pages": [
+      260
+    ],
+    "printed_claim": "第一证末步写作 2v₂(x)+3。",
+    "correction": "对 11 取赋值，故应为 2v₁₁(x)+3。题卡采用模5的另一证。",
+    "status": "ai_checked_not_independent"
+  }
+}

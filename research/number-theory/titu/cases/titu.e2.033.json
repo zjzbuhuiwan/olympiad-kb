@@ -1,0 +1,18 @@
+{
+  "id": "titu.e2.033",
+  "source_position": "titu.e2.033",
+  "statement_paraphrase": "互素整数 a,b>1。求 k 从1到 b−1 的 ⌊ka/b⌋ 之和。",
+  "cue": "将取整拆成原数减余数。",
+  "first_hint": "先算余数总和，能否不管它们的顺序？",
+  "proof": "写 ka=bq_k+r_k。乘 a 置换非零模 b 剩余类，故 Σr_k=b(b−1)/2。相减除 b 得 Σq_k=(a−1)(b−1)/2。",
+  "boundary": "不互素时余数会重复且可能为0。",
+  "next_prompt": "若只取前半段，还能断言余数总和吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "完全剩余系",
+    "取整和"
+  ]
+}

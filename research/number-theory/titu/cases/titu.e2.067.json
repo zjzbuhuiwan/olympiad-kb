@@ -1,0 +1,19 @@
+{
+  "id": "titu.e2.067",
+  "source_position": "titu.e2.067",
+  "statement_paraphrase": "非常数有理数列 s_i,t_i 满足所有 (s_i−s_j)(t_i−t_j) 为整数。证存在非零有理数 r 使 r(s_i−s_j)、(t_i−t_j)/r 对所有 i,j 均为整数。",
+  "cue": "从无限组交叉整性中抽出一个公共伸缩尺度。",
+  "first_hint": "先将两个首项同时移到0。能否证明所有交叉乘积 s_i t_j 为整数？",
+  "proof": "平移后各 s_i t_i 为整数，展开差积知 s_i t_j 与 s_j t_i 的和为整数，积也为整数。二者是首一整系数二次方程的有理根，故都为整数。选非零 s_h=u/v，N=∣u∣，则 Nt_j 全为整数。取 d 为其正 gcd，由有限子集最小 gcd 可知 d 为有限个 Nt_j 的整数线性组合。令 r=d/N，则 t_j/r 为整数，rs_i 为若干 s_i t_j 的整数线性组合。作差即得。",
+  "boundary": "无限数列不能直接假定有统一分母，须先用一个非零项制造。",
+  "next_prompt": "若 t 恒定，哪一步需要替换？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "平移",
+    "韦达定理",
+    "裴蜀定理"
+  ]
+}

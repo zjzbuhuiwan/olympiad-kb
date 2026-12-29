@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.033",
+  "source_position": "titu.e5.033",
+  "statement_paraphrase": "正整数 n，a>b>1 且 b 奇，若 bⁿ∣aⁿ−1，证 aᵇ>3ⁿ/n。",
+  "cue": "把指数的估计还原成整数大小。",
+  "first_hint": "取 p∣b，怎样保证能在1附近展开？",
+  "proof": "p 为奇素数且 p∤a。把幂差放大到 a^((p−1)n)−1，费马和升幂给 n≤v_p(a^(p−1)−1)+v_p(n)。故 aᵇ>a^(p−1)−1≥pⁿ/p^v_p(n)≥3ⁿ/n。",
+  "boundary": "只利用一个素因子就足够。",
+  "next_prompt": "放大指数为何不会破坏所需下界？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "升幂",
+    "估计"
+  ]
+}

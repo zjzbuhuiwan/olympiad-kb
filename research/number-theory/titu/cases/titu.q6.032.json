@@ -1,0 +1,19 @@
+{
+  "id": "titu.q6.032",
+  "source_position": "titu.q6.032",
+  "statement_paraphrase": "若模 n>1 有原根，证 1 至 n 中恰有 φ(φ(n)) 个原根。",
+  "cue": "将原根计数变成缩系计数。",
+  "first_hint": "原根的哪些幂还能保有原阶？",
+  "proof": "令 N=φ(n)，固定原根 g。缩系由 g^j（1≤j≤N）给出，阶为 N/gcd(N,j)。故恰好与 N 互素的指数给出原根，共 φ(N) 个。",
+  "boundary": "先保证存在一个原根，才有这样的参数化。",
+  "next_prompt": "为什么计指数时模数换成了 N？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "原根",
+    "阶",
+    "计数"
+  ]
+}

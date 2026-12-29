@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.054",
+  "source_position": "titu.q3.054",
+  "statement_paraphrase": "证明 n≥2 为素数当且仅当 φ(n)∣n−1 且 n+1∣σ(n)。",
+  "cue": "从整除性反向制造二次幂下界。",
+  "first_hint": "若 n 有 k 个不同奇素因子，两条整除关系会给同一个商什么上下界？",
+  "proof": "素数显然。反之 p²∣n 会使 p∣φ(n)∣n−1，故 n 无平方因子。若合数，有 k≥2 个素因子，φ(n) 偶使 n 奇。于是 2^k 同时整除 φ(n) 和 σ(n)，n≡1 (mod 4)，故正整数 σ(n)/(n+1)≥2^(k−1)。但它小于 σ(n)/n=∏(1+1/p)≤(4/3)^k<2^(k−1)，最后一步从 k=2 归纳。矛盾。",
+  "boundary": "两条条件都用到，不能删去第二条后沿用此证。",
+  "next_prompt": "怎样保证 n+1 只含一个因子2？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉函数",
+    "因子和",
+    "二进赋值"
+  ]
+}

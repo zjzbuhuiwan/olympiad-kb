@@ -1,0 +1,18 @@
+{
+  "id": "titu.q3.015",
+  "source_position": "titu.q3.015",
+  "statement_paraphrase": "证无穷多对不同正整数 a,b 使 a 与 b、a+1 与 b+1 分别有相同的素因子集合。",
+  "cue": "平移后用平方保持素因子集合，平移前再约束新增因子。",
+  "first_hint": "令 b+1=(a+1)²，b/a 多出什么？",
+  "proof": "b=a(a+2)，令 a=2^k−2，k≥2。则 b/a 是2的幂且 a 已偶，故素因子集合相同。平移后为平方关系，且 a 随 k 严格递增。",
+  "boundary": "仅让 b 为 a 的倍数并不能排除新素数。",
+  "next_prompt": "为什么倍数要只由 a 已有的素因子构成？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "素因子集合",
+    "逆向构造"
+  ]
+}

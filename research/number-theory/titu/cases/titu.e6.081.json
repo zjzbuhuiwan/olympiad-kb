@@ -1,0 +1,19 @@
+{
+  "id": "titu.e6.081",
+  "source_position": "titu.e6.081",
+  "statement_paraphrase": "求整数解 (x⁷−1)/(x−1)=y⁵−1，x≠1。",
+  "cue": "把素因子限制传给对侧所有正因子。",
+  "first_hint": "左边的素因子能取哪些模7余数？",
+  "proof": "无解。左正故 y≥2。由例6.77，左侧每个素因子模7余0或1，故 y−1 与 1+y+…+y⁴ 各自也只可能余0或1。于是 y≡1 或2，后因子却分别余5或3，矛盾。",
+  "boundary": "要把限制传给两个正因子，不宜只看总积的余数。",
+  "next_prompt": "若左侧含7，为什么其余因子仍受限制？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "差商",
+    "阶",
+    "余数筛选"
+  ]
+}

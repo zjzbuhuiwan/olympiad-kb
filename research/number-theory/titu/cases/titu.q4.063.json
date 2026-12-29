@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.063",
+  "source_position": "titu.q4.063",
+  "statement_paraphrase": "素数 p>3，证 ∑_{i=1}^{p−1}1/iᵖ≡0 (mod p³)。",
+  "cue": "让指数贡献额外因子。",
+  "first_hint": "指数本身也是 p，展开多得几个 p？",
+  "proof": "配对 i 与 p−i，利用 (1−p/i)^(−p)≡1+p²/i (mod p³)，二阶系数 p(p+1)/2 也含 p。两倍和同余于 −p²∑i^(−p−1)，后和模 p 化为倒数平方和，为零。",
+  "boundary": "只套模 p² 结论还差一层。",
+  "next_prompt": "二阶项为什么可以略去？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "配对",
+    "精度分配"
+  ]
+}

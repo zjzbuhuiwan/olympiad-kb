@@ -1,0 +1,27 @@
+{
+  "id": "titu.q5.013",
+  "source_position": "titu.q5.013",
+  "statement_paraphrase": "集合 {2ⁿ−1，n 为整数} 中至多有多少个不同值可出现在同一等比数列中？",
+  "cue": "消去公比后对负指数只保留奇部。",
+  "first_hint": "若取到三项，消去公比后只看奇数部分。",
+  "proof": "两项可取1,3。若有三不同项，则均非零，消去公比并取绝对值、去掉2的幂，得 (2^B−1)^s=(2^A−1)^t(2^C−1)^(s−t)，0<t<s，A,B,C 为三个指数的绝对值。三者不全相等，故某个端点如 A>B。则 2^A−1 的素因子均整除 2^B−1，故与 2^gcd(A,B)−1 同素因子，例5.31 将迫使3是2幂，矛盾。",
+  "boundary": "负指数的绝对值可能与正指数相同，只能断言不全相同。",
+  "next_prompt": "为何较大的绝对指数一定可以选在端点？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "消去公比",
+    "素因子集"
+  ],
+  "review": {
+    "printed_pages": [
+      443,
+      444
+    ],
+    "printed_claim": "比较取绝对值后的指数。",
+    "correction": "绝对指数不必两两不同，只需不全相等。",
+    "status": "ai_checked_not_independent"
+  }
+}

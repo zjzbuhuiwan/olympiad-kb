@@ -1,0 +1,26 @@
+{
+  "id": "titu.e6.055",
+  "source_position": "titu.e6.055",
+  "statement_paraphrase": "是否存在正整数 a,b 使一切 n≥1 都有 a∤bⁿ−n？",
+  "cue": "把降模所得的解推回原模数。",
+  "first_hint": "先让指数与幂在模 φ(a) 下相同，再把幂本身当新指数。",
+  "proof": "不存在。按 a 证明有无穷多解。a=1 显然，b=1 时取 n≡1 模 a。其余由归纳取任意大 m 使 b^m≡m 模 φ(a)。令 n=b^m。对 p^k∥a，若 p∣b，两幂 bⁿ、b^m 均为0 模 p^k，否则由 φ(p^k)∣φ(a) 知两幂同余。故 bⁿ≡n 模 a，且 n 无界。",
+  "boundary": "非单位底数只在指数充分大时可这样处理。",
+  "next_prompt": "若线性项改成 +n，如何选新指数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉定理",
+    "强归纳"
+  ],
+  "review": {
+    "printed_pages": [
+      304
+    ],
+    "printed_claim": "由任意大的旧解取其对应幂作新解。",
+    "correction": "b=1 时幂恒等于1。为证明无穷多解，补上独立的等差数列。",
+    "status": "ai_checked_not_independent"
+  }
+}

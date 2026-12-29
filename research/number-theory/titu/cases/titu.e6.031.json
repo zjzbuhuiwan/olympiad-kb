@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.031",
+  "source_position": "titu.e6.031",
+  "statement_paraphrase": "对有限覆盖同余组，证明存在非空子集使相应模数的倒数和为整数。",
+  "cue": "整周期求和只保留常数频率。",
+  "first_hint": "把覆盖乘积在整个公周期上相加。",
+  "proof": "沿用例6.30 的恒零乘积。空集展开项恒为1。若所有非空子集的倒数和均非整数，则每个非空项底数都是不等于1的 N 次单位根，N 为公周期。对一周期求和，非空项全消，只余 N，与零矛盾。",
+  "boundary": "不必要求各非空项的底数两两不同。",
+  "next_prompt": "哪一类项可能抵消空集？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "单位根",
+    "消去"
+  ]
+}

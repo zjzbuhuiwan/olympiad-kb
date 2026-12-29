@@ -1,0 +1,19 @@
+{
+  "id": "titu.e2.031",
+  "source_position": "titu.e2.031",
+  "statement_paraphrase": "固定 k=2012，满足 n!+1 整除 (kn)! 的正整数 n 有限还是无限？",
+  "cue": "若要用大小排除整除，先从大阶乘中再剥去互素的因子。",
+  "first_hint": "n!+1 与 n! 互素，(kn)! 还可剥掉多少个 n!？",
+  "proof": "有限。多项式展开中的多项系数给出 (n!)^k 整除 (kn)!。若条件成立，F(n)=(kn)!/((n!)^k(n!+1)) 为正整数。F(n+1)/F(n)≤k^k(n!+1)/((n+1)!+1)，它趋于零，故 F 最终每步至多减半，从而趋于零。",
+  "boundary": "F 并非对所有 n 都是整数。趋于零与某些位置为正整数合用才得到有限性。",
+  "next_prompt": "固定任意正整数 k，论证是否依然有效？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "多项式系数",
+    "互素消去",
+    "比值估计"
+  ]
+}

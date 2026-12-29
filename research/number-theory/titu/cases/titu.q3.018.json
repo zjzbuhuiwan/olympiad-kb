@@ -1,0 +1,20 @@
+{
+  "id": "titu.q3.018",
+  "source_position": "titu.q3.018",
+  "statement_paraphrase": "从两素数出发，下一项取前两项之和加2000的最大素因子，证序列有界。",
+  "cue": "递推可能上升，但每步有最大跨度，连续合数段可挡住新素数。",
+  "first_hint": "若两个前项均奇，最大素因子能超过总数的一半吗？",
+  "proof": "每个新项不超过前两项较大者加2002。因为有2时直接估计，否则和加2000为偶数，最大素因子至多为其半。取足够大的 L>max(p₁,p₂,2003)，则 L!+2 至 L!+2003 有2002个连续合数。若首次到达 L!+2 或更大，按步长必落在该段，矛盾。",
+  "boundary": "界要控制前两项的最大值，不能只比较上一项。",
+  "next_prompt": "有界后，能否推出最终周期性？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "阶乘",
+    "连续合数",
+    "递推",
+    "有界性"
+  ]
+}

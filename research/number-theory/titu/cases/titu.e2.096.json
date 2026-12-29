@@ -1,0 +1,18 @@
+{
+  "id": "titu.e2.096",
+  "source_position": "titu.e2.096",
+  "statement_paraphrase": "证 lcm(1,…,2n)=lcm(n+1,…,2n)，n 为正整数。",
+  "cue": "将无交计数改为逐一保证命中。",
+  "first_hint": "对 k≤n，在 n 后面走多远一定能遇到 k 的倍数？",
+  "proof": "对每个 1≤k≤n，n+1 至 n+k 中恰有一个 k 的倍数，且 n+k≤2n。因此后半段最小公倍数也是全段公倍数。又后半段包含在全段中，两向整除给等号。",
+  "boundary": "前半段各数不必逐个出现在后半段，有倍数即可。",
+  "next_prompt": "若右端改为 2n+1，哪一段依然足够？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "倍数覆盖",
+    "最小公倍数"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.q6.037",
+  "source_position": "titu.q6.037",
+  "statement_paraphrase": "证任意连续2500个正整数中有 n，使 1/n 的十进制最小周期大于2011。",
+  "cue": "用区间长度保证一个局部周期出现在整段中。",
+  "first_hint": "找一个不超过2500的分母因子，它单独就要求足够长的周期。",
+  "proof": "10 模7的阶为6，10⁶−1=999·1001 恰含一次7。故模 7⁴=2401 的阶为 6·7³=2058。区间中必有2401的倍数 n。把 n 的2、5因子去掉仍是2401的倍数，故周期被2058整除。",
+  "boundary": "分母未必与10互素，先分离非循环部分。",
+  "next_prompt": "为什么知道一个分母因子就够？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "循环节",
+    "阶",
+    "升幂"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.006",
+  "source_position": "titu.e6.006",
+  "statement_paraphrase": "求 n 使存在不全相同的 n 个正整数 b_i，对任意自然数 k 都有 ∏(b_i+k) 是底和指数均大于1的整数幂。",
+  "cue": "给每种值配一个不干扰其他值的素数。",
+  "first_hint": "让各不同取值的出现次数直接暴露为素因子指数。",
+  "proof": "恰为合数。若 n=ab，a,b>1，取 a 个2和其余为1，积为 a 次幂。反之设不同值为 c_i，重数 m_i，选互异素数 p_i 均大于所有差的绝对值，令 k+c_i≡p_i 模 p_i²。各 p_i 在积中恰出现 m_i 次。若积是 y 次幂则 y>1 整除各 m_i，因至少两种值，n 为合数。",
+  "boundary": "仅要求模 p_i 为零无法固定重数。",
+  "next_prompt": "为何提高到平方模数就足够？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "精确赋值",
+    "中国剩余定理"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.e2.081",
+  "source_position": "titu.e2.081",
+  "statement_paraphrase": "非平方正整数 d 的负 Pell 方程 x²−dy²=−1 有最小正解，记 α=x₀+y₀√d。证 α² 给出正 Pell 方程的最小正解。",
+  "cue": "比较两个不同范数的最小解。",
+  "first_hint": "若有更小的正范数单位 β，比较 β 和 α，较大者除以较小者得到什么？",
+  "proof": "α² 范数为1且系数为正。设最小正解对应 β≤α²。范数为±1的元素的逆等于其共轭或共轭的负数，仍为整系数。若 β<α²，则 α≠β，较大者除以较小者得到范数−1的 γ，且 1<γ<α。其共轭为−1/γ，故 γ 两个系数均正，矛盾。",
+  "boundary": "只验范数为1不能说明最小。",
+  "next_prompt": "为什么商大于1就足以判定两个系数为正？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "Pell方程",
+    "最小性",
+    "共轭"
+  ]
+}

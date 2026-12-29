@@ -1,0 +1,27 @@
+{
+  "id": "titu.q6.013",
+  "source_position": "titu.q6.013",
+  "statement_paraphrase": "f 映正整数到正整数，m,n>1 时 gcd(f(m),f(n))≤gcd(m,n)^2014，且 n≤f(n)≤n+2014。证最终 f(n)=n。",
+  "cue": "给候选输出安排大素数，构造连续不动点后倒推。",
+  "first_hint": "直接给所有可能的非零偏移安排大素因子。",
+  "proof": "记 k=2014。在大于 k^k 的尾段 f 单射，否则两不同输入相差至多 k，像的公因数却超过 k^k。由例6.8 的证明（所用输入均大于1），若 f(n)>n，则 f(n) 的每个素因子整除偏移，故≤k。给 j=2,…,2k 各配不同素数 p_j>k，取任意大 x 使 p_j∣x+j。故 x+1 至 x+k 都不能正偏移，均为不动点。由单射倒推，前一项所有正偏移已被占，只能固定，直至尾段起点。",
+  "boundary": "需要排除输出仅含小素因子的全部可能偏移，不可颠倒输入输出的素因子包含关系。",
+  "next_prompt": "为什么要控制长度近两倍的区间？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "单射",
+    "中国剩余定理",
+    "不动点"
+  ],
+  "review": {
+    "printed_pages": [
+      466
+    ],
+    "printed_claim": "由非固定点的输出仅含小素因子，直接把输入有大素因子视作固定点。",
+    "correction": "例6.8 只给输出的素因子集合包含于输入的素因子集合。改为同时封住所有可能的偏移输出，再用尾段单射倒推。",
+    "status": "ai_checked_not_independent"
+  }
+}

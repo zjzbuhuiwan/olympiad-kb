@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.071",
+  "source_position": "titu.e3.071",
+  "statement_paraphrase": "固定正整数 k，求对所有正整数 n 有 f(n)∣(n!)^k 的整系数多项式。",
+  "cue": "把平移方向反过来压低阶乘上限。",
+  "first_hint": "若 p∣f(n)，能否把 n 缩到 p 以下？",
+  "proof": "写非零 f=X^d g，g(0)≠0。若 g 非常数，由舒尔定理找 p∤g(0) 且 p∣g(n)。取 n 模 p 最小非负余数 r，则 r≠0，p∣f(r)∣(r!)^k 与 r<p 矛盾。故 g 常数，由 n=1 得 g=±1。取素数 n 得 d≤k，反之 n∣n!，故答案 ±X^d，0≤d≤k。",
+  "boundary": "余数为0时不能代入题设。",
+  "next_prompt": "只代素数 n 能控制哪一步？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "舒尔定理",
+    "最小正剩余",
+    "阶乘"
+  ]
+}

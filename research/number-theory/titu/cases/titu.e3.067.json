@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.067",
+  "source_position": "titu.e3.067",
+  "statement_paraphrase": "求正整数列 a_n 使 n a_n+m a_m+2mn 对任意正整数 m,n 是平方。",
+  "cue": "在素数下标用平方间隙制造已知点。",
+  "first_hint": "令 m=(n a_n)²，提出 n a_n 后两因子有什么关系？",
+  "proof": "写 u=n a_n，取 m=u²，得 u[1+u(a_m+2n)] 为平方，两因子互素，故 u 为平方。对充分大的素数 p，写 p a_p=t²，p∣t。若 t≥2p，取另一下标1，则 t²+2p+a_1 夹在 t² 与 (t+1)² 之间，故 t=p。固定 n，取这些 p，平方 b²=n a_n+p²+2np，于是 (p+n−b)(p+n+b)=n²−n a_n。第二因子无界，右端只能为0。故 a_n=n，代回为 (n+m)²。",
+  "boundary": "先证明大素数处的值，再推广至任意点。",
+  "next_prompt": "若只知道无穷多下标满足 a_m=m 是否足够？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "相邻平方",
+    "互素分解",
+    "无穷多素数"
+  ]
+}

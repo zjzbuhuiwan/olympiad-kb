@@ -1,0 +1,19 @@
+{
+  "id": "titu.q2.011",
+  "source_position": "titu.q2.011",
+  "statement_paraphrase": "非负整数 a_i 的和 n>0，最大公因数为 d。证 (d/n)n!/∏a_i! 为整数。另证任意正整数 n,k 都有 (n!)^k k!∣(nk)!。",
+  "cue": "推广到多组并识别重复计数。",
+  "first_hint": "第一问把 d 拆开，第二问把等大组的顺序忘掉。",
+  "proof": "写 d=Σu_i a_i。a_i=0 的项无贡献，其余 a_i/n 乘多项式系数正是将该组大小减1后的多项式系数。第二问将 nk 个不同元素排成一列后顺次分成 k 组，每组 n 个，忘掉组内及组间次序，每种分组被数 (n!)^k k! 次。",
+  "boundary": "原题若允许所有 a_i 为0会出现零分母。第二问组间可置换依赖于等大。",
+  "next_prompt": "若组大小不全相同，哪些组仍可交换？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "裴蜀定理",
+    "多项式系数",
+    "双计数"
+  ]
+}

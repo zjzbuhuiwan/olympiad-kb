@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.038",
+  "source_position": "titu.e6.038",
+  "statement_paraphrase": "偶数 n>0 时证 n²−1∣2^(n!)−1。",
+  "cue": "先拆模数使两个周期都落入阶乘。",
+  "first_hint": "先分成两个不超过 n+1 的奇因数。",
+  "proof": "n−1 与 n+1 互素且为奇数。两者的 φ 值均不超过 n，故都整除 n!。对两个模数分别使用欧拉定理再合并。",
+  "boundary": "只比较 φ(n²−1) 与 n! 的大小不能推出整除。",
+  "next_prompt": "哪里用到偶数条件两次？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉定理",
+    "阶乘"
+  ]
+}

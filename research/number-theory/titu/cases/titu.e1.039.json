@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.039",
+  "source_position": "titu.e1.039",
+  "statement_paraphrase": "p,q>1 为整数，p | q³−1 且 q | p−1。证 p=q^(3/2)+1 或 p=q²+q+1。",
+  "cue": "把一个整除商写入另一个模数。",
+  "first_hint": "写 p=qn+1，先后乘 n 和 n² 各能消掉几次 q？",
+  "proof": "模 p 有 qn≡−1，q³≡1。依次得 p | q²+n，p | q−n²。首式给 n≤q+1。若 q=n² 得首解。若 q>n²，正差小于 p 不可能。若 q<n²，则 n²−q≥qn+1，故 n>q，只能 n=q+1。",
+  "boundary": "先分零余项，才能用绝对值下界。",
+  "next_prompt": "只做第一次消元还差哪一步？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

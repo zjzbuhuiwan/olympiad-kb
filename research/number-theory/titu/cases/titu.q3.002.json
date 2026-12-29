@@ -1,0 +1,20 @@
+{
+  "id": "titu.q3.002",
+  "source_position": "titu.q3.002",
+  "statement_paraphrase": "任给整数 a，证有无穷多个正整数 n 使 a^(2^n)+2ⁿ 合成。",
+  "cue": "反过来选指数，把第二项做成四倍四次幂。",
+  "first_hint": "n 模4取什么值使 2ⁿ=4y⁴？",
+  "proof": "取 n=4t+2，t≥1。置 x=a^(2^(n−2))，y=2^t。原式为 x⁴+4y⁴=[(x−y)²+y²][(x+y)²+y²]，两个因子均至少为4。",
+  "boundary": "这一选法也覆盖 a=0,±1，无需单列。",
+  "next_prompt": "两个因子都大于1靠哪一项保证？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "Sophie-Germain",
+    "苏菲热尔曼",
+    "因式分解",
+    "配方"
+  ]
+}

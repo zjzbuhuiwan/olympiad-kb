@@ -1,0 +1,19 @@
+{
+  "id": "titu.q6.030",
+  "source_position": "titu.q6.030",
+  "statement_paraphrase": "正整数 n，F=2^(2^n)+1。证 F 为素数当且仅当 F∣3^((F−1)/2)+1。再证素数 p≡3 模4 时 2p+1 为素数当且仅当 2p+1∣2^p−1。",
+  "cue": "反向从每个因子的阶逼出素性。",
+  "first_hint": "正向看平方性，反向让每个素因子都和原数一样大。",
+  "proof": "若 F 素，F≡1 模4、余2模3，故3为非平方。反之每个素因子 r 下3的阶都是 F−1，故 r≥F。若 2p+1 素，因余7模8，2为平方，欧拉判别即得。反之任一素因子 r 下2的阶为 p，故 2p∣r−1，r≥2p+1。",
+  "boundary": "第一问用 F−1 为2幂，第二问用 p 为奇素数。",
+  "next_prompt": "若 p 合数，第二问哪一步断裂？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "阶",
+    "欧拉判别",
+    "二次互反律"
+  ]
+}

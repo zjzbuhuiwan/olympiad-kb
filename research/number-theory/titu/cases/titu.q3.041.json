@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.041",
+  "source_position": "titu.q3.041",
+  "statement_paraphrase": "f(n) 为模3余1的正因子数减去余2的正因子数。证 f 积性。",
+  "cue": "让不可逆类贡献零再按因子求和。",
+  "first_hint": "给模3的三个类分别赋 0、1、−1。",
+  "proof": "令 χ(3t)=0，χ(3t+1)=1，χ(3t+2)=−1。模3乘法表给 χ(xy)=χ(x)χ(y)。而 f(n)=∑_{d∣n}χ(d)，当 (a,b)=1 时拆开 ab 的每个因子，和即为 f(a)f(b)。",
+  "boundary": "不能把3的倍数赋成负号。",
+  "next_prompt": "f(p^k) 在哪种情形为零？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "剩余类",
+    "狄利克雷特征",
+    "积性函数"
+  ]
+}

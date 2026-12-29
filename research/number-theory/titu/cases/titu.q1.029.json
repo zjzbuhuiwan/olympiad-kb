@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.029",
+  "source_position": "titu.q1.029",
+  "statement_paraphrase": "给定整数 a₁>1，证明存在严格递增的正整数数列 a₁<a₂<⋯，使任意正整数 k 均满足 (a₁+⋯+a_k)∣(a₁²+⋯+a_k²)。",
+  "cue": "对已构造部分记和与平方和，把新数按新总和取模。",
+  "first_hint": "若旧数的和为 x、平方和为 y，新数为 t，则 t²+y 模 x+t 与哪个不含 t 的式子同余？",
+  "proof": "首项满足 a₁∣a₁²。设已构造到 a_{k−1}，其中 k≥2，记 x=Σ_{i=1}^{k−1}a_i，y=Σ_{i=1}^{k−1}a_i²。因为 t²+y=(t−x)(t+x)+(x²+y)，所以要让 t+x 整除 t²+y，只须取 t+x=x²+y。令 a_k=t=x(x−1)+y。由于 x≥a_{k−1}≥2 且 y≥a_{k−1}²>a_{k−1}，可知 t>a_{k−1}。此时新总和为 x+t，新平方和为 t²+y=(t+x)(t−x+1)，整除关系成立。这个选择不改变前面各项的性质，故能不断延长数列。",
+  "boundary": "得到整除关系后还要证明新项严格大于上一项。只令新总和为 x²+y 的任意因子不能保证这一点。",
+  "next_prompt": "若改成 a₁=1，能否由第二项必须满足的整除关系判断这样的递增数列是否存在？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

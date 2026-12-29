@@ -1,0 +1,19 @@
+{
+  "id": "titu.q4.048",
+  "source_position": "titu.q4.048",
+  "statement_paraphrase": "正整数到正整数的 f,g，g 满射，2f(n)²=n²+g(n)²，且 f(n) 与 n 相差至多2004√n。证 f 有无穷多个不动点。",
+  "cue": "用非平方强制同比缩放再用整数间隙。",
+  "first_hint": "指定 g 的输出为使2非平方的大素数。",
+  "proof": "取趋于无穷的素数 p≡3 (mod 8) 及 g(n)=p。模 p 迫使 n=ap,f(n)=bp，故 2b²=a²+1。因 n≥p，有 b/a→1，故 1/a²→1。正整数 a 最终为1，b 亦为1，于是 f(p)=p。",
+  "boundary": "没有必要假定满射的原像唯一。",
+  "next_prompt": "哪个估计把渐近相等变成精确相等？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "满射",
+    "平方剩余",
+    "极限"
+  ]
+}

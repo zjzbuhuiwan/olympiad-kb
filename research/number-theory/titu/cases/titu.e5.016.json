@@ -1,0 +1,19 @@
+{
+  "id": "titu.e5.016",
+  "source_position": "titu.e5.016",
+  "statement_paraphrase": "正整数 a,b。分别求使 (a+b²)(b+a²) 为2的幂，或使 (a+b³)(b+a³) 为3的幂的有序对。",
+  "cue": "平移到单位根，从额外因子制造严格循环。",
+  "first_hint": "两个和都是同一素数的幂，减去较小的正数后赋值怎样变化？",
+  "proof": "统一记素数为 p=2 或3。若 p∣a 则 p∣b，两个等式迫使 v_p(a)=p v_p(b) 且反向亦然，矛盾。p=2 时两数奇，若均大于1，由 b²−1=(a+b²)−(a+1) 得 v₂(b+1)<v₂(a+1)，交换矛盾。故一个为1，另一个奇数的平方加1恰含一个2，只能也是1。p=3 时调序令 a≡1,b≡−1。若 a>1，由 a³−1=(a³+b)−(b+1) 得 v₃(a−1)<v₃(b+1)，由 b³+1=(b³+a)−(a−1) 得反向严格不等式。故 a=1。b+1 是3幂，b²−b+1=(b+1)²−3(b+1)+3 恰含一个3，又是3幂，故 b=2。答案分别为 (1,1) 及 (1,2),(2,1)，代回均合。",
+  "boundary": "从 p 幂中减去严格更小的正数，才能直接比较赋值。",
+  "next_prompt": "怎样从模 p 的候选根决定加一还是减一？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "赋值循环",
+    "平移",
+    "因式分解"
+  ]
+}

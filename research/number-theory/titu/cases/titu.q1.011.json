@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.011",
+  "source_position": "titu.q1.011",
+  "statement_paraphrase": "求最小的整数 n>1，使存在正整数 a₁,…,aₙ 满足 a₁²+⋯+aₙ² ∣ (a₁+⋯+aₙ)²−1。",
+  "cue": "给整除关系引入商，奇偶性与模 8 限制商的下界，柯西不等式限制上界。",
+  "first_hint": "若各数之和是偶数，平方和与和的平方减一的奇偶性能相容吗？",
+  "proof": "记 S=∑a_i，T=∑a_i²。由 n>1 和各项为正知 S≥2，于是 S²−1=kT 中的 k 是正整数。因 a_i²≡a_i（模 2），T 与 S 同奇偶。若 S 为偶数，左端奇、右端偶，不可能。因此 S,T 均为奇数。奇数平方模 8 余 1，故 8∣kT，而 T 是奇数，推出 8∣k，特别地 k≥8。由柯西不等式 S²≤nT，得 kT=S²−1<nT，所以 n>k≥8，即 n≥9。取 n=9，令前两项为 2，另七项为 1，则 S=11，T=15，S²−1=120=8T。因此最小值为 9。",
+  "boundary": "S²≤nT 不必严格，但减去 1 后一定得到 k<n。最后须给出达到下界的具体数列。",
+  "next_prompt": "对每个 n≥9，能否都构造出符合要求的 n 个正整数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

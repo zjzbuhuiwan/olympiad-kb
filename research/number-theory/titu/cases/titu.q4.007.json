@@ -1,0 +1,19 @@
+{
+  "id": "titu.q4.007",
+  "source_position": "titu.q4.007",
+  "statement_paraphrase": "不同奇素数 p,q 下证三件事等价。pq 为底2伪素数，p∣2^(q−1)−1 且 q∣2^(p−1)−1，(2ᵖ−1)(2ᑫ−1) 为底2伪素数。",
+  "cue": "把充分周期升级成最小周期以证明逆向。",
+  "first_hint": "先比较两个候选合数各自对 p 提出了什么要求。",
+  "proof": "记 M 为最后的积。模 p 时 2^(pq)≡2ᑫ，故第一条件的 p 部分等价于 2ᑫ≡2。又 2ᵖ−1 与 2ᑫ−1 互素，2 模前者的阶恰为 p。故第三条件的相应部分等价于 p∣M−1。因 M≡2ᑫ−1 (mod p)，这仍等价于 2ᑫ≡2。交换 p,q 即完成两边。",
+  "boundary": "必须确认阶恰为 p，已知周期 p 只给充分性。",
+  "next_prompt": "为什么另一侧的幂差可与前者合并？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "伪素数",
+    "阶",
+    "双向证明"
+  ]
+}

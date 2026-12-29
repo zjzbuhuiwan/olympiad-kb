@@ -1,0 +1,19 @@
+{
+  "id": "titu.e5.076",
+  "source_position": "titu.e5.076",
+  "statement_paraphrase": "求 n>1 使存在无穷多非零整数序列，满足对所有 k≥1 有 Σ_{i=1}^n i a_{ik}=0。",
+  "cue": "构造完全积性并把两个参数留给线性方程。",
+  "first_hint": "令 a 完全积性，只需令首段加权和为零。",
+  "proof": "n=2 时反复代入迫使每项被任意2幂整除。n=4 取 a₂=a₃=−1。其余 n 选 √n<p<q≤n 且 q>n/2 的素数。n≥16 先取 n/2<q<n 再取 q/2<p<q。n=3、5至8、9至13、14至15 分别用 (2,3)、(3,5)、(5,7)、(5,11)。除 p,q 外素数值取 q。加权和为 1+pSa_p+qa_q+T，S=Σ_{j≤n/p}j a_j≡1 模 q，q∣T。先模 q 选 a_p，再求 a_q，可避开零。完全积性推广到所有 k，改变大于 n 的素数处的值即有无限多解。",
+  "boundary": "p²>n 确保未知数线性出现。n=4 其余素数值可任取非零整数。",
+  "next_prompt": "若 p²≤n，哪一项破坏了线性？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "完全积性",
+    "构造",
+    "线性同余"
+  ]
+}

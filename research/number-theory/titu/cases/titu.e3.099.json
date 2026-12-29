@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.099",
+  "source_position": "titu.e3.099",
+  "statement_paraphrase": "n>1 时证 τ(n!)≤2τ((n−1)!)。",
+  "cue": "保留全局分母后合并局部损失。",
+  "first_hint": "对 p^a 恰整除 n，(n−1)! 至少含几个 p？",
+  "proof": "记 b=v_p((n−1)!)≥n/p−1，故因子数比的局部因子 1+a/(b+1)≤1+ap/n≤1+p^a/n，因 p^(a−1)≥a。将各 x=p^a 逐个合并。任意两块互素 x,y≥2，xy≤n，故 (x−1)(y−1)≥2≥1+xy/n，即 (1+x/n)(1+y/n)≤1+xy/n。最后得 1+n/n=2。",
+  "boundary": "合并用互素排除 x=y=2。",
+  "next_prompt": "为何不把每个局部比都放成2？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "阶乘",
+    "因子个数",
+    "合并不等式"
+  ]
+}

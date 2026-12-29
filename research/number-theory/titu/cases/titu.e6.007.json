@@ -1,0 +1,19 @@
+{
+  "id": "titu.e6.007",
+  "source_position": "titu.e6.007",
+  "statement_paraphrase": "两两互素的正整数 a₁<…<a_n，a₁ 为素数且 a₁≥n+2。将 [0,A] 内各 a_i 的倍数标出，A=∏a_i。证各分段长度平方和被 a₁ 整除。",
+  "cue": "把平方和改造成按长度分组的计数。",
+  "first_hint": "统计内部没有标点的正长整数端点区间。",
+  "proof": "设段长为 l，所计 N=Σl(l+1)/2，故目标为 2N−A。按长度 d=1,…,a₁ 分类，各左端点模 a_i 可取 0 至 a_i−d，共 ∏(a_i+1−d) 种。因 A 本身是标点，跨过 A 的区间已被排除。对 d 求和，多项式次数 n≤a₁−2，全域幂和模 a₁ 为零。",
+  "boundary": "可行区间允许端点为标点。",
+  "next_prompt": "为什么恰好需要次数小于 a₁−1？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "双计数",
+    "幂和",
+    "中国剩余定理"
+  ]
+}

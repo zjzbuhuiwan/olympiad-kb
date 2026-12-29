@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.092",
+  "source_position": "titu.e3.092",
+  "statement_paraphrase": "λ(n) 为按重数计的素因子数的奇偶符号，λ(1)=1。证相邻两项同时为1、同时为−1均有无穷多例。",
+  "cue": "平方不改符号，把相邻条件交给二次方程。",
+  "first_hint": "怎样让相邻两数分别是6倍平方与平方？两个负号可选哪两个系数？",
+  "proof": "正号从 (u,v)=(5,2) 出发保持 u²−6v²=1，取相邻数6v²,u²。负号从 (x,y)=(1,1) 出发保持 3x²−2y²=1，取相邻数2y²,3x²。两式分别用变换 (u,v)↦(5u+12v,2u+5v) 与 (x,y)↦(5x+4y,6x+5y)，展开可核各自不变，正坐标严格递增。",
+  "boundary": "这里复导 Pell 路线；数之谜存档称据提示补写，不能把证明归给评论者。",
+  "next_prompt": "第二个变换怎样由 (3x+y√6)(5+2√6) 读出？",
+  "annotation_origin": "ai_review_after_teacher_discussion",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "Pell",
+    "佩尔方程",
+    "完全积性"
+  ]
+}

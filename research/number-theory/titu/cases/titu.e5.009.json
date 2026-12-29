@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.009",
+  "source_position": "titu.e5.009",
+  "statement_paraphrase": "能否取无限多个不同正整数，使任意有限非空子集的和都不是完全高次幂？",
+  "cue": "以两个互素的赋值同时记录首项。",
+  "first_hint": "让最小下标同时控制两个素数。",
+  "proof": "取 a_i=2^i·3^(i+1)，i≥1。若最小下标为 j，和的2、3进赋值分别恰为 j 与 j+1，因为其他各项的两种赋值均严格更高。两赋值互素，不可能同时被同一大于1的指数整除。",
+  "boundary": "子集非空才能选出最小下标。",
+  "next_prompt": "为什么只安排一个递增赋值还不够？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "构造",
+    "唯一最低项"
+  ]
+}

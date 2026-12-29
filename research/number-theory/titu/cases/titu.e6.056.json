@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.056",
+  "source_position": "titu.e6.056",
+  "statement_paraphrase": "能否找到超过 10^1000、末位非零的正整数，交换两个不同非零数码后素因子集合不变？",
+  "cue": "让倒序乘数的素因子预先出现在公共部分。",
+  "first_hint": "用全 1 数同时吸收一对倒序两位数。",
+  "proof": "令 L=360k>1000，R=(10^L−1)/9。由 12、30 均整除 L 且 9 与13、31互素，13、31 都整除 R。13R 的首尾是1、3，中间全4，31R 则首尾交换，中间不变。两者素因子集合均等于 R 的。",
+  "boundary": "要求集合相同，并未要求重数相同。",
+  "next_prompt": "如何检查没有发生进位？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "十进制",
+    "欧拉定理"
+  ]
+}

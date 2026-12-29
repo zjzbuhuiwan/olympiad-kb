@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.038",
+  "source_position": "titu.q4.038",
+  "statement_paraphrase": "奇素数 p，求 1≤n≤p−2 中 n 与 n+1 同为平方剩余的个数。",
+  "cue": "在去掉端点的区间修正线性和。",
+  "first_hint": "两次使用 (1+χ)/2 时哪些点要删？",
+  "proof": "记 χ 为勒让德符号。计数乘4等于 ∑(1+χ(n))(1+χ(n+1))。四项依次给 p−2,−χ(−1),−1,−1，最后用异根二次字符和。答案 (p−χ(−1))/4−1。",
+  "boundary": "端点会让指示函数取半值。",
+  "next_prompt": "改为间距 d 要删哪两点？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "指示函数",
+    "字符和"
+  ]
+}

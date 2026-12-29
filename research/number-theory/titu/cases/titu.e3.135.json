@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.135",
+  "source_position": "titu.e3.135",
+  "statement_paraphrase": "证明有无穷多正整数 n 使 n,n+1,n+2 全无平方因子。",
+  "cue": "把局部禁形变成密度上限。",
+  "first_hint": "假设从某处再无连续三个好数，每四个连续数至少有几个坏数？",
+  "proof": "看 4k,…,4k+3。4k 含平方因子，若后三项不全好，每个充分靠后的块至多两个好数。故到 4N−1 至多 2N 加固定常数个好数。但由例3.133所用的并集界，好数多于 0.51(4N−1)，矛盾。",
+  "boundary": "分块起点固定为4的倍数，任意四连块未必能如此计。",
+  "next_prompt": "为何不存在连续四个好数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "无平方因子",
+    "密度",
+    "分块"
+  ]
+}

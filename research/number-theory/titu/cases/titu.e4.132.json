@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.132",
+  "source_position": "titu.e4.132",
+  "statement_paraphrase": "正整数 a,b 同奇偶且 a>1。证 2ᵃ−1 不整除 3ᵇ−1。",
+  "cue": "合并两个平方条件再检验乘积。",
+  "first_hint": "同为奇数时，两底数各是什么平方类？",
+  "proof": "偶数情形左含3右不含。奇数时若整除，每个左侧素因子 p>3 都使2,3 为平方（奇次幂为1）。故 p≡±1 (mod 8) 且 p≡±1 (mod 12)，即模24余±1。乘积也如此，但 2ᵃ−1 模24余7。",
+  "boundary": "两组正负号须模4相容。",
+  "next_prompt": "为什么要留下模3信息？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "二次互反律",
+    "剩余类"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.116",
+  "source_position": "titu.e6.116",
+  "statement_paraphrase": "能否取正整数 n，使 n,2n,…,2016n 的十进制中，每个非零数码在各项出现的次数相同？",
+  "cue": "借一个原根同时覆盖所有指定乘数。",
+  "first_hint": "要让多组循环节互为移位，需使全部乘数落在同一幂序列里。",
+  "proof": "能。取已知素数 p=65537，p−1 为2幂。因 p≡1 模8，p≡2 模5，由互反律得 (10/p)=−1，故10为原根。令 n=(10^(p−1)−1)/p。各 j≤2016 均为10的某次幂模 p，故 jn 按 p−1 位补零后都是 n 的循环移位。去掉前导零不影响非零数码。",
+  "boundary": "数码0不在要求内。",
+  "next_prompt": "为什么例6.75 只需一次移位，这里需要同时覆盖许多倍数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "循环节",
+    "原根"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.e6.014",
+  "source_position": "titu.e6.014",
+  "statement_paraphrase": "互素 m,n>1，无穷递增正整数等差数列中各有一个 m 次幂和 n 次幂，证还有 mn 次幂。",
+  "cue": "用指数互素拼出同一个幂根。",
+  "first_hint": "先从公差的每个素幂中剥掉首项的 p 因子。",
+  "proof": "设首项 a，公差 d。对 p^k∥d，若 p^k∣a 取局部根0。否则 v_p(a)=mnt，因为同时为 m,n 的倍数。除净后在模 p^(k−mnt) 下单位 A 同时为 u^m,v^n。取 nr+ms=1，则 (u^r v^s)^(mn)≡A。根乘回 p^t，再把各根拼合且取足够大，即落入数列。",
+  "boundary": "负指数只对单位使用。",
+  "next_prompt": "为什么最后还要选足够大的代表元？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "局部整体",
+    "裴蜀定理",
+    "赋值"
+  ]
+}

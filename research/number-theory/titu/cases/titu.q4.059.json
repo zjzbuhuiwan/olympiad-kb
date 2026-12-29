@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.059",
+  "source_position": "titu.q4.059",
+  "statement_paraphrase": "素数 p≡3 (mod 4)，将 ∑_{i=0}^{p−1}1/(i²+1) 写成既约 m/n。证 p∣2m−n。",
+  "cue": "用互补的两个分子凑常数。",
+  "first_hint": "非零下标全部取逆会怎样？",
+  "proof": "−1 非平方，分母均可逆。非零下标的和记 U，换 i 为逆元后得 U≡∑i²/(1+i²)，故 2U≡p−1。补 i=0 后两倍总和同余于1，清分母即得。",
+  "boundary": "取逆置换不包含0。",
+  "next_prompt": "固定点 ±1 是否需要另算？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "逆元配对",
+    "平方剩余"
+  ]
+}

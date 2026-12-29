@@ -1,0 +1,27 @@
+{
+  "id": "titu.q4.056",
+  "source_position": "titu.q4.056",
+  "statement_paraphrase": "n>1，S 恰为使 C(n,k) 为奇数的下标集，n 的二进制位为 nᵢ。证 ∑_{k∈S}2^k=∏(1+2^(2^i))^nᵢ。",
+  "cue": "把计数推广到带权生成式。",
+  "first_hint": "把一个可选的二进制位看成一个因子。",
+  "proof": "卢卡斯给出 0≤kᵢ≤nᵢ。每个为1的 nᵢ 允许不取或贡献 2^(2^i)，独立相乘恰展开左边。",
+  "boundary": "S 若还含别的下标，等式不成立。",
+  "next_prompt": "改成 X^k 仍成立吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "Lucas定理",
+    "生成函数"
+  ],
+  "review": {
+    "printed_pages": [
+      245,
+      433
+    ],
+    "printed_claim": "若把题面中包含所有合格下标理解为允许真超集，结论不成立。",
+    "correction": "按解答取恰由合格下标组成的集合。例如 n=2 时再放入1会令左边多2。",
+    "status": "ai_checked_not_independent"
+  }
+}

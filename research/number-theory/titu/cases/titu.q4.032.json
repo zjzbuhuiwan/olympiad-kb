@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.032",
+  "source_position": "titu.q4.032",
+  "statement_paraphrase": "n>1，证 ∑_{j=0}ⁿ C(n,j)^4 被每个 n<p≤4n/3 的素数 p 整除。",
+  "cue": "用补出的因子自动关闭区间外的点。",
+  "first_hint": "把组合数补到模 p 的全域。",
+  "proof": "设 h=p−1−n，则 C(n,j)≡(−1)^j∏_{s=1}^h(j+s)/h!，由 n≡−1−h 逐因子即得。四次方去符号，右边在 n<j<p 处皆零，次数4h<p−1，故全域和为零。",
+  "boundary": "空积也适用。",
+  "next_prompt": "为何四次幂恰好配合区间端点？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "补因子",
+    "幂和"
+  ]
+}

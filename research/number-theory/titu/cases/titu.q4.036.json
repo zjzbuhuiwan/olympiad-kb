@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.036",
+  "source_position": "titu.q4.036",
+  "statement_paraphrase": "素数 p 不整除 a,b,c,d 中任一数。任意 p∤r 时四个 ra/p,rb/p,rc/p,rd/p 的小数部分和为2。证六个两两和中至少两项被 p 整除。",
+  "cue": "用进位指示量的加权和取出倒数和。",
+  "first_hint": "把 r 翻倍看进位，再给每行乘 r。",
+  "proof": "p=2 显然。奇素数时四数和模 p 为0。比较 r 与2r，四个最小正余数恰有两个大于 p/2。乘 r 后对全部非零 r 求和，右边为0，左边换元得 (∑上半区余数)(1/a+1/b+1/c+1/d)。前因子模 p 为1/8，故倒数和为零。于是以四数为根的首一四次式奇次项都为零，根按重数成相反数对。",
+  "boundary": "按下标计重，p=2 另证。",
+  "next_prompt": "哪两个对称和控制奇次项？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "配权求和",
+    "对称多项式"
+  ]
+}

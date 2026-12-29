@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.034",
+  "source_position": "titu.q3.034",
+  "statement_paraphrase": "证明某个相邻平方区间 [n²,(n+1)²] 内至少有 2016 个素数。",
+  "cue": "若每段都不多，可以累加各段对素数倒数和的贡献。",
+  "first_hint": "在第 j 段，单个素数倒数至多是多少？",
+  "proof": "反设每段至多 2015 个，则各段对素数倒数和的贡献至多 2015/j²。对 j≥1 累加有界，与素数倒数和发散矛盾。",
+  "boundary": "只知道素数无穷多不足以推出倒数和发散。",
+  "next_prompt": "把常数换成任意固定正整数，看证明是否变化。",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "素数倒数和",
+    "反证法",
+    "分段估计"
+  ]
+}

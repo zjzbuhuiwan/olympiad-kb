@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.007",
+  "source_position": "titu.e5.007",
+  "statement_paraphrase": "n>1，p 为素数，求 L(n)=lcm(1,…,n) 的 p 进赋值。",
+  "cue": "用纯素数幂达到上界。",
+  "first_hint": "哪一个纯素数幂刚好还在区间内？",
+  "proof": "令 k=⌊log_p n⌋。p^k 在区间内，且没有数被 p^(k+1) 整除，故最大赋值恰为 k，亦即 v_p(L(n))。",
+  "boundary": "p>n 时 k=0，见证是1。",
+  "next_prompt": "换成乘积为什么不能只取最大值？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "最小公倍数",
+    "赋值"
+  ]
+}

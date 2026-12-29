@@ -1,0 +1,19 @@
+{
+  "id": "titu.e2.088",
+  "source_position": "titu.e2.088",
+  "statement_paraphrase": "求整数解 (x²−1)(y²−1)=(((x−y)/2)²−1)²。",
+  "cue": "先剥离恒等解族，再保留正负号与零参数。",
+  "first_hint": "观察 x=−y 的恒等解，剩余因子对 y 配方会怎样？",
+  "proof": "移项乘16并分解得 (x+y)²(x²−6xy+y²+8)=0。故有 (t,−t)，t 任意整数。另一支 (y−3x)²=8(x²−1)，令 y−3x=4z，得 x²−2z²=1。写 u_j+v_j√2=(3+2√2)^j，j≥0。全部该支解为 (x,y)=(s u_j,3s u_j+4t v_j)，s,t 独立取±1，包含 j=0 的解。反向代入成立。",
+  "boundary": "只枚举正 Pell 解会漏掉 z=0。",
+  "next_prompt": "为何 y−3x 能被4整除而不只被2整除？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "因式分解",
+    "Pell方程",
+    "递推"
+  ]
+}

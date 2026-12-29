@@ -1,0 +1,19 @@
+{
+  "id": "titu.q4.021",
+  "source_position": "titu.q4.021",
+  "statement_paraphrase": "整数 n>2。证 n 和 n+2 均为素数当且仅当 n(n+2)∣4((n−1)!+1)+n。",
+  "cue": "先清除偶数例外，才可分模约去系数。",
+  "first_hint": "先模 n 与 n+2 拆开。逆向可以立即约4吗？",
+  "proof": "记 F=(n−1)!，k=n+2，目标数为 T。若两者为素数，则 n∣T，且 2F≡(k−1)!≡−1 (mod k)，故 k∣T。两者互素即得。逆向若 n 偶，则 n≥4，F+1 奇，n∣4(F+1) 且 gcd(n,F+1)=1（合数 n 的所有素因子均≤n−1），故 n∣4，只剩4，而 T=32 不被24整除。故 n 奇，约4得 n∣F+1。又 k∣4F+2，约2得 k∣(k−1)!+1。威尔逊逆命题给两者均素。",
+  "boundary": "反向尚未证明奇性之前，约去4不合法。",
+  "next_prompt": "为什么正向能直接合并两个模数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "威尔逊定理",
+    "双向证明",
+    "奇偶分类"
+  ]
+}

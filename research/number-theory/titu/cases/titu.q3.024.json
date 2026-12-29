@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.024",
+  "source_position": "titu.q3.024",
+  "statement_paraphrase": "从 a₀=6 起令 a_n=a_{n−1}+gcd(a_{n−1},n)。证每步增量是1或素数。",
+  "cue": "跳过步长为1的连续区间，只研究首次出现大步的时间。",
+  "first_hint": "若 a_n=3n 且之前一直加1，下一次 gcd 怎样变成与 2n−1 求公因数？",
+  "proof": "前五步增量1,1,1,1,5，故 a₅=15。设 a_n=3n，p 为2n−1 的最小素因子。若后面前 j−1 步均加1，第 j 步增量为 gcd(3n+j−1,n+j)=gcd(2n−1,2j+1)。因此首次大于1在 j=(p−1)/2，增量恰为 p。此时 a_{n+j}=3n+j−1+p=3(n+j)，可以重新开始。",
+  "boundary": "p=3 时下一步立即跳跃，不需附加下一步必为1的假设。",
+  "next_prompt": "何处利用了2n−1 为奇数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "递推",
+    "最小素因子",
+    "归纳"
+  ]
+}

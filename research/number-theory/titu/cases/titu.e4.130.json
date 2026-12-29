@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.130",
+  "source_position": "titu.e4.130",
+  "statement_paraphrase": "求整数解 x³+2x+1=2ⁿ。",
+  "cue": "平移后同时出现分解与平方加常数。",
+  "first_hint": "先定 n 的奇偶，再给等式两边加2。",
+  "proof": "n≥0。左边严格递增，n≤2 得 (x,n)=(0,0),(1,2)。n≥3 时 x 奇且模8余5。因3∣x³+2x，n 偶。于是 (x+1)(x²−x+3)=(2^(n/2))²+2。第二因子每个素因子都使−2 为平方，只能模8余1或3，乘积亦然，但该因子余7。",
+  "boundary": "要限制整个奇因子而非只找到一个好素数。",
+  "next_prompt": "为什么加2有双重作用？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "因式分解",
+    "平方剩余"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.e2.038",
+  "source_position": "titu.e2.038",
+  "statement_paraphrase": "正整数 a,b 满足 gcd(2a+1,2b+1)=1，求 A_a,A_b 的最大公因数的可能值，其中 A_t=2^(2t+1)+2^(t+1)+1。",
+  "cue": "先乘共轭再排除额外因子。",
+  "first_hint": "将中间项改号相乘，能否凑出幂差的因子？",
+  "proof": "A_t 乘以 2^(2t+1)−2^(t+1)+1 得 2^(4t+2)+1，故 A_t∣2^(8t+4)−1。对指数辗转相除可知公因数整除 2^4−1=15。又 A_t≡2^(t+1) (mod 3)，所以只可能为1或5。(a,b)=(1,2) 得13,41，(3,4) 得145,545，分别实现1,5。",
+  "boundary": "公因数上界不能代替可达性。",
+  "next_prompt": "为什么要再做一次平方差？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "幂差最大公因数",
+    "平方差"
+  ]
+}

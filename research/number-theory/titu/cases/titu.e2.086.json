@@ -1,0 +1,19 @@
+{
+  "id": "titu.e2.086",
+  "source_position": "titu.e2.086",
+  "statement_paraphrase": "给实数 ε>0，若正整数可写成 ab 且 1≤a≤b<(1+ε)a，称其可分。证有无穷多组六个连续正整数均可分。",
+  "cue": "先用平方差吃掉三项，再协调其余偏移。",
+  "first_hint": "围绕 n² 向下取六个数，哪些偏移可直接用平方差？",
+  "proof": "n²,n²−1,n²−4 直接用 n±j（j=0,1,2）。令 n=a²+a−2=2b²−2，等价于 (2a+1)²−8b²=1，Pell 正解无穷且第一坐标奇。此时 n²−2=(n−a)(n+a+1)，n²−5=(n−2a+1)(n+2a+3)，n²−3=(n−2b+1)(n+2b+1)。六对因子均为 n+O(√n)，故充分大时都正且大数与小数之比趋于1，满足严格界。",
+  "boundary": "选同一个 n 同时满足六组分解。",
+  "next_prompt": "把 (n−u)(n+u+1) 展开，如何反推 n 的二次表达式？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "Pell方程",
+    "因式构造",
+    "渐近估计"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.e2.091",
+  "source_position": "titu.e2.091",
+  "statement_paraphrase": "证明无穷多个正整数 n 使 n,n+1,n+2 都是两个整数的平方和。",
+  "cue": "让两项自动满足条件，再给第三项两种构造。",
+  "first_hint": "让中项为平方，右项立刻解决，左项需满足什么？",
+  "proof": "取 n=x²−1，中项为 x²+0²，右项为 x²+1²。取 x²−2y²=1 的正解便得 n=y²+y²。也可取任意正整数 t，令 x=2t²+1，则 n=(2t²)²+(2t)²，仍有无穷多组。",
+  "boundary": "允许平方项为零。若要求两项都非零，现构造不能直接使用。",
+  "next_prompt": "直接比较 x²−1 的展开式，怎样选 x 避开 Pell 方程？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "平方差",
+    "Pell方程",
+    "参数构造"
+  ]
+}

@@ -1,0 +1,734 @@
+[
+  {
+    "position": "titu.e1.024",
+    "source_id": "aops:20260823205341869745_14296",
+    "bank": "aops",
+    "source": "India National Olympiad | 1996 India National Olympiad | National and Regional Contests",
+    "question_sha256": "d471da38a4013e983059fac555e808b2398cc1f54326c79ba0bbb029a4096361",
+    "relation": "equivalent",
+    "reason": "两问齐全。第一问单独互换未知量名称即可。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e1.028",
+    "source_id": "aops:20260823205341837543_10578",
+    "bank": "aops",
+    "source": "International Contests | 2002 Tournament Of Towns | Tournament Of Towns",
+    "question_sha256": "0ce5922c7abaac442413846f77db908dae4e6914d7fbfcf70d173e2035ae2454",
+    "relation": "same",
+    "reason": "从第2002项起整除前缀和，最终取等。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e1.033",
+    "source_id": "aops:20260823205341849255_11944",
+    "bank": "aops",
+    "source": "1983 Brazil National Olympiad | Brazil National Olympiad | National and Regional Contests",
+    "question_sha256": "2e47400c82c660301b3a8a1c10ea7eaa73f05b980fa8b6e24a42e4d280166c3d",
+    "relation": "same",
+    "reason": "n>1 的调和和非整数。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e1.035",
+    "source_id": "aops:20260823205341761292_3412",
+    "bank": "aops",
+    "source": "2016 Contests | 2016 Turkey Team Selection Test | AoPS Yearly Contest Collections",
+    "question_sha256": "b88780931beee20c5e94afe83b6cf635a75128494f8a50cf77d5b3451a7993ba",
+    "relation": "same",
+    "reason": "自然数按正整数理解。两个条件与求全体函数一致。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e1.036",
+    "source_id": "aops:20260823205341793544_7074",
+    "bank": "aops",
+    "source": "IMO | International Contests | 1988 IMO",
+    "question_sha256": "f1548ddadafef24994722b0c74af599059ead1f5804ba724138d5866ca898ad8",
+    "relation": "same",
+    "reason": "平方商命题，分母为 ab+1。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e1.037",
+    "source_id": "aops:20260823205341794569_7189",
+    "bank": "aops",
+    "source": "2007 IMO | International Contests | IMO",
+    "question_sha256": "a9d9e204723b400b86833e8ba8a80138571f35123cac9e346ca115fbad7d8746",
+    "relation": "same",
+    "reason": "4ab−1 整除 (4a²−1)²，目标 a=b。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e1.037",
+    "source_id": "加试:998",
+    "bank": "数之谜",
+    "source": "IMO2007第5题",
+    "question_sha256": "918c9bdc024909cf2c6bd39d40cf79382cb7aa3f937d4f002bafd63b0750e0fe",
+    "relation": "same",
+    "reason": "4ab−1 整除 (4a²−1)²，目标 a=b。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 3.1
+  },
+  {
+    "position": "titu.e1.040",
+    "source_id": "aops:20260823205341853889_12469",
+    "bank": "aops",
+    "source": "2005 Bulgaria National Olympiad | Bulgaria National Olympiad | National and Regional Contests",
+    "question_sha256": "535b8fa4c483dcc49437061c68f634eb94d21733b4c0d85ee50e6479a5ee1bd1",
+    "relation": "same",
+    "reason": "用和与积确定无序数对。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e1.042",
+    "source_id": "aops:20260823205341750694_2175",
+    "bank": "aops",
+    "source": "2012 Contests | AoPS Yearly Contest Collections | 2012 Romania Team Selection Test",
+    "question_sha256": "6b9f407ba91d05566539865ee5e5f9ef300667383d80f18f226c0ddd386431bf",
+    "relation": "same",
+    "reason": "不整除的方向、因子和量词一致。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e1.049",
+    "source_id": "aops:20260823205341758294_3068",
+    "bank": "aops",
+    "source": "2015 Contests | AoPS Yearly Contest Collections | 2015 Serbia EGMO TST",
+    "question_sha256": "281f2862aaa6398ffda13c30b64d735ce931b6ea7f0c74c2da4a6568598c6272",
+    "relation": "equivalent",
+    "reason": "初值与递推式相同。相邻整除经传递即得任意前项整除后项，反向取相邻项。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e1.050",
+    "source_id": "aops:20260823205341858324_12995",
+    "bank": "aops",
+    "source": "China National Olympiad | 2004 China National Olympiad | National and Regional Contests",
+    "question_sha256": "801bff8d5d8cb0edeee4ab5672bf40889a0d23a265bc3c642bfecbfd513a84bd",
+    "relation": "same",
+    "reason": "充分大整数分成2004项严格递增整除链之和。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e1.050",
+    "source_id": "加试:853",
+    "bank": "数之谜",
+    "source": "CMO2004第6题",
+    "question_sha256": "956bfa96178aa5938e948764c281fce1a76630613688c6fd88876b9960040d9e",
+    "relation": "same",
+    "reason": "充分大整数分成2004项严格递增整除链之和。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 4.1
+  },
+  {
+    "position": "titu.e1.070",
+    "source_id": "aops:20260823205341797035_7465",
+    "bank": "aops",
+    "source": "1973 IMO Longlists | International Contests | IMO Longlists",
+    "question_sha256": "be783836e0bd4bf608c3f803ee9c2d4a403b6c8689964110e4df3f6bf79dc703",
+    "relation": "same",
+    "reason": "同为343整除2^147−1。库中两个年份标签分别保留，仅算一个题位。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e1.070",
+    "source_id": "aops:20260823205341797126_7475",
+    "bank": "aops",
+    "source": "International Contests | 1974 IMO Longlists | IMO Longlists",
+    "question_sha256": "1c9d3c1bfa0ba1c5b2e81d4525d864bed3ee44218d9fe8c9af06b768a7640476",
+    "relation": "same",
+    "reason": "同为343整除2^147−1。库中两个年份标签分别保留，仅算一个题位。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e1.074",
+    "source_id": "aops:20260823205341839028_10752",
+    "bank": "aops",
+    "source": "2011 Tournament of Towns | International Contests | Tournament Of Towns",
+    "question_sha256": "99836ec8fd51845ff053e79f3b3da9c487e32f682a2ce739b8c7209e6c505cfe",
+    "relation": "scope_warning",
+    "reason": "奇数自幂和及精确指数一致，但库中未写 n>1，n=1 时不成立。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e1.075",
+    "source_id": "aops:20260823205341808970_8788",
+    "bank": "aops",
+    "source": "International Contests | 2007 International Zhautykov Olympiad | International Zhautykov Olympiad",
+    "question_sha256": "7b76b5f1cd7e200cd91f0dfb183d3c1ef33fc0ec6c779c6321894e43ea33dae7",
+    "relation": "same",
+    "reason": "要求 n² 整除 2^n+3^n 的无穷性。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e1.090",
+    "source_id": "aops:20260823205341837651_10590",
+    "bank": "aops",
+    "source": "International Contests | 2002 Tournament Of Towns | Tournament Of Towns",
+    "question_sha256": "16bfc34a6607a0a07cca163ac777ce3ef9d1403d2b486da25dde6d9027df093f",
+    "relation": "same",
+    "reason": "卡片总和为 k·n!，分成 k 堆且每堆总和 n!。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e1.091",
+    "source_id": "aops:20260823205341888807_16449",
+    "bank": "aops",
+    "source": "Romania National Olympiad | 1996 Romania National Olympiad | National and Regional Contests",
+    "question_sha256": "9aa967a4214c10bcd7296303b746f76f8746ed6ddea4f555e2377a68b5ef6a3b",
+    "relation": "scope_warning",
+    "reason": "库中指数写任意整数，需限正整数。正根与整数根可通过加 2^n 的倍数互换。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e1.093",
+    "source_id": "aops:20260823205341771646_4589",
+    "bank": "aops",
+    "source": "2021 Junior Balkan Team Selection Tests - Romania | 2021 Contests | AoPS Yearly Contest Collections",
+    "question_sha256": "2cbd60a48c16d8cc2f0a13b07702793d1e63ae9122ecc82cc50d5f0489728eb9",
+    "relation": "same",
+    "reason": "倍数小于 n^4 且至多用四种数字。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e1.098",
+    "source_id": "aops:20260823205341887506_16299",
+    "bank": "aops",
+    "source": "JBMO TST - Romania | 2013 Junior Balkan Team Selection Tests - Romania | National and Regional Contests",
+    "question_sha256": "1df4b70d8f50bd870746f1143fcf0dae7128d4bf129f6e0008fb8a637b0d317b",
+    "relation": "same",
+    "reason": "排列的部分和余数互异，取值范围一致。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q1.011",
+    "source_id": "aops:20260823205341746667_1725",
+    "bank": "aops",
+    "source": "2011 Contests | AoPS Yearly Contest Collections | 2011 Kazakhstan National Olympiad",
+    "question_sha256": "cefdd75e0d526f822bcfbae8a9a9938e1534a6d9f9957ab3779a421d49d2928c",
+    "relation": "same",
+    "reason": "同一个平方整除条件下求最小 n>1。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q1.013",
+    "source_id": "aops:20260823205341868574_14161",
+    "bank": "aops",
+    "source": "India IMO Training Camp | 2003 India IMO Training Camp | National and Regional Contests",
+    "question_sha256": "e2caf9361e145ee70b4e1bb8de4bae8977cd15f731e59357fa9c1cfe3cfda54a",
+    "relation": "same",
+    "reason": "英文题面。递推起点、递增与整除条件及函数结论相同。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q1.028",
+    "source_id": "aops:20260823205341891458_16754",
+    "bank": "aops",
+    "source": "Romania Team Selection Test | 1987 Romania Team Selection Test | National and Regional Contests",
+    "question_sha256": "0a9ff4f2ae9bafbb509ff2180b6a3ea9f9e07372aa7dc3cd0f98c1184fa1425d",
+    "relation": "same",
+    "reason": "三数和整除平方和，要求无穷多个幂次。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q1.032",
+    "source_id": "aops:20260823205341881801_15662",
+    "bank": "aops",
+    "source": "Morocco TST | 2005 Morocco TST | National and Regional Contests",
+    "question_sha256": "20cee0376ad79e70fe8317ba7e727ee55135fcbbb07e20b5ca8b7c0e0ba2c9ad",
+    "relation": "same",
+    "reason": "正因数与 1+ab 封闭，元素个数及 1<a<b 条件一致。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q1.033",
+    "source_id": "aops:20260823205341810772_8993",
+    "bank": "aops",
+    "source": "2007 JBMO Shortlist | International Contests | JBMO ShortLists",
+    "question_sha256": "15abfe2639b97e8aa581fabc956fede934063758b3350c74ea53a9902ba536f6",
+    "relation": "same",
+    "reason": "按上版校勘的有限链。书上标 JBMO 预选 2007，数之谜标美国奥赛 2002 第5题。端点、范围与相邻整除一致，不断言最早出处。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q1.033",
+    "source_id": "加试:2558",
+    "bank": "数之谜",
+    "source": "美国数学奥林匹克2002第5题",
+    "question_sha256": "c777f30a7ade75d4693f2837a23d412f799770af85ce47db47e620de96fb8a07",
+    "relation": "same",
+    "reason": "按上版校勘的有限链。书上标 JBMO 预选 2007，数之谜标美国奥赛 2002 第5题。端点、范围与相邻整除一致，不断言最早出处。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 3.6
+  },
+  {
+    "position": "titu.q1.034",
+    "source_id": "aops:20260823205341787774_6428",
+    "bank": "aops",
+    "source": "International Contests | Hungary-Israel Binational | 2000 Hungary-Israel Binational",
+    "question_sha256": "de0ad857475186f4776f223ba3dd11c15e6f152c89c5cab8da2a4bbb5166eeaa",
+    "relation": "equivalent",
+    "reason": "库多 k=1，恒成立，不影响判断。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q1.035",
+    "source_id": "aops:20260823205341792524_6958",
+    "bank": "aops",
+    "source": "1972 IMO | International Contests | IMO",
+    "question_sha256": "09a80fc2a1d09b6437400d1fc7fc7beac542b2f07b3cfba916515e5ce68577ff",
+    "relation": "equivalent",
+    "reason": "库多零参数，退化为中心二项式系数，正参数部分相同。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q1.042",
+    "source_id": "aops:20260823205341794222_7150",
+    "bank": "aops",
+    "source": "2001 IMO | International Contests | IMO",
+    "question_sha256": "8e2a2231c8e26a6f4c9d3dffd5cc3a2f0a0277141ff76a3c35becabadb8bdb80",
+    "relation": "same",
+    "reason": "奇数 n>1、排列与 n! 整除的目标一致。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q1.044",
+    "source_id": "aops:20260823205341794435_7174",
+    "bank": "aops",
+    "source": "International Contests | IMO | 2005 IMO",
+    "question_sha256": "5d2a8b794c666cc7758955c9b6f70365c8bee09391e406852daeae84fa6e764d",
+    "relation": "same",
+    "reason": "无穷多正负项、每段前缀余数互异、每个整数恰一次。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q1.044",
+    "source_id": "加试:984",
+    "bank": "数之谜",
+    "source": "IMO2005第2题",
+    "question_sha256": "f2e85dfb6629aa58d3ed27f5ac2771bc35c4038f972ca324655f4b24a4d9a546",
+    "relation": "same",
+    "reason": "无穷多正负项、每段前缀余数互异、每个整数恰一次。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 3.2
+  },
+  {
+    "position": "titu.q1.046",
+    "source_id": "aops:20260823205341842333_11143",
+    "bank": "aops",
+    "source": "Argentina National Olympiad | 2008 Argentina National Olympiad | National and Regional Contests",
+    "question_sha256": "73da08b5c09695cc963aa94d6e648d6524e26e4cccf1a6ce000bef7e799d4c88",
+    "relation": "same",
+    "reason": "101 个数按序插入加乘和括号，整除目标 16!。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q1.015",
+    "source_id": "aops:20260823205341740516_985",
+    "bank": "aops",
+    "source": "2009 Croatia Team Selection Test | 2009 Contests | AoPS Yearly Contest Collections",
+    "question_sha256": "92272355eb4ea582823a29ab8c399c22264cdceeb1cc6f620ba011153a854f7c",
+    "relation": "contains",
+    "reason": "书题完整出现在第一问，库题另问不整除也有无穷多例。整题禁用，不借分。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q1.015",
+    "source_id": "aops:20260823205341890764_16677",
+    "bank": "aops",
+    "source": "Romania National Olympiad | 2008 Romania National Olympiad | National and Regional Contests",
+    "question_sha256": "7266560a7123b4914bc334af791b65b822a174c066d917e8ac41041d035da18f",
+    "relation": "contains",
+    "reason": "书题完整出现在第一问，库题另问不整除也有无穷多例。整题禁用，不借分。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e1.025",
+    "source_id": "aops:20260823205341872900_14654",
+    "bank": "aops",
+    "source": "2008 Italy TST | Italy TST | National and Regional Contests",
+    "question_sha256": "2e7c4cadd2d1e4d5fbd5a40fb7eb19a5919f9357afb30f54e250cd792566f509",
+    "relation": "related",
+    "reason": "自变量范围及求上界与求最大值的要求不同。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.e1.026",
+    "source_id": "aops:20260823205341794512_7183",
+    "bank": "aops",
+    "source": "2006 IMO | International Contests | IMO",
+    "question_sha256": "d4487f14846e826d03db1acaea2956a17b57c2cc88cd07b19b1e52b346b2a671",
+    "relation": "related",
+    "reason": "书题为二次迭代，库题处理一般迭代次数。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.e1.026",
+    "source_id": "加试:992",
+    "bank": "数之谜",
+    "source": "IMO2006第5题",
+    "question_sha256": "942568c70e0412b7c22099a870fe41933eaac0865a68f003aef87a68032791ce",
+    "relation": "related",
+    "reason": "书题为二次迭代，库题处理一般迭代次数。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.e1.028",
+    "source_id": "加试:1558",
+    "bank": "数之谜",
+    "source": "IMOSL数论2023第5题",
+    "question_sha256": "eda2341b9112daeda503e03e927105f48a486a4a37095ead609745bb400816f3",
+    "relation": "related",
+    "reason": "额外素数前提，整除条件改变。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.e1.035",
+    "source_id": "aops:20260823205341764666_3807",
+    "bank": "aops",
+    "source": "2018 India National Olympiad | 2018 Contests | AoPS Yearly Contest Collections",
+    "question_sha256": "4ad4bc77e0908a1c8a474a8ff35ed76712e46a47ae0a168dc3d33ed93fc606c8",
+    "relation": "related",
+    "reason": "给出奇次幂结论，省去了猜测函数形式。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.e1.036",
+    "source_id": "加试:2716",
+    "bank": "数之谜",
+    "source": "美国TST2002第6题",
+    "question_sha256": "79341b9ebda13bd249d69c21f68fa37bd5c660091bc8d0837d13147b8427f7e5",
+    "relation": "related",
+    "reason": "分母是 mn−1，要求分类。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.e1.039",
+    "source_id": "aops:20260823205341785319_6143",
+    "bank": "aops",
+    "source": "Czech-Polish-Slovak Match | 2002 Czech-Polish-Slovak Match | International Contests",
+    "question_sha256": "206e230f6a083e2a4aa2b75ee58a420945f669b6ceffcd7a3b155d52d12cc506",
+    "relation": "related",
+    "reason": "素数限制和目标不同。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.e1.039",
+    "source_id": "aops:20260823205341868525_14155",
+    "bank": "aops",
+    "source": "India IMO Training Camp | 2003 India IMO Training Camp | National and Regional Contests",
+    "question_sha256": "75d5bac2f5f8a08ca7e42ed45d802c550b749fbeaed22f4b93f8c21d73effda5",
+    "relation": "related",
+    "reason": "素数限制和目标不同。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.e1.039",
+    "source_id": "aops:20260823205341882306_15721",
+    "bank": "aops",
+    "source": "2010 Dutch IMO TST | Dutch IMO TST | National and Regional Contests",
+    "question_sha256": "0a016aecb46bb4ca5f924db75f3e4b5229323fa1306cda286fa134ed46586b9e",
+    "relation": "related",
+    "reason": "素数限制和目标不同。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.e1.044",
+    "source_id": "aops:20260823205341794205_7148",
+    "bank": "aops",
+    "source": "International Contests | IMO | 2000 IMO",
+    "question_sha256": "c00b129e8cc307c3854b8b233c04ee1c1da45f680b6be977a47b2ef69479cee5",
+    "relation": "related",
+    "reason": "增加素因子个数要求，构造任务改变。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.e1.054",
+    "source_id": "加试:911",
+    "bank": "数之谜",
+    "source": "CMO2014第4题",
+    "question_sha256": "4311077a6e00925b92c6428e216096302cfd5eaddaaf4e106b5e945567813ad8",
+    "relation": "related",
+    "reason": "变为对一般 k 的分类。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.e1.075",
+    "source_id": "aops:20260823205341873046_14671",
+    "bank": "aops",
+    "source": "Kazakhstan National Olympiad | 2001 Kazakhstan National Olympiad | National and Regional Contests",
+    "question_sha256": "e4a62d43e5ed47c0e88edf83d947f86d76719968f709b0fd183498f48fa8e0ec",
+    "relation": "related",
+    "reason": "整除因子为 n，未要求 n²。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.e1.080",
+    "source_id": "aops:20260823205341850015_12016",
+    "bank": "aops",
+    "source": "Brazil National Olympiad | 2000 Brazil National Olympiad | National and Regional Contests",
+    "question_sha256": "517a77caf034fcc0062e0329fa8894aeedcfa9edfb96bb6a62e501db77381ef1",
+    "relation": "related",
+    "reason": "需证明等价条件，未要求无穷性。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.e1.080",
+    "source_id": "aops:20260823205341812516_9193",
+    "bank": "aops",
+    "source": "2021 JBMO Shortlist | International Contests | JBMO ShortLists",
+    "question_sha256": "7840415ff4f55e901f229202fca995a63ad406313891c9270f5fdcd4f297c8a0",
+    "relation": "related",
+    "reason": "余数和相邻差指定为 n−2。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.e1.102",
+    "source_id": "aops:20260823205341859000_13076",
+    "bank": "aops",
+    "source": "China Team Selection Test | 1994 China Team Selection Test | National and Regional Contests",
+    "question_sha256": "12e00c64ee4f50f696751c3290f5670d66af959c4675c2ff6f75f59254129130",
+    "relation": "related",
+    "reason": "固定四元组，改求所有解。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.e1.102",
+    "source_id": "加试:3476",
+    "bank": "数之谜",
+    "source": "俄罗斯数学奥林匹克2010第15题",
+    "question_sha256": "506299fc8fd3588439db6e551e3064c0da1e7a88c4ed1dc284e20e4fbb9bc96e",
+    "relation": "related",
+    "reason": "公共余数及目标不同。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.q1.005",
+    "source_id": "加试:2894",
+    "bank": "数之谜",
+    "source": "美国TSTST2018第8题",
+    "question_sha256": "968663ef50b2ebeee349a09969757c5c266b93327f8152363c1b5079d049e3d3",
+    "relation": "related",
+    "reason": "改成平方整除并分类参数。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.q1.005",
+    "source_id": "aops:20260823205341765824_3941",
+    "bank": "aops",
+    "source": "2018 USA TSTST | 2018 Contests | AoPS Yearly Contest Collections",
+    "question_sha256": "bc6eb9948b45a7e957567c11bd2d5f04c91d86311992cbd80837c52e3ce83c87",
+    "relation": "related",
+    "reason": "改成平方整除并分类参数。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.q1.012",
+    "source_id": "aops:20260823205341793326_7049",
+    "bank": "aops",
+    "source": "International Contests | IMO | 1984 IMO",
+    "question_sha256": "1fe70e86c2bf9bb5768f5d2a2bd9c404170e9b4c23e6bb3bed6146a334e0804b",
+    "relation": "related",
+    "reason": "同前提只证 a=1，未要求完整分类。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.q1.019",
+    "source_id": "aops:20260823205341857392_12887",
+    "bank": "aops",
+    "source": "2014 Chile TST IMO | Chile TST IMO | National and Regional Contests",
+    "question_sha256": "e8d6b2ca79bd1b35b6dd4dc72fa5fe6006b506296c2cd2b0683ece3ae34c0d02",
+    "relation": "related",
+    "reason": "只考 b=1 的情形。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.q1.026",
+    "source_id": "aops:20260823205341849181_11935",
+    "bank": "aops",
+    "source": "1980 Brazil National Olympiad | Brazil National Olympiad | National and Regional Contests",
+    "question_sha256": "1ceb1ddd4587257bae10d09d7f0997ea8d5a01bef106d3c50df01d756b7653f6",
+    "relation": "related",
+    "reason": "倒数和为1与各数整除总和可通分互换，但这一步本身是关键发现。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.q1.027",
+    "source_id": "aops:20260823205341758740_3118",
+    "bank": "aops",
+    "source": "2015 USA Team Selection Test | 2015 Contests | AoPS Yearly Contest Collections",
+    "question_sha256": "bee35d799e1c96eca3a650190a476ec557e30b0b476fafa464606f8fae2ed560",
+    "relation": "related",
+    "reason": "差必须整除两数且不能整除其他元素。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.q1.030",
+    "source_id": "aops:20260823205341867751_14065",
+    "bank": "aops",
+    "source": "Hong Kong Team Selection Test | 1994 Hong Kong TST | National and Regional Contests",
+    "question_sha256": "1db86dbe4ef15b38dff3b89fd5cc5ec7f113917be56f890a568c996a8099d5c8",
+    "relation": "related",
+    "reason": "只涉及第一问且乘数位数至多 n。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.q1.039",
+    "source_id": "aops:20260823205341900379_17775",
+    "bank": "aops",
+    "source": "1999 Switzerland Team Selection Test | Switzerland Team Selection Test | National and Regional Contests",
+    "question_sha256": "e8a078932f5483f244660b61c93f672bc59e7bbd98cdab6ec5630295445da9e6",
+    "relation": "related",
+    "reason": "次数固定为10。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.q1.040",
+    "source_id": "aops:20260823205341908566_18703",
+    "bank": "aops",
+    "source": "National Olympiad First Round | 2008 National Olympiad First Round | National and Regional Contests",
+    "question_sha256": "57e228fa517a89f3579d801f3018f664be1dd22d3a356ae8c9c734a68a67cf5f",
+    "relation": "related",
+    "reason": "问符合条件的个数并给出选项。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.q1.043",
+    "source_id": "aops:20260823205341893560_16997",
+    "bank": "aops",
+    "source": "Romania Team Selection Test | 2008 Romania Team Selection Test | National and Regional Contests",
+    "question_sha256": "5a702a056f998b755c6cd371370a715f58bef5ddc742862e8d360f109e02c663",
+    "relation": "related",
+    "reason": "模数为集合大小加一，只涉及极端情形。",
+    "tags": [],
+    "exam_excluded": false
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "id": "titu.q5.019",
+  "source_position": "titu.q5.019",
+  "statement_paraphrase": "n 正、a 整，证 n! 整除 ∏_{k=0}^{n−1}(aⁿ−aᵏ)。",
+  "cue": "把周期命中的下标数当作供给。",
+  "first_hint": "固定 p 后看 a 能否约去。",
+  "proof": "零因子情形直接成立。由数码和式 v_p(n!)≤⌊(n−1)/(p−1)⌋。若 p∣a，各因子至少贡献 k 层，总数 n(n−1)/2 足够。否则每个满足 p−1∣n−k 的下标至少贡献一层，共 ⌊n/(p−1)⌋ 个。",
+  "boundary": "p∣a 时不能引用单位群周期。",
+  "next_prompt": "为什么只数每项的一层也够？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "费马小定理",
+    "勒让德公式"
+  ]
+}

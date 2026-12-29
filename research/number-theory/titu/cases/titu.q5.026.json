@@ -1,0 +1,38 @@
+{
+  "id": "titu.q5.026",
+  "source_position": "titu.q5.026",
+  "statement_paraphrase": "令 B(n)=C(2n,n)。对 n≥2，证 v₂(B(2n)−(−1)ⁿB(n))=S₂(n)+2+3v₂(n)，并求 n=2^(m−1) 时 v₂(B(2n)−B(n))（m≥1）。",
+  "cue": "配对倒数求系数自身的赋值再和代入贡献相加。",
+  "first_hint": "拆奇偶因子后将奇因子归一，先算奇倒数之和。",
+  "proof": "写 h=v₂(n)，I={1,3,…,2n−1}。约偶因子并对分子反序得 B(2n)/B(n)=(−1)ⁿ∏_{i∈I}(1−4n/i)。记 H=Σ1/i，K=Σ1/i²。h=0 时 H 奇。h≥1 时配对 i 与 2n−i 得 H=2nΣ_{i<n,奇}1/[i(2n−i)]，和式模 2^h 为 −Σ_{i<n,奇}1/i²，赋值 h−1（见补证）。故 v₂(H)=2h。二次系数 (H²−K)/2 赋值至少 h−1，因 2^h∣K。代入后一次项赋值 2+3h，二次项至少 3+3h，更高项至少 6+3h。由例5.54 加 S₂(n) 即得，特例 m≥2 时为 3m，m=1 时为2。补证。设 D_r 为模 2^r 全部奇数类的倒数平方和。D₁=1，因两个提升相差 2^r，逆平方模 2^(r+1) 相同，D_{r+1}≡2D_r 模 2^(r+1)。故 D_r≡2^(r−1) 模 2^r。h≥1 时 n 以内的奇数是奇数个完整块，2n 以内是偶数个完整块，分别给出所需两界。h=0 时二次系数本身分母为奇数。",
+  "boundary": "奇数分母可逆。一次项系数不是一般的 −n²，须先控制对称和。",
+  "next_prompt": "若只知道余式有因子 X，缺了哪 2h 层？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "消常数项",
+    "对称和",
+    "唯一最低项"
+  ],
+  "review": {
+    "printed_pages": [
+      279,
+      450
+    ],
+    "printed_claim": "奇数线性因子的乘积减常数项后，一次项写为 −n²，特例给出 3m。",
+    "correction": "n=3 时 (X−1)(X−3)(X−5) 一次项系数为23。改用倒数对称和。特例 m=1 时差为4，须单列。",
+    "status": "ai_checked_not_independent"
+  },
+  "alternative": {
+    "title": "将 4n 换成任意偶数 X，分别量到两根的距离",
+    "proof": "令 P(X)=∏_{1≤i<2n,奇}(1−X/i)，h=v₂(n)。奇 n 时一次系数是奇数个奇分母单位之和，所以对非零偶数 X 有 v₂(P(X)−1)=v₂(X)。偶 n 时 X=0,2n 给零差。其余偶数 X，记 Z=X(X−2n)，w=v₂(Z)≥2。按 i 与 2n−i 配对，得 P(X)=∏_{i<n,奇}(1+u_i Z)，u_i=1/[i(2n−i)]。每个 k≥1 都有 s_k=Σu_i^k≡2^(h−1) 模 2^h。因为 u_i≡−i^(−2) 模 2^h，i 遍历奇数个完整奇类块，每块逆偶次幂和从模2的1起逐层翻倍（两提升的偶次幂模下一层相同）。故一次系数 s₁ 恰有 h−1 层。记 e_j 为 u 的初等对称和，e₀=1。由 j e_j=Σ_{k=1}^j(−1)^(k−1)e_{j−k}s_k 知 v₂(e_j)≥h−1−v₂(j)。当 j≥2，(j−1)w>v₂(j)，所以一次项独占最低层，所求为 h−1+v₂(X)+v₂(X−2n)。取 X=4n 得 2+3h，再加中心组合数的数码和贡献。",
+    "algebra_ids": [
+      "TI",
+      "07"
+    ],
+    "annotation_origin": "ai_transfer_derivation",
+    "math_review": "ai_checked_not_independent"
+  }
+}

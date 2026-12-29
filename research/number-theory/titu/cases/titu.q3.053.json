@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.053",
+  "source_position": "titu.q3.053",
+  "statement_paraphrase": "n>1，区间 [1,n] 内与 n 互素的整数递增排列何时成等差数列？",
+  "cue": "从首末两项反推步长限制。",
+  "first_hint": "若第二个数大于3，2和3分别说明什么？",
+  "proof": "素数、2的正次幂及6均可，n≤6 逐验（单项允许）。n≥7 时 φ(n)≥3，因为 φ(n)≤2 时每个 p∣n 满足 p−1≤2，按2,3的幂检查只得 n≤6。首末为1,n−1。第二项是2则全连续，n 素。若是3则恰为全体奇数，故无奇素因子。若大于3，则 6∣n，公差 d 由 n−2=(φ(n)−1)d 知不被3整除，前三项有3的倍数，矛盾。",
+  "boundary": "n=6 仅两项，不能取第三项。",
+  "next_prompt": "为何首末项就能排除公差含3？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉函数",
+    "等差数列",
+    "模3"
+  ]
+}

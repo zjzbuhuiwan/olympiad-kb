@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.058",
+  "source_position": "titu.q3.058",
+  "statement_paraphrase": "证整数 m>1 时 ∑_{k=0}^{m−1}φ(2k+1)⌊(m+k)/(2k+1)⌋=m²。",
+  "cue": "把含下标的分子变成固定的奇数。",
+  "first_hint": "从 m 到 m+1，哪些奇分母产生跳跃？",
+  "proof": "记和 S_m，S_1=1。旧项取整增加1 当且仅当 2k+1∣m+k+1，因分母奇，等价于 2k+1∣2m+1。新项贡献 φ(2m+1)。故 S_{m+1}−S_m=∑_{d∣2m+1}φ(d)=2m+1，累加即得。",
+  "boundary": "新项必须补回最大因子。",
+  "next_prompt": "如何由目标平方差反猜要出现的因子集？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "取整差",
+    "欧拉函数",
+    "归纳"
+  ]
+}

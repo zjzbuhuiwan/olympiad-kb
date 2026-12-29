@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.022",
+  "source_position": "titu.e3.022",
+  "statement_paraphrase": "正整数 ab=cd，证每个正整数 k 均使 a^k+b^k+c^k+d^k 合成。",
+  "cue": "将相同比值写成最简分数。",
+  "first_hint": "a/c=d/b 约分后能否把四项摆成两行两列？",
+  "proof": "设最简比为 m/n，则 a=mu,c=nu,d=mv,b=nv。和为 (m^k+n^k)(u^k+v^k)，两因子均大于1。另一路：以四个 k 次幂为 A,B,C,D，总和 S。因 AB=CD，(A+C)(A+D)=AS，若 S 素则须整除某个小于 S 的因子。",
+  "boundary": "第二路保留模 S 的积相等即可。",
+  "next_prompt": "哪一证可以把等式放宽为同余？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "最简比",
+    "等积",
+    "对称式"
+  ]
+}

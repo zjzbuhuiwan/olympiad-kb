@@ -1,0 +1,18 @@
+{
+  "id": "titu.e2.034",
+  "source_position": "titu.e2.034",
+  "statement_paraphrase": "互素奇整数 m,n>1。证明 Σ_{k=1}^{(m−1)/2}⌊kn/m⌋+Σ_{k=1}^{(n−1)/2}⌊km/n⌋=(m−1)(n−1)/4。",
+  "cue": "半段失去置换后引入互补区域。",
+  "first_hint": "将两组取整放进同一个半宽半高的矩形。",
+  "proof": "取整数点 1≤x≤(m−1)/2，1≤y≤(n−1)/2。互素排除 nx=my。固定 x，满足 my<nx 的点数为 ⌊nx/m⌋，因 nx/m<n/2 不越界。其余按 y 数为 ⌊my/n⌋，合为全矩形点数。",
+  "boundary": "边界无格点需证明，半区间不能直接套全余系。",
+  "next_prompt": "允许公因数时对角线上的点被数了几遍？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "取整和",
+    "格点计数"
+  ]
+}

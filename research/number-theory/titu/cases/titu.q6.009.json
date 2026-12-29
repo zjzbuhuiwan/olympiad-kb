@@ -1,0 +1,18 @@
+{
+  "id": "titu.q6.009",
+  "source_position": "titu.q6.009",
+  "statement_paraphrase": "求正整数 n，使存在整数 m 满足 2ⁿ−1∣m²+9。",
+  "cue": "抽出3再按费马数给显式根。",
+  "first_hint": "若 n 有奇因子 d>1，考察 2^d−1。",
+  "proof": "恰为2的非负整数次幂。奇 d>1 时 2^d−1 模4余3且不被3整除，故有模4余3的素因子 p≠3，模 p 除以9即矛盾。若 n=2^k，k≥1，2ⁿ−1=F₀…F_{k−1}，F₀=3。令 m=3a，对每个 1≤j<k 令 a≡2^(2^(j−1)) 模 F_j，平方即−1。费马数互素可拼合，n=1 直接成立。",
+  "boundary": "在模3处分母不可逆须先分离。",
+  "next_prompt": "为何指数的奇因子会产生不合格的素数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "平方剩余",
+    "费马数"
+  ]
+}

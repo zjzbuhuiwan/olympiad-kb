@@ -1,0 +1,28 @@
+{
+  "id": "titu.e6.083",
+  "source_position": "titu.e6.083",
+  "statement_paraphrase": "求正整数 n 使 aⁿ≡−1 模 n! 在 0≤a<n! 中恰有一解。",
+  "cue": "用阶乘中的冗余素幂制造第二根。",
+  "first_hint": "奇 n 有平凡根 −1，合数时尝试移动 n!/p。",
+  "proof": "n=1 时模1只有一个类。n=2 直接成立。偶 n≥4 由模4无解。奇素数 n 时模 n 由费马得 a≡−1，对每个 q^h∥(n−1)!，单位 −a 的阶整除 n 与 φ(q^h)，故为1，合并唯一。奇合数取素因子 p，因 p²≤n，故 p²∣n!。此时 b=n!/p−1 与 −1 不同，展开 bⁿ+1，一次项含 n!/p 乘 n，高次项含 (n!/p)²，均被 n! 整除。故为1及所有素数。",
+  "boundary": "n=1 要单查。",
+  "next_prompt": "为何二次项以后自动消失？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "阶",
+    "阶乘",
+    "构造"
+  ],
+  "review": {
+    "printed_pages": [
+      315,
+      316
+    ],
+    "printed_claim": "解答给出所有素数。",
+    "correction": "题面为正整数 n。按所给代表区间，n=1 时 a=0 是唯一解。",
+    "status": "ai_checked_not_independent"
+  }
+}

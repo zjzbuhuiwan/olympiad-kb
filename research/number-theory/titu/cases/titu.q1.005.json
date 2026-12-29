@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.005",
+  "source_position": "titu.q1.005",
+  "statement_paraphrase": "给定整数 k>1，证明存在无穷多个正整数 n 满足 n∣k^n+1。",
+  "cue": "从一个解 n 构造 N=k^n+1，控制商 N/n 为奇数以便使用奇次幂之和的分解。",
+  "first_hint": "已知 N 是 n 的倍数，商具有怎样的奇偶性时可以从 k^N+1 中提出 k^n+1？",
+  "proof": "先取一个解。若 k 为偶数，取 n=k+1，此时 n 为奇数，k≡−1（模 n）给出 k^n+1≡0（模 n）。若 k 为奇数，取 n=2，显然 2∣k²+1。现在令 N=k^n+1，因 n 是解，q=N/n 为正整数。若 k 为偶数，N 为奇数，q 也为奇数。若 k 为奇数，维持 n 为偶数，此时 k²≡1（模 8），故 N≡2（模 8）。由于 n 为偶数且 n∣N，q 必为奇数，而 N 仍为偶数。两种情形都有 k^N+1=(k^n)^q+1≡(−1)^q+1=0（模 N），故 N 是同类的新解。又 N≥2^n+1>n，可以一直递推得到无穷多个不同的解。",
+  "boundary": "仅有 n∣N 还不足以从 k^N+1 中提出 k^n+1。奇数 k 的构造要从偶数解出发，并在每一步保持偶性。",
+  "next_prompt": "当 k 为奇数时，任一偶数解 n 是否一定满足 n≡2（模 4）？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

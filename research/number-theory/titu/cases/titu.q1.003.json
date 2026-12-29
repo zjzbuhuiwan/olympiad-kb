@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.003",
+  "source_position": "titu.q1.003",
+  "statement_paraphrase": "是否存在无限整数集 S，使得任意不同的 a,b∈S 都满足 a²−ab+b² ∣ a²b²？",
+  "cue": "固定较小的正整数 a，消去被除数中的 b² 项，让二次式整除关于 b 的一次式。",
+  "first_hint": "从 a²b² 中减去除数的哪个倍数，既能消去 b² 又能留下正数？",
+  "proof": "不存在。若有这样的无限集，去掉可能的 0 后，正数和负数中至少有一类无限。同时将所有数变号不改变整除关系，因此可设 S 含无穷多个正整数。固定其中一个 a，任取 S 中的 b>a。记 D=a²−ab+b²=(a−b/2)²+3b²/4。由 D∣a²b² 得 D∣a²b²−a²D=a³(b−a)。后者为正，故 3b²/4≤D≤a³(b−a)<a³b，即 b<4a³/3。于是 S 中所有大于 a 的正整数均有同一上界，不可能有无穷多个，矛盾。",
+  "boundary": "原题没有明写 S 的元素范围，这里依原解按整数理解。必须先保证 b>a，才可用正倍数不小于除数。",
+  "next_prompt": "固定 a 后，若另有 gcd(a,b)=1，能否直接限制 D 的值？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

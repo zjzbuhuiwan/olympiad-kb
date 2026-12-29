@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.059",
+  "source_position": "titu.e3.059",
+  "statement_paraphrase": "素数集 M 至少含三个元素，每个非空有限子集的乘积减一的素因子都在 M。证 M 含所有素数。",
+  "cue": "先排除有限闭包再锁定漏掉的素数。",
+  "first_hint": "先假定 M 有限，留下2和最小奇素数 p，其余元素相乘。",
+  "proof": "奇素数减一给出2。若有限，设其余乘积为 x>1。x−1 和 2x−1 的素因子只可能为2,p，且两数互素，故 x−1=2^b，2x−1=p^a，b,a≥1。若 a 奇，(p^a−1)/(p−1) 是奇数且为2幂，只能是1，故 a=1，与 2x−1>p 矛盾。若 a 偶，p^(a/2)±1 是相差2的二幂，只能为2,4，得 p=3,x=5，但 3·5−1 引入7。故 M 无限。若漏素数 q，取 q 个不同成员的非空前缀积，模 q 仅 q−1 个非零类，碰撞后约去公共前缀得一段积模 q 为1，矛盾。",
+  "boundary": "子集不能重复使用元素。",
+  "next_prompt": "为何不能在有限情形直接用前缀积？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "闭包",
+    "抽屉原理",
+    "指数方程"
+  ]
+}

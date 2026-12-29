@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.045",
+  "source_position": "titu.e6.045",
+  "statement_paraphrase": "用欧拉定理证明两两互素模数下同余组的存在性。",
+  "cue": "用欧拉幂构造选择系数。",
+  "first_hint": "给每个位置造一个只在该处取 1 的系数。",
+  "proof": "删去模数1。令 M_i 为除 m_i 外诸模数之积，E_i=M_i^φ(m_i)。它模 m_i 为1，模其余 m_j 都为0。故 ∑a_i E_i 实现全部目标。",
+  "boundary": "非互素时系数未必存在。",
+  "next_prompt": "这与插值基函数的取值表有何共同点？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉定理",
+    "中国剩余定理"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "titu.e4.104",
+  "source_position": "titu.e4.104",
+  "statement_paraphrase": "奇素数 p 的最小正二次非剩余 n 满足 n<√p+1/2。",
+  "cue": "用补余数限制商。",
+  "first_hint": "看 p 除 n 的余数及其补数。",
+  "proof": "写 p=qn+r，0<r<n。n−r 是平方类，又等于 (q+1)n 模 p，故 q+1 是非平方类，至少 n。于是 p≥n(n−1)+1，配方即得。",
+  "boundary": "下界是 n(n−1)+1。",
+  "next_prompt": "直接看 r 会多哪个符号？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "最小性",
+    "带余除法"
+  ],
+  "review": {
+    "printed_pages": [
+      207
+    ],
+    "printed_claim": "由 q+1≥n 给出的下界排为 p≥n(n+1)+1，上一行还出现了分母 n。",
+    "correction": "勒让德符号分母应为 p。由 q≥n−1 和 r≥1 得 p≥n(n−1)+1，仍足够。",
+    "status": "ai_checked_not_independent"
+  }
+}

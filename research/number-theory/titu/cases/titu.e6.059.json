@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.059",
+  "source_position": "titu.e6.059",
+  "statement_paraphrase": "分别求 2 模 7、11、15 和 5 模 7、11、23 的阶。",
+  "cue": "沿约数逐次缩小候选。",
+  "first_hint": "从 φ(n) 出发，逐个检查能否除掉一个素因子。",
+  "proof": "依次为 3、10、4 与 6、5、22。前组分别用 2³≡1 模7，2⁵≡−1 且 2²≠1 模11，2⁴≡1 且 2²≠1 模15。后组 5³≡−1 且 5²≠1 模7，5⁵≡1 模11，5²≡2、5¹¹≡5·2⁵≡−1 模23。各底数本身均非1模相应模数。",
+  "boundary": "验证一个可行周期后仍要排除真约数。",
+  "next_prompt": "为什么模15时不必逐个试到8？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "阶",
+    "约数筛选"
+  ]
+}

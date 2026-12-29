@@ -1,0 +1,18 @@
+{
+  "id": "titu.e3.058",
+  "source_position": "titu.e3.058",
+  "statement_paraphrase": "整数 n>2，证明有无穷多素数 p 使 n 不整除 p−1。",
+  "cue": "让新因子的共同余数与乘积冲突。",
+  "first_hint": "若全部新素因子都模 n 余1，乘积呢？",
+  "proof": "设例外素数仅有限个，乘积为 P（空积取1）。nP−1>1，与 P 互素，每个素因子均应模 n 余1，连乘却模 n 余−1，矛盾。",
+  "boundary": "n=2 时两个余数重合。",
+  "next_prompt": "换成 nP+1 能否奏效？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧几里得构造",
+    "反证"
+  ]
+}

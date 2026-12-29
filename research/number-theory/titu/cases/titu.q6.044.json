@@ -1,0 +1,29 @@
+{
+  "id": "titu.q6.044",
+  "source_position": "titu.q6.044",
+  "statement_paraphrase": "求整数列 a_n，使 m−n∣a_m−a_n（m≠n），且互素下标对应的值互素。",
+  "cue": "借第三个素数下标把任意两指数同步，再统一符号。",
+  "first_hint": "先锁定素数下标的取值，再迫使各指数相同。",
+  "proof": "对奇素数 p，若另一素数 q∣a_p，则 q∣a_{p+q}，与互素条件矛盾，故 a_p=±p^e_p。取不同奇素数 p,q，令 U=(p^(2^h)+1)/2，V=(q^(2^j)+1)/2，h≥1，j≥h。各 V 两两互素（较大下标的分子模较小的 V 余2，V 为奇数），可选 j 使 gcd(U,V)=1。由中国剩余定理及狄利克雷定理选奇素数 r≡p 模 U、≡q 模 V。由差整除得 p^e_p≡±p^e_r 模 U。p 模 U 的阶恰为 2^(h+1)，故 2^h∣e_p−e_r。同理 2^h∣e_q−e_r，让 h 增大得共同指数 e。若两奇素数符号相反，则对固定 p 及任意异号 q，有 q−p∣2p^e，故异号素数仅有限个，两类不能同时非空。记公共符号 ε。对任意 t，所有大奇素数 p 给 p−t∣a_t−εt^e，故 a_t=εt^e。反之任一统一符号和整数 e≥0 都满足。",
+  "boundary": "整数列允许负号，且零次幂给常数列。",
+  "next_prompt": "先平方消掉符号之后，怎样把符号恢复？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "中国剩余定理",
+    "阶",
+    "狄利克雷定理"
+  ],
+  "review": {
+    "printed_pages": [
+      332,
+      479,
+      480
+    ],
+    "printed_claim": "题面为整数列，解答从素数下标得到正素数幂。",
+    "correction": "须保留可能的负号。先比较平方后的指数，再证明奇素数处符号一致。",
+    "status": "ai_checked_not_independent"
+  }
+}

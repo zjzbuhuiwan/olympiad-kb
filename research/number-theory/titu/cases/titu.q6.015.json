@@ -1,0 +1,18 @@
+{
+  "id": "titu.q6.015",
+  "source_position": "titu.q6.015",
+  "statement_paraphrase": "模 n>1 的缩系整体加整数 a，何时仍为缩系？",
+  "cue": "从保互素要求反构造失败样本。",
+  "first_hint": "平移不破坏互异性，只会破坏互素性。",
+  "proof": "充要条件是每个 p∣n 都整除 a。充分性逐素检验。反之若 p∤a，取 x≡−a 模 p，在其余素因子下均为1。由中国剩余定理可取到这样的单位类，平移后却是 p 的倍数。",
+  "boundary": "无须 a 被各完整素幂整除。",
+  "next_prompt": "为何构造一个坏类就够了？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "中国剩余定理",
+    "缩系"
+  ]
+}

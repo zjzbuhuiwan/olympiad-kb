@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.043",
+  "source_position": "titu.e4.043",
+  "statement_paraphrase": "奇整数 n>1，S 为1至 n 中使 x 和 x+1 都与 n 互素的 x。证 ∏_{x∈S}x≡1 (mod n)。",
+  "cue": "先检查子集封闭，再用额外互素条件消掉自逆分支。",
+  "first_hint": "若 y 是 x 的逆元，y+1 是否仍可逆？",
+  "proof": "对 x∈S 取其逆元 y。因 x(y+1)≡x+1，逆元也在 S 中。非自逆者两两相乘为1。若 x²≡1，因 x+1 可逆，只能 x≡1。又 n 奇保证1在 S 中，得证。",
+  "boundary": "一般合数模下自逆元可能不止 ±1。",
+  "next_prompt": "不用分解 n，哪个条件排除了其余自逆元？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "逆元配对",
+    "合数模"
+  ]
+}

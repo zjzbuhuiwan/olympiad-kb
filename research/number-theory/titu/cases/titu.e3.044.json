@@ -1,0 +1,20 @@
+{
+  "id": "titu.e3.044",
+  "source_position": "titu.e3.044",
+  "statement_paraphrase": "正整数列取遍所有正整数，且 a_i+a_j 与 a_{i+j} 具有相同素因子集合。求此列。",
+  "cue": "用满射选补项，再借相邻项互素排除大步长。",
+  "first_hint": "若相邻两项都被 p 整除，会有多少后项也如此？",
+  "proof": "若 p 整除 a₁，递推全部被 p 整除，故 a₁=1。若 p 同时整除 a_n,a_{n+1}，则其倍数的下标集合对加法封闭，含 n,n+1 的所有正组合。充分大的 t=qn+r（0≤r<n，q≥r）均为 (q−r)n+r(n+1)，与满射矛盾。若 p 整除相邻差（含零），取 a_m 与 −a_n 模 p 同余，则 p 同时整除 a_{m+n},a_{m+n+1}，矛盾。故步长为±1。若某步从 u 降到 u−1，则 u±1 的素因子集合相同，只能均为2的幂且相差2，故 u=3。又 a₂=2，降后下一项必为3，和 a_n+a₂=5 的素因子集合不同。故恒为递增，a_n=n，验证成立。",
+  "boundary": "两次使用满射的目的不同；第一处排除尾段，第二处选取补项。",
+  "next_prompt": "排除下降为什么还需要比较隔两项？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "素因子集合",
+    "补项",
+    "满射",
+    "线性组合"
+  ]
+}

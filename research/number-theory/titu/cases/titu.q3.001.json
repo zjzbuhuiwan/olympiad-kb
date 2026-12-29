@@ -1,0 +1,18 @@
+{
+  "id": "titu.q3.001",
+  "source_position": "titu.q3.001",
+  "statement_paraphrase": "整数 a,n>1，若 n 不是2的幂，证 aⁿ+1 合成。",
+  "cue": "分离指数的奇数部分。",
+  "first_hint": "能否把它写成一个奇次幂加一？",
+  "proof": "令 n=2^s u，奇数 u≥3。取 x=a^(2^s)，则 x+1 整除 x^u+1 且严格介于1和它之间。",
+  "boundary": "指数为2的幂仅为素性的必要条件。",
+  "next_prompt": "若改成幂减一，哪些指数能分解？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "奇次幂",
+    "因式分解"
+  ]
+}

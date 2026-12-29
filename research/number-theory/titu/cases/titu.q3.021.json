@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.021",
+  "source_position": "titu.q3.021",
+  "statement_paraphrase": "任给 n>1，找连续 n 个正整数，使乘积的素因子恰为不超过 2n+1 的所有素数。",
+  "cue": "选一个能容纳大素数、又能利用 n! 的区间。",
+  "first_hint": "从 n+2 开始排，唯一可能漏掉的大素数是谁？",
+  "proof": "先取 n+2 到2n+1，乘积含 n!，若 n+1 非素已足够。否则 n+1 是奇素数，右移一格，删掉合数 n+2，加入 2(n+1)。新区间仍有 n 项故仍覆盖小素数，所加数只含2与 n+1。",
+  "boundary": "移位后重新用连续性保证小素因子无遗漏。",
+  "next_prompt": "为何添加的数超过2n+1却不会带入新素数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "滑动窗口",
+    "阶乘",
+    "素因子集合"
+  ]
+}

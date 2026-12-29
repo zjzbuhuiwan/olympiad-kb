@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.047",
+  "source_position": "titu.e4.047",
+  "statement_paraphrase": "求正整数 n,k 满足 (n−1)!+1=n^k。",
+  "cue": "先模 n，再把商转到模 n−1。",
+  "first_hint": "确定 n 为素数之后，如何利用 n−1 的合性？",
+  "proof": "n=1 不合，威尔逊逆命题给 n 为素数。验 n=2,3,5 得 (2,1),(3,1),(5,2)。若 n≥7，因 n−1 为大于4的合数，n−1∣(n−2)!。而 (n−2)!=1+n+⋯+n^(k−1)，故模 n−1 得 n−1∣k。于是 (n−2)!≥n^(n−2)，矛盾。",
+  "boundary": "不能对合数4套用阶乘整除结论。",
+  "next_prompt": "指数的下界为何能与阶乘大小矛盾？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "威尔逊定理",
+    "合数阶乘",
+    "大小估计"
+  ]
+}

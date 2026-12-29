@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.114",
+  "source_position": "titu.e4.114",
+  "statement_paraphrase": "素数 p>5，证有 1≤k≤p−3 使 1+kp 为两整数平方和。",
+  "cue": "扣除轴上点再选小代表。",
+  "first_hint": "单位圆上除坐标轴外还有点吗？",
+  "proof": "模 p 单位圆至少 p−1>4 个点，去轴上4点后选一对非零坐标，调符号到1至 (p−1)/2。平方和大于1且至多 (p−1)²/2≤1+(p−3)p，满足要求。",
+  "boundary": "只证可解会留下轴上解。",
+  "next_prompt": "怎样控制代表元的大小？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "计数",
+    "代表元"
+  ]
+}

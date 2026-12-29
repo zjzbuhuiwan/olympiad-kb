@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.045",
+  "source_position": "titu.q4.045",
+  "statement_paraphrase": "若 n>1，p 为 n⁴−n³+2n²+n+1 的素因子，证 p 模15余1或4。",
+  "cue": "非偶次多项式也可共用最高两项。",
+  "first_hint": "先乘4，给两套平方各留一个一次式。",
+  "proof": "四倍原式=(2n²−n+1)²+3(n+1)²=(2n²−n+3)²−5(n−1)²。原式奇，两二次项判别式−7,−23分别模3,5为非平方，排除3,5。代 n=±1 原式均为4，故可除 n±1，得−3,5 都是平方，即 p 模3余1、模5余±1。",
+  "boundary": "抽取平方比之前排除零分母。",
+  "next_prompt": "两套配方如何同时消去四次项和三次项？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "双重配方",
+    "二次互反律"
+  ]
+}

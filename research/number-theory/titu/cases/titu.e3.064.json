@@ -1,0 +1,20 @@
+{
+  "id": "titu.e3.064",
+  "source_position": "titu.e3.064",
+  "statement_paraphrase": "正奇数 n，求 f:Z→Z 使不同 x,y 满足 f(x)−f(y) 整除 xⁿ−yⁿ。",
+  "cue": "先固定无穷多个素数上可取的指数，再搬到任意整数。",
+  "first_hint": "平移令 f(0)=0 后，f(p) 有哪些可能的形式？",
+  "proof": "函数单射。减去 f(0) 后，对无穷多个素数有统一形式 f(p)=εp^d，其中 0≤d≤n，符号固定。单射排除 d=0，取反可令 ε=1。写 n=qd+r，0≤r<d。固定 x，对上述大素数有 f(x)−p^d 整除 xⁿ−f(x)^q p^r。后者绝对值最终小于前者，只能为零。取 x=1 迫使 r=0。q 为奇数故 f(x)=x^d。恢复得 f(x)=c±x^d，c 为整数，d 为 n 的正因子，幂差分解即验证。",
+  "boundary": "齐次化只能平移函数值；若未先在无穷多个素数上固定 d，就不能固定余数 r。",
+  "next_prompt": "为何固定一个非零 x 就能排除 r>0？",
+  "annotation_origin": "ai_review_after_teacher_discussion",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "无限抽屉原理",
+    "函数方程",
+    "整除与大小",
+    "带余除法"
+  ]
+}

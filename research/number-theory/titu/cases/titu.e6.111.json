@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.111",
+  "source_position": "titu.e6.111",
+  "statement_paraphrase": "奇素数 p，求 1ⁿ+…+(p−1)ⁿ 模 p 的值，n≥1。",
+  "cue": "用公比是否为1区分保留和消失。",
+  "first_hint": "将求和次序换成原根的幂。",
+  "proof": "取原根 g，和为 ∑_{j=0}^{p−2}(gⁿ)^j。若 p−1∣n 则各项1，和为−1。否则公比非1且 (gⁿ)^(p−1)≡1，故和为0。",
+  "boundary": "公比等于1时不可约去分母。",
+  "next_prompt": "在例6.7 中究竟要避开哪种指数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "原根",
+    "等比数列"
+  ]
+}

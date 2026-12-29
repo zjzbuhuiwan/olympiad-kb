@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.100",
+  "source_position": "titu.e3.100",
+  "statement_paraphrase": "f(n)=τ(n!)−τ((n−1)!)。证明无穷多合数 n 满足对所有 1<m<n 有 f(m)<f(n)。",
+  "cue": "用新指数和额外因子突破纪录。",
+  "first_hint": "取 n=2p，p 为奇素数。上一步阶乘里 p 出现几次？",
+  "proof": "写 (2p−1)!=px，p∤x。f(2p)=3τ(2x)−2τ(x)>τ(x)，因乘2使因子数严格增加。对 m<2p，由例3.99，f(m)≤τ(m!)/2≤τ((2p−1)!)/2=τ(x)。任取奇素数均得纪录。",
+  "boundary": "比较的是所有此前项，不只相邻项。",
+  "next_prompt": "若 n=p，哪一处严格不等式会消失？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "阶乘",
+    "纪录值",
+    "积性函数"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.e2.105",
+  "source_position": "titu.e2.105",
+  "statement_paraphrase": "对正整数 a,b 证明 aC(a+b,b) 整除 lcm(b+1,…,b+a)。",
+  "cue": "反过来从目标倒数设计部分分式。",
+  "first_hint": "目标的倒数与分母各为 b+i 的有理数之和有何关系？",
+  "proof": "恒等式 (a−1)!/∏_{i=1}^a(X+i)=Σ_{i=1}^a (−1)^(i−1) C(a−1,i−1)/(X+i) 可两边乘公共分母，代 X=−1,…,−a 验证，因次数至多 a−1 而成立。令 X=b，左边即 1/[aC(a+b,b)]。右边乘区间最小公倍数是整数，故得证。",
+  "boundary": "直接乘全部分母只能得到乘积整除，关键在部分分式系数为整数。",
+  "next_prompt": "为何恰选 (a−1)! 作分子？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "部分分式",
+    "清分母",
+    "最小公倍数"
+  ]
+}

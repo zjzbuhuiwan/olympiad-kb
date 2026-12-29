@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.082",
+  "source_position": "titu.e1.082",
+  "statement_paraphrase": "求 73^21 除以11的余数。",
+  "cue": "选绝对值小的负代表。",
+  "first_hint": "73 与哪个小负数同余？它的三次幂呢？",
+  "proof": "73≡−4，其立方≡−64≡2 (mod 11)，故 73^21≡2⁷≡7，标准余数为7。",
+  "boundary": "中间可以用负数，最终余数在0至10。",
+  "next_prompt": "若指数改为22，哪一步可复用？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

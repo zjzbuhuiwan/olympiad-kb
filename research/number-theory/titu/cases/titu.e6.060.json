@@ -1,0 +1,19 @@
+{
+  "id": "titu.e6.060",
+  "source_position": "titu.e6.060",
+  "statement_paraphrase": "n≥2，求 5 模 2ⁿ 的阶，并证每个奇数类可唯一写成 ±5^i，0≤i<2^(n−2)，符号由模4决定。",
+  "cue": "再用模4分离两行代表。",
+  "first_hint": "先看连续平方使 5^t−1 多几个2。",
+  "proof": "阶为2的幂。v₂(5^(2^j)−1)=j+2，因为每次平方新增的和因子恰含一个2。故阶为 2^(n−2)。这些幂互异且模4余1，取负后余3，合计恰好 φ(2ⁿ) 个。",
+  "boundary": "模 2ⁿ 的全部奇数一般不能只用5的幂表示。",
+  "next_prompt": "符号为什么不能省去？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "阶",
+    "二进赋值",
+    "缩系"
+  ]
+}

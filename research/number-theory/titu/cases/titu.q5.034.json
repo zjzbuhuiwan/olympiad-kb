@@ -1,0 +1,18 @@
+{
+  "id": "titu.q5.034",
+  "source_position": "titu.q5.034",
+  "statement_paraphrase": "严格递增正整数列满足 a_n/n 有界，证有无穷多 n 使 a_n 整除前 n−1 项的最小公倍数。",
+  "cue": "将每次失败对应到一个从未出现的素数幂。",
+  "first_hint": "每次不整除，最小公倍数中必出现哪个新素数幂？",
+  "proof": "设 a_i≤Ci。若从某项起全都不整除，每次可取某个 p 的幂 p^e∣a_i，使 e 大于它在此前各项中的最大指数。这些见证两两不同，前 n 项要有 n 减常数个。设 X=Cn，X 以内素数幂至多 π(⌊X⌋)+√X log₂X，第一项由素数计数上界为 o(X)，第二项也为 o(X)，矛盾。",
+  "boundary": "新指数未必对应新素数。",
+  "next_prompt": "若改为 a_n=o(n ln n)，计数还够吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "分层计数",
+    "抽屉原理"
+  ]
+}

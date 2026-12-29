@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.004",
+  "source_position": "titu.e6.004",
+  "statement_paraphrase": "能否排列全部正整数使每个前 n 项和被 n 整除？",
+  "cue": "用一个自由位置同时保障整除与遍历。",
+  "first_hint": "把最小未用数放在新块的第二位。",
+  "proof": "可以。从1开始，已排 k 项和为 S，令 y 为最小未用数。选很大的新数 x，使 x≡−S 模 k+1 且 x≡−S−y 模 k+2。相邻模数互素，可避开已用数和 y。依次追加 x,y。每轮消化最小未用数，故无重复且遍历。",
+  "boundary": "逐项随意续写无法保证满射。",
+  "next_prompt": "为什么多留一个位置？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "中国剩余定理",
+    "分块构造"
+  ]
+}

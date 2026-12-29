@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.025",
+  "source_position": "titu.e1.025",
+  "statement_paraphrase": "n>1，考察 n 次整系数多项式 f 在正整数上的值集。它最多能含多长的一段连续整数？",
+  "cue": "输出相邻，反查输入。",
+  "first_hint": "把连续值按大小排好，相邻两个原像能相距多远？",
+  "proof": "取 n+1 个连续输出，依次选原像 aᵢ。因输入差整除输出差，每步为 ±1。转向会重复，故同向。于是 f 在 n+1 点上与某个 ±X+c 吻合，与次数矛盾。取 f=X+∏_{i=1}^n(X−i)，前 n 个值连续，故最大为 n。",
+  "boundary": "不能按输入顺序预设输出连续。",
+  "next_prompt": "若只知道任意两点距离保持，还能证明同向吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

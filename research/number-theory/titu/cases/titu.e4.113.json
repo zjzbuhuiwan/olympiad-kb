@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.113",
+  "source_position": "titu.e4.113",
+  "statement_paraphrase": "求奇素数 p 下 x²+y²+z²=0 的有序解数。",
+  "cue": "按第三坐标分层。",
+  "first_hint": "单列 z=0。",
+  "proof": "记 ε 为−1的勒让德符号。零层有 p+(p−1)ε 解，另 p−1 层各 p−ε 解，合计 p²。",
+  "boundary": "零层解数特殊。",
+  "next_prompt": "何处发生抵消？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "分层计数",
+    "平方和"
+  ]
+}

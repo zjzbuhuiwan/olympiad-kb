@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.003",
+  "source_position": "titu.e4.003",
+  "statement_paraphrase": "合数 n 无平方因子且每个素因子 p 满足 p−1∣n−1。证对所有整数 a 有 aⁿ≡a (mod n)。",
+  "cue": "分开零底数，再合并各素数模数。",
+  "first_hint": "逐个 p 看，先问能否约掉 a。",
+  "proof": "若 p∣a，两边同为零。否则 a^(p−1)≡1，故 a^(n−1)≡1。各 p 互素且乘积为 n，合并即得。",
+  "boundary": "只能合到不同素因子的积。n=4 满足指数条件，取 a=2 就失败。",
+  "next_prompt": "哪一步真正需要无平方因子？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "费马小定理",
+    "无平方因子"
+  ]
+}

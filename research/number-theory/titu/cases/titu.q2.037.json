@@ -1,0 +1,19 @@
+{
+  "id": "titu.q2.037",
+  "source_position": "titu.q2.037",
+  "statement_paraphrase": "n≥1，A(n,k)=lcm(n,n−1,…,n−k+1)，1≤k≤n。f(n) 是从首项起严格递增段的最大长度。证 f(n)≤3√n，且 n>k!+k 时 f(n)>k。",
+  "cue": "用平方确定首次停滞的上界，用阶乘排除过早停滞。",
+  "first_hint": "上界找一个必然冗余的数；下界估计新加入的数有多少因子已被覆盖。",
+  "proof": "令 s=⌊√n⌋。s≥2 时 s²−s∣s²(s²−1)=lcm(s²,s²−1)，故从 n 递减取数时，取到 s²−s 已无法严格增加，f(n)≤n−s²+s≤3s。s=1 时 n≤3 即可。另一方面，对 1≤j≤k，gcd(n−j,A(n,j)) 整除 ∏_{i=0}^{j−1}gcd(n−j,n−i)，因各公因数整除 j−i，故此积整除 j!。由 n−j>k!≥j!，新数不可能整除原公倍数，每步严格增加。",
+  "boundary": "f 只记录首次停滞之前的长度，后续仍能增加。",
+  "next_prompt": "为何平方前面的两个相邻数足以覆盖 s²−s？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "最小公倍数",
+    "平方定位",
+    "阶乘界"
+  ]
+}

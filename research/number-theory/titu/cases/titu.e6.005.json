@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.005",
+  "source_position": "titu.e6.005",
+  "statement_paraphrase": "是否存在正整数列，使任意连续 n 项之和均被 n² 整除？",
+  "cue": "用旧区间差自动证明相容。",
+  "first_hint": "续一个数时只需检查哪些区间？",
+  "proof": "存在。从1开始，追加 x 时对每个可行长度 j 要求 x≡−S_{j−1} 模 j²，S_r 为已有末 r 项之和。两余数之差是长为 j−i 的旧段和，被 (j−i)² 整除，故也被 gcd(i²,j²) 整除。由例6.2 可取正解。",
+  "boundary": "有解靠旧段条件，不靠各模数互素。",
+  "next_prompt": "若 n² 改成立方是否仍能归纳？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "广义中国剩余定理",
+    "归纳"
+  ]
+}

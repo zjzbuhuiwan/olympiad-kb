@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.066",
+  "source_position": "titu.e4.066",
+  "statement_paraphrase": "p 为素数，f,g 为整系数多项式。证模 p 有 (f+g)ᵖ≡fᵖ+gᵖ 及 f(X)ᵖ≡f(Xᵖ)。",
+  "cue": "把整数的幂运算移入多项式环。",
+  "first_hint": "哪几项的组合数必含 p？",
+  "proof": "展开第一式，混合项系数均含 p。再把 f 拆成单项式反复使用第一式，各系数 a 满足 aᵖ≡a，故只将指数乘 p。",
+  "boundary": "逐点相等不足以证明逐系数同余。",
+  "next_prompt": "为何 Xᵖ 与 X 不能直接当作同一多项式？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "二项式展开",
+    "系数比较"
+  ]
+}

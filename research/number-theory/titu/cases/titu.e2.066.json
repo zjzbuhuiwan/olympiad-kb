@@ -1,0 +1,19 @@
+{
+  "id": "titu.e2.066",
+  "source_position": "titu.e2.066",
+  "statement_paraphrase": "求正整数 a,b,c，使 a/b+b/c+c/a 与 b/a+c/b+a/c 同为整数。",
+  "cue": "把倒向和读成二次基本对称式。",
+  "first_hint": "三正分数相乘等于1，它们的两两乘积之和是什么？",
+  "proof": "令 u=a/b,v=b/c,w=c/a，则 uvw=1，两个和分别为 u+v+w 和 uv+vw+wu。故三者为同一首一整系数三次多项式的有理根，都是正整数。乘积为1迫使均为1，即 a=b=c，反之显然。",
+  "boundary": "只知三者的和是整数不能直接调用首一整系数结论。",
+  "next_prompt": "第二条整性条件为什么恰好补上缺少的系数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "韦达定理",
+    "有理根定理",
+    "循环分式"
+  ]
+}

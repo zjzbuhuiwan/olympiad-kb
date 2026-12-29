@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.037",
+  "source_position": "titu.e1.037",
+  "statement_paraphrase": "正整数 a,b 满足 4ab−1 | (4a²−1)²，证 a=b。",
+  "cue": "原式不可任意交换 a,b，先让模数中的 ab 出现。",
+  "first_hint": "被除式乘 b² 后，平方内变成什么？",
+  "proof": "模 4ab−1 得 (a−b)²≡0。若对这个对称条件有不等解，取和最小的一组 a>b，写 (a−b)²=c(4ab−1)，c>0。另根 t=2b(1+2c)−a=(b²+c)/a 为正整数。因 c≤(a−b)²<a²−b²，故 t<a。新解仍不等，否则 c(4b²−1)=0，矛盾。",
+  "boundary": "只需证明放宽后的条件排除不等解，无需逆推。",
+  "next_prompt": "在哪一行之后才有权设 a>b？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

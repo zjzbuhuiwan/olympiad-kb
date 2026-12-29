@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.129",
+  "source_position": "titu.e4.129",
+  "statement_paraphrase": "求使 p!+p 是完全平方数的素数 p。",
+  "cue": "阶乘一次制造全部小素数条件。",
+  "first_hint": "每个小于 p 的素数都给出一条什么信息？",
+  "proof": "2,3 成立，5 不成立。若 p≥7，模8 得 p≡1。对奇素数 q<p，p 模 q 为非零平方，互反得 q 模 p 为平方。2 也如此，乘法推出全部非零类都是平方，矛盾。",
+  "boundary": "必须单独安置素因子2。",
+  "next_prompt": "为什么只需检查素数底数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "二次互反律",
+    "反证"
+  ]
+}

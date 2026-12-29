@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.006",
+  "source_position": "titu.q1.006",
+  "statement_paraphrase": "正整数 A 的十进制表示为 aₙaₙ₋₁…a₀，首位 aₙ≠0。定义 F(A)=aₙ+2aₙ₋₁+⋯+2^n a₀，令 A₀=A，A_{j+1}=F(A_j)（j≥0）。（a）证明序列中存在一项 A*<20 且 F(A*)=A*。（b）当 A=19^2013 时求 A*。",
+  "cue": "先比较 F(A) 与 A，再用 20≡1（模 19）追踪迭代中的整除性。",
+  "first_hint": "先把一位数、两位数单独看，三位及以上的数即使各位都取 9，F(A) 能达到原位数的最小值吗？",
+  "proof": "（a）一位正整数都不变。若 A=10a+b 是两位数，则 A−F(A)=9a−b≥0，由 a≥1、b≤9 可知等号恰在 a=1、b=9 即 A=19 时成立。若 A 有 n+1 位且 n≥2，则 F(A)≤9(1+2+⋯+2^n)=9(2^(n+1)−1)<72·2^(n−2)<100·10^(n−2)=10^n≤A。因此除 1 至 9 和 19 外，每步都使正整数严格减小，有限步后必到达上述某个不动点。（b）对任意当前项 B=∑_{i=0}^r b_i10^i，按其位数写出 2^r B−F(B)=∑_{i=0}^r 2^(r−i)b_i(20^i−1)。因 20≡1（模 19），右端被 19 整除。故 19∣B 时必有 19∣F(B)。初值是 19 的倍数，终值也是，在所有正不动点中只有 19 符合，所以 A*=19。",
+  "boundary": "权重从最高位的 1 开始，迭代后要按新位数重定权重。一般并无 F(B)≡B（模 19）。",
+  "next_prompt": "对于任意正整数 A，能否证明 A*=19 当且仅当 19∣A？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.086",
+  "source_position": "titu.e6.086",
+  "statement_paraphrase": "证有无穷多对不同素数 p,q 使 p∣2^(q−1)−1 且 q∣2^(p−1)−1。",
+  "cue": "相邻两层互相满足对方的周期条件。",
+  "first_hint": "取相邻费马数的素因子，比较给出的两层2。",
+  "proof": "n≥2，分别取 F_n 和 F_{n+1} 的素因子 p,q。则 2 模二者的阶分别为 2^(n+1)、2^(n+2)，而 p−1、q−1 分别含 2^(n+2)、2^(n+3)，故交叉整除。不同下标的阶不同，得到无穷多对。",
+  "boundary": "若只用第一层阶整除，第二条可能少一层2。",
+  "next_prompt": "例6.61 的加强在哪一方向不可省？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "费马数",
+    "阶"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.049",
+  "source_position": "titu.q3.049",
+  "statement_paraphrase": "τ 表示正因数个数。证存在无穷多个 a 使 τ(an)=n 没有正整数解。",
+  "cue": "让 τ(a) 和 a 共用一个素数，把未知数强迫成其倍数。",
+  "first_hint": "若 a=p^k 且 p 不整除 n，如何利用 k+1 逼出矛盾？",
+  "proof": "取任意素数 p≥5，a=p^(p−1)。若 p 不整除 n，则 n=pτ(n)，矛盾。写 n=pm，有 pm=τ(p^p m)≤(p+1)τ(m)，因各素因子指数满足 u+v+1≤(u+1)(v+1)。故 τ(m)/m≥5/6。若 m≥4，真因子不超过 m/2，故比值至多1/2+1/m≤3/4，m=3 时为2/3。余 m=1,2 均与 p 互素，代回得 pm=(p+1)m，矛盾。",
+  "boundary": "在 n=pm 后不能默认 p 与 m 互素，必须用次乘性。",
+  "next_prompt": "哪一步把高次幂的选择从猜测变成设计？",
+  "annotation_origin": "ai_review_after_teacher_discussion",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "因子个数",
+    "次乘性",
+    "逆向构造"
+  ]
+}

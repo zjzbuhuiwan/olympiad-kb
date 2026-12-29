@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.018",
+  "source_position": "titu.e5.018",
+  "statement_paraphrase": "给定严格递增无限正整数列及界 N，证可取两不同项使其和有大于 N 的素因子。",
+  "cue": "把固定平移量换成数列前段。",
+  "first_hint": "固定若干小项，让同一个大项依次与它们相加。",
+  "proof": "列出不超过 N 的 r 个素数，固定前 r+1 项。取 h 使 2^h 超过这些项的所有差，再取后项大于前述素数乘积的 h 次幂。若所得和都只有这些素因子，则各和至少有一个素因子指数超过 h，两和共用某个高次素数幂。相减与差的大小矛盾。若 r=0 则直接成立。",
+  "boundary": "大项必须相同，才能在相减时消掉。",
+  "next_prompt": "为什么先定小项再定大项？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "抽屉原理",
+    "赋值"
+  ]
+}

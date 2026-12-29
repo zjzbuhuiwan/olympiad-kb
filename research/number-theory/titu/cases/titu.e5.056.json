@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.056",
+  "source_position": "titu.e5.056",
+  "statement_paraphrase": "第 2ⁿ−1 行前半的组合数模 2ⁿ 恰给出所有奇数类各一次。",
+  "cue": "变号后望远镜求和并区分原符号。",
+  "first_hint": "令 B_j=(−1)^j C(2ⁿ−1,j)，考察 B_j−B_{j−1}。",
+  "proof": "各项皆奇。B_j−B_{j−1}=(−1)^j C(2ⁿ,j)。对 0≤k<l<2^(n−1)，区间 k<j≤l 中 v₂(j) 最大者唯一，同层两奇倍数之间必有更高层。故 v₂(B_l−B_k)=n−max v₂(j)，至少为2。若同奇偶则区间长至少2，赋值<n。异奇偶时原系数之差对应 B_l+B_k，因 B_l≡B_k 模4 且均奇，赋值为1。故不重复，计数即得。",
+  "boundary": "变号后不能把异奇偶下标的相等仍当相等。",
+  "next_prompt": "为什么同奇偶时必有偶下标参与？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "交错差",
+    "唯一最低项"
+  ]
+}

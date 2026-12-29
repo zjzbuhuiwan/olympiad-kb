@@ -1,0 +1,26 @@
+{
+  "id": "titu.q6.011",
+  "source_position": "titu.q6.011",
+  "statement_paraphrase": "能否找101个连续奇数使每项都有不超过103的素因子？",
+  "cue": "先批量覆盖再补齐稀疏余项。",
+  "first_hint": "取奇中心 x，先让小奇素数一起覆盖偏移。",
+  "proof": "可以。令 x 被3至47的所有奇素数整除。对 x+2j，−50≤j≤50，中心和绝对值不是2幂的非零 j 全部已覆盖。余下 j=±1,±2,±4,±8,±16,±32，分别给 53,59,61,67,71,73,79,83,89,97,101,103，规定 x≡−2j 模对应素数。再令 x 奇且充分大即可。",
+  "boundary": "不能给每项分配一个新素数，须先复用。",
+  "next_prompt": "为什么剩下的一定是2幂偏移？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "覆盖同余",
+    "中国剩余定理"
+  ],
+  "review": {
+    "printed_pages": [
+      465
+    ],
+    "printed_claim": "将不超过47的所有素数相乘，再取该积的奇数倍。",
+    "correction": "须排除2以使中心为奇数。直接取奇中心并规定它被3至47的各奇素数整除。",
+    "status": "ai_checked_not_independent"
+  }
+}

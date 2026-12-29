@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.002",
+  "source_position": "titu.e6.002",
+  "statement_paraphrase": "若正模数 m_i 和整数 a_i 两两满足 gcd(m_i,m_j)∣a_i−a_j，证存在 x 同时满足 x≡a_i 模 m_i。",
+  "cue": "用两两相容保证最高层同时照顾低层。",
+  "first_hint": "对每个素数谁的要求最强？",
+  "proof": "对每个出现的 p，取 v_p(m_i) 最大的 i，保留 x≡a_i 模 p^v_p(m_i)。这些素幂两两互素，可以拼合。任一原条件的每个素幂分量都由相容性自动满足。模数全1时任意 x 均可。",
+  "boundary": "同一素数的不同层不能当独立条件。",
+  "next_prompt": "怎样读出全部解的公差？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "广义中国剩余定理",
+    "最高素幂"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.018",
+  "source_position": "titu.e4.018",
+  "statement_paraphrase": "p≥5 为素数且 p∣a²+ab+b²，a,b 为整数。证 (a+b)ᵖ≡aᵖ+bᵖ (mod p²)。",
+  "cue": "先提升立方关系，再约去可逆的一次因子。",
+  "first_hint": "在模 p 下，−(a+b) 和 a,b 的立方有什么关系？",
+  "proof": "若 p∣b 则 p∣a，显然。否则模 p² 令 x=a/b。模 p 有 x²+x+1=0，故 x³=1 且 x≠1。由二项式得 x^(3p)≡1 (mod p²)，而 xᵖ−1 模 p 非零，约去后 x^(2p)+xᵖ+1≡0 (mod p²)。又 x+1≡−x² (mod p)，取 p 次幂提升得 (x+1)ᵖ≡−x^(2p)≡xᵖ+1，乘回 bᵖ 即得。",
+  "boundary": "p=3 且 a=b=1 时差为6。",
+  "next_prompt": "哪一次约分需要排除3？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "同余提升",
+    "三次单位根",
+    "二项式展开"
+  ]
+}

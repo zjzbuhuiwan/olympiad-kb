@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.026",
+  "source_position": "titu.q4.026",
+  "statement_paraphrase": "求 nⁿ 模素数 p 的最小正周期，n≥1。",
+  "cue": "从零点先锁住底数。",
+  "first_hint": "先让底数变成零类。",
+  "proof": "周期 T 代 n=p 得 p∣T。于是对每个非零类须有 n^T=1，即 p−1∣T。两条件合起来也充分，答案 p(p−1)。",
+  "boundary": "零类不能消去。",
+  "next_prompt": "底数和指数各要求什么？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "周期",
+    "全底数"
+  ]
+}

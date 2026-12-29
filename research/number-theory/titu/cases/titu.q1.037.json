@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.037",
+  "source_position": "titu.q1.037",
+  "statement_paraphrase": "证明对每个整数 n>1，存在 2n−2 个正整数，使其中任取 n 个的平均值都不是整数。",
+  "cue": "各取 n−1 个模 n 余 0 和余 1 的数，使任意 n 项都必须兼有两类。",
+  "first_hint": "如果一共只有 n−1 个数模 n 余 1，其余 n−1 个都被 n 整除，任取 n 个时会取到几个余 1 的数？",
+  "proof": "取 jn 和 jn+1，其中 j=1,…,n−1。这 2n−2 个正整数两两不同。任取 n 个，设其中有 t 个形如 jn+1。两类各只有 n−1 个，故 1≤t≤n−1。所取各数之和模 n 余 t，不能被 n 整除，因而平均值不是整数。",
+  "boundary": "既要排除 t=0，也要排除 t=n。构造对 n=2 同样有效。",
+  "next_prompt": "若把余数 1 改为 r，r 与 n 满足什么条件时这个构造仍然成立？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

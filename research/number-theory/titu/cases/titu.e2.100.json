@@ -1,0 +1,19 @@
+{
+  "id": "titu.e2.100",
+  "source_position": "titu.e2.100",
+  "statement_paraphrase": "正整数 a,b 满足 lcm(a,b)/gcd(a,b)=a−b。证 lcm(a,b)=gcd(a,b)²。",
+  "cue": "让相差与乘积既互素又整除。",
+  "first_hint": "除去公因数，左侧只剩什么？",
+  "proof": "设 d=gcd(a,b)，a=du,b=dv。则 uv=d(u−v)，且 u−v>0 与 uv 互素，故 u−v=1，d=uv。因而 lcm(a,b)=duv=d²。",
+  "boundary": "最小公倍数是 duv，约去公因数时 d 还保留一份。",
+  "next_prompt": "能否用 v 表出所有解？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "互素消去",
+    "最小公倍数",
+    "归一化"
+  ]
+}

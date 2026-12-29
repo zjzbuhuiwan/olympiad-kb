@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.065",
+  "source_position": "titu.e3.065",
+  "statement_paraphrase": "整系数 P 满足 P(0)=0 且全部非负整数点值的公因数为1。证明无穷多个 n 使所有 P(k+n)−P(k)（k≥0）的最大公因数恰为 n。",
+  "cue": "用二阶模数排除额外重数。",
+  "first_hint": "若另有素因子 q 不整除 n，模 q 会有哪两个周期？",
+  "proof": "记公因数为 D，显然 n∣D。若 q∣D 且 q∤n，反复平移 n 可遍历模 q 的所有类，P 恒同余于0，矛盾。取 P′(t)≠0 的非负整数 t（P 非常数），让素数 n 避开 P′(t) 的素因子。由二项展开 P(t+n)−P(t)≡nP′(t) (mod n²)，故 n²∤D，结合前述 D=n。",
+  "boundary": "形式导数只需在一个固定点非零。",
+  "next_prompt": "怎样改成同一素数的任意正次幂？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "周期",
+    "多项式同余",
+    "形式导数"
+  ]
+}

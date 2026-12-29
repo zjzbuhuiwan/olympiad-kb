@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.093",
+  "source_position": "titu.e1.093",
+  "statement_paraphrase": "n>1，证有小于 n⁴ 的正倍数至多使用四种十进制数字。",
+  "cue": "满足位数限制的候选作差后仍需控制数字种类。",
+  "first_hint": "两个仅含0、1的十进制数相减，借位能产生哪些新数字？",
+  "proof": "n<32 取 n 即可。否则取 2^(k−1)≤n<2^k，k≥6。含前导零的 k 位零一串共 2^k>n，两数同余，大减小得到正倍数。逐列差计入借位后在−2至1之间，故仅用8,9,0,1。且 10^k<16^(k−1)≤n⁴（k=6 成立，此后比值更小）。",
+  "boundary": "候选含0无妨，差非零。",
+  "next_prompt": "换成0、2时借位后的数字种类增加吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

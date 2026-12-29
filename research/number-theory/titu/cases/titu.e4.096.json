@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.096",
+  "source_position": "titu.e4.096",
+  "statement_paraphrase": "模奇素数 p，若 abc 非零，证 ax²+by²=c 可解。",
+  "cue": "用两个超过半数的值集相交。",
+  "first_hint": "等式两边各能取多少值？",
+  "proof": "ax² 与 c−by² 各取 (p+1)/2 个值，合计超过 p，必相交。",
+  "boundary": "含零平方，不能擅自要求两坐标均非零。",
+  "next_prompt": "若删零，计数还够吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "抽屉原理",
+    "平方剩余"
+  ]
+}

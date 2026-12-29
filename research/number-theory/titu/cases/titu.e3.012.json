@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.012",
+  "source_position": "titu.e3.012",
+  "statement_paraphrase": "对正整数 n 令 T=10ⁿ，证 10^(10^T)+10^T+T−1 为合数。",
+  "cue": "按最底层指数里的2次幂选模数。",
+  "first_hint": "找到 D 使 T≡−1，但另外两项都余1。",
+  "proof": "写 n=2^s u，u 奇，取 D=10^(2^s)+1。则 T≡−1（模D），而 10^(2^(s+1))≡1。由 n≥s+1，T 和 10^T 均是 2^(s+1) 的倍数，故和式余0。1<D≤T+1 小于原数。",
+  "boundary": "需要指数整除，不要求10在模D下的阶恰为所写的指数。",
+  "next_prompt": "为什么不必知道 D 是否为素数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "2进赋值",
+    "自选模数",
+    "幂塔"
+  ]
+}

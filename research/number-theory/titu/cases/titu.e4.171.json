@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.171",
+  "source_position": "titu.e4.171",
+  "statement_paraphrase": "奇素数 p，p∤x。证 x^(p(p−1)/2)≡1 (mod p²) 当且仅当 x 为模 p² 的平方，并求模 p² 满足者个数。",
+  "cue": "区分被开方数和平方根的自由度。",
+  "first_hint": "指数中的 p 在降模后起什么作用？",
+  "proof": "降模 p 后费马给 x^((p−1)/2)≡1，故 x 为模 p 的平方，可提升平方根。反向此半幂形如1+pt，取 p 次幂即得。每个非零平方类在模 p² 下的 p 个代表均合格，共 p(p−1)/2。",
+  "boundary": "数的是 x，不能把每个 x 的两个平方根也计入。",
+  "next_prompt": "为什么不是唯一提升 x？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉准则",
+    "提升",
+    "计数"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "titu.q5.027",
+  "source_position": "titu.q5.027",
+  "statement_paraphrase": "写 m=2^k t，t 奇，设 f(m)=t^(1−k)。证前 n 项积是整数且为每个不超过 n 的正奇数的倍数。",
+  "cue": "对每个奇素数，先按它的幂次分层，再看每层损失多少个2。",
+  "first_hint": "固定 p^j≤n，在它的倍数上求和 1−v₂(m) 得到哪个阶乘？",
+  "proof": "乘积为正有理数，2进赋值为零。固定奇素数 p，逐层展开 v_p(m)，则每一层 p^j≤n 对总赋值贡献 ∑_{u≤N}(1−v₂(u))=N−v₂(N!)，N=⌊n/p^j⌋。由 Legendre 这等于 N 的二进制数码和，至少为1。故总赋值至少为不超过 n 的 p 的正次幂个数，对全部奇素数成立即得。",
+  "boundary": "单项可有负赋值，整数性只能在求和后断定。",
+  "next_prompt": "若忘记数码和公式，能否用几何级数直接证明每层严格为正？",
+  "annotation_origin": "ai_review_after_teacher_discussion",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "Legendre",
+    "勒让德公式",
+    "二重计数",
+    "数码和"
+  ]
+}

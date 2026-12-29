@@ -1,0 +1,18 @@
+{
+  "id": "titu.q6.033",
+  "source_position": "titu.q6.033",
+  "statement_paraphrase": "奇素数 p 是费马素数当且仅当每个非零平方非剩余都是原根，证明之。",
+  "cue": "由两集合大小相等反求可能的素数。",
+  "first_hint": "已知原根包含在哪个集合里？",
+  "proof": "原根都是非平方。二者等价于数量相同，即 φ(p−1)=(p−1)/2。设 p−1=2^k m，m 奇，化为 φ(m)=m，故 m=1。若 k 有奇因子大于1，则 2^k+1 可分解，故 k 是2的幂，反向同理。",
+  "boundary": "p=3 也成立。",
+  "next_prompt": "从集合包含到相等缺少什么？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "原根",
+    "集合计数"
+  ]
+}

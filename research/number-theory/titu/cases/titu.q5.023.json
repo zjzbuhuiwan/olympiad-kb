@@ -1,0 +1,18 @@
+{
+  "id": "titu.q5.023",
+  "source_position": "titu.q5.023",
+  "statement_paraphrase": "a₁=1，a_{n+1}=2ⁿ(2^{a_n}−1)，证所有 n 都有 n!∣a_n。",
+  "cue": "用线性余量跨过阶乘赋值跳跃。",
+  "first_hint": "在 p 首次需要时起，每步至少加一层。",
+  "proof": "归纳证对 p≤n+1 有 v_p(a_n)≥n−p+1。它蕴含 n!∣a_n，因 p≤n 时 (n−1)/(p−1)≤n−p+1。初值成立。下一步 p=2 直接，p=n+2 要求为零。奇 p≤n+1 时 (p−1)∣a_n，故把 2^{p−1} 作底，费马和升幂给 v_p(2^{a_n}−1)≥1+v_p(a_n)，归纳闭合。",
+  "boundary": "仅从 n!∣a_n 得到增一层，未必足付 n+1 的多层。",
+  "next_prompt": "为何选择 n−p+1 作为储备？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "加强归纳",
+    "升幂"
+  ]
+}

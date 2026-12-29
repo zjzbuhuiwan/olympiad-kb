@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.157",
+  "source_position": "titu.e4.157",
+  "statement_paraphrase": "素数 p，证 C(2p,p)≡2 (mod p²)，并给出奇素数时 C(2p−1,p−1) 的对应结论。",
+  "cue": "让内部两个因子同时含 p。",
+  "first_hint": "如何让每个中间项带两个 p？",
+  "proof": "卷积得 C(2p,p)=∑C(p,k)²，两端各1，内部都被 p² 整除。奇素数可除2，得 C(2p−1,p−1)≡1 (mod p²)。",
+  "boundary": "p=2 时不能同精度除2。",
+  "next_prompt": "若要求模 p³ 还剩什么？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "范德蒙德卷积",
+    "赋值"
+  ]
+}

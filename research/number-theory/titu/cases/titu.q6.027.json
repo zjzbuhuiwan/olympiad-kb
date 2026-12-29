@@ -1,0 +1,18 @@
+{
+  "id": "titu.q6.027",
+  "source_position": "titu.q6.027",
+  "statement_paraphrase": "不同正整数 a,b 和正整数 n。证 2n∣φ(aⁿ+bⁿ)，n∣φ((aⁿ−bⁿ)/(a−b))。",
+  "cue": "对和与差商分别构造精确周期。",
+  "first_hint": "先约去公因数，再看比值的幂。",
+  "proof": "若 u∣v 则 φ(u)∣φ(v)，由素因子公式可见。故先化为互素且 a>b。模 aⁿ+bⁿ 下 a/b 的阶整除2n，若为真约数 t≤n 则 0<a^t−b^t<aⁿ+bⁿ，矛盾。对差商 n=1 显然，n>1 时其与 ab 互素且至少 a^(n−1)，故同理所有 t<n 不可能成为周期，阶恰 n。",
+  "boundary": "约分后须解释 φ 的整除如何传回。",
+  "next_prompt": "为什么不能只证某幂等于1？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "阶",
+    "大小比较"
+  ]
+}

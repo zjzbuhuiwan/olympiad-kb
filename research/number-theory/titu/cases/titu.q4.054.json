@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.054",
+  "source_position": "titu.q4.054",
+  "statement_paraphrase": "正整数 n，素数 p≥2n+1，证 C(2n,n)≡(−4)^n C((p−1)/2,n) (mod p)。",
+  "cue": "半区间的因子换成奇数列。",
+  "first_hint": "把 (2n)! 的偶数因子先约掉。",
+  "proof": "左边等于 2ⁿ∏_{i=1}ⁿ(2i−1)/n!。右边各上因子 (p−1)/2−i+1 模 p 等于 −(2i−1)/2，整理相同。",
+  "boundary": "2和 n! 都可逆。",
+  "next_prompt": "负号来自哪一组因子？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "奇偶分拆",
+    "组合数"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.048",
+  "source_position": "titu.e5.048",
+  "statement_paraphrase": "给定 0<c<2，证明充分大时 ∏_{p≤n}p>cⁿ。",
+  "cue": "隔离平方根以下的重复层。",
+  "first_hint": "先把 lcm 中重复的素因子单列。",
+  "proof": "L(n)≥2^(n−1)。p>√n 仅出现一层，其余至多 √n 个素数的最高幂各≤n，故 ∏p≥2^(n−1)n^(−√n)。取对数，n log(2/c)>log2+√n log n 最终成立。",
+  "boundary": "这里只能逼近底数2。",
+  "next_prompt": "重复幂总损失的对数为什么是 o(n)？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "素数乘积",
+    "渐近估计"
+  ]
+}

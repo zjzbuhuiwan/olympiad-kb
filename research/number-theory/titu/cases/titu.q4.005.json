@@ -1,0 +1,19 @@
+{
+  "id": "titu.q4.005",
+  "source_position": "titu.q4.005",
+  "statement_paraphrase": "设整数 n₁>⋯>n_k>1，k>1，2^(n_k)>n₁，记 F_j=2^(2^j)+1。证 ∏F_{n_i} 与 ∏(2^(F_{n_i})−1) 均为底2伪素数。",
+  "cue": "一次验证所有交叉周期，向外再套一层。",
+  "first_hint": "分别写下两层因子所需要的周期。",
+  "proof": "记 A_i=F_{n_i}，B_i=2^(A_i)−1，两积为 N,M。A_i 两两互素，由幂差的最大公因数公式 B_i 亦然。每个 A_j 都模 2^(n_i+1) 余1，因 2^(n_j)≥n_i+1。故该周期整除 N−1，而模 A_i 有 2^(2^(n_i+1))≡1，遂 N∣2^(N−1)−1。同理对任意 i,j 都有 2^(n_j+1)∣A_i−1，故每个 B_i 模每个 A_j 均余1，因而 A_j∣M−1，B_j∣2^(M−1)−1。两积皆合数，得证。",
+  "boundary": "不要把费马数假设为素数。",
+  "next_prompt": "大小条件在哪一步变成指数整除？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "费马数",
+    "伪素数",
+    "互素"
+  ]
+}

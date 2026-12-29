@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.042",
+  "source_position": "titu.e5.042",
+  "statement_paraphrase": "证某个前 n 项阶乘和有超过 10^2012 的素因子。",
+  "cue": "用截断位置造出一次性的低层。",
+  "first_hint": "令 P 为界内素数平方之积，在 mP 前两步截断。",
+  "proof": "记 S(t)=Σ_{i=1}^t i!。固定 p∣P，对与 P 互素的 m，设 h=v_p((mP)!)。若 v_p(S(mP−2))>h−2，下一项 (mP−1)! 的赋值恰 h−2，此后各项至少 h。故对更大合格 m 此例外不再发生。避开所有有限例外后，各小素数指数均小于 mP。若无大素数，S(mP−2)≤P^(mP)，与 (mP−2)! 最终超过固定底指数矛盾。",
+  "boundary": "例外是每个素数至多一次，须同时避开。",
+  "next_prompt": "把截点改成 mP 会丢掉什么？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "反证",
+    "唯一最低项"
+  ]
+}

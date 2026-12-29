@@ -1,0 +1,18 @@
+{
+  "id": "titu.q5.029",
+  "source_position": "titu.q5.029",
+  "statement_paraphrase": "正整数 a,b 满足对所有素数 p 都有 a mod p≤b mod p。证 a=b。",
+  "cue": "同时删除各素数的最大幂，比较未动因子。",
+  "first_hint": "若 a<b，则 b−a 也满足同样条件，选较小者。",
+  "proof": "大素数给 a≤b。若严格，令 t=min(a,b−a)，则 t mod p≤b mod p。区间 (b−t,b] 的素因子全≤t，否则 b mod p<t=t mod p。对每个 p≤t，记区间最高层 u，第一层无借位，故 v_p(C(b,t))≤u−1。从区间积中各除一个 p^u（分配给相应倍数），剩下的积≤t!/∏_{p≤t}p≤t^(t−π(t))。但至少 t−π(t)>0 项完全未动，均大于 t，矛盾。",
+  "boundary": "多个最高幂可分配到同一项。t=1 时区间没有素因子也已矛盾。",
+  "next_prompt": "为什么先把 t 压到 b 的一半？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "无进位",
+    "分层计数"
+  ]
+}

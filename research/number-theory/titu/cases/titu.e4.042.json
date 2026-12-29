@@ -1,0 +1,21 @@
+{
+  "id": "titu.e4.042",
+  "source_position": "titu.e4.042",
+  "statement_paraphrase": "求正整数集自映射 f，满足 m−n 整除 f(m)−f(n)（m≠n），且 f(n!)=f(n)!。",
+  "cue": "不用一开始控制全部函数值，找能反复取阶乘的最小增长起点。",
+  "first_hint": "从3走到6，拿6与2比较，能排除 f(3) 的哪些值？",
+  "proof": "由 f(2)=f(2)! 得 f(2)∈{1,2}。因4整除 f(3)!−f(2)，故 f(3)≤3。从 a₁=3 迭代 a_{k+1}=a_k!，趋于无穷。若 f(3)=c∈{1,2}，则 f(a_k)=c，故 a_k−n 整除 c−f(n) 对固定 n 和所有充分大 k 成立，迫使 f(n)=c。若 f(3)=3，则 f(a_k)=a_k，同理 a_k−n 整除 n−f(n)，故恒等。三解代入均合。",
+  "boundary": "1和2本身的阶乘轨道不增长，不能提供无穷多个大模数。",
+  "next_prompt": "比较相邻阶乘归纳、从3迭代、Wilson 三条路线，哪种最少依赖分类？",
+  "annotation_origin": "ai_review_after_teacher_discussion",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "迭代",
+    "阶乘",
+    "不动点",
+    "函数方程",
+    "整除与大小"
+  ]
+}

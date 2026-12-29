@@ -1,0 +1,19 @@
+{
+  "id": "titu.e2.106",
+  "source_position": "titu.e2.106",
+  "statement_paraphrase": "证 (n+1) 乘第 n 行二项式系数的最小公倍数，等于 1 到 n+1 的最小公倍数。",
+  "cue": "等式两边均是最小公倍数。",
+  "first_hint": "先证明哪个方向只需把 i+1 提出来？",
+  "proof": "记 N=n+1。由 (i+1)C(N,i+1)=N C(n,i)，每个 i+1 都整除左边。反向用例 2.105 的结论 a C(a+b,b) 整除 b+1 至 b+a 的最小公倍数。代 a=i+1，b=n−i 即得，包括 b=0 时直接成立。",
+  "boundary": "反向依赖前例的部分分式结论，不可从单项恒等式直接逆推。",
+  "next_prompt": "换成只比较一个素数的指数，试去掉前例。",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "组合数",
+    "最小公倍数",
+    "双向整除"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.103",
+  "source_position": "titu.e3.103",
+  "statement_paraphrase": "证不存在正整数到非负整数的双射 f 满足 f(mn)=f(m)+f(n)+3f(m)f(n)。",
+  "cue": "利用目标集合内分解不唯一。",
+  "first_hint": "配成 3f+1 后，4、10、25 能在值域内分解吗？",
+  "proof": "令 g=3f+1，则为正整数乘法到模3余1正整数乘法的同构，g(1)=1。4,10,25 均不能在该集合内写成两个大于1的因子之积，故原像为三个不同素数 p,q,r。由4·25=10² 和单射得 pr=q²，矛盾。",
+  "boundary": "不可约性是在限定集合内判断。",
+  "next_prompt": "没有满射时哪个原像未必存在？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "完全积性",
+    "不可约元",
+    "唯一分解"
+  ]
+}

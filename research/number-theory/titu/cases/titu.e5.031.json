@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.031",
+  "source_position": "titu.e5.031",
+  "statement_paraphrase": "b>1，正整数 m≠n，bᵐ−1 与 bⁿ−1 的素因子集相同。证 b+1 是2幂。",
+  "cue": "借指数最大公因数制造新底数。",
+  "first_hint": "取两幂差的最大公因数。",
+  "proof": "设 m>n，d=gcd(m,n)。由辗转相除，两数最大公因数为 b^d−1，仍含全部素因子。对 a=b^d 与指数 m/d 用例5.28，得 b^d+1 是2幂。b 奇，d 偶将使此数模8余2而大于2，故 d 奇，b+1 整除它。",
+  "boundary": "不能未经证明就把 b+1 当成 b^d+1 的因子。",
+  "next_prompt": "若继续利用奇次幂的商能否确定 d？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "指数降维",
+    "最大公因数"
+  ]
+}

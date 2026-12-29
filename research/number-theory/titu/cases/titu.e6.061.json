@@ -1,0 +1,19 @@
+{
+  "id": "titu.e6.061",
+  "source_position": "titu.e6.061",
+  "statement_paraphrase": "n>1，p 为 F_n=2^(2^n)+1 的素因子。求 2 和 A=2^(2^(n−2))(2^(2^(n−1))−1) 模 p 的阶，证 2^(n+2)∣p−1，p∣2^((p−1)/2)−1，且 p²∣F_n 时 p²∣2^(p−1)−1。",
+  "cue": "由平方根再取得一层2。",
+  "first_hint": "已知某幂等于−1，再找 2 的平方根。",
+  "proof": "模 p 下 2 的 2^n 次幂为−1，阶恰为 2^(n+1)。令 t=2^(2^(n−1))，则 t²≡−1，A²=t(t−1)²≡2，故 A 的阶为 2^(n+2)，整除 p−1。于是 (p−1)/2 也是 2 的阶的倍数。若 p²∣F_n，首次平方给 2^(2^(n+1))≡1 模 p²，提升到指数 p−1 即得。",
+  "boundary": "模 p 已知整除不自动意味着模 p² 也成立。",
+  "next_prompt": "怎样不用显式 A，改用 2 的平方剩余判据？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "阶",
+    "平方剩余",
+    "费马数"
+  ]
+}

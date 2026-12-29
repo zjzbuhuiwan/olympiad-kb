@@ -1,0 +1,18 @@
+{
+  "id": "titu.q6.018",
+  "source_position": "titu.q6.018",
+  "statement_paraphrase": "能否取非常数整系数多项式 f 和整数 a>1，使 f(aⁿ) 从 n=1 起两两互素？",
+  "cue": "利用周期强迫旧因子重现。",
+  "first_hint": "用一个已经出现的大函数值作模数。",
+  "proof": "不能。若素数同时整除 a 和 f(0)，则整除每一项。故 gcd(a,f(0))=1。取 i 使 M=∣f(a^i)∣>1，则 gcd(a,M)=1，故 a^(i+φ(M))≡a^i 模 M。两对应项都被 M 整除。",
+  "boundary": "f 值可能为负，应取绝对值作模数。",
+  "next_prompt": "为何只需一个大值便能否定两两互素？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉定理",
+    "周期"
+  ]
+}

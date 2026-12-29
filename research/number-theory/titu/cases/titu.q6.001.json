@@ -1,0 +1,26 @@
+{
+  "id": "titu.q6.001",
+  "source_position": "titu.q6.001",
+  "statement_paraphrase": "整系数多项式 f 在两个不同整数处的值互素，证有无限整数集使对应函数值两两互素。",
+  "cue": "先对已有素因子逐个避让再扩充。",
+  "first_hint": "对每个已用素因子，两个原输入中至少一个安全。",
+  "proof": "若有一个值为零，则另一个为±1，取其输入作首项。一般先取非零值。归纳列出已选非零值的全部素因子 p，对每个 p 令新输入同余于两原输入中函数值非零模 p 的一个。拼合得无穷选择，可避开旧点及有限多个零点。",
+  "boundary": "不能把零当作中国剩余定理的模数。",
+  "next_prompt": "是否必须把两个给定点都放入最终集合？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "中国剩余定理",
+    "逐步构造"
+  ],
+  "review": {
+    "printed_pages": [
+      460
+    ],
+    "printed_claim": "循环选余数时以已得函数值作模数。",
+    "correction": "初值可能为零。改为逐素避让，且只新选非零函数值。",
+    "status": "ai_checked_not_independent"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.051",
+  "source_position": "titu.q3.051",
+  "statement_paraphrase": "若 a>1 满足对 1<b<a 有 τ(b)<τ(a)，称为超可除数。证其无穷，指数按素数递减（允许相等）。对素数 p,q 和正整数 k，若 p^k<q 且 q∣a 则 p^k∣a，若 p^k>q 且 p^(2k)∣a 则 q∣a。推出每个固定正整数最终整除全部这类数。",
+  "cue": "用两方向交换分别控制素数范围与指数。",
+  "first_hint": "试着把 q 换成更小的 p^k，因子数必须怎样变？",
+  "proof": "τ(2^j) 无界，故新纪录无穷。若较小素数指数较小，交换两指数使数变小而 τ 不变，矛盾。记 u=v_p(a),v=v_q(a)。p^k<q 且 v≥1 时比较 ap^k/q，得 (u+k+1)v<(u+1)(v+1)，故 u≥kv≥k。若 p^k>q 且 u≥2k，假设 q∤a，比较 aq/p^k 得 2(u−k+1)<u+1，矛盾。最后若 p^k∤a，则所有素因子≤p^k。固定素数 Q>p^k，对各可能素数 r 取 h 使 r^h>Q，由上一结论 v_r(a)<2h。故例外仅有限个，再合并给定整数的各素数幂。",
+  "boundary": "先限定素因子，再限定指数，二者缺一不可。",
+  "next_prompt": "为什么不能只从素因子个数有界推出例外有限？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "极值",
+    "指数交换",
+    "反证"
+  ]
+}

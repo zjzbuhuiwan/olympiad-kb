@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.014",
+  "source_position": "titu.q1.014",
+  "statement_paraphrase": "设 a,b 为正奇数，且 2ab+1∣a²+b²+1。证明 a=b。",
+  "cue": "固定商，把等式看成关于较大数的二次方程，用另一个根构造更小的反例。",
+  "first_hint": "若另一个根是整数，怎样用原来的奇偶性排除它等于 0 的可能？",
+  "proof": "若有反例，取其中 a+b 最小的一对，交换后可设 a>b。令 c=(a²+b²+1)/(2ab+1)，因分子比分母多 (a−b)²，所以 c 是大于 1 的整数。方程 X²−2bcX+b²+1−c=0 有根 a，另一根 a′=2bc−a=(b²+1−c)/a 是奇整数。先证 a′>0。若 a′≤0，由奇性有 a′≤−1，故 b²+1−c=aa′≤−a，推出 c≥a+b²+1。但 a(2ab+1)−(a²+b²+1)=(2b−1)a²−b²+a−1≥a²−b²+a−1>0，故 c<a，矛盾。再由 c>1 得 0<a′<b²/a<b。由于 a′ 满足同一方程，a′²+b²+1=c(2a′b+1)，因而 (a′,b) 仍为两个不相等的正奇数组成的反例，且和更小，矛盾。故 a=b。",
+  "boundary": "另一个根是整数并不保证它是正数。奇性排除了 0，负根则要用商的上界另外排除。",
+  "next_prompt": "若删去两个数为奇数的要求，从另一个根等于 0 的情形能否构造出反例？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

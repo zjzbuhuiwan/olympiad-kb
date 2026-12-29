@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.046",
+  "source_position": "titu.e4.046",
+  "statement_paraphrase": "求 n>1，使 1!,2!,…,n! 模 n 两两不同。",
+  "cue": "对剩余素数主动找另一对重复余数。",
+  "first_hint": "零类已被 n! 占据，哪个阶乘绝不能也落在那里？",
+  "proof": "须 n 不整除 (n−1)!，故 n 为素数或4。4 时 2!≡3!。素数 n≥5 时威尔逊给 (n−2)!≡1!，下标不同。直接验得2和3恰好可行。",
+  "boundary": "n=3 时 n−2 与1是同一下标。",
+  "next_prompt": "为什么只排除零类碰撞还不够？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "合数阶乘",
+    "威尔逊定理",
+    "碰撞"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.034",
+  "source_position": "titu.q1.034",
+  "statement_paraphrase": "是否对每个整数 k>1，都能找到整数 n>1，使 k 整除所有二项式系数 C(n,1),C(n,2),…,C(n,n−1)？",
+  "cue": "若中间各项都有同一因子，它们的和也有这个因子。",
+  "first_hint": "把二项式展开式首尾两项去掉以后，中间各项的和模 4 余几？",
+  "proof": "答案是否定的。取 k=4。若存在符合条件的 n>1，则 4 整除 Σ_{i=1}^{n−1} C(n,i)=(1+1)ⁿ−2=2ⁿ−2。可是 n≥2 时 2ⁿ 是 4 的倍数，故 2ⁿ−2≡2 (mod 4)，矛盾。",
+  "boundary": "问题的量词是对每个 k 都存在 n。否定它需要固定一个 k 并排除全部 n>1。",
+  "next_prompt": "若 k 为素数，取 n=k 为什么一定可行？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.e2.004",
+  "source_position": "titu.e2.004",
+  "statement_paraphrase": "整数 n≥m≥1，证 gcd(m,n)·C(n,m)/n 为整数。",
+  "cue": "让系数与阶乘约掉一层。",
+  "first_hint": "把分子里的公因数换成 m,n 的整数线性组合。",
+  "proof": "取 gcd(m,n)=un+vm。原式等于 uC(n,m)+vC(n−1,m−1)，因为 mC(n,m)=nC(n−1,m−1)。",
+  "boundary": "u,v 可以有负数，不影响整数性。",
+  "next_prompt": "若将二项式改成多项式系数，如何逐项消去 n？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "裴蜀定理",
+    "组合数"
+  ]
+}

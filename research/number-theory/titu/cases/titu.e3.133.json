@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.133",
+  "source_position": "titu.e3.133",
+  "statement_paraphrase": "证任一整数 n>1000 可表示为两个无平方因子正整数之和。",
+  "cue": "用并集上界保证反射相交。",
+  "first_hint": "将无平方因子数集关于 n/2 反射。",
+  "proof": "令 N=n−1。1 到 N 中非无平方因子的数至多 ∑_{p≤√N}⌊N/p²⌋<0.49N（例3.79）。其余集合 A 与 n−A 均超过一半，故相交，得所求。",
+  "boundary": "此证实际对所有 n≥2 成立，允许两个加数相同。",
+  "next_prompt": "若要求两数不同，交集多大才够？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "无平方因子",
+    "密度",
+    "抽屉原理"
+  ]
+}

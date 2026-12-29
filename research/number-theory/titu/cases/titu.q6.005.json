@@ -1,0 +1,18 @@
+{
+  "id": "titu.q6.005",
+  "source_position": "titu.q6.005",
+  "statement_paraphrase": "给定三个不同的正整数，能否同时加一个整数使三者两两互素？",
+  "cue": "只有整除某个差的素数可能造成冲突。",
+  "first_hint": "对一个危险素数 p，有几个余数类被至少两个原数占用？",
+  "proof": "可以。列出整除三差之积的素数。每个这样的 p 下，至多一个余数类 r 被至少两数占用。为平移量选一个不等于 −r 的余数。中国剩余定理将有限个条件拼成一个正整数。任何共同素因子必在表中，又已被避开。若表空则任取正平移。",
+  "boundary": "四个数可能失败。1、2、3、4 任意平移后至少有两个偶数。",
+  "next_prompt": "让学生找出从三数到四数具体失效的那一句。",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "中国剩余定理",
+    "余类避让"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.q4.050",
+  "source_position": "titu.q4.050",
+  "statement_paraphrase": "奇素数 p，求 y²=x³−x 的模 p 解数 N 在 p 模4余3时的值、余1时的模 p 余数，并判定何时 N=p。",
+  "cue": "只取能存活的中间项。",
+  "first_hint": "将纵坐标计数变成一个勒让德符号。",
+  "proof": "N=p+∑χ(x³−x)。模4余3时 x 与−x 抵消，得 p。若 p=4l+1，符号模 p 等于 (x³−x)^(2l)。次数从2l到6l，仅4l次项有非零幂和，故 N≡(−1)^(l+1)C(2l,l)≠0。故恰模4余3时 N=p。",
+  "boundary": "后一类仅求出余数，却足够排除等号。",
+  "next_prompt": "为何不必展开所有项？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "字符和",
+    "幂和",
+    "系数提取"
+  ]
+}

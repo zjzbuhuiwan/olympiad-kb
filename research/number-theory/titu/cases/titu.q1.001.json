@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.001",
+  "source_position": "titu.q1.001",
+  "statement_paraphrase": "设 n 为非负整数。证明 5^(2^n+n+2) 的十进制末 n+2 位，恰是把 5^(n+2) 的十进制表示在左边补零至 n+2 位所得的数字串。",
+  "cue": "把末位问题改写为模 10^(n+2) 的同余，用连续平方差分解补足因子 2。",
+  "first_hint": "两个幂相减后，因子 5^(n+2) 已经有了，还缺多少个因子 2？",
+  "proof": "记 M=5^(2^n+n+2)，R=5^(n+2)。由 2^n≥n 得 M≥5^(2n+2)=25^(n+1)>10^(n+1)，故 M 至少有 n+2 位。又 0<R<10^(n+2)，所以只需证明 M−R 是 10^(n+2) 的倍数。连续用平方差公式得 M−R=5^(n+2)·(5^(2^n)−1)=5^(n+2)·4·∏_{j=0}^{n−1}(5^(2^j)+1)。乘积中的 n 个因子都是偶数，再计入 4，便得到因子 2^(n+2)。故 M 除以 10^(n+2) 的余数恰为 R，按指定位数写出即得结论。",
+  "boundary": "原题未明写 n 的范围。这里连 n=0 一并证明，此时空积为 1。余数写作固定长度的数字串时要保留左端的零。",
+  "next_prompt": "能否证明两个幂之差恰好含有 n+2 个因子 2？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

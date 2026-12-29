@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.012",
+  "source_position": "titu.e4.012",
+  "statement_paraphrase": "奇素数 p 下，证从1至 p−1 的 k^(2p−1) 之和模 p² 等于 p(p+1)/2。",
+  "cue": "平方误差制造模 p² 的线性关系，再配对。",
+  "first_hint": "已知 k^(p−1)−1 含一个 p，如何免费得到两个？",
+  "proof": "展开 k(k^(p−1)−1)² 得 k^(2p−1)≡2kᵖ−k。又 (p−k)ᵖ≡−kᵖ (mod p²)，一次项已有两个 p。配对后总和同余于 −p(p−1)/2，即所求。",
+  "boundary": "仅把指数按 p−1 化简通常只对模 p 有效。",
+  "next_prompt": "为什么配对要留到指数变成 p 之后？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "费马小定理",
+    "配对",
+    "同余提升"
+  ]
+}

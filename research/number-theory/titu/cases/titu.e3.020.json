@@ -1,0 +1,18 @@
+{
+  "id": "titu.e3.020",
+  "source_position": "titu.e3.020",
+  "statement_paraphrase": "求素数 p,q 使 p³−q⁷=p−q。",
+  "cue": "先用增长限制 p，再看右侧哪一个因子还装得下它。",
+  "first_hint": "若 p≤q²，比较 p³−p 和 q⁷−q。",
+  "proof": "若 p≤q² 则 p³−p<q⁷−q，故 p>q²。p 整除 q(q−1)(q+1)(q²−q+1)(q²+q+1)，只能整除末项，且末项小于2p。代入 p=q²+q+1，消去公共因子后 (q−3)(q²+1)=0。验得 (p,q)=(13,3)。",
+  "boundary": "书页104结尾写 p=11，与前式不符。13³−13=2184=3⁷−3，而 11³−11=1320。",
+  "next_prompt": "大于 q² 的条件为何同时保证唯一因子及唯一倍数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "因式分解",
+    "整除与大小"
+  ]
+}

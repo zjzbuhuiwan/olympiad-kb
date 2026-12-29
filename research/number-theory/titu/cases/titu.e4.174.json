@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.174",
+  "source_position": "titu.e4.174",
+  "statement_paraphrase": "整系数 f 模 p² 为置换，p 为素数。证模 p³ 仍为置换。",
+  "cue": "先用低层单射排除导数退化。",
+  "first_hint": "比较相隔 p 的输入，能读出什么？",
+  "proof": "因 f(x+p)≡f(x)+pf′(x) (mod p²)，单射迫使每点导数模 p 非零。若 f(y)≡f(x) (mod p³)，降模得 y=x+p²t，再展开得 p∣tf′(x)，故 p∣t，输入模 p³ 相同。有限集单射即置换。",
+  "boundary": "仅知模 p 置换不够，如 Xᵖ。",
+  "next_prompt": "同样论证能否逐层继续？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "局部展开",
+    "反证"
+  ]
+}

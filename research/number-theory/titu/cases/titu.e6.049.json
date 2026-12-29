@@ -1,0 +1,26 @@
+{
+  "id": "titu.e6.049",
+  "source_position": "titu.e6.049",
+  "statement_paraphrase": "若有限列有理数的每个正整数次幂和都是整数，证各数为整数。",
+  "cue": "主动升幂将幂和变成计数。",
+  "first_hint": "取最小公分母 D，若 p∣D，能否用一个指数数出分子中 p 的非倍数？",
+  "proof": "写成 x_i/D。若 p∣D，至少一个 x_i 与 p 互素。取 p^k 大于项数，L=kφ(p^k)。则 ∑x_i^L 被 D^L 整除，故模 p^k 为0。逐项看，与 p 互素者贡献1，其余为0，和应同余于严格介于0与 p^k 的整数，矛盾。",
+  "boundary": "有理性不可删，1±√2 的幂和满足整系数递推。",
+  "next_prompt": "为何只取模 p 可能看不出矛盾？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉定理",
+    "最小公分母"
+  ],
+  "review": {
+    "printed_pages": [
+      302
+    ],
+    "printed_claim": "令幂次为 φ(p^k)，随后用 φ(p^k)>k。",
+    "correction": "对小参数严格不等式未必成立，例如 φ(4)=2。只需不小于 k，题卡直接取 kφ(p^k)。",
+    "status": "ai_checked_not_independent"
+  }
+}

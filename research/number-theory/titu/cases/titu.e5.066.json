@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.066",
+  "source_position": "titu.e5.066",
+  "statement_paraphrase": "给定正整数 k，证某个正整数可用多于 k 种方式写成两个素数之和。",
+  "cue": "用无序对数除以和值数。",
+  "first_hint": "先限制素数上限，再统计可能的和值。",
+  "proof": "取不超过 N 的互异素数构成无序对，有 π(N)(π(N)−1)/2 对，和至多 2N。某个和值的表示数至少 π(N)(π(N)−1)/(4N)，由素数个数下界此量随 N 趋于无穷。",
+  "boundary": "有序表示改成无序时须消去交换重复。",
+  "next_prompt": "若允许相同素数是否影响结论？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "抽屉原理",
+    "平均值"
+  ]
+}

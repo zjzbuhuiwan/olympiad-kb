@@ -1,0 +1,18 @@
+{
+  "id": "titu.q6.039",
+  "source_position": "titu.q6.039",
+  "statement_paraphrase": "正整数 m,n。证存在正整数 k 使 2^k≡1999 模 3^m 且 2^k≡2009 模 5ⁿ。",
+  "cue": "转到指数后重新检查公共因子。",
+  "first_hint": "应拼指数的周期，还是原来的两个模数？",
+  "proof": "2 模3、5的阶为2、4，首个幂差3、15各恰含对应素因子一次，故在两素幂下均为原根。分别选可行指数 u,v。模3、5看，1999≡1，2009≡−1，故 u,v 均偶。周期 2·3^(m−1) 与 4·5^(n−1) 的最大公因数为2，故指数相容，可取正解。",
+  "boundary": "原模数互素不代表指数周期互素。",
+  "next_prompt": "若把1999改成1997，哪一步会失败？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "原根",
+    "广义中国剩余定理"
+  ]
+}

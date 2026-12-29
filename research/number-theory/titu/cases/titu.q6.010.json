@@ -1,0 +1,18 @@
+{
+  "id": "titu.q6.010",
+  "source_position": "titu.q6.010",
+  "statement_paraphrase": "有限正整数集 C 的每个整数平移都含两个不同项具有大于1的公因数。若元素和为2003，证可删去一项保持此性质。",
+  "cue": "把任意平移失败转为某一模数的全类双覆盖。",
+  "first_hint": "是否有一个素数 p，使每个模 p 类都至少有两项？",
+  "proof": "若无，只考虑不超过最大差的有限多个素数。各选一个至多含一项的类，用统一平移把它们各送到零，所有对都将互素，矛盾。故存在这样的 p。若每类恰两项，则总和被 p 整除且至少 p(p+1)，与2003是素数矛盾。删去某个三项以上类中一项即可。",
+  "boundary": "有限集的差值先限制了所有可能的公因子。",
+  "next_prompt": "这个证明给出了怎样的充要条件？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "中国剩余定理",
+    "反向构造"
+  ]
+}

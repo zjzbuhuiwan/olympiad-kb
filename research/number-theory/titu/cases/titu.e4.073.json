@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.073",
+  "source_position": "titu.e4.073",
+  "statement_paraphrase": "素数 p，1≤k≤p。整系数 f 在所有整数点的值均被 p^k 整除。证 f=∑_{i=0}^k p^(k−i)(Xᵖ−X)^i g_i，g_i 为整系数多项式。",
+  "cue": "平移一个模数，制造检测各系数的新变量。",
+  "first_hint": "先除 H=Xᵖ−X。余式为什么受控？",
+  "proof": "k=1 时除 H 的余式次数小于 p 且模 p 有 p 根，故系数全含 p。设已证 k，现各值被 p^(k+1) 整除，k<p。用 k 层表示，令 y=H(x)/p，则 H(x+pz)≡p(y−z) (mod p²)。代入后除 p^k 得 ∑g_i(x)(y−z)^i≡0 (mod p)。变动 z 得 p 根，故所有 g_i(x) 均被 p 整除。对各 g_i 用首步写为 Hh_i+pr_i，合并即得。",
+  "boundary": "次数 k=p 时不能再往上归纳。",
+  "next_prompt": "变量 z 为什么要留到除完 p^k？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "带余除法",
+    "归纳",
+    "平移"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.067",
+  "source_position": "titu.e5.067",
+  "statement_paraphrase": "证明有无穷多个 n 使 π(n)∣n。",
+  "cue": "用最后一次越界和整数性锁定等号。",
+  "first_hint": "固定所希望的商 m，令 n=mj。",
+  "proof": "对任意 m≥2，满足 π(mj)≥j 的正整数 j 包含1，且由 π 上界只有限多个。取最大者 k，则 k≤π(mk)≤π(m(k+1))<k+1，故 π(mk)=k。商遍历 m，得到无限多个不同 n。",
+  "boundary": "无须假设 π(n)/n 单调。",
+  "next_prompt": "为何沿 m 的倍数而行？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "极端原理",
+    "离散过渡"
+  ]
+}

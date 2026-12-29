@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.112",
+  "source_position": "titu.e6.112",
+  "statement_paraphrase": "设 n 有原根，k≥1，a 是单位，d=gcd(k,φ(n))。求 x^k≡a 可解条件、根数及可解的 a 的个数。",
+  "cue": "用线性同余计数幂映射的像与原像。",
+  "first_hint": "先利用幂映射的周期判断像集大小。",
+  "proof": "令 N=φ(n)。在原根的 N 个幂中，取 k 次幂得到指数为 d 的倍数的类，每类恰出现 d 次，这是线性同余的计数。它们也正是满足 a^(N/d)≡1 的类。故条件为该式成立，有解即 d 根，可解 a 共 N/d 个。",
+  "boundary": "若没有原根，如模8，平方根数可以不等于 d。",
+  "next_prompt": "为何右端为单位就排除了非单位根？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "原根",
+    "线性同余"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.011",
+  "source_position": "titu.e5.011",
+  "statement_paraphrase": "F₁=F₂=1，F_{n+2}=F_{n+1}+F_n。证 v₅(F_n)=v₅(n)。",
+  "cue": "把每个组合数改写为含 n 的形式再比较。",
+  "first_hint": "展开通项，只保留根号5的奇次项。",
+  "proof": "由特征根 (1±√5)/2 得 2^(n−1)F_n=∑_{2j+1≤n}C(n,2j+1)5^j。首项 n。j≥1 时写作 n C(n−1,2j)5^j/(2j+1)，因 5^j>2j+1，故该项赋值至少 v₅(n)+1。首项唯一最低，2 为单位，结论成立。",
+  "boundary": "不能仅凭高次项显含5判定它比 n 的赋值高。",
+  "next_prompt": "若首项本身被很高的5次幂整除怎么办？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "二项式展开",
+    "唯一最低项"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.043",
+  "source_position": "titu.e1.043",
+  "statement_paraphrase": "证明存在常数 C>0，对偶数且不被10整除的正整数 a 和 k≥2，a^k 的十进制数字和大于 C log k。",
+  "cue": "高次幂有很多因子2，末位又非零。",
+  "first_hint": "若低 b 位非零却被 2^b 整除，非零位能一直挤在很短的尾段吗？",
+  "proof": "记 b₀=0，bⱼ₊₁=⌊bⱼ log₂10⌋+1。若 bⱼ₊₁≤k，则低 bⱼ₊₁ 位构成的正数被 2^(bⱼ₊₁) 整除，故大于 10^(bⱼ)，新增块至少一位非零。取 bₙ≤k<bₙ₊₁，得数字和≥n。由 b₁=1，bₙ₊₁≤(1+log₂10)^n，故 C=1/ln(1+log₂10) 可用（自然对数）。",
+  "boundary": "末位非零由 a 偶且 5 不整除 a 保证。",
+  "next_prompt": "怎样从两块之间允许的最长空白反推分块？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

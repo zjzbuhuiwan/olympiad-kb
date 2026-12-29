@@ -1,0 +1,18 @@
+{
+  "id": "titu.q2.012",
+  "source_position": "titu.q2.012",
+  "statement_paraphrase": "能否找出2011个递增正整数，使每两数的最大公因数等于它们的差？",
+  "cue": "选平移量兼容新首项产生的差。",
+  "first_hint": "差若整除小数就够了，能否平移后在左侧多插一个数？",
+  "proof": "从单元素1起。设旧列为 a_i，令 P=∏a_i。新列为 P,P+a₁,…,P+a_n。旧差整除原小数也整除 P，故整除平移后的小数。新首项与后项的差为 a_i，也整除 P。由 gcd(u,u+d)=gcd(u,d) 即得。",
+  "boundary": "若只保留旧差的大小，未必保留整除关系。",
+  "next_prompt": "把乘积换成最小公倍数是否可行？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "归纳构造",
+    "整体平移"
+  ]
+}

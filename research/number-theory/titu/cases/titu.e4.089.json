@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.089",
+  "source_position": "titu.e4.089",
+  "statement_paraphrase": "素数 p 及整数 a,b,c 给定。证 ax²+by²+cz²≡0 (mod p) 有不全为零类的解。",
+  "cue": "把存在性化为解数整除。",
+  "first_hint": "先看已知解，再比较次数与变量数。",
+  "proof": "零向量是解。若系数全零显然，否则总次数至多2，小于变量数3，解数为 p 的倍数，故还有非零向量。",
+  "boundary": "不保证三个坐标分别非零。",
+  "next_prompt": "变量数降到2会怎样？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "Chevalley–Warning",
+    "非平凡解"
+  ]
+}

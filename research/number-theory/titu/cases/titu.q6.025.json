@@ -1,0 +1,18 @@
+{
+  "id": "titu.q6.025",
+  "source_position": "titu.q6.025",
+  "statement_paraphrase": "纯循环小数 x,y 的和与积均有周期 T。证 x,y 的最小周期均不超过 T。",
+  "cue": "用有理根定理把两个系数约束传回单根。",
+  "first_hint": "把和与积放在同一个二次式里。",
+  "proof": "取 M=10^T−1。M(X−x)(X−y) 系数均为整数，故有理根 x,y 的既约分母均整除首项系数 M。因此各自最小周期都整除 T。",
+  "boundary": "和与积须共用可行周期。",
+  "next_prompt": "若只给和，哪一个系数无法保证为整数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "有理根定理",
+    "循环节"
+  ]
+}

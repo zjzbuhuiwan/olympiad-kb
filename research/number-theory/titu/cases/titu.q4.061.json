@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.061",
+  "source_position": "titu.q4.061",
+  "statement_paraphrase": "素数 p，证 ∑_{k=0}^p C(p,k)C(p+k,k)≡2ᵖ+1 (mod p²)。",
+  "cue": "逐项决定第二因子所需精度。",
+  "first_hint": "哪些项已有一个 p？",
+  "proof": "内部 C(p,k) 含 p，故另因子只需模 p，逐因子得1。两端为1与 C(2p,p)≡2，总和同余 1+(2ᵖ−2)+2。",
+  "boundary": "k=p 时 k! 不可逆。",
+  "next_prompt": "为什么最后一项多出1？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "精度分配",
+    "二项式定理"
+  ]
+}

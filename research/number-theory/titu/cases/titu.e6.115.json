@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.115",
+  "source_position": "titu.e6.115",
+  "statement_paraphrase": "是否所有充分长的 1 至 n 的排列都含等距下标的三项，其值成等差数列？",
+  "cue": "使等差关系退化成重根条件。",
+  "first_hint": "让下标等差自动变成数值等比。",
+  "proof": "否。取任意大奇素数 p，n=p−1，依次排出原根 g 的第1至 p−1 次幂的最小正剩余。若下标 i,i+d,i+2d 的值等差，则模 p 除去 g^i 后有 (g^d−1)²≡0，故 p−1∣d，矛盾。",
+  "boundary": "只须无穷多个反例长度。",
+  "next_prompt": "若公比阶不够大，排列还成立吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "原根",
+    "反例构造"
+  ]
+}

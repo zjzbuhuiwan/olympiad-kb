@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.173",
+  "source_position": "titu.e4.173",
+  "statement_paraphrase": "求正整数 a,b 使 7∤ab(a+b) 且 7⁷∣(a+b)⁷−a⁷−b⁷。",
+  "cue": "先读重数再决定提升层数。",
+  "first_hint": "先找显然因子，再看剩余次数。",
+  "proof": "展开得差为 7ab(a+b)(a²+ab+b²)²。取 a=1，须 7³∣b²+b+1。取 b=18 有 18²+18+1=343，且7不除18与19，故合格。可由模7根4代 b=4+7t 解得 t≡2 (mod 7)，再验下一层。",
+  "boundary": "平方因子把所需精度从六层减到三层。",
+  "next_prompt": "为什么不必直接试七次幂？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "因式分解",
+    "重数",
+    "亨泽尔提升"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.013",
+  "source_position": "titu.e4.013",
+  "statement_paraphrase": "整数 a₁,…,a_n 均大于1，b₁,…,b_k 为整数。证有无穷多个正整数 d，使所有 ∑aⱼ^d+bᵢ 同时为合数。",
+  "cue": "先取样再同步周期，靠增长让因子变真。",
+  "first_hint": "先找一个让各式都大于1的指数，合性可以稍后解决。",
+  "proof": "取充分大的正整数 d₀ 使各式都大于1，为第 i 式在 d₀ 处选一个素因子 pᵢ。令 L=∏(pᵢ−1)，取 d=d₀+tL，t 为正整数。对每个 pᵢ，非零底数按费马降幂，零底数始终贡献0，各式保持相应因子。新值严格大于原值，故全合成。",
+  "boundary": "底数与所选素数未必互素。正起始指数可保留零项。",
+  "next_prompt": "为什么不必要求各 pᵢ 不同？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "费马小定理",
+    "构造",
+    "公共周期"
+  ]
+}

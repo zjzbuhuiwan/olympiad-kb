@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.090",
+  "source_position": "titu.e4.090",
+  "statement_paraphrase": "从 2p−1 个整数中挑 p 个和被素数 p 整除。",
+  "cue": "要同时限制和与个数，可用同一组选择变量。",
+  "first_hint": "模 p 下，怎样把任意非零值都变成一次入选？",
+  "proof": "在模 p 下联立 ∑aᵢxᵢ^(p−1)=0 与 ∑xᵢ^(p−1)=0。变量数 2p−1 大于次数和上界 2p−2，常数项为零，故由 Chevalley–Warning 推论有非零解。取非零坐标的下标。费马小定理给出总和与个数均为 p 的倍数，个数介于 1 和 2p−1，故恰为 p。",
+  "boundary": "这里只重证素数情形。没有非零解条件会误选空集。",
+  "next_prompt": "一般 n 需接回例 3.41 的合并论证。",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "Chevalley–Warning",
+    "指示函数"
+  ]
+}

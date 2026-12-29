@@ -1,0 +1,7467 @@
+{
+  "annotation_origin": "ai_analysis_of_v272_cards",
+  "math_review": "not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "scan": {
+    "titu.e1.006": {
+      "move": "末位换负代表",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "暂不单列",
+      "proof_sha256": "0983e7e312100109780e58ba42e29ae220223c5504382065f4737f8765da0b15"
+    },
+    "titu.e1.007": {
+      "move": "平方底数对齐指数",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "暂不单列",
+      "proof_sha256": "f39b8644b3058336c99b43483aa147698e5afb320efb86cfaaff239720a6f353"
+    },
+    "titu.e1.008": {
+      "move": "小绝对值倒查余类",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "ca09689ee64aa5db10f80e588ba2c9ab0e2f00ab7675b238d866345a7ecee3d4"
+    },
+    "titu.e1.012": {
+      "move": "同一数的两种幂表示",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "暂不单列",
+      "proof_sha256": "d5a617675dd622f934437e88d3ded128100446f06463f9c659462ce159006810"
+    },
+    "titu.e1.013": {
+      "move": "位权只看正负",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "暂不单列",
+      "proof_sha256": "1eb143099771d7c3fba59189c7977271e1efc5f46b863977c448dd6249b8c9ed"
+    },
+    "titu.e1.014": {
+      "move": "个位减一不借位",
+      "span": [
+        4,
+        5
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "1cbbc0244a6ea64f872272c40363bf6f3d5e2f1843c3a7fb6faec7f3c2eab0cb"
+    },
+    "titu.e1.015": {
+      "move": "周期先整除指数",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "7510f6666c89e9f177a4dd77632b2bc62676d44fe94aadb72c3d9eea5b8ded46"
+    },
+    "titu.e1.017": {
+      "move": "按函数值平移",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "c74e6c06b4f8a8f67756c899e3ed99080d04ee58a70ba35cc665c8f4663e75f2"
+    },
+    "titu.e1.020": {
+      "move": "无界差整除常数",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "dfcadffc65bf94ec203f780ff7c05820cfa36a4af43762f5451735903f1043bc"
+    },
+    "titu.e1.022": {
+      "move": "固定一元放大除数",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "148f95eea17b1582bec00a168d2ac28c37f5c258299a6a0cc3febe8f35e8fde1"
+    },
+    "titu.e1.023": {
+      "move": "复合式先降代入点",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "ccc524d0bf122a77f307746c213c92e676eb28ee6c8c6e2b07ade880fac170d0"
+    },
+    "titu.e1.024": {
+      "move": "整行共用平移量",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "6972b778a6d4f72ec707372d620f391dd5c7ea9820d9b00337dece86d0cc7463"
+    },
+    "titu.e1.025": {
+      "move": "单位步不许折返",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "342f384cc7779166a213fb1e9c30dfa77341200f4691234e7c0f9570bbc86817"
+    },
+    "titu.e1.026": {
+      "move": "保距推出同向",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "0e9a825481f9bad0bcbaeac348b8ed1cb96322f038c81e6fb18143adb710359f"
+    },
+    "titu.e1.028": {
+      "move": "整数商最终稳定",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "a0798cbbae1287223913f74d0a4f71a0d5ac5818f21385a763ae54f48ff38782"
+    },
+    "titu.e1.032": {
+      "move": "对称配对后留奇项",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "ad0f120256ad020026b33949602f9ff0dd0140aefc9425e3cd5f31ab8946e36d"
+    },
+    "titu.e1.033": {
+      "move": "通分只留一项奇数",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "39652fe30d30c74102e91b1163d93b52d1ae72e7b209fa1f6a8a6deb6946f847"
+    },
+    "titu.e1.034": {
+      "move": "按奇偶部分分配因子",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "daac18dac1bd559c7ab797e46b1a9265dd3c6c824b6cc5805a14480a26855aa2"
+    },
+    "titu.e1.035": {
+      "move": "已知子列锁定全列",
+      "span": [
+        5,
+        5
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "c4153dd78beb67f2619db12af2eacb7d281f82fd094a2badfa1f3ead5ff9354b"
+    },
+    "titu.e1.036": {
+      "move": "另根先排非正",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "81c54fce9f78222ab2ac4da5555fdd977146a5aa5eeb38f3dcc0ea1a54a903f1"
+    },
+    "titu.e1.037": {
+      "move": "先造对称必要条件",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "062dfb73748df88d6c3b2f5867581a687af4ebf0df1475e3ce23e83519314b8f"
+    },
+    "titu.e1.039": {
+      "move": "连乘更新短余式",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "d892165708acf9c142c4ec0ccbd94f7738c763e52b3923d180ff020bc2791144"
+    },
+    "titu.e1.040": {
+      "move": "多个正整数乘积受限",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "e089142a6987be86307d3c5172694d060098290e9bd6234a823a2e7c973d7228"
+    },
+    "titu.e1.042": {
+      "move": "同余加范围定商",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "bbe145955f1417b529711e5cb5607ce8518d561af3f177ca8c5ece338a3bf7b2"
+    },
+    "titu.e1.043": {
+      "move": "分块逼出非零位",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "8db7197b15451eba89ad3e487f43ec572998085b37d120d1aa7df963cf4bffc8"
+    },
+    "titu.e1.044": {
+      "move": "立方分解同步扩解",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "01e83f2c0ada19651daa03edf72968e8b2b29d69d88781bd18768429d44a4c4b"
+    },
+    "titu.e1.046": {
+      "move": "比值每步只添一个二",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "efb1f58c700d2618efa237e12fffb31e96b1fbc26a83e76cf8744623af7e67e5"
+    },
+    "titu.e1.048": {
+      "move": "两组递推系数对齐",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "e178f23c9622892fe4fe6c6a0caba6042938c360618bbe4c78f999862a7e571c"
+    },
+    "titu.e1.049": {
+      "move": "两条整除链同步归纳",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "6889c0135fad87d5d49aa5e3f2427836021efe6599628245977e9d6b10750dd9"
+    },
+    "titu.e1.050": {
+      "move": "二部与奇部分路扩链",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "d98c8e5191813c8cc9f2019dff3cbcb46bd08b3169cda994bdbd4a48babf6214"
+    },
+    "titu.e1.051": {
+      "move": "递推避开分母",
+      "span": [
+        2,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "739eaa0a05aab0d179ea3b0e1955e9cfe263a4a07df69cdf12d656b98504bb01"
+    },
+    "titu.e1.052": {
+      "move": "重复数码写作幂差",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "7595dd30f511a62bd1add163fac8e6ba44b914cba1291c3c29343c6191de2eaf"
+    },
+    "titu.e1.054": {
+      "move": "相邻组合数消分母",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "暂不单列",
+      "proof_sha256": "8a0f02e20357961a3bd5e50aa5547762bfb533bdcbb5f0232524db6e7cf570fb"
+    },
+    "titu.e1.056": {
+      "move": "倒排阶乘配对",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "b7c2081b9e2eae79ee220c818e9df41e1368ae9c9bfb4cb4ffccf5a38efbcb6c"
+    },
+    "titu.e1.060": {
+      "move": "首一基底逐级相减",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "a14d140b84b44d5c983f89151e6e483231e50276222b61fd4c0e0edced26c5a5"
+    },
+    "titu.e1.061": {
+      "move": "三角代入锁最高项",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "b3968414a78724ba12921dc5840afadbbf0b3b6118f4c99678239e36171ed4f2"
+    },
+    "titu.e1.062": {
+      "move": "同步平移造首一积",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "70cf07d0d4c5d79ffb1885da191e214d30be9bf532db1d3105b92d08cd348b1e"
+    },
+    "titu.e1.070": {
+      "move": "展开保留低次层",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "153b876eb1111319e18682aceb8f8c15ab39d6517551da72e8dc135a3295f34e"
+    },
+    "titu.e1.071": {
+      "move": "借上一步因子补一次项",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "f634f1453b1bce8d5b4dc5293595518adba17e7ae5c41b88171c7771e0a1cadf"
+    },
+    "titu.e1.073": {
+      "move": "模下改写有理系数",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "9288234d1ba22a74f2caed035a866382b74369a1df5900013a735ee161aeb52e"
+    },
+    "titu.e1.074": {
+      "move": "半段平移倍增",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "a2774370f76f2467be213844fc38467698ee3a7925adb4dcbc388d30a881de83"
+    },
+    "titu.e1.075": {
+      "move": "由旧商制造新指数",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "e14fcea6809ab16aaec00466cbf7d6c10643405ff6f80b93f97fbfcc6b704f78"
+    },
+    "titu.e1.080": {
+      "move": "余数总和相邻差",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "07786b11b13706f14154c589cfba0000f8144d63b2f8b7050850a4f0fa15e00c"
+    },
+    "titu.e1.082": {
+      "move": "小幂先变小代表",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "暂不单列",
+      "proof_sha256": "17f3578d715a682a5f85a849e4cd90c2e8bacdf471e3c373993a91b920218ab8"
+    },
+    "titu.e1.083": {
+      "move": "只留三种代表",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "2851849632a836d4beea8a113fcab5dc0b69cb4623073e4ffac5349b50e14c43"
+    },
+    "titu.e1.084": {
+      "move": "指数先看最短周期",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "7ed858a8b4f55cc4e739eb7f3546890dff948f9e05919c5351eb91682c2388d5"
+    },
+    "titu.e1.085": {
+      "move": "相乘后缩小余数集",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "33755de267ec93df93af0b6a8ee22bac7236f830b2b235d291fb3bd47ae032b1"
+    },
+    "titu.e1.088": {
+      "move": "留出可调尾块",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "271131832c64642e7bb479c2aea8219b82362dfdee337ac5dfd34601a353069e"
+    },
+    "titu.e1.089": {
+      "move": "前缀差保留连续性",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "d710ec437b2f943885f4bcc4de6e69a67a126cafc9719cfb994ec6fd99351fec"
+    },
+    "titu.e1.090": {
+      "move": "零和压卡降规模",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "1398973e3750dfaf030c999cb0758f5d8233dbc0f4879125213ca6a4f8eca965"
+    },
+    "titu.e1.091": {
+      "move": "差商为奇保证单射",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "f1ab233653e2350712b0769817bc88fb27381c34618913dde17e0e3e11fdc1bc"
+    },
+    "titu.e1.092": {
+      "move": "状态可逆从起点循环",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "1e76af9f9193ac53f0cfc70b790a0511f71bd6613860f7a9e6ff8ff45dcfb9f4"
+    },
+    "titu.e1.093": {
+      "move": "差的借位取值受限",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "67b925431412887c3813b5f0cb9bc58930a284711f83033225082917b7d27543"
+    },
+    "titu.e1.096": {
+      "move": "全系锁总和",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "9ffbf5c9ed138e26150714c97b42a2660964ded4f0dee67b5ec5997b13619305"
+    },
+    "titu.e1.097": {
+      "move": "和差平方消交叉项",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "89e776509ae6ca3e28d96b71d937f1bd11f4d60366ea7c3678196ae08a38b3ce"
+    },
+    "titu.e1.098": {
+      "move": "奇偶前缀分开铺满",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "d3b82ad81082afec04cec1ec35fdfa57c7dc496ac4c09111b762082d8fca4deb"
+    },
+    "titu.e1.099": {
+      "move": "余数下降保分母链",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "78de8583c2b76660e2dc0d0484884f5811b51339fefdb474041cfada0f6d04fd"
+    },
+    "titu.e1.100": {
+      "move": "连续平方的间距",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "d647e80ad45b5a44ab3ce5a6ee3ed5febea027dcdbf55f37d7069149349fc07e"
+    },
+    "titu.e1.102": {
+      "move": "新因子对旧项余一",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "b69a78671a882da4786d10ad32ae8f96d3706ce81c9001f9af8f0e7759de08c8"
+    },
+    "titu.e1.103": {
+      "move": "固定块长折叠求和",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "496ca127de76c93e05794890350c45c84235491d8728c3b796a7c2d0edd638e1"
+    },
+    "titu.q1.001": {
+      "move": "平方差逐层收二",
+      "span": [
+        4,
+        5
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "4e9adc473a7f1550b63a5fb7abea6bf8f908c8bd16b3f1dcfc319da7969c6990"
+    },
+    "titu.q1.002": {
+      "move": "局部根可重新拼合",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "e6a6d314ff98f7c20c0865cf6e667be5e470a0f95daf50b2553047229dd57123"
+    },
+    "titu.q1.003": {
+      "move": "固定一项消高次",
+      "span": [
+        4,
+        6
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "de72d20a78d28129efd165971b95eecdbf5cc797866235146952f8f92af1792a"
+    },
+    "titu.q1.004": {
+      "move": "四块拼图隔离中心",
+      "span": [
+        4,
+        7
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "26e42e9681005b11ee0a66a2ae587953fce63b04011b13d6b5af6ee94a83b1bd"
+    },
+    "titu.q1.005": {
+      "move": "旧幂和作新指数",
+      "span": [
+        4,
+        8
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "1b7e51134c3fe23462927e41df19b3ede0cca3fe0e9b739760bd266007a77e07"
+    },
+    "titu.q1.006": {
+      "move": "改权保持零余数",
+      "span": [
+        5,
+        7
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "3a0966474d0ee930019ea83ed9663fc5a66d12bc4b6838ed090a1b892d711284"
+    },
+    "titu.q1.007": {
+      "move": "链尾反接首项",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "e1a5a033cd0f8f7069b07c86c882d45cf21c60a905723ebea8e701e2558084e3"
+    },
+    "titu.q1.008": {
+      "move": "与最大项配对数商",
+      "span": [
+        3,
+        6
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "af7ed1a34e5d62257bf5c2e2d7220f82802689e0277fe7d80eea6cd149967b29"
+    },
+    "titu.q1.009": {
+      "move": "立方差逐次增层",
+      "span": [
+        4,
+        5
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "e3add007e163a5f935bbf5f3c71a394ffad732321f6c5deea4d35f300936db5a"
+    },
+    "titu.q1.010": {
+      "move": "根多项式转幂和",
+      "span": [
+        4,
+        5
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "3a521160bd166594930e38bdc4595d5c6f6e914cfaf5ac06c0eed1f051a462b0"
+    },
+    "titu.q1.011": {
+      "move": "商的余类夹在短区间",
+      "span": [
+        5,
+        7
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "a15a61427d58e46c5ed5b9ceeb20c8f954f0e551edb7adf9afb7b7ef7f300e8c"
+    },
+    "titu.q1.012": {
+      "move": "分配和差中的二幂",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "f8364f107e2c01a4fda21dc5e652ecd0b56bb3221d9d8fb77f2caf6e56c966b0"
+    },
+    "titu.q1.013": {
+      "move": "相邻差整除后继差",
+      "span": [
+        3,
+        6
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "bc2cb51df06e52a1d66c51c647d5130e210fe38b8f34b5cbcad6c76fe3d27ee6"
+    },
+    "titu.q1.014": {
+      "move": "换根保持奇性",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "0f55c81b5ff58e920a3a7fe8af65cfe6acabba39c2e96dc0c3c57c3e9873cf4a"
+    },
+    "titu.q1.015": {
+      "move": "大因子拆到阶乘内",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "783244292b4d291aa284e7a0c4b7e59dacf1c7944b90813e24bfc0bfe913214f"
+    },
+    "titu.q1.016": {
+      "move": "等宽区间纵向整除",
+      "span": [
+        5,
+        8
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "9dae8e312b3e3b95aba77cb1c19190d06af3d1287aa1c2d3772901b349d87a9b"
+    },
+    "titu.q1.017": {
+      "move": "重因子使精度翻倍",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "d02e39afcdb45f679c8fc35f7441e82ba49b1c46fb877fb75612991159ff0ce2"
+    },
+    "titu.q1.018": {
+      "move": "减常数和线性项",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "1fbe495c19f72153e118c031133a21ac3946de24c9ce33334a49f9f0e1442d18"
+    },
+    "titu.q1.019": {
+      "move": "模差平方只留导数",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "68e2bf327398b32b9e496809526c568478ce29f4b94ccea0d447bfa128a3d763"
+    },
+    "titu.q1.020": {
+      "move": "反序配位消下标",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "f7a57539edcae0a8dd1e3ba69b16c7d5894d59a2e97e39285311581d29bf7e04"
+    },
+    "titu.q1.021": {
+      "move": "拆两份中心组合数",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "d391d3e252784883423daf986168e8fa56ef89f184fca20f19f95246c67b68c6"
+    },
+    "titu.q1.022": {
+      "move": "平移只留一次误差",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "cfdb272ae6635b7afec967be088162272292882ef62f1847908216cfbb77acfa"
+    },
+    "titu.q1.023": {
+      "move": "减最大三幂再对半",
+      "span": [
+        5,
+        7
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "5112158a95c942b0dfd120d5f22b8a6b5ccbfbc177ca5ebbc3a43bcef8522ba1"
+    },
+    "titu.q1.024": {
+      "move": "分半配对递推",
+      "span": [
+        7,
+        9
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "c3c1c6ac1321c48e176a844f3ce4c6f738ca3cbcd84fae1cd1df5ad66595d183"
+    },
+    "titu.q1.025": {
+      "move": "降阶乘替换最高幂",
+      "span": [
+        1,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "50ea2a196371a3667af98904068a5b73ce9474dbecbf07f739555c592334042d"
+    },
+    "titu.q1.026": {
+      "move": "拆最大单位分数",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "b6a1428fb50027db8c6609dd133df217d0ed0476c0b50836baffd5be5cd9028b"
+    },
+    "titu.q1.027": {
+      "move": "补零后平移",
+      "span": [
+        4,
+        7
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "fccf43ecdba20333de26c3070a23d5407c313c5deabb8f8f5349a6a20b96e172"
+    },
+    "titu.q1.028": {
+      "move": "幂和按特征式递推",
+      "span": [
+        4,
+        5
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "5c04a02f533e0d5eab4b5ade604c9355fdf100c13e50dc16316eb578bfe29860"
+    },
+    "titu.q1.029": {
+      "move": "新总和选择旧余式",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "6fa37c5ef02066809f18535f20be89cc7ec72fc0e608fcfdb7fa3ab5b37ebf3f"
+    },
+    "titu.q1.030": {
+      "move": "整块补九无借位",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "d1a09c5e773041997515a8f39c15b1d77787f68ae77f961f360fa883dde24ddf"
+    },
+    "titu.q1.031": {
+      "move": "平移量吸收差平方",
+      "span": [
+        4,
+        7
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "3f40700bacf442c2bdf64f50e619c6c85a6bc015796f94eab9d7bd56e7e2fd79"
+    },
+    "titu.q1.032": {
+      "move": "先造邻项再补平方",
+      "span": [
+        13,
+        15
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "926a5f6e0acb178f7b4b6760ae277a62a89de185bab9b4f6c7713f55e8bb3881"
+    },
+    "titu.q1.033": {
+      "move": "局部路径可缩放拼接",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "e18cd3d1240d1de32449c1d54317603319d55a56ce35147c87faf32e6e9bdabe"
+    },
+    "titu.q1.034": {
+      "move": "固定小模排除",
+      "span": [
+        1,
+        4
+      ],
+      "focus": "暂不单列",
+      "proof_sha256": "5b5356afc12837e8e601d7d6a6ffb4438801cb4362b3519c803f453c08fbfce4"
+    },
+    "titu.q1.035": {
+      "move": "双向步长合成整递推",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "53a241621fef36dd36f45482f309a5ee8119e14027146d775893ce24d6b92a52"
+    },
+    "titu.q1.036": {
+      "move": "清分母后代根插值",
+      "span": [
+        2,
+        5
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "ad30a8e6189f024e7835b65adba3fe724e3235f805d59ec40c510d056cb3251c"
+    },
+    "titu.q1.037": {
+      "move": "两类容量各差一",
+      "span": [
+        1,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "5b8014da567e059b85cc23048f26c1128994cc7103be5e3b4faa431fc5104e5b"
+    },
+    "titu.q1.038": {
+      "move": "逐次平方只添一层",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "0add7020713dc2b239cfce8be2dfd5cf310d060b0659db2e387b21fd76b857b1"
+    },
+    "titu.q1.039": {
+      "move": "先造碰撞再找漏类",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "c2b1f36f648f09d3b052924201d33abfdc6e90ddaab2dfe26cfd257c4f432cfd"
+    },
+    "titu.q1.040": {
+      "move": "固定前缀调尾差",
+      "span": [
+        3,
+        6
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "8ed04d8835f147c6c0c196a01ad54e7f198c61c5536ac485f7c9e0ec7eb4ddc5"
+    },
+    "titu.q1.041": {
+      "move": "同余坐标给等分点",
+      "span": [
+        1,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "c59dd6f8a24e22e557eb5f356a3c2bac923edcb825a8ec5647c147b774ece098"
+    },
+    "titu.q1.042": {
+      "move": "全排列分位置求和",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "312f6f351bc63b6d0007b1394cc21072e8610e5e8745a06fa3ed653656959292"
+    },
+    "titu.q1.043": {
+      "move": "换序只动一个前缀",
+      "span": [
+        4,
+        7
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "16d478e4eac8c0dfff53f884c4cca1938218f6fab80d025551bb869d66925d0d"
+    },
+    "titu.q1.044": {
+      "move": "用极差反选模数",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "9aded13075b857f377cc0ce43a918521e7dad1cd9b9615b64c7552a3f0798c90"
+    },
+    "titu.q1.045": {
+      "move": "折返到合法下标",
+      "span": [
+        9,
+        11
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "8e8b8422793cb1b59dae3d8f840a687e23e107748c274d7d25c6780823c717c8"
+    },
+    "titu.q1.046": {
+      "move": "连续零和块保序",
+      "span": [
+        1,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "69c63bf6a4e9f9c366a745e0e7eaa3579cdd8e104f7ad26600c5213e2b339a3f"
+    },
+    "titu.q1.047": {
+      "move": "余数按二进层分组",
+      "span": [
+        2,
+        5
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "457102d4f3ba282074b93c3e030f9390e54772eca2cbdfe83874851ce0b0b332"
+    },
+    "titu.e2.004": {
+      "move": "约去公因数再提下标",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "623a288a45a55c7f25721601602fef379df4ffe9ba5d1b384501f930d693f161"
+    },
+    "titu.e2.009": {
+      "move": "同余缩短辗转步骤",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "暂不单列",
+      "proof_sha256": "f6614df89f864ea5dcfe5ca9bed622655a303213d3d974ca0a2d5d1a3a0f6ad7"
+    },
+    "titu.e2.012": {
+      "move": "负一经平方变一",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "0ee8ef9a8735c8fe874e828a076910913d83c1cf90b8f275d3b732b34ffc3cba"
+    },
+    "titu.e2.013": {
+      "move": "零余数不再返回",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "136f617a1eeedbd6cf06b9b14d5d59f61ecacad7d3a5b201904e917f9aaf83ab"
+    },
+    "titu.e2.014": {
+      "move": "相邻差降低下标",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "8b3ccd17c47957406397cae048485e5a03e0f0b51f10404b1ebcb886d7ed9e9d"
+    },
+    "titu.e2.015": {
+      "move": "阶乘吸收短距离",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "ac8fb8fd96e31765f140261081c89add2b03b7198ca899098c058b70b14c7434"
+    },
+    "titu.e2.016": {
+      "move": "按全部差平移",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "929817aa11f7324b2d667082475d3fd1b1e7e551832e4f6b7a27801c3c7a0db2"
+    },
+    "titu.e2.028": {
+      "move": "单调比较缩小枚举",
+      "span": [
+        2,
+        5
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "1d44f9eee21d07f20241a8532188752ff235084ac79907a706e8868f3514f338"
+    },
+    "titu.e2.029": {
+      "move": "组合恒等式传递因子",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "2bfd7dd65db72454c6c2f2acce5182a1ffdaf0b4e1eaaba0558a19e7e5a4ce6d"
+    },
+    "titu.e2.030": {
+      "move": "两个模数分别配对",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "b41fd98e9eeae21c7f6e98d1b3e683978fccf606ba1652470c694598c0daf355"
+    },
+    "titu.e2.031": {
+      "move": "多项系数吸收阶乘",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "3f9033ba8bba735bdda36946b0fec15acacf26827754ac9f2d55276360d9bf1c"
+    },
+    "titu.e2.033": {
+      "move": "乘法置换余数",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "5b0052ad862c6ee1c17c1c2593cbac868e4faee0fc5cfc9cc2864b378a2019a5"
+    },
+    "titu.e2.034": {
+      "move": "直线两侧换序",
+      "span": [
+        1,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "33f5b4417c4234893319fa2e8d749ae7d24f844131c0ca9ba9d09a0860431ad8"
+    },
+    "titu.e2.037": {
+      "move": "指数除法后保留一次项",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "2beb568b4fadd7a8f02a4438e9d98b06186c0831bf6ea5e41d3538c3343fb15b"
+    },
+    "titu.e2.038": {
+      "move": "补因子化为同底幂差",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "e2c67e9ab6723e0d7af2b3c6ef16d25015b67f11277358f8239f0ad3b66c0748"
+    },
+    "titu.e2.041": {
+      "move": "特解加齐次解",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "暂不单列",
+      "proof_sha256": "e7979655a25e0f23075f7f94d18f0d1f7b50bd560a7452135aeac251e780e79a"
+    },
+    "titu.e2.042": {
+      "move": "先选唯一有界代表",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "b03d6cbbad16ce30a933b081eb066f98bf9226ac50be64358a6a854a897c0c2b"
+    },
+    "titu.e2.043": {
+      "move": "每个余类预置代表",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "97d06b8addf7ad5dbc5103e6e11d8403b75c56f11873dcb7cfa447e2af0b565d"
+    },
+    "titu.e2.045": {
+      "move": "公因数由有限子集取得",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "952450e72c100539ff1306226858daa06e9f45001ebd6432bdbe6acc9fb8cbab"
+    },
+    "titu.e2.047": {
+      "move": "互素拆出同次幂",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "26030810b3e1b0fb7d8f2a6c61cc511f2c116330f146d754aed23659fcc6118a"
+    },
+    "titu.e2.048": {
+      "move": "模目标平方锁定赋值",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "261fa83fcbf7b4484c4fc1aec6cbd93e187eeb32a9ebb15d1e0b77389e9bf5b7"
+    },
+    "titu.e2.049": {
+      "move": "几何和拆互素块",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "93788a53747f75ed68927761c590b96ec6c764af8c732198380c0186b1256b21"
+    },
+    "titu.e2.053": {
+      "move": "加同次幂配平方",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "0d7740743f6bb72043f70d64dcda8ca849a46b416d4813727e9c3c71830bd7c1"
+    },
+    "titu.e2.054": {
+      "move": "相邻互素拆四次幂",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "7956448f46d9cae5cd93e0e078440342a6c931da2718864ebb56238d8088c7c2"
+    },
+    "titu.e2.055": {
+      "move": "平方直角边约束参数",
+      "span": [
+        4,
+        6
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "3c750010e198ee48360279071f8a8aadab5f4c2a6285c0e5f56045217ca3f3ba"
+    },
+    "titu.e2.056": {
+      "move": "本原参数分奇偶",
+      "span": [
+        4,
+        5
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "7d7b99095da94c63a34ab9a613446e0fc775d25afbbbfe35aeeb84d29ff23527"
+    },
+    "titu.e2.057": {
+      "move": "公共二约掉再拆幂",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "0c630f711b70fd4cbc0051ed00658374282fbb516f8e3ad690208cf81be26467"
+    },
+    "titu.e2.058": {
+      "move": "视平方为未知量",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "f62a90cb0047314723fffa158f146ea376e4d5897fca5a986fd25c16211093b7"
+    },
+    "titu.e2.062": {
+      "move": "首一式的有理根",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "f3fd5b0aeef6ec8271a2f641df7d39ddfaabc63150e39b52b79158b6b0d364e5"
+    },
+    "titu.e2.064": {
+      "move": "配方迫使两两积为平方",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "7a7b2a94e998dacd2c1c97d1f6ca335697115e84e155bf2fd6d1164cfb5a2466"
+    },
+    "titu.e2.065": {
+      "move": "逐次消首项",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "f3a9335c01175b61b4cbf9e03991c8ee11e459a3981deddf59e01adcd86bb26d"
+    },
+    "titu.e2.066": {
+      "move": "三个基本对称式锁整性",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "11c3dea2bf8fd484a4c40428e14fd5934b99535a529b1e004548481a85aee476"
+    },
+    "titu.e2.067": {
+      "move": "交叉配对乘积",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "629660340f3349201aaa9eb4f3d0666c295f848b39cfc7ceff1bbef89e6f8be9"
+    },
+    "titu.e2.074": {
+      "move": "有理数间距下界",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "29aa02bf650a75f807ecb7e2b77553d9c1edbd736f073b93447e3b1a6f314587"
+    },
+    "titu.e2.077": {
+      "move": "参数自带最小解",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "924cfe1dff7c18495a84c774ad8e1d02809a1ab38c0b80b41ce273840a8e1641"
+    },
+    "titu.e2.078": {
+      "move": "互素乘积拆平方",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "761971f490ea7a207b2590defe4ee914f887577510ac98d9914bace9607c2cf3"
+    },
+    "titu.e2.079": {
+      "move": "夹在相邻平方间",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "019b6932abbedfaea56000f1a44bcea00b2d52695dbbcae3703d49e423b85762"
+    },
+    "titu.e2.081": {
+      "move": "最小元间作商",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "e5a056b7c980f04a1a3522b459e5c37986992ed5ba33f199b223aeeedfaea716"
+    },
+    "titu.e2.082": {
+      "move": "解列模小数筛下标",
+      "span": [
+        7,
+        9
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "7e176eef2686063735102478aca434d558b254987c9ab8a91b81d48681eba4b9"
+    },
+    "titu.e2.083": {
+      "move": "造固定差因子",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "0d36910155c0a41a55f9aa691605f03780a108c93010a4798c89895582d4cd89"
+    },
+    "titu.e2.084": {
+      "move": "让三项共享一个参数",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "74842381d4f5bd6c2d659ea6c1fc62cb664b1b39e081c9c40398ec975a4685bb"
+    },
+    "titu.e2.086": {
+      "move": "围绕平方造近等因子",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "de197f0b9cd0737ec3af6884a2a0488e5777addb2d2af37f507999a0a966f7e0"
+    },
+    "titu.e2.087": {
+      "move": "负范数换正范数",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "89a09ecf55cc625c0380f98e0c41db2e4f7261157de39df51552fac5b918f612"
+    },
+    "titu.e2.088": {
+      "move": "移项后分成两支",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "6f05b7bccbb25e995dd1e7e4707cd4ac3a5c92dcda0e5e273e299d01485f43cc"
+    },
+    "titu.e2.089": {
+      "move": "只筛必须为纯幂的坐标",
+      "span": [
+        4,
+        6
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "b718dfc5794b6cec63b91a404765ae1cd9ecffc71e520ff51a8f902e8005fb36"
+    },
+    "titu.e2.090": {
+      "move": "余项非零按大小排除",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "0436d3c94dd2cbf3f1c9adf6e752759c045a4a1d3795566fc941b2541013a146"
+    },
+    "titu.e2.091": {
+      "move": "让相邻数共享平方项",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "166ddd1593618cb5b849450af8058451caa59e1c658ffa5fda81e283e6d7a1cd"
+    },
+    "titu.e2.094": {
+      "move": "倍数集合互斥",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "d6945ed226d04a85b04f583e0d43a65d27b5dd8819a79a385f6bf17168019534"
+    },
+    "titu.e2.096": {
+      "move": "上半段必有倍数",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "fcb833f953f9b29b704673bf64ddbe3fbe5848a5fd880a1172b0d0db390235ff"
+    },
+    "titu.e2.099": {
+      "move": "按末项大小分支",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "aed142ea4e21c3bc8fec70f35181ae5d9964fffcc9e2c2d0b60757370030939c"
+    },
+    "titu.e2.100": {
+      "move": "约分后差与积互素",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "1d35b194a5bd0ae91c134976717af14355acd56319eb8fb080b597a7e6b583c1"
+    },
+    "titu.e2.102": {
+      "move": "整除条件先消一元",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "464e3de09adcb842094d0a3fe4125ccef187e9700027f690ddcdf8adc2aa49d0"
+    },
+    "titu.e2.103": {
+      "move": "只看最高二进层",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "0e7bd7a0dcdd581adf557f0a939a08e78c043ace1471e7de610c21f081740a94"
+    },
+    "titu.e2.104": {
+      "move": "分组计数后消下标",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "ecdbcb6aa6c2f62af3da0012d0a979842d52042c2a3f6442bdd63d1626eae000"
+    },
+    "titu.e2.105": {
+      "move": "部分分式统一分母",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "130350b9d58631e3706e2cf36cfe746779a6c92f5ea5cc81154a344e6b9253a4"
+    },
+    "titu.e2.106": {
+      "move": "下标错位提公共因子",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "179a944d312baa4d8d2e695bd8074a71a062907f165c03410c3cca370b1b6570"
+    },
+    "titu.e2.107": {
+      "move": "行和除以项数",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "c12511bc6ef0f37fc1b4044c4beebfd555c62caeeb5a7864a9c218898d63e61b"
+    },
+    "titu.e2.108": {
+      "move": "插值比较最高项",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "4d830ed52877851ff2e9be78fb2a994075e75cd37b84abd8d112925147029311"
+    },
+    "titu.q2.001": {
+      "move": "裴蜀式升幂",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "9b1721ee799d2e2a35c0d382de36b0b5be106ac08eb0761e4fac895c70d9e609"
+    },
+    "titu.q2.002": {
+      "move": "通解平移抵消取整",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "9de8d6cd0879bc8a0c42d9fe69f0e40c233be2946a6cf7088cb62962e2b7dd8c"
+    },
+    "titu.q2.003": {
+      "move": "约成互素比",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "2d8ea11051b4820d647abc1d319086b71d9da8f7d07ce29c9e09c60065ec04ed"
+    },
+    "titu.q2.004": {
+      "move": "交叉分子有最小步长",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "aa0e62d4ec959c7d735a8ff46cdb67c9ecec3727aca2a2515e3e0864bd004501"
+    },
+    "titu.q2.005": {
+      "move": "指数公因数造模数",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "34d3661fbdbe7dcd97197258770846b7ee5d101e17831e16a6cb6f122dad4c22"
+    },
+    "titu.q2.006": {
+      "move": "逐问提升已知模数",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "6c35fff2148dad28149e4f3b0d22ad647b793324dd76d760eff009fc7b5514bb"
+    },
+    "titu.q2.007": {
+      "move": "以旧项作模看后继",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "2dd0792ba0cab10e3b28fc0cc0b3f1ae7e143ba14501f8840cd2517eeba32d54"
+    },
+    "titu.q2.008": {
+      "move": "互素乘法保余数",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "7d85739d4f1599ba8f0d4bf588ad9663492dbf978c4bf49663895287c1c7696f"
+    },
+    "titu.q2.009": {
+      "move": "输入换成函数值",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "ea8376333fd287eef81a4cf4194171b57a055952be77bf6f20c202af8a7c6976"
+    },
+    "titu.q2.010": {
+      "move": "不同层因子互素",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "4c09e41407133edcc93a121426a2b97f9e493a1c24ed250de994cbc23edcf424"
+    },
+    "titu.q2.011": {
+      "move": "裴蜀展开消公因数",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "ab2a081ce3a585a224bbbe6c8321384c6110a19b210403374d2baddf52c6666f"
+    },
+    "titu.q2.012": {
+      "move": "补首项后按乘积平移",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "9de07eabd3764062fc052535697743b4c95b969c13e3db6569310d04025e8bd9"
+    },
+    "titu.q2.013": {
+      "move": "邻边共享指定因子",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "b34bbf2d6e9a923bcb1f4b3447fbd9f78b791e20e7b7a01eb6824bae9e66c26f"
+    },
+    "titu.q2.014": {
+      "move": "按指数含二次数分组",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "6aeb799484209a9203228724aa07bda9387c2f39aba1bcb567ea46763ce2074c"
+    },
+    "titu.q2.015": {
+      "move": "共轭控制逼近误差",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "32431027c8fd8b402511631be6c0ab89a0806eab6097d31660f7979529f9497d"
+    },
+    "titu.q2.016": {
+      "move": "有限步长保公因数",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "b1f0ad018a805976bde77ad7c47fde28c23a49865fa13cd5529868d5bd94db86"
+    },
+    "titu.q2.017": {
+      "move": "总界取等逐项取等",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "51eeb2b6c62b6c5fa9e1e268f03a63bf407ddcd3fabe0a69f57f7912d14c18dd"
+    },
+    "titu.q2.018": {
+      "move": "两最简分母对齐幂次",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "b09677a3bf4ea7d56849dab21c13c66dea02df44e0b8c4a40c4c573129892d7b"
+    },
+    "titu.q2.019": {
+      "move": "拆幂后比较间距",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "9df20ae6ee922e2dda45cd8ecd232836b5ca95abc7ab34b07ab024dd7edef1c8"
+    },
+    "titu.q2.020": {
+      "move": "约成本原勾股组",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "df6630a539dea4353881602f98278db00c7dfe976ee516c18dc6cee2068a39ff"
+    },
+    "titu.q2.021": {
+      "move": "固定素数幂数因子对",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "4ff0072209299648b65ec6d734a5e0972bd235a0be5599fa0e0efcf3fa13289c"
+    },
+    "titu.q2.022": {
+      "move": "夹在连续高次幂间",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "0d8f9c11fcc70ec9bd5a79a3cf1227d894c74201c265e05d1a3dd2b04d0e576f"
+    },
+    "titu.q2.023": {
+      "move": "相邻奇因子分配平方",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "56fbfab7be22245ccd5a11337534f62905ce0b0967cc70f3eb4cf5fe057c36d0"
+    },
+    "titu.q2.024": {
+      "move": "交换分母验证积整",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "c169e8d66d9497f82f1b4c871bab70f9a40e2c55a000c22d721bdd2231e38ebf"
+    },
+    "titu.q2.025": {
+      "move": "乘积满足首一方程",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "846209510a82e076107dc31a1dfe4819532006b56e476c8af56446d32a3db505"
+    },
+    "titu.q2.026": {
+      "move": "两个单位值卡住斜率",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "f96fe8f0d6d795969c1f510e888fe4fb042a3a2efde2b2b63bfa296e228a0046"
+    },
+    "titu.q2.027": {
+      "move": "二幂分配到相邻偶数",
+      "span": [
+        6,
+        7
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "30a74f12bf352d4343d549bc08f96e7ed5df07110a3a221291fcbf467b47439f"
+    },
+    "titu.q2.028": {
+      "move": "有限分母限制点数",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "6b4e59d1614a0e8938d8d0ecc9190a0129dcf4aa8564efefd2ac51cc4768bc1e"
+    },
+    "titu.q2.029": {
+      "move": "偶次幂同时满足两整除",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "b33b0b4972e49422e953536d9f7c49b89ec3407c10abf6b917845f29636e2977"
+    },
+    "titu.q2.030": {
+      "move": "商占满短区间",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "ae68bc1ed4930654ccdf44ba3becb54bb685eced703137fafb014e3252bb415a"
+    },
+    "titu.q2.031": {
+      "move": "倍数代入锁函数值",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "ff5961e1c26622eb4ec956c65c391172fdc022124b0bf97cc2377392b1065469"
+    },
+    "titu.q2.032": {
+      "move": "平移拆出互素双因子",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "70b5066c195bf66f3956ed9b11d961e5f2b22c77753d5fa1ed5fed52d69387fe"
+    },
+    "titu.q2.033": {
+      "move": "并入一项只损失公因数",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "6f3f737c2667722890cb5379f42efd8b2337863ffcf5cde052675ceb1852449a"
+    },
+    "titu.q2.034": {
+      "move": "上半区占满反推原项",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "dd87dcb1bc0091ff22ee494749d85d2d317d12c1632cdd87bc00acc37106b44a"
+    },
+    "titu.q2.035": {
+      "move": "插值误差同时受整除与增长限制",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "1ef5197848c037da2139c9706e3047425430ea1719a94cf96e7c32f6e16c3a11"
+    },
+    "titu.q2.036": {
+      "move": "中间位置给乘积界",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "87c7bf6a869060cee2ee1ddaa59ec4563747bef1219786f2380525e88861f095"
+    },
+    "titu.q2.037": {
+      "move": "短差乘积吸收共因数",
+      "span": [
+        4,
+        5
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "fb12d1ddb3ad855bb0960d1b412ebb3f02db5f905f9a0cbe8aa38314ca787f48"
+    },
+    "titu.q2.038": {
+      "move": "缩放分母后消公差",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "9468ad5cd23036bcc9392b5b634cfa05f0d5916972633462e43ee9dc57bca5a7"
+    },
+    "titu.q2.039": {
+      "move": "取倒数变整等差列",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "49bf883beb090661554ad18ef7300748fe832d249cf722b3c807b3f254dce369"
+    },
+    "titu.e3.003": {
+      "move": "滑窗计数只变一步",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "c7cc639016db872256690a9e1296f15dd963bbe3b2ff966b73908aec4fb49d06"
+    },
+    "titu.e3.004": {
+      "move": "指数增长甩开等差列",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "a6da7ce591a5a374c5bd46beb262e0f1bfb9f13fbb7b4177249c223de4a15e4d"
+    },
+    "titu.e3.007": {
+      "move": "幂商配成平方差",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "5f2274a328a2e65e485ec123a5413d6ea816ff086df4fda1e3075aa2bd047606"
+    },
+    "titu.e3.008": {
+      "move": "指数分层覆盖小因子",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "005e6fedff89355f819221c4a2224db46961c756459d3e4c7a1d4ea86f0a47b1"
+    },
+    "titu.e3.010": {
+      "move": "旧项作模固定后缀",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "8d76212c74a4179dc7ba6c00097a5831f925ac7efee28d0afb85d0ad7c9a3a79"
+    },
+    "titu.e3.012": {
+      "move": "下标按二进层选因子",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "b2438760e2e4f0cc5d29887eb1928940e1a3d22562247f62beb7840845f0711d"
+    },
+    "titu.e3.020": {
+      "move": "先定较小素数界",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "bbf416abff041f54aab52e90b5e5eb18c8f585fc8eda7aa0a5c6a396e3bfa4af"
+    },
+    "titu.e3.021": {
+      "move": "交叉整除限制大素数",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "138d9576e87b213c3a6472db1d2a05d79b3b40cac5445288f56c550cba20dafd"
+    },
+    "titu.e3.022": {
+      "move": "最简比还原四元组",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "18a67cc77076dc59040066ac6cfa4c614b6fa076cc2dffa9d663b45c1dfd62da"
+    },
+    "titu.e3.023": {
+      "move": "和与积锁住二次式",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "050fb613b48c04bcfd0683d19e0254c056dc372d4b05cc5e09a975c4db4ffc5a"
+    },
+    "titu.e3.024": {
+      "move": "对称式锁住三次式",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "6f4c40537df810608a7fa2c002356d329dee2f36ee92989ae51647019e839de6"
+    },
+    "titu.e3.026": {
+      "move": "和与平方和编码无序对",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "5bd931901e17cdbca28c39a812637c2bdde34ef689c2db1b49f38bc6bf9181ef"
+    },
+    "titu.e3.027": {
+      "move": "递推差交替变号",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "82abd3ff4f5df6629e1e6d5c473b5c54e34f51b3b74203acafb96e849f61e03f"
+    },
+    "titu.e3.028": {
+      "move": "远处重现迫使局部峰",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "9f82c309ca10a677049570c3bfbedc36374cf21ab70a89ddb6bdfc65de55fca4"
+    },
+    "titu.e3.029": {
+      "move": "峰的左右各复制一次",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "4e67cdae6ada677b4acf98ecfb2c6575dfc4897d227edba8b2f21a1d4a65f72c"
+    },
+    "titu.e3.031": {
+      "move": "合数需占用小素数",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "423c99ea5ef09fc9219c33a7eb3c3a687295417e8d1414da91f943bd6578309c"
+    },
+    "titu.e3.032": {
+      "move": "因子平移后回代",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "55f9724b6f82f9ca0d4ae5c31cb96059368fb5f8c79614a9ca70e2a28a3ea2c7"
+    },
+    "titu.e3.033": {
+      "move": "最小素因子卡平方区间",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "7d908adbeb9264d2dd96e8408d93db925957cac9c36a6d44d4de7aacd631399b"
+    },
+    "titu.e3.034": {
+      "move": "最小素因子与余因子分离",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "71e2565e3212f85ea86fe0a9b844e889559fe36c393dab8dcfb3fad2fc7e1910"
+    },
+    "titu.e3.035": {
+      "move": "小模根向短区间搬移",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "0a86f29092c47758c6aeb397e91be2004d7007c4bdda84bd11fc209db0ca7dfa"
+    },
+    "titu.e3.037": {
+      "move": "大素数只落少数位置",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "20a303b2f666d71b28a51df6ea74e7ba87f911e339449a049d85c857e87ce65a"
+    },
+    "titu.e3.038": {
+      "move": "同余幂族保留素因子",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "40485898be7592b9cc144d9c669f63ff657a97961be10b91b7895085d178aebb"
+    },
+    "titu.e3.039": {
+      "move": "阶乘吞掉全部子集和",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "9ad94518d66f27de33897350d109366cb018c36923fa88771198b4b2d816aac5"
+    },
+    "titu.e3.040": {
+      "move": "子集和平移不增长即不变",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "ce718bd553fd37fcf221b27b1933484f0fead017ca9518282549bfc5798d3541"
+    },
+    "titu.e3.041": {
+      "move": "定项数改成成对交换",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "a39153b3693df29014b43296445e0c89cefe906977b996459b5c7c2e23d421cb"
+    },
+    "titu.e3.042": {
+      "move": "凑素数幂测试相邻差",
+      "span": [
+        4,
+        5
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "d8616fe02795f0f11cec21d3758a51c7d807a4c3186520ce55e528fe5c4ffb56"
+    },
+    "titu.e3.044": {
+      "move": "连续下标生成整数尾段",
+      "span": [
+        4,
+        5
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "a184966670eb87cd6d1e3072f816857c06a0a9cbe44a7e038691c7622312c3b2"
+    },
+    "titu.e3.045": {
+      "move": "最小未用项限制后继",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "b0925e8ddeafbe54f4920ae342dd71316fb8de16c3746e0a33fcb9d2833d3e51"
+    },
+    "titu.e3.052": {
+      "move": "前段遍历小模余类",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "7d1e666ba7f20cd51fe460efef884d35b5df26e6cdc9cf05f233e3b2ac37f108"
+    },
+    "titu.e3.053": {
+      "move": "素数积减一找新因子",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "34f849a5bec6f4124099b6626f1adf84b2e1e3d628fb59561aecec48e6602a53"
+    },
+    "titu.e3.058": {
+      "move": "旧素数积反造新类",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "a219e61d36f824ad415afddf73caa7a45736db186dae6da42b15c38689ad1ae7"
+    },
+    "titu.e3.059": {
+      "move": "限制两个互素邻式的因子",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "4d2ed4ae9ff8c7326f0f6a03bd633dc2a7b0030e7692587efe60410e0fceb6a7"
+    },
+    "titu.e3.061": {
+      "move": "指数表计数压过增长",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "f3679ed1dc185cff8396f33f5947e5b393ac549e87fb35802817356904a4b360"
+    },
+    "titu.e3.063": {
+      "move": "成对消去分母公共素数",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "c9e69cd6df6d491581d50963ad1e01bfd13eda71ba266577b1d3b66fb1748a73"
+    },
+    "titu.e3.064": {
+      "move": "先平移再按步长分组",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "66c2cbebdd63ff253627bde42618190a5337a57c4a226e3aa4137ccb04bd8bf7"
+    },
+    "titu.e3.065": {
+      "move": "选导数非零点排高次整除",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "82d40a503b4df7e23b0306b06eb601eab5166eb36ee2e508ec45bde629999d7f"
+    },
+    "titu.e3.066": {
+      "move": "同比缩放取平均",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "9a5b911c03a67a7a354a165b152b263f3e6fb7ba0a4cd4188a4c5465905d2481"
+    },
+    "titu.e3.067": {
+      "move": "平方间隙卡住倍数",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "9b6ce53abeae82deb4d2c20967e19c40c596300f2eaf5d80a093ca774810daf7"
+    },
+    "titu.e3.068": {
+      "move": "第一次越界锁住前段",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "0772dded0f39e6c2a8b4d3637d2eea8afaa883b68d92a68af6c8c0cc809e48ef"
+    },
+    "titu.e3.070": {
+      "move": "非零模根给互素碰撞",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "8c86e8f05c4f7e7d01fc1e786d74ec89b0534cf2d2d0b0722b735d815c223f96"
+    },
+    "titu.e3.071": {
+      "move": "非零模根移至阶乘前",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "e9ce3a69398f0b94124974aa6904b2dd063b699ff70713fe6a3e2d52a5fbbb54"
+    },
+    "titu.e3.072": {
+      "move": "以短余量约束大素数",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "47cbe2b76fbd6d61615caa650ae9c5b5430a151966532fc706f7c1ee55d2351f"
+    },
+    "titu.e3.074": {
+      "move": "按素数大小归纳",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "c4637ddea1a628746ac01a8104cd5e7f320f0f658c3c9ea86633d03b12e3d137"
+    },
+    "titu.e3.079": {
+      "move": "尾和换成可求和上界",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "fe671b48d063546d299dd90efff5a33b7ca716d7b71cc53d892ec780004e2bd5"
+    },
+    "titu.e3.081": {
+      "move": "奇素数间距下界",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "b71e817f3c3f4dcf62558c2e370e965fece73bd1063cee71c814cb242f287a06"
+    },
+    "titu.e3.083": {
+      "move": "共因子必须整除小差",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "e4c4eb01026b9b3209ae8dc211510126750790571c051311910f9f58f9375937"
+    },
+    "titu.e3.084": {
+      "move": "截半制造平方",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "0237a7223d04aec5d721464ef42728f1a5bf669f30a76e9c1f8935e8d4a42b32"
+    },
+    "titu.e3.085": {
+      "move": "禁用小平方迫使底数整除",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "9036660d5931b8169d84f21fd0736f0259c26605d28333944435cd50d5c24f67"
+    },
+    "titu.e3.086": {
+      "move": "小素数被迫整除步长",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "b2a3555265416d785ee78c054fa5a98649df810ccd5365873687c96344b9ced9"
+    },
+    "titu.e3.088": {
+      "move": "互补因子配对",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "44fc7195ed4ca9902fc9ccbad154cf4afa9f83cc2a498b56f52b31f8e8439fd6"
+    },
+    "titu.e3.089": {
+      "move": "互补因子模下相消",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "55bc14a0a342bcf3be40ce9a22246d83c8bcc7708b9ede21f153fadecd9376d7"
+    },
+    "titu.e3.090": {
+      "move": "倒序改成倒数乘积",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "5671f162e584837238e8eeb8635f16ef46ea8cc6935e99ed99141e9a0c900b5e"
+    },
+    "titu.e3.091": {
+      "move": "对角与非对角分开",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "e57a9a2c78a9f071601c7479ea5f16b6a1520c90bcbb1b67dc54a206e9555208"
+    },
+    "titu.e3.092": {
+      "move": "变换生成相邻符号对",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "f22c4c45276dd21a44dfa39e5dd88329b50d4e928c6b66315ca8e52544fb6463"
+    },
+    "titu.e3.094": {
+      "move": "逐项变动控制平衡",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "16d24453f2227611e6ce36621f067b6c0cee0808a3a0c5e092681b3ab7ddb1bd"
+    },
+    "titu.e3.097": {
+      "move": "因子对合的固定点",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "65fa02417e3656f258913992f230ebac1dc06cf7e90bce065af1be75f781494a"
+    },
+    "titu.e3.098": {
+      "move": "同积恢复指数比例",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "081cac8bf73e764bb12c7493a92a4dc75104324f3a01113b63695f8df2ccbea2"
+    },
+    "titu.e3.099": {
+      "move": "素数幂分块估计因子数",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "d91402b38a07e98ef944ca3f0c225ded370dfad90fb45b6386310ca05c9b18f5"
+    },
+    "titu.e3.100": {
+      "move": "新素因子突破旧纪录",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "006ecded8a1ef04c58b32c4355dfcf14e0f06f5537e4c781d9406b77881a2fcd"
+    },
+    "titu.e3.102": {
+      "move": "积性卷积先验素幂",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "f444da6bd3282de7f45f0530bf4bf951363a4c00889b93204e4a1362d8c2f3cf"
+    },
+    "titu.e3.103": {
+      "move": "仿射变换化为乘法",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "a3cc5a05f6100426167e1fd92b64f8ae0791176b5867128342cd223a93167efc"
+    },
+    "titu.e3.104": {
+      "move": "整除序刻画素数幂",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "930f7ac3492ca463faef8265d28c013463ed1a8a91ecb49ce01aed57e9ee1408"
+    },
+    "titu.e3.105": {
+      "move": "按余类重排素数",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "d85192d091e4d65cdf9685dae8554d1914c14d3ba605b93bc1beadd9dc16f288"
+    },
+    "titu.e3.106": {
+      "move": "下界传至反复迭代",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "acf3f19eb8846560b224dd72f14e4a92171e8d1b06cb4a9cf612f1401511c7b7"
+    },
+    "titu.e3.109": {
+      "move": "按互素部分重新归类",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "d181c493def940b37ba35c0fefbd9036baf63182ff4a7fcff8f2e4f18fb54363"
+    },
+    "titu.e3.110": {
+      "move": "容斥后只看奇偶",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "5e0df55306dfe44a64b53e8494a6f07802626dffcdb9be4342e348c19096b5a1"
+    },
+    "titu.e3.115": {
+      "move": "按公因数分层计数",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "b985f21ed607687efc48b9d4da4363fbcd1e2113065c2bc066043ff071612c77"
+    },
+    "titu.e3.116": {
+      "move": "两次取整作区间指标",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "ae5ba140087b9ae9527d5ffe8ac93d57c89c0f8ce762939e457efa0afdbdddd9"
+    },
+    "titu.e3.117": {
+      "move": "分拆按首因子归纳",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "0bf4e5309e6d8349db0a8086b912372d1ad1bcd28617ee08e3ad5051e6233dfb"
+    },
+    "titu.e3.118": {
+      "move": "逐个费马因子查贡献",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "9040d6355930233247e4fc537f332e1e78c0e5a95cacd1da83e99154bef89c7f"
+    },
+    "titu.e3.119": {
+      "move": "用小素数补足指数",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "6bcbf49e23e38d1e749940d1692f1f356f07fcac087c54b30ca5a87ddc26885b"
+    },
+    "titu.e3.120": {
+      "move": "同一目标调整素因子",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "35b76d7d2b37b016fa0f197493404315def6fb5f5cfeb0a44638244925137a81"
+    },
+    "titu.e3.122": {
+      "move": "逐素数消几何和分母",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "6e6efa2aabe8fc498faeb31c42e3caa0074afdb78ae16f17f0b8694efa049e33"
+    },
+    "titu.e3.124": {
+      "move": "正负计数差作卷积",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "cafc9641d3e0e736bb7a1f8833df7d24a18987b401193dddc4a929d6dcda6d3d"
+    },
+    "titu.e3.128": {
+      "move": "每层记首次出现下标",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "d6044b2a73adc8a270ea92c6f0589d87faae49bfb34b2f06236bb7e19ebd08a1"
+    },
+    "titu.e3.133": {
+      "move": "好集合超过半数平移必交",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "b4c2cb7f1e24338f55c8b89a434d446eb8e1eb9ea81acd6afff75003c5ec2090"
+    },
+    "titu.e3.135": {
+      "move": "四个一组限制好数密度",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "1e7a640772b6965a2d7c77c6d586046b3bb8ef26e9523e463585300ea668274a"
+    },
+    "titu.e3.136": {
+      "move": "固定小素数再筛大素数",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "cc77be37bb3aec2e357803cec3be43398e7b37140928ea2e6c514caff4249a69"
+    },
+    "titu.e3.137": {
+      "move": "有限旧和同步延拓",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "3d12a9bfaa6bbcbbfa2823d84938c45c5bb2b79a862fa0541366793c292cad2f"
+    },
+    "titu.e3.138": {
+      "move": "固定重因子与自由因子分离",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "11472ff20dafe3d0a221a1922fb9c7dda23c8db67f42aa673feedd7baabc2f69"
+    },
+    "titu.q3.001": {
+      "move": "抽出指数奇因子",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "87477298520e60f23b764171e5cc81fc906c0a7d4d895569354d2336e22aca81"
+    },
+    "titu.q3.002": {
+      "move": "配成四次加四倍四次",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "759ad8c892f4998583bca107f1975edcf519a2f030c158b13f7e702d7cfc38a6"
+    },
+    "titu.q3.003": {
+      "move": "变底后重用指数限制",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "4e3add1aec8976b02f8b1a807ff12f50c401341758b7486b4927f96a85e4f173"
+    },
+    "titu.q3.004": {
+      "move": "指数按小周期分支",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "8ef2711234549c530e69c1f476d45efb9aa784691558378f77957409a3b853d8"
+    },
+    "titu.q3.005": {
+      "move": "奇偶迫使二次式分解",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "98ee96541927267509ae3fc1decb5b7f8a515470ebf60db69f96539b11d74d5e"
+    },
+    "titu.q3.006": {
+      "move": "下标二幂提取幂因子",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "9de3f8c06e5a0894fbef25545ec4934e5aba43255c406880608e5eae808193d3"
+    },
+    "titu.q3.007": {
+      "move": "交叉积夹在模数以内",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "d96646888871f32d5f9c950c4ba50ce15490324bb5c9da64798b7f506ca974fb"
+    },
+    "titu.q3.008": {
+      "move": "分隔高低位抗修改",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "288887d87d36da38b12239ad06d876de423692cc824f411e2cc3194af1d1a46a"
+    },
+    "titu.q3.009": {
+      "move": "分指数奇偶配方",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "985d978d8498d03fa01884fba73740fb2a5ae6d0174886da640d3cdb718e5b19"
+    },
+    "titu.q3.010": {
+      "move": "相邻高次幂间无空隙",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "8394ee82bc784fcd4896e783ccdd0c0b81064167334acc77ffb382128f41715b"
+    },
+    "titu.q3.011": {
+      "move": "素因子下标少一层",
+      "span": [
+        2,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "c921a9c46a770c8fb011c4287869cf8548ceb3b5a349c3eb1fcc65c94e66ed84"
+    },
+    "titu.q3.012": {
+      "move": "除阶乘前多留一层",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "8f8889e3a929c4d2016440126ad9000df835b2c45d543b00988af17147e0c51f"
+    },
+    "titu.q3.013": {
+      "move": "最小漏素数调整平移",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "5878e7daeaee9b654518d20075b6b4dafebd0bcb4f44acbdeca31f725f6ebdcb"
+    },
+    "titu.q3.014": {
+      "move": "减固定点变等比",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "4510e8382fc32df16e4c49700667f2d779ac71b9d81ca62ba0e626adc24725f2"
+    },
+    "titu.q3.015": {
+      "move": "相邻平移保持素因子",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "2b9fde69c01a42c20ba202363043d309490afa9f117d5ed99d57495cb1481f90"
+    },
+    "titu.q3.016": {
+      "move": "对称和转乘积同余",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "71676b8b2eb3e156ca7d4977f74d5da5b0b10a5ed1484b17db0c869c4c8450c1"
+    },
+    "titu.q3.017": {
+      "move": "倍增指数另添素因子",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "4960f55241f21a9966957fcd6046a7dc4c6820993fc7d2e32fc036740d87f62f"
+    },
+    "titu.q3.018": {
+      "move": "首次越界倒查前项",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "eae9a0af6f44b64064244d58de503467ae8957316575f713e24fee81b95f24fa"
+    },
+    "titu.q3.019": {
+      "move": "因式配对引入小商",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "56855ff822dea49ff02ecd25ddfb5368b2e012ad18a89a5c42b17e5bc84aa5b0"
+    },
+    "titu.q3.020": {
+      "move": "互素邻项分配素因子",
+      "span": [
+        6,
+        7
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "3cd6e78afc6c0cada12982deedc227156971ba7702180d305361c087cea2239d"
+    },
+    "titu.q3.021": {
+      "move": "区间端点换位补因子",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "560d6cb7fb244c3fe1de9afabebfc7e29603af8c092b82ee2ee02ffec2ecaacc"
+    },
+    "titu.q3.022": {
+      "move": "有限素数限制加法表示",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "bfabacb2d35cf81f96b6c7c0b11db6f1b41d0788916e29a60a14cd7a28dbb4d5"
+    },
+    "titu.q3.023": {
+      "move": "同余相撞反推合数",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "33b96806d8a8c29af6c76d35fa539fd06c58834e6923dbdc3d1bde31a3337833"
+    },
+    "titu.q3.024": {
+      "move": "首次非单位增量反推下标",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "950fa59adcc6e1ae4d8dbdbc4e98788a2d0f3e3a50209e3f4e60daba45a72115"
+    },
+    "titu.q3.025": {
+      "move": "各项独占一个素因子",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "b30c30d26aee36b46edd28f714932d8fc564078bfa2979a96cd97715ada9d51e"
+    },
+    "titu.q3.026": {
+      "move": "相邻高幂递归放大",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "ce0b6b418b9e44f2cc3a806f0fa11a74de0f141085ca12bb106bf93ebd1c9fde"
+    },
+    "titu.q3.027": {
+      "move": "补齐素数后比较间距",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "9ceb46524b6d85cff0326544905672ebffb7f51a0259a105dc1d438ca3300058"
+    },
+    "titu.q3.028": {
+      "move": "在两平方间卡住商",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "1e6638c7e92c374f2fc6db5108d85cbe7627e260befa9d717aeee374e6920033"
+    },
+    "titu.q3.029": {
+      "move": "迭代步长强制回零",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "6f48a0017f4c422bf037fb079af12ff02074e974705a9fed85894d71f6ab538e"
+    },
+    "titu.q3.030": {
+      "move": "整数逼近最终稳定",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "5b6bc152b9a7c5a5b397e7c7be914f06a067d7c01e639f1db35bd78cff2d0fb8"
+    },
+    "titu.q3.031": {
+      "move": "取整和增量等于因子数",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "1064b497ba93692932dd32923c70cb6e7aaf6538f02d2b93c3f91371d3e4e070"
+    },
+    "titu.q3.032": {
+      "move": "小素数连乘压过两数积",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "d681b3b2895714dc8db22e6b15352afa3c037126e54e12c7fa7a5fa1071d16d7"
+    },
+    "titu.q3.033": {
+      "move": "倒数多项式清分母",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "1651672fcafea3f0a082c7e8b4ddc8f45a449e2ed8f0d8201fd6f12b5ad6f751"
+    },
+    "titu.q3.034": {
+      "move": "分段倒数和与发散冲突",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "fb5a3641ccfd178a19fdca73ab1e009bdd0799cbb6a1559e5900752550f3cdd1"
+    },
+    "titu.q3.035": {
+      "move": "最短余数周期给不可约块",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "899c5743be484741f1d79d22e8c59634721a082973a5a678529dc0d69c4f0a16"
+    },
+    "titu.q3.036": {
+      "move": "递推分裂出互素新因子",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "8b443058ceecc2554b07a91d9264827344fb0e4490329739f19c4d1bdec9d803"
+    },
+    "titu.q3.037": {
+      "move": "按有序因子对换序",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "380984b23e933690e7841305be08ef411f85432530cdf67c487349dfa368682e"
+    },
+    "titu.q3.038": {
+      "move": "无平方因子展开乘积",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "e25ed59da48cce29b2c72895df8c2882cae80b1b440a71e77f654c1a3d473443"
+    },
+    "titu.q3.039": {
+      "move": "约数卷积后再分组",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "8f83a8cd02a4c74bd3cd6633d8d8d2ce9e80c393a65b9797184d5434deacf70b"
+    },
+    "titu.q3.040": {
+      "move": "按倍数次数换序",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "f9f6a3fa26b6793ed89d4a6fc4c580b25a3f8a6982fe28da7a5df03de1e0129c"
+    },
+    "titu.q3.041": {
+      "move": "模三符号写成积性函数",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "22ec47491fae936999c8379f8e38d4792e280dd77ea5a41cce1209fbc93bc1a4"
+    },
+    "titu.q3.042": {
+      "move": "偶数位置相邻作差",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "f15d4248013bf35c4057fe8bd617bc75f741356482aeb10f125ef9fced82f820"
+    },
+    "titu.q3.043": {
+      "move": "幂次夹逼取对数",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "f799f5d96f405f30db00247d4676ccc40086f4f099bb8f762a7349ac9e749026"
+    },
+    "titu.q3.044": {
+      "move": "平移放大乘法偏差",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "2d2093e21901e493c5ee787d969351085ec7a1eb129220a0892dec716a950e37"
+    },
+    "titu.q3.045": {
+      "move": "各层费马因子贡献",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "2d94618183b1050f1cea31d59e1a6cac940e0a248661c34bb7fe7f8eedcfac89"
+    },
+    "titu.q3.046": {
+      "move": "阶乘外奇部的因子和下界",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "db80909e27059eab39069775b0eac1354bfd582a1cb0cf839cd1803234d3541b"
+    },
+    "titu.q3.047": {
+      "move": "提取二幂控制奇部",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "536ec1058057d5fd1664330f82a5db817c44c06628b6c2b6e8fe3ae3320d0c36"
+    },
+    "titu.q3.048": {
+      "move": "限制等差列中因子的平均",
+      "span": [
+        7,
+        9
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "ae520c2dc20a4d944bedd769cd80fa3418663863ec9032fbf222f50766703a8e"
+    },
+    "titu.q3.049": {
+      "move": "替换一枚素因子",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "5925d574c5bb3baae16b08d7f3c3b637873156d216528cfe4718c958c960b0f9"
+    },
+    "titu.q3.050": {
+      "move": "新素数指数成倍衔接",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "14b694743bc66c4180b8f916bcd3b08a2fb157ebc32790148a129f3ff22d91be"
+    },
+    "titu.q3.051": {
+      "move": "交换指数保持因子数",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "2643da1cbb00246d1ef681772ae15b37a5c021e6348a5ef3d79435132df6ace2"
+    },
+    "titu.q3.052": {
+      "move": "奇偶约数分别求和",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "6b45ec3f63435f342b4d46b86f2272a365ec475e5eb3393f5a8eeab5dec294be"
+    },
+    "titu.q3.053": {
+      "move": "小互素数锁前几项",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "c738770a9fd6477643f2e9d3c930d36206a4d31e274bf79faacb0db3df91b204"
+    },
+    "titu.q3.054": {
+      "move": "比较素因子幂与因子和",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "97f19d14cb2617b1c5554a7750ab6a208ade7ad406791f1de9317f7ba3b583a3"
+    },
+    "titu.q3.055": {
+      "move": "最小漏素数匹配欧拉值",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "e8c7ad986979b146583231aa09c8c8c643935a363bea45b30844170da0375e29"
+    },
+    "titu.q3.056": {
+      "move": "展开约数再估内和",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "76eae6b1d1bf44b7cf74ec56a6d694b2f95b930b98769027ecd37cffa3cb8662"
+    },
+    "titu.q3.057": {
+      "move": "最小素数积控制欧拉比",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "909f2c672938289d157c85ece84743a0d494ec28663ad84fefe253a4102e69ef"
+    },
+    "titu.q3.058": {
+      "move": "取整跳跃改按因子数",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "41e528325744677deecebf4a17ee4c848e61add1e46dab2784b155c46d635426"
+    },
+    "titu.q3.059": {
+      "move": "莫比乌斯筛去公因数",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "6a2b4a1d68158c720592bab28c84fd679a667ceb23c57812509406f58ff9efcb"
+    },
+    "titu.q3.060": {
+      "move": "互素指示式再求幂和",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "13597d7ebf45e056f846b6d86fe9a5d525811fd28c50601e2c62cab869328ac7"
+    },
+    "titu.q3.061": {
+      "move": "数位支撑追踪缺失指数",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "3dd8ad8829a72ff5b0d9f7a758a1ddb89aa2182ac50e8f68ab78dc0028570e98"
+    },
+    "titu.q3.062": {
+      "move": "公因数拆成欧拉权重",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "4d4dfbfb66c3deb7f17b51ea2f1eb338495c213fd85b0036fb7a47b3db1510ef"
+    },
+    "titu.e4.003": {
+      "move": "按底数是否互素拆开",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "d28acb187f55b0a4ae4090c0403f00a9c19b99d05bc2bcead49d98cacd56a08a"
+    },
+    "titu.e4.004": {
+      "move": "奇素数与二分别验算",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "f2ce7d0a51e068b52fe81a35344ce8609214b0f6843932061609a1319d9ecf1a"
+    },
+    "titu.e4.006": {
+      "move": "旧指数整除新数减一",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "05d7809e23799e5fa63fce2ce182ce5cda63a50c7e255e0117b0f57b754df095"
+    },
+    "titu.e4.007": {
+      "move": "同时控制两侧指数",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "76c54b41fcc6c516d35f29ab1ce8efd3242ec6c7e187b931a9184829959c2d98"
+    },
+    "titu.e4.008": {
+      "move": "最小素因子限制周期",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "daa8d6f28d374e9ba86b465dfce0499736f59e0dca53d4c9ba9d3abc0b9835e1"
+    },
+    "titu.e4.009": {
+      "move": "相邻底数之比降指数",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "c797c5235bdee44ef2f39e8f2b8d8fb7b6413b0b14b4ddb48102f873aa5bdd63"
+    },
+    "titu.e4.010": {
+      "move": "交换两素数比较大小",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "8da05107fc77f3fbd916b29d02b562a212a5008dc0ac2f192e294c381d2dd38d"
+    },
+    "titu.e4.011": {
+      "move": "特征根展开消中间项",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "5cd62d496e8d249e951b33fe29cc6f39f79a93ae12fb7940675c7a9838c0d863"
+    },
+    "titu.e4.012": {
+      "move": "奇次反射只留修正量",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "34aa130ca345938920458128f76b03a3d90ce37fb4d76f488c608f5755434732"
+    },
+    "titu.e4.013": {
+      "move": "统一指数保持多项整除",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "56a1891501a52366f8dd2f84bc89f0c47d362428a3a21ad1d294bde77974cc6c"
+    },
+    "titu.e4.014": {
+      "move": "反选指数避开有限名单",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "af9a79f24cdd3670d5cda3c727823318444a65678aa2d2a531d29f4bfbd0e6ea"
+    },
+    "titu.e4.015": {
+      "move": "让旧素因子再次出现",
+      "span": [
+        4,
+        6
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "0984cf4717fbad56cb9447c78c58fb0b5cce954a1f0dfb4df3917410be4c3593"
+    },
+    "titu.e4.016": {
+      "move": "固定素因子后移动下标",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "61214cf6671fd4d73ba3def97589b6688e7b342dfed62b0580f76a3ea95f9a5f"
+    },
+    "titu.e4.017": {
+      "move": "固定倍数再变素数",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "931e922f4395567558899e9a4317703f1d07a4905f1227d3c9b4db2b4b43d3fa"
+    },
+    "titu.e4.018": {
+      "move": "先取幂再提升同余",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "966d2c94ef410cad49619cb3a893dce95b6245ced247767aa676818097affedd"
+    },
+    "titu.e4.020": {
+      "move": "按素数反定下标",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "e27b655a86b177a250c15e203c58714b9a98b5dfff7adc1b3559bbfe83f483c5"
+    },
+    "titu.e4.021": {
+      "move": "指数归约识别底数",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "8408d097c38e511b2f1adf2acad4654d3d15029539d070b6722da17d0b3fff86"
+    },
+    "titu.e4.022": {
+      "move": "最小漏素数控制前积",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "ddf599a1c4a0366296c744c173efc242505b97bebb43cde0f9b51242c106f210"
+    },
+    "titu.e4.023": {
+      "move": "分层选取素因子",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "0ce3af29941c3492cde98526fe9c837318a6904ad891a35b55d9db583a4bc10f"
+    },
+    "titu.e4.025": {
+      "move": "最大素因子给指数上界",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "ed19e6abdc2cd894da6d2d8d4f4fedac3ad218b140f2919f0675495b5e454422"
+    },
+    "titu.e4.026": {
+      "move": "逐素幂拆开加权和",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "bd7933c5b0787f752aa9bb0b87bf7fa4043d07b91a74169fbed032e98de2f32a"
+    },
+    "titu.e4.031": {
+      "move": "造指定阶的新因子",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "202d9ce44dbdb2c0eecff5fbb541daa87877ad4762a05235980f4b8796b34cfd"
+    },
+    "titu.e4.032": {
+      "move": "平方和限制因子余类",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "f35135a8c7c23d5e542d211124c87978979c03916e1e93e5e2aa7e29383e8493"
+    },
+    "titu.e4.033": {
+      "move": "线性组合造平方和",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "cb4101dc5608640e2855de27a5fd976fd3021520f16b107267525f293a1c3015"
+    },
+    "titu.e4.034": {
+      "move": "特殊素数分支再模四",
+      "span": [
+        4,
+        5
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "3a35f9737019853151120989f026a7e9a1b060423148a2726437e9ce5fae634c"
+    },
+    "titu.e4.035": {
+      "move": "幂映射置换保证回返",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "32c8f1f8ea4c46cc49d8059dab002d38335de5223e9109e24c79066a3beb09f3"
+    },
+    "titu.e4.037": {
+      "move": "逐素降到立方单射",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "965ad29228ab00b3260297c4230f33c3bdd2edce283de1f37606bc8cb59acf02"
+    },
+    "titu.e4.038": {
+      "move": "用指数小因子卡间距",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "402b92ae44e9dc7f167e42eeaec786bfdb49b595739c762f346956e5c1769188"
+    },
+    "titu.e4.039": {
+      "move": "奇重素因子迫使同除",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "8916771d8a75acca7791e674adf2b6d8582abfeb5e5dfa2aed6429039a655cde"
+    },
+    "titu.e4.041": {
+      "move": "补到邻近素数阶乘",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "6b44cdba7bc881b438d35695cd8e2d860a8a3f5b537ceeca8479e55c1420629f"
+    },
+    "titu.e4.042": {
+      "move": "先限小值再递推",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "4d6931ada6601df134b3d84d7b84c2464251cd38cd0d95b46e53eb4b33661ca2"
+    },
+    "titu.e4.043": {
+      "move": "逆元配对留下自逆类",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "9609c5bf92386cbdef3f54621a2443da5d217db993bed1c90cb0dfbad039f1c2"
+    },
+    "titu.e4.044": {
+      "move": "连乘只留一次费马商",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "abaf426c53c19a6170de2b2caad3627ac81c61d4947853abaaec30f79d2bbf60"
+    },
+    "titu.e4.046": {
+      "move": "末端阶乘约束模数",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "f4e3ec4b1a2a398833dd6506e8fcd0da25b63c203a690f4d5a889f3338826143"
+    },
+    "titu.e4.047": {
+      "move": "互补阶乘改写幂次",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "9053121abb448308ade9ae300b19e2125f522d326b1b0d4f541b98c4949aac3b"
+    },
+    "titu.e4.048": {
+      "move": "由目标前缀积反求商",
+      "span": [
+        4,
+        6
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "92db81f10905ce7bf0a304e4e46cf923e94eec8d4136d2f2725bf21b61faddab"
+    },
+    "titu.e4.050": {
+      "move": "互补下标留中项",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "b0024d7e6918225fab95a2aaec70c62757f59d84bdbf60c3f1a4de66b13562d7"
+    },
+    "titu.e4.051": {
+      "move": "阶乘截尾改写大小",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "207fdfe3cd293848fc4bc594dadc869bf980fc3d3189781571761c5acbd030b3"
+    },
+    "titu.e4.052": {
+      "move": "首尾阶乘分成两半",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "3cb031faeadbb4caa961a0d2e6e5d6b22ebb75cb7f4197f677886472594252ab"
+    },
+    "titu.e4.053": {
+      "move": "乘积种数反推原像数",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "1346ce0f1d68eec5e7f31842ab3258ae6d14ceb684c1091e687b09f3439b295f"
+    },
+    "titu.e4.054": {
+      "move": "反序多项式找新素因子",
+      "span": [
+        5,
+        7
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "4703c8cf371d4c4e05d317cd9606b9bc4c89c91c2e2fb88d7caea7ebd167a6a8"
+    },
+    "titu.e4.057": {
+      "move": "最小解拆半制造更小解",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "57281106c7d586eda3758899161e742bffdfaa688e739e1998d6bfb06df44bfd"
+    },
+    "titu.e4.061": {
+      "move": "取特殊因子比较二次性",
+      "span": [
+        5,
+        7
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "3b79ac353a93bcfec43079f2f69fd21095827854056d05d0fecb69398de1f6cd"
+    },
+    "titu.e4.062": {
+      "move": "平方和乘积传播零值",
+      "span": [
+        8,
+        9
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "b6bb9667317f272a8c92af3fc639a22c672c12807357785301bd050ee2d302c7"
+    },
+    "titu.e4.063": {
+      "move": "互素乘积控制零点",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "36440b9b89a46b563d6f5ff50c27c1465bf5bca9fc3b71039059df5fb743abe5"
+    },
+    "titu.e4.066": {
+      "move": "逐单项应用素数次幂",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "0b89bc52961ce235c230c00a5b4c910cc854c47019a23cd21e4e05b9352d415d"
+    },
+    "titu.e4.072": {
+      "move": "全域根数锁定系数",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "1720575b884e333013bfecddc8cfca5e2df0aad32ea68ff3904247c59f48c719"
+    },
+    "titu.e4.073": {
+      "move": "模低层后再除一层",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "9783c552d57411353f75ae6af480a42f152a0158734f92b24169db40e8b65e9e"
+    },
+    "titu.e4.074": {
+      "move": "乘回例外点因子",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "37bf39035bbb2c819e941be3b25f03967fbfd60773fa7ed14efdf44c834cbab5"
+    },
+    "titu.e4.075": {
+      "move": "固定间距化成根数",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "ed3ffc2a97e634b14b6241715a103cf429d0443629e2bee261860d9ea33e5177"
+    },
+    "titu.e4.079": {
+      "move": "逐素输入测无平方因子",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "f1548097a39c8f60ebfb0a7a02979de463a248e8d797a5548c1662e6688f9bf8"
+    },
+    "titu.e4.080": {
+      "move": "全体非零类限制指数",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "a610fa4a785dccf717a1320de673e8cd6e116c34e0deb1ab3534a1e07af74c27"
+    },
+    "titu.e4.081": {
+      "move": "低次求和与取一次数冲突",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "33541166c5261565b4bf7d9aa5af11ee155a2abad1b0eedc864e88501f6685ba"
+    },
+    "titu.e4.082": {
+      "move": "减常数后限制根数",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "337f4067112c3f3763c06f4ee3ee4394ab29b901391a5d8e7d4343d6c1473f6b"
+    },
+    "titu.e4.083": {
+      "move": "按完整余数块求和",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "fef7ee580f3c038756243764549172bda9e3eb236fa49fd54b39c6d7267066e0"
+    },
+    "titu.e4.085": {
+      "move": "系数与幂和各给一层",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "648fa6a4b4de14c13704cebfc11d25e88df8297f78c13f8bb4b7d175c3e2c818"
+    },
+    "titu.e4.089": {
+      "move": "先留一个平凡解",
+      "span": [
+        2,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "52832431891d83572340239f9e4b97487b5ce153472aecf0f953fd37432ea959"
+    },
+    "titu.e4.090": {
+      "move": "非零坐标编码子集",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "904fe60cd7fdf7e135efe043b356b4ab1dabaf33af72116ba43dad668036f38b"
+    },
+    "titu.e4.092": {
+      "move": "按出现下标数计重",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "315a18d746d302450923a402392f29f7870929bd16ae79dd9f840f47eec61cb2"
+    },
+    "titu.e4.093": {
+      "move": "多项式编码素因子总次数",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "63297305c3346ac557dd076bc04c868c4d769836cee2e7eb1b8268a83c36b042"
+    },
+    "titu.e4.096": {
+      "move": "两个过半集合必交",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "617d228456ed24f89419ee339dd1c1ef167966922c203f42b47831a115d3d9e1"
+    },
+    "titu.e4.102": {
+      "move": "乘法在非零余类上传递",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "4857245c7142191fefc7c410027f7c1ec92d84d5be4b15209be5d623699c59bf"
+    },
+    "titu.e4.103": {
+      "move": "两种非平方相乘变平方",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "0c57e589b88ba77a2c07ace12f02f9ecd28c5ba3997c2d9ec9676d34ad855689"
+    },
+    "titu.e4.104": {
+      "move": "带余除法造更小剩余",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "a87731e2a72e9b13f585b630d11dfbfa8fcce54fb768dc4acd56e62677ede779"
+    },
+    "titu.e4.105": {
+      "move": "取负配对平方类",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "8ae97861542c817867beac876b40d17cac6097000e495a6a46b44ca3695acd54"
+    },
+    "titu.e4.106": {
+      "move": "上下半区由取负互换",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "9ccecf2749729ec44e2dc3a498e8608da59f698d85b0cdc27c9b9de7effeb955"
+    },
+    "titu.e4.107": {
+      "move": "根号求和换序为平方",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "bd5455f15b5210f177730f6a4b71a359682402b209c8ed3b1390ba7454e0dc82"
+    },
+    "titu.e4.108": {
+      "move": "增量传播同余类",
+      "span": [
+        6,
+        8
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "bb9f66d14634c9b74c52c8100d36f4c94092fba78259cafbbd69265085dc5581"
+    },
+    "titu.e4.113": {
+      "move": "按右端是否为零分层",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "162a7a4300bda1876c8a803f1417cdab7ad2ee8e24113562cf48775905a56ec5"
+    },
+    "titu.e4.114": {
+      "move": "平方和避开坏素数",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "1594c7435377c68a96f3701c05265fe87d7a4ab792493e423f2eb7250598f653"
+    },
+    "titu.e4.115": {
+      "move": "参数变换遍历非零类",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "86c48b5a04197a82e24f205a8e38af6d52c83eaccd7f4e9ec00e4a206f004b8b"
+    },
+    "titu.e4.116": {
+      "move": "过一点作直线计碰撞",
+      "span": [
+        4,
+        5
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "6c75f001529b4c91f00c63b3b5dd57e8ebb5c0cc32ad513736e8ecdee6bb971d"
+    },
+    "titu.e4.123": {
+      "move": "向量和差变正交",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "b84699f2ce717d1328a45713c6c9246995a70beb9fbdc254b924d8b9577c07af"
+    },
+    "titu.e4.126": {
+      "move": "周期与二次性冲突",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "a938f106de264a76c3c12510acdee4477dc3e57391536c1b3e98da814ab91ca3"
+    },
+    "titu.e4.127": {
+      "move": "小数部分倍增相消",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "18a6d54c20cfe5c5f981aa80ac57d86981106a434a93a8c45a0fff4d3b6792ea"
+    },
+    "titu.e4.128": {
+      "move": "短素数链按小模筛",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "b77b8be7e683ff93f5236c091135509e9e5f6cdae891c19fd4d04821176f374c"
+    },
+    "titu.e4.129": {
+      "move": "阶乘内小素数限制剩余",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "0a055c97c41d79ad39348cd50b6db85ffe125bbd1fd846ba0ef97096132ef4d1"
+    },
+    "titu.e4.130": {
+      "move": "拆立方和控制二进层",
+      "span": [
+        4,
+        5
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "8be06251b6c53c28f81149f30f24e77e3cc49e783077692d5f25c62f0dd18fd6"
+    },
+    "titu.e4.131": {
+      "move": "指定余类由多个多项式产生",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "addeb9fbb46ad6972ab32744e55a73c571a6214ddcb78f1697a7bf5aa6152a71"
+    },
+    "titu.e4.132": {
+      "move": "因子余类约束整体乘积",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "f6650e11ddf1067944ac48246f4fd04cd30c820c8a315eaa432959aeec1612bb"
+    },
+    "titu.e4.134": {
+      "move": "先定二进层再看奇因子",
+      "span": [
+        5,
+        6
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "9d0f7e8cbefc93e42198349a0f8cc1c102192fda66038bb25c7928e1fec7fe77"
+    },
+    "titu.e4.135": {
+      "move": "单个因子迫使总数合成",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "ca2fad45661866768339665d260bfaef63159b35856eeca954432dcd18cfd85d"
+    },
+    "titu.e4.136": {
+      "move": "欧拉函数累计素因子减一",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "45e174e177c1041ea5db17d73da94fda7d276fb5df51a99035075fce14c2a661"
+    },
+    "titu.e4.138": {
+      "move": "先约最小素因子",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "248149652c17f4789603648da5c5574f7ed59d9c76d749d95d2173add02e2320"
+    },
+    "titu.e4.141": {
+      "move": "数位比较看进位",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "34917b5670ac8237adbacdd0b327241a9e8004e1e2e72720b18c7132cb5b0bff"
+    },
+    "titu.e4.142": {
+      "move": "逐位选择数相乘",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "1cb06c6fad6423b24d19310ffe9f3c1b766ef5b7f76ab2f9d8f6ee786fe83c3a"
+    },
+    "titu.e4.144": {
+      "move": "极端计数还原数位",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "69a2786417c28e082b7506a543b27894be49b9e1c814612e835aad362dd6eafc"
+    },
+    "titu.e4.145": {
+      "move": "相邻相加转整行全奇",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "eb40117eef5ec18f132f5a08994d2b35abb3b3ede46368f33c98aa31a44bbe3b"
+    },
+    "titu.e4.146": {
+      "move": "第一次进位即被整除",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "f70006c3b3072aa8d77c34d20da5ad9e276e894b290ae80169f483daa4e832c5"
+    },
+    "titu.e4.147": {
+      "move": "数码和奇偶决定符号",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "11e1f5b8a29374e416a0ea28a31188a4dfefe04cfd8d3fe5fa2435b1bc4f5887"
+    },
+    "titu.e4.151": {
+      "move": "全域折半再减偶项",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "2affc434e044ca5baafec34d1c6bd4d81036c70e192550a03338511d6364ecc9"
+    },
+    "titu.e4.152": {
+      "move": "组合数约掉一个素因子",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "858c344a3ac4b0886a4fdc3923c93ef97e5bb3da8fe4b0180f297525e0239579"
+    },
+    "titu.e4.153": {
+      "move": "加权倒数还原二项式",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "bfbb77471238d297fd5baa22b345f6063db725bd9e5d6ed746aba93c27315507"
+    },
+    "titu.e4.155": {
+      "move": "提升三次单位根关系",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "75446981a6d67aac0eccdf5d9c85b18d987ce5cd14507e93499a797e88b6dc4d"
+    },
+    "titu.e4.156": {
+      "move": "用低次分母统一精度",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "8129bb2568be6480109ad3964b6ce926be71dd7c08f51d665b759fc7065bdb7c"
+    },
+    "titu.e4.157": {
+      "move": "卷积内项双重整除",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "22a570acec53259ce03166c705ec25d42a9910dab44a21c3423b5997eaf95c00"
+    },
+    "titu.e4.160": {
+      "move": "方案计数提出共同因子",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "7a06e070af973df9940079866e5b85d01ad3dd7d95ff4a0fa4ccabd16392d09e"
+    },
+    "titu.e4.162": {
+      "move": "交叉项等于平方扣对角",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "081fdcb3fe2b5010eadf2ad811a1f5918a88b7c6254500b08ca6fe887a4f4e15"
+    },
+    "titu.e4.164": {
+      "move": "卷积权重逐层降精度",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "eda79c1d7bb0b3d095defc9d830a3d880e78ece602b38e359d178cefb088891f"
+    },
+    "titu.e4.165": {
+      "move": "抽出倍数下标递归",
+      "span": [
+        5,
+        6
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "58f05d254b997571fb5f36182547967cc37dde4ec2ba4ba4a1d1cb7e1adbd21a"
+    },
+    "titu.e4.168": {
+      "move": "单位根先定位模素数",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "7135cc6ce8c831b373da3da54ca9ccab0244092c18d0dbe24c7ecd919e0cb95c"
+    },
+    "titu.e4.170": {
+      "move": "移动半模修正平方根",
+      "span": [
+        4,
+        5
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "fe55d3569af56b7ea34f450dfb1d9b9a4c2f6f31096bdd89d5ab98e814830844"
+    },
+    "titu.e4.171": {
+      "move": "先降一层再取幂",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "5a82c28fbbf6cf1e9d04fc3c0ff1a576b658851bd86fd5334160e9eeb7390555"
+    },
+    "titu.e4.172": {
+      "move": "逐层选代表保持根",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "09472c884e0d0c8f41659b17a364c85fa62cb701159d4a0ef181cd16f19e51ad"
+    },
+    "titu.e4.173": {
+      "move": "展开后看最低非零层",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "78696c2a12da4e1b8a6ebfe3aa1fed3353232260bc180d5b78e707fb2b6dd545"
+    },
+    "titu.e4.174": {
+      "move": "导数非零保证单射提升",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "0d5c6a6010b83f8673bb2e1b081700f40661efcdbd52bf1b51657eb249c01bb2"
+    },
+    "titu.q4.001": {
+      "move": "重复块写作几何和",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "65eeb1acf3dab5d0f85d94dc40a4d215df3c846bbb49239c3e8fa00d304915f1"
+    },
+    "titu.q4.002": {
+      "move": "乘差后识别立方",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "183dc65f71bc8ca409ff35e3e1de3bfb1e3a08d5eabfb8d37e4cd5fd782bc60a"
+    },
+    "titu.q4.003": {
+      "move": "置换消去分子分母",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "a3e646394e42aef8147b2eb275acb9cf6f29974bf704617439964f2d21ebda3a"
+    },
+    "titu.q4.004": {
+      "move": "按周期选择底数指数",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "021a4eeae3c24d10699c50872a152338e8b1d5a316f7b6b67b338fba1f5b7ada"
+    },
+    "titu.q4.005": {
+      "move": "先验证所有交叉周期",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "b54657f6cf18e2aa48bf575692bef3afe505e332bd9f56e73a2849b9cdb4043f"
+    },
+    "titu.q4.006": {
+      "move": "同时安排输入余数与指数",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "f53c006df69a4f95e2bcf5e4ff7e74f37c1fbf562451a02d43c696c98536579b"
+    },
+    "titu.q4.007": {
+      "move": "交叉同余逐因子判定",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "021d9ba440debc7ab1bbc32cc1f7be17802dbfee64538de961727eb277093d15"
+    },
+    "titu.q4.008": {
+      "move": "连续因子分别为幂",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "4926ee12eb0b36e1275f2b072245bf48e02be30b59a38dfd960542d83244ae35"
+    },
+    "titu.q4.009": {
+      "move": "迭代压缩素因子集合",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "9bf79d24fd61eba6c1ed6a863c0cdcafb3b18ac835c3b7806d89693b7b0f2d61"
+    },
+    "titu.q4.010": {
+      "move": "最小素因子限制阶乘",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "de86e9b2cc7a0fa4a6709d7f542637639c93739f15c0bce6d120059dbca8ef1b"
+    },
+    "titu.q4.011": {
+      "move": "多个小模数接力筛选",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "690eb4a99a9868181783d49707c7100618fd895acfad46b244922fbe13e2a890"
+    },
+    "titu.q4.012": {
+      "move": "统一周期避开有限素数",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "40efcb31c067f45fb5d0d8762f2783d804c9aec0c47b9eb1809c87c1c2c64d09"
+    },
+    "titu.q4.013": {
+      "move": "重排后筛模四因子",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "04b2afc61ff71bf7698cc16718569fcfa353420c6d5fa9f61917d61d36006d81"
+    },
+    "titu.q4.014": {
+      "move": "缩短阶乘排小因子",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "2e335bce3fc3d94c072c096a8c9379eb1014b2244bb4c31044939613ae321f5d"
+    },
+    "titu.q4.015": {
+      "move": "最小素因子落在乘积内",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "bd75b8568204bb605435dcc6ed559c99a9d302a0e1913f8973303ffc063fcb9c"
+    },
+    "titu.q4.016": {
+      "move": "相邻阶乘相减降阶",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "84ed660055e11b82a0b8af69b79c166b929d96768103dabed8e9d476e29cec5a"
+    },
+    "titu.q4.017": {
+      "move": "连续段缺一个余数",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "25e9ada7b564711c977937f20e258456cfce9a2e45c24aaff4282ace01c66adb"
+    },
+    "titu.q4.018": {
+      "move": "合并互补阶乘因子",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "暂不单列",
+      "proof_sha256": "4ce3d18fc7d10b22e42e2066b3049756e80334566577f3e7be0957d0c9041a2e"
+    },
+    "titu.q4.019": {
+      "move": "充分大素数下标先定值",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "89e9244f2e7cfcc6ee6b4bf5745498b342598bc5a76269dc721a8704acb2041e"
+    },
+    "titu.q4.020": {
+      "move": "缩系总积否决任意配对",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "87b9b30889bc65bb8aa1675a841f878c294c4aa9200d1002b72b0f196c254180"
+    },
+    "titu.q4.021": {
+      "move": "两模数统一到同一阶乘",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "969f95fbd6efb6ebfe9a1d476144c66ec7f0d71d4c118bd1eee652123ecf71d2"
+    },
+    "titu.q4.022": {
+      "move": "指定余类校准符号",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "79a46554fc44855a094acee56b8b2cbd872aa22aa6e09e9abb6f8f77c7fee44d"
+    },
+    "titu.q4.023": {
+      "move": "互补阶乘把下标折回",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "7bfd4330f9086f0cde349fce49bc0d1cb6a5fd8f58870c0a36bffc49bf7d0bb5"
+    },
+    "titu.q4.024": {
+      "move": "素数等差列复制坏因子",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "0adf52b9e8356423cf398753697bebc152f5c5977b6bd983ac29c82ad3b5451b"
+    },
+    "titu.q4.025": {
+      "move": "循环进位减少系数总量",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "fbb30858bbff07486943eb503df62ba28d7a1fba2bc6003e8b41977d0660d2b1"
+    },
+    "titu.q4.026": {
+      "move": "自变量与指数分别定周期",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "123bcb1993c6202b7e71810a7360fb5c875f8a583ded625a321b245c73e38b52"
+    },
+    "titu.q4.027": {
+      "move": "由小素数生成后继",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "636d7a757e46f81e9aad7fa56c4511e50212e3beac1854c3aee34d37c3794776"
+    },
+    "titu.q4.028": {
+      "move": "全域求和读最高次系数",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "2a44f5d97b2c472f5b4c780596a0bc529bfedafa590bce572052f2cfbd3c0953"
+    },
+    "titu.q4.029": {
+      "move": "平移幂和数原像",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "e634f0f6355ca65ec0fbc93c29051f334fec4a74e092b3605d75f7d29869131b"
+    },
+    "titu.q4.030": {
+      "move": "补首项再按模分块",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "1303b6556dee2c6e77ee99d419fee05f6a19e5a29e7c9ad5ee1034044c6e3236"
+    },
+    "titu.q4.031": {
+      "move": "同一选择兼顾两个坐标",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "b6acd5a8d97ba5e3893198d4b3cdd00a813859428e3437016d676f0db2aeeb12"
+    },
+    "titu.q4.032": {
+      "move": "半行组合数消符号",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "dbba0bdc3113796cab7f16d33966f8a8166712f99cb9b9dadc6fc22d5dd63416"
+    },
+    "titu.q4.033": {
+      "move": "次高项锁定公共平移",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "38c953318ebf355accf7e2f283375aa0f16159861d58c44c89265b07879139ff"
+    },
+    "titu.q4.034": {
+      "move": "组合基底求和降分母",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "687836002314dee2f05ce6a54cf2bc6aeffe1366eaaf1ea8e16b2087aff4dcf3"
+    },
+    "titu.q4.035": {
+      "move": "差分与幂和双向检验",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "acfd9bffb2d240b6c5cd27582b63cada682cca112c38478e4594528787e94f28"
+    },
+    "titu.q4.036": {
+      "move": "倍增后统计上半区",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "6544b3a20c385b8fdbfb6f85141584227bf397f517e9ebc5ab24031aa678b209"
+    },
+    "titu.q4.037": {
+      "move": "互反律确定二幂符号",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "1e6b75331a5d2ddbedd13eb79b763bf5572c1047bc9a4b13e235391dd328a814"
+    },
+    "titu.q4.038": {
+      "move": "字符乘积统计相邻剩余",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "0ac13fff82190e5fc660557824d526e6eda767b9565cae654368e0b13626dc37"
+    },
+    "titu.q4.039": {
+      "move": "两端二次性相反",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "84ba9df098c6b07fe3a1e6a0190181e3c09a4e2bbabbdf4b4724bfd5f00cd27d"
+    },
+    "titu.q4.040": {
+      "move": "阶乘造漏余类素因子",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "c01de98a0048fe58bcb06c94c18e29f974de490d6b08eacae33adc76248bb64c"
+    },
+    "titu.q4.041": {
+      "move": "交换分子分母读平方性",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "e0a49baa49651c3c61618b1d2828e884d4d52681393ad58aea737b8af1cff599"
+    },
+    "titu.q4.042": {
+      "move": "两种配方叠加余类约束",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "c27aa84486724b6dc79fb4dad9e85acf284c6dc9568aa022aeb29b4531a8026d"
+    },
+    "titu.q4.043": {
+      "move": "双线性式移项成乘积",
+      "span": [
+        2,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "c30b08f3b8a78ab9c626709c36cfddfd8a5ce2aa8cae39157697e0fa28cd6601"
+    },
+    "titu.q4.044": {
+      "move": "模八固定平移因子",
+      "span": [
+        4,
+        5
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "dacaee595ba8dad32b2aa7d23cf73474b01e0b315895aa800e9abd4e2ef6f223"
+    },
+    "titu.q4.045": {
+      "move": "双配方同时限制素因子",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "529f12a2ef8e211c9e2cff9769979fa4cbf6b8930749b8c1507941dee51e4e8e"
+    },
+    "titu.q4.046": {
+      "move": "余类选择避开指定幂差",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "09ee7c9fc63282a9aabfe4fac994f49605894e2236256eb343156fe210578bc5"
+    },
+    "titu.q4.047": {
+      "move": "小代表造二次型短向量",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "566f078e26c27c0bd36e05ee1a28d757a64da168c1c8dac0fe42eaf671371cec"
+    },
+    "titu.q4.048": {
+      "move": "大素数除尽逼出整数间隙",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "47eb89096ea55f7fd18be8946ecab7263de2bff3783f15bce7ea9ad6191fbb64"
+    },
+    "titu.q4.049": {
+      "move": "按奇偶拆字符加权和",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "1a523cc64abdae57a8d919be2355c32fc8a626c6bd6e7626b1e0ba8652f40281"
+    },
+    "titu.q4.050": {
+      "move": "全域求和只留一个次数",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "4a57ef12f340dd4ba54d5a7362c8c5dd7792e88fb31a57e67b6e0f95b891af5e"
+    },
+    "titu.q4.051": {
+      "move": "不同模数选不同因子",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "e02e9397ea427d161b9e4922154c0a8452c0433a702b3226ab719f7767172964"
+    },
+    "titu.q4.052": {
+      "move": "参数缩放与二阶矩",
+      "span": [
+        4,
+        5
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "b65253d6780a13d1adce15c1adfcd76653f85a7a5481d8aad0af292e61179a6b"
+    },
+    "titu.q4.053": {
+      "move": "配方计数后排退化项",
+      "span": [
+        7,
+        8
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "72a2e47f1093d695512670d0c64f8cf343439a2b1d353178a922ac2d634f5357"
+    },
+    "titu.q4.054": {
+      "move": "逐因子改成半模代表",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "cec6b6b4f3e1147f06189e6ad640e86ac9c38fcf9b06c96d05902178fd062c79"
+    },
+    "titu.q4.055": {
+      "move": "卷积分离两端",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "78d95b160293937322b71d6b8e6e6972c3449c07532abd354bb9992e3311f456"
+    },
+    "titu.q4.056": {
+      "move": "置一位独立选取",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "0f8006be4c767e7ef3878b28beea820d22d68d61d8bff644f3e230700cd0e3a1"
+    },
+    "titu.q4.057": {
+      "move": "数位分解后逐位求和",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "d3a37a76c7af20391e8d3686e323f6e29aee3318dd175d3c4771727d643ad192"
+    },
+    "titu.q4.058": {
+      "move": "反射配对升一次幂",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "76d004161f73b123ce81c2bf4b3c73978293c5a74ffb8879ff9a6cee137de378"
+    },
+    "titu.q4.059": {
+      "move": "逆元替换凑常数",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "c320735dde7d621d2a3728cf57985b2d051ee5a44a8919a5defecee009b75a4f"
+    },
+    "titu.q4.060": {
+      "move": "反选下标使恰少一层",
+      "span": [
+        5,
+        6
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "412d7877e8ac8ba613a8b7104081c572ef9ac0b5e5b279c8c26248ac89ad033d"
+    },
+    "titu.q4.061": {
+      "move": "中间项只需低精度",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "7bbb6a975279e9e01e9ef97533c644c39f6209ab387b37cce1e9b9ff741e7f45"
+    },
+    "titu.q4.062": {
+      "move": "截断和补回首项",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "d7d1a456bd1c7dbae0daf442ab30050e7b23aef0ac0a1ebf2a9f93a2a46df397"
+    },
+    "titu.q4.063": {
+      "move": "指数含素数多得一层",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "63b693c4e5df3abc1bd694e081b4d3c72d344ec47c57457ff86b020466ef480c"
+    },
+    "titu.q4.064": {
+      "move": "相邻差把全和压成端点",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "01a6b2121270f22707c8d13f3c32138372ac408a0fe38d72d35f4fb3ebc038f0"
+    },
+    "titu.q4.065": {
+      "move": "反射后按层舍项",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "3352d132ae605b6f60f4998ffae971eb2559c0d02a0a43dae14de2398d712e62"
+    },
+    "titu.q4.066": {
+      "move": "平移倒数按精度分配",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "ffa0e4ad06240328aa2ff5685a5e085d2d9c61c213e2e7aa5ec4474c1e7a30e5"
+    },
+    "titu.e5.007": {
+      "move": "最高素幂决定层数",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "f1792637286244d8ce7e381a42ec75dbffb7b9bfcd2a74f28d9567d83bd2e524"
+    },
+    "titu.e5.008": {
+      "move": "逐素限制每个因子",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "e3f773f61c64caeaf0724871ef43b9dd0bbef22dba6eaeb47e69b2dc027228c2"
+    },
+    "titu.e5.009": {
+      "move": "最小下标同时锁两赋值",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "97e6441404bd1bbd4ab0bd145102ac087a1628d2cdf5768c31611a67f05af09a"
+    },
+    "titu.e5.010": {
+      "move": "排序后上下两半逼等",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "65be729e3ab09e79dc5bbeef1804b0b0fdb048f7fb48568dbbab95a8022c46a0"
+    },
+    "titu.e5.011": {
+      "move": "首项独占最低层",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "bd2acf2fd950df70934829fb0661d0bb062cb50341383fd926077e1aae6cf136"
+    },
+    "titu.e5.013": {
+      "move": "多一层逼出相同赋值",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "ae4124c616ba415f10f50d185b2cca386969c63fe77c60f859a4fdb83b957fef"
+    },
+    "titu.e5.015": {
+      "move": "沿函数值倍数固定输出",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "57ba19d07b1ca1e3cf064e4a92aa77ce81127eb5b7104f263987e99da9e5a999"
+    },
+    "titu.e5.016": {
+      "move": "两因子公素数受限",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "f15268bd3d2a94c50167d53dfd4a7b84cf82a0997063edce03570ae59f964485"
+    },
+    "titu.e5.017": {
+      "move": "有限底数迫使大幂重复",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "8b37a452e7b640062ac24fb4a5f20efb203f4730dd6f73b526865fde34c3cd26"
+    },
+    "titu.e5.018": {
+      "move": "固定前段再取大平移",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "204a0e74bce20b76e93454ca04524a06d53add39c2031ac90b52f842df84c6af"
+    },
+    "titu.e5.019": {
+      "move": "除去短差能共享的层",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "26a7ae52fd623ed8f23091dd8a6aa2b942b367148133d20a604169b3c01059d3"
+    },
+    "titu.e5.020": {
+      "move": "高幂平移还原阶乘层数",
+      "span": [
+        4,
+        5
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "361d582096ce8a717373b9e4ed9a38a0623791f66da874b5b2dd93d1122e87f4"
+    },
+    "titu.e5.021": {
+      "move": "同步造两项奇赋值",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "9b82085b42bf38173daabf10ef0fca92dce723957a7f5fa86e7d5d54e87b06dd"
+    },
+    "titu.e5.023": {
+      "move": "逐素升幂给下界",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "27f23c5231459d2982afb2f5b041d17c831b27e7065129771068cfa16fe0162c"
+    },
+    "titu.e5.028": {
+      "move": "素指数差商只剩一个底",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "7e70c0ab0080187dabc6c97551f9a43fe91263c263cf4cdc5a4fd35afb2348a1"
+    },
+    "titu.e5.029": {
+      "move": "正负底数互换做差商",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "fd57f583f4c14533305c3cc820e42b2f5ce83df1fb22b7ed0e8e74447a09cc8d"
+    },
+    "titu.e5.031": {
+      "move": "指数公因数造新底",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "023bad3c85d3cad17d064ee0bd9f5b051999aec3c1830a5d048e0180fc9fe19d"
+    },
+    "titu.e5.032": {
+      "move": "盯住一枚最小素因子",
+      "span": [
+        4,
+        5
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "8ec2b0372e257b656a46fb4cac46d4b6ccf07187d2cb5d20dfe9b1edfc8fb5ec"
+    },
+    "titu.e5.033": {
+      "move": "放大指数限制赋值",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "6ea31e32d2b23d44a283e143d2b60fe602c127752bf95d338de1d540fd539e2e"
+    },
+    "titu.e5.034": {
+      "move": "分离两个幂差的奇部",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "8246aef7330f7ad24271559eacb5040c8bb08b2652bca6008e46c53483e1322e"
+    },
+    "titu.e5.036": {
+      "move": "按素幂层数累加",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "87bec9f6efe347d15ee4f44a1f00ebabe91b16b21672e54d7596a111bf7d7872"
+    },
+    "titu.e5.037": {
+      "move": "倍数层数换序",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "a262340daa49e5d1615e645afa35051f55be370879932adae75e09f9184a89a0"
+    },
+    "titu.e5.038": {
+      "move": "剥出的部分支付阶乘",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "783d88f8bd8def69d01ed6641ea60aba4d7b520b2ffb097865b07c3de63b93f0"
+    },
+    "titu.e5.040": {
+      "move": "找首个不被消去的阶乘",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "1343beadfe85abc14e7b3123d72c8572d8058d2f6dd05a1ad4f5cd719f767622"
+    },
+    "titu.e5.041": {
+      "move": "奇底贡献化为项数",
+      "span": [
+        5,
+        7
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "ce3d98823e281932e1221a05c56fb09fd6c1202e13b4021ab3446214685bf4ef"
+    },
+    "titu.e5.042": {
+      "move": "固定素数后追踪尾项赋值",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "00b61d55e190dda3aac97d1326ce175cad16484742fe2431224fe83b93f2f09a"
+    },
+    "titu.e5.046": {
+      "move": "下标先占用低层",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "decf93c26649a712bb867b5e1188de4cc5f9eae048528b96e326dda9b40e4659"
+    },
+    "titu.e5.047": {
+      "move": "整行平均给指数下界",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "23e11b6e62794ce6e791ca14ea16cf2cecf138abeec236c66559cddcf18552cc"
+    },
+    "titu.e5.048": {
+      "move": "小素数承担重复层",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "9f5fd0b3bb9c66e50db7816ea7d39a297a3327a755bc5a0c4584eee64c3daad7"
+    },
+    "titu.e5.053": {
+      "move": "下标移位得到精确赋值",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "8a2100738de993cf9340b24cdc1079419768648b3e1936fe2b73da697cf4f7b3"
+    },
+    "titu.e5.054": {
+      "move": "翻倍进位数等于数码和",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "0791ec39930edb9e154ce25cdda41cb18c8b3608797237d2173b22b830b12d70"
+    },
+    "titu.e5.055": {
+      "move": "唯一中点达到最低层",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "193e83dfc2eabb231b862610a6abd9118e691a644de70bf1caf4a54cde2e840f"
+    },
+    "titu.e5.056": {
+      "move": "交替变号再求相邻差",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "3eeb2151d1e2530113e7dd2d1eb0dada9f0b0458b5f7a38967052129f0ad628e"
+    },
+    "titu.e5.058": {
+      "move": "只乘小素数覆盖连续段",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "5991a394cdf30ec6096a372be68d7cda599280f1a51bc544dbc2130f91a24185"
+    },
+    "titu.e5.059": {
+      "move": "分离高次幂后取对数",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "191ac0e396ce3b5282685396e6a8b2b23538e005bbad106181aee778da144c6a"
+    },
+    "titu.e5.060": {
+      "move": "大素因子限制阶乘区间",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "69ad21ba0342e70df9bf211a1829468b45825f16f45bdcb23d8291dca7c60008"
+    },
+    "titu.e5.064": {
+      "move": "素数计数反解下标",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "bfa29f848fe90e077ae45a55418af51f24648c98a74dad2931da62d0ed51c4ac"
+    },
+    "titu.e5.066": {
+      "move": "有序对按和值抽屉",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "bc8ac9a4266d913b09cf6b29449dada8ad56b82686e68df8012b811f324a7d0b"
+    },
+    "titu.e5.067": {
+      "move": "最后一次非负逼等",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "39064178cb70b01733bb88adbd0a2b0188e7755ef129bb268f4c9424a9df6200"
+    },
+    "titu.e5.071": {
+      "move": "区间大素数只出现一次",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "c722b57ad514435aa2139677e87e72c4c373b3b5cef84d64d049a868fe64dc0e"
+    },
+    "titu.e5.073": {
+      "move": "尾段反射成对缩小",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "cc6162348626668449afd3f2318ea26158115acf8e334d864245878e6c2f1490"
+    },
+    "titu.e5.074": {
+      "move": "配对后超半必占满一对",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "6b2d0bb2a08867e1fe542a9565b6ae57e0b332a0fe1571d238cfe2f553a4b831"
+    },
+    "titu.e5.075": {
+      "move": "找到异色的更小伙伴",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "d2bad7baac5e79c8714f47dd1c32597dd722f62c48ddb0a95b48881e8a1efbba"
+    },
+    "titu.e5.076": {
+      "move": "留两个素数调线性项",
+      "span": [
+        6,
+        8
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "5a98d94436c42d755717226a4e90430d23497d02d3c57fe4155f8dbd1c4aec09"
+    },
+    "titu.e5.077": {
+      "move": "固定一轴用素数积压过增长",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "fbbfcf05e4391f90b0d7ba347a267c560c8978617e77898874f6ad9ec1c160a8"
+    },
+    "titu.q5.001": {
+      "move": "染色取两项较低层",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "6b59b64d7e5aa40bf03af69f92bb5c6b703f732590931df4f240c2ed1f7afec7"
+    },
+    "titu.q5.002": {
+      "move": "靠近一的幂固定精度",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "55f40f5d90cc9d0347ee255022b3e62ecafef7b01fbdabeb76c9ce687cf8644c"
+    },
+    "titu.q5.003": {
+      "move": "两个同层之间夹更高层",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "0b7991bff57c95f222421177598c6bb012e6e42fa0cfe80baca31b2f3a9f8458"
+    },
+    "titu.q5.004": {
+      "move": "归一后最低赋值为零",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "6b335799daf959afc55523e3b2f7ba817476cfa640d14b8ae48f378dc25dec1c"
+    },
+    "titu.q5.005": {
+      "move": "单位部分按正负分半",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "5279a66cca937648da31f786ce41825b74f03f0e90da9eb0552de32055e21d2a"
+    },
+    "titu.q5.006": {
+      "move": "先定位失去单位性的素数",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "1fec976fc39ed33092cdc0d577542ffb643c841009baf695558b005b5def04c7"
+    },
+    "titu.q5.007": {
+      "move": "分奇偶后逐素提升",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "217cc9ee8a92a51f4fcf0a62ea2cd96d5460179bf6c0981482d084e6e735f902"
+    },
+    "titu.q5.008": {
+      "move": "分母赋值增长与指数冲突",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "97ee8e9394a9ddc50d60cf2d846cd4308fee129d5ac19a5bc545fecf69af5395"
+    },
+    "titu.q5.009": {
+      "move": "最小素因子限制交叉周期",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "f8500863ff8bffc873c738e2afb8af180889b9a8258b43f3b87306232745d355"
+    },
+    "titu.q5.010": {
+      "move": "除公因数后比较幂差",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "62fe7a9f9b019f68944b280f0aa851ee6006fdb445f0abd1a8c40b688511fac1"
+    },
+    "titu.q5.011": {
+      "move": "阶乘赋值压过指数增长",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "f5ec8553b25ae078004836c9d2932d4c9ee3577228373183cd3f846a6deaf4a3"
+    },
+    "titu.q5.012": {
+      "move": "从首次归零追踪周期",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "0ad28ad51d907bde5efc946015ccb29803848f45aed3428a139f457a4f8ddcb4"
+    },
+    "titu.q5.013": {
+      "move": "消公比后比较奇素因子",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "cf01d350beddb6e01e8b816890c169382642d20f6022dbfb58c961c80f645793"
+    },
+    "titu.q5.014": {
+      "move": "限定周期逼重复",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "eef4f0ab2e1f053e21ee1f8eca33be2c4ebf942da77c43131954e0f1b1115f6a"
+    },
+    "titu.q5.015": {
+      "move": "有理方向逐层下移",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "3bbfd619afd81a7b08bc347b62901e39bec4eef7a11182658841b97ea9288024"
+    },
+    "titu.q5.016": {
+      "move": "反复保留至少一半",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "51ff6677a684ad9dd6b5da5018b58bc97ae1b3940caf3b10e47fa4cd1b6cbda0"
+    },
+    "titu.q5.017": {
+      "move": "各层至多一次限制纯素幂",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "39169e4fb77d48c1eb7a8aecee28e4e94d357f1395ed56b6db49f94f4fdcdb13"
+    },
+    "titu.q5.018": {
+      "move": "按最高层压住组合数",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "90decdaea8e4f8e99ffdd00a4baaab0663cc7b5fcc41d13aded661a01a24971d"
+    },
+    "titu.q5.019": {
+      "move": "逐素选足够多倍数",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "7968e1c5656376257b339e8fdcc931e77fcf5476a83e35d33f4a15e2ed078b0a"
+    },
+    "titu.q5.020": {
+      "move": "每层多留一次",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "890b335c78c2e525afe45a706c22d5b7ba13991179d76346537f2e6aea070f82"
+    },
+    "titu.q5.021": {
+      "move": "取整限制赋值范围",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "14ce4b9f4dc9df0e562206962d99c93486de1cf4c2ca6c7ba4dda7aa8e3b701d"
+    },
+    "titu.q5.022": {
+      "move": "阶乘先由首项支付",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "cac1edadd2444a3c420a7e07988bea63bc540f92bcda45d23ca2cd9ff088f42b"
+    },
+    "titu.q5.023": {
+      "move": "各素数同步提升层数",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "1ec9bd0c1e4d88fbba977a03e95b3e1b37268feae3468a1afe970d9ab80f52bf"
+    },
+    "titu.q5.024": {
+      "move": "反选二幂制造进位缺口",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "7dd1d203dc9bc63adf474cb8eda6bae565d52a9acecd5ada4a1097015d19f818"
+    },
+    "titu.q5.025": {
+      "move": "多个小素数合并下界",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "87ac908cd4b2b6fb0a397b21e4242a24f581f03f4e9cc8016028b8c96865a56a"
+    },
+    "titu.q5.026": {
+      "move": "奇分母反射提高精度",
+      "span": [
+        5,
+        6
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "bb9befed0289808592a5d31bf27579e1c9d7a1935b5e63bd982f4a857c484b50"
+    },
+    "titu.q5.027": {
+      "move": "按奇素数分层求和",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "84341ed0026651fe1db9ed93fe43f6fffc8bfbf141b9ed337ea65b4ae4dc6cc0"
+    },
+    "titu.q5.028": {
+      "move": "三个舍入误差合并",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "546d924b6c9095a15b8a39bd2800d5cc00c7eadfb233089c8c31bbf31c7e4477"
+    },
+    "titu.q5.029": {
+      "move": "每个底数只拿走一个最高幂",
+      "span": [
+        4,
+        5
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "8b108ebc4f7e3b71d1afb629f553026524e5e9667f09cd7dea3e6f4357df5583"
+    },
+    "titu.q5.030": {
+      "move": "分段上界与总量冲突",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "39cc13f70489530d1d2e8bf5d0c6f0066a8aee20275a91b1b2fcaa318a19d13a"
+    },
+    "titu.q5.031": {
+      "move": "选段内最大素数",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "3f04d3e9914ffa52de4c9635789f8dea6682d492009e3a26561d3f6cc05beedc"
+    },
+    "titu.q5.032": {
+      "move": "二阶差两次累加",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "920b7b8dac9a6c1f3d28b09b37d2d5c00b2b53e233e1996929f21ff0b5a4e7bc"
+    },
+    "titu.q5.033": {
+      "move": "二进层数迫使区间越过新素数",
+      "span": [
+        4,
+        5
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "ff132d0c5399277beeafc3f5560bba02e7f020b3e2615c7543a507f88a2c6d7a"
+    },
+    "titu.q5.034": {
+      "move": "新项必须带未见素幂",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "dc441aeb9e4214cfacd05a2de288385544f4fffc97d1d22640120ed6ab2b31e6"
+    },
+    "titu.q5.035": {
+      "move": "大素数区间限制阶乘长度",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "43d562c99b3644da641262b321d971c80f1b55124c0789f562c7cd7bad036fcb"
+    },
+    "titu.q5.036": {
+      "move": "子集和区间平移无缺口",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "b1df9c7a027f4b117c652eea6b536cb37d601aaf87011a074813a4fa1bedc3a4"
+    },
+    "titu.q5.037": {
+      "move": "按平方因子计算坏点",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "013c20a9aa8cef61aed681a0df80d82c5e52815e575b05204667366876884b85"
+    },
+    "titu.q5.038": {
+      "move": "小素数覆盖与大因子独占",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "b5e0fbdb1db6a4e878372c384512fda5d1f8dbfd1c801f877ee1a455d8490930"
+    },
+    "titu.q5.039": {
+      "move": "阶乘取对数后分层",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "9c9706b34e8d5b44d222df6746e4645cc560cb121a11b86f1f52309a8c59ec53"
+    },
+    "titu.q5.040": {
+      "move": "分部求和解除对数权",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "6f04bae39f4509cd77703a04521ed76c6e361523ec4bf268bca8d96d287a1048"
+    },
+    "titu.e6.002": {
+      "move": "每个素数选最高模数",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "b455366bfbd74264674ba3d498b84c4fdcc5b594c6ee3a6a529da11ef1222490"
+    },
+    "titu.e6.003": {
+      "move": "逐素避开判别式平方类",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "cf3ba9218e6c76519960b1c30eac9077ace4710eaaed8d911a4778c6502b750c"
+    },
+    "titu.e6.004": {
+      "move": "加入缓冲项再放最小漏数",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "694ab34b846f0d9be020ec457dcc387011029fb8ed59c308f19db93a62f50c00"
+    },
+    "titu.e6.005": {
+      "move": "相减复用旧段约束",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "bf4c8de5e886cf9bfd8ee1063bbb516b2fbc60f11fb78d0dc5db9a7ab96e5d13"
+    },
+    "titu.e6.006": {
+      "move": "滑动时只比较进出项",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "0bdce80aac80d8c6df8a394799b7c7d6d9982c4ec1cf006cca5be65fcff0950e"
+    },
+    "titu.e6.007": {
+      "move": "按段长逐模计数",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "64bdecd0c13e8b47d71f10768fd62b782f35e48b959917ef52153ae3a9acfac5"
+    },
+    "titu.e6.008": {
+      "move": "重复偏移强制不动点",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "169fa62eea10a53cde53c30295831b80b5bae067d3f26d170de171dc4ab87a32"
+    },
+    "titu.e6.011": {
+      "move": "拆成互素局部根数",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "361461dc0097a70e7c73742b546a81dc95af32651489528731d6100b0da2d322"
+    },
+    "titu.e6.012": {
+      "move": "分素幂乘计数",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "9e19b76098579c0e174017828bcb0904e65b07718f458757332031fae91860f2"
+    },
+    "titu.e6.013": {
+      "move": "选非零坐标提升",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "db219aeda24029b616a382c58e1dcf045da05eb0119c6c02d3d916516dcae478"
+    },
+    "titu.e6.014": {
+      "move": "分离非单位幂次再选指数",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "12cfcde88aa57d329df37fa8e20660c5bc99e38feae688266eefda8237912374"
+    },
+    "titu.e6.016": {
+      "move": "逐素挑选归零因子",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "c5282899ba664d3248282f39f4d4a043168ddeb52493b929b031de516e866204"
+    },
+    "titu.e6.017": {
+      "move": "余数按互素模数相乘",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "003eec6a3b6b173f25ed7a47820a1110e4d1f0cebc2659b4aa03403e974cc909"
+    },
+    "titu.e6.018": {
+      "move": "相邻互素改计乘积",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "1fb0091f9fb1f3422b650944b30d9d10f3d2927e18817574e7ba3c8e97c8a275"
+    },
+    "titu.e6.019": {
+      "move": "公因数拆成约数权重",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "e3ff3c3814a71a8bbf350e937ac75f00672707068e7c2418fbaa2f7d1aff804d"
+    },
+    "titu.e6.021": {
+      "move": "判别式逐素检验",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "260de15327091cafbf8a3991295e09e62db93f2027e64ff1a71de14190417591"
+    },
+    "titu.e6.022": {
+      "move": "大素数下幂和变项数",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "5c8d51862a4a2f04c880ebbc107180088ccab44035c93ab83def48fa8035cd6c"
+    },
+    "titu.e6.026": {
+      "move": "指数分层逐类覆盖",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "c8c55596908a6d3f223559f2ef43028a80cfa18e4c36d797801a66477eb56a02"
+    },
+    "titu.e6.028": {
+      "move": "最低正次数不可抵消",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "695ea5714c4c75c81f9afaa4ed0098ae2c06feaa7441f8d83c655e7f0f228f6e"
+    },
+    "titu.e6.029": {
+      "move": "不相容即无交点",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "cb86290c458cea936dfd83e50e8608e889d5e7ccb02b3f6208d2ece5742d11b7"
+    },
+    "titu.e6.030": {
+      "move": "展开成有限指数和",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "a87e0fabe99fa49c5f422cb414db469482aee393c379f9b14f6481fff9014bc4"
+    },
+    "titu.e6.031": {
+      "move": "整周期平均隔离常数项",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "0b1abc15c88d74c40990aaf2315b38b8c88eda5c1270c6ebd8d471cf64144493"
+    },
+    "titu.e6.037": {
+      "move": "指数除法配大小界",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "97b0ced5cb549f76e62487c3b636b2becc637015b090ee0ddebc18970ccba211"
+    },
+    "titu.e6.038": {
+      "move": "相邻两模分别降幂",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "b7785a20632c919f9985afc1cefc5caf6d0a086b3eb9cf2d0fd9871a57014c04"
+    },
+    "titu.e6.039": {
+      "move": "阶乘吸收所有小周期",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "11940570d76febadb1e87cc1c08ea1dc782d4b6d13d935acfd19775cca931cc4"
+    },
+    "titu.e6.040": {
+      "move": "全一数先补分母因子",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "09cab639841d16a4dc4fe4cebc2336be768cc40d6cb554893ebc373d10886dfe"
+    },
+    "titu.e6.045": {
+      "move": "单位向量逐分量构造",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "ac5c005804320409fc5d07cf7bb2ace7d34e9a9cd9131aab14f95a2abd435c42"
+    },
+    "titu.e6.046": {
+      "move": "按单位与非单位分支",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "8ecac3749e991b9b940d9cf34674a4874a2390ccb0cadce87255cef692269d57"
+    },
+    "titu.e6.047": {
+      "move": "指数重数还原欧拉权重",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "130075868b1a2efc9d03e4ec613f8d72ddd72065840d7d45efa44949454257ff"
+    },
+    "titu.e6.048": {
+      "move": "真约数信息向上合并",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "e4e44af15729f3a67b131e92c8b0fa6bd29779485c55ac7b7a15528044e95ad2"
+    },
+    "titu.e6.049": {
+      "move": "大指数只数单位项",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "6a1cca76915fbbf50217c942837813892b747a9d4224536a5c70ab0530f6e68b"
+    },
+    "titu.e6.051": {
+      "move": "旧幂差扩出互素新因子",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "5db57feab6cd5b0bbd6aa837153dafb794b3a1ea57037f6cfc14ade0c54868f1"
+    },
+    "titu.e6.052": {
+      "move": "保住旧值后强制新素因子",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "4b574e48c26681e5c3d77bd2396f0167c920b438213475fc0579864c1d62c632"
+    },
+    "titu.e6.053": {
+      "move": "无限素数落入固定因子",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "5a6e48a3edf59343360497ff118ec19181873e94c238c215ab174f43a71fc52c"
+    },
+    "titu.e6.054": {
+      "move": "同步冻结有限多个赋值",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "18cb2e908c7577b599d9eeb5202a1726440e2e27b34822c49491e26e98ca1082"
+    },
+    "titu.e6.055": {
+      "move": "先解小模再保持幂项",
+      "span": [
+        4,
+        6
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "b5be1dacf9e24b8c963bc3ed4b00535c8bf624216bff512c3e04b92f02e76287"
+    },
+    "titu.e6.056": {
+      "move": "公共数字块吸收小素数",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "1840f15961608cbf9a14372d21c33d0d83d42d2ac8c726c87f051dee27c2ca69"
+    },
+    "titu.e6.059": {
+      "move": "试除候选周期",
+      "span": [
+        1,
+        4
+      ],
+      "focus": "暂不单列",
+      "proof_sha256": "a18539ba0543e6abf3db4c462a1e36aa543187af32f96a26ee4707936fc9adaf"
+    },
+    "titu.e6.060": {
+      "move": "逐层精确翻倍",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "ffebbc183b1dacf0282ac84ab353535d49d6450b7d7a868f9b221dc95a1b92f3"
+    },
+    "titu.e6.061": {
+      "move": "半周期负一再取平方根",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "a46dc4332f881b4d829abd60d704d4eb027ac1ecce316dd737c3b4aa68cc6517"
+    },
+    "titu.e6.063": {
+      "move": "平方因子提升整除",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "4d8db67e74400f9bbdc7f1d9b008c121b993dbfe30a6a24e5ec11bf692047cf8"
+    },
+    "titu.e6.064": {
+      "move": "大小排除短周期",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "37032fbaf216d6534d02e6eb1abc566efcd363619530ca0474f17b7b7510cad3"
+    },
+    "titu.e6.065": {
+      "move": "逐素周期合并",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "4128f34bd611369dae285a37954c6a9ca7f18b99e5cd4525e2d54a58ea2b06d4"
+    },
+    "titu.e6.070": {
+      "move": "初始周期每层增倍",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "2517a3a9a937301b232015006d7d1f67a3b44b304846071b89e7a7a53e40753e"
+    },
+    "titu.e6.071": {
+      "move": "一次升幂直接读阶",
+      "span": [
+        1,
+        1
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "0c82cd3b671e19e74a9ab640b1c82da7645a2f056022259a08acaee0a6beaa85"
+    },
+    "titu.e6.072": {
+      "move": "初始层只含一个素因子",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "c9f2eb309acb19982afcc69323912f9e5cccced58b847f2b94cad87cd01936aa"
+    },
+    "titu.e6.074": {
+      "move": "分母平方改变周期",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "6aa31182a6a533311e8dce2a0f1176cd1b14156140c9785c197527be681ea1b0"
+    },
+    "titu.e6.075": {
+      "move": "同一循环节不同起点",
+      "span": [
+        4,
+        5
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "a89182533a93b567bdc0db4a685b309d60ca310085d035c7d358775ace8f861b"
+    },
+    "titu.e6.076": {
+      "move": "分成三块同步移位",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "94ce0051e0773f5439269afd4e981b27f5fda56ce886d600fffed15b3c54e003"
+    },
+    "titu.e6.077": {
+      "move": "素指数限制差商因子",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "d5513ee6e0302dd1ab1d9bce2bd41e003b3ffce69bf4f551a98acfb018a19f75"
+    },
+    "titu.e6.079": {
+      "move": "负一锁住二幂周期",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "0bc780c4d454b00677583f64ddde7e0a406d73918a3781994a23ba7c4152b3a9"
+    },
+    "titu.e6.080": {
+      "move": "两个交叉方向互相矛盾",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "671367ac08e62f1a6ca5e80b2f0d14e2fb4089d5bf60011735b1eb8d3c8f7cd2"
+    },
+    "titu.e6.081": {
+      "move": "一侧素因子限制另一侧全部因子",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "6048126d9e9fffd014152aab10982f2199693fbca498de3583a3d9294566d4ea"
+    },
+    "titu.e6.082": {
+      "move": "最大素因子压缩差商",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "9f07960f38a6c1c5cf70c5e27e1726e26f5abe8d5a9aa246f5699658d648a25a"
+    },
+    "titu.e6.083": {
+      "move": "阶乘冗余层造第二根",
+      "span": [
+        5,
+        6
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "7750836ad914fec7102b43934184cca1d8021bb3770ff5ef4b345b26014d094b"
+    },
+    "titu.e6.084": {
+      "move": "先降至较短周期",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "a3dea6d385ad5f11bf70c8d446d5f1c4e665cb9d8c64e4c340cfa7182c998ffd"
+    },
+    "titu.e6.085": {
+      "move": "最小反例递降",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "4a56f761c706d83ce8730168b9bd5b9f319a2e22f45a4e4c52ec0e4155d9c245"
+    },
+    "titu.e6.086": {
+      "move": "相邻费马层交叉供给周期",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "437fbcbe54641698d2b79e385794f3fe9c68757c87435f808a14430ecf9f20fb"
+    },
+    "titu.e6.087": {
+      "move": "半周期取负",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "cffeb123cc10325b20b77d99e51acc2e9ab88055b649e53534539353c5b2f526"
+    },
+    "titu.e6.088": {
+      "move": "锁定奇赋值后放大指数",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "0940d4c8c758754da7b26301418a80744601701061ec5698650efda10214a388"
+    },
+    "titu.e6.089": {
+      "move": "一次展开限制因子总数",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "98cbf18a9a0b7c64031a5f4e5381f2c303096c9f010e45e6b3b3a061a68bdc4b"
+    },
+    "titu.e6.090": {
+      "move": "固定一元后按周期计数",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "1db717a9550bb3018c88e5c08b1ebdf94833c0bd029a6f420f739891179370b7"
+    },
+    "titu.e6.091": {
+      "move": "提升精度后再除公因子",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "c13424c39cea646fbc2638cd480bc882724b3dd687dfbd05b61d22257eaf01b6"
+    },
+    "titu.e6.092": {
+      "move": "截短几何和找例外素数",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "5c90a3ff2255183317a732add007e79af0a4623b7d6936a89f135699168c7c0a"
+    },
+    "titu.e6.097": {
+      "move": "排除平凡元后写指数",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "暂不单列",
+      "proof_sha256": "1bdf62d56485aacd1f4a1845998c65cdbaa03b40ea48550af2f3eae7e0d1166e"
+    },
+    "titu.e6.098": {
+      "move": "两个互素分量同时锁下标",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "a784732d234fdc171b3d078e7167081c6ccfec97a757b121298c6342a1a84b06"
+    },
+    "titu.e6.099": {
+      "move": "二幂群由非平方判满阶",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "e7eff6a56deaf31812054a8d0a7d2acdbd93546d631cd255919f3cda9b532280"
+    },
+    "titu.e6.100": {
+      "move": "逐个排除最大真因子",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "db528e39645261f4ed1987a2fe82c6f0fa631b9806c8ea1a4a3054947382319a"
+    },
+    "titu.e6.106": {
+      "move": "按精确阶做反演",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "5b3b65654b5dcde33577b8a5f307a470670a3da756ec9c08d76eb228c9e00d50"
+    },
+    "titu.e6.107": {
+      "move": "单独提取每种最高素幂",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "c789f7732077478d2952ce5c177ca2bc6ef0bfb0a9a360b19a22b6d4f1ec9eba"
+    },
+    "titu.e6.110": {
+      "move": "负一的四次根限定周期",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "5655a38d2d48d32ae678a8d4a1b45837cf8595e4a16fe59ae6ea5b6ce87907f9"
+    },
+    "titu.e6.111": {
+      "move": "等比求和筛出倍数指数",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "7c54ecfdfaf6fc3d33c66629f6490c39267e9fe3f95a8fdc9aaab20f7bcf8cc4"
+    },
+    "titu.e6.112": {
+      "move": "幂方程化成下标同余",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "26dc840f0be934b362e499086cd27783ca758e5d1658dd2c3f657013fc216663"
+    },
+    "titu.e6.114": {
+      "move": "局部根数按分量相乘",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "67154ee766c80eafebe8bf884c75cc1fa403f8346491fab5cda3256ff9822470"
+    },
+    "titu.e6.115": {
+      "move": "指数排列把等差变等比",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "c314256020642dcecdb4a3373ca82e756aee7c4d84159ae04ec52cb7fbbde5b6"
+    },
+    "titu.e6.116": {
+      "move": "用同一循环节制造等频",
+      "span": [
+        4,
+        5
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "a354d03b055ed21ba3f913706b284df8989bfd2f67a9d40cfc79832267383b66"
+    },
+    "titu.e6.118": {
+      "move": "对子群求和筛三项",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "5ff90e56a75d68f593f380a4eeee9ebeece1adde7124ff42c957b395b4645071"
+    },
+    "titu.q6.001": {
+      "move": "新点逐素避开旧零类",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "f33eb95f207c487bec86bcc4a02de954dcb39b9c4d545b2fc3bb33a41e8fbcb9"
+    },
+    "titu.q6.002": {
+      "move": "给每个位置指定独占素数",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "9c2679f477338e7d6431446c04360645e1ecf25be536f67d499ce2e5cd2160b4"
+    },
+    "titu.q6.003": {
+      "move": "每个坏点独立分配模数",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "be6411886d499b8d0519ad9f3a8297a2a4310cc99d2c5fc3ab56d78ad2db7024"
+    },
+    "titu.q6.004": {
+      "move": "公倍指数同步保留旧幂",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "9eb7832c852f2230df819ceaed3444576e8c7dea15decfed7ee13c5156c1990c"
+    },
+    "titu.q6.005": {
+      "move": "平移时逐素找稀疏类",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "7101171a06ec945dbb15477cc1d5964ff583e8e8be43570edb21b54b63628128"
+    },
+    "titu.q6.006": {
+      "move": "指定素因子只出现一次",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "6bcf7dc1b6183c6b7b1444d737e28985828e46e8317df0502ad89c78c1b84ad6"
+    },
+    "titu.q6.007": {
+      "move": "给每个函数值各配模根",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "aea21adb90e2c6c06d393f237b5d17812469c51b2b52d084db53a4932d7acb33"
+    },
+    "titu.q6.008": {
+      "move": "两组余数对应矩形网格",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "8e6b523ed32b264d1900ca3d01189cd4bbecdb94192e3a862d00bda35da39afc"
+    },
+    "titu.q6.009": {
+      "move": "费马因子逐个给根",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "09821991427b60ff091c0cbc9a05fff7f42342019636db2332d8b1dc5de30350"
+    },
+    "titu.q6.010": {
+      "move": "平移失败等价于局部双覆盖",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "32549aacf0a298bcfa11a09013567793521e294fdc5224a433dc260cf3b6062b"
+    },
+    "titu.q6.011": {
+      "move": "先筛常见类再补例外",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "515f63dd5dd839a3f4e72fc9487fa2ad45be1979df46a248b341aec4dec457a4"
+    },
+    "titu.q6.012": {
+      "move": "仅约数下标保留增量",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "5742853127d2183ba7a3a41dd64a3604f3d45985f379648f81eec348fe3b87bd"
+    },
+    "titu.q6.013": {
+      "move": "连续不动点由后往前推",
+      "span": [
+        4,
+        6
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "1fe4f87dbaac0049ed5651409705449f3765d462891564a0e8cc0da6312f077d"
+    },
+    "titu.q6.014": {
+      "move": "平移后比较幂和",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "401f4b10b5633a66dd4d2ea3993ef90293a461f3faddad2fe29044000d0265cb"
+    },
+    "titu.q6.015": {
+      "move": "反选单位使平移后失效",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "24d341615bb2c2d4f2a4142a8f3e10efa7f03c891a345832f7e4cd2648e3fd76"
+    },
+    "titu.q6.016": {
+      "move": "错开位数保留数码和",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "9f812673a772f15784fa13c8dfef7d6714987c184dc1534a941344dd199255cf"
+    },
+    "titu.q6.017": {
+      "move": "互素分量混合出第三值",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "a83f631f5cfae1affe73e952e0da7156036e97790b7d4c026e9a1fd0baeee94f"
+    },
+    "titu.q6.018": {
+      "move": "旧项作模重现函数值",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "bd05ef1feb628b4862f44dd193303d728826c2d63eab5c9a9684c4515f139c2b"
+    },
+    "titu.q6.019": {
+      "move": "下标按旧项周期延伸",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "f42c3584f68f842d9799b37a0a6e92a3858f6422c72a26ff7881b1e813198f0c"
+    },
+    "titu.q6.020": {
+      "move": "升幂与降幂在同一层比较",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "844adae65fc9f0f802bb31bbc4daec9261accecebd299caa27b791274cc00129"
+    },
+    "titu.q6.021": {
+      "move": "模平方展开整组乘积",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "c5c5427b3f100f005553b4dc9e355771e1cec8662eb0438d56de07542d14a7aa"
+    },
+    "titu.q6.022": {
+      "move": "先延长幂和再取大指数",
+      "span": [
+        1,
+        3
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "245260ddc748b10cd0e3592aed0e2b585cdd7f90b5aa30d0f1f15b8fcbf5ff3b"
+    },
+    "titu.q6.023": {
+      "move": "周期倍数只调线性项",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "387b010b3884661357c06fa1fc7ff0def4236cef14a67db7e6ab44bf1604b06a"
+    },
+    "titu.q6.024": {
+      "move": "拼接数字块调数码和",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "9637539a03ff5212d5c96f4d4ac131f31550a7d6793370a215588516275925aa"
+    },
+    "titu.q6.025": {
+      "move": "由和积恢复单项周期",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "2b030cd3ec9e8d54b32574a22a1e45584056c42a2898a2b4666bcff919c80104"
+    },
+    "titu.q6.026": {
+      "move": "按逆元配对同阶元素",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "4b2c62a81ca491af10b9c09ec42ae636e2ad125bdf4a1d46fae6f69376305cda"
+    },
+    "titu.q6.027": {
+      "move": "除去公共因子后读周期",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "bdcc1cfda3628d04afe46052c143297556772b5ffd66569d6b512c3412a260ab"
+    },
+    "titu.q6.028": {
+      "move": "逐素限制两侧因子",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "eaca2cd687056e523344893d96a218808851e1ad2e9a37532f1a8fa70828c5ef"
+    },
+    "titu.q6.029": {
+      "move": "反设后选极端赋值",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "c38a4683399f2b8900425239b2997f3bb014587952cf81f50278a4a869eac7cf"
+    },
+    "titu.q6.030": {
+      "move": "大阶迫使素因子等于整体",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "3993065f0e51edb01a444d239a26e1be228d954923b432ea078aef4a2aea193b"
+    },
+    "titu.q6.031": {
+      "move": "半周期只能取负一",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "5977bde3cff9ef019a985cb6665c110c4c6004ae51056a44e5fb981952e4bc04"
+    },
+    "titu.q6.032": {
+      "move": "下标互素数即原根数",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "cc552494bc42cf2e0cf8b6c13967d19019e529be7b6b1f347f4b3b65d83b5dc6"
+    },
+    "titu.q6.033": {
+      "move": "比较两集合基数",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "限制与估计",
+      "proof_sha256": "4eb35b29021a6b31318b2280cf61769ff0d094f924ccdbdbdd16a0bd2848d672"
+    },
+    "titu.q6.034": {
+      "move": "局部周期取公倍数",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "57a5b209bd3c2a49ccbb49fb3708640d74dfc86a3e04bb32735251d586354086"
+    },
+    "titu.q6.035": {
+      "move": "改符号等于指数加半周期",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "f4ff1e1b717b533e567c310ef35f2197c30f1f410ecd530b65dcc74f28eb21bf"
+    },
+    "titu.q6.036": {
+      "move": "局部碰撞提升为整体碰撞",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "db420e8fda00a8b435cabd135372321186ca028ecaae2f5f113b62879eb13135"
+    },
+    "titu.q6.037": {
+      "move": "小分母长周期传给倍数",
+      "span": [
+        3,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "6bb05fa8fc47b6b52ea4b97561a591e55171c7ae029f79099ab6fff0c914fff7"
+    },
+    "titu.q6.038": {
+      "move": "添一改长度而不改积",
+      "span": [
+        1,
+        2
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "299cb6af4f416a636d2213f68d61d9ae747dc7041433c474af6b913fa3a374a3"
+    },
+    "titu.q6.039": {
+      "move": "分模选指数再校验相容性",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "a7b1ba2d4a556f9556a44ca2c091e36dfb97806d73236ec1bf14d4b742a9b480"
+    },
+    "titu.q6.040": {
+      "move": "指数避开两个禁类",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "dd58f48d42dc09bbcb81ffc2e6534ab401452a7f3d3b80f3b3f6a1cba60b1fcf"
+    },
+    "titu.q6.041": {
+      "move": "两个过半集合必有交点",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "1daf647e19801e09b59a0b1bea483b1e3ea4327dc28c7e40d0d369724f990f9a"
+    },
+    "titu.q6.042": {
+      "move": "分离尾串的两种周期",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "恒等与改写",
+      "proof_sha256": "e6c15608eadbe578227421c705cd84fa78a130f2dfa7dfc1329a7dd96ca42ea0"
+    },
+    "titu.q6.043": {
+      "move": "先留数字窗口再补末位",
+      "span": [
+        3,
+        5
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "a4ff0af21212df345d3c65662140221c1f3396c8c3fdb35538c9eea7199a562a"
+    },
+    "titu.q6.044": {
+      "move": "跨模数比较局部符号",
+      "span": [
+        2,
+        3
+      ],
+      "focus": "选取与构造",
+      "proof_sha256": "0c832a627134f438ceb67070261c9c26791a070aa313a8e0baf445f757861f57"
+    },
+    "titu.q6.045": {
+      "move": "位移差无零迫使排列",
+      "span": [
+        2,
+        4
+      ],
+      "focus": "递推与延伸",
+      "proof_sha256": "9230530889ac1ec094836ecc491bba3d49e1fd810d3e46ea1cb58c6fedcbd5c4"
+    }
+  },
+  "bank": {
+    "aops:20260823205341745431_1573": {
+      "source": "2010 Slovenia National Olympiad | 2010 Contests | AoPS Yearly Contest Collections",
+      "question_sha256": "e322025041e01f61bc31e573fa0db0f2f1f77822c051e409c86e4ad34b84df30"
+    },
+    "aops:20260823205341893849_17030": {
+      "source": "Romania Team Selection Test | 2016 Romania Team Selection Tests | National and Regional Contests",
+      "question_sha256": "b9a1e2b32236c2f4f4c1241da771ffaa80e2334ce0a958431ac453c49ba58e25"
+    },
+    "aops:20260823205341814105_9379": {
+      "source": "International Contests | 2022 | KoMaL A Problems 2021",
+      "question_sha256": "81ccf7d9af656d969833867f083d97e8f76d282b918762932c29e6896614cb84"
+    },
+    "加试:3218": {
+      "source": "中国TST2016第6题",
+      "question_sha256": "6ed3044b53d80429255a767d00c14743cbe752246808f060b4a97a4ab37bb73b"
+    },
+    "加试:875": {
+      "source": "CMO2008第4题",
+      "question_sha256": "e48f76e3466fddd859822ac60463ed6d97968a6a445b7a65a10ee2262776faee"
+    },
+    "加试:2746": {
+      "source": "美国TST2007第6题",
+      "question_sha256": "3883b5a56522585b8969133088587f8254979c25022717c720108451d3b55584"
+    },
+    "aops:20260823205341871042_14444": {
+      "source": "2021 Indonesia TST | Indonesia TST | National and Regional Contests",
+      "question_sha256": "bfb7e5ef16cee814953676ae530f4acdd87017c781ec09ba651b31743e79bc18"
+    },
+    "aops:20260823205341804614_8301": {
+      "source": "1991 IMO Shortlist | International Contests | IMO Shortlist",
+      "question_sha256": "29af7331958f477bad5ca53d4d7dd1e758fe5a6a35ab40836b49475b57f41ba0"
+    },
+    "aops:20260823205341884308_15947": {
+      "source": "Peru IMO TST | 2009 Peru IMO TST | National and Regional Contests",
+      "question_sha256": "c0f34070a9c26ba8a0ed3d51c4944cdd2bb2dcaf067e0ec95578de89e49f0e0b"
+    }
+  },
+  "lemmas": {
+    "L01": {
+      "source": "titu.q1.027",
+      "title": "先补零，再整体平移",
+      "form": "证明步骤",
+      "trigger": "要在两两差的整除条件下把集合扩大一个元素。",
+      "statement": "设 F 为二元整系数多项式，h 为正整数。若有限正整数集 A 的任意有序异元对满足 (a−b)^h∣F(a,b)，且每个 a∈A 都有 a^h 同时整除 F(0,a) 与 F(a,0)，则能构造一个元素数多1的同性质正整数集，允许移动原有元素。",
+      "proof": "先加入0。令 M 为新集合全部正差的 h 次幂的公倍数。整体加 M，差不变，F 的值模每个差幂不变，且0变为正数。",
+      "boundary": "缺补零条件会失败。例如 F=1，A={2,3}，加入0后任意平移都无法通过差2的检查。",
+      "question": "为什么非要在原集合旁边硬添一个正数？",
+      "uses": [
+        {
+          "target": "titu.q1.031",
+          "scope": "闭合",
+          "previous": "原图教学推断",
+          "application": "取 F=XY、h=2，零边的值恰为0。从正单元素集开始反复扩张，得任意规模的差平方整除积集合。"
+        },
+        {
+          "target": "titu.q2.012",
+          "scope": "闭合",
+          "previous": "原图无此向边",
+          "application": "取 F=X、h=1。对 a<b，差整除 a 等价于 gcd(a,b)=b−a。零边一个值为0，一个值为 a。重复2010次即得。"
+        }
+      ]
+    },
+    "L02": {
+      "source": "titu.e1.025",
+      "title": "无折返的单位步",
+      "form": "证明步骤",
+      "trigger": "相邻输出或输入已被压到相差1。",
+      "statement": "互异整数序列若每步绝对值为1，则通项为常数加下标或常数减下标。",
+      "proof": "第一次改变步长符号就回到两步前的点，与互异矛盾。",
+      "boundary": "满射不等于互异。1,2,1,2,3,4,… 可以折返。",
+      "question": "若第一次转弯，会踩到哪一个旧点？",
+      "uses": [
+        {
+          "target": "titu.e3.042",
+          "scope": "局部",
+          "previous": "原图无此向边",
+          "application": "由素因子条件推出不同项不相等、相邻差无素因子，故绝对值为1。引理和正性给 aₙ=n+c，还需用大素数排除偏移。"
+        },
+        {
+          "target": "titu.e5.021",
+          "scope": "局部",
+          "previous": "原图无此向边",
+          "application": "由第29条推出 p∣aₙ−aₘ 必有 p∣n−m，进而单射且相邻差为±1。引理给 aₙ=n+c，c≥0，反代乘积为平方。"
+        },
+        {
+          "target": "titu.e1.026",
+          "scope": "局部",
+          "previous": "原图教学推断",
+          "application": "用变步长版。三点保距使首尾距离等于两段长度之和，故相邻像差同号，像差为原差或其相反数。于是问题转成多项式与一次式的交点数。"
+        }
+      ]
+    },
+    "L03": {
+      "source": "titu.e1.020",
+      "title": "把变化的除数留给固定的差",
+      "form": "提炼或推广",
+      "trigger": "每个模数都有结论，但自变量也跟着变。",
+      "statement": "若整数值函数 F,G 都保持差整除，且在无界正整数集合上相等，则在共同的整数定义域上处处相等。",
+      "proof": "固定 x，取越来越大的吻合点 t。有 t−x∣F(x)−G(x)，右边固定，只能为0。更一般地只需固定误差被无界模数整除。",
+      "boundary": "若只有有限个吻合点，可取在这些点为零的非零多项式。",
+      "question": "能否让变量只出现在除数里？",
+      "uses": [
+        {
+          "target": "titu.q2.035",
+          "scope": "局部",
+          "previous": "原图无此向边",
+          "application": "插值清分母后，误差在充分大下标为零。取 F=误差列、G=0，将尾部结论推回所有小下标。"
+        },
+        {
+          "target": "titu.e5.015",
+          "scope": "局部",
+          "previous": "原图无此向边",
+          "application": "反设素因子有限，沿 a+tPf(a) 得到值恒为 f(a) 的无界子列，与常值函数比较，迫使 f 恒定。"
+        },
+        {
+          "target": "titu.q4.033",
+          "scope": "局部",
+          "previous": "原图无此向边",
+          "application": "不同素数下的平移 x 会变。比较次高项先固定 nx≡A，再让固定整数 nⁿf(A/n+bᵢ) 被无穷多素数整除。首一性给整数根。"
+        }
+      ]
+    },
+    "L04": {
+      "source": "titu.e1.033",
+      "title": "连续段唯一最高二进层",
+      "form": "提炼或推广",
+      "trigger": "许多有理数相加，担心通分后消掉最深的分母。",
+      "statement": "连续正整数区间中 v₂(j) 最大的位置唯一。若非零有理项满足 v₂(uⱼ)=c−v₂(j)，则任意加减和的赋值正好为 c−max v₂(j)。",
+      "proof": "若有两个最大位置，它们除以同一2幂后均奇，中间必夹偶数，矛盾。和中最低赋值唯一，除去该幂后通奇分母，只剩一个奇分子。",
+      "boundary": "换成奇素数不保唯一，如3和6在区间[3,6]并列。任意抽掉中间项也可能破坏唯一性。",
+      "question": "哪一项能保证别人无法消掉它？",
+      "uses": [
+        {
+          "target": "titu.q5.003",
+          "scope": "闭合",
+          "previous": "原图无此向边",
+          "application": "取 uⱼ=1/j，c=0。区间至少两项必含偶数，故无论正负号，和的二进赋值为负。"
+        },
+        {
+          "target": "titu.e5.056",
+          "scope": "局部",
+          "previous": "原图无此向边",
+          "application": "将组合数先交替变号，相邻差为带符号的 C(2ⁿ,j)，赋值为 n−v₂(j)。累加后得到两端之差的精确赋值。撤去变号后仍须区分下标同奇偶和异奇偶。"
+        }
+      ]
+    },
+    "L05": {
+      "source": "titu.e1.089",
+      "title": "前缀碰撞保留连续性",
+      "form": "提炼或推广",
+      "trigger": "元素不可重排，或者只能对连续一段消去公共部分。",
+      "statement": "在有 m 个元素的群里，任意 m 项中有非空连续段按序相乘为单位元。加法群中即连续零和。",
+      "proof": "把空前缀也计入，m+1 个前缀有两个相等，左消去短前缀。无需交换律。",
+      "boundary": "不可消去的运算不能照搬。模6的序列全为2，非空段的积不会是1。",
+      "question": "把空前缀也算进去，多出哪一个位置？",
+      "uses": [
+        {
+          "target": "titu.q1.046",
+          "scope": "闭合",
+          "previous": "题号",
+          "application": "把 16! 的素因子按重数切成长度为 p 的块，共101位。每块找连续零和段，将左右非空余段各加后乘入，再把各块相乘。"
+        },
+        {
+          "target": "titu.e3.059",
+          "scope": "局部",
+          "previous": "原图无此向边",
+          "application": "若漏掉素数 q，任选 q−1 个不同成员，在模 q 的非零乘法群中取一段积为1，减1后产生集合外的素因子。先要证成员无穷多。"
+        },
+        {
+          "target": "titu.q1.043",
+          "scope": "局部",
+          "previous": "原图教学推断",
+          "application": "反向使用。若非空子集和都不为零，则任意排序的非空前缀和互异。若刚好只有 k 类，交换头两项只动第一个前缀，迫使它们同余。"
+        }
+      ]
+    },
+    "L06": {
+      "source": "titu.e1.096",
+      "title": "恰好装满时锁住总和",
+      "form": "证明步骤",
+      "trigger": "有 m 个对象，若不碰撞就占满 m 类。",
+      "statement": "m 个整数若模 m 两两不同，其和模 m 在 m 奇时为0、偶时为 m/2。",
+      "proof": "将各项换成标准代表相加，得到 m(m−1)/2。",
+      "boundary": "总和符合只是必要条件。模3取0,0,0也有总和余0。",
+      "question": "假如真的全不同，全部加起来应余多少？",
+      "uses": [
+        {
+          "target": "titu.q1.042",
+          "scope": "闭合",
+          "previous": "原图教学推断",
+          "application": "令 M=n!。若所有排列值不同，和应余 M/2。各位置分别求和均得 M(n+1)/2，n 奇故总和被 M 整除，矛盾。"
+        },
+        {
+          "target": "titu.e1.097",
+          "scope": "局部",
+          "previous": "原图教学推断",
+          "application": "原排列和、下标和以及逐项相加后的和都被锁定，推出 n 奇。要继续排3的倍数，还必须升级到平方和。"
+        },
+        {
+          "target": "aops:20260823205341745431_1573",
+          "scope": "闭合",
+          "previous": "题库另题",
+          "application": "金币分配若合格，总数模10余5。银币是其两倍，模10余0，不能也形成完全系。"
+        }
+      ]
+    },
+    "L07": {
+      "source": "titu.e2.067",
+      "title": "交叉相乘把有理数锁成整数",
+      "form": "证明步骤",
+      "trigger": "两个分式之和是整数，单项分母交叉出现。",
+      "statement": "有理数 u,v 若和与积都为整数，则各为整数。尤其若 u=A/D，v=B/C 且 C∣A、D∣B，和为整数就足够。",
+      "proof": "u,v 是首一整系数二次式的根。或设 u=a/b 最简，u²−(u+v)u+uv=0 清分母后 b∣a²，故 b=1。交叉条件使积为整数。",
+      "boundary": "只知和不行，1/2 与 3/2 即反例。只知实数也不行，取正负根号2。",
+      "question": "乘积能否换一种分母配对？",
+      "uses": [
+        {
+          "target": "titu.q2.024",
+          "scope": "闭合",
+          "previous": "原图教学推断",
+          "application": "两个四次分式对调分母后都整除，故原两项分别为整数。模 x+1 有 y⁴≡1、x⁴≡1，再取十一倍指数即得。"
+        },
+        {
+          "target": "titu.e2.066",
+          "scope": "局部",
+          "previous": "原图无此向边",
+          "application": "升为三元。三个循环比的积为1，倒向和正是两两乘积和，三个基本对称式均为整数。首一整系数方程给正整数根，积为1迫使全为1。"
+        }
+      ]
+    },
+    "L08": {
+      "source": "titu.q2.033",
+      "title": "固定平移的公倍数只损失常数",
+      "form": "提炼或推广",
+      "trigger": "许多接近 n 的数同时整除一个误差。",
+      "statement": "不同固定整数 h₁,…,hᵣ，n>max hᵢ，则 lcm(n−hᵢ)≥∏(n−hᵢ)/∏_{i<j}∣hᵢ−hⱼ∣。",
+      "proof": "逐个并入新项 a，分母损失 gcd(旧公倍数,a)，逐素比较至多为各旧项与 a 的公因数之积。每个公因数又整除固定差。",
+      "boundary": "若位移随 n 变，不能把分母当常数。例如 n 与 2n 的公倍数只有一次增长。",
+      "question": "这些除数的公因数能随 n 一起长大吗？",
+      "uses": [
+        {
+          "target": "titu.q2.035",
+          "scope": "局部",
+          "previous": "题号",
+          "application": "取 h=1,…,d+1。清分母后的插值误差是 O(n^d)，其非零时必须至少有 d+1 次增长，故尾部为零。再用第03条回推。"
+        },
+        {
+          "target": "titu.q5.020",
+          "scope": "仅共用部分",
+          "previous": "原图无此向边",
+          "application": "连续位移还可加强。逐素幂在 k+1 个数中至多多算一项，故公倍数至少为区间乘积除以 k!，并可得到整除关系。仅固定差界给不出精确阶乘。"
+        }
+      ]
+    },
+    "L09": {
+      "source": "titu.e2.013",
+      "title": "从零出发看后继",
+      "form": "提炼或推广",
+      "trigger": "要阻止同一个素因子在迭代中再次出现。",
+      "statement": "整数映射 F 保持同余。若对某个素数 p，0 经 F 的所有正次迭代均非零模 p，则任意轨道至多有一项被 p 整除。",
+      "proof": "从第一次被 p 整除的位置开始，后续模 p 的轨道与从0出发一致。",
+      "boundary": "若0会返回，例如 F(X)=X+1，则 p 步后可重现。",
+      "question": "假装刚刚出现了一个零，接下来这个余数去哪里？",
+      "uses": [
+        {
+          "target": "titu.q2.007",
+          "scope": "闭合",
+          "previous": "原图教学推断",
+          "application": "F(X)=X²−kX+k，0→k→k。p∤k 时用引理，p∣k 时所有项模 p 恒为1。故任意两项无共同素因子。"
+        },
+        {
+          "target": "titu.e2.012",
+          "scope": "闭合",
+          "previous": "原图无此向边",
+          "application": "费马数从3出发，F(X)=(X−1)²+1。对奇素数有0→2→2，另各项均奇，故不同项互素。"
+        }
+      ]
+    },
+    "L10": {
+      "source": "titu.e2.096",
+      "title": "给每个数找上半段代表",
+      "form": "提炼或推广",
+      "trigger": "要比较公倍数或迫使两个小数共同整除某个数。",
+      "statement": "任意整数 1≤a≤N 都有一个倍数落在 (N/2,N]。因此任意有限族若其代表不相撞，便单射进上半段。",
+      "proof": "将 a 倍增直到首次超过 N/2，末步不会超过 N。若初始已在上半段则不动。",
+      "boundary": "不同数可能选到同一倍数，这正是共同倍数的证据。若要求代表都在更短的末段，可能无解。",
+      "question": "先给每个数找一张放在上半区的名牌，会发生碰撞吗？",
+      "uses": [
+        {
+          "target": "titu.q2.034",
+          "scope": "闭合",
+          "previous": "原图教学推断",
+          "application": "取 N=2n，碰撞即得到共同倍数≤2n。否则填满上半段，h=⌊n/2⌋+1 时 2h,3h 都在其中（n=5单查），它们代表的两数都整除6h。"
+        },
+        {
+          "target": "titu.e2.094",
+          "scope": "局部",
+          "previous": "原图无此向边",
+          "application": "取 N=n。两数公倍数不能≤n，故代表互异。n 奇时可改取 N=n−1，得 k≤⌊n/2⌋。再数互斥的倍数集合得倒数和界。"
+        }
+      ]
+    },
+    "L11": {
+      "source": "titu.e3.003",
+      "title": "只控制向下的跳幅",
+      "form": "提炼或推广",
+      "trigger": "整数序列可能猛烈上升，但需要经过一个指定值。",
+      "statement": "若整数列某项非负而后来为负，且每步下降不超过1，则中间有零。上升幅度不限。",
+      "proof": "取首次变负位置，前一项只能是0。反号可得相反方向的结论。",
+      "boundary": "从1直接跌到−1可跳过0。只知道两端异号不够。",
+      "question": "第一次失败之前，最多还剩多少余量？",
+      "uses": [
+        {
+          "target": "titu.e5.067",
+          "scope": "闭合",
+          "previous": "原图无此向边",
+          "application": "固定 m≥2，取 dⱼ=π(mj)−j。首项非负，由素数计数上界最终为负，且 π 单调保证下降至多1。故有 π(mj)=j，商遍历 m。"
+        }
+      ]
+    },
+    "L12": {
+      "source": "titu.e3.028",
+      "title": "远处重现排除最终上升",
+      "form": "证明步骤",
+      "trigger": "相邻两个值的最大值会在更远位置重现。",
+      "statement": "正整数列 q 若对充分大 n 有某个 t>n+1 使 q(t)=max(q(n),q(n+1))，则有无穷多非严格局部峰。",
+      "proof": "若尾部无峰，正整数不可能永远严格下降，故有一步不降。此后若下一步不严格升就出现峰，故最终严格升，与远处重现矛盾。",
+      "boundary": "假如不再是正整数列，证明中排除无限下降这一步需要另作说明。若只允许 t=n+1，递增列即反例。",
+      "question": "如果再也没有局部峰，从第一次不降开始会怎样？",
+      "uses": [
+        {
+          "target": "titu.e3.029",
+          "scope": "闭合",
+          "previous": "相邻",
+          "application": "q(n) 取 n²+1 的最大素因子。(n²+n+1)²+1=(n²+1)((n+1)²+1)。在峰 n>1 处，左右两次重现给出 n²−n+1、n、n²+n+1 三个不同下标。"
+        }
+      ]
+    },
+    "L13": {
+      "source": "titu.e3.061",
+      "title": "允许的素数有限，数的种类就很少",
+      "form": "证明步骤",
+      "trigger": "要排除某类表示覆盖大量整数。",
+      "statement": "只用 r 个固定素数的正整数在 [1,2ᵗ] 中至多有 (t+1)^r 个，固定 h 个这样的数之和在该区间至多有 (t+1)^(rh) 种。",
+      "proof": "每个指数都在0到 t 之间。和不超过上界时，每个正加数也不超过上界，计算有序选择即给上界。",
+      "boundary": "若允许正负抵消，无法再从和的大小限制每个加数。r、h 随 t 变时要重新比较。",
+      "question": "先不管怎么算出和，一共有多少张指数表可填？",
+      "uses": [
+        {
+          "target": "titu.q3.022",
+          "scope": "闭合",
+          "previous": "原图无此向边",
+          "application": "取全部小于1394的素数，h=2。可表示数占比至多为 (t+1)^(2r)/2ᵗ，趋于0，故遗漏无穷多。"
+        }
+      ]
+    },
+    "L14": {
+      "source": "titu.e3.070",
+      "title": "把非零模根搬到小输入",
+      "form": "提炼或推广",
+      "trigger": "多项式带有单项因子，要把其余因子的素数信息变成输入限制。",
+      "statement": "非常数整系数 g 满足 g(0)≠0，则有无穷多素数 p，各自存在 1≤r<p 使 p∣g(r)。",
+      "proof": "舒尔定理保证非零函数值总共含无穷多种素因子。去掉 g(0) 的有限个素因子，把相应输入取模 p，代表不能为0。",
+      "boundary": "若 g(0)=0，g=X 的模根只有0。先提出全部 X 因子。",
+      "question": "若取最小非负代表，什么保证它不会落在0？",
+      "uses": [
+        {
+          "target": "titu.e3.071",
+          "scope": "闭合",
+          "previous": "原图教学推断",
+          "application": "写 f=X^d g。若 g 非常数，取 r<p 则 p∣f(r) 与 p 不整除 r! 冲突。余下常数由 f(1) 锁为±1，素数输入给 d≤k，反向由 n∣n!。"
+        },
+        {
+          "target": "titu.q6.001",
+          "scope": "局部",
+          "previous": "原图无此向边",
+          "application": "构造一列互素多项式值时，对非常数 f，若要每项再获得一个新素因子，可先平移使常数项非零。取未用的大 p 给一个根条件，与旧素数的避根条件拼合。需先保证旧素数下确能避根，题设两个互素值恰好保证此事。"
+        }
+      ]
+    },
+    "L15": {
+      "source": "titu.e3.097",
+      "title": "不同因子分居平方根两侧",
+      "form": "提炼或推广",
+      "trigger": "一个数同时吸收了许多不同的除数。",
+      "statement": "正整数 L 若有 k 个不同正因子，则 L≥k²/4。",
+      "proof": "d 与 L/d 配对，每对至少有一个不超过 √L。平方根作为单点也至多计入两次，故 k≤2√L。",
+      "boundary": "因子不可重复计。仅有 k 次整除记录不能保证 k 个不同因子。",
+      "question": "把每个大因子换成它的互补因子，能塞到多短的区间？",
+      "uses": [
+        {
+          "target": "aops:20260823205341893849_17030",
+          "scope": "闭合",
+          "previous": "题库另题",
+          "application": "令 Lₖ 为前 k 项的公倍数，因原数互异而有 Lₖ≥k²/4。前两项倒数至多1、1/2，从 k=3 起用 4/k²<4/(k(k−1))，总和小于 1+1/2+2<4。n≤2 直接成立。"
+        }
+      ]
+    },
+    "L16": {
+      "source": "titu.e4.075",
+      "title": "按相邻间距数解",
+      "form": "提炼或推广",
+      "trigger": "同一等式在近处成立两次，能消去难处理的部分。",
+      "statement": "在长度 N 的整数区间里，若相邻解的间距 h 至多出现 h+d 次，d≥0 固定，则解数至多 1+H(H+1)/2+dH+N/(H+1)，H 为任意正整数。",
+      "proof": "把间距分长短。短的按 h 逐项加，长的每个至少 H+1，总长小于 N。取 H=⌊N^(1/3)⌋ 得 O_d(N^(2/3))。",
+      "boundary": "必须数有序排列后相邻的间距，全部两两差没有总长≤N 的保证。",
+      "question": "与其问一个解长什么样，能否先问两个相距 h 的解能消去什么？",
+      "uses": [
+        {
+          "target": "aops:20260823205341814105_9379",
+          "scope": "闭合",
+          "previous": "题库另题",
+          "application": "若 n 与 n+h 都满足 n!≡q(n) 模 p，则 q(n)∏_{j=1}^h(n+j)−q(n+h)≡0。这个整系数多项式首一，次数 h+d，d=deg q。N≤p 使区间内输入模 p 互异，故每个 h 至多出现 h+d 次。代入引理即得，未除以阶乘，n≥p 也适用。"
+        }
+      ]
+    },
+    "L17": {
+      "source": "titu.e3.040",
+      "title": "子集和不再扩张时，已有表示至少翻倍",
+      "form": "提炼或推广",
+      "trigger": "既要看可达余数，又要数达到它的子集。",
+      "statement": "在有限加法群中逐项加入 x。设 S 是此前可达和集，含空集，m 是其中最少的正表示数。新集合 S∪(S+x) 若扩大，最少正表示数至少为 m；若不扩大，则 S+x=S，且最少正表示数至少为 2m。",
+      "proof": "按选不选新项分成不交两类，r 的新计数是旧计数 c(r)+c(r−x)。第二种情形两项都正。有限集合平移大小不变，故包含即相等。",
+      "boundary": "若强制子集大小不变，两类来自不同层，不能直接翻倍。模合数时非零平移未必生成全群。",
+      "question": "一个新余数也没出现，原有余数的表示会有什么好处？",
+      "uses": [
+        {
+          "target": "加试:3218",
+          "scope": "闭合",
+          "previous": "题库另题",
+          "application": "模 m 从空集出发，可达集合至多扩大 m−1 次。余下至少 n−m+1 次每次让最少正表示数至少翻倍。0 始终可达，故所求至少 2^(n−m+1)。"
+        },
+        {
+          "target": "加试:875",
+          "scope": "闭合",
+          "previous": "题库另题",
+          "application": "将 A 递增列出，在模 mn 下可达集合最终稳定为 S。每个尾项都是 S 的平移周期，周期可相加相减。取这些尾项与 mn 的公因数 d，有限次取 gcd 即稳定，故 d 是周期。对每个 p∣m，尾部有项不被 p 整除，故 gcd(d,m)=1，d∣n。于是 n 也是周期。从0出发取 n 的倍数使其模 m 余1，得到所需非空有限子集。"
+        },
+        {
+          "target": "titu.e3.041",
+          "scope": "局部",
+          "previous": "相邻",
+          "application": "素数模下，非空集合对任一非零平移不变就已满。把固定数量的选择改成每对二选一，得到 p−1 个可选的非零差，可达集合从单点长到全体。"
+        },
+        {
+          "target": "titu.e3.065",
+          "scope": "局部",
+          "previous": "原图无此向边",
+          "application": "若 q∤n 而素数 q 整除所有 P(k+n)−P(k)，则模 q 的零点集含0且在平移 n 下不变，必须是全体。由值的公因数为1排除。"
+        }
+      ]
+    },
+    "L18": {
+      "source": "titu.e1.060",
+      "title": "在等差输入上按阶乘压缩多项式",
+      "form": "提炼或推广",
+      "trigger": "要数函数值序列，不想按多项式次数逐个枚举系数。",
+      "statement": "整系数 P 在 x=a+dt 上可写为 ∑cⱼ dʲ j! C(t,j)，cⱼ 为整数，j 从0起。模 M 的值序列至多有 ∏ⱼ M/gcd(M,dʲj!) 种，乘到后续因子都为1即止。",
+      "proof": "按次数递降减去首项系数乘 ∏_{i=0}^{j−1}(X−a−di)，一直留在整系数环中。代入 a+dt 即得，各系数只须保留相应模数。",
+      "boundary": "P 必须为整系数。整值多项式 X(X−1)/2 的二阶系数不满足同一限制。",
+      "question": "输入全是奇数时，哪组首一基底会让每升一阶都白送一个2？",
+      "uses": [
+        {
+          "target": "加试:2746",
+          "scope": "闭合",
+          "previous": "题库另题",
+          "application": "取 a=1,d=2,M=1024。第0至5阶的 2ʲj! 分别含0、1、3、4、7、8个2，第6阶起至少10个。常数项必须奇，只剩9位选择。在等差基底下 c₁ 也须奇，否则模4的输出只占一个奇类，故仅8位。总位数至多 9+8+7+6+3+2=35。还能取等。令 c₀,c₁ 奇。两个不同奇数输入的差商模2为 P′(1)≡c₁，因二阶起的基底在模2下均有重根1。故差的2进赋值不变，输出无碰撞。逐次代入 t=0,…,5 的三角性又保证各组有效系数给出不同序列。"
+        },
+        {
+          "target": "titu.q1.025",
+          "scope": "闭合",
+          "previous": "原图教学推断",
+          "application": "取 a=0,d=1，展开 Xᵏ。乘权求和后，所有低于 k 次且无常数的基底项消失，仅剩 k!∑aⱼC(j,k)，故有整除性。"
+        },
+        {
+          "target": "titu.e1.061",
+          "scope": "闭合",
+          "previous": "原图教学推断",
+          "application": "取 a=0,d=1，依次代入0至 n。三角形结构迫使各 cⱼ j! 均被公因数整除，最高阶 cₙ=1，故公因数整除 n!。"
+        }
+      ]
+    },
+    "L19": {
+      "source": "titu.e3.023",
+      "title": "先配齐对称式，再代入一个旧根",
+      "form": "提炼或推广",
+      "trigger": "模一个总和后出现两组看似无关的变量。",
+      "statement": "若两组等长整数的各阶基本对称式在模 M 下相同，则第一组每个元素 a 都满足 M∣∏(a−bⱼ)，其中 bⱼ 取自第二组。",
+      "proof": "以两组数为根写出首一多项式。系数逐项同余，代入 a 即得乘积同余于0。",
+      "boundary": "M 合成时不能断言有一个因子被 M 整除。如模6时 2·3≡0。",
+      "question": "两组变量中哪一组整体变号后，一次项的条件会自动补上？",
+      "uses": [
+        {
+          "target": "titu.e3.024",
+          "scope": "闭合",
+          "previous": "原图教学推断",
+          "application": "取 (a,b,c) 与 (−d,−e,−f)，模六数总和 S。题设给二阶、三阶相同，一阶自动相同。于是 S∣(a+d)(a+e)(a+f)。各因子均为正且小于 S，故 S 不为素数。"
+        },
+        {
+          "target": "titu.q4.036",
+          "scope": "局部",
+          "previous": "原图无此向边",
+          "application": "四数和为零、倒数和为零且各为单位时，第一、三阶对称式消失。四次式为偶式，根与相反数按重数配对。这里要先由原题的取整条件导出倒数和。"
+        }
+      ]
+    },
+    "L20": {
+      "source": "titu.e1.048",
+      "title": "用底数造出幂和的递推",
+      "form": "提炼或推广",
+      "trigger": "只给了前几项，却要求遥远的幂和。",
+      "statement": "x₁,…,xₛ 为整数，权重固定为整数。Sₘ=∑wᵢxᵢᵐ 满足以 ∏(X−xᵢ) 为特征多项式的首一递推。连续 s 项模 M 为零则后续全为零。",
+      "proof": "把每个根代回多项式，乘 wᵢxᵢᵐ 再相加，即得递推。正向无需根互异或常数项可逆。",
+      "boundary": "向前倒推通常须常数项为单位。模4时底数2的幂从平方起全零，一次却非零。",
+      "question": "能写出一个同时消掉所有底数的多项式吗？",
+      "uses": [
+        {
+          "target": "titu.q1.028",
+          "scope": "局部",
+          "previous": "原图教学推断",
+          "application": "对三个底数得到 Pₘ₊₃=SPₘ₊₂−TPₘ₊₁+UPₘ。由 S∣2T 及偶 S 时 Pⱼ 偶，得 Pₘ₊₃≡UPₘ，故两条下标类始终可用。"
+        },
+        {
+          "target": "titu.q6.022",
+          "scope": "局部",
+          "previous": "原图无此向边",
+          "application": "若 pᵈ 整除前 n 个幂和，递推使它整除所有正次幂和，才有资格自由选大指数。接第21条。"
+        },
+        {
+          "target": "titu.e6.030",
+          "scope": "局部",
+          "previous": "原图无此向边",
+          "application": "将覆盖条件展开成至多 2ᵏ 个非零复数底的指数和。相同递推在复数域常数项非零，可以向两边推，连续 2ᵏ 个零就足够。"
+        }
+      ]
+    },
+    "L21": {
+      "source": "titu.e6.049",
+      "title": "用大指数把幂和变成计数",
+      "form": "证明步骤",
+      "trigger": "所有高次幂和都受控，却不知道底数是否为单位。",
+      "statement": "设 p 为素数，d≥1，L≥d 且 φ(pᵈ)∣L。则 ∑wᵢxᵢᴸ 模 pᵈ 等于所有 p∤xᵢ 的权重之和。",
+      "proof": "单位用欧拉定理得到1。非单位自身至少含一个 p，提高到 L 次即在模 pᵈ 下消失。",
+      "boundary": "用完整的 φ(pᵈ) 的正倍数时 L≥d 自动满足。若只用某个单位的短周期，例如模8时1的周期为1，指数1还不能把偶数2消掉。权重有正负时也不能由有单位断言和非零。",
+      "question": "能否让每个底数只回答一个问题，它是不是 p 的倍数？",
+      "uses": [
+        {
+          "target": "titu.q6.022",
+          "scope": "闭合",
+          "previous": "原图教学推断",
+          "application": "由第20条，前 n 项的公因子 pᵈ 整除所有幂和。权重全1，互素组中单位个数在1至 n 之间，故 pᵈ≤n。逐素即得公因子整除 lcm(1,…,n)。"
+        },
+        {
+          "target": "titu.e6.054",
+          "scope": "闭合",
+          "previous": "原图教学推断",
+          "application": "除去公共因子后若全部幂和仅用有限多个素数，对每个 p 取单位数 bₚ>0 和 dₚ=vₚ(bₚ)+1。让 L 同时满足所有条件，则每个赋值固定。幂和因此固定，却有底数大于1，矛盾。"
+        },
+        {
+          "target": "titu.q6.020",
+          "scope": "局部",
+          "previous": "原图无此向边",
+          "application": "改用两个指数都足够大且相差 φ(pᵈ) 的倍数，则幂和同余。对 pᵈ∥m，取 m 与 m/p，后者≥p^(d−1)≥d 且≤r，故可落回已知零项。"
+        }
+      ]
+    },
+    "L22": {
+      "source": "titu.e6.031",
+      "title": "周期平均只保留整频率",
+      "form": "提炼或推广",
+      "trigger": "限制子集和落在一个余数类，直接分类困难。",
+      "statement": "若 z 为 m 次本原单位根，则 m⁻¹∑_{t=0}^{m−1}z^(tu) 是 m∣u 的指示量。对子集和，可将每个 t 对应的总贡献写成 ∏(1+z^(taᵢ))。",
+      "proof": "第一式按公比是否为1求等比和。第二式按选与不选逐因子展开。",
+      "boundary": "空集也被计算。若题目限制项数，应给选中项加次数标记再取系数。",
+      "question": "把每个元素的选或不选写成一项乘法，哪个平均能留下想要的余数？",
+      "uses": [
+        {
+          "target": "aops:20260823205341871042_14444",
+          "scope": "闭合",
+          "previous": "题库另题",
+          "application": "模奇素数 p 取全部非零类。t=0 贡献 2^(p−1)。每个非零 t 都置换非零类，∏_{j=1}^{p−1}(1+zʲ)=1，因 (Xᵖ−1)/(X−1) 在−1取值为1。平均再减空集，得 (2^(p−1)−1)/p。"
+        },
+        {
+          "target": "titu.e6.118",
+          "scope": "局部",
+          "previous": "原图教学推断",
+          "application": "改在模 p 下用阶为 k 的元素 z。对 (1+zⁱ)^(3k) 求和只留下0、k、2k、3k次项。若 C(3k,k)≡1 则和≡4k，而各项只取0或±1，区间 [−k,k] 内无此代表。"
+        }
+      ]
+    },
+    "L23": {
+      "source": "titu.q4.038",
+      "title": "两个一次因子的二次字符和",
+      "form": "提炼或推广",
+      "trigger": "求同时为平方剩余的个数，展开后剩下两因子的乘积。",
+      "statement": "奇素数 p，χ 为二次字符且 χ(0)=0。对模 p 的 a,b，∑ₓχ((x−a)(x−b))=p·[a=b]−1。一般二次式首项系数 A 非零且判别式非零时，和为−χ(A)。",
+      "proof": "配方后只需计算 ∑χ(t²−D)，D 非零。数 y²=t²−D，因 (t−y)(t+y)=D，恰有 p−1 对，减去 p 即得−1。重根时直接数非零平方项。",
+      "boundary": "必须区分重根。由字符计算非零平方指标时，零点要单独扣除。",
+      "question": "将字符和加上 p，它变成哪个二元方程的解数？",
+      "uses": [
+        {
+          "target": "titu.q4.052",
+          "scope": "局部",
+          "previous": "原图无此向边",
+          "application": "展开二阶矩后，固定 x,y，对 t 求和得到 p·[x²=y²]−1。再乘 χ(xy) 求和，常项消失；p≡1 模4时两条对角线合给 2p(p−1)。"
+        },
+        {
+          "target": "aops:20260823205341804614_8301",
+          "scope": "闭合",
+          "previous": "题库另题",
+          "application": "若 p∤判别式且 p∣a，非恒定一次式遍历所有余数，矛盾。否则字符和为±1。每类都有平方值，故非零值的类数只能为1。至多两个根，遂 p=3 且有两个单根。2p−1 项中至多一类只出现一次，必有单根类 x 和 x+p 都取平方值，二者均被 p² 整除，差模 p² 却为 p f′(x) 非零，矛盾。"
+        }
+      ]
+    },
+    "L24": {
+      "source": "titu.e3.065",
+      "title": "同一余类内的第一阶变化",
+      "form": "提炼或推广",
+      "trigger": "在模 p 下已没有区别，要追究哪次碰撞能继续。",
+      "statement": "整系数 F，h≥1，则 F(x+pʰt)≡F(x)+pʰtF′(x) 模 p^(h+1)。若导数模 p 非零，这 p 个提升恰好遍历目标余类的 p 个提升。",
+      "proof": "二项展开，二阶起至少含 p^(2h)，而 2h≥h+1。导数非零时 t 的一次函数为置换。",
+      "boundary": "若导数为零，同一层全部碰在一起。此时不能照用唯一提升。",
+      "question": "把两个输入相差的那一个 p 除掉，剩下的量是什么？",
+      "uses": [
+        {
+          "target": "titu.e4.174",
+          "scope": "闭合",
+          "previous": "原图无此向边",
+          "application": "模 p² 为置换，若某处导数为零则 x 与 x+p 碰撞。故导数处处非零。对模 p³ 同像的两点先降至模 p²，再用引理得两点模 p³ 相同，有限单射即满射。"
+        },
+        {
+          "target": "titu.e6.013",
+          "scope": "局部",
+          "previous": "原图无此向边",
+          "application": "奇素数下已找到 a²+b²=−1 的模解，二坐标不全为零，固定一个，沿非零坐标提升。2 的情形另算。"
+        },
+        {
+          "target": "aops:20260823205341804614_8301",
+          "scope": "局部",
+          "previous": "题库另题",
+          "application": "与第23条合用。两个相隔 p 的平方值若都在同一个模 p 单根类，就都被 p² 整除；引理却要求二者差恰含一个 p。"
+        }
+      ]
+    },
+    "L25": {
+      "source": "titu.e4.164",
+      "title": "把每项所需的精度分给两个因子",
+      "form": "提炼或推广",
+      "trigger": "有一大批乘积相加，只在端点缺少整除性。",
+      "statement": "若 pᵃ∣u 且 v≡v′ 模 pᵇ，则 uv≡uv′ 模 p^(a+b)。各项可用不同的 a,b，只要总精度达到目标。",
+      "proof": "误差就是 u(v−v′)。先分出赋值不足的端点，再替换中间项。",
+      "boundary": "求模 p² 时，若 u 是单位，一般不能把 v 只算到模 p。",
+      "question": "这项外面已经有几个 p，括号里面还需要算几层？",
+      "uses": [
+        {
+          "target": "titu.q4.061",
+          "scope": "闭合",
+          "previous": "原图无此向边",
+          "application": "中间 C(p,k) 含 p，故 C(p+k,k) 只需模 p，逐因子余1。两端分别为1和模 p² 余2的 C(2p,p)，后者由同行卷积内部全含 p²。合计 2ᵖ+1。"
+        },
+        {
+          "target": "titu.q4.066",
+          "scope": "局部",
+          "previous": "原图无此向边",
+          "application": "展开平移倒数平方和得 S₂−2pxS₃+3p²x²S₄。只须 S₃ 模 p²、S₄ 模 p，分别由反射配对和全域幂和消去。"
+        },
+        {
+          "target": "titu.q4.055",
+          "scope": "闭合",
+          "previous": "原图无此向边",
+          "application": "按卷积拆 C(p+q,p)，内项 C(p,i)C(q,p−i) 同时带两个指定素因子。两素数相同时也有两层。仅留端点 1 与 C(q,p)。"
+        }
+      ]
+    },
+    "L26": {
+      "source": "titu.q4.058",
+      "title": "反射配对把奇次和推到下一次",
+      "form": "提炼或推广",
+      "trigger": "负指数和按正负配对后，第一层相消。",
+      "statement": "Sᵣ=∑_{j=1}^{p−1}j^(−r)，p 为奇素数，r 为正奇数。则 2Sᵣ≡−rpSᵣ₊₁−r(r+1)p²Sᵣ₊₂/2 模 p³。",
+      "proof": "把 j 换为 p−j，写成 −j^(−r)(1−p/j)^(−r)，展开到二阶，与原和相加。分母均为单位。",
+      "boundary": "r 偶时常数项相加而非抵消。精度升到 p⁴ 必须再保留一项。",
+      "question": "把分母换成 p−j 后，哪一项自动消失？",
+      "uses": [
+        {
+          "target": "titu.q4.063",
+          "scope": "闭合",
+          "previous": "原图教学推断",
+          "application": "取 r=p>3，二阶也因系数含 p 消失。Sₚ₊₁ 模 p 等于倒数平方和，故为0，得到 Sₚ≡0 模 p³。"
+        },
+        {
+          "target": "titu.q4.065",
+          "scope": "局部",
+          "previous": "疑误",
+          "application": "取 r=1 并多保留 −p³S₄。p>5 时 S₄≡0 模 p，再取 r=3 得 S₃≡0 模 p²，遂 2S₁≡−pS₂ 模 p⁴。因 S₁ 含 p²，平方项亦合要求。"
+        }
+      ]
+    },
+    "L27": {
+      "source": "titu.e5.017",
+      "title": "短区间里的大素数幂不能撞车",
+      "form": "提炼或推广",
+      "trigger": "很多大整数挤在很短的一段，怀疑它们只用少数素数。",
+      "statement": "r+1 个互异正整数的极差为 D，r≥1。若每个都大于 Dʳ，则合起来至少含 r+1 种素因子。",
+      "proof": "若总共至多 r 种，每个数分解后必有一个完整素数幂大于 D。两数被分到同一素数时，较小的幂整除非零差，矛盾。",
+      "boundary": "须选同底的幂，两个不同的大因子本身不能迫使差很大。去掉大小要求，2,4,8 只有一种素因子。",
+      "question": "把所有数同时往右推，有哪个量完全不会变？",
+      "uses": [
+        {
+          "target": "titu.e5.018",
+          "scope": "闭合",
+          "previous": "未见明引",
+          "application": "设不超过 N 的素数有 r 个。固定前 r+1 项，把同一足够大的后项分别加到它们上面，极差不变。至少有 r+1 种素因子，故有大于 N 的。r=0 时直接取两项。"
+        },
+        {
+          "target": "titu.e5.038",
+          "scope": "局部",
+          "previous": "原图无此向边",
+          "application": "把大小门槛换成剥去短区间的公倍数部分。各商大于1，若两商同有 p，原两项就共享超过区间长度的 p 幂。再证被剥部分足够支付阶乘，见第28条。"
+        }
+      ]
+    },
+    "L28": {
+      "source": "titu.e5.019",
+      "title": "剥去所有可能共享的素数幂",
+      "form": "提炼或推广",
+      "trigger": "想从每项各取一个不同的素因子。",
+      "statement": "设互异正整数 aᵢ 两两之差都整除 L>0，则 bᵢ=aᵢ/gcd(aᵢ,L) 两两互素。若 aᵢ>L，每个 bᵢ 还大于1。",
+      "proof": "若 p 同时整除两商，则 p^(vₚ(L)+1) 同时整除两原数，因而整除差，与差整除 L 矛盾。",
+      "boundary": "L 必须吸收差中的足够高次幂。取4,8与 L=2，商2,4仍不互素。",
+      "question": "差能容忍多高的 p 幂？先把这几层从每一项中拿走。",
+      "uses": [
+        {
+          "target": "titu.e5.038",
+          "scope": "闭合",
+          "previous": "题号",
+          "application": "取连续 k 项 n−i 与 L=lcm(1,…,k)。在每层 pʲ≤k，剥下的因子中至少有 ⌊k/pʲ⌋ 项含该层，故其积被 k! 整除。其余 k 个大于1的互素商的积整除 C(n,k)。"
+        },
+        {
+          "target": "titu.q6.002",
+          "scope": "局部",
+          "previous": "原图无此向边",
+          "application": "逆向设计。每项各指定 k 个大于区间长度的新素数，均不会被 L=lcm(1,…,n) 剥去。按各组乘积拼同余，所得指定素因子必专属该项。"
+        }
+      ]
+    },
+    "L29": {
+      "source": "titu.e5.021",
+      "title": "让两项同时停在奇数赋值层",
+      "form": "证明步骤",
+      "trigger": "两个可平移的整数之差已被 p 整除，需要同时制造非平方障碍。",
+      "statement": "若 p∣A−B，则存在任意大的正整数 t，使 A+t 与 B+t 都有奇数 p 进赋值。",
+      "proof": "若 vₚ(A−B)=1，取 A+t=p³u，则 B+t 恰含一个 p。若差被 p² 整除（含零），取 A+t=pu，两者均恰含一个 p。u 取足够大且不被 p 整除。",
+      "boundary": "若 p 不整除差，两项连同时被 p 整除都做不到。",
+      "question": "两项的差恰含一个 p 时，能否故意把其中一项推到第三层？",
+      "uses": [
+        {
+          "target": "titu.e5.013",
+          "scope": "仅共用部分",
+          "previous": "原图无此向边",
+          "application": "只需其中的不同层相减规则。若 pᵏ∥m，题设在模 p^(k+1) 给出一个平方逼近 m。若平方赋值与 k 不同，差至多含 k 层，故 k 必为偶数。"
+        },
+        {
+          "target": "titu.q5.001",
+          "scope": "仅共用部分",
+          "previous": "原图无此向边",
+          "application": "同一规则用于加法。若 v₂(a) 与 v₂(b) 不同，则 c=a+99b 保留较低者，按 v₂ 对100取余染色即保证同色对。这里只迁移分层规则，未用奇层构造。"
+        }
+      ]
+    },
+    "L30": {
+      "source": "titu.e5.073",
+      "title": "用一个素数把尾段配完",
+      "form": "提炼或推广",
+      "trigger": "区间中的数要两两配对，或者要证明一个新点必须与旧点异色。",
+      "statement": "给定 M≥2，取 M<p<2M 的素数，则 [p−M,M] 在 x↦p−x 下封闭且没有不动点；M 与更小的数配对。",
+      "proof": "两端交换，且 p 为奇数，故各对不重叠。若 M 偶，剩下的前缀长度 p−M−1 也是偶数。素数存在由 Bertrand 定理。",
+      "boundary": "只取任意大素数不行，p≥2M 时不能保证给 M 找到更小的正伙伴。",
+      "question": "只先管最大的数，顺手能消掉多长的一段？",
+      "uses": [
+        {
+          "target": "titu.e5.075",
+          "scope": "闭合",
+          "previous": "原图教学推断",
+          "application": "对每个 M≥2，M 与 p−M 之和为素数，故必须异色，且二者奇偶相反。从1起归纳颜色只能按奇偶；同类两不同数之和为大于2的偶数。"
+        },
+        {
+          "target": "titu.e5.074",
+          "scope": "闭合",
+          "previous": "原图教学推断",
+          "application": "从 M=2n 起，反复对更小偶数前缀配对，得到 n 对。取超过 n 个数必取全其中一对。"
+        }
+      ]
+    },
+    "L31": {
+      "source": "titu.q5.020",
+      "title": "一段连乘只需给阶乘多留一个最高层",
+      "form": "提炼或推广",
+      "trigger": "连续数乘积与公倍数之间还夹着阶乘。",
+      "statement": "k+1 个连续正整数的乘积整除 k! 乘上这段的最小公倍数。逐素数看，超过 vₚ(k!) 的层数至多为本段最大 vₚ。",
+      "proof": "在每层 pʲ 上至多有 ⌊k/pʲ⌋+1 个倍数，只有非空层才多留1。按层相加。",
+      "boundary": "若随意抽掉中间点则可能失败。2 与4 两项的积不整除 1!·4。",
+      "question": "最高的一层已经由公倍数支付，每层还剩几次？",
+      "uses": [
+        {
+          "target": "titu.e2.105",
+          "scope": "闭合",
+          "previous": "原图无此向边",
+          "application": "取 b+1,…,b+a，段长 a。除以 (a−1)! 得 a C(a+b,b) 整除区间公倍数。这给第二章部分分式解法一个赋值替代。"
+        },
+        {
+          "target": "titu.e5.046",
+          "scope": "闭合",
+          "previous": "原图无此向边",
+          "application": "设 N=n+1。取末 j 项可知 j C(N,j)=N C(n,j−1) 整除 lcm(1,…,N)。每个 j 又整除自己的这一项，两边同取公倍数即得等式。"
+        }
+      ]
+    },
+    "L32": {
+      "source": "titu.q6.005",
+      "title": "同时平移能否两两互素的充要条件",
+      "form": "提炼或推广",
+      "trigger": "每一对都可能撞上不同素数，但平移量只能选一个。",
+      "statement": "有限互异整数集可经同一平移变成两两互素的正整数，当且仅当每个素数模下至少有一个余数类含至多一项。",
+      "proof": "必要性看平移后零类。充分性只需检查整除某个非零差的有限多个素数，各选一个稀疏类平移到零，用中国剩余定理合并，取充分大的解。",
+      "boundary": "若某素数每一类至少两项则失败。例如四个连续数在模2下必有两个偶数。",
+      "question": "哪一个素数能单独让所有平移都失败？",
+      "uses": [
+        {
+          "target": "titu.q6.010",
+          "scope": "闭合",
+          "previous": "原图教学推断",
+          "application": "题设等价于某 p 的每类至少两项。若都恰两项，总和模 p 为0，且至少为 p(p+1)。2003 为素数，产生矛盾。故有一类至少三项，删其中一项即可。"
+        },
+        {
+          "target": "titu.e2.016",
+          "scope": "闭合",
+          "previous": "原图无此向边",
+          "application": "已有两两互素时，各素数的零类本来就至多一项。令平移量为全部非零差绝对值之积的任意正倍数，所有危险素数仍见原零类。"
+        }
+      ]
+    },
+    "L33": {
+      "source": "titu.q6.003",
+      "title": "把有限个局部条件分配到互素模数",
+      "form": "提炼或推广",
+      "trigger": "要让每个位置都出问题，又不希望一个位置的选择破坏别处。",
+      "statement": "给有限多个位置各配两两互素的模数，每个位置可对同一整数向量指定逐坐标余数，则可同时实现，且各坐标可任意大。",
+      "proof": "对每个坐标单独用中国剩余定理，再加正的总模数倍数。每个位置也可以分到多个互素模数。",
+      "boundary": "若某一模数重复使用，两个位置必须相容。模2下同时指定奇偶即失败。",
+      "question": "为什么让所有位置共用一个坏因子？能否每个位置单独发一份？",
+      "uses": [
+        {
+          "target": "aops:20260823205341884308_15947",
+          "scope": "闭合",
+          "previous": "题库另题",
+          "application": "对 i=0,…,2008 配互异素数 pᵢ,qᵢ，令 qᵢ>20pᵢ，所有素数互异。取 x≡−i 模 pᵢqᵢ。x+i 的最大素因子至少 qᵢ，最小至多 pᵢ，故比值严格超过20。"
+        },
+        {
+          "target": "titu.q6.007",
+          "scope": "闭合",
+          "previous": "原图无此向边",
+          "application": "舒尔定理给出 nk 个不同素数，各有 f 的模根 rᵢⱼ。取 a≡rᵢⱼ−i 模 pᵢⱼ，同时避开有限多个整数零点及其平移，便给每个位置 k 个不同素因子。"
+        },
+        {
+          "target": "titu.q6.013",
+          "scope": "局部",
+          "previous": "原图无此向边",
+          "application": "对 j=2,…,2k 分配互异大素数 pⱼ>k，使 pⱼ∣x+j。已知所有正偏移输出只有小素因子时，就得到连续 k 个不动点。大于 k^k 后，若两不同输入同像，它们的差至多 k，而像至多为其差的 k 次幂，矛盾。故尾部单射，由整块不动点逐个倒推，之前一项的所有正偏移均已被占，只能原地不动。"
+        }
+      ]
+    },
+    "L34": {
+      "source": "titu.e6.008",
+      "title": "有界偏移的互素映射必有大量不动点",
+      "form": "提炼或推广",
+      "trigger": "函数只许向右挪有限步，又保持互素。",
+      "statement": "若 n>1 时 n≤f(n)≤n+K，且互素输入给互素输出，则有无穷多个两两互素的不动点，可全取为模 (K+1)! 余1。",
+      "proof": "从 (K+1)!+1 起（K≥1），递推 a↦a!+1。各项两两互素，任一固定正偏移 h≤K 若出现两次，两输出同被 h+1 整除，矛盾。K=0 显然。",
+      "boundary": "不要求保持互素时 f(n)=n+1 即无不动点。无穷多不动点也不能直接推出最终恒等。",
+      "question": "如果偏移 h 重复出现两次，能否预先安排共同因子 h+1？",
+      "uses": [
+        {
+          "target": "titu.q6.013",
+          "scope": "局部",
+          "previous": "题号",
+          "application": "取 K=2014。若 p∣f(n) 且 p∤n，选 K 个与 pn 互素的上述不动点 qᵢ。拼 x≡0 模 p、x≡1 模 n、x≡−i 模 qᵢ。偏移0与 n 冲突，偏移 i 与 qᵢ 冲突，故输出的素因子都整除输入。正偏移时它们只能≤K，接第33条。"
+        }
+      ]
+    },
+    "L35": {
+      "source": "titu.q3.011",
+      "title": "用素因子下标让组合数恰少一层",
+      "form": "证明步骤",
+      "trigger": "题目要求整行或一条斜线上的组合数全被某数整除。",
+      "statement": "若素数 p∣n，则 vₚ(C(n,p))=vₚ(n)−1。",
+      "proof": "p C(n,p)=n C(n−1,p−1)。右边第二因子等于 ∏_{i=1}^{p−1}(n−i)/i，模 p 余 (−1)^(p−1)，是单位。",
+      "boundary": "p=n 时这个位置是端点，若题面只考内部下标便不能用来反驳。",
+      "question": "能把下标选成 n 的一个素因子，令分母准确偷走一个 p 吗？",
+      "uses": [
+        {
+          "target": "titu.q4.060",
+          "scope": "局部",
+          "previous": "原图无此向边",
+          "application": "m 为奇合数时取最小素因子 p，令 n=(m−p)/2，落在所需区间且 p∣n。斜线下标 m−2n 正好等于 p，由引理 n 不整除 C(n,p)。"
+        },
+        {
+          "target": "titu.e4.138",
+          "scope": "闭合",
+          "previous": "原图无此向边",
+          "application": "若 n 合成且第 n−1 行全交替为 ±1，则由 Pascal 公式第 n 行所有内部项都被 n 整除。取 p∣n 的素数下标即矛盾，无需再计算整行。"
+        }
+      ]
+    },
+    "L36": {
+      "source": "titu.e1.024",
+      "title": "整段同步延伸整除链",
+      "form": "提炼或推广",
+      "trigger": "每个区间至少有一个合格位置，却不知道具体在哪一列。",
+      "statement": "有限个正整数 x+i 可同时平移至 y+i，使每个旧数整除同列新数，也能指定 y 任意大。反复延伸，若每行至少一个位置合格，则有一列中无穷多个合格项形成整除链。",
+      "proof": "让 y−x 是该行全部数的公倍数且足够大，使各行区间不交。逐列整除有传递性，有限列用无限抽屉原理。",
+      "boundary": "若列数随行数无界，合格位置可能不断换到新列。",
+      "question": "不知道选中的数在哪一列，能不能先保证每一列都合格地接下去？",
+      "uses": [
+        {
+          "target": "titu.q1.016",
+          "scope": "闭合",
+          "previous": "原图教学推断",
+          "application": "取连续2001个位置。由相邻间距上界，首项以后每个这种区间都碰到原序列。引理得到无穷整除链，比题目要求的无穷多对更强。"
+        }
+      ]
+    }
+  }
+}

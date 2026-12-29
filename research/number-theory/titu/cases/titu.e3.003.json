@@ -1,0 +1,20 @@
+{
+  "id": "titu.e3.003",
+  "source_position": "titu.e3.003",
+  "statement_paraphrase": "有无连续2005个正整数恰含25个素数？",
+  "cue": "由两个端点值转向窗口每次能变化多少。",
+  "first_hint": "让整个区间右移一格，会同时进出几个数？",
+  "proof": "有。区间[2,2006]含从2到97的25个素数及101。另一端取2006!+2至2006!+2006，各项都有自身偏移量这个真因子。中间逐格移动，计数每步至多变1，故经过25。",
+  "boundary": "只证明两种窗口存在还缺中间值步骤。",
+  "next_prompt": "若长度固定，可以保证哪些素数个数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "连续合数",
+    "阶乘",
+    "滑动窗口",
+    "离散中间值"
+  ]
+}

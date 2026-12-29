@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.039",
+  "source_position": "titu.q4.039",
+  "statement_paraphrase": "证 3ⁿ+2 在 n≥1 时没有模24余13的素因子。",
+  "cue": "同时处理两个底数。",
+  "first_hint": "比较3与−2的符号。",
+  "proof": "这样的素数 p 模12余1，故3为平方。p 模8余5，故−2非平方，两者不可能满足 3ⁿ≡−2。",
+  "boundary": "符号对任意指数都有效，因底数为平方。",
+  "next_prompt": "为何选模24？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "二次互反律",
+    "平方剩余"
+  ]
+}

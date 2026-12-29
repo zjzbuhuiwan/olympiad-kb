@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.046",
+  "source_position": "titu.e1.046",
+  "statement_paraphrase": "求使 2^k 整除 (n+1)…(2n) 的最大整数 k，n 正。",
+  "cue": "相邻两段长积大部分重合。",
+  "first_hint": "删去一项，添入两项，能够约掉什么？",
+  "proof": "记积 Aₙ，则 A₁=2，Aₙ₊₁/Aₙ=(2n+1)(2n+2)/(n+1)=2(2n+1)。每步恰添一个2，故 k=n。",
+  "boundary": "只给下界不够，另一因子必须奇。",
+  "next_prompt": "把每步留下的奇数乘起来是什么？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

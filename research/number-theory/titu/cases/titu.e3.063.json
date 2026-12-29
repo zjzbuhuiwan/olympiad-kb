@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.063",
+  "source_position": "titu.e3.063",
+  "statement_paraphrase": "H_n=1+1/2+…+1/n 的最简分母为 b_n，证 b_{n+1}<b_n 无穷多次。",
+  "cue": "先让一个素因子整体消失再限制约分量。",
+  "first_hint": "取 N=p(p−1)，H_N 中分母含 p 的项如何配对？",
+  "proof": "对任意奇素数 p，取 N=p(p−1)，把 1/(ip) 和 1/((p−i)p) 配成 1/[i(p−i)]，故 H_N=A/B 最简时 p∤B。H_{N−1}=(NA−B)/(NB)，约去的因子 d 不含 p，且 d 整除 N²，因为 d 整除 N²A 和 NB，而 (A,B)=1。故 d≤(p−1)²<N，余下分母大于 B。",
+  "boundary": "仅知 p 消失还不足以比较分母大小。",
+  "next_prompt": "为什么约去的因子可以用 N² 控制？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "调和数",
+    "约分",
+    "配对"
+  ]
+}

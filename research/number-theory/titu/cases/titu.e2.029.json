@@ -1,0 +1,18 @@
+{
+  "id": "titu.e2.029",
+  "source_position": "titu.e2.029",
+  "statement_paraphrase": "正整数 0<m≤k<n，证 C(n,k) 与 C(n,m) 的最大公因数大于1。",
+  "cue": "将互素假设转化为大小不可能的整除。",
+  "first_hint": "先选 k 个再从中选 m 个，交换选择顺序。",
+  "proof": "C(n,k)C(k,m)=C(n,m)C(n−m,k−m)。若互素则 C(n,m)∣C(k,m)，与 0<C(k,m)<C(n,m) 矛盾。",
+  "boundary": "m=0 时严格不等式消失。",
+  "next_prompt": "同行两两不互素与例2.14是否矛盾？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "组合数",
+    "互素消去"
+  ]
+}

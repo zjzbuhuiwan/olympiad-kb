@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.017",
+  "source_position": "titu.e6.017",
+  "statement_paraphrase": "f 满足 a−b∣f(a)−f(b)。记前 n 个函数值中 n 的倍数、与 n 互素者的个数为 A(n),B(n)。证均积性且 B(n)=n∏_{p∣n}(1−A(p)/p)。",
+  "cue": "把多项式替换成保同余函数。",
+  "first_hint": "模 m 的输入能否唯一确定模 m 的输出？",
+  "proof": "保差整除保证余类映射良定义。互素模数下输入类逐对对应，值为零的条件与为单位的条件都逐分量等价，故 A、B 均积性。模 p^e 排除的 A(p) 个模 p 类各有 p^(e−1) 个提升，乘起来得公式。",
+  "boundary": "这里只数单位，不要求 f 在余类上单射。",
+  "next_prompt": "A(p^e) 能否同样只看 A(p)？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "积性",
+    "局部计数"
+  ]
+}

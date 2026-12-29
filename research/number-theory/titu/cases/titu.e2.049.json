@@ -1,0 +1,28 @@
+{
+  "id": "titu.e2.049",
+  "source_position": "titu.e2.049",
+  "statement_paraphrase": "求使 (x^1000−1)/(x−1) 为完全平方数的整数 x，排除 x=1。",
+  "cue": "跟踪唯一可能共用的素因子2。",
+  "first_hint": "把1000依次减半，哪一轮能把因子2完整剥掉？",
+  "proof": "x=−1,0 分别给0,1，x<−1 时值负。设 x>1，记 S_j=(x^j−1)/(x−1)。S_500 与 x^500+1 的公因数整除2，后者严格夹在相邻平方之间，故二者公因数为2，x 奇，且 S_500/2 为平方。又 S_500/2=S_250·(x^250+1)/2，后因子为奇数，两者互素，故 S_250 为平方。它等于 S_125(x^125+1)，前者奇，两者互素，故 x^125+1=z²。取 z>0，则 z 偶，z−1,z+1 互素，均为正整数的125次幂，差不可能为2。故只有 −1,0。",
+  "boundary": "每次互素都用 S_j∣x^j−1；第一次不能直接拆成两个平方。",
+  "next_prompt": "为何250次幂加一除以2后为奇数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "互素拆幂",
+    "平方差",
+    "二进赋值"
+  ],
+  "review": {
+    "printed_pages": [
+      63,
+      64
+    ],
+    "printed_claim": "纸页63列出 −1,0，纸页64末句仅列0。",
+    "correction": "x=−1 的值是0=0²，按原书开头的约定保留两解。",
+    "status": "ai_checked_not_independent"
+  }
+}

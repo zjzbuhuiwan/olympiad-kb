@@ -1,0 +1,19 @@
+{
+  "id": "titu.q2.013",
+  "source_position": "titu.q2.013",
+  "statement_paraphrase": "能否取100个严格递增正整数 a_i，使环上从 gcd(a₁,a₂) 到 gcd(a₁₀₀,a₁) 的100个相邻公因数严格递减？",
+  "cue": "把整体调整换为依次放大单个顶点。",
+  "first_hint": "先只造出所需的边，再逐点放大而不改相邻边。",
+  "proof": "取 b_i=(203−2i)(205−2i)。相邻公因数为203−2i（i≤99，另两奇因子差4），闭合边为 gcd(15,201·203)=3。令 a₁=b₁，按序取 a_i=b_i(1+a_{i−1}b_{i+1})，其中 b₁₀₁=b₁。新因子与左邻和未改的右邻都互素，故相邻公因数维持原值，且 a_i>a_{i−1}。",
+  "boundary": "最后一步右邻必须是首项。",
+  "next_prompt": "为何可以每一步只检查两条边？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "构造",
+    "互素消去",
+    "局部调整"
+  ]
+}

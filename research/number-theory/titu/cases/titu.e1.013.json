@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.013",
+  "source_position": "titu.e1.013",
+  "statement_paraphrase": "十进制正整数 n 的数码和为 S。证 n≡S (mod 9)。从个位编号0，奇、偶位置的数字和为 S₁,S₂，证 n≡S₂−S₁ (mod 11)。",
+  "cue": "十进制展开中的所有权都是10的幂。",
+  "first_hint": "能让权全部变成1或交替正负的两个模数是什么？",
+  "proof": "写 n=∑aᵢ10ⁱ。模9有10ⁱ≡1，模11有10ⁱ≡(−1)ⁱ，分别求和即得。",
+  "boundary": "个位的编号决定交错和的符号。",
+  "next_prompt": "改用 base b 时，b−1 与 b+1 分别给出什么？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

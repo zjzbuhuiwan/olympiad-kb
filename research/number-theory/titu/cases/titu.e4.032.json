@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.032",
+  "source_position": "titu.e4.032",
+  "statement_paraphrase": "求整数对 (a,b) 使 a²−1∣b²+1。",
+  "cue": "从除数的整体余数提取一个禁用的素因子。",
+  "first_hint": "先按 a 的奇偶拆分，哪种情况需要转向素因子？",
+  "proof": "a=0 时任意 b 均可，a=±1 不可。其余若 a 奇，则 8∣a²−1 而 8 不整除 b²+1。若 a 偶，则 a²−1 为正且模4余3，含某个 4k+3 型素因子 p。由 p∣b²+1 将得 −1 为平方剩余，矛盾。",
+  "boundary": "模4余3的数本身可以是合数。",
+  "next_prompt": "为什么 a=0 不能套正因数分解？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "平方剩余",
+    "模8",
+    "素因子"
+  ]
+}

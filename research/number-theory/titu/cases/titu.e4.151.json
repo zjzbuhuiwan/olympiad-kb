@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.151",
+  "source_position": "titu.e4.151",
+  "statement_paraphrase": "素数 p>3，证从1到 (p−1)/2 的倒数平方和、以及从1到 p−2 的奇数倒数平方和均模 p 为0。",
+  "cue": "两套分区传递消失。",
+  "first_hint": "先对全域按正负配对，再按奇偶拆分。",
+  "proof": "全域和为0，因 p−1 不整除2。正负配对后为半区和的两倍，故半区和为0。偶数部分是半区和的四分之一，减掉即得奇数部分。",
+  "boundary": "p=3 的全域和不消失。",
+  "next_prompt": "为何要拆两次？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "倒数幂和",
+    "配对"
+  ]
+}

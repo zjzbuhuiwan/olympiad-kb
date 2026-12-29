@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.124",
+  "source_position": "titu.e3.124",
+  "statement_paraphrase": "1≤k≤n 按 gcd(k,n) 不同素因子数为偶或奇分组。证 n 偶时两组等大，n 奇时偶数组更大。",
+  "cue": "把奇偶分类改成正负权重。",
+  "first_hint": "将两组大小之差按最大公因数分层。",
+  "proof": "记 ω 为不同素因子数，差为 ∑_{d∣n}(−1)^ω(d) φ(n/d)，是两积性函数的卷积，故积性。n=p^a 时非 p 倍数贡献正号，其余负号，差为 p^a−2p^(a−1)。总差 n∏_{p∣n}(1−2/p)，正好给出结论，n=1 用空积。",
+  "boundary": "ω 只计不同素因子，不用 Ω。",
+  "next_prompt": "为什么2是唯一能把总差归零的素数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "积性函数",
+    "带符号计数",
+    "欧拉函数"
+  ]
+}

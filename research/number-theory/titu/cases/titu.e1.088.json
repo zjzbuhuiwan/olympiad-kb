@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.088",
+  "source_position": "titu.e1.088",
+  "statement_paraphrase": "证每个正整数 n 都有一个十进制表示含连续数字串20132014的倍数。",
+  "cue": "只固定高位，低位留给选择。",
+  "first_hint": "留多少位可以容纳 n 个连续候选而不向前进位？",
+  "proof": "选 10^k>n。20132014·10^k+j（1≤j≤n）前缀不变，且为 n 个连续整数，恰有一个被 n 整除。",
+  "boundary": "等号时末项可能进位。",
+  "next_prompt": "改成固定末尾数字还能任意留位吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

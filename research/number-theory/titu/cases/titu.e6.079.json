@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.079",
+  "source_position": "titu.e6.079",
+  "statement_paraphrase": "互素整数 a,b 和 n≥1，证 a^(2ⁿ)+b^(2ⁿ) 的每个正奇因子都模 2^(n+1) 余1。",
+  "cue": "以负一确定准确二幂阶。",
+  "first_hint": "先对一个奇素因子考虑比值。",
+  "proof": "奇素因子 p 不整除 ab。模 p 下 a/b 的 2ⁿ 次幂为−1，阶恰为 2^(n+1)，故 p≡1 模 2^(n+1)。乘回即得结论。",
+  "boundary": "若两底数同为奇数，2 也整除和，不能去掉奇因子限制。",
+  "next_prompt": "为什么必须排除模2？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "阶",
+    "二幂"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "titu.e4.044",
+  "source_position": "titu.e4.044",
+  "statement_paraphrase": "奇素数 p 下，证 S=∑_{i=1}^{p−1}i^(p−1) 与 p+(p−1)! 模 p² 同余。",
+  "cue": "费马给出每项都形如 1+p 倍数。",
+  "first_hint": "把这 p−1 项相乘，模 p² 还保留哪些项？",
+  "proof": "写 i^(p−1)=1+pxᵢ。乘得 ((p−1)!)^(p−1)≡1+p∑xᵢ。由威尔逊写 (p−1)!=−1+pt，因 p−1 为偶，上式左端同余于 1−(p−1)pt≡1+pt。故 S≡p−1+pt=p+(p−1)!。",
+  "boundary": "必须先在整数中写出参数，再展开到模 p² 的一次项。",
+  "next_prompt": "只知费马时，缺的恰是把所有底数相乘后的控制。",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "威尔逊定理",
+    "费马小定理",
+    "同余提升",
+    "连乘"
+  ]
+}

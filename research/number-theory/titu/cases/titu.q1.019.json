@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.019",
+  "source_position": "titu.q1.019",
+  "statement_paraphrase": "设 a、b 为互不相同的正整数，n 为正整数。证明 (a−b)²∣(a^n−b^n) 当且仅当 (a−b)∣n b^(n−1)。",
+  "cue": "以差 d=a−b 为变量，模 d² 只需保留一次项。",
+  "first_hint": "把 a 写成 b+d 后，展开式中哪些项不能直接被 d² 整除？",
+  "proof": "令 d=a−b≠0。二项式展开给出 a^n−b^n=nd b^(n−1)+d²T，其中 T=Σ_{j=2}^n C(n,j)d^(j−2)b^(n−j) 为整数，n=1 时取空和 0。故 d²∣(a^n−b^n) 等价于 d²∣nd b^(n−1)。后者即存在整数 u 使 nd b^(n−1)=d²u，两边约去非零的 d 就得到 n b^(n−1)=du，反向乘回 d 也成立。",
+  "boundary": "不要求 a>b 或 a、b 互素。约去 d 时整除式两侧必须同时约去。",
+  "next_prompt": "若另知 a、b 互素，可否将条件简化为 (a−b)∣n？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

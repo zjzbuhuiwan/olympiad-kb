@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.100",
+  "source_position": "titu.e6.100",
+  "statement_paraphrase": "素数 q≡1 模4 且 p=2q+1 也为素数，证2是模 p 原根。",
+  "cue": "为剩下的奇素因子补第二次检查。",
+  "first_hint": "p−1 只有两个素因子，分别排除。",
+  "proof": "p≡3 模8，故 2^q≡−1 模 p。又 p≥11，2²≢1 模 p，两项合起来排除所有真约数。",
+  "boundary": "只知道 2^q≠1 时还须排除阶2。",
+  "next_prompt": "为何此处要比例6.99 多查一个指数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "原根",
+    "平方剩余"
+  ]
+}

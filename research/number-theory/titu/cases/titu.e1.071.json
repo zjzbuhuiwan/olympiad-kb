@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.071",
+  "source_position": "titu.e1.071",
+  "statement_paraphrase": "正偶数 k，x₁=1，xₙ₊₁=k^(xₙ)+1。证 n≥2 有 xₙ₋₁ | xₙ 且 xₙ² | xₙ₋₁xₙ₊₁。",
+  "cue": "先有整除才有可用的整数指数商。",
+  "first_hint": "设 a=xₙ₋₁，xₙ=ab。展开 (ab−1)^b+1，常数和一次项分别怎样？",
+  "proof": "初始 1 | x₂。若 xₙ=ab，则 a,b 均奇。xₙ₊₁=(ab−1)^b+1≡b·ab (mod (ab)²)，故被 ab 整除，归纳延续。乘 a 后一次项也被 (ab)² 整除，即第二问。",
+  "boundary": "偶底保证指数商奇，a=1 时也成立。",
+  "next_prompt": "第二问为何恰好补乘上一项？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.e2.041",
+  "source_position": "titu.e2.041",
+  "statement_paraphrase": "求 15x+84y=39 及 3x+4y+5z=6 各自的全部整数解。",
+  "cue": "用一个特解和一个整步长写全解。",
+  "first_hint": "先找一个特解，再看两解作差。",
+  "proof": "第一式化为 5x+28y=13，取 (−3,1)，齐次解为 (28t,−5t)。第二式任置 z=s，因 3·(−1)+4=1，特解可取 (5s−6,6−5s)，再加 (4t,−3t)。两处 s,t 为任意整数，齐次解的完备性由约简后系数互素保证。",
+  "boundary": "三元时若剩余两个系数不互素，自由变量可能受限。",
+  "next_prompt": "哪个步骤保证解没有漏掉？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "线性丢番图方程",
+    "参数化"
+  ]
+}

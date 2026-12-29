@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.004",
+  "source_position": "titu.e4.004",
+  "statement_paraphrase": "证有无穷多合数 n 使一切整数 a 均满足 n∣a^(n−1)−a。",
+  "cue": "先设计指数差，再用因子2补齐模数。",
+  "first_hint": "这次指数减去1后是 n−2，试让它等于 2(p−1)。",
+  "proof": "每个奇素数 p 给出 n=2p。模 p 时 a^(2p−1)≡a，含 p∣a 情形。模2时两边奇偶相同，两模数互素。",
+  "boundary": "不能直接套前题的 n−1 条件。",
+  "next_prompt": "为什么要舍去 p=2？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "费马小定理",
+    "构造"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.001",
+  "source_position": "titu.q4.001",
+  "statement_paraphrase": "将十进制数123456789的每位分别连续写 p 次，p 为素数。证所得数减原数是 p 的倍数。",
+  "cue": "把数字串拆为位移与重复两部分。",
+  "first_hint": "写出每个数位贡献的等比和。",
+  "proof": "p=2 看末位，p=3 看数位和即得。p>3 时，原来 d·10^j 变为 d·10^(jp)(10ᵖ−1)/9。因 10ᵖ≡10 且9可逆，每位贡献不变，求和即得。",
+  "boundary": "p=3 不能约9。",
+  "next_prompt": "若 p=5，底数10不可逆，为何仍成立？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "费马小定理",
+    "十进制"
+  ]
+}

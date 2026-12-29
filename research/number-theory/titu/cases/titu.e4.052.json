@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.052",
+  "source_position": "titu.e4.052",
+  "statement_paraphrase": "求正整数 n 使 2n+7∣n!−1。",
+  "cue": "把线性模数的常数差转成固定长度的中段。",
+  "first_hint": "当 p=2n+7 为素数时，(p−1)! 的首尾各取 n 项，中间剩几项？",
+  "proof": "n=1 成立。n>1 时 2n+7 的每个素因子都大于 n。若合成则 2n+7≥(n+1)²，仅 n=2 需查且不合。故 p=2n+7 为素数。首尾各 n 项乘积模 p 为 (−1)ⁿ(n!)²，中间六项乘积为 −225/64。由威尔逊及 n!≡1 得 225≡(−1)ⁿ64。n 奇则 p∣289=17²，n 偶则 p∣161=7·23。得 n=5,8，分别由 120=7·17+1 及 8!=1753·23+1 验证。故为1,5,8。",
+  "boundary": "平方只给出候选，余数还可能是负一。",
+  "next_prompt": "哪一步把变量 n 消成了两个常数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "互补阶乘",
+    "威尔逊定理",
+    "中间项"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.064",
+  "source_position": "titu.e5.064",
+  "statement_paraphrase": "第 n 个素数 p_n 满足 n ln n/5<p_n<6n ln n（n>1）。",
+  "cue": "把未知量移出对数。",
+  "first_hint": "把 π 的界代入 π(p_n)=n。",
+  "proof": "由 π 上界得 p_n>n ln p_n/ln64>n ln n/5。若 n≥20，令 X=6n ln n，因 6ln n<n，故 ln X<2ln n。若 p_n≥X，由 t/ln t 递增及 π 下界得 n≥(ln2/2)X/ln X>n，矛盾。余下 n=2,3 分别用3,5，4至6用 p₆=13，7至19用 p₁₉=67 即可。",
+  "boundary": "π 的界只代在整数 p_n，单调比较可用实数 X。",
+  "next_prompt": "为什么必须检查 t/ln t 的单调区间？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "反函数",
+    "素数计数"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.092",
+  "source_position": "titu.e6.092",
+  "statement_paraphrase": "对每个 m>1，找素数 p 使所有正整数 n 均有 p∤n^m−m。",
+  "cue": "在周期中精确缺一层使原式无解。",
+  "first_hint": "令 q 为 m 的素因子，设法让 m 模 p 的阶恰为 q，又使 p−1 少一层 q。",
+  "proof": "取 q^k∥m。A=1+m+…+m^(q−1)≡1+m≢1 模 q^(k+1)，故有素因子 p 不为1模 q^(k+1)。p∤m−1，否则 p∣q，与 A≡1 模 q 矛盾。因此 m 的阶为 q。若 n^m≡m，则 n 的阶整除 gcd(mq,p−1)，因 v_q(p−1)≤k，此公因数整除 m，迫使 m≡1，矛盾。",
+  "boundary": "素数 p 必须在选择 n 之前固定。",
+  "next_prompt": "怎样从不合格的整体余数选出一个因子？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "阶",
+    "反向构造"
+  ]
+}

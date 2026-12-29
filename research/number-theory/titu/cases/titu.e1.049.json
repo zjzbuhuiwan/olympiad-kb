@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.049",
+  "source_position": "titu.e1.049",
+  "statement_paraphrase": "a₁=2，aₙ₊₁=2^(aₙ)+2。证相邻项前者整除后者。",
+  "cue": "减去常数再分解，指数里会多出一个减一。",
+  "first_hint": "若同时追踪 aₙ−1 的整除链，原归纳能否闭合？",
+  "proof": "2 | 6 且 1 | 5。各项均为模4余2。若相邻 x,y 满足 x | y 和 x−1 | y−1，则两商均奇。令 z=2^y+2，由奇次幂和分解得 y=2(2^(x−1)+1) | z，且 y−1=2^x+1 | 2^y+1=z−1。同步归纳成立。",
+  "boundary": "第二个整除要用 y/x 为奇，仅有 x,y 均偶不够。",
+  "next_prompt": "哪一个辅助命题是从待证式倒推出来的？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

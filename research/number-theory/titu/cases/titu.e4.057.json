@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.057",
+  "source_position": "titu.e4.057",
+  "statement_paraphrase": "素数 p≡1 (mod 4)。证 x²−py²=−1 有正整数解。",
+  "cue": "用最小性排除返回正号的那一支。",
+  "first_hint": "先取正号 Pell 方程的最小正解，p 会分给哪一半？",
+  "proof": "取 X²−pY²=1 的 Y 最小正解。模4得 Y 偶 X 奇，(X−1)/2 与 (X+1)/2 互素，积为 p(Y/2)²，故一块是平方 b²，另一块为 pa²，ab=Y/2。若前块为 pa²，就有 b²−pa²=1 且 a<Y，矛盾。故前块 b²，得 b²−pa²=−1。",
+  "boundary": "正号解的存在性需先保证，且 p 为素数才可这样分配。",
+  "next_prompt": "若 p 为合数，哪一步会多出分支？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "佩尔方程",
+    "互素拆平方",
+    "最小性"
+  ]
+}

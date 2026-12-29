@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.138",
+  "source_position": "titu.e4.138",
+  "statement_paraphrase": "n>1，若第 n−1 行全部组合数模 n 依次为 (−1)^k，证 n 为素数。",
+  "cue": "在首次不可逆的位置检测合数。",
+  "first_hint": "第一个不再能直接除的分母在哪里？",
+  "proof": "若合成，取最小素因子 p，写 n=pr。取 k=p，先把 n−p 与 p 约成 r−1。余下各 (n−i)/i 模 n 为−1，故 (−1)^(p−1)(r−1)≡(−1)^p，迫使 n∣r，矛盾。",
+  "boundary": "分母 p 只能先在整数等式中约。",
+  "next_prompt": "为什么 k<p 不能发现矛盾？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "最小素因子",
+    "约分"
+  ]
+}

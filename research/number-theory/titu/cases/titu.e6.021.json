@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.021",
+  "source_position": "titu.e6.021",
+  "statement_paraphrase": "整数系数二次式在每个素数模下有根，证它有有理根。",
+  "cue": "不用除以首项系数就能提取判别式。",
+  "first_hint": "用同一个与根无关的整数承接所有局部信息。",
+  "proof": "设 f=aX²+bX+c，a≠0。由 (2ax+b)²=4af(x)+b²−4ac 得判别式对每个素数均为平方或零。由定理6.20 判别式是整数平方，求根公式给有理根。",
+  "boundary": "结论依赖二次式的判别式，例6.16 说明不能任意推广。",
+  "next_prompt": "模某素数首项退化为什么无碍？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "判别式",
+    "局部整体"
+  ]
+}

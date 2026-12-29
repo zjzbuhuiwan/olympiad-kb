@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.021",
+  "source_position": "titu.q1.021",
+  "statement_paraphrase": "证明对任意正整数 n，(2n)!(3n)!/(n!)⁵ 是 (n+1)² 的整数倍。",
+  "cue": "拆出两个相同的中心二项式系数，再用相邻组合数的差。",
+  "first_hint": "把原式先除以 C(3n,n)，剩余阶乘能否配成一个平方？",
+  "proof": "由 C(3n,n)=(3n)!/[n!(2n)!] 和 C(2n,n)=(2n)!/(n!)² 可得 (2n)!(3n)!/(n!)⁵=C(3n,n)C(2n,n)²。又 C(2n,n−1)=C(2n,n)·n/(n+1)，故 C(2n,n)/(n+1)=C(2n,n)−C(2n,n−1) 是整数。于是原式除以 (n+1)² 后等于 C(3n,n)[C(2n,n)−C(2n,n−1)]²，确为整数。",
+  "boundary": "原式分母是 (n!)⁵。直接在几个阶乘里找两个 n+1 时，还须考虑分母中的约分。",
+  "next_prompt": "还能否把余下的 C(3n,n) 写成 2n+1 与一个整数的乘积？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

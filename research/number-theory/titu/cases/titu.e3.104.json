@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.104",
+  "source_position": "titu.e3.104",
+  "statement_paraphrase": "求正整数满射 f，满足 m∣n 当且仅当 f(m)∣f(n)。",
+  "cue": "用序关系重建素数幂和最小公倍数。",
+  "first_hint": "在整除关系中如何刻画素数与最小公倍数？",
+  "proof": "双向整除立即给单射，且1是唯一最小元。故 f 是偏序同构，置换恰有两个因子的素数，记置换为 π。p^k 的因子成链且有 k+1 个，像仍为链，唯一素因子为 π(p)，故像为 π(p)^k。同构保持最小公共上界即最小公倍数，故任意 n 把素因子按 π 更换而指数不变。每一此类置换均满足。",
+  "boundary": "不预设函数积性，先识别偏序中的链。",
+  "next_prompt": "若去掉满射，平方映射会怎样？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "整除偏序",
+    "素数置换",
+    "最小公倍数"
+  ]
+}

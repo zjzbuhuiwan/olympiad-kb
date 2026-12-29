@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.029",
+  "source_position": "titu.e6.029",
+  "statement_paraphrase": "1<n₁<…<n_k，任意两余数 b_i,b_j 的差不被 gcd(n_i,n_j) 整除。证某整数避开全部指定余类。",
+  "cue": "把避开所有类的要求反写成覆盖失败。",
+  "first_hint": "若没有这样一个数，余类间应如何相交？",
+  "proof": "若覆盖全部整数，例6.28 给两个相交类。交点同时满足两同余，故余数差被相应公因数整除，矛盾。",
+  "boundary": "模数互异是使用覆盖结论的前提。",
+  "next_prompt": "只用相容条件的哪一个方向？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "反证",
+    "覆盖同余"
+  ]
+}

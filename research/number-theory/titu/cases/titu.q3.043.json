@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.043",
+  "source_position": "titu.q3.043",
+  "statement_paraphrase": "求所有不恒为零、单调不减的完全积性函数 f（定义在正整数上，取实值）。",
+  "cue": "用序关系比较不同底数的幂。",
+  "first_hint": "把 n^j 夹在两个相邻的二次幂之间。",
+  "proof": "f(1)=1，故 f≥1。取 r=⌊j log₂ n⌋，则 f(2)^r≤f(n)^j≤f(2)^(r+1)。取对数除以 j 并令 j 趋于无穷，得 f(n)=n^c，c=log₂ f(2)≥0。反之均满足。",
+  "boundary": "完全积性才允许对同底幂拆值。",
+  "next_prompt": "f(2)=1 时夹逼给什么？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "完全积性",
+    "单调性",
+    "幂次夹逼"
+  ]
+}

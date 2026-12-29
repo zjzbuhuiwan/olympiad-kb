@@ -1,0 +1,19 @@
+{
+  "id": "titu.q4.053",
+  "source_position": "titu.q4.053",
+  "statement_paraphrase": "求所有素数 p，使任意整数 a,b,c 若 a²b²+b²c²+c²a²+1 被 p 整除，则 a²b²c²(a²+b²+c²+a²b²c²) 也被 p 整除。",
+  "cue": "小模数用分式分类，大模数扣除退化解。",
+  "first_hint": "记 x,y,z 为三平方，比较 ∏(x+1) 和 ∏(x−1)。",
+  "proof": "答案2,3,5,13,17。前提下两积均等于 x+y+z+xyz，故反例须三平方非零且非±1，排除2,3,5。此时三项 (x−1)/(x+1) 的积须为1。模13候选为±2,±6，模17为±3,±4,±6，各组对取逆封闭且两项积均不回组。若 p>3 模4余3，固定非零平方 z≠1，映射 x↦−(xz+1)/(x+z) 在含零平方集上单射（分母非零且 z²≠1），故有输出 y 也是平方。因−1 非平方，x,y 不为0，亦不为1，得到反例。若 p>17 模4余1，取 i²=−1，令 a²+ab+b²=i,c=−a−b。配方 (2a+b)²+3b²=4i，由二次字符和有至少 p−1 对。此时前提由 (ab+bc+ca)²=−1 成立。abc=0 至多6对，其余若结论成立则 2i+b²(i−b²)²=0，至多6个 b 各2对，合计至多18<p−1，仍有反例。",
+  "boundary": "小素数的候选按非零且非±1的平方生成。",
+  "next_prompt": "何处需要解数的下界而非可解性？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "分式变换",
+    "计数",
+    "构造"
+  ]
+}

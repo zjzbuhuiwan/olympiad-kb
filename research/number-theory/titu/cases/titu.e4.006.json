@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.006",
+  "source_position": "titu.e4.006",
+  "statement_paraphrase": "奇合数 n 满足 n∣2ⁿ−2，证 N=2ⁿ−1 也是以2为底的伪素数。",
+  "cue": "把旧模数放进新指数，制造一个已知周期。",
+  "first_hint": "模 N 时底数2有一个现成周期。",
+  "proof": "取 n 的真因子 d>1，则 1<2^d−1<N 且整除 N。又 n∣N−1 且 2ⁿ≡1 (mod N)，故 2^(N−1)≡1，结论成立。",
+  "boundary": "满足同余还需另证合性。",
+  "next_prompt": "为什么真因子 d=1 无用？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "伪素数",
+    "幂差分解"
+  ]
+}

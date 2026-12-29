@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.070",
+  "source_position": "titu.e6.070",
+  "statement_paraphrase": "求 2 模 5ⁿ 的阶，n≥1。",
+  "cue": "从初始精度倒算所需倍数。",
+  "first_hint": "模5的首个周期到达了几层5？",
+  "proof": "模5的阶为4，且 v₅(2⁴−1)=1。任一周期形如4t，升幂给 v₅(2^(4t)−1)=1+v₅(t)。最小 t=5^(n−1)，故阶为4·5^(n−1)。",
+  "boundary": "起始赋值须先核对。",
+  "next_prompt": "若首个周期已经到达第二层会如何？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "阶",
+    "升幂"
+  ]
+}

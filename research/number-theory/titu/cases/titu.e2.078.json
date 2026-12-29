@@ -1,0 +1,18 @@
+{
+  "id": "titu.e2.078",
+  "source_position": "titu.e2.078",
+  "statement_paraphrase": "a,b 为正整数，ab>1 为平方数。证 ax²−by²=1 无正整数解。",
+  "cue": "先由常数1制造互素。",
+  "first_hint": "若有解，a,b 还能共享素因子吗？",
+  "proof": "任一公因数整除1，故 a,b 互素。由 ab 为平方，两者分别为平方，于是两个正平方相差1，矛盾。",
+  "boundary": "允许 y=0 时 a=x=1 给出例外。",
+  "next_prompt": "当 ab 非平方时，乘 a 后能得到什么形式？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "互素拆幂",
+    "平方间隙"
+  ]
+}

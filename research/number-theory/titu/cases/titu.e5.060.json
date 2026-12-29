@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.060",
+  "source_position": "titu.e5.060",
+  "statement_paraphrase": "固定 k=2012，判断 n!+1 整除 (kn)! 是否只有有限多个正整数解。",
+  "cue": "新增工具能同时约束素因子范围及每个素数的指数。",
+  "first_hint": "能整除大阶乘的这些素因子，哪些被小阶乘排除了？",
+  "proof": "若 p 整除 n!+1，则 n<p≤kn，且 v_p(n!+1)≤v_p((kn)!)<kn/(p−1)≤k。由书中定理 5.57 的素数乘积界，n!+1≤(∏_{p≤kn}p)^k≤4^(k²n)。固定 k 时 n! 最终超过该指数函数，因为相邻项比 n+1 最终超过其底数两倍。故解有限。",
+  "boundary": "仅限制素因子范围不够，还要限制重数。",
+  "next_prompt": "与例 2.31 并排，让学生指出两证各在哪一步压低增长率。",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "素数乘积",
+    "增长比较"
+  ]
+}

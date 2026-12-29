@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.017",
+  "source_position": "titu.e1.017",
+  "statement_paraphrase": "f 是整系数多项式，a 为正整数且 f(a)≠0。证有无穷多个正整数 b 使 f(a) 整除 f(b)。",
+  "cue": "要让输入同余，模数可由已知输出指定。",
+  "first_hint": "选什么步长能让 f(b) 与 f(a) 在所需模数下相等？",
+  "proof": "对每个正整数 k，取 b=a+k|f(a)|。由 a−b 整除 f(a)−f(b)，知 f(b)≡f(a)≡0 (mod |f(a)|)。这些 b 正且互异。",
+  "boundary": "整系数保证同余可通过多项式传递。",
+  "next_prompt": "把 f(a) 换为其任一非零约数会怎样？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

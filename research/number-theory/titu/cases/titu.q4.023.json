@@ -1,0 +1,27 @@
+{
+  "id": "titu.q4.023",
+  "source_position": "titu.q4.023",
+  "statement_paraphrase": "证有无穷多个素数 p 可配正整数 n，使 n 不整除 p−1 而 p∣n!+1。",
+  "cue": "排除最直接下标后，从互补短端反向制造素数。",
+  "first_hint": "通常 n=p−1 恰好不行，试写 n=p−1−k。",
+  "proof": "任取奇素数 q，令 k=2q，取 k!−1 的某个模4余3的素因子 p，因该数模4余3必存在。p>k，令 n=p−1−k 为正偶数。互补式与 k!≡1 给 n!≡−1。若 n∣p−1，则 n∣2q，只能 n=2 或 2q。前者迫使 p∣3，后者 p=4q+1，均矛盾。因 p>2q，所得素数无界。",
+  "boundary": "构造出 p 后必须另验 n 不整除 p−1。",
+  "next_prompt": "为何 k 要限制成两倍奇素数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "互补阶乘",
+    "反向构造",
+    "素因子"
+  ],
+  "review": {
+    "printed_pages": [
+      412
+    ],
+    "printed_claim": "取 k=2q 后将 p−1−k 的可能因子直接缩到2和2q。",
+    "correction": "补出 p 为奇数、p>2q 且 p−1−2q 为正偶数，再列举偶因子。",
+    "status": "ai_checked_not_independent"
+  }
+}

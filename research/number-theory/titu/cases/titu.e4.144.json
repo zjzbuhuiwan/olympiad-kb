@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.144",
+  "source_position": "titu.e4.144",
+  "statement_paraphrase": "n>1，分别判定第 n 行内部各项全被素数 p 整除、全不被 p 整除的条件。",
+  "cue": "从极端取值反推每一位。",
+  "first_hint": "非零项数取最小或最大时数字怎样？",
+  "proof": "全整除等价于 ∏(nᵢ+1)=2，即 n=p^d，d≥1。全不整除要求最高位以下全为 p−1，否则可在低位单置一个更大数字得到反例。反向逐位检查即可，即 n+1=q p^d，1≤q<p，d≥0。",
+  "boundary": "最高位也是 p−1 时需进位整理。",
+  "next_prompt": "哪一类使整行全奇？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "Lucas定理",
+    "极端计数"
+  ]
+}

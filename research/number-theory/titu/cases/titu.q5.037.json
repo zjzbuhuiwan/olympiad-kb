@@ -1,0 +1,19 @@
+{
+  "id": "titu.q5.037",
+  "source_position": "titu.q5.037",
+  "statement_paraphrase": "证明有无穷多个整数 n 使 n²+1 无平方因子。",
+  "cue": "把局部根数界汇成全区间筛除上界。",
+  "first_hint": "一个奇素数 p 最多能排除模 p² 的几个剩余类？",
+  "proof": "取 1≤n≤N。4 不整除 n²+1。若 p²∣n²+1，则 p≤N。奇 p 下至多两个初根，且 2n 非零模 p，故各自唯一提升到模 p²。坏数至多 2π(N)+2NΣ_{k≥3}1/k²。由 1/9+Σ_{k≥4}1/[k(k−1)]=4/9，坏数≤2π(N)+8N/9，余下至少 N/9−2π(N)，趋于无穷。",
+  "boundary": "只知模 p 根数不足以控制模 p² 根数。",
+  "next_prompt": "把 n²+1 改成 n²，每个 p 会排除多少类？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "单根提升",
+    "筛法",
+    "计数"
+  ]
+}

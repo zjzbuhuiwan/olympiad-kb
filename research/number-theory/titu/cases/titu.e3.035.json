@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.035",
+  "source_position": "titu.e3.035",
+  "statement_paraphrase": "n>2。若 f(k)=k²+k+n 在整数 0≤k≤√(n/3) 处全为素数，证到 k=n−2 都是素数。",
+  "cue": "选所有函数值中的最小素因子，再利用模下对称把下标压小。",
+  "first_hint": "f(k) 与 f(−1−k) 相同，能否把下标压到半个周期内？",
+  "proof": "若有合数，因 f(n−2)<n²，全部值的最小素因子 p<n。选被 p 整除的一项，将下标模 p 后配对 s 和 p−1−s，取较小者 r≤(p−1)/2。则 p 整除 f(r) 且 f(r)≥n>p。由 p 的全局最小性 p²≤f(r)≤n+(p²−1)/4。故 r<√(n/3)，与题设矛盾。",
+  "boundary": "若随便取一个合数的最小素因子，换下标后不一定仍是最小的。",
+  "next_prompt": "为什么要在整段中取最小素因子？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "最小素因子",
+    "极值原理",
+    "对称"
+  ]
+}

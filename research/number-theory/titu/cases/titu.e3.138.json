@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.138",
+  "source_position": "titu.e3.138",
+  "statement_paraphrase": "对 n=∏p^a>1 定义 f(n)=∏ a p^(a−1)。证明无穷多个 n 有 f(n)=f(n−1)+1。",
+  "cue": "把函数值差与相邻条件分别交给固定项和自由项。",
+  "first_hint": "3³ 与 13² 的函数值相差几？能否补上不改变函数值的乘数？",
+  "proof": "取 A=27,B=169，f(A)=27，f(B)=26。取 x=482=2·241，y=77=7·11，Ax−By=1，(x,A)=(y,B)=1。由例3.136，X=x+AB²t 与 Y=y+A²Bt 同时无平方因子的 t 无穷（t=0 已可行，见该题证明）。互素性保持，AX−BY=1，且 f(X)=f(Y)=1。由积性 n=AX 即可。",
+  "boundary": "斜率须同时保住差1及与各自固定因子的互素性。",
+  "next_prompt": "为何通解的一步长度还要再放大？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "无平方因子",
+    "积性函数",
+    "相邻构造"
+  ]
+}

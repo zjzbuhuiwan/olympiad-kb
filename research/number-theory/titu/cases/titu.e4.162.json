@@ -1,0 +1,27 @@
+{
+  "id": "titu.e4.162",
+  "source_position": "titu.e4.162",
+  "statement_paraphrase": "奇素数 p，H=∑_{j=1}^{(p−1)/2}1/j。证 2^(p−1)≡1−pH/2+p²H²/8 (mod p³)。",
+  "cue": "把交叉项写成平方扣掉对角。",
+  "first_hint": "把 2 的幂写成奇数分母的积。",
+  "proof": "p=3 直接相减为27/8。其余由阶乘拆奇偶得 2^(p−1)=∏_{j=1,3,…,p−2}(1+p/j)。奇数倒数和 U≡−H/2 (mod p²)，由全域调和和得。二次交叉和=(U²−∑奇数倒数平方)/2≡H²/8 (mod p)。三次起可略。",
+  "boundary": "两种和要求的精度不同，p=3 单验。",
+  "next_prompt": "为何不能把 U 只算到模 p？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "连乘展开",
+    "对称和"
+  ],
+  "review": {
+    "printed_pages": [
+      231,
+      232
+    ],
+    "printed_claim": "奇素数情形直接引用要求 p>3 的全域调和和同余。",
+    "correction": "原结论对 p=3 仍成立，两端差为27/8，单列检验。",
+    "status": "ai_checked_not_independent"
+  }
+}

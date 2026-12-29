@@ -1,0 +1,28 @@
+{
+  "id": "titu.q5.033",
+  "source_position": "titu.q5.033",
+  "statement_paraphrase": "求 m,n>1 的全部整数解，使 1!·3!·…·(2n−1)!=m!。",
+  "cue": "将许多小阶乘的二进下界相加。",
+  "first_hint": "一边用最大的可能素因子限制 m，另一边累加因子2。",
+  "proof": "按 (n,m) 记，解为 (2,3),(3,6),(4,10)，后两项用 3!·5!=6! 和 6!=8·9·10。n=5 时积为 10!·9!>11! 却不含11，n=6 时再乘11!，积大于13! 却不含13。n=7,8 时 m>v₂(m!)≥Σ_{i=1}^n(i−1)=n(n−1)/2≥21，左侧却不含17。n≥9 时同一下界给 m>n(n−1)/2≥2(2n−1)。在 2n−1 与 2(2n−1) 之间取素数，左无右有，矛盾。",
+  "boundary": "题面要求两个变量均大于1，解对的顺序须标明。",
+  "next_prompt": "如何把小范围的逐个试乘换成缺失素因子？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "阶乘",
+    "二进赋值",
+    "Bertrand假设"
+  ],
+  "review": {
+    "printed_pages": [
+      280,
+      455
+    ],
+    "printed_claim": "解答同时列出 (1,1)。",
+    "correction": "按题面 m,n>1 排除该边界，明确使用 (n,m) 顺序。",
+    "status": "ai_checked_not_independent"
+  }
+}

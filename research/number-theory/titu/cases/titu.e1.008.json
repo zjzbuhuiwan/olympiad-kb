@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.008",
+  "source_position": "titu.e1.008",
+  "statement_paraphrase": "正整数 k,l 可独立选取。分别求 |11^k−5^l|、|36^k−5^l|、|53^k−37^l| 的最小值。",
+  "cue": "试出上界后，用余数排除更小的差。",
+  "first_hint": "保留有符号的差，第二问小于11时只有哪两种可能？",
+  "proof": "首差模10余6，绝对值至少4，取 k=2,l=3。次差模10余1，绝对值小于11只能是1或−9，分别与模4、模3矛盾，取1,2得到11。末差非零（两底互素且大于1），是4的倍数，模9为0或−2。绝对值4、8、12均不可能，取1,1得16。",
+  "boundary": "按正整数指数解读，题面未单列指数范围。下界与可达性缺一不可。",
+  "next_prompt": "第三问只保留模4能排除哪些候选？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.033",
+  "source_position": "titu.q4.033",
+  "statement_paraphrase": "首一 n 次整系数 f，互异整数 b₁,…,bₙ。若无穷多个素数 p 各自允许平移 x 使所有 x+bᵢ 都是模 p 的根，证存在共同整数平移得到真正的根。",
+  "cue": "提取与素数无关的平移候选。",
+  "first_hint": "能否由次高项锁定平移？",
+  "proof": "略去小素数，n 根互异，故 f≡∏(X−x−bᵢ)。令 A 为次高系数的相反数再减 ∑bᵢ，有 nx≡A。固定整数 nⁿf(A/n+bᵢ) 被无穷多素数整除，只能为0。首一性迫使有理根为整数，故 x=A/n 可取。",
+  "boundary": "各模数的平移原本不同。",
+  "next_prompt": "为什么先乘 nⁿ？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "系数比较",
+    "有理根"
+  ]
+}

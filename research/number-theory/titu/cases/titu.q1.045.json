@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.045",
+  "source_position": "titu.q1.045",
+  "statement_paraphrase": "对正整数 n，令 Tⱼ=j(j+1)/2（0≤j<n），即 T₀=0，Tⱼ=1+⋯+j（j≥1）。证明集合 S={T₀,…,Tₙ₋₁} 构成模 n 的完全剩余系，当且仅当 n 为 2 的非负整数次幂。",
+  "cue": "将两三角数之差的两倍分成奇偶性相反的两个因子。反向构造时，可把越界下标沿 2n−1 的中点反射回来。",
+  "first_hint": "由 2(Tᵢ−Tⱼ)=(i−j)(i+j+1)，如果模数是 2 的幂，整除所需的全部因子 2 会落在哪一边？",
+  "proof": "以下用 Tᵣ=r(r+1)/2 表示任意非负下标的三角数。若 n=2ᵏ（k≥0），假设 0≤j<i<n 且 Tᵢ≡Tⱼ (mod n)，则 2n ∣ (i−j)(i+j+1)。两因子的差为 2j+1，故一奇一偶。由于 2n 是 2 的幂，偶因子必须被 2n 整除，但两因子均大于 0 且小于 2n，矛盾。因此 n 个余数互异，构成完全剩余系。反之，设 n=2ᵏm，其中 m≥3 为奇数。记 h=2^(k+1)，因 2 与 m 互素，可取 0≤j<m 使 2j+1+h≡0 (mod m)。令 i=j+h，则 Tᵢ−Tⱼ=2ᵏ(2j+1+h) 是 n 的倍数，且 j<n。若 i<n，已得到两个不同的合法下标。若 i≥n，因 h<n 且 j<n，有 i<2n。令 r=2n−1−i，则 0≤r<n，且 Tᵢ−Tᵣ=(i−r)(i+r+1)/2=n(i−r)。所以 Tᵣ≡Tⱼ (mod n)。又 i 与 j 同奇偶，r 与 i 异奇偶，故 r≠j。两种情形都说明 S 不能构成完全剩余系。",
+  "boundary": "原书直接断言 i=j+2^(k+1)<n，实际 n=6 时可得 j=2、i=6。反射下标补上这一缺口。n=1 时 S={0}，对应 2⁰。",
+  "next_prompt": "能否在 n 为奇数且 n>1 时直接比较 T₀ 和 Tₙ₋₁，省去构造下标的步骤？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

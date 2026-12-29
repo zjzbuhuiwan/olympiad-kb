@@ -1,0 +1,19 @@
+{
+  "id": "titu.e6.008",
+  "source_position": "titu.e6.008",
+  "statement_paraphrase": "f 在正整数上保持互素且 n≤f(n)≤n+2012。证 n>1 时 f(n) 的每个素因子都整除 n。",
+  "cue": "按偏移而非按输入分配禁区。",
+  "first_hint": "先找一批两两互素的不动点。",
+  "proof": "从 a₁=2013!+1 起令 a_{i+1}=a_i!+1。各项两两互素且均模 2013! 余1。无限子列的偏移 f(a_i)−a_i 同为 k，故像均被 k+1 整除，迫使 k=0。若 p∣f(n) 且 p∤n，选2012个与 pn·2012! 互素的不动点 q_i。令 x≡0 模 p，≡1 模 n，≡−i 模 q_i。因 gcd(x,n)=1，f(x)≠x。若 f(x)=x+i，则 q_i∣f(x)，但 gcd(x,q_i)=1，矛盾。",
+  "boundary": "保持互素仅有一个方向，须从构造出的互素输入出发。",
+  "next_prompt": "怎样用有限个不动点封住全部偏移？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "抽屉原理",
+    "不动点",
+    "中国剩余定理"
+  ]
+}

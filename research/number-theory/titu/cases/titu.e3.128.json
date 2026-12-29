@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.128",
+  "source_position": "titu.e3.128",
+  "statement_paraphrase": "正整数列满足 gcd(a_m,a_n)=a_gcd(m,n)。证有正整数列 b 使 a_n=∏_{d∣n}b_d。",
+  "cue": "用 gcd 证明出现下标恰是某数的倍数。",
+  "first_hint": "固定素数幂 p^j，它在序列中首次出现于哪个下标？",
+  "proof": "对每个出现过的 p^j（j≥1），取最小的 r 使 p^j∣a_r。若 p^j∣a_n，亦整除 a_gcd(n,r)，极小性给 r∣n。反之 r∣n 即 a_r∣a_n。将每一层 p^j 向 b_r 贡献一个 p，不出现则不分配。每个 r 的贡献有限，因为都来自 a_r。于是 ∏_{d∣n}b_d 中 p 的指数正是 v_p(a_n)，得证。",
+  "boundary": "每层贡献 p 而非 p^j。仅有同向整除未必能推出唯一最小生成下标。",
+  "next_prompt": "若 a_1>1，如何安排第一层？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "强整除序列",
+    "最小下标",
+    "素数幂"
+  ]
+}

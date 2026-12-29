@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.040",
+  "source_position": "titu.q4.040",
+  "statement_paraphrase": "证模5余4的素数无穷多。",
+  "cue": "选择让5成为平方的阶乘式。",
+  "first_hint": "构造模5余−1且让5为平方的数。",
+  "proof": "n≥2，N=5(n!)²−1 的素因子 p 都大于 n。由 (5n!)²≡5 可知 p 模5余±1，乘积余−1，至少有一个余−1。",
+  "boundary": "需先排除 p=2,5。",
+  "next_prompt": "若把负号改正还保留哪个条件？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧几里得构造",
+    "二次互反律"
+  ]
+}

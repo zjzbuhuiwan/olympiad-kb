@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.035",
+  "source_position": "titu.q3.035",
+  "statement_paraphrase": "n>2，V={1+kn:k≥1}。证某个 V 中元素有两种实质不同的 V 内不可约分解。",
+  "cue": "用最短返回长度保证每块不可约。",
+  "first_hint": "取模 n 同余且不余1的两个素数，含几个因子的乘积首次回到1？",
+  "proof": "由例3.58取两个不同且超过 n 的同余素数 p,q，余数不是1。设公共余数的乘法阶 d>1。任一由 p,q 组成且共 d 个素因子的乘积均在 V 中，任一非平凡真因子因长度不足 d 不在 V 中。于是 p^d·q^d=(p^(d−1)q)(pq^(d−1)) 为两种不同分解。",
+  "boundary": "d=2 时右边两块相同仍合法，不要求四块互异。",
+  "next_prompt": "若允许单位1，如何重述不可约性？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "剩余类",
+    "乘法阶",
+    "非唯一分解"
+  ]
+}

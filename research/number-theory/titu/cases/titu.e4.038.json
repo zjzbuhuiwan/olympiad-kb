@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.038",
+  "source_position": "titu.e4.038",
+  "statement_paraphrase": "求正整数 m,n 满足 m⁶=n^(n+1)+n−1。",
+  "cue": "先按指数能否开方分流，再拿指数本身作模数。",
+  "first_hint": "指数 n+1 自己作模数，会让底数变成什么？",
+  "proof": "n=1 得 m=1，n=2 右边为9不合。令 k=n+1≥4。若 2 或3 整除 k，取该因子 d，则 n^k 之后的相邻 d 次幂与它相差大于 n−1，不可能。若 k≡1 (mod 3)，则 n≡0，右边余2，不是平方。否则 k 奇且有奇素因子 p≡2 (mod 3)。模 p 得 (m³)²≡−3，违反此类素数下 −3 不是平方剩余。",
+  "boundary": "只有 k 奇时 (k−1)^k 才模 k 余 −1。",
+  "next_prompt": "哪两种情况适合先用大小排掉？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "相邻幂夹逼",
+    "平方剩余",
+    "模3"
+  ]
+}

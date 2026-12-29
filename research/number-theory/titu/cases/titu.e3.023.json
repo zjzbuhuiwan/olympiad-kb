@@ -1,0 +1,18 @@
+{
+  "id": "titu.e3.023",
+  "source_position": "titu.e3.023",
+  "statement_paraphrase": "正整数满足 a²+ab+b²=c²+cd+d²，证 S=a+b+c+d 合成。",
+  "cue": "在模 S 下把二次型改写成和的平方减积。",
+  "first_hint": "若 a+b 与 c+d 互为相反数，两个积有何关系？",
+  "proof": "模 S 有 a+b≡−(c+d)，故 (a+b)²−ab=(c+d)²−cd 推出 ab≡cd。进而 (a+c)(a+d)≡0。若 S 为素数，两个因子均在1与 S−1 之间，矛盾。",
+  "boundary": "不能在整数范围直接写 ab=cd。",
+  "next_prompt": "如何用二次多项式的系数解释最后的乘积？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "对称式",
+    "模总和"
+  ]
+}

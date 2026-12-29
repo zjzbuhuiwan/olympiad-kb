@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.118",
+  "source_position": "titu.e3.118",
+  "statement_paraphrase": "求正整数 n 使 φ(2^(2^n)−1)=φ(2^(2^n))。",
+  "cue": "从一个坏素因子否定全部后项。",
+  "first_hint": "左边的自变量可以反复平方差分到哪一步？",
+  "proof": "记 F_j=2^(2^j)+1，则左自变量为 F_0…F_{n−1}，这些奇数两两互素（后项比前项之积大2）。前五个 3,5,17,257,65537 是已知费马素数，n≤5 时左边为 ∏2^(2^j)=2^(2^n−1)，符合。n≥6 时 641∣F_5，因 641=5·2^7+1=5⁴+2⁴，故 1≡5⁴·2^28≡−2^32 (mod 641)。641 为素数，φ 值含因子640，矛盾。答案1至5。",
+  "boundary": "引用前五个费马数的素性，未假设其余全是合数。",
+  "next_prompt": "为何只找一个含奇因子的 φ 值就够？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "费马数",
+    "欧拉函数",
+    "互素分解"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.031",
+  "source_position": "titu.e4.031",
+  "statement_paraphrase": "分别证明 4k+1 型和 6k+1 型的素数有无穷多个。",
+  "cue": "构造同时绕开旧名单与例外素数的多项式值。",
+  "first_hint": "假设只有一张有限名单，哪两个多项式会产生名单外的因子？",
+  "proof": "假设相应名单有限，分别取名单中素数之积的6倍为 N。N²+1 的任一素因子 p 不在名单，且 N 模 p 的阶为4，故 p≡1 (mod 4)。N²+N+1 的任一素因子 q 也不在名单且大于3，N 模 q 为非平凡三次单位根，故 3∣q−1，再由 q 奇得 6∣q−1。两者均矛盾。也可用舒尔定理直接保证这两族多项式值各有无穷多种素因子。",
+  "boundary": "第二式必须排除3，否则可能只有平凡根。",
+  "next_prompt": "N²+1 能强制素因子为 6k+1 吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "构造",
+    "素数无穷性",
+    "阶"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.q6.022",
+  "source_position": "titu.q6.022",
+  "statement_paraphrase": "整数 x₁,…,x_n 的最大公因数为1。设 s_i=∑x_j^i，证 gcd(s₁,…,s_n)∣lcm(1,…,n)。",
+  "cue": "先用特征多项式延长已知区间。",
+  "first_hint": "先设 p^d 同时整除前 n 个幂和，怎样让大指数也可用？",
+  "proof": "由 ∏(X−x_j) 在各 x_j 处为0，乘 x_j^r 后求和，r≥1 得首一递推。因此 p^d 整除所有正次幂和。取 L=dφ(p^d)，则 s_L 模 p^d 等于不被 p 整除的 x_j 个数。此数在 1 至 n 间，故 p^d≤n。逐素比较即得。n=1 直接成立。",
+  "boundary": "递推不能从含 s₀ 的一式无条件起步。",
+  "next_prompt": "哪些步骤分别需要首一和最大公因数为1？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "幂和",
+    "线性递推",
+    "欧拉定理"
+  ]
+}

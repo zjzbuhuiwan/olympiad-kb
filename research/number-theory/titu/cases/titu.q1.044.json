@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.044",
+  "source_position": "titu.q1.044",
+  "statement_paraphrase": "整数列 a₁,a₂,… 满足两个条件。（a）对每个 n≥1，前 n 项构成模 n 的完全剩余系。（b）数列中有无穷多项为正数，也有无穷多项为负数。证明每个整数恰在该数列中出现一次。",
+  "cue": "用两项差的绝对值作模数，限制前 n 项的跨度。再借正负两端无界覆盖全体整数。",
+  "first_hint": "如果前 n 项中有两个数相差 D≥n，把数列看到第 D 项时会发生什么？",
+  "proof": "若 i<j 且 aᵢ=aⱼ，则前 j 项模 j 有重复，违反（a）。所以各项互不相同。任取 n，令 L、U 为前 n 项的最小值、最大值。若 D=U−L≥n，则第 1 至第 D 项中包含 U 和 L，它们模 D 同余，仍违反（a）。因此 U−L≤n−1。前 n 项为 n 个不同整数，故 U−L≥n−1，只能取等，并且前 n 项恰好把 L 到 U 之间的整数各取一次。由（b）及各项互异，正数项无上界，负数项无下界。对任意整数 z，可找到一项小于 z 和一项大于 z。取足够长的前缀使它同时包含这两项，则它也包含 z。结合互异性即得结论。",
+  "boundary": "原书第二证中“连续的正整数”应为“连续的整数”。正负项各有无穷多个，要结合互不重复才能推出两端无界。",
+  "next_prompt": "只要求条件（a）时，已知前 n 项的最小值和最大值，下一项有哪些选择？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

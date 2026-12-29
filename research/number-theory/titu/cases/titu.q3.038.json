@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.038",
+  "source_position": "titu.q3.038",
+  "statement_paraphrase": "对非零积性函数 f 证明 ∑_{d∣n}μ(d)f(d)=∏_{p∣n}(1−f(p))，并分别取 τ、σ、φ。",
+  "cue": "利用 μ 把指数选择压成选与不选。",
+  "first_hint": "μ 消去了哪些因子？",
+  "proof": "只有无平方因子 d 保留，每个对应素因子集合的一个子集，含 s 个元素则符号为 (−1)^s，函数值为对应 f(p) 之积。展开乘积即得。依次代入 2、p+1、p−1，答案为 (−1)^ω(n)、(−1)^ω(n)∏_{p∣n}p、∏_{p∣n}(2−p)。",
+  "boundary": "f(1)=1 对应空集，不要求完全积性。",
+  "next_prompt": "第三式何时为零？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "莫比乌斯函数",
+    "子集展开",
+    "积性函数"
+  ]
+}

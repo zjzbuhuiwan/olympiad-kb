@@ -1,0 +1,18 @@
+{
+  "id": "titu.q5.028",
+  "source_position": "titu.q5.028",
+  "statement_paraphrase": "正整数 a,b，证存在奇素数 p 和 k≥1，使 a,b,a+b 各除以 p^k 后到最近整数的三个距离之和为1。",
+  "cue": "从总赋值为正反推某层出现进位。",
+  "first_hint": "把最近整数写成 R(x)=⌊2x⌋−⌊x⌋。",
+  "proof": "记 f=R(x+y)−R(x)−R(y)，其中 x=a/p^k,y=b/p^k。三误差绝对值之和≤1（小数部分同在半区时直接相加，异侧时为两个偏差绝对值较大者的两倍），且≥f。对 k 求和得 Σf=v_p(A)，A=(2a+2b)!a!b!/[(2a)!(2b)!(a+b)!]=∏_{i=1}^b(2a+2i−1)/(2i−1)>1。约分后分子必有奇素因子 p，因此某层 f≥1，即得。",
+  "boundary": "A 无需为整数。最近整数的误差要带符号相加。",
+  "next_prompt": "为什么数值大于1能找到奇素数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "取整差",
+    "勒让德公式"
+  ]
+}

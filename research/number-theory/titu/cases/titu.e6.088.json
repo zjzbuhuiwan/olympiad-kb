@@ -1,0 +1,19 @@
+{
+  "id": "titu.e6.088",
+  "source_position": "titu.e6.088",
+  "statement_paraphrase": "互素整数 x,y>1。证无穷多素数 p 使 v_p(x^(p−1)−y^(p−1)) 为奇数。",
+  "cue": "把选出的奇赋值原样带到 p−1。",
+  "first_hint": "先找有奇赋值的奇素因子，再让它决定目标指数。",
+  "proof": "对 k≥3，由定理2.51 后关于四次幂和的结论，x^(2^(k−1))+y^(2^(k−1)) 既非平方也非二倍平方。故有奇素数 p 的赋值为奇。比值 x/y 模 p 的阶恰为 2^k，故 2^k∣p−1。平方差分解时另一个因子不含 p，再将指数从 2^k 提至 p−1，倍数不含 p，升幂不改变赋值。阶随 k 变化，故各 p 不同。",
+  "boundary": "要排除仅2的赋值为奇的可能。",
+  "next_prompt": "为什么指数放大后奇偶性不丢失？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "费马四次方定理",
+    "阶",
+    "升幂"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.047",
+  "source_position": "titu.e5.047",
+  "statement_paraphrase": "证 n>1 时 lcm(1,…,n)≥2^(n−1)，并推出 n^π(n)≥2^(n−1)。",
+  "cue": "希望把整数的大小转成不同素数的个数。",
+  "first_hint": "最小公倍数中，一个素数连同所有重数最多能贡献多大？",
+  "proof": "由例 5.46，最小公倍数是第 n−1 行的最小公倍数乘 n，至少为整行之和 2^(n−1)，n=2 直接验算。按素数分解它恰为 ∏_{p≤n}p^⌊log_p n⌋，每项至多 n，共 π(n) 项，即得第二式。",
+  "boundary": "不能把最小公倍数误写成不同素数的乘积。",
+  "next_prompt": "下一问可将 p≤√n 与较大素数分开来改估乘积。",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "最小公倍数",
+    "平均值"
+  ]
+}

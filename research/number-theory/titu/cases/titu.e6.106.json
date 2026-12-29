@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.106",
+  "source_position": "titu.e6.106",
+  "statement_paraphrase": "奇素数 p，证模 p 的全部原根之和同余于 μ(p−1)。",
+  "cue": "用系数比较求总和再反演。",
+  "first_hint": "先把阶恰为 d 放宽为阶整除 d。",
+  "proof": "对 d∣p−1，令 G(d) 为阶恰为 d 的元素和。则 ∑_{e∣d}G(e) 是 X^d−1 的 d 个根之和，d>1 时由系数比较为0，d=1 时为1。反演给 G(d)≡μ(d)，取 d=p−1。",
+  "boundary": "阶为1时的和不能略去。",
+  "next_prompt": "把元素和改为个数，反演给什么？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "莫比乌斯反演",
+    "单位根"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.033",
+  "source_position": "titu.q3.033",
+  "statement_paraphrase": "求整系数多项式 f，对任意素数 p 和整数 a,b，若 ab≡1 (mod p)，则 f(a)f(b)≡1 (mod p)。",
+  "cue": "用倒数多项式将模逆还原成恒等式。",
+  "first_hint": "固定非零 a，让 b 随模数变化，怎样消掉 b？",
+  "proof": "零多项式不行。记 d=deg f，g(X)=X^d f(1/X)。对任意正整数 a 和 p∤a，取 b 为逆元，则 f(a)g(a)≡a^d (mod p)。左差是固定整数且有无穷素因子，只能为0。故 fg=X^d，f 只有单项且系数平方为1。反之 ±X^d（d≥0）均成立。",
+  "boundary": "不是固定 a,b 后让 p 任意，要先消去逆元参数。",
+  "next_prompt": "若只用一个模数，能否得多项式恒等？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "倒数多项式",
+    "无穷多素数",
+    "多项式恒等"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.085",
+  "source_position": "titu.e6.085",
+  "statement_paraphrase": "奇素数 p 和正奇数 k。证明 pk+1 不整除 p^p−1。",
+  "cue": "用奇偶性维持反例的形式并递降。",
+  "first_hint": "从偶模数中剥去一个余1的奇素因子。",
+  "proof": "取最小反例 N=pk+1。p 模 N 的阶只能为 p，故 p∣φ(N)。因 p∤N，必有素因子 q∣N 满足 q≡1 模 p。q 奇，故 N/q 仍为偶数且模 p 余1，可写成 pk′+1，其中 k′ 为更小正奇数，矛盾。",
+  "boundary": "删去 k 奇的限制会失败，如 p=3,k=4。",
+  "next_prompt": "为何除掉 q 后不可能只剩1？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "阶",
+    "最小反例"
+  ]
+}

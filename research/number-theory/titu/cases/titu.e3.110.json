@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.110",
+  "source_position": "titu.e3.110",
+  "statement_paraphrase": "奇正整数 q，N 为 0<a<q/4 中与 q 互素的整数个数。证明 N 为奇数当且仅当 q 为模8余5或7的素数的正次幂。",
+  "cue": "把取整奇偶变成乘法上的加法。",
+  "first_hint": "对奇数 x，⌊x/4⌋ 的奇偶怎样随乘法变化？",
+  "proof": "记 L(x)=⌊x/4⌋ mod 2，奇数模8分类知 L(xy)=L(x)+L(y) (mod 2)。容斥去掉各素因子的倍数，模2得 N≡∑_{d∣rad(q)}L(q/d)。若 q 有 s≥1 个不同素因子，L(q) 出现 2^s 次，每个 L(p) 出现 2^(s−1) 次。故仅 s=1 且 L(p)=1 时为奇，即 p≡5,7 (mod 8)。q=1 时为0。",
+  "boundary": "要求 q 奇，避免端点和偶数类破坏公式。",
+  "next_prompt": "为何两种素因子就足以抵消？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "容斥",
+    "模8",
+    "奇偶性"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.080",
+  "source_position": "titu.e1.080",
+  "statement_paraphrase": "r(n) 为 n 依次除以1至 n 所得余数之和。证无穷多个 n>1 有 r(n)=r(n−1)。",
+  "cue": "总和难算，逐个除数看余数何时跳回0。",
+  "first_hint": "固定 k，除数不变时 n−1 到 n 何时不增加1？",
+  "proof": "给 r(n−1) 补上除以 n 的余数 n−1。各 k≤n 的余数差为1，若 k | n 则再减 k。故 r(n)−r(n−1)=2n−1−∑_{k|n}k。取 n=2^m，m≥1，约数和为2n−1，得证。",
+  "boundary": "两式项数不同，须补项。",
+  "next_prompt": "这里用到了2的幂的哪一个性质？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

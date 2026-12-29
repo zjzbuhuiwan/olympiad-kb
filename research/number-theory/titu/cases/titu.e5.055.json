@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.055",
+  "source_position": "titu.e5.055",
+  "statement_paraphrase": "n≥1，第 2ⁿ 行内侧组合数均偶，求唯一不被4整除的一项。",
+  "cue": "将唯一性归给下标区间。",
+  "first_hint": "把问题改为下标的二进赋值最大。",
+  "proof": "由例5.53，0<k<2ⁿ 时赋值 n−v₂(k)≥1。等号要求 k 为 2^(n−1) 的奇倍数，区间内仅中项。",
+  "boundary": "两端点为1须排除。",
+  "next_prompt": "换成第 pⁿ 行会剩几个？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "二进赋值",
+    "极值"
+  ]
+}

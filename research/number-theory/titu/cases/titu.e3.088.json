@@ -1,0 +1,18 @@
+{
+  "id": "titu.e3.088",
+  "source_position": "titu.e3.088",
+  "statement_paraphrase": "证 n>1 的全部正因子之积等于 n^(τ(n)/2)，τ 为正因子个数。",
+  "cue": "用整个因子集合的对合。",
+  "first_hint": "把同一个乘积再倒序写一次。",
+  "proof": "映射 d↦n/d 置换全体正因子。原乘积的平方等于 ∏_{d∣n}d(n/d)=n^τ(n)，取正平方根即可。",
+  "boundary": "平方数的中间项也参与两次相乘。",
+  "next_prompt": "为什么不能直接断言有 τ/2 对不同因子？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "因子配对",
+    "对合"
+  ]
+}

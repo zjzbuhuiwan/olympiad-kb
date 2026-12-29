@@ -1,0 +1,18 @@
+{
+  "id": "titu.e2.014",
+  "source_position": "titu.e2.014",
+  "statement_paraphrase": "n≥k≥1。证明 C(n+i,k)（0≤i≤k）的最大公因数是1。",
+  "cue": "按帕斯卡公式连续降阶。",
+  "first_hint": "若 d 整除每一项，也整除哪一排更低阶的组合数？",
+  "proof": "相邻作差得到 C(n+i,k−1)（0≤i<k），仍为 d 的倍数。反复 k 次得 d∣C(n,0)=1。",
+  "boundary": "整体互素不推出两两互素，如6,10,15。",
+  "next_prompt": "为什么开始需要 k+1 个连续值？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "有限差分",
+    "组合数"
+  ]
+}

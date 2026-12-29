@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.035",
+  "source_position": "titu.e4.035",
+  "statement_paraphrase": "设 P(x)=x³+14x²−2x+1。证存在统一正整数 n，使 n 次复合 P 后每个整数 x 均模101回到 x。",
+  "cue": "先平移消二次项，发现一次项也自动消失。",
+  "first_hint": "若要每个点都回到自己，有限集上的映射至少不能发生什么？",
+  "proof": "模101 取 3u=14，则 3u²=−2。故 P(x)=(x+u)³+1−u³。因 gcd(3,100)=1，立方置换所有剩余类，两次平移也均为置换。每个点在有限循环中，取全部循环长度的公倍数即可。",
+  "boundary": "一般有限映射只保证最终周期，可能回不到起点。",
+  "next_prompt": "换成 x³+ax²+bx+c，能配成立方的条件是什么？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "置换多项式",
+    "配方",
+    "有限集"
+  ]
+}

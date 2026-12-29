@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.105",
+  "source_position": "titu.e3.105",
+  "statement_paraphrase": "构造非负整数双射 f，使 f(3mn+m+n)=4f(m)f(n)+f(m)+f(n)。",
+  "cue": "把目标和来源的余数限制一起保留。",
+  "first_hint": "配成乘法后，模3与模4的单位群有什么相同点？",
+  "proof": "要构造模3余1正整数到模4余1正整数的乘法同构 h。两边允许的素因子分别分为模3或模4余±1两类，负类的指数和必须为偶。由狄利克雷等差数列素数定理四类均无限，分别把同符号类按递增序一一配对，保留全部指数。这给出可逆且保乘法的 h。令 f(n)=(h(3n+1)−1)/4，由 3(3mn+m+n)+1=(3m+1)(3n+1) 验得。 不用狄利克雷定理也能说明四类都无限。对模3、模4的负类，若有限则用模数乘所有负类素数之积再减1，必含新负类素数。对正类分别对 x²+x+1、x²+1 用舒尔定理。排除2,3后，出现的素数模下 x 的乘法阶分别为3、4，故分别属于所需的正类。",
+  "boundary": "这里只用四类各有无穷素数。不能只配余1素数。",
+  "next_prompt": "负类素数为何允许成对出现？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "完全积性",
+    "素数置换",
+    "剩余类"
+  ]
+}

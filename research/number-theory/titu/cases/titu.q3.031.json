@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.031",
+  "source_position": "titu.q3.031",
+  "statement_paraphrase": "a_n=(1/n)∑_{j=1}^n⌊n/j⌋。证相邻上升和下降各发生无穷次。",
+  "cue": "把平均值升降转化成新增量比较。",
+  "first_hint": "分子从 n 到 n+1 增加多少？",
+  "proof": "a_n>H_n−1 趋于无穷，故不能最终不升。记分子 S_n，新增末项1及每个整除 n+1 的旧下标各贡献1，故 S_{n+1}−S_n=τ(n+1)。于是下降等价于 τ(n+1)<a_n。取 n+1 为充分大的素数即可。",
+  "boundary": "趋于无穷不排除局部下降。",
+  "next_prompt": "若想直接指定上升点，应找怎样的 n+1？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "取整差",
+    "因子个数",
+    "调和数"
+  ]
+}

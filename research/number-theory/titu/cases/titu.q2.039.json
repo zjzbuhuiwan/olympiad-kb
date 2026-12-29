@@ -1,0 +1,19 @@
+{
+  "id": "titu.q2.039",
+  "source_position": "titu.q2.039",
+  "statement_paraphrase": "整数 n>1，正整数 a₀<…<a_n 的倒数成等差列。证 a₀≥2^n/(n+1)。",
+  "cue": "保留截取长度这个自由参数，最后选中心项。",
+  "first_hint": "用总公倍数清掉倒数，再试只取等差列的前半段。",
+  "proof": "令 M=lcm(a_i)，b_i=M/a_i 为严格递减正整数等差列。则 a₀≥lcm(b_i)/b₀。把各 b_i 都除以 b_n 和公差绝对值的最大公因数，此比不变，新列首项与公差互素。取 k=⌊n/2⌋，对 b_k,…,b₀ 用实战2.38，得比值≥b₁…b_k/k!。因 b_i≥n+1−i，故下界≥C(n,k)，而中心项至少为整行平均值 2^n/(n+1)。",
+  "boundary": "若把全部 n+1 项都用上，粗估只得到 C(n,n)=1。",
+  "next_prompt": "能否先让 k 自由，再由下界的形状决定截取长度？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "等差数列",
+    "最小公倍数",
+    "中心二项式系数"
+  ]
+}

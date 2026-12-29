@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.050",
+  "source_position": "titu.e4.050",
+  "statement_paraphrase": "奇素数 p，令 h=(p−1)/2。证 ∏_{j=1}^{p−1}j!≡(−1)^((p²−1)/8)h! (mod p)。",
+  "cue": "补0阶后统一配对，保留唯一中项。",
+  "first_hint": "补上 0!，哪个下标会自己与自己配对？",
+  "proof": "把0至 p−1 的下标按 j 和 p−1−j 配对，留下 h。每对乘积为 (−1)^(j+1)，j 从0到 h−1。指数和 h(h+1)/2=(p²−1)/8，得证。",
+  "boundary": "纸面公式的指数需要 p 奇。",
+  "next_prompt": "不补 0! 时还要另算哪一项？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "互补阶乘",
+    "配对"
+  ]
+}

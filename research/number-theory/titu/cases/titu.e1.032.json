@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.032",
+  "source_position": "titu.e1.032",
+  "statement_paraphrase": "n>1，证 n | ∑_{j=1}^{n−1} jⁿ 当且仅当 n 奇。",
+  "cue": "奇数时配对，偶数时追踪缺失的2。",
+  "first_hint": "写 n=2^a m，m 奇。模 2^a 下每个奇数项贡献多少？",
+  "proof": "n 奇时 j 与 n−j 配对抵消。n 偶时偶底项被 2^a 整除，因为 n≥a。奇底项由定理1.31的修正版先取 2^a 次幂再取 m 次幂，均余1。共 n/2=2^(a−1)m 项，和非零模 2^a。",
+  "boundary": "只看模2会漏掉 4 | n 的情形。",
+  "next_prompt": "能否顺带读出偶数情形和中2的准确次数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

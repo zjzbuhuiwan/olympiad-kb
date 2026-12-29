@@ -1,0 +1,19 @@
+{
+  "id": "titu.e5.010",
+  "source_position": "titu.e5.010",
+  "statement_paraphrase": "101个正整数公因数最大为1，任取51项的积都被余下50项之积整除。证总积为平方。",
+  "cue": "利用任取条件制造反向不等式。",
+  "first_hint": "固定一个素数，把最小的51个赋值放到被除的一侧。",
+  "proof": "降序排列赋值 x₁≥…≥x₁₀₁=0。条件给 x₅₁+…+x₁₀₀≥x₁+…+x₅₀，但每个对应项都不大于右边，故逐项相等。总和为偶数，对每个素数都成立。",
+  "boundary": "不同素数可分别排序。",
+  "next_prompt": "最后一个零赋值来自哪里？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "排序",
+    "极端选取",
+    "赋值"
+  ]
+}

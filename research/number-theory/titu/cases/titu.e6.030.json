@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.030",
+  "source_position": "titu.e6.030",
+  "statement_paraphrase": "k 个同余类的并包含连续 2^k 个整数，证它覆盖全部整数。",
+  "cue": "从根集转成能双向递推的指数和。",
+  "first_hint": "让属于任一类等价于一个乘积为零。",
+  "proof": "令 z_j 为 n_j 次本原单位根，取 u_x=∏(1−z_j^(x−a_j))。展开合并后为 r≤2^k 个不同非零底数的指数和。若 r=0 则恒零。否则以这些底数为根的首一多项式给 r 阶常系数递推，常数项非零，连续 r 项为零即可向两侧推出恒零。",
+  "boundary": "只向前递推不能直接覆盖负整数。",
+  "next_prompt": "如果底数有重复，所需连续长度怎样变化？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "指数序列",
+    "线性递推"
+  ]
+}

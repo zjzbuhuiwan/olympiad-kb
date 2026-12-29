@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.020",
+  "source_position": "titu.e4.020",
+  "statement_paraphrase": "给定奇素数 p，证有无穷多个正整数 n 使 p∣n·2ⁿ+1。又求与所有 2ⁿ+3ⁿ+6ⁿ−1（n≥1）互素的正整数。",
+  "cue": "分别控制系数剩余类和指数剩余类，或让幂成为逆元。",
+  "first_hint": "指数模 p−1 固定后，系数 n 模 p 还能动吗？",
+  "proof": "取 n=(p−1)(1+tp)，t≥0，则 2ⁿ≡1 且 n≡−1 (mod p)。第二问 n=2 的值48覆盖2和3。每个 p>3 取 n=p−2，原式乘6模 p 为 3+2+1−6=0，故所有素数都被覆盖，答案仅1。",
+  "boundary": "对2和3不能用6的逆元。",
+  "next_prompt": "第二问的 −1 提示了怎样的单位分数分解？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "费马小定理",
+    "逆元",
+    "指数选择"
+  ]
+}

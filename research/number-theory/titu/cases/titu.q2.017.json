@@ -1,0 +1,19 @@
+{
+  "id": "titu.q2.017",
+  "source_position": "titu.q2.017",
+  "statement_paraphrase": "固定整数 n>1。正整数 a₁>…>a_n 整体互素，且相邻最大公因数之环和为 a₁。证明这样的数组只有有限多个。",
+  "cue": "由总和取等强制逐项取等，再转入固定乘积的有限分解。",
+  "first_hint": "前 n−1 项按相邻差估计，最后一项用末项本身。",
+  "proof": "上界之和恰为 a₁，故每个相邻差整除后项，末项整除首项。于是 a₁/a_n=∏_{i<n}(1+1/b_i) 为不超过 2^(n−1) 的整数，b_i=a_{i+1}/(a_i−a_{i+1}) 为正整数。固定乘积 x>1 和剩余因子数 r，至少一因子≥x^(1/r)，故其位置和分母仅有限可能。除去后递归，剩余乘积≤1 且仍有因子则无解。每组比值确定一条比例，整体互素唯一确定尺度。",
+  "boundary": "只控制首末比还不够，需逐步限制中间比值并去除整体倍乘。",
+  "next_prompt": "删去整体互素时，哪一步失效？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "望远镜求和",
+    "等号条件",
+    "有限性"
+  ]
+}

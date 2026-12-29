@@ -1,0 +1,19 @@
+{
+  "id": "titu.q6.038",
+  "source_position": "titu.q6.038",
+  "statement_paraphrase": "是否存在正整数被其数码积 P 整除，且 P 为大于 10^2016 的7的幂？",
+  "cue": "把数码积条件固定在后缀，再调前缀长度。",
+  "first_hint": "先固定末尾 k 个7，再用若干个1调整位数。",
+  "proof": "取 7^k>10^2016，令 A=6(10^k−1)/9。因 1−9A=7−6·10^k 与7互素，且10为模 7^k 原根，可取 n>k 使 10ⁿ≡1−9A 模 7^k。于是 X=(10ⁿ−1)/9+A 被 7^k 整除，前 n−k 位全1，后 k 位全7，数码积为 7^k。",
+  "boundary": "插入1不改变积，插入0却会使积变零。",
+  "next_prompt": "为什么调长度比调数码更自由？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "循环节",
+    "原根",
+    "数码积"
+  ]
+}

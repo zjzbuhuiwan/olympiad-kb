@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.018",
+  "source_position": "titu.q1.018",
+  "statement_paraphrase": "求最大的整数 k，使得对所有正整数 n，均有 k∣(8^(n+1)−7n−8)。",
+  "cue": "先用首项限定公因数，再模 7² 展开。",
+  "first_hint": "取 n=1 能把 k 的最大可能值压到多少？",
+  "proof": "取 n=1 得 k∣(64−7−8)=49，所以 k≤49。另一方面，8^(n+1)=(1+7)^(n+1)=1+7(n+1)+Σ_{j=2}^{n+1} C(n+1,j)7^j。求和中的每项都含因子 49，前两项之和恰为 7n+8，所以 49 对所有 n 都满足要求。最大值为 49。",
+  "boundary": "首项只给出上界，还要验证这个上界整除每一项。",
+  "next_prompt": "若将原式换为 (m+1)^(n+1)−mn−(m+1)，固定正整数 m，最大公因数是多少？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

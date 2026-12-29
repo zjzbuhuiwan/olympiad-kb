@@ -1,0 +1,18 @@
+{
+  "id": "titu.q3.008",
+  "source_position": "titu.q3.008",
+  "statement_paraphrase": "能否找一个1997位合数，任改连续三位后仍为合数？",
+  "cue": "用末四位给所有奇尾数预埋因子。",
+  "first_hint": "若变化触及个位，千位能否保持不动？",
+  "proof": "可以。A 为1001至1999所有奇数之积，A<2000^500<10^1700。在 A 的十进制后补零再接1000，凑足1997位。改后为偶数则显然；若为奇数，仅末三位被改，末四位为 A 的某一因子 D。高位部分是 A 的倍数，故新数被 D 真整除。",
+  "boundary": "若首三位改成零，后段仍含千位1且末尾为零。",
+  "next_prompt": "为什么预留的是四位而非三位？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "预设因子",
+    "十进制构造"
+  ]
+}

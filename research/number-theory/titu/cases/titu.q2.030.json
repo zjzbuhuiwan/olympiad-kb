@@ -1,0 +1,19 @@
+{
+  "id": "titu.q2.030",
+  "source_position": "titu.q2.030",
+  "statement_paraphrase": "求最小正整数 a，使有九个两两不同且大于 a 的正整数，与 a 合取最小公倍数为 10a。",
+  "cue": "把大小关系反转为占满有限商集合。",
+  "first_hint": "用总公倍数除以十个数，所得商落在哪个整数区间？",
+  "proof": "记 A=10a。十个不同商都在1到10，必恰好占满。故 A 是 lcm(1,…,10)=2520 的倍数，a≥252。取 A=2520，十数取 A/j（j=1,…,10），最小为252，又含 A，故达界。",
+  "boundary": "给出诸数同为 A 的因子后，还需保证最小公倍数达到 A。",
+  "next_prompt": "若有 r−1 个更大数且总公倍数为 ra，答案怎样改？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "倒数变换",
+    "最小公倍数",
+    "抽屉原理"
+  ]
+}

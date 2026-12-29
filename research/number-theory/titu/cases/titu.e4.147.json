@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.147",
+  "source_position": "titu.e4.147",
+  "statement_paraphrase": "证正整数 n 总满足 3∤C(4n,2n)+1。",
+  "cue": "数字和定符号。",
+  "first_hint": "若中央项非零，2n 的三进制还能有哪些数字？",
+  "proof": "若中央项为零类即成。否则2n只有0,1两种数字，每个1贡献因子−1。因3为奇数，数字和与2n同偶，故乘积为1，亦成立。",
+  "boundary": "无进位仅能判非零，还须定符号。",
+  "next_prompt": "底数3的奇性用在哪里？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "数位奇偶",
+    "Lucas定理"
+  ]
+}

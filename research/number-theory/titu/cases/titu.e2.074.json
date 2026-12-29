@@ -1,0 +1,18 @@
+{
+  "id": "titu.e2.074",
+  "source_position": "titu.e2.074",
+  "statement_paraphrase": "固定有理数 x，证明只有有限多个最简分数 p/q（q>0）满足 ∣x−p/q∣<1/q²。",
+  "cue": "用逼近精度反向限制分母。",
+  "first_hint": "两个不同分数的距离有什么下界？",
+  "proof": "写 x=u/v 为最简式，v>0。若分数不等于 x，距离至少为 1/(vq)，故 q<v。每个这样的 q 下，∣p−qx∣<1/q 只容有限个整数 p。等于 x 的最简式只有一个。",
+  "boundary": "等于 x 的情形不能用非零整数的下界。",
+  "next_prompt": "分子有界由哪个条件保证？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "有理逼近",
+    "分母界"
+  ]
+}

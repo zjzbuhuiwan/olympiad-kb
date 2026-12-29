@@ -1,0 +1,18 @@
+{
+  "id": "titu.e3.008",
+  "source_position": "titu.e3.008",
+  "statement_paraphrase": "证每个 n≥1 都使 521·12ⁿ+1 为合数。",
+  "cue": "找小模数，让指数的几类余数都被覆盖。",
+  "first_hint": "12 在模13和模29下的低次幂有什么特征？",
+  "proof": "奇数 n 用 12≡−1、521≡1（模13）。若4整除 n，利用 12²≡−1（模29）和29整除522。若 n≡2（模4），则12ⁿ≡−1、521≡1（模5）。三个除数均小于原数。",
+  "boundary": "这里用的是 12²≡−1（模29），不是把同一个模数强套到全部指数。",
+  "next_prompt": "把每个试出的素数标在它能排除的指数类上。",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "覆盖同余",
+    "指数周期"
+  ]
+}

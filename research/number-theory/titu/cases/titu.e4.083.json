@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.083",
+  "source_position": "titu.e4.083",
+  "statement_paraphrase": "n>1。证 n∣1+∑_{a=1}^{n−1}a^(n−1) 当且仅当每个素因子 p 都满足 p∣n/p−1 和 p−1∣n/p−1。",
+  "cue": "幂和是否消失也成为一个条件。",
+  "first_hint": "模 p 分成 n/p 个整块，每块贡献多少？",
+  "proof": "令 k=n/p。每块和在 p−1∣n−1 时为 −1，否则为0。故加1后为零恰需 p−1∣k−1 且 p∣k−1。后者排除 p²∣n，所以逐素数条件可以合并回 n。",
+  "boundary": "未排除重因子前只能合并到不同素数的积。",
+  "next_prompt": "与欧拉指数的题相比多出哪一层筛选？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "幂和",
+    "分块"
+  ]
+}

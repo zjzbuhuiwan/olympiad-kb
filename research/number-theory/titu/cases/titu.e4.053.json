@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.053",
+  "source_position": "titu.e4.053",
+  "statement_paraphrase": "素数 p，证 1!,…, (p−1)! 模 p 至少有 ⌊√p⌋ 种余数。",
+  "cue": "移动一个下标，让常数符号变成许多可数的余数。",
+  "first_hint": "设只有 s 种余数，两两相乘至多多少种？",
+  "proof": "p=2 显然。奇素数时由互补式得 k!(p−k)!≡(−1)^k k。只取偶数 k=2,4,…,p−1 就有 (p−1)/2 种乘积，设阶乘有 s 种余数，允许重复的无序对最多 s(s+1)/2。若 s<⌊√p⌋，令 t=⌊√p⌋，则 s(s+1)≤t(t−1)<p−1，矛盾。",
+  "boundary": "同一个余数可与自己相乘，不能只算两个不同余数。",
+  "next_prompt": "为什么只取偶下标就够了？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "互补阶乘",
+    "乘积集合",
+    "计数"
+  ]
+}

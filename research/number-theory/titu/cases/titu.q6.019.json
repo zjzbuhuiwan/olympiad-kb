@@ -1,0 +1,18 @@
+{
+  "id": "titu.q6.019",
+  "source_position": "titu.q6.019",
+  "statement_paraphrase": "证明 2ⁿ−3 和 a^(n+1)+aⁿ−1（整数 a>1）分别有无限两两互素子列。",
+  "cue": "把重现旧余数改成重现可逆常数。",
+  "first_hint": "让指数重回0模周期，两个表达式各变成什么？",
+  "proof": "从 n=2 开始。取已选项之积 M，第一列 M 奇，第二列 M 与 a 互素。新下标取更大的 φ(M) 的正倍数。第一列新项模 M 为−2，第二列为 a，都与 M 互素。不断继续。",
+  "boundary": "互素子列并不要求所有项互素。",
+  "next_prompt": "与上一题相比，回到哪个指数决定避开还是撞上？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉定理",
+    "归纳构造"
+  ]
+}

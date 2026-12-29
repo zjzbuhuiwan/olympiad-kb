@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.061",
+  "source_position": "titu.e4.061",
+  "statement_paraphrase": "求整数解 x²=y⁷+7。",
+  "cue": "挑选补入的平方，令同一数既是平方和又是七次幂和。",
+  "first_hint": "想把右边补成 y⁷+2⁷，左边需要加哪个平方？",
+  "proof": "y≤0 时右边为7、6或负数。正偶数 y 使右边模8余7，不可。故 y 奇且由模4知 y≡1。写 x²+11²=(y+2)D，D 为七次幂和的商。因 y+2≡3 (mod 4)，有某 q≡3 (mod 4) 在其中为奇数次。左边 q 次数为偶数，故 q∣D。但 D≡7·(−2)^6 (mod q)，故 q=7。由平方和又得 q∣11，矛盾。无解。",
+  "boundary": "仅知道 q∣y+2 不足以让 q 同时整除商。",
+  "next_prompt": "常数121为何同时服务于分解和最后的矛盾？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "平方和",
+    "奇偶赋值",
+    "因式分解"
+  ]
+}

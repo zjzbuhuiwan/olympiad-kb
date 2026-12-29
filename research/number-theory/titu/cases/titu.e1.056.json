@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.056",
+  "source_position": "titu.e1.056",
+  "statement_paraphrase": "对正整数 n，证 (n!)^(n+1) | ∏_{k=1}^n k^(2k)。",
+  "cue": "指数 k 在说 k 出现于多少个尾积。",
+  "first_hint": "先对 ∏k^k 按出现次数重排，分母中两排阶乘如何对齐？",
+  "proof": "∏k^k=∏_{j=1}^n(n!/(j−1)!)。平方再除以 (n!)^(n+1)，得 (n!)^(n−1)/(∏_{j=1}^{n−1} j!)²。把一份阶乘倒排，即 ∏_{j=1}^{n−1} C(n,j)，是整数。",
+  "boundary": "n=1 取空积1。",
+  "next_prompt": "指数中的2怎样提示两排倒序配对？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

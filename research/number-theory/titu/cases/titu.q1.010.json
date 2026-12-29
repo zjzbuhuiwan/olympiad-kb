@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.010",
+  "source_position": "titu.q1.010",
+  "statement_paraphrase": "设整数 a,b,c,d,e 满足 a(b+c)+b(c+d)+c(d+e)+d(e+a)+e(a+b)=0。证明 a⁵+b⁵+c⁵+d⁵+e⁵−5abcde 是 a+b+c+d+e 的整数倍。",
+  "cue": "辨认条件为所有两两乘积之和为零，把五个数作为五次多项式的根，代入后求和。",
+  "first_hint": "把五个一次因式 (X−a) 至 (X−e) 相乘，题设恰好消去了哪一项？",
+  "proof": "记 S=a+b+c+d+e，P=abcde，p_j=a^j+b^j+c^j+d^j+e^j。令 B 为五数两两相乘的十项之和，展开题设即 B=0。于是 p₂=S²−2B=S²。又 (X−a)(X−b)(X−c)(X−d)(X−e)=X⁵−SX⁴+BX³+CX²+DX−P，其中 C,D 都是整数。把 a,b,c,d,e 逐个代入右边并把五个等式相加，由 B=0 得 p₅−Sp₄+Cp₂+DS−5P=0。故 p₅−5P=Sp₄−CS²−DS=S(p₄−CS−D)，即得所求。",
+  "boundary": "若 S=0，则 p₂=S²=0 迫使五数全为 0，整数倍等式仍成立。若整除符号规定除数非零，原题写作 S∣p₅−5P 时须附加 S≠0。代入时相同的根仍应按出现次数求和。",
+  "next_prompt": "若删去 B=0 的条件，在五个整数之和非零时，原整除关系是否仍恒成立？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

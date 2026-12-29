@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.015",
+  "source_position": "titu.q1.015",
+  "statement_paraphrase": "证明存在无穷多个正整数 n，使 n²+1∣n!。",
+  "cue": "令 n=2k² 作平方差分解，再把较大的因子拆成 5 和另一个小于 n 的因子。",
+  "first_hint": "怎样把 4k⁴+1 补成一个平方，再减去另一个平方？",
+  "proof": "任取正整数 t，令 k=5t+1，n=2k²。由 n²+1=4k⁴+1=(2k²+1)²−(2k)²=(2k²−2k+1)(2k²+2k+1)，代入 k 得 2k²−2k+1=50t²+10t+1，2k²+2k+1=5(10t²+6t+1)。因 t≥1，有 5<10t²+6t+1<50t²+10t+1<50t²+20t+2=n。故 5、10t²+6t+1、50t²+10t+1 是 1 至 n 中三个不同的整数，三者的乘积 n²+1 必整除 n!。随 t 增大，n 严格增大，所以有无穷多个解。",
+  "boundary": "原书译注提醒应排除可能的特殊参数。这里规定 t≥1 并逐项比较，保证三个因子占用阶乘中不同的位置，无须假设它们两两互素。",
+  "next_prompt": "若改取 k=5t+3，能否也让 2k²+2k+1 被 5 整除并得到另一族解？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

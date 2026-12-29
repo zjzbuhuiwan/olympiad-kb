@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.119",
+  "source_position": "titu.e3.119",
+  "statement_paraphrase": "每个整数 n>1 都有正整数 x 使 φ(x)=n!。",
+  "cue": "先猜集合再验证自洽。",
+  "first_hint": "预设 x 的素因子恰为不超过 n 的素数。",
+  "proof": "取 x=(∏_{p≤n}p)·n!/∏_{p≤n}(p−1)，乘积均遍历素数。各 p−1 为不超过 n 的互异正整数，故商为整数且没有大于 n 的素因子。前因子保证全体小素数都出现。代入欧拉乘积即得 φ(x)=n!。",
+  "boundary": "形式解还必须核对实际的素因子集。",
+  "next_prompt": "目标数换成一般整数会缺什么条件？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉函数",
+    "逆像构造",
+    "阶乘"
+  ]
+}

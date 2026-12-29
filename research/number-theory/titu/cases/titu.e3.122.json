@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.122",
+  "source_position": "titu.e3.122",
+  "statement_paraphrase": "n>1，证 σ(n)<n(1+ln n)，n²/2<σ(n)φ(n)<n² 及 φ(n)>n/(4 ln n)。",
+  "cue": "逐素数消去几何和分母。",
+  "first_hint": "将 σ(n)φ(n)/n² 写成若干接近1的因子。",
+  "proof": "σ(n)/n=∑_{d∣n}1/d≤H_n<1+ln n。由几何和公式 σ(n)φ(n)/n²=∏_{p^a∥n}(1−p^(−a−1))，严格小于1，且至少为 1−∑_{p∣n}p^(−2)>1/2（例3.79）。故 φ(n)>n/[2(1+ln n)]，n≥3 时推出所求。n=2 时用 ln2>1/2 直接验。",
+  "boundary": "第三式从前两式直接推出要分开 n=2。",
+  "next_prompt": "为何先成对相乘比各自估计好？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉乘积",
+    "调和数",
+    "乘积估计"
+  ]
+}

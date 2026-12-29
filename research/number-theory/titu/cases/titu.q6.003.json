@@ -1,0 +1,26 @@
+{
+  "id": "titu.q6.003",
+  "source_position": "titu.q6.003",
+  "statement_paraphrase": "称坐标互素的整点为可见点。给定正整数 k，找一个整点使它与每个可见点距离都大于 k。",
+  "cue": "把同一素数同时安排到行与列。",
+  "first_hint": "直接封住中心周围的整个正方形。",
+  "proof": "给 −k≤i,j≤k 的每格各配不同素数 p_ij。令 x≡−i、y≡−j 模 p_ij，分别拼合并取 x,y>k。于是 (x+i,y+j) 的坐标有公共因子。距离≤k 的整点都在方形内，故中心符合。",
+  "boundary": "边长应覆盖中心两侧并含边界。",
+  "next_prompt": "为什么只构造 k 行 k 列的方形可能不够？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "中国剩余定理",
+    "网格构造"
+  ],
+  "review": {
+    "printed_pages": [
+      461
+    ],
+    "printed_claim": "以边长 k 的方形讨论中心的可见性。",
+    "correction": "要控制到中心的距离，改用中心左右各 k 格的闭方形，含边界。",
+    "status": "ai_checked_not_independent"
+  }
+}

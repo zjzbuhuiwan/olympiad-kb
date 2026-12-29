@@ -1,0 +1,18 @@
+{
+  "id": "titu.e2.013",
+  "source_position": "titu.e2.013",
+  "statement_paraphrase": "整系数多项式 f 满足 f(0)=f(1)=1。从任意整数出发反复施 f，证所有不同位置的项两两互素。",
+  "cue": "由平方产生常余数推广到模素数的不动点。",
+  "first_hint": "模任意早期项的素因子，后面的轨道是什么？",
+  "proof": "若素数 p 整除某项，模 p 的轨道从该处起是0,1,1,…，故它不再整除后项。任意两项无共同素因子，结论成立。",
+  "boundary": "起点为0也成立，此时后项全为1。",
+  "next_prompt": "只知道 f(0)=1 能否阻止回到0？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "多项式迭代",
+    "两两互素"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.q6.035",
+  "source_position": "titu.q6.035",
+  "statement_paraphrase": "奇素数 p 的原根 a 的相反数仍是原根，当且仅当 p≡1 模4。",
+  "cue": "把取负变成指数平移。",
+  "first_hint": "用同一个 a 的幂表示负号。",
+  "proof": "令 h=(p−1)/2，有 −a≡a^(h+1)。它为原根等价于 gcd(h+1,2h)=1，即 h 为偶数。",
+  "boundary": "非平方性本身不足以证明是原根。",
+  "next_prompt": "为什么只剩下一个奇偶条件？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "原根",
+    "幂的阶"
+  ]
+}

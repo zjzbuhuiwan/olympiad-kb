@@ -1,0 +1,2479 @@
+{
+  "protocol": {
+    "stage": "pre_solution_estimate",
+    "population": "有高联二试训练、初见单题、独立手算40分钟的假想学生",
+    "scale": "七分制，3.0基础、4.0中档、4.5偏难，可超出此区间",
+    "rater_order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "design": "三份同模型独立初评，同一洗牌次序，保留原书编号与题面出处。每人先看全部题面，交分后才分段复导。没有学生样本，未验证模型熟悉度。",
+    "shuffle_seed": 62107,
+    "aggregation": "三分算术平均，保留两位，极差大于0.6供复查。只作研究旁注。",
+    "student_evidence": null
+  },
+  "anchors": {
+    "M": {
+      "printed": 3,
+      "title": "同余的加法与乘法"
+    },
+    "T9": {
+      "printed": 4,
+      "title": "定理1.9 幂差整除与奇次幂和"
+    },
+    "T16": {
+      "printed": 6,
+      "title": "命题1.16 整系数多项式保持同余"
+    },
+    "T18": {
+      "printed": 6,
+      "title": "命题1.18 非零倍数的大小"
+    },
+    "T19": {
+      "printed": 7,
+      "title": "注1.19 非零整数的约数有限"
+    },
+    "T21": {
+      "printed": 7,
+      "title": "推论1.21 互整除则绝对值相等"
+    },
+    "T29": {
+      "printed": 10,
+      "title": "定理1.29 分离2的幂和奇部"
+    },
+    "T31": {
+      "printed": 10,
+      "title": "定理1.31 奇数 a 满足 2^(n+2) | a^(2^n)−1，此处限 n≥1"
+    },
+    "D": {
+      "printed": 12,
+      "title": "无穷递降，先看 x²+y²=3z² 的缩小"
+    },
+    "P": {
+      "printed": 20,
+      "title": "普通组合数的递推与整性"
+    },
+    "T57": {
+      "printed": 22,
+      "title": "定理1.57 连续 k 个整数之积被 k! 整除"
+    },
+    "T58": {
+      "printed": 23,
+      "title": "定理1.58 整值多项式的组合基底展开"
+    },
+    "T59": {
+      "printed": 23,
+      "title": "注1.59(b) 连续 d+1 个整数点即可"
+    },
+    "T66": {
+      "printed": 27,
+      "title": "定理1.66 高阶差分的交错和表达"
+    },
+    "T68": {
+      "printed": 28,
+      "title": "定理1.68 二项式定理"
+    },
+    "T69": {
+      "printed": 28,
+      "title": "定理1.69 按模幂截断多项式"
+    },
+    "R": {
+      "printed": 32,
+      "title": "定理1.77 带余除法"
+    },
+    "T87": {
+      "printed": 35,
+      "title": "定理1.87 抽屉原理与连续整数余数"
+    },
+    "T94": {
+      "printed": 37,
+      "title": "命题1.94 完全剩余系的幂和"
+    }
+  },
+  "nodes": {
+    "titu.e1.006": {
+      "parents": [
+        {
+          "source": "M",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "把幂换成小代表",
+      "new_step": "自己选分组长度，处理第二项负号",
+      "order": 107,
+      "estimates": [
+        1.0,
+        1.1,
+        1.0
+      ],
+      "mean": 1.03,
+      "spread": 0.1
+    },
+    "titu.e1.007": {
+      "parents": [
+        {
+          "source": "titu.e1.006",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "按固定步长比较幂",
+      "new_step": "不再各算余数，令两个增长因子在同一模下重合",
+      "order": 11,
+      "estimates": [
+        1.2,
+        1.2,
+        1.2
+      ],
+      "mean": 1.2,
+      "spread": 0.0
+    },
+    "titu.e1.008": {
+      "parents": [
+        {
+          "source": "titu.e1.006",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "用末位限制差",
+      "new_step": "先试出候选，再针对未排除的符号和数值补选模数",
+      "order": 26,
+      "estimates": [
+        3.1,
+        3.6,
+        4.0
+      ],
+      "mean": 3.57,
+      "spread": 0.9
+    },
+    "titu.e1.012": {
+      "parents": [
+        {
+          "source": "titu.e1.007",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "把异底幂凑成同底",
+      "new_step": "需从641的第二种分解倒推出应取四次方",
+      "order": 44,
+      "estimates": [
+        1.8,
+        2.4,
+        2.4
+      ],
+      "mean": 2.2,
+      "spread": 0.6
+    },
+    "titu.e1.013": {
+      "parents": [
+        {
+          "source": "T9",
+          "evidence": "text_reference",
+          "reference_printed": 5
+        }
+      ],
+      "inherited": "幂差给出位权同余",
+      "new_step": "把逐项化简变为对所有十进制数成立的规则",
+      "order": 79,
+      "estimates": [
+        1.0,
+        1.2,
+        1.2
+      ],
+      "mean": 1.13,
+      "spread": 0.2
+    },
+    "titu.e1.014": {
+      "parents": [
+        {
+          "source": "titu.e1.013",
+          "evidence": "text_reference",
+          "reference_printed": 5
+        }
+      ],
+      "inherited": "模9看总和，模11看交错和",
+      "new_step": "减1不借位，把候选10变成无法平分的9",
+      "order": 19,
+      "estimates": [
+        3.4,
+        3.0,
+        3.6
+      ],
+      "mean": 3.33,
+      "spread": 0.6
+    },
+    "titu.e1.015": {
+      "parents": [
+        {
+          "source": "T9",
+          "evidence": "text_reference",
+          "reference_printed": 6
+        },
+        {
+          "source": "titu.e1.012",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "幂差整除与费马数的负一余数",
+      "new_step": "除数本身进了指数，先构造周期再证其整除指数差",
+      "order": 99,
+      "estimates": [
+        2.1,
+        2.4,
+        2.2
+      ],
+      "mean": 2.23,
+      "spread": 0.3
+    },
+    "titu.e1.017": {
+      "parents": [
+        {
+          "source": "T16",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "相同输入余数给相同输出余数",
+      "new_step": "让已知输出自己充当输入步长",
+      "order": 86,
+      "estimates": [
+        1.3,
+        1.4,
+        1.4
+      ],
+      "mean": 1.37,
+      "spread": 0.1
+    },
+    "titu.e1.020": {
+      "parents": [
+        {
+          "source": "T9",
+          "evidence": "text_reference",
+          "reference_printed": 7
+        },
+        {
+          "source": "T19",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "幂差可消去移动项，固定非零数只有有限个约数",
+      "new_step": "主动补 bⁿ，制造不随 k 变化的余项",
+      "order": 71,
+      "estimates": [
+        1.4,
+        1.6,
+        1.7
+      ],
+      "mean": 1.57,
+      "spread": 0.3
+    },
+    "titu.e1.022": {
+      "parents": [
+        {
+          "source": "titu.e1.020",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "让无界除数整除一个常数",
+      "new_step": "固定一个自由变量，把另一个参数变成任意除数，再验充分性",
+      "order": 42,
+      "estimates": [
+        1.5,
+        1.7,
+        1.7
+      ],
+      "mean": 1.63,
+      "spread": 0.2
+    },
+    "titu.e1.023": {
+      "parents": [
+        {
+          "source": "titu.e1.017",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "T18",
+          "evidence": "text_reference",
+          "reference_printed": 7
+        }
+      ],
+      "inherited": "模 f(n) 比较函数值，再比较大小",
+      "new_step": "把构造倍数的工具反过来排除正的小余数",
+      "order": 41,
+      "estimates": [
+        1.4,
+        2.1,
+        2.0
+      ],
+      "mean": 1.83,
+      "spread": 0.7
+    },
+    "titu.e1.024": {
+      "parents": [
+        {
+          "source": "titu.e1.020",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "T19",
+          "evidence": "text_reference",
+          "reference_printed": 8
+        }
+      ],
+      "inherited": "消去同一平移量，留下常差",
+      "new_step": "有限时预装全部因子，无穷时让因子超过常差",
+      "order": 39,
+      "estimates": [
+        1.6,
+        1.8,
+        1.6
+      ],
+      "mean": 1.67,
+      "spread": 0.2
+    },
+    "titu.e1.025": {
+      "parents": [
+        {
+          "source": "titu.e1.017",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "T18",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "用输入差整除输出差，非零倍数有大小下界",
+      "new_step": "倒排连续输出找原像，再将局部步长升级为整段线性",
+      "order": 50,
+      "estimates": [
+        3.3,
+        3.2,
+        4.1
+      ],
+      "mean": 3.53,
+      "spread": 0.9
+    },
+    "titu.e1.026": {
+      "parents": [
+        {
+          "source": "titu.e1.025",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "T21",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "保留同向后减一次式数根的收尾，互整除给出等距",
+      "new_step": "删去连续性，改由复合闭合制造全部距离相等",
+      "order": 93,
+      "estimates": [
+        3.2,
+        3.9,
+        3.6
+      ],
+      "mean": 3.57,
+      "spread": 0.7
+    },
+    "titu.e1.028": {
+      "parents": [
+        {
+          "source": "T18",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "T19",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "非零整除给大小界，无界因子迫使零",
+      "new_step": "先证明商稳定，再对整条尾列反复同除",
+      "order": 62,
+      "estimates": [
+        3.8,
+        3.1,
+        3.5
+      ],
+      "mean": 3.47,
+      "spread": 0.7
+    },
+    "titu.e1.032": {
+      "parents": [
+        {
+          "source": "T29",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "T31",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "抓住模数中的全部2，用奇底高次幂同余",
+      "new_step": "分方向证明，偶数情形需要数出奇项总数",
+      "order": 43,
+      "estimates": [
+        2.8,
+        3.5,
+        3.1
+      ],
+      "mean": 3.13,
+      "spread": 0.7
+    },
+    "titu.e1.033": {
+      "parents": [
+        {
+          "source": "T29",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "分离每个整数中的2幂",
+      "new_step": "寻找唯一最深的偶分母，让其他项全部失去抵消能力",
+      "order": 65,
+      "estimates": [
+        1.9,
+        2.1,
+        2.3
+      ],
+      "mean": 2.1,
+      "spread": 0.4
+    },
+    "titu.e1.034": {
+      "parents": [
+        {
+          "source": "T29",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.017",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "分拆模数，按所需约数设计输入",
+      "new_step": "让两个永不为零的因子分别吃掉奇部和偶部",
+      "order": 24,
+      "estimates": [
+        4.0,
+        4.0,
+        3.8
+      ],
+      "mean": 3.93,
+      "spread": 0.2
+    },
+    "titu.e1.035": {
+      "parents": [
+        {
+          "source": "titu.e1.020",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "T29",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "用无穷多个除数逼出恒等，先拆掉奇因子",
+      "new_step": "先确定函数在2的幂上的值，证明指数奇才可与任意点配对",
+      "order": 46,
+      "estimates": [
+        3.9,
+        4.6,
+        4.3
+      ],
+      "mean": 4.27,
+      "spread": 0.7
+    },
+    "titu.e1.036": {
+      "parents": [
+        {
+          "source": "D",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "从一个反例制造严格更小的同类反例",
+      "new_step": "无法公因子缩小时，固定商找另一个整数根并证明它为正",
+      "order": 85,
+      "estimates": [
+        3.7,
+        4.2,
+        4.1
+      ],
+      "mean": 4.0,
+      "spread": 0.5
+    },
+    "titu.e1.037": {
+      "parents": [
+        {
+          "source": "titu.e1.036",
+          "evidence": "text_reference",
+          "reference_printed": 13
+        }
+      ],
+      "inherited": "固定商后换根递降",
+      "new_step": "先把不对称条件变为对称必要条件，再验证新根保持不等",
+      "order": 87,
+      "estimates": [
+        4.3,
+        4.8,
+        4.6
+      ],
+      "mean": 4.57,
+      "spread": 0.5
+    },
+    "titu.e1.039": {
+      "parents": [
+        {
+          "source": "titu.e1.020",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "T18",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "乘出可消去的幂，再从余项提大小界",
+      "new_step": "除数不再无限变化，要取两种乘幂分别限制同一个商",
+      "order": 90,
+      "estimates": [
+        3.9,
+        4.0,
+        4.0
+      ],
+      "mean": 3.97,
+      "spread": 0.1
+    },
+    "titu.e1.040": {
+      "parents": [
+        {
+          "source": "titu.e1.039",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "用余式给商的上下界",
+      "new_step": "同时引入两个商，并把它们压进一个小于4的整数乘积",
+      "order": 88,
+      "estimates": [
+        3.7,
+        4.8,
+        4.7
+      ],
+      "mean": 4.4,
+      "spread": 1.1
+    },
+    "titu.e1.042": {
+      "parents": [
+        {
+          "source": "titu.e1.040",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "把整除商限制在很短的范围内",
+      "new_step": "由模 a−1 的同余推出两商相等，再由乘积严格估计收尾",
+      "order": 31,
+      "estimates": [
+        4.1,
+        4.6,
+        4.4
+      ],
+      "mean": 4.37,
+      "spread": 0.5
+    },
+    "titu.e1.043": {
+      "parents": [
+        {
+          "source": "titu.e1.014",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "T18",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "由位值控制数码和下界，非零倍数不能太小",
+      "new_step": "从排除一个固定候选升级为设计多段互不重叠的非空数码块",
+      "order": 12,
+      "estimates": [
+        4.7,
+        4.9,
+        4.8
+      ],
+      "mean": 4.8,
+      "spread": 0.2
+    },
+    "titu.e1.044": {
+      "parents": [
+        {
+          "source": "T9",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "T31",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "指数递推时分解幂和，逐次累积一个因子",
+      "new_step": "从平方换成立方，追踪3而非2",
+      "order": 97,
+      "estimates": [
+        1.5,
+        2.0,
+        1.8
+      ],
+      "mean": 1.77,
+      "spread": 0.5
+    },
+    "titu.e1.046": {
+      "parents": [
+        {
+          "source": "titu.e1.044",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "T29",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "比较相邻步中新添的因子",
+      "new_step": "从至少一层改成恰一层，须约尽重合的连乘段",
+      "order": 52,
+      "estimates": [
+        1.9,
+        2.1,
+        2.4
+      ],
+      "mean": 2.13,
+      "spread": 0.5
+    },
+    "titu.e1.048": {
+      "parents": [
+        {
+          "source": "titu.e1.040",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "T16",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "用和积刻画一对数，保持多项式同余",
+      "new_step": "只知同余且需从平方和恢复积，再写二阶递推",
+      "order": 8,
+      "estimates": [
+        2.7,
+        3.8,
+        3.2
+      ],
+      "mean": 3.23,
+      "spread": 1.1
+    },
+    "titu.e1.049": {
+      "parents": [
+        {
+          "source": "titu.e1.044",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "T9",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "奇数次幂和使整除传递",
+      "new_step": "单一命题无法归纳，需同时追踪减1的链和商的奇偶性",
+      "order": 72,
+      "estimates": [
+        2.9,
+        2.9,
+        3.2
+      ],
+      "mean": 3.0,
+      "spread": 0.3
+    },
+    "titu.e1.050": {
+      "parents": [
+        {
+          "source": "titu.e1.049",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "T29",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "逆推能归纳的加强命题，拆去2的幂",
+      "new_step": "把固定长度改为任意长度，并为奇部小的数另造入口",
+      "order": 16,
+      "estimates": [
+        4.0,
+        5.0,
+        4.9
+      ],
+      "mean": 4.63,
+      "spread": 1.0
+    },
+    "titu.e1.051": {
+      "parents": [
+        {
+          "source": "P",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "由上一行的整数生成下一行",
+      "new_step": "把普通递推中的系数改成 q 的幂，证明新商保持整数",
+      "order": 33,
+      "estimates": [
+        1.7,
+        2.3,
+        2.2
+      ],
+      "mean": 2.07,
+      "spread": 0.6
+    },
+    "titu.e1.052": {
+      "parents": [
+        {
+          "source": "titu.e1.051",
+          "evidence": "text_reference",
+          "reference_printed": 21
+        }
+      ],
+      "inherited": "调用高斯二项式系数整性",
+      "new_step": "从全1数的乘积商识别 q=10 并解释分母消去",
+      "order": 94,
+      "estimates": [
+        2.9,
+        3.3,
+        3.2
+      ],
+      "mean": 3.13,
+      "spread": 0.4
+    },
+    "titu.e1.054": {
+      "parents": [
+        {
+          "source": "P",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "借用邻近的整数组合数",
+      "new_step": "从整性进一步抽出指定因子，注意另一边的系数模它为负一",
+      "order": 21,
+      "estimates": [
+        1.6,
+        1.7,
+        1.9
+      ],
+      "mean": 1.73,
+      "spread": 0.3
+    },
+    "titu.e1.056": {
+      "parents": [
+        {
+          "source": "titu.e1.054",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "把有分母的表达式转成整数组合数",
+      "new_step": "需要把指数改写成出现次数，再将两排阶乘反向配对",
+      "order": 103,
+      "estimates": [
+        3.0,
+        3.4,
+        3.3
+      ],
+      "mean": 3.23,
+      "spread": 0.4
+    },
+    "titu.e1.060": {
+      "parents": [
+        {
+          "source": "T58",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "按组合基底逐级降次",
+      "new_step": "从整值提高到整系数，要控制每一层的阶乘分母",
+      "order": 67,
+      "estimates": [
+        1.8,
+        2.2,
+        2.0
+      ],
+      "mean": 2.0,
+      "spread": 0.4
+    },
+    "titu.e1.061": {
+      "parents": [
+        {
+          "source": "T58",
+          "evidence": "text_reference",
+          "reference_printed": 24
+        },
+        {
+          "source": "T59",
+          "evidence": "text_reference",
+          "reference_printed": 24
+        },
+        {
+          "source": "titu.e1.060",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "连续取值给整值性，再比较最高系数",
+      "new_step": "先除以公因子，允许非整系数，只提取最高层信息",
+      "order": 28,
+      "estimates": [
+        2.3,
+        2.7,
+        2.6
+      ],
+      "mean": 2.53,
+      "spread": 0.4
+    },
+    "titu.e1.062": {
+      "parents": [
+        {
+          "source": "titu.e1.061",
+          "evidence": "text_reference",
+          "reference_printed": 25
+        }
+      ],
+      "inherited": "连续 n+1 次整除推出公因子整除 n!",
+      "new_step": "题面没给多项式，需造首一平移积，再用互异给反向大小界",
+      "order": 96,
+      "estimates": [
+        2.7,
+        3.2,
+        3.1
+      ],
+      "mean": 3.0,
+      "spread": 0.5
+    },
+    "titu.e1.070": {
+      "parents": [
+        {
+          "source": "T68",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "用目标模数决定展开截断位置",
+      "new_step": "先把底数改成1加7，识别二次项中隐藏的第三个7",
+      "order": 38,
+      "estimates": [
+        1.5,
+        2.0,
+        1.8
+      ],
+      "mean": 1.77,
+      "spread": 0.5
+    },
+    "titu.e1.071": {
+      "parents": [
+        {
+          "source": "titu.e1.049",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "T68",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "利用奇商递推，相邻整除后进一步展开",
+      "new_step": "保留一次项，解释平方整除为何要补前一项",
+      "order": 32,
+      "estimates": [
+        3.3,
+        3.6,
+        3.7
+      ],
+      "mean": 3.53,
+      "spread": 0.4
+    },
+    "titu.e1.073": {
+      "parents": [
+        {
+          "source": "titu.e1.070",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.060",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "截断幂展开并区分整值与整系数",
+      "new_step": "不允许分数系数，须把二次项换成模27等价的整系数式",
+      "order": 6,
+      "estimates": [
+        2.3,
+        2.5,
+        2.7
+      ],
+      "mean": 2.5,
+      "spread": 0.4
+    },
+    "titu.e1.074": {
+      "parents": [
+        {
+          "source": "titu.e1.046",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.032",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "T31",
+          "evidence": "text_reference",
+          "reference_printed": 30
+        }
+      ],
+      "inherited": "追踪恰好多一层2，使用奇底大幂同余",
+      "new_step": "先配上下半段，再把底数变化和指数变化分别控制到更高精度",
+      "order": 102,
+      "estimates": [
+        3.7,
+        4.0,
+        3.9
+      ],
+      "mean": 3.87,
+      "spread": 0.3
+    },
+    "titu.e1.075": {
+      "parents": [
+        {
+          "source": "titu.e1.071",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "展开奇次幂，常数抵消后检查一次项的因子",
+      "new_step": "指数商不再给定，反过来用一次项缺的因子选择增大倍数",
+      "order": 45,
+      "estimates": [
+        4.0,
+        3.4,
+        4.1
+      ],
+      "mean": 3.83,
+      "spread": 0.7
+    },
+    "titu.e1.080": {
+      "parents": [
+        {
+          "source": "R",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "余数等于原数减除数乘商",
+      "new_step": "比较相邻总和要补缺项，识别商跳变的位置",
+      "order": 61,
+      "estimates": [
+        3.1,
+        4.2,
+        3.4
+      ],
+      "mean": 3.57,
+      "spread": 1.1
+    },
+    "titu.e1.082": {
+      "parents": [
+        {
+          "source": "titu.e1.006",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "R",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "幂分组并选择小代表",
+      "new_step": "把负代表换回标准余数",
+      "order": 69,
+      "estimates": [
+        1.2,
+        1.1,
+        1.1
+      ],
+      "mean": 1.13,
+      "spread": 0.1
+    },
+    "titu.e1.083": {
+      "parents": [
+        {
+          "source": "R",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "T68",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "带余分类后展开",
+      "new_step": "发现模3分类已经足够决定立方模9",
+      "order": 105,
+      "estimates": [
+        1.0,
+        1.2,
+        1.0
+      ],
+      "mean": 1.07,
+      "spread": 0.2
+    },
+    "titu.e1.084": {
+      "parents": [
+        {
+          "source": "titu.e1.015",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.082",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "先找一个足够的指数周期",
+      "new_step": "追踪递推从哪一项起满足周期条件，分开算头尾",
+      "order": 48,
+      "estimates": [
+        2.2,
+        2.5,
+        2.3
+      ],
+      "mean": 2.33,
+      "spread": 0.3
+    },
+    "titu.e1.085": {
+      "parents": [
+        {
+          "source": "titu.e1.083",
+          "evidence": "text_reference",
+          "reference_printed": 35
+        }
+      ],
+      "inherited": "立方模9只取三类",
+      "new_step": "分别筛选仍不够，主动相乘造一个六次幂并排除零类",
+      "order": 89,
+      "estimates": [
+        2.7,
+        3.3,
+        3.7
+      ],
+      "mean": 3.23,
+      "spread": 1.0
+    },
+    "titu.e1.088": {
+      "parents": [
+        {
+          "source": "T87",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "连续 n 项恰含一个 n 的倍数",
+      "new_step": "先定高位，给低位留够不进位的空间",
+      "order": 4,
+      "estimates": [
+        1.2,
+        1.8,
+        1.7
+      ],
+      "mean": 1.57,
+      "spread": 0.6
+    },
+    "titu.e1.089": {
+      "parents": [
+        {
+          "source": "T87",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "制造多于余数种类的对象",
+      "new_step": "把子集选择改写成两个嵌套前缀之差",
+      "order": 53,
+      "estimates": [
+        1.5,
+        1.8,
+        2.2
+      ],
+      "mean": 1.83,
+      "spread": 0.7
+    },
+    "titu.e1.090": {
+      "parents": [
+        {
+          "source": "titu.e1.089",
+          "evidence": "text_reference",
+          "reference_printed": 36
+        }
+      ],
+      "inherited": "从 n 张里取出非空零和子集",
+      "new_step": "将和除以 n 后仍要落回1至 n−1，且要处理最后的余卡",
+      "order": 75,
+      "estimates": [
+        3.9,
+        4.4,
+        4.5
+      ],
+      "mean": 4.27,
+      "spread": 0.6
+    },
+    "titu.e1.091": {
+      "parents": [
+        {
+          "source": "T16",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "T29",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "分解函数值差并识别奇因子",
+      "new_step": "从找一个根改为排除所有碰撞，靠有限等势推出覆盖",
+      "order": 7,
+      "estimates": [
+        2.5,
+        2.8,
+        2.6
+      ],
+      "mean": 2.63,
+      "spread": 0.3
+    },
+    "titu.e1.092": {
+      "parents": [
+        {
+          "source": "T87",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.084",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "有限状态会重复，追踪递推余数",
+      "new_step": "以三项为状态并证明可逆，零对要向起点之前找",
+      "order": 17,
+      "estimates": [
+        3.3,
+        3.4,
+        3.3
+      ],
+      "mean": 3.33,
+      "spread": 0.1
+    },
+    "titu.e1.093": {
+      "parents": [
+        {
+          "source": "titu.e1.088",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "T87",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "先造受数字限制的候选，再找倍数",
+      "new_step": "候选不连续，改取同余差，检查借位和位数两个代价",
+      "order": 2,
+      "estimates": [
+        2.8,
+        3.9,
+        3.8
+      ],
+      "mean": 3.5,
+      "spread": 1.1
+    },
+    "titu.e1.096": {
+      "parents": [
+        {
+          "source": "T94",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "完全剩余系具有固定总和",
+      "new_step": "用总和排偶数，再给奇数构造",
+      "order": 23,
+      "estimates": [
+        2.2,
+        2.3,
+        2.5
+      ],
+      "mean": 2.33,
+      "spread": 0.3
+    },
+    "titu.e1.097": {
+      "parents": [
+        {
+          "source": "titu.e1.096",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "T94",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "保留总和限制和线性排列构造",
+      "new_step": "加减两组要求同时成立，需要平方和消交叉项再排3",
+      "order": 13,
+      "estimates": [
+        3.7,
+        3.7,
+        3.5
+      ],
+      "mean": 3.63,
+      "spread": 0.2
+    },
+    "titu.e1.098": {
+      "parents": [
+        {
+          "source": "titu.e1.089",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.096",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "用前缀差检查碰撞，用总和限定奇偶",
+      "new_step": "设计交替步长使每个余数恰出现一次，先安排零步长",
+      "order": 29,
+      "estimates": [
+        3.3,
+        3.5,
+        3.7
+      ],
+      "mean": 3.5,
+      "spread": 0.4
+    },
+    "titu.e1.099": {
+      "parents": [
+        {
+          "source": "R",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.050",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "带余后拆出首项，再整体放大或缩小尾段",
+      "new_step": "从分母链倒推括号写法，确保分子下降和接缝严格",
+      "order": 63,
+      "estimates": [
+        3.6,
+        3.8,
+        3.4
+      ],
+      "mean": 3.6,
+      "spread": 0.4
+    },
+    "titu.e1.100": {
+      "parents": [
+        {
+          "source": "titu.e1.083",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "R",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "先用小代表压缩平方余数，再利用标准余数范围",
+      "new_step": "对可变大模数构造只减一次的窗口，用平方根间距反证",
+      "order": 106,
+      "estimates": [
+        3.8,
+        3.6,
+        4.4
+      ],
+      "mean": 3.93,
+      "spread": 0.8
+    },
+    "titu.e1.102": {
+      "parents": [
+        {
+          "source": "titu.e1.049",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.050",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "延长一个已满足条件的结构时允许调整归纳命题",
+      "new_step": "补积减一会翻转旧符号，故先维持负一，最后才翻号",
+      "order": 74,
+      "estimates": [
+        3.9,
+        3.8,
+        4.0
+      ],
+      "mean": 3.9,
+      "spread": 0.2
+    },
+    "titu.e1.103": {
+      "parents": [
+        {
+          "source": "titu.e1.013",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.084",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "把十进制位权按周期折叠",
+      "new_step": "主动从连乘中找六位周期，控制两个等号并另选因子排除",
+      "order": 54,
+      "estimates": [
+        4.6,
+        4.9,
+        4.6
+      ],
+      "mean": 4.7,
+      "spread": 0.3
+    },
+    "titu.q1.001": {
+      "parents": [
+        {
+          "source": "titu.e1.006",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "T31",
+          "evidence": "text_reference",
+          "reference_printed": 335
+        }
+      ],
+      "inherited": "末位转同余，连续平方累积因子2",
+      "new_step": "位数随 n 变化，须分别交代2、5两部分和补零",
+      "order": 76,
+      "estimates": [
+        1.7,
+        2.5,
+        2.4
+      ],
+      "mean": 2.2,
+      "spread": 0.8
+    },
+    "titu.q1.002": {
+      "parents": [
+        {
+          "source": "titu.e1.017",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "把输入同余传给函数值",
+      "new_step": "拆开模6，让两个已知根分别贡献模2和模3的信息",
+      "order": 60,
+      "estimates": [
+        1.8,
+        2.3,
+        2.2
+      ],
+      "mean": 2.1,
+      "spread": 0.5
+    },
+    "titu.q1.003": {
+      "parents": [
+        {
+          "source": "titu.e1.020",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.039",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "固定一个参数，削去被除式最高幂",
+      "new_step": "余项不恒定，改用一次增长追不上二次增长",
+      "order": 1,
+      "estimates": [
+        3.2,
+        3.7,
+        3.9
+      ],
+      "mean": 3.6,
+      "spread": 0.7
+    },
+    "titu.q1.004": {
+      "parents": [
+        {
+          "source": "titu.e1.024",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "设计无界除数去整除固定正数",
+      "new_step": "固定量藏在棋盘中心，必须拼出四块同模的矩形",
+      "order": 40,
+      "estimates": [
+        4.7,
+        5.2,
+        4.7
+      ],
+      "mean": 4.87,
+      "spread": 0.5
+    },
+    "titu.q1.005": {
+      "parents": [
+        {
+          "source": "titu.e1.071",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "用相邻整除产生下一解，商须奇",
+      "new_step": "底数可奇，需改变起点并证明奇商一直保留",
+      "order": 47,
+      "estimates": [
+        3.6,
+        3.7,
+        3.7
+      ],
+      "mean": 3.67,
+      "spread": 0.1
+    },
+    "titu.q1.006": {
+      "parents": [
+        {
+          "source": "titu.e1.013",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.028",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "改写数码权重，单调整数迭代最终稳定",
+      "new_step": "位次反向且每轮变化，需找到只保持整除性的模数",
+      "order": 59,
+      "estimates": [
+        2.8,
+        3.6,
+        3.5
+      ],
+      "mean": 3.3,
+      "spread": 0.8
+    },
+    "titu.q1.007": {
+      "parents": [
+        {
+          "source": "titu.e1.024",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.102",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "先构造中间的规则段，最后处理端点约束",
+      "new_step": "用连续后四项自动满足中间三式，再为首尾选参数",
+      "order": 27,
+      "estimates": [
+        4.3,
+        4.5,
+        4.4
+      ],
+      "mean": 4.4,
+      "spread": 0.2
+    },
+    "titu.q1.008": {
+      "parents": [
+        {
+          "source": "titu.e1.028",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "把整除商当作有序整数",
+      "new_step": "固定最大元，数有限范围内严格不同的商够不够",
+      "order": 22,
+      "estimates": [
+        3.5,
+        4.0,
+        3.7
+      ],
+      "mean": 3.73,
+      "spread": 0.5
+    },
+    "titu.q1.009": {
+      "parents": [
+        {
+          "source": "titu.e1.015",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.044",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "先使指数可整除，再用逐级立方控制3的因子",
+      "new_step": "倒过来把 n 设计为幂差，并让 n+1 配合其指数",
+      "order": 30,
+      "estimates": [
+        4.5,
+        4.3,
+        4.6
+      ],
+      "mean": 4.47,
+      "spread": 0.3
+    },
+    "titu.q1.010": {
+      "parents": [
+        {
+          "source": "titu.e1.048",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "把幂和化成基本对称式与递推",
+      "new_step": "五元条件只消一项，还需用平方和消去另一个系数",
+      "order": 20,
+      "estimates": [
+        2.6,
+        3.6,
+        3.3
+      ],
+      "mean": 3.17,
+      "spread": 1.0
+    },
+    "titu.q1.011": {
+      "parents": [
+        {
+          "source": "titu.e1.040",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.008",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "用奇偶性及大小夹商，再补等号构造",
+      "new_step": "商的上界要从柯西不等式得到，下界要看到模8",
+      "order": 14,
+      "estimates": [
+        3.5,
+        4.3,
+        4.3
+      ],
+      "mean": 4.03,
+      "spread": 0.8
+    },
+    "titu.q1.012": {
+      "parents": [
+        {
+          "source": "titu.e1.040",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.033",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "由和积关系提取因子，区分所含2的次数",
+      "new_step": "两和不同，平方差两因子只有一个能承接高次2",
+      "order": 56,
+      "estimates": [
+        3.4,
+        4.0,
+        4.1
+      ],
+      "mean": 3.83,
+      "spread": 0.7
+    },
+    "titu.q1.013": {
+      "parents": [
+        {
+          "source": "titu.e1.026",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "对迭代使用输入差整除输出差",
+      "new_step": "没有回到起点，改用每个差都整除某一项来控制增长",
+      "order": 77,
+      "estimates": [
+        4.0,
+        4.4,
+        4.0
+      ],
+      "mean": 4.13,
+      "spread": 0.4
+    },
+    "titu.q1.014": {
+      "parents": [
+        {
+          "source": "titu.e1.036",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.037",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "固定商换根，保留不等解",
+      "new_step": "用奇性排除零根，再排负根，不能照抄非平方商条件",
+      "order": 18,
+      "estimates": [
+        4.3,
+        3.9,
+        4.3
+      ],
+      "mean": 4.17,
+      "spread": 0.4
+    },
+    "titu.q1.015": {
+      "parents": [
+        {
+          "source": "titu.e1.012",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.056",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "给目标另造因式分解，用乘积解释整除",
+      "new_step": "让大因子裂成两个小因子，并保证三个因子能占不同位置",
+      "order": 104,
+      "estimates": [
+        3.6,
+        4.1,
+        3.7
+      ],
+      "mean": 3.8,
+      "spread": 0.5
+    },
+    "titu.q1.016": {
+      "parents": [
+        {
+          "source": "titu.e1.024",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "T87",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "一段有限长的整除关系可以同时平移生成",
+      "new_step": "把有限平移反复排成行，再用有界间距和无限抽屉选列",
+      "order": 70,
+      "estimates": [
+        4.8,
+        4.5,
+        4.7
+      ],
+      "mean": 4.67,
+      "spread": 0.3
+    },
+    "titu.q1.017": {
+      "parents": [
+        {
+          "source": "titu.e1.044",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "先写出新项与旧项之差或因式",
+      "new_step": "指数要翻倍，旧因子必须成平方保留",
+      "order": 49,
+      "estimates": [
+        1.9,
+        2.4,
+        2.1
+      ],
+      "mean": 2.13,
+      "spread": 0.5
+    },
+    "titu.q1.018": {
+      "parents": [
+        {
+          "source": "titu.e1.070",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "截断1加7的幂",
+      "new_step": "先由一个特值限制最大公因数，再对所有指标证下界",
+      "order": 84,
+      "estimates": [
+        1.6,
+        2.2,
+        1.8
+      ],
+      "mean": 1.87,
+      "spread": 0.6
+    },
+    "titu.q1.019": {
+      "parents": [
+        {
+          "source": "titu.e1.071",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "T69",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "模平方保留一次项",
+      "new_step": "把单向充分条件写成等价，必须双向消去同一个非零因子",
+      "order": 81,
+      "estimates": [
+        1.6,
+        1.8,
+        1.9
+      ],
+      "mean": 1.77,
+      "spread": 0.3
+    },
+    "titu.q1.020": {
+      "parents": [
+        {
+          "source": "titu.e1.013",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.073",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "位权化简后保留模平方的一次项",
+      "new_step": "一次项仍含位置，要把反序条件配上去消掉位置",
+      "order": 36,
+      "estimates": [
+        2.6,
+        3.2,
+        3.3
+      ],
+      "mean": 3.03,
+      "spread": 0.7
+    },
+    "titu.q1.021": {
+      "parents": [
+        {
+          "source": "titu.e1.054",
+          "evidence": "text_reference",
+          "reference_printed": 342
+        },
+        {
+          "source": "titu.e1.056",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "阶乘商重排，调用中心组合数的指定因子",
+      "new_step": "从目标平方反推要完整提取两份中心组合数",
+      "order": 66,
+      "estimates": [
+        2.9,
+        3.1,
+        3.2
+      ],
+      "mean": 3.07,
+      "spread": 0.3
+    },
+    "titu.q1.022": {
+      "parents": [
+        {
+          "source": "titu.e1.070",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.022",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "按模数截断，再利用全称变量挑特值",
+      "new_step": "指数与增量同为 n，截断后需按参数正负选 n",
+      "order": 55,
+      "estimates": [
+        2.9,
+        3.8,
+        3.3
+      ],
+      "mean": 3.33,
+      "spread": 0.9
+    },
+    "titu.q1.023": {
+      "parents": [
+        {
+          "source": "titu.e1.050",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "拆出首项再统一缩放其余各项",
+      "new_step": "将要求整除改为双向都不整除，需同时用奇偶和大小",
+      "order": 73,
+      "estimates": [
+        3.3,
+        3.6,
+        3.8
+      ],
+      "mean": 3.57,
+      "spread": 0.5
+    },
+    "titu.q1.024": {
+      "parents": [
+        {
+          "source": "titu.e1.032",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.074",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "奇次幂对称抵消，偶次幂按区间翻倍",
+      "new_step": "指数与模数独立，必须单列中点及一次幂",
+      "order": 34,
+      "estimates": [
+        2.9,
+        3.2,
+        3.2
+      ],
+      "mean": 3.1,
+      "spread": 0.3
+    },
+    "titu.q1.025": {
+      "parents": [
+        {
+          "source": "titu.e1.060",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "T57",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "用首一连续积替换普通幂并带出阶乘",
+      "new_step": "选择常数项为零的积，已知条件才消得尽所有低次",
+      "order": 92,
+      "estimates": [
+        2.4,
+        3.0,
+        3.1
+      ],
+      "mean": 2.83,
+      "spread": 0.7
+    },
+    "titu.q1.026": {
+      "parents": [
+        {
+          "source": "titu.e1.050",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.099",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "保持总量的同时延长表示，倒数编码整除",
+      "new_step": "改拆最大分母，保证新分母不同且不与旧项碰撞",
+      "order": 95,
+      "estimates": [
+        2.7,
+        2.9,
+        3.1
+      ],
+      "mean": 2.9,
+      "spread": 0.4
+    },
+    "titu.q1.027": {
+      "parents": [
+        {
+          "source": "titu.e1.024",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "把有限个整除条件装进一个平移量",
+      "new_step": "增添平移量本身，新旧数对与旧旧数对要分开保证",
+      "order": 91,
+      "estimates": [
+        3.2,
+        3.2,
+        3.4
+      ],
+      "mean": 3.27,
+      "spread": 0.2
+    },
+    "titu.q1.028": {
+      "parents": [
+        {
+          "source": "titu.e1.048",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "从根的方程生成幂和递推",
+      "new_step": "偶模不能约2，借后项奇偶补偿，再按三步推进",
+      "order": 98,
+      "estimates": [
+        3.4,
+        3.7,
+        3.6
+      ],
+      "mean": 3.57,
+      "spread": 0.3
+    },
+    "titu.q1.029": {
+      "parents": [
+        {
+          "source": "titu.e1.020",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.028",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "把前缀信息记成量，模新总和消去新项",
+      "new_step": "固定余项用来主动选新除数，还要通过严格增长检查",
+      "order": 100,
+      "estimates": [
+        3.2,
+        3.0,
+        3.4
+      ],
+      "mean": 3.2,
+      "spread": 0.4
+    },
+    "titu.q1.030": {
+      "parents": [
+        {
+          "source": "titu.e1.013",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.103",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "按固定长度折叠数码块",
+      "new_step": "处理任意长且有进位的数，追踪数码和在进位时的方向",
+      "order": 78,
+      "estimates": [
+        2.8,
+        3.2,
+        3.0
+      ],
+      "mean": 3.0,
+      "spread": 0.4
+    },
+    "titu.q1.031": {
+      "parents": [
+        {
+          "source": "titu.q1.027",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.024",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "平移后添入平移量，分别检验两类数对",
+      "new_step": "差升为平方、和变成积，需要为交叉项预留足够因子",
+      "order": 80,
+      "estimates": [
+        4.0,
+        3.4,
+        3.7
+      ],
+      "mean": 3.7,
+      "spread": 0.6
+    },
+    "titu.q1.032": {
+      "parents": [
+        {
+          "source": "titu.e1.102",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "中间状态先造便于延长的辅助数",
+      "new_step": "运算只许两个不同且大于1的数，偶数要先借大于目标的奇数",
+      "order": 64,
+      "estimates": [
+        3.9,
+        4.5,
+        3.9
+      ],
+      "mean": 4.1,
+      "spread": 0.6
+    },
+    "titu.q1.033": {
+      "parents": [
+        {
+          "source": "titu.e1.050",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.q1.029",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "整体放大后仍满足整除，选下一项可让分母整除平方",
+      "new_step": "先接相邻奇偶点，再倍增线路接通所有偶数",
+      "order": 82,
+      "estimates": [
+        4.5,
+        4.6,
+        5.0
+      ],
+      "mean": 4.7,
+      "spread": 0.5
+    },
+    "titu.q1.034": {
+      "parents": [
+        {
+          "source": "T68",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.008",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "展开后用小模数排除可能性",
+      "new_step": "否定全称只选一个 k，但要同时排掉所有 n",
+      "order": 10,
+      "estimates": [
+        3.1,
+        3.5,
+        3.4
+      ],
+      "mean": 3.33,
+      "spread": 0.4
+    },
+    "titu.q1.035": {
+      "parents": [
+        {
+          "source": "titu.e1.046",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.051",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.054",
+          "evidence": "text_reference",
+          "reference_printed": 349
+        }
+      ],
+      "inherited": "比较相邻阶乘商并用递推保整，书中从中心组合数起步",
+      "new_step": "沿两个方向各走一步才能消分母，归纳单位要换成一整行",
+      "order": 101,
+      "estimates": [
+        2.6,
+        3.2,
+        2.9
+      ],
+      "mean": 2.9,
+      "spread": 0.6
+    },
+    "titu.q1.036": {
+      "parents": [
+        {
+          "source": "titu.e1.025",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "T66",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "用足够多个点确定多项式，留意交错组合系数",
+      "new_step": "把已知整数商拼成小分数，需补上再扣除未给整性的末项",
+      "order": 83,
+      "estimates": [
+        3.6,
+        4.2,
+        4.2
+      ],
+      "mean": 4.0,
+      "spread": 0.6
+    },
+    "titu.q1.037": {
+      "parents": [
+        {
+          "source": "titu.e1.089",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "子集和模 n 由所选余数组成",
+      "new_step": "选取项数被固定为 n，反过来利用两类容量阻止零和",
+      "order": 51,
+      "estimates": [
+        1.9,
+        1.9,
+        2.6
+      ],
+      "mean": 2.13,
+      "spread": 0.7
+    },
+    "titu.q1.038": {
+      "parents": [
+        {
+          "source": "titu.e1.046",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "T31",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "从至少整除推进到恰好整除",
+      "new_step": "单独处理第一个平方差，余下各因子都要排除多一个2",
+      "order": 25,
+      "estimates": [
+        1.9,
+        2.3,
+        2.6
+      ],
+      "mean": 2.27,
+      "spread": 0.7
+    },
+    "titu.q1.039": {
+      "parents": [
+        {
+          "source": "titu.e1.091",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "T16",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "输入余数决定输出余数，覆盖与碰撞互斥",
+      "new_step": "主动选相邻值差为模数制造碰撞，再把遗漏类延伸成数列",
+      "order": 37,
+      "estimates": [
+        2.8,
+        2.9,
+        3.2
+      ],
+      "mean": 2.97,
+      "spread": 0.4
+    },
+    "titu.q1.040": {
+      "parents": [
+        {
+          "source": "titu.e1.088",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.013",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "指定数码串后在连续区间找倍数，数码和检验充分性",
+      "new_step": "预留不动首位，只交换末两位来限制全部可能模数",
+      "order": 58,
+      "estimates": [
+        2.5,
+        2.9,
+        2.8
+      ],
+      "mean": 2.73,
+      "spread": 0.4
+    },
+    "titu.q1.041": {
+      "parents": [
+        {
+          "source": "titu.e1.089",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "T87",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "同余对象作差给出整除",
+      "new_step": "把余数升级为坐标对，以凸性把两点变为一整列点",
+      "order": 9,
+      "estimates": [
+        2.1,
+        2.0,
+        2.7
+      ],
+      "mean": 2.27,
+      "spread": 0.7
+    },
+    "titu.q1.042": {
+      "parents": [
+        {
+          "source": "titu.e1.096",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "若无碰撞则全体和固定",
+      "new_step": "总数恰等于余数数目，须用位置对称性给出另一种总和",
+      "order": 15,
+      "estimates": [
+        4.0,
+        4.1,
+        4.7
+      ],
+      "mean": 4.27,
+      "spread": 0.7
+    },
+    "titu.q1.043": {
+      "parents": [
+        {
+          "source": "titu.e1.089",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.098",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "嵌套前缀之差排除碰撞",
+      "new_step": "取等时交换前两项，锁住其余位置来逼出同余",
+      "order": 68,
+      "estimates": [
+        2.9,
+        3.1,
+        2.9
+      ],
+      "mean": 2.97,
+      "spread": 0.2
+    },
+    "titu.q1.044": {
+      "parents": [
+        {
+          "source": "titu.e1.091",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.098",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "前缀完全系禁止任何碰撞",
+      "new_step": "模数可变，拿前缀跨度作未来的模数反证，再利用两端无界",
+      "order": 5,
+      "estimates": [
+        5.1,
+        5.3,
+        4.9
+      ],
+      "mean": 5.1,
+      "spread": 0.4
+    },
+    "titu.q1.045": {
+      "parents": [
+        {
+          "source": "titu.e1.091",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.098",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "三角数是前缀和，差分解后用奇因子消去",
+      "new_step": "有奇因子时要反造碰撞并修正越界下标",
+      "order": 3,
+      "estimates": [
+        3.1,
+        3.2,
+        3.3
+      ],
+      "mean": 3.2,
+      "spread": 0.2
+    },
+    "titu.q1.046": {
+      "parents": [
+        {
+          "source": "titu.e1.089",
+          "evidence": "text_reference",
+          "reference_printed": 354
+        },
+        {
+          "source": "titu.e1.090",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "提取一段零和，在整体任务中逐组处理",
+      "new_step": "必须连续且不可弃项，将因子重数分配到恰好101个位置",
+      "order": 57,
+      "estimates": [
+        3.5,
+        3.6,
+        3.7
+      ],
+      "mean": 3.6,
+      "spread": 0.2
+    },
+    "titu.q1.047": {
+      "parents": [
+        {
+          "source": "titu.e1.080",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "titu.e1.043",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        },
+        {
+          "source": "T29",
+          "evidence": "teacher_inference",
+          "reference_printed": null
+        }
+      ],
+      "inherited": "对余数和分组，每个尺度保证一份贡献",
+      "new_step": "不逐项算余数，按除数中2的次数分组并给统一正下界",
+      "order": 35,
+      "estimates": [
+        4.3,
+        5.4,
+        5.0
+      ],
+      "mean": 4.9,
+      "spread": 1.1
+    }
+  }
+}

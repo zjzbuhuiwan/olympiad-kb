@@ -1,0 +1,18 @@
+{
+  "id": "titu.q5.036",
+  "source_position": "titu.q5.036",
+  "statement_paraphrase": "证明每个大于6的整数都是若干互异素数的和。",
+  "cue": "把覆盖长度和下一素数的间隙一起归纳。",
+  "first_hint": "先用前五个素数覆盖一个连续区间，再整体平移。",
+  "proof": "7 至 19 依次可用 7，3+5，2+7，3+7，11，5+7，2+11，3+11，3+5+7，5+11，2+3+5+7，7+11，3+5+11。设用前 k 个素数可覆盖 [7,X]，且 X−p_{k+1}≥6，初始 19−13=6。新素数平移得到 [7+p_{k+1},X+p_{k+1}]，两段无空隙。因 p_{k+2}<2p_{k+1}，新右端仍满足余量条件。归纳即成。",
+  "boundary": "归纳的对象是整段，必须保证先前表示未用新素数。",
+  "next_prompt": "为什么右端与下一素数之差至少为6就够？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "区间归纳",
+    "Bertrand假设"
+  ]
+}

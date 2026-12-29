@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.025",
+  "source_position": "titu.e4.025",
+  "statement_paraphrase": "求正整数 k，使存在正整数 a 和整数 n>1，aⁿ+1 恰为前 k 个奇素数的乘积。",
+  "cue": "先控底数，再用连续素数名单堵住小因子。",
+  "first_hint": "若指数 n 有个素因子 p 也出现在右边，它会出现几次？",
+  "proof": "无解。a 偶且至少2，模3知 n 奇。记最大素因子为 P。若 a>P，则 Pⁿ<aⁿ+1≤Pᵏ，故 n<k<P。取素数 p∣n，必在右边，令 b=a^(n/p)。p∣bᵖ+1 推出 p∣b+1，故 p²∣bᵖ+1，矛盾。于是 a≤P。若 a>2，a−1 的任一素因子也是右侧因子，却使左边余2。故 a=2，n≥3 迫使 k≥2，但 5∣2ⁿ+1 要求 n 偶，矛盾。",
+  "boundary": "必须先给 n 限界，才能保证它的素因子已在名单内。",
+  "next_prompt": "若直接取 a−1 的素因子，哪个条件还未保证？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "无平方因子",
+    "费马小定理",
+    "因式分解"
+  ]
+}

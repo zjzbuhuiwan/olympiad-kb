@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.008",
+  "source_position": "titu.e4.008",
+  "statement_paraphrase": "证 整数 n>1 时 n 不整除 2ⁿ−1。另求使 n∣3ⁿ+1 的所有正奇数 n。",
+  "cue": "用最小性清掉指数与周期的公因子。",
+  "first_hint": "取 n 的最小素因子 p，p−1 与 n 能有公共素因子吗？",
+  "proof": "对任一 n>1 记最小素因子为 p，故 gcd(n,p−1)=1。第一问若成立则 n 奇，2 模 p 的阶同时整除 n 和 p−1，故为1，矛盾。第二问 n=1 可行。若 n>1，p 为奇素数且不为3。3 的阶整除 gcd(2n,p−1)=2，于是 p∣8，矛盾。",
+  "boundary": "第二问的奇数条件不可删，n=2 就可行。",
+  "next_prompt": "若改取最大素因子，哪条互素结论会丢失？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "最小素因子",
+    "阶",
+    "费马小定理"
+  ]
+}

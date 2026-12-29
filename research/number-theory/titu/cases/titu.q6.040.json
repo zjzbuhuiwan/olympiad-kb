@@ -1,0 +1,19 @@
+{
+  "id": "titu.q6.040",
+  "source_position": "titu.q6.040",
+  "statement_paraphrase": "奇素数 p，证存在正整数 x 使 x、4x 都为模 p 原根。",
+  "cue": "把两个原根的要求转成指数上的同时避让。",
+  "first_hint": "把乘4转成指数加一个偶数。",
+  "proof": "取原根 g，设 2≡g^k。只需使 a 和 a+2k 同时与 p−1 互素。对每个素因子 q∣p−1 避开0和−2k 两类，q=2 时两类重合，奇 q 时至多排除两类。中国剩余定理拼成正 a，取 x=g^a。",
+  "boundary": "若改为乘2，模2可能无可选指数。",
+  "next_prompt": "为何4是一个特别安全的乘数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "原根",
+    "中国剩余定理",
+    "避让"
+  ]
+}

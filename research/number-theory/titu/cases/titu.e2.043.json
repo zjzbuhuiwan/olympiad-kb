@@ -1,0 +1,19 @@
+{
+  "id": "titu.e2.043",
+  "source_position": "titu.e2.043",
+  "statement_paraphrase": "正整数 a₁,…,a_n 的最大公因数为 k，证明充分大的 k 的倍数均能表示为这些数的正整数系数和。",
+  "cue": "把两元的精确上界改为有限代表的统一上界。",
+  "first_hint": "先除 k，再在模第一项下给每个余数找一个正系数代表。",
+  "proof": "除 k 后记系数为 b_i，整体互素。用裴蜀定理将每个余数 r 写成 Σu_i b_i，给各 u_i 加足够多的 b₁ 使之全正，得到同余的正组合 T_r。凡大于 max T_r 的整数只需在相应代表上多加若干 b₁ 即得。乘回 k。",
+  "boundary": "只保证存在阈值，未求最小阈值。",
+  "next_prompt": "为何每个剩余类只造一个代表就够？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "Frobenius问题",
+    "剩余类",
+    "裴蜀定理"
+  ]
+}

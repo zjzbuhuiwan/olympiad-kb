@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.096",
+  "source_position": "titu.e1.096",
+  "statement_paraphrase": "求正整数 n，能取两组模 n 的完全剩余系使对应项和也为完全剩余系。",
+  "cue": "排列虽自由，总和模 n 固定。",
+  "first_hint": "若三组和都同余于 S，则 S 必须满足什么？",
+  "proof": "S=n(n−1)/2，必须 2S≡S (mod n)，等价于 n 奇。反之两组均取0至 n−1，乘2在奇模下为置换。",
+  "boundary": "n=1 也成立。",
+  "next_prompt": "逐项差也要求成完全系时，现有构造还行吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

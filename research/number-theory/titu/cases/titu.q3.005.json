@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.005",
+  "source_position": "titu.q3.005",
+  "statement_paraphrase": "整系数首一三次式 X³+aX²+bX+c 有三个互异且两两互素的正整数根；若 aX²+bX+c 有正整数根，证 a 的绝对值是合数。",
+  "cue": "把三次式根的奇偶性传给二次式。",
+  "first_hint": "三个根里至多有几个偶数？",
+  "proof": "根和为 −a≥6。若和为奇数，由至多一个偶根得三个根全奇，故 a,b,c 均奇。二次式模2化为 X²+X+1，永不为零。因此根和为偶数且大于2。",
+  "boundary": "须有两两互素来排除两个偶根。",
+  "next_prompt": "哪里需要三根互异？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "奇偶性",
+    "韦达定理",
+    "互素"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.q5.022",
+  "source_position": "titu.q5.022",
+  "statement_paraphrase": "固定 k>1，n>k 时 C(n,k) 的因子最多有几个属于 n−k+1,…,n？",
+  "cue": "利用长度强迫首层无贡献。",
+  "first_hint": "先取 n 是 k! 的倍数，再看 p∣k 时第一层。",
+  "proof": "最大 k−1。令 n 为大于 k 的 k! 倍数，约去 k! 后 n−1,…,n−k+1 均保留。任取 p∣k，设区间内最大指数 u≥1。勒让德取整差每层≤1，第一层因 p∣k 为0，超过 u 也为0，故总指数≤u−1，最高层那项不能整除。",
+  "boundary": "下界构造不自动给上界。",
+  "next_prompt": "哪一层必定没有进位？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "分层计数",
+    "构造"
+  ]
+}

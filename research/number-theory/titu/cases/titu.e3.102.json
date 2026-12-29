@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.102",
+  "source_position": "titu.e3.102",
+  "statement_paraphrase": "证 (∑_{d∣n}τ(d))²=∑_{d∣n}τ(d)³。",
+  "cue": "把卷积恒等式降到一个素数幂。",
+  "first_hint": "两边是否都能按素数幂拆开？",
+  "proof": "τ 积性，其逐点立方也积性。互素乘积的因子唯一分拆，所以二者的因子和均积性，逐点平方亦然。对 n=p^a，所求即 (1+…+(a+1))²=1³+…+(a+1)³，由相邻三角数平方求差即得。空积 n=1 也成立。",
+  "boundary": "因子和保持积性，但一般不保持完全积性。",
+  "next_prompt": "换成逐点四次幂后素数处成立吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "积性函数",
+    "素数幂",
+    "立方和"
+  ]
+}

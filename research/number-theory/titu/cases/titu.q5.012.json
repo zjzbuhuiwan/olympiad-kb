@@ -1,0 +1,29 @@
+{
+  "id": "titu.q5.012",
+  "source_position": "titu.q5.012",
+  "statement_paraphrase": "整数 c,d>1，a₁=c，a_{n+1}=a_n^d+c。证每项从第二项起都有早先各项没有的素因子。",
+  "cue": "用真重根把初始误差放大到 dr 层，锁定旧素因子。",
+  "first_hint": "若首次在第 j 项出现 p，走完 j 步后误差还剩几层？",
+  "proof": "令 F(X)=X^d+c，a₀=0。取 p∣a_n，首次正指标 j，r=v_p(a_j)。因 F(a_j)≡F(0) (mod p^(dr))，以后对应项也同余。模 p 下按 j 重复，故 j∣n。由第一步起的高精度同余逐段得 a_n≡a_j (mod p^(dr))，赋值恰 r。若无新素因子，则 a_n∣∏_{i<n}a_i。但 a₂>a₁，且由 a_n>∏_{i<n}a_i 推出 a_{n+1}>a_n²>a_n∏_{i<n}a_i，矛盾。同理，任一出现过的 p 恰在 j 的倍数项出现且指数恒为 r，逐素比较便得 gcd(a_m,a_n)=a_gcd(m,n)。",
+  "boundary": "a_j 与 a₀ 通常只同余到 r 层，高精度从下一步才开始。",
+  "next_prompt": "为什么必须 d>1？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "迭代",
+    "重根",
+    "赋值周期"
+  ],
+  "alternative": {
+    "title": "把重根条件与增长条件分离",
+    "proof": "设整系数 F 满足 X²∣F(X)−F(0)，从0出发的各正指标项非零。p 首次整除 a_j 且恰含 r 层时，F(a_j)−F(0) 至少含 2r 层，故每个 i≥1 皆有 a_{j+i}≡a_i 模 p^(2r)。模 p 按 j 步回到0，正下标中 p 恰在 j 的倍数出现，且指数恒为 r。逐素比较得 gcd(a_m,a_n)=绝对值 a_{gcd(m,n)}。若另知某项绝对值超过此前各项绝对值之积，才可由此断言该项有新素因子。F(X)=1 的常值轨道说明单有消项不够。",
+    "algebra_ids": [
+      "PD",
+      "08"
+    ],
+    "annotation_origin": "ai_transfer_derivation",
+    "math_review": "ai_checked_not_independent"
+  }
+}

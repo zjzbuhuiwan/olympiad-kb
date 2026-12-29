@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.021",
+  "source_position": "titu.e3.021",
+  "statement_paraphrase": "求素数 p,q 使 2p−1、2q−1、2pq−1 都是平方。",
+  "cue": "只看较大素数，借奇偶把下界翻倍。",
+  "first_hint": "若 p≤q，后两个平方根的和或差被 q 整除，能否推出和至少为2q？",
+  "proof": "设 p≤q，三数平方根为 a,b,c。2 不可作 p 或 q。由 q 整除 (c−b)(c+b)，且 c>b、两因子均偶，得 2q≤c+b<√2 q+√(2q)。故 q<3+2√2<6。奇素数3不合，故 p=q=5，验得平方9、9、49。",
+  "boundary": "仅得 q≤c+b 时无法收紧范围。",
+  "next_prompt": "为何无需求出两个素数各自的独立上界？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "奇偶性",
+    "平方差",
+    "整除与大小"
+  ]
+}

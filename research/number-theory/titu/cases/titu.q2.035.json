@@ -1,0 +1,19 @@
+{
+  "id": "titu.q2.035",
+  "source_position": "titu.q2.035",
+  "statement_paraphrase": "整数列满足对不同正整数 m,n 有 m−n∣a_m−a_n，且 ∣a_n∣ 有多项式上界。证序列来自某个有理系数多项式。",
+  "cue": "让误差的必要倍数比误差本身高一次。",
+  "first_hint": "先让误差在前 d+1 点为零，此后哪些整数必须同时整除误差？",
+  "proof": "设上界为 O(n^d)，d 为非负整数。插值出次数≤d 的有理多项式 P 通过前 d+1 个点。取正整数 D 清分母，令 b_n=Da_n−DP(n)，仍满足差整除，且 b_n=O(n^d)。当 n>d+1，n−1,…,n−d−1 都整除 b_n。由实战2.33，这些数的最小公倍数至少是其积除以 ∏_{1≤i<j≤d+1}(j−i)，因每对公因数整除下标差。故充分大时此公倍数大于 ∣b_n∣，迫使尾部为零。固定任意 i，任意充分大的 n 均有 n−i∣b_i，故 b_i=0。",
+  "boundary": "有理多项式求值未必满足整数差整除，须先清分母。尾部一致还需反推前面。",
+  "next_prompt": "若只插 d 个点，最后的增长比较为何不够？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "拉格朗日插值",
+    "增长估计",
+    "最小公倍数"
+  ]
+}

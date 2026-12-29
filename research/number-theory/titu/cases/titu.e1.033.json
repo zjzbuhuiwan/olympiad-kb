@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.033",
+  "source_position": "titu.e1.033",
+  "statement_paraphrase": "证明 n>1 时前 n 个正整数倒数之和不为整数。",
+  "cue": "各分母含因子 2 的次数不同。",
+  "first_hint": "找不超过 n 的最大的二的幂，它的奇数倍还有几个在区间内？",
+  "proof": "取 2^k≤n<2^(k+1)。以 2^k 乘所有不超过 n 的奇数之积作公分母。分母为 2^k 的一项贡献奇分子，其余均贡献偶分子，合计奇数，不可能消掉偶分母。",
+  "boundary": "有偶分母还不足够，关键是分子奇数。",
+  "next_prompt": "允许任意正负号后，奇偶论证仍成立。",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

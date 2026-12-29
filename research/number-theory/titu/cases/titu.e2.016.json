@@ -1,0 +1,18 @@
+{
+  "id": "titu.e2.016",
+  "source_position": "titu.e2.016",
+  "statement_paraphrase": "两两不同且两两互素的正整数可同时平移无穷多次，仍两两互素。",
+  "cue": "平移保留所有两两差。",
+  "first_hint": "平移后新出现的公因数一定整除哪个不动的量？",
+  "proof": "取所有两两差的绝对值之积 D。对任意正整数 k，若素数 p 同时整除 a_i+kD 与 a_j+kD，就整除差，进而整除 D。于是它也整除原来的两个数，矛盾。",
+  "boundary": "这里用到了起初互素。原来有公共因子时取同样的平移会保留它。",
+  "next_prompt": "删去起初互素条件，改问三个数能否被修好。",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "两两互素",
+    "整体平移"
+  ]
+}

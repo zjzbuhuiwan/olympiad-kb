@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.092",
+  "source_position": "titu.e4.092",
+  "statement_paraphrase": "素数 p，给定 2p−1 个整数。对每个 p 元下标集 I 记对应和为 S_I。证 ∑S_I^(p−1)≡0 (mod p)，并推出存在零和模 p 的 p 元组。",
+  "cue": "改在所有子集上求和，用支撑大小计重。",
+  "first_hint": "展开后一个单项式至多用到多少个下标？",
+  "proof": "每项涉及 j 个不同下标，1≤j≤p−1。它出现 C(2p−1−j,p−j) 次，分子含 p 而分母不含，故总和为零。若无零和，则每项贡献1，总和为 C(2p−1,p)≡1，由 ∏_{i=1}^{p−1}(p+i)/i 即见，矛盾。",
+  "boundary": "按下标选取，不能合并数值相等的位置。",
+  "next_prompt": "哪里用到了 p−1 次而非 p 次？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "系数计数",
+    "指示函数"
+  ]
+}

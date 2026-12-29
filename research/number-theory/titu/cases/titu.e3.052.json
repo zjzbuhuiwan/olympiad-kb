@@ -1,0 +1,18 @@
+{
+  "id": "titu.e3.052",
+  "source_position": "titu.e3.052",
+  "statement_paraphrase": "素数构成的递增等差列长 n>2，证明公差是所有小于 n 的素数之积的倍数。",
+  "cue": "把首项的值用作位移。",
+  "first_hint": "若素数 p<n 不整除公差，前 p 项中会出现什么？",
+  "proof": "设首项 a，公差 d。前 p 项遍历模 p 的剩余类，故某项为 p 本身，a≤p<n。于是第 a+1 项 a(1+d) 是合数，矛盾。各 p 两两互素，结论成立。",
+  "boundary": "被 p 整除的项可能就是 p。",
+  "next_prompt": "为什么还要看下标 a？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "完全剩余系",
+    "等差数列"
+  ]
+}

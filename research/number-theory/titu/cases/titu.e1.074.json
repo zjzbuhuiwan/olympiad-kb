@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.074",
+  "source_position": "titu.e1.074",
+  "statement_paraphrase": "n>1，令 Sₙ=∑_{1≤k<2^n，k奇} k^k，证 Sₙ 恰含 n 个因子2。",
+  "cue": "区间翻倍，把上下两半逐项配对。",
+  "first_hint": "要分清下一层是否还多一个2，归纳步要算到模多少？",
+  "proof": "S₂=28。对奇 k，定理1.31 给 (k+2ⁿ)^(2ⁿ)≡1 (mod 2^(n+2))。再展开 (k+2ⁿ)^k，二次以上因 2n≥n+2 消失，余 k^k(1+2ⁿ)。故 Sₙ₊₁≡2(1+2^(n−1))Sₙ (mod 2^(n+2))，括号为奇，即证。",
+  "boundary": "若只模 2^(n+1) 就不能排除多一个2。",
+  "next_prompt": "为什么这里从 n=2 起步？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

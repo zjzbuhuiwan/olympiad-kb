@@ -1,0 +1,19 @@
+{
+  "id": "titu.q2.019",
+  "source_position": "titu.q2.019",
+  "statement_paraphrase": "正整数 x,n 使 4x^n+(x+1)² 为平方，证明 n=2 并给一例。",
+  "cue": "用因子间距直接限制幂次。",
+  "first_hint": "两个共奇偶的因子相乘为 4x^n，除去2后相差多少？",
+  "proof": "记平方根 y>0，y±(x+1) 均偶，半数为 a,a+x+1，积为 x^n。公共素因子会同时整除 x 和 x+1，故互素，分别记作 u^n,v^n，1≤u<v，x=uv。于是 v^n−u^n=uv+1。n=1 时左边太小；n≥3 时至少为 v²+uv+u²，太大。n=2 取 x=2 得25。",
+  "boundary": "只要求举出一个 x，不要求列尽所有 x。",
+  "next_prompt": "若将 x+1 换成 x+2，哪一个素因子可能破坏互素？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "平方差",
+    "互素拆幂",
+    "幂差"
+  ]
+}

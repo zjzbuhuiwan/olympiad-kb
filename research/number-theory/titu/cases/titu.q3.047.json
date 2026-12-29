@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.047",
+  "source_position": "titu.q3.047",
+  "statement_paraphrase": "偶数 n 满足 σ(σ(n))=2n 当且仅当 n=2^(p−1) 且 p,2^p−1 均为素数。",
+  "cue": "改用已知因子的和取代外层积性。",
+  "first_hint": "若 n 的奇部 m>1，σ(n) 至少有哪些不同的因子？",
+  "proof": "写 n=2^k m，k≥1，m 奇，M=2^(k+1)−1。若 m>1，则 1,σ(m),Mσ(m) 为 σ(n) 的不同因子，故 σ(σ(n))≥1+(M+1)σ(m)>2n。故 m=1，题设变为 σ(M)=M+1，即 M 为素数。此时 p=k+1 必为素数，否则幂差可分解。反代即得。",
+  "boundary": "不需假设 M 与 σ(m) 互素。",
+  "next_prompt": "在外层直接用积性为什么危险？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "因子和",
+    "下界",
+    "梅森素数"
+  ]
+}

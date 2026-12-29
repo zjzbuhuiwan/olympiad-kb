@@ -1,0 +1,1569 @@
+{
+  "protocol": {
+    "stage": "pre_solution_estimate",
+    "population": "有高联二试训练、初见单题、独立手算40分钟的假想学生",
+    "scale": "七分制，3.0基础、4.0中档、4.5偏难，可超出此区间",
+    "rater_order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "design": "三个互相隔离的同模型子代理，仅看同一套题面图，保留书中题号和赛名。均声明独立初评，禁用计算器和编程验证。未检测既往熟悉度。",
+    "shuffle_seed": 64172,
+    "selection": "第二章97题全收，另按题面出处定向混入第三至六章75题。未向评审提供配对或评分。",
+    "notes": {
+      "A": "第59题按允许一次多项式理解，第122题曾质疑指数，核对书与题库均为44。"
+    },
+    "student_evidence": null
+  },
+  "nodes": {
+    "titu.e3.032": {
+      "order": 1,
+      "estimates": [
+        2.8,
+        2.9,
+        3.1
+      ],
+      "group": "supplement"
+    },
+    "titu.e2.067": {
+      "order": 2,
+      "estimates": [
+        4.1,
+        4.3,
+        4.4
+      ],
+      "group": "chapter2"
+    },
+    "titu.e6.072": {
+      "order": 3,
+      "estimates": [
+        2.9,
+        3.4,
+        3.1
+      ],
+      "group": "supplement"
+    },
+    "titu.e5.042": {
+      "order": 4,
+      "estimates": [
+        3.4,
+        4.0,
+        4.8
+      ],
+      "group": "supplement"
+    },
+    "titu.q2.034": {
+      "order": 5,
+      "estimates": [
+        4.4,
+        4.6,
+        4.5
+      ],
+      "group": "chapter2"
+    },
+    "titu.e3.117": {
+      "order": 6,
+      "estimates": [
+        4.7,
+        4.7,
+        4.4
+      ],
+      "group": "supplement"
+    },
+    "titu.q5.028": {
+      "order": 7,
+      "estimates": [
+        4.8,
+        5.2,
+        4.8
+      ],
+      "group": "supplement"
+    },
+    "titu.e6.056": {
+      "order": 8,
+      "estimates": [
+        4.3,
+        4.7,
+        4.0
+      ],
+      "group": "supplement"
+    },
+    "titu.e2.013": {
+      "order": 9,
+      "estimates": [
+        2.0,
+        2.6,
+        2.4
+      ],
+      "group": "chapter2"
+    },
+    "titu.q5.027": {
+      "order": 10,
+      "estimates": [
+        3.9,
+        4.2,
+        3.8
+      ],
+      "group": "supplement"
+    },
+    "titu.e2.048": {
+      "order": 11,
+      "estimates": [
+        2.9,
+        3.0,
+        2.9
+      ],
+      "group": "chapter2"
+    },
+    "titu.e4.074": {
+      "order": 12,
+      "estimates": [
+        4.4,
+        4.6,
+        4.3
+      ],
+      "group": "supplement"
+    },
+    "titu.q6.012": {
+      "order": 13,
+      "estimates": [
+        4.8,
+        5.1,
+        4.7
+      ],
+      "group": "supplement"
+    },
+    "titu.e2.087": {
+      "order": 14,
+      "estimates": [
+        3.6,
+        4.1,
+        3.9
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.103": {
+      "order": 15,
+      "estimates": [
+        4.0,
+        4.0,
+        3.6
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.100": {
+      "order": 16,
+      "estimates": [
+        2.5,
+        2.8,
+        2.5
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.078": {
+      "order": 17,
+      "estimates": [
+        2.6,
+        2.7,
+        2.5
+      ],
+      "group": "chapter2"
+    },
+    "titu.q2.028": {
+      "order": 18,
+      "estimates": [
+        3.1,
+        3.3,
+        3.1
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.037": {
+      "order": 19,
+      "estimates": [
+        2.8,
+        3.4,
+        3.1
+      ],
+      "group": "chapter2"
+    },
+    "titu.e4.037": {
+      "order": 20,
+      "estimates": [
+        4.0,
+        4.2,
+        3.7
+      ],
+      "group": "supplement"
+    },
+    "titu.e6.083": {
+      "order": 21,
+      "estimates": [
+        3.9,
+        4.2,
+        4.0
+      ],
+      "group": "supplement"
+    },
+    "titu.e6.051": {
+      "order": 22,
+      "estimates": [
+        3.5,
+        4.3,
+        3.3
+      ],
+      "group": "supplement"
+    },
+    "titu.e4.061": {
+      "order": 23,
+      "estimates": [
+        4.2,
+        5.1,
+        4.9
+      ],
+      "group": "supplement"
+    },
+    "titu.e5.076": {
+      "order": 24,
+      "estimates": [
+        4.9,
+        5.3,
+        5.3
+      ],
+      "group": "supplement"
+    },
+    "titu.q2.021": {
+      "order": 25,
+      "estimates": [
+        2.7,
+        4.4,
+        3.4
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.042": {
+      "order": 26,
+      "estimates": [
+        2.5,
+        3.0,
+        2.7
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.084": {
+      "order": 27,
+      "estimates": [
+        4.0,
+        4.1,
+        4.0
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.099": {
+      "order": 28,
+      "estimates": [
+        3.6,
+        3.9,
+        3.6
+      ],
+      "group": "chapter2"
+    },
+    "titu.q2.009": {
+      "order": 29,
+      "estimates": [
+        2.4,
+        3.2,
+        2.9
+      ],
+      "group": "chapter2"
+    },
+    "titu.q2.037": {
+      "order": 30,
+      "estimates": [
+        3.9,
+        4.4,
+        4.0
+      ],
+      "group": "chapter2"
+    },
+    "titu.e4.009": {
+      "order": 31,
+      "estimates": [
+        2.9,
+        3.4,
+        2.9
+      ],
+      "group": "supplement"
+    },
+    "titu.e2.030": {
+      "order": 32,
+      "estimates": [
+        2.5,
+        3.0,
+        2.6
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.108": {
+      "order": 33,
+      "estimates": [
+        3.6,
+        3.8,
+        3.8
+      ],
+      "group": "chapter2"
+    },
+    "titu.e6.118": {
+      "order": 34,
+      "estimates": [
+        5.0,
+        5.2,
+        5.3
+      ],
+      "group": "supplement"
+    },
+    "titu.e2.074": {
+      "order": 35,
+      "estimates": [
+        2.1,
+        2.3,
+        2.2
+      ],
+      "group": "chapter2"
+    },
+    "titu.e3.024": {
+      "order": 36,
+      "estimates": [
+        3.3,
+        3.9,
+        3.3
+      ],
+      "group": "supplement"
+    },
+    "titu.q2.015": {
+      "order": 37,
+      "estimates": [
+        3.7,
+        4.3,
+        3.8
+      ],
+      "group": "chapter2"
+    },
+    "titu.q2.014": {
+      "order": 38,
+      "estimates": [
+        3.2,
+        3.7,
+        3.2
+      ],
+      "group": "chapter2"
+    },
+    "titu.q3.021": {
+      "order": 39,
+      "estimates": [
+        3.5,
+        4.4,
+        3.5
+      ],
+      "group": "supplement"
+    },
+    "titu.q2.013": {
+      "order": 40,
+      "estimates": [
+        3.3,
+        3.8,
+        3.2
+      ],
+      "group": "chapter2"
+    },
+    "titu.q5.012": {
+      "order": 41,
+      "estimates": [
+        3.9,
+        4.2,
+        4.0
+      ],
+      "group": "supplement"
+    },
+    "titu.e5.033": {
+      "order": 42,
+      "estimates": [
+        3.7,
+        4.3,
+        3.7
+      ],
+      "group": "supplement"
+    },
+    "titu.e6.087": {
+      "order": 43,
+      "estimates": [
+        4.4,
+        4.2,
+        4.1
+      ],
+      "group": "supplement"
+    },
+    "titu.q3.028": {
+      "order": 44,
+      "estimates": [
+        3.5,
+        4.1,
+        2.8
+      ],
+      "group": "supplement"
+    },
+    "titu.e5.021": {
+      "order": 45,
+      "estimates": [
+        4.5,
+        5.4,
+        4.9
+      ],
+      "group": "supplement"
+    },
+    "titu.e2.107": {
+      "order": 46,
+      "estimates": [
+        3.6,
+        3.8,
+        3.6
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.034": {
+      "order": 47,
+      "estimates": [
+        2.7,
+        3.1,
+        2.9
+      ],
+      "group": "chapter2"
+    },
+    "titu.e4.025": {
+      "order": 48,
+      "estimates": [
+        4.1,
+        4.3,
+        4.0
+      ],
+      "group": "supplement"
+    },
+    "titu.q5.037": {
+      "order": 49,
+      "estimates": [
+        4.4,
+        4.6,
+        4.6
+      ],
+      "group": "supplement"
+    },
+    "titu.e3.064": {
+      "order": 50,
+      "estimates": [
+        4.9,
+        5.4,
+        4.5
+      ],
+      "group": "supplement"
+    },
+    "titu.q3.023": {
+      "order": 51,
+      "estimates": [
+        4.3,
+        4.7,
+        4.9
+      ],
+      "group": "supplement"
+    },
+    "titu.q2.010": {
+      "order": 52,
+      "estimates": [
+        4.5,
+        4.4,
+        4.9
+      ],
+      "group": "chapter2"
+    },
+    "titu.q2.012": {
+      "order": 53,
+      "estimates": [
+        3.3,
+        3.7,
+        3.5
+      ],
+      "group": "chapter2"
+    },
+    "titu.e3.120": {
+      "order": 54,
+      "estimates": [
+        3.9,
+        4.4,
+        4.2
+      ],
+      "group": "supplement"
+    },
+    "titu.e2.081": {
+      "order": 55,
+      "estimates": [
+        3.3,
+        3.6,
+        3.3
+      ],
+      "group": "chapter2"
+    },
+    "titu.q4.009": {
+      "order": 56,
+      "estimates": [
+        4.8,
+        5.5,
+        4.7
+      ],
+      "group": "supplement"
+    },
+    "titu.q2.025": {
+      "order": 57,
+      "estimates": [
+        3.5,
+        3.9,
+        3.8
+      ],
+      "group": "chapter2"
+    },
+    "titu.q4.013": {
+      "order": 58,
+      "estimates": [
+        4.2,
+        5.1,
+        4.8
+      ],
+      "group": "supplement"
+    },
+    "titu.e4.116": {
+      "order": 59,
+      "estimates": [
+        1.5,
+        1.9,
+        2.2
+      ],
+      "group": "supplement"
+    },
+    "titu.q4.035": {
+      "order": 60,
+      "estimates": [
+        4.5,
+        5.0,
+        4.7
+      ],
+      "group": "supplement"
+    },
+    "titu.q2.029": {
+      "order": 61,
+      "estimates": [
+        3.4,
+        3.8,
+        3.4
+      ],
+      "group": "chapter2"
+    },
+    "titu.q6.021": {
+      "order": 62,
+      "estimates": [
+        3.3,
+        3.8,
+        3.4
+      ],
+      "group": "supplement"
+    },
+    "titu.q2.008": {
+      "order": 63,
+      "estimates": [
+        2.8,
+        3.5,
+        3.3
+      ],
+      "group": "chapter2"
+    },
+    "titu.e4.075": {
+      "order": 64,
+      "estimates": [
+        4.1,
+        4.5,
+        4.9
+      ],
+      "group": "supplement"
+    },
+    "titu.e4.054": {
+      "order": 65,
+      "estimates": [
+        3.6,
+        3.5,
+        4.3
+      ],
+      "group": "supplement"
+    },
+    "titu.e3.092": {
+      "order": 66,
+      "estimates": [
+        3.5,
+        4.1,
+        3.9
+      ],
+      "group": "supplement"
+    },
+    "titu.e2.065": {
+      "order": 67,
+      "estimates": [
+        2.6,
+        2.8,
+        2.5
+      ],
+      "group": "chapter2"
+    },
+    "titu.e5.056": {
+      "order": 68,
+      "estimates": [
+        4.0,
+        4.7,
+        4.8
+      ],
+      "group": "supplement"
+    },
+    "titu.e2.079": {
+      "order": 69,
+      "estimates": [
+        3.9,
+        4.5,
+        4.3
+      ],
+      "group": "chapter2"
+    },
+    "titu.q2.019": {
+      "order": 70,
+      "estimates": [
+        4.4,
+        4.2,
+        4.1
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.033": {
+      "order": 71,
+      "estimates": [
+        2.1,
+        2.5,
+        2.3
+      ],
+      "group": "chapter2"
+    },
+    "titu.q2.026": {
+      "order": 72,
+      "estimates": [
+        2.7,
+        2.9,
+        2.7
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.016": {
+      "order": 73,
+      "estimates": [
+        2.6,
+        2.8,
+        2.6
+      ],
+      "group": "chapter2"
+    },
+    "titu.q2.030": {
+      "order": 74,
+      "estimates": [
+        2.6,
+        3.4,
+        2.7
+      ],
+      "group": "chapter2"
+    },
+    "titu.e4.051": {
+      "order": 75,
+      "estimates": [
+        3.5,
+        3.9,
+        3.4
+      ],
+      "group": "supplement"
+    },
+    "titu.e4.042": {
+      "order": 76,
+      "estimates": [
+        4.2,
+        4.9,
+        4.1
+      ],
+      "group": "supplement"
+    },
+    "titu.q2.035": {
+      "order": 77,
+      "estimates": [
+        4.4,
+        4.6,
+        4.3
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.049": {
+      "order": 78,
+      "estimates": [
+        3.7,
+        4.5,
+        4.4
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.090": {
+      "order": 79,
+      "estimates": [
+        3.7,
+        4.6,
+        4.5
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.083": {
+      "order": 80,
+      "estimates": [
+        3.5,
+        4.1,
+        3.8
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.029": {
+      "order": 81,
+      "estimates": [
+        3.0,
+        4.1,
+        3.3
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.056": {
+      "order": 82,
+      "estimates": [
+        3.9,
+        5.0,
+        4.6
+      ],
+      "group": "chapter2"
+    },
+    "titu.e6.081": {
+      "order": 83,
+      "estimates": [
+        4.2,
+        4.8,
+        5.2
+      ],
+      "group": "supplement"
+    },
+    "titu.q3.031": {
+      "order": 84,
+      "estimates": [
+        3.0,
+        3.6,
+        3.4
+      ],
+      "group": "supplement"
+    },
+    "titu.q2.031": {
+      "order": 85,
+      "estimates": [
+        3.0,
+        3.5,
+        3.4
+      ],
+      "group": "chapter2"
+    },
+    "titu.e4.023": {
+      "order": 86,
+      "estimates": [
+        4.1,
+        4.3,
+        4.1
+      ],
+      "group": "supplement"
+    },
+    "titu.q2.016": {
+      "order": 87,
+      "estimates": [
+        4.3,
+        4.5,
+        4.6
+      ],
+      "group": "chapter2"
+    },
+    "titu.q5.016": {
+      "order": 88,
+      "estimates": [
+        4.5,
+        4.9,
+        4.5
+      ],
+      "group": "supplement"
+    },
+    "titu.q2.038": {
+      "order": 89,
+      "estimates": [
+        3.3,
+        3.4,
+        3.1
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.089": {
+      "order": 90,
+      "estimates": [
+        3.9,
+        4.2,
+        4.0
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.066": {
+      "order": 91,
+      "estimates": [
+        3.1,
+        3.7,
+        3.4
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.088": {
+      "order": 92,
+      "estimates": [
+        4.1,
+        4.1,
+        3.9
+      ],
+      "group": "chapter2"
+    },
+    "titu.e6.092": {
+      "order": 93,
+      "estimates": [
+        4.5,
+        5.3,
+        5.0
+      ],
+      "group": "supplement"
+    },
+    "titu.q6.020": {
+      "order": 94,
+      "estimates": [
+        4.1,
+        4.8,
+        4.2
+      ],
+      "group": "supplement"
+    },
+    "titu.e2.009": {
+      "order": 95,
+      "estimates": [
+        1.6,
+        1.6,
+        1.7
+      ],
+      "group": "chapter2"
+    },
+    "titu.e6.008": {
+      "order": 96,
+      "estimates": [
+        4.0,
+        4.7,
+        4.5
+      ],
+      "group": "supplement"
+    },
+    "titu.e2.043": {
+      "order": 97,
+      "estimates": [
+        2.8,
+        3.1,
+        2.8
+      ],
+      "group": "chapter2"
+    },
+    "titu.e6.089": {
+      "order": 98,
+      "estimates": [
+        4.4,
+        4.6,
+        4.4
+      ],
+      "group": "supplement"
+    },
+    "titu.e3.065": {
+      "order": 99,
+      "estimates": [
+        3.8,
+        4.6,
+        4.2
+      ],
+      "group": "supplement"
+    },
+    "titu.q2.003": {
+      "order": 100,
+      "estimates": [
+        3.8,
+        4.3,
+        4.0
+      ],
+      "group": "chapter2"
+    },
+    "titu.e5.036": {
+      "order": 101,
+      "estimates": [
+        2.3,
+        2.7,
+        2.5
+      ],
+      "group": "supplement"
+    },
+    "titu.e5.015": {
+      "order": 102,
+      "estimates": [
+        3.7,
+        4.4,
+        4.0
+      ],
+      "group": "supplement"
+    },
+    "titu.e2.047": {
+      "order": 103,
+      "estimates": [
+        3.2,
+        3.4,
+        3.4
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.104": {
+      "order": 104,
+      "estimates": [
+        3.4,
+        3.5,
+        3.3
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.086": {
+      "order": 105,
+      "estimates": [
+        4.7,
+        4.8,
+        5.0
+      ],
+      "group": "chapter2"
+    },
+    "titu.q2.007": {
+      "order": 106,
+      "estimates": [
+        2.5,
+        2.9,
+        2.7
+      ],
+      "group": "chapter2"
+    },
+    "titu.e3.026": {
+      "order": 107,
+      "estimates": [
+        3.6,
+        4.4,
+        3.8
+      ],
+      "group": "supplement"
+    },
+    "titu.q2.002": {
+      "order": 108,
+      "estimates": [
+        2.5,
+        2.8,
+        2.5
+      ],
+      "group": "chapter2"
+    },
+    "titu.q2.017": {
+      "order": 109,
+      "estimates": [
+        4.0,
+        4.8,
+        4.8
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.055": {
+      "order": 110,
+      "estimates": [
+        3.8,
+        4.2,
+        4.3
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.091": {
+      "order": 111,
+      "estimates": [
+        3.1,
+        3.9,
+        3.5
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.053": {
+      "order": 112,
+      "estimates": [
+        3.3,
+        4.1,
+        4.1
+      ],
+      "group": "chapter2"
+    },
+    "titu.e3.029": {
+      "order": 113,
+      "estimates": [
+        3.8,
+        4.5,
+        4.5
+      ],
+      "group": "supplement"
+    },
+    "titu.e3.100": {
+      "order": 114,
+      "estimates": [
+        4.3,
+        4.2,
+        4.9
+      ],
+      "group": "supplement"
+    },
+    "titu.q2.020": {
+      "order": 115,
+      "estimates": [
+        2.8,
+        3.2,
+        3.2
+      ],
+      "group": "chapter2"
+    },
+    "titu.e4.021": {
+      "order": 116,
+      "estimates": [
+        3.4,
+        4.3,
+        3.6
+      ],
+      "group": "supplement"
+    },
+    "titu.e3.028": {
+      "order": 117,
+      "estimates": [
+        4.5,
+        4.8,
+        4.9
+      ],
+      "group": "supplement"
+    },
+    "titu.q2.027": {
+      "order": 118,
+      "estimates": [
+        4.4,
+        4.0,
+        3.6
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.077": {
+      "order": 119,
+      "estimates": [
+        3.9,
+        4.2,
+        4.4
+      ],
+      "group": "chapter2"
+    },
+    "titu.e6.007": {
+      "order": 120,
+      "estimates": [
+        4.9,
+        4.9,
+        4.8
+      ],
+      "group": "supplement"
+    },
+    "titu.q2.011": {
+      "order": 121,
+      "estimates": [
+        2.9,
+        3.2,
+        3.3
+      ],
+      "group": "chapter2"
+    },
+    "titu.q2.024": {
+      "order": 122,
+      "estimates": [
+        3.1,
+        3.3,
+        3.2
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.014": {
+      "order": 123,
+      "estimates": [
+        2.5,
+        2.8,
+        2.8
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.031": {
+      "order": 124,
+      "estimates": [
+        4.4,
+        3.8,
+        3.5
+      ],
+      "group": "chapter2"
+    },
+    "titu.e6.055": {
+      "order": 125,
+      "estimates": [
+        3.9,
+        4.0,
+        4.3
+      ],
+      "group": "supplement"
+    },
+    "titu.e3.044": {
+      "order": 126,
+      "estimates": [
+        4.3,
+        5.4,
+        5.1
+      ],
+      "group": "supplement"
+    },
+    "titu.e2.054": {
+      "order": 127,
+      "estimates": [
+        3.0,
+        4.5,
+        4.4
+      ],
+      "group": "chapter2"
+    },
+    "titu.q6.013": {
+      "order": 128,
+      "estimates": [
+        4.6,
+        5.0,
+        4.8
+      ],
+      "group": "supplement"
+    },
+    "titu.q3.049": {
+      "order": 129,
+      "estimates": [
+        4.2,
+        4.7,
+        4.5
+      ],
+      "group": "supplement"
+    },
+    "titu.e4.156": {
+      "order": 130,
+      "estimates": [
+        3.5,
+        4.0,
+        3.6
+      ],
+      "group": "supplement"
+    },
+    "titu.q2.039": {
+      "order": 131,
+      "estimates": [
+        3.8,
+        4.2,
+        4.0
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.012": {
+      "order": 132,
+      "estimates": [
+        2.1,
+        2.3,
+        2.3
+      ],
+      "group": "chapter2"
+    },
+    "titu.e3.094": {
+      "order": 133,
+      "estimates": [
+        3.9,
+        4.4,
+        4.2
+      ],
+      "group": "supplement"
+    },
+    "titu.e2.057": {
+      "order": 134,
+      "estimates": [
+        4.0,
+        4.7,
+        4.3
+      ],
+      "group": "chapter2"
+    },
+    "titu.q2.022": {
+      "order": 135,
+      "estimates": [
+        3.4,
+        3.7,
+        4.0
+      ],
+      "group": "chapter2"
+    },
+    "titu.e6.053": {
+      "order": 136,
+      "estimates": [
+        4.6,
+        4.7,
+        4.6
+      ],
+      "group": "supplement"
+    },
+    "titu.e2.041": {
+      "order": 137,
+      "estimates": [
+        2.0,
+        2.3,
+        2.0
+      ],
+      "group": "chapter2"
+    },
+    "titu.e3.090": {
+      "order": 138,
+      "estimates": [
+        4.2,
+        4.2,
+        3.2
+      ],
+      "group": "supplement"
+    },
+    "titu.e2.004": {
+      "order": 139,
+      "estimates": [
+        2.4,
+        2.7,
+        2.7
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.096": {
+      "order": 140,
+      "estimates": [
+        2.1,
+        2.5,
+        2.2
+      ],
+      "group": "chapter2"
+    },
+    "titu.e4.026": {
+      "order": 141,
+      "estimates": [
+        3.2,
+        3.6,
+        3.6
+      ],
+      "group": "supplement"
+    },
+    "titu.e6.006": {
+      "order": 142,
+      "estimates": [
+        3.8,
+        4.2,
+        4.0
+      ],
+      "group": "supplement"
+    },
+    "titu.e3.091": {
+      "order": 143,
+      "estimates": [
+        4.0,
+        4.6,
+        4.3
+      ],
+      "group": "supplement"
+    },
+    "titu.e2.028": {
+      "order": 144,
+      "estimates": [
+        3.8,
+        3.9,
+        3.7
+      ],
+      "group": "chapter2"
+    },
+    "titu.q2.032": {
+      "order": 145,
+      "estimates": [
+        2.9,
+        3.2,
+        2.9
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.106": {
+      "order": 146,
+      "estimates": [
+        3.6,
+        3.7,
+        3.8
+      ],
+      "group": "chapter2"
+    },
+    "titu.q2.005": {
+      "order": 147,
+      "estimates": [
+        3.6,
+        4.2,
+        4.0
+      ],
+      "group": "chapter2"
+    },
+    "titu.e4.128": {
+      "order": 148,
+      "estimates": [
+        3.6,
+        4.0,
+        4.2
+      ],
+      "group": "supplement"
+    },
+    "titu.e2.082": {
+      "order": 149,
+      "estimates": [
+        4.1,
+        4.9,
+        4.1
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.064": {
+      "order": 150,
+      "estimates": [
+        2.5,
+        3.1,
+        2.8
+      ],
+      "group": "chapter2"
+    },
+    "titu.q2.001": {
+      "order": 151,
+      "estimates": [
+        1.9,
+        2.2,
+        2.0
+      ],
+      "group": "chapter2"
+    },
+    "titu.e4.108": {
+      "order": 152,
+      "estimates": [
+        4.7,
+        5.2,
+        4.7
+      ],
+      "group": "supplement"
+    },
+    "titu.e2.038": {
+      "order": 153,
+      "estimates": [
+        3.4,
+        3.6,
+        3.6
+      ],
+      "group": "chapter2"
+    },
+    "titu.q5.038": {
+      "order": 154,
+      "estimates": [
+        4.6,
+        5.0,
+        4.5
+      ],
+      "group": "supplement"
+    },
+    "titu.q2.018": {
+      "order": 155,
+      "estimates": [
+        2.9,
+        3.2,
+        2.9
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.062": {
+      "order": 156,
+      "estimates": [
+        1.9,
+        1.9,
+        1.9
+      ],
+      "group": "chapter2"
+    },
+    "titu.e6.075": {
+      "order": 157,
+      "estimates": [
+        4.4,
+        4.3,
+        4.5
+      ],
+      "group": "supplement"
+    },
+    "titu.e2.058": {
+      "order": 158,
+      "estimates": [
+        3.8,
+        4.5,
+        4.0
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.045": {
+      "order": 159,
+      "estimates": [
+        2.8,
+        3.3,
+        3.0
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.105": {
+      "order": 160,
+      "estimates": [
+        3.2,
+        3.7,
+        3.3
+      ],
+      "group": "chapter2"
+    },
+    "titu.q2.023": {
+      "order": 161,
+      "estimates": [
+        3.5,
+        4.4,
+        4.0
+      ],
+      "group": "chapter2"
+    },
+    "titu.q2.036": {
+      "order": 162,
+      "estimates": [
+        3.6,
+        3.7,
+        3.2
+      ],
+      "group": "chapter2"
+    },
+    "titu.q2.033": {
+      "order": 163,
+      "estimates": [
+        2.4,
+        2.6,
+        2.6
+      ],
+      "group": "chapter2"
+    },
+    "titu.q4.060": {
+      "order": 164,
+      "estimates": [
+        4.2,
+        4.8,
+        4.4
+      ],
+      "group": "supplement"
+    },
+    "titu.q2.004": {
+      "order": 165,
+      "estimates": [
+        2.6,
+        3.0,
+        2.8
+      ],
+      "group": "chapter2"
+    },
+    "titu.e2.102": {
+      "order": 166,
+      "estimates": [
+        2.5,
+        3.3,
+        3.0
+      ],
+      "group": "chapter2"
+    },
+    "titu.q5.015": {
+      "order": 167,
+      "estimates": [
+        3.7,
+        3.8,
+        4.5
+      ],
+      "group": "supplement"
+    },
+    "titu.e2.015": {
+      "order": 168,
+      "estimates": [
+        2.4,
+        2.5,
+        2.3
+      ],
+      "group": "chapter2"
+    },
+    "titu.q5.024": {
+      "order": 169,
+      "estimates": [
+        4.6,
+        4.8,
+        4.5
+      ],
+      "group": "supplement"
+    },
+    "titu.e2.094": {
+      "order": 170,
+      "estimates": [
+        3.5,
+        3.5,
+        3.4
+      ],
+      "group": "chapter2"
+    },
+    "titu.e5.017": {
+      "order": 171,
+      "estimates": [
+        4.6,
+        4.3,
+        3.8
+      ],
+      "group": "supplement"
+    },
+    "titu.q2.006": {
+      "order": 172,
+      "estimates": [
+        2.6,
+        3.4,
+        3.3
+      ],
+      "group": "chapter2"
+    }
+  }
+}

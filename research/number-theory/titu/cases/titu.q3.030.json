@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.030",
+  "source_position": "titu.q3.030",
+  "statement_paraphrase": "正实数 a_1,…,a_k 满足除有限多个 n 外 gcd(n,∑⌊na_i⌋)>1。证明各 a_i 为整数。",
+  "cue": "由总误差为零推出每项无误差。",
+  "first_hint": "只取大素数为 n 时，除以 n 后的和是什么类型的数？",
+  "proof": "写 S=∑a_i。对充分大素数 p，x_p=∑⌊pa_i⌋/p 为整数，又 S−k/p<x_p≤S，故 S 为整数且 x_p 最终恒等于 S。所有小数部分非负且和为0，故每个 pa_i 都是整数。取两个不同大素数用裴蜀等式恢复各 a_i。",
+  "boundary": "只得总和为整数不够，需利用误差同号。",
+  "next_prompt": "换成四舍五入会在哪里失败？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "素数代入",
+    "取整误差",
+    "整数极限"
+  ]
+}

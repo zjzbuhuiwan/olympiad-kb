@@ -1,0 +1,18 @@
+{
+  "id": "titu.q6.016",
+  "source_position": "titu.q6.016",
+  "statement_paraphrase": "给定 n≥1，构造数码和等于 n 的 n 的正倍数。",
+  "cue": "拆出与进制不互素部分并错开数位。",
+  "first_hint": "把 n 个 1 分开放，同时让对应的幂同余。",
+  "proof": "设 n=2^a 5^b m，gcd(m,10)=1。取 ∑_{j=1}^n 10^(a+b+jφ(m))，各位互异，数码和为 n。每项都含 2^a 5^b，模 m 各为 10^(a+b)，故和为0 模 m。",
+  "boundary": "m=1 也可用 φ(1)=1。",
+  "next_prompt": "为什么不直接用 φ(n) 作间隔？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉定理",
+    "十进制"
+  ]
+}

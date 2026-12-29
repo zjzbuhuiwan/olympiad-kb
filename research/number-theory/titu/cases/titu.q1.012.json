@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.012",
+  "source_position": "titu.q1.012",
+  "statement_paraphrase": "求所有奇数 0<a<b<c<d 及正整数 k,m，使 ad=bc，a+d=2^k，b+c=2^m。",
+  "cue": "先比较两组的和，再把 b²−a² 分成两个偶因子，判断高次的 2 必须落在哪一边。",
+  "first_hint": "两个因子 b−a 和 b+a 相差 2a，为什么恰有一个能被 4 整除？",
+  "proof": "由 c=ad/b 可得 2^k−2^m=a+d−b−ad/b=(b−a)(d−b)/b>0，故 k>m。又 b≥3、c≥5，所以 m≥3。把 ad=bc 写成 a(2^k−a)=b(2^m−b)，移项得 (b−a)(b+a)=2^m(b−2^(k−m)a)。因 a,b 都是奇数，两个因子均为偶数，且相差 2a≡2（模 4），故一个恰含一个因子 2，另一个必被 2^(m−1) 整除。由 0<b−a<b<(b+c)/2=2^(m−1)，可知只能是 2^(m−1)∣b+a。再由 0<b+a<b+c=2^m 得 b+a=2^(m−1)。记 u=2^(m−1)，则 b=u−a，c=u+a，故 ad=bc=u²−a²，推出 a∣u²。因 a 为正奇数且 u 是 2 的幂，必有 a=1。于是所有解为 (a,b,c,d)=(1,u−1,u+1,u²−1)，k=2m−2，其中 m≥3 任取。反过来 u≥4 为偶数，四数均为正奇数且严格递增，ad=bc=u²−1，a+d=u²=2^(2m−2)，b+c=2u=2^m，均合要求。",
+  "boundary": "只说两个因子都是偶数不足以推出其中一个含有 2^(m−1)。关键是它们中恰有一个不被 4 整除。",
+  "next_prompt": "去掉四数都是奇数的限制后，如何从两组和都是 2 的幂推出各数能同时除以 2 或者全为奇数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

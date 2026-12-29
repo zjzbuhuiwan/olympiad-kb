@@ -1,0 +1,19 @@
+{
+  "id": "titu.q5.010",
+  "source_position": "titu.q5.010",
+  "statement_paraphrase": "p 素，m≥2。若正整数 x,y 非同时1且 (xᵖ+yᵖ)/2=((x+y)/2)^m，证 m=p。",
+  "cue": "凸性先排除负指数，再把不等式换成逐素限制。",
+  "first_hint": "实数不等式先决定 m−p 的符号。",
+  "proof": "由凸性和均值大于1知 m≥p。若 m>p，p=2 时 (x+y)²/2>(x²+y²)/2≥(x+y)³/8，故 x+y=3，代入不合。若 p 奇，设 x=du,y=dv 且 gcd(u,v)=1。则 d^(m−p)(u+v)^m=2^(m−1)(uᵖ+vᵖ)。奇素因子 q∣u+v 将给 (m−1)v_q(u+v)≤v_q(p)≤1，矛盾。故 u+v 是2幂，两数均奇，奇次和的2进赋值等于 v₂(u+v)，从而 (m−1)v₂(u+v)≤m−1，故 u=v=1。原式迫使 m=p。",
+  "boundary": "未先确定 m≥p，公因子 d 的贡献可能方向相反。",
+  "next_prompt": "哪一步必须留在实数域？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "凸性",
+    "升幂",
+    "互素化"
+  ]
+}

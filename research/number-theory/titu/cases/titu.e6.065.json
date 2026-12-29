@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.065",
+  "source_position": "titu.e6.065",
+  "statement_paraphrase": "若 n≥1 且 p=2^(2n)+2ⁿ+1 为素数，证 p∣2^(2ⁿ+1)−1。",
+  "cue": "从 p−1 中剥去与阶互素的部分。",
+  "first_hint": "把 p 补成一个立方差。",
+  "proof": "2 模 p 的阶 d 整除 3n，且 2^d>p>2^(2n)，故 d=3n。于是 3n∣p−1=2ⁿ(2ⁿ+1)。若 n 偶，则 p 被3整除且大于3，不可能。故 gcd(3n,2ⁿ)=1，得到 d∣2ⁿ+1。",
+  "boundary": "素性用于控制阶及排除偶数 n。",
+  "next_prompt": "为什么仅知 d∣3n 还不够？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "阶",
+    "因式分解"
+  ]
+}

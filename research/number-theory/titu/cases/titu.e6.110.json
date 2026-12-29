@@ -1,0 +1,19 @@
+{
+  "id": "titu.e6.110",
+  "source_position": "titu.e6.110",
+  "statement_paraphrase": "奇素数 p，证 p≡1 模8 当且仅当 x⁴≡−1 模 p 可解，并由此证明此时 2^((p−1)/2)≡1。",
+  "cue": "利用逆元配出目标平方根。",
+  "first_hint": "从阶8的元素直接造出2的平方根。",
+  "proof": "有解则 x 的阶为8。反过来取原根的 (p−1)/8 次幂，阶为8，四次幂为−1。此时 x²+x^(−2)≡0，故 (x+x^(−1))²≡2。由费马小定理得结论。",
+  "boundary": "奇素数下唯一的二阶元才是−1。",
+  "next_prompt": "这条平方根构造和例6.61 有何联系？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "原根",
+    "阶",
+    "平方剩余"
+  ]
+}

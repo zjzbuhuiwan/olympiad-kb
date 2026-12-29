@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.023",
+  "source_position": "titu.e4.023",
+  "statement_paraphrase": "证存在无穷多个正整数 n，满足 n∣2^(2ⁿ+1)+1 而 n 不整除 2ⁿ+1。",
+  "cue": "从下一层专取当前层没有的因子。",
+  "first_hint": "设 A_k=2^(3^k)+1。考察相邻两项相除，多出哪个因子？",
+  "proof": "令 A_k=2^(3^k)+1，k≥1。则 A₁=9，A_{k+1}=3A_k B_k，其中 B_k=A_k(A_k/3−1)+1>1，归纳得 3^(k+1)∣A_k。取素数 p∣B_k，则 p 不整除 A_k。令 n=3^k p，费马给 2ⁿ+1≡A_k≠0 (mod p)。但 3^(k+1)∣A_k∣2ⁿ+1，商为奇数，故 A_{k+1}∣2^(2ⁿ+1)+1，而 n∣A_{k+1}。v₃(n)=k 确保互异。",
+  "boundary": "幂和的整除传递要求指数商为奇数。",
+  "next_prompt": "为什么不能直接从 A_k 中选 p？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "递推构造",
+    "新素因子",
+    "指数整除"
+  ]
+}

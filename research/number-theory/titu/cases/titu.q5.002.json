@@ -1,0 +1,19 @@
+{
+  "id": "titu.q5.002",
+  "source_position": "titu.q5.002",
+  "statement_paraphrase": "给定正整数 t，构造与 t 互素的 n>1，使每个 n^j+t（j≥1）都不是完全高次幂。",
+  "cue": "把剩余的候选指数同时转成相邻幂之差。",
+  "first_hint": "先让所有 n^j+t 的某个赋值恒定。",
+  "proof": "取 p∣t+1，k=v_p(t+1)。令 x=1+t p^(k+1)，n=x^k。则 v_p(n^j+t)=k。若等于 a^N，N≥2，则 N∣k，故 n^j=b^N，b=x^(kj/N)≥x。于是 t≥(b+1)^N−b^N>b>t，矛盾。且 gcd(n,t)=1。",
+  "boundary": "锁住指数的约数还需让 n 本身兼容所有候选指数。",
+  "next_prompt": "为什么选 k 次幂作底数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "赋值锁定",
+    "指数整除",
+    "幂间距"
+  ]
+}

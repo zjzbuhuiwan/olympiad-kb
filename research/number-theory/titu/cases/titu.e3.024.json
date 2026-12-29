@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.024",
+  "source_position": "titu.e3.024",
+  "statement_paraphrase": "正整数 a,b,c,d,e,f 的和 S 整除 abc+def 及 ab+bc+ca−de−ef−fd。证 S 是合数。",
+  "cue": "三项一组，把三条对称关系转化为首一三次式。",
+  "first_hint": "令一组三数变号，观察两组的基本对称式。",
+  "proof": "模 S 时两组三元数 (a,b,c) 与 (−d,−e,−f) 的基本对称式均相等，故相应首一三次式系数同余。代入 a 得 S 整除 (a+d)(a+e)(a+f)。若 S 是素数便须整除某个正的真部分和，矛盾。",
+  "boundary": "最后一步使用素性，不能在一般剩余类环上直接从乘积为零推出一因子为零。",
+  "next_prompt": "若每组有四个数，需要哪些对称式同余？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "对称式",
+    "韦达定理",
+    "模总和"
+  ]
+}

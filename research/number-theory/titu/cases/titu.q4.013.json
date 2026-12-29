@@ -1,0 +1,19 @@
+{
+  "id": "titu.q4.013",
+  "source_position": "titu.q4.013",
+  "statement_paraphrase": "求 m,n≥2 的整数对，使 q=m+1 为模4余3的素数，且 (m^(2^n−1)−1)/(m−1)=mⁿ+p^a，p 为素数，a 为非负整数。",
+  "cue": "先同步两项的幂和因子，再用模4条件排除偶指数。",
+  "first_hint": "把等式乘 m 再加1，想让哪两个指数同时含一段相同的2幂？",
+  "proof": "m≡2 (mod 4)，模4得 p^a≡3，故 p≡3 且 a 奇。重排有 (m^(2^n)−1)/(m−1)−(m^(n+1)+1)=mp^a。若 n+1 偶，令 r=v₂(n+1)<n，则 m^(2^r)+1 同时整除左边两项，且与 m 互素，故为 p 的正次幂，但其模 p 给出 −1 为平方，矛盾。故 n 偶，q 整除两项而不整除 m，必 p=q。若 n≥3，原式模8两边分别为 q+4 和 q，矛盾。n=2 时 a=1 成立。故全为 (q−1,2)，q 为任意上述素数。",
+  "boundary": "区分原式最高次数 2^n−2 与重排后的幂指数 2^n。",
+  "next_prompt": "若 n+1 为奇数，为什么共同因子正好可选 m+1？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "幂差分解",
+    "二进赋值",
+    "模8"
+  ]
+}

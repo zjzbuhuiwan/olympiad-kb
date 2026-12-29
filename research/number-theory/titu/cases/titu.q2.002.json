@@ -1,0 +1,18 @@
+{
+  "id": "titu.q2.002",
+  "source_position": "titu.q2.002",
+  "statement_paraphrase": "a,b 为互素正整数，x,y 为非负整数，n≥1 为整数，ax+by=a^n+b^n。证 ⌊x/b⌋+⌊y/a⌋=⌊a^(n−1)/b⌋+⌊b^(n−1)/a⌋。",
+  "cue": "把参数平移读成取整和的不变量。",
+  "first_hint": "右边的幂直接给出了哪一组特解？",
+  "proof": "以 (a^(n−1),b^(n−1)) 为特解，通解在此基础上加 (bt,−at)，t 为整数。两取整项分别增加 t 和 −t，恰相抵。",
+  "boundary": "非负性并非这一步的必要条件。",
+  "next_prompt": "若不互素，步长除以分母还是整数吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "线性丢番图方程",
+    "取整"
+  ]
+}

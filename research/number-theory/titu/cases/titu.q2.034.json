@@ -1,0 +1,19 @@
+{
+  "id": "titu.q2.034",
+  "source_position": "titu.q2.034",
+  "statement_paraphrase": "整数 n>4，1≤a₁<…<a_n≤2n。证明某对的最小公倍数不超过 6(⌊n/2⌋+1)。",
+  "cue": "将碰撞和占满分别转成小公倍数。",
+  "first_hint": "将每个数换成位于上半区间的某个倍数。若没有相撞，上半区间会怎样？",
+  "proof": "由例2.96的倍数选择，每个 a_i 都能选倍数于 (n,2n]。若相撞，此对最小公倍数≤2n，已足够。否则正好占满。令 h=⌊n/2⌋+1，则 2h,3h 均在其中（n≥6 时 3h≤3n/2+3≤2n，n=5 直接验）。对应两数都整除 6h，得证。",
+  "boundary": "不相撞时抽屉原理给出的信息是满射。",
+  "next_prompt": "为何要造的是同底的两倍与三倍？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "倍数覆盖",
+    "抽屉原理",
+    "最小公倍数"
+  ]
+}

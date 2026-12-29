@@ -1,0 +1,19 @@
+{
+  "id": "titu.q2.024",
+  "source_position": "titu.q2.024",
+  "statement_paraphrase": "整数 x,y 均不为−1。若 (x⁴−1)/(y+1)+(y⁴−1)/(x+1) 为整数，证 x+1∣x⁴y^44−1。",
+  "cue": "交换分母制造整乘积。",
+  "first_hint": "两个分数之和已知为整数，相乘后能否重新配对分母？",
+  "proof": "记两项为 u,v。乘积可改配为 [(x⁴−1)/(x+1)]·[(y⁴−1)/(y+1)]，为整数。故 u,v 是首一整系数二次方程的有理根，均为整数。从 v 得 y⁴≡1 (mod x+1)，又 x⁴≡1，故结论成立。",
+  "boundary": "44 只是4的倍数，没必要先研究高次同余。",
+  "next_prompt": "能把44换成哪个更小的正指数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "韦达定理",
+    "有理根定理",
+    "交叉分母"
+  ]
+}

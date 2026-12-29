@@ -1,0 +1,19 @@
+{
+  "id": "titu.e2.057",
+  "source_position": "titu.e2.057",
+  "statement_paraphrase": "求整数解 1+x+x²+x³=y²。",
+  "cue": "用一次因子反解 x 以生成刚处理过的方程。",
+  "first_hint": "先分成次数1和2的两个因子，公因数最多是多少？",
+  "proof": "写成 (1+x)(1+x²)。x<−1 不可，x=−1,0,1 直接得 y=0,±1,±2（依次）。x>1 时公因数整除2，且 1+x² 不是平方，故公因数为2。于是 1+x=2a²，1+x²=2b²，a,b 正。代入 (2a²−1)²=2b²−1，例2.56给 a=2,b=5，即 x=7,y=±20。上述均成立。",
+  "boundary": "除去公共的2后才可用互素拆幂。",
+  "next_prompt": "只给例2.56的结论，能否反推该把原式怎样分组？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "互素拆幂",
+    "等比和",
+    "降阶"
+  ]
+}

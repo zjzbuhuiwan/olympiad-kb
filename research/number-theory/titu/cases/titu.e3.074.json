@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.074",
+  "source_position": "titu.e3.074",
+  "statement_paraphrase": "令 F(x)=x²+x−1。证明无穷多素数能写成等长两列正整数处的 F 值连乘积之比。",
+  "cue": "使余下商落入归纳范围。",
+  "first_hint": "为让 F(n)/p 的所有素因子小于 p，n 该取多大？",
+  "proof": "F(1)=1 可补齐长度，故可表示数对乘除封闭。按递增顺序考虑所有整除某正点 F 值的素数，舒尔定理保证无穷。对其中 p，取根 n 和 p−1−n 中较小的正代表（0,−1 都不是根），则 n≤(p−1)/2，故 1≤F(n)/p<p。商的每个素因子均在此前已处理，商为1也可表示。于是 p 可表示，归纳完成。",
+  "boundary": "必须按出现的素数归纳，不能假定每个素数都是某个值的因子。",
+  "next_prompt": "若没有取值1，等长要求如何处理？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "舒尔定理",
+    "强归纳",
+    "对称根"
+  ]
+}

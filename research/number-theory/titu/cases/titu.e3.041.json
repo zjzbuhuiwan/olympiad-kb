@@ -1,0 +1,21 @@
+{
+  "id": "titu.e3.041",
+  "source_position": "titu.e3.041",
+  "statement_paraphrase": "任给 2n−1 个整数，可选 n 个使平均值为整数，n>1。",
+  "cue": "先把素数情形化为若干次独立的二选一。",
+  "first_hint": "按模 p 的余数排序，首尾各取一段，如何留出一个固定数？",
+  "proof": "n=p 为素数时，按余数将各项升序记作 a₁,…,a₂ₚ₋₁。若某 i<p 有 a_i≡a_{i+p−1}，中间连续 p 项即合用。否则把 i 和 i+p−1 配对，余下末项必选。每对任选一个，切换选择产生 p−1 个非零差。其子集和覆盖模 p，因为未满的非空余数集并上一次非零平移至少增一。故能调成零和。若 a,b 均成立，给定 2ab−1 项，反复抽取 2b−1 组互不相交的 a 项，各组平均为整数，最后一次仍有 2a−1 项可选。在这些平均值里选 b 个平均为整数，合并即得。由分解或强归纳完成。",
+  "boundary": "素数模下非零平移生成全体，合数模下这一步可能停滞。",
+  "next_prompt": "把抽取平均值的步骤留给学生验证，特别检查最后一次剩余数目。",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "EGZ",
+    "子集和",
+    "平移",
+    "配对",
+    "强归纳"
+  ]
+}

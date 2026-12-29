@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.093",
+  "source_position": "titu.e4.093",
+  "statement_paraphrase": "正整数集合的所有素因子限于固定 p−1 个素数，p 为素数。若任何非空子集之积都不是 p 次幂，求最大元素个数。",
+  "cue": "每个赋值占用一个方程，同时构造极限样本。",
+  "first_hint": "把乘积变成每个素数上的指数和。",
+  "proof": "取每个允许的 q 的幂 q^(1+pj)，0≤j≤p−2，共 (p−1)² 个。非空选取总有某坐标余1至 p−1。若再多一个，记第 j 个数的第 i 个赋值为 eᵢⱼ，联立 ∑ⱼeᵢⱼXⱼ^(p−1)=0。变量多于次数和上界 (p−1)²，有非零解。取非零坐标，所得积为 p 次幂，矛盾。",
+  "boundary": "下界需构造不同整数，不能直接重复同一素数。",
+  "next_prompt": "为何指数加 p 能解决重复？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "赋值向量",
+    "Chevalley–Warning",
+    "构造"
+  ]
+}

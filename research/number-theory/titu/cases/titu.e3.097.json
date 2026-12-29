@@ -1,0 +1,18 @@
+{
+  "id": "titu.e3.097",
+  "source_position": "titu.e3.097",
+  "statement_paraphrase": "证正因子个数 τ(n) 是奇数当且仅当 n 是平方数。",
+  "cue": "计数只看不动点。",
+  "first_hint": "d 与 n/d 何时重合？",
+  "proof": "对合 d↦n/d 的非固定点两两配对，固定点恰为满足 d²=n 的正整数 d，有且只有平方数出现一个固定点。故结论成立。",
+  "boundary": "1 也是平方数。",
+  "next_prompt": "如何从素因子指数读出这一结论？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "因子配对",
+    "不动点"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.075",
+  "source_position": "titu.e1.075",
+  "statement_paraphrase": "证无穷多个正整数 n 满足 n² | 2ⁿ+3ⁿ。",
+  "cue": "从旧解 n 扩到 an，倍数 a 可以自己选。",
+  "first_hint": "写 3ⁿ=bn²−2ⁿ。若 a 奇，展开后一次项还缺哪个因子？",
+  "proof": "由解 n 得 b=(2ⁿ+3ⁿ)/n² 为奇整数且大于1（3ⁿ>n²，从1、2起验，n≥2 时 (1+1/n)²<3）。取 a=b。展开 (bn²−2ⁿ)^a+2^(an)，常数抵消，一次项含 abn²，高次含 b²n⁴，皆被 (an)² 整除。由1起不断得到更大解。",
+  "boundary": "取任意奇数只能消去常数，还要控制一次项。",
+  "next_prompt": "若目标只要一次整除，倍数选择还能放宽多少？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

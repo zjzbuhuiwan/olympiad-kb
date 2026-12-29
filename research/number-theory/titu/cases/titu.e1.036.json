@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.036",
+  "source_position": "titu.e1.036",
+  "statement_paraphrase": "正整数 a,b 满足 ab+1 | a²+b²，证商为平方数。",
+  "cue": "固定商后方程可保留一元，换掉另一元。",
+  "first_hint": "选和最小的反例。关于较大元的另一个根若为零，商是什么？",
+  "proof": "设商 c 非平方，选和最小反例 a≥b。方程 X²−bcX+b²−c=0 的另根 t=bc−a=(b²−c)/a 为整数且非零。若 t≤−1，代回得 t²+b²=c(bt+1)≤0，矛盾。故 0<t<b²/a≤b，(t,b) 同商且和更小，矛盾。",
+  "boundary": "换根后须保整数、正性、反例性质和严格变小。",
+  "next_prompt": "若原条件没有对称性，怎样先制造对称性？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

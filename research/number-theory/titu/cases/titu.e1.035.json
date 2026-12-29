@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.035",
+  "source_position": "titu.e1.035",
+  "statement_paraphrase": "求正整数到自身的函数 f，满足 f(mn)=f(m)f(n)，m+n | f(m)+f(n)。",
+  "cue": "用乘法控制一条无穷序列，再用加法接近任意点。",
+  "first_hint": "f(2) 若含奇因子 d>1，试把 1 与 d−1 配对。",
+  "proof": "f(1)=1。若奇数 d>1 整除 f(2)，则 d | f(d−1)，又 d | 1+f(d−1)，矛盾。故 f(2)=2^k，k≥0。6 | 2^k+4^k，模3知 k 奇。对任意 n，n+2^j 同时整除 f(n)+2^(jk) 和 n^k+2^(jk)，令 j 增大即 f(n)=n^k。所有正奇数 k 均可。",
+  "boundary": "先证 k 奇，才能做幂和消去。",
+  "next_prompt": "为什么只需知道一个底数的所有幂？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

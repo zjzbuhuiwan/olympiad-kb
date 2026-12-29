@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.041",
+  "source_position": "titu.e5.041",
+  "statement_paraphrase": "求正整数 n,k 使 Σ_{i=1}^n iⁿ=k!。",
+  "cue": "让奇项的数目决定和的精确层数。",
+  "first_hint": "先比较 n 和 k，再按 n 的奇偶分路。",
+  "proof": "n=1 得 k=1。n>1 时 k>n。奇 n 时把 2,…,n 按和 n+2 配对，得 k!≡1 模 n+2，故 k=n+1。n=3 直接排除，n≥5 有 (n+1)!≤(n+1)n^{n−1}/2<nⁿ。偶 n=2^s m，m 奇。奇 i 满足 iⁿ≡1 模 2^(s+1)（反复平方），偶 i 项为0。故和的二进赋值为 s−1，而 v₂(k!)≥n/2≥s。",
+  "boundary": "取模精度须严格高于 s−1。",
+  "next_prompt": "为何偶数项都能略去？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "配对",
+    "二进赋值"
+  ]
+}

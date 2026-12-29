@@ -1,0 +1,20 @@
+{
+  "id": "titu.e6.051",
+  "source_position": "titu.e6.051",
+  "statement_paraphrase": "任给正整数 m,n，证某个 2^k−m 至少有 n 个不同素因子。",
+  "cue": "提掉固定的2幂，再在旧数的平方模下调整指数。",
+  "first_hint": "若新数仅是旧数的倍数，商会不会仍只含旧素数？",
+  "proof": "写 m=2^s u，u 奇。只需研究 2^h−u，取 h 使 A=2^h−u>1，A 奇。令 H=h+φ(A²)，由欧拉定理 2^H−u≡A（模 A²），故新数为 A(1+tA)，t≥1。商大于1且与 A 互素，至少多一个素因子。反复应用，最后取 k=s+h。",
+  "boundary": "模 A 只保住原来的因子，模 A² 还保证商与旧数互素。",
+  "next_prompt": "若只知新数为 3A，能保证多出素因子吗？",
+  "annotation_origin": "ai_review_after_teacher_discussion",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉定理",
+    "Euler",
+    "提升模数",
+    "新素因子"
+  ]
+}

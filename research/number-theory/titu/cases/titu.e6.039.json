@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.039",
+  "source_position": "titu.e6.039",
+  "statement_paraphrase": "素数 p 且 gcd(a,p!)=1。证 p!∣a^((p−1)!)−1。",
+  "cue": "利用 q 与 q−1 互素把重复因子也算足。",
+  "first_hint": "把 p 单列，再看较小素数 q。",
+  "proof": "p−1∣(p−1)!，故模 p 成立。q<p 且 q^k∥(p−1)! 时，q^k 与 q−1 互素且均整除 (p−1)!，故 φ(q^k) 也整除它。逐个应用欧拉定理。",
+  "boundary": "两因子各自整除同一数时要先核对互素。",
+  "next_prompt": "为何 p 需单列？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉定理",
+    "逐素幂"
+  ]
+}

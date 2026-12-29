@@ -1,0 +1,19 @@
+{
+  "id": "titu.q2.022",
+  "source_position": "titu.q2.022",
+  "statement_paraphrase": "求正整数三元组 (x,y,n)，满足 gcd(x,n+1)=1 且 x^n+1=y^(n+1)。",
+  "cue": "由题设中的指数消除公共素因子。",
+  "first_hint": "分解 y^(n+1)−1，两因子的公因数还能整除哪个常数？",
+  "proof": "因 y≥2，分解为 (y−1)(1+y+…+y^n)=x^n。公共素因子须同时整除 x 和 n+1，故两者互素。若 n>1，第二因子为 n 次幂，却严格处于 y^n 和 (y+1)^n 之间，矛盾。n=1 时 x=y²−1 为奇数，即 y 为正偶数。所有 (4t²−1,2t,1)，t≥1，均可。",
+  "boundary": "n=1 的上界不再严格，还需检查互素条件。",
+  "next_prompt": "条件 gcd(x,n+1)=1 恰在何处阻止两块共享素因子？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "互素拆幂",
+    "二项式",
+    "夹逼"
+  ]
+}

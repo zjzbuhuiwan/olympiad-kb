@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.061",
+  "source_position": "titu.q3.061",
+  "statement_paraphrase": "奇数 n>1 且 φ(n),φ(n+1) 都为2的幂。证 n+1 是2的幂或 n=5。",
+  "cue": "把相邻条件读成二进制进位限制。",
+  "first_hint": "若奇部为若干不同费马素数之积，二进制中1的个数是什么？",
+  "proof": "由 φ 公式，两个数的奇部都是不同费马素数 1+2^e 的积（若 e 含奇因子>1 则可分解，故 e 为2幂）。展开后置1的位置恰为这些不同 e 的全部子集和，互不重叠。设 n 有 r 个因子，末尾连续的1有 L 个。若最小缺失的二幂指数为 2^j，则 L=2^j，因为较小指数能凑满0至 L−1。n+1 的1有 2^r−L+1 个，须为2幂。若 L 偶，只能为1个，结论成立。否则 L=1，3∤n，令最小指数 e≥2。奇部 (n+1)/2 的首个正置位是 e−1，也须为2幂，故 e=2。若有次小指数 h≥4，则该奇部次小正置位 h−1 是大于1的奇数。但子集和中最小正数是1时，次小正数必为另一个2幂，矛盾。故 n=5。",
+  "boundary": "置位指二进制从0起的下标。必须先排除展开时发生进位。",
+  "next_prompt": "为什么加一导致的进位长度本身也是二的幂？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "费马数",
+    "二进制",
+    "进位"
+  ]
+}

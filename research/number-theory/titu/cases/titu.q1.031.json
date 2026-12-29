@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.031",
+  "source_position": "titu.q1.031",
+  "statement_paraphrase": "证明对每个整数 n≥2，都存在一个含 n 个整数的集合 S，使任意两个不同元素 a、b 都满足 (a−b)²∣ab。",
+  "cue": "整体平移并添入平移量。让平移量吸收原来各差的平方。",
+  "first_hint": "若给每个 a_i 加上 M，再加入新元素 M，需分别检验哪两类乘积？",
+  "proof": "归纳构造只含正整数的集合。n=2 时取 {1,2}，差的平方为 1。设 S={a₁，…，a_n} 已满足条件，且各数互不相同并均为正。取 M 为所有 a_i² 以及所有 (a_i−a_j)²（i<j）的正公倍数。令 T={M,M+a₁，…，M+a_n}，因 a_i 互异且为正，T 恰有 n+1 个不同的正整数。对 M 与 M+a_i，差的平方 a_i² 整除 M，故整除 M(M+a_i)。对 M+a_i 与 M+a_j，差的平方仍为 (a_i−a_j)²，它由归纳假设整除 a_i a_j，又整除 M，因而整除 a_i a_j+M(a_i+a_j+M)=(M+a_i)(M+a_j)。两类均已验证，结论成立。",
+  "boundary": "若直接靠添加 0 扩充旧集合，下一次再添加时会重复。维护所有元素为正可保证平移量本身是新元素。",
+  "next_prompt": "只要求各 a_i∣M，仍要求各 (a_i−a_j)²∣M，原证明对含 M 的数对该如何调整？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

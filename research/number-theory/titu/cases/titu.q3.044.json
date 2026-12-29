@@ -1,0 +1,29 @@
+{
+  "id": "titu.q3.044",
+  "source_position": "titu.q3.044",
+  "statement_paraphrase": "证明不恒为零且单调不减的积性函数 f（定义在正整数上，取实值）必为 n^c，c≥0。",
+  "cue": "用平移反复放大同底乘法的偏差。",
+  "first_hint": "要比较 f(p^(k+1)) 与 f(p)f(p^k)，怎样制造与 p 互素的邻项？",
+  "proof": "f≥1。记 R=f(p^(k+1))/(f(p)f(p^k))，p 为素数，k≥1。取 p∤n，则 f(p^k(n+p))≥f(p^k n+1)，乘 f(p) 后右端为 f(p^(k+1)n+p)≥f(p^(k+1)n)，故 f(n+p)≥Rf(n)。又 f(p^(k+1)(n+p))≥f(p^(k+1)n+p)=f(p)f(p^k n+1)≥f(p)f(p^k)f(n)，故 f(n+p)≥f(n)/R。对大奇数 n 且 p∤n 迭代 ⌊n/p⌋ 次，增长倍数至多 f(2n)/f(n)=f(2)，故 R=1。完全积性成立，由实战3.43即得。",
+  "boundary": "纸页161、391的结论漏掉常数函数 f≡1，对应指数0。n 取奇数以便拆 f(2n)，迭代点只需不被 p 整除。",
+  "next_prompt": "为何任一固定大于1的倍率都不可能？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "积性函数",
+    "单调性",
+    "迭代放大"
+  ],
+  "review": {
+    "printed_pages": [
+      161,
+      391
+    ],
+    "printed_claim": "存在非零实数 k 使 f(n)=n^k。",
+    "counterexample": "f(n)≡1 满足全部条件，却只对应 k=0。",
+    "correction": "存在非负实数 k。若另加 f 不恒为1，才有 k>0。",
+    "status": "ai_checked_not_independent"
+  }
+}

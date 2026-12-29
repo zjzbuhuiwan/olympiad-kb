@@ -1,0 +1,19 @@
+{
+  "id": "titu.q2.028",
+  "source_position": "titu.q2.028",
+  "statement_paraphrase": "有理系数多项式 f 使每个正整数 n 都有有理原像。证明 f 的次数为1。",
+  "cue": "让增长速度与必须覆盖的值数冲突。",
+  "first_hint": "所有原像能否落在同一个固定分母的格点上？",
+  "proof": "常数显然不可。清分母得整系数 g=Df，记首项系数绝对值为 C。由有理根定理，g(x)=Dn 的每个有理根均在 (1/C)ℤ。若次数≥2，充分大 ∣x∣ 时有 ∣g(x)∣≥c x²，c>0。于是1至 N 的有理原像都在 ∣x∣≤M+√(DN/c) 内，格点数 O(√N)，容不下 N 个不同原像。故次数为1。",
+  "boundary": "有界区间内的有理数仍无穷，先要固定分母。",
+  "next_prompt": "若次数为 d>2，原像数量上界可怎样改进？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "有理根定理",
+    "增长估计",
+    "计数"
+  ]
+}

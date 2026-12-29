@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.044",
+  "source_position": "titu.q4.044",
+  "statement_paraphrase": "证整数方程 x³−x+9=5y² 无解。",
+  "cue": "以互素分解把3的赋值固定在一个因子中。",
+  "first_hint": "先用模8锁住 x，再分配两个3。",
+  "proof": "y 奇且3∣y。模8 得 x³−x≡4，故 x=4z 且 z 奇。写 y=3t，有 4z(16z²−1)=9(5t²−1)。右侧恰含两个3，左侧 z 与16z²−1互素。z 的每个异于3的奇素因子都整除5t²−1，因而使5为平方，故模5余±1，而3若出现恰两次。于是 z≡±1 (mod 5)，左边被5整除而右边不被5整除。",
+  "boundary": "3 的重数决定能否把素因子限制乘回。",
+  "next_prompt": "为什么必须证明恰含两个3？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "赋值",
+    "二次互反律"
+  ]
+}

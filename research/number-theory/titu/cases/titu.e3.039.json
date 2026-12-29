@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.039",
+  "source_position": "titu.e3.039",
+  "statement_paraphrase": "给定 n>1，构造 n 个严格递增的正整数，任一非空子集和的素因子集合均相同。",
+  "cue": "让公共乘数吸收所有可能的额外素因子。",
+  "first_hint": "先取1到 n，子集和至多是多少？",
+  "proof": "令 M=n(n+1)/2，取 a_i=i·M!。任一非空子集和为 M!·s，1≤s≤M，故其素因子集合恰好等于 M! 的素因子集合。",
+  "boundary": "不要求各素因子的重数相同。",
+  "next_prompt": "公共乘数能否只取 M 以内的素数之积？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "阶乘",
+    "素因子集合",
+    "子集和"
+  ]
+}

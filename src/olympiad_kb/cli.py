@@ -19,6 +19,7 @@ import sys
 from . import paths, store, version
 
 GROUPS = {
+    "titu": "olympiad_kb.titu",
     "direction": "olympiad_kb.direction",
     "genesis": "olympiad_kb.genesis",
     "decisions": "olympiad_kb.decisions",
@@ -50,6 +51,7 @@ Usage: python3 kb.py <group> [args...]
 
 Groups:
   coach      解完题后备课（search / source / lesson / paper / report / observe）
+  titu       数论（report / toc / guide / search / paper / hint / show / links / path / chain / contrast / bridge / valuation / chapter1 / audit / review15 / verify）
   direction  Z036 四版盲测（prompt / show / report / verify）
   genesis    对象生成（question / show / report / table / weights / plan / verify）
   decisions  解题决策（show / next / table / report / plan / lab / cover / analyze / verify）

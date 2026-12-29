@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.042",
+  "source_position": "titu.q3.042",
+  "statement_paraphrase": "求完全积性复值函数 f，使前缀和 F(n)=Σ_{k=1}^n f(k) 也完全积性。乘法定义只要求对所有正整数 a,b 满足 f(ab)=f(a)f(b)，F 同理。",
+  "cue": "一次跨两项并使用两种乘法性。",
+  "first_hint": "用 F(2k)−F(2k−2) 同时算两项。",
+  "proof": "f(1)=0 则恒零。否则 f(1)=1，对 k≥2，f(2k−1)+f(2k)=F(2)f(k)，故 f(2k−1)=f(k)。于是 f(2)=f(3)=f(5)=f(9)=f(3)²，只能为0或1。再由奇数递推和 f(2k)=f(2)f(k) 归纳，得到仅在1取1其余为0，或恒1。三种的 F 分别恒零、恒1、恒等，都成立。",
+  "boundary": "若约定完全积性函数非零，删除恒零解。",
+  "next_prompt": "为何仅靠奇数递推还不够？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "完全积性",
+    "差分",
+    "前缀和"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.046",
+  "source_position": "titu.e6.046",
+  "statement_paraphrase": "正整数 n、整数 a。证 n∣F_n(a)=∑_{d∣n}φ(d)a^(n/d)。",
+  "cue": "将带权约数和拆为相邻两层的幂差。",
+  "first_hint": "先比较 F_{p^k}(a) 与 pF_{p^(k−1)}(a)。",
+  "proof": "两者之差为 a^(p^k)−a^(p^(k−1))。若 p∤a 则指数差为 φ(p^k)，若 p∣a 则较小指数至少为 k。故差被 p^k 整除，从 k=0 归纳。一般写 n=p^k m，p∤m，按 d 的非 p 部分 e 分组，得 F_n(a)=∑_{e∣m}φ(e)F_{p^k}(a^(m/e))。逐素幂得证。",
+  "boundary": "必须覆盖非单位底数。",
+  "next_prompt": "如何不用假设 F_n 是积性函数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉定理",
+    "约数分组"
+  ]
+}

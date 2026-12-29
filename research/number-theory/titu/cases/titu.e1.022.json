@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.022",
+  "source_position": "titu.e1.022",
+  "statement_paraphrase": "求整数 n，使任意不同整数 a,b 都有 a−b | a²+b²−nab。",
+  "cue": "两个变量自由，先固定一个。",
+  "first_hint": "取 b=1 时，模 a−1 后还剩什么？",
+  "proof": "任取正整数 k，令 b=1,a=k+1，得 k | 2−n，故 n=2。反之此时被除式为 (a−b)²。",
+  "boundary": "特值得必要条件，还要回到全称条件。",
+  "next_prompt": "若只要求互素的 a,b，这组特值还可用吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

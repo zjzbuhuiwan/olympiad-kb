@@ -1,0 +1,18 @@
+{
+  "id": "titu.q6.002",
+  "source_position": "titu.q6.002",
+  "statement_paraphrase": "给定正整数 n,k，找 n 个连续正整数，使每项都有至少 k 个其余各项都没有的素因子。",
+  "cue": "每个位置同时安排 k 个独占素数。",
+  "first_hint": "给每个位置留一组足够大的素数。",
+  "proof": "选 nk 个不同且大于 n 的素数，每 k 个为一组，乘积为 M_i。取正 x≡−i 模 M_i。则 x+i 含该组全部因子，其他项与它相差不到 n，不能共享其中任何一个。",
+  "boundary": "仅仅互异不能保证所选素数在其他项中不出现。",
+  "next_prompt": "换成任意固定的不同偏移量呢？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "中国剩余定理",
+    "独占因子"
+  ]
+}

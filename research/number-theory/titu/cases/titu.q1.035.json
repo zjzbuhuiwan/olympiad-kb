@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.035",
+  "source_position": "titu.q1.035",
+  "statement_paraphrase": "证明对任意正整数 m、n，都有 m!n!(m+n)! ∣ (2m)!(2n)!。",
+  "cue": "把阶乘商记成二元函数，分别增加一个指标，再把两个新商相加消掉分母。",
+  "first_hint": "若把 m 或 n 单独增加 1，两个新阶乘商与原商的比值之和是多少？",
+  "proof": "对非负整数 m、n 定义 F(m,n)=(2m)!(2n)!/[m!n!(m+n)!]，规定 0!=1。约去公共因子可得 F(m+1,n)/F(m,n)=(2m+2)(2m+1)/[(m+1)(m+n+1)]=2(2m+1)/(m+n+1)。交换 m、n，得 F(m,n+1)/F(m,n)=2(2n+1)/(m+n+1)。两式右端之和为 [4m+4n+4]/(m+n+1)=4，所以 F(m+1,n)=4F(m,n)−F(m,n+1)。对 m 归纳。初始时 F(0,n)=C(2n,n) 对所有 n≥0 都是整数。若固定 m 的整行都是整数，则对每个 n≥0，递推式右端都是整数，下一行也全为整数。于是所求整除关系成立。",
+  "boundary": "归纳假设要覆盖同一行的所有 n，才能同时调用第 n 项和第 n+1 项。",
+  "next_prompt": "由 F(1,n)=2C(2n,n)/(n+1) 为整数能否直接约去2？如何借例1.54补足信息？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

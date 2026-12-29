@@ -1,0 +1,19 @@
+{
+  "id": "titu.q2.021",
+  "source_position": "titu.q2.021",
+  "statement_paraphrase": "给非负整数 n，证明有正整数恰出现在 n 组正整数勾股数组中，交换两直角边视为同一组。",
+  "cue": "用同一底数同时禁止斜边并精确计数。",
+  "first_hint": "找一个不能作斜边、平方的因子对数量又容易数的数。",
+  "proof": "取 N=3^n。若为斜边，模3迫使两腿同被3整除，连续约去3后将得到正平方和为1，不可能。若为直角边，则 (z−y)(z+y)=3^(2n)。因子对为 3^a,3^(2n−a)，0≤a<n，均为奇数，取半差半和得唯一正 y,z。恰有 n 对，包括 n=0 的空情形。",
+  "boundary": "既要数作直角边的情形，也要排除作斜边。",
+  "next_prompt": "为什么用2的幂时因子对还要过奇偶这一关？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "因子配对",
+    "模3",
+    "构造"
+  ]
+}

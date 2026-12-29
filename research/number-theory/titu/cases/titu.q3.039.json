@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.039",
+  "source_position": "titu.q3.039",
+  "statement_paraphrase": "若 g(n)=∑_{d∣n}f(d) 积性，证明 f 积性。",
+  "cue": "把反演也视作积性卷积。",
+  "first_hint": "如何把 g 的因子和反向打开？",
+  "proof": "由 ∑_{d∣m}μ(d)=[m=1]，展开 ∑_{d∣n}μ(d)g(n/d) 得 f(n)。当 n=ab 且 (a,b)=1，令 d=uv，u∣a,v∣b，μ 与 g 均可拆，双和分离为 f(a)f(b)，得证。",
+  "boundary": "因子唯一拆分及函数拆分都使用互素。",
+  "next_prompt": "若 g 完全积性，f 也一定完全积性吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "莫比乌斯反演",
+    "卷积",
+    "积性函数"
+  ]
+}

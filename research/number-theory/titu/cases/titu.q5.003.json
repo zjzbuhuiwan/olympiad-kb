@@ -1,0 +1,18 @@
+{
+  "id": "titu.q5.003",
+  "source_position": "titu.q5.003",
+  "statement_paraphrase": "对正整数 k,n，给 1/k 至 1/(k+n) 各项任意加正负号，证明总和非整数。",
+  "cue": "连续区间未必含二的幂，但有唯一含二因子最多的整数。",
+  "first_hint": "若有两个并列最大，除去共同二幂后，两个奇数之间有什么？",
+  "proof": "若两分母的二进赋值同为最大 t，写成 2^t u、2^t v，其中 u<v 均奇。介于其间的 2^t(u+1) 赋值更大，矛盾。区间至少两项，故 t≥1。用最小公倍数通分，只有该项的分子为奇数，符号不改变奇偶性。",
+  "boundary": "分母任意取时不保证唯一最大，如 2、3、6 的倒数和恰为 1。",
+  "next_prompt": "让学生分别解释区间连续和符号任意各用在何处。",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "唯一最低项",
+    "通分"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.066",
+  "source_position": "titu.q4.066",
+  "statement_paraphrase": "素数 p>5。证正整数 x 变化时 ∑_{k=1}^{p−1}(px+k)^(−2) 模 p³ 恒定。",
+  "cue": "平移后按参数的次数逐项消去。",
+  "first_hint": "只看含 x 的项，分别需要什么精度？",
+  "proof": "记 S_j=∑_{k=1}^{p−1}k^(−j)。逐项用 (1+t)^(−2)≡1−2t+3t²，t=px/k，乘回分母即验模 p³ 成立。故原和同余 S₂−2pxS₃+3p²x²S₄。后两项由 S₃≡0 (mod p²) 与 S₄≡0 (mod p) 消去。",
+  "boundary": "一次项所需精度高于二次项。",
+  "next_prompt": "为何 p=5 时这个论证停住？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "局部展开",
+    "系数消去"
+  ]
+}

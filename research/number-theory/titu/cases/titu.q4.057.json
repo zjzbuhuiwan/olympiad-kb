@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.057",
+  "source_position": "titu.q4.057",
+  "statement_paraphrase": "正整数 a，记 x_n=∑_{k=0}^n C(n,k)^a。若 n 的 p 进制位为 nᵢ，证 x_n≡∏x_{nᵢ} (mod p)，p 为素数。",
+  "cue": "连权重也逐位分解。",
+  "first_hint": "不合位条件的项贡献多少？",
+  "proof": "只留各位 kᵢ≤nᵢ 的项。每项模 p 为 ∏C(nᵢ,kᵢ)^a，在各位独立求和即为所求乘积。",
+  "boundary": "正指数保证零项仍为零。",
+  "next_prompt": "权重换成各位之和还能直接相乘吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "Lucas定理",
+    "乘法原理"
+  ]
+}

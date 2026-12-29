@@ -1,0 +1,29 @@
+{
+  "id": "titu.e2.090",
+  "source_position": "titu.e2.090",
+  "statement_paraphrase": "是否存在整系数三元多项式，它在正整数三元组上的值域恰为全体非平方整数（包括负整数，0是平方）？",
+  "cue": "先让解的第一坐标模 z 余1，再让非零残差只产生负数。",
+  "first_hint": "把 z 当作正目标值。如果用一个整数 R 表示方程的残差，怎样使 R≠0 时输出一定为负？",
+  "proof": "按纸页84的整数题面，答案为是。设 t=x−1，R=2t+zt²−y²，取 P=z(1−2R²)。若 R≠0，则 P≤−z；取 x=y=1 得 R=−1，遍历全部负整数。若 R=0，则 (1+zt)²−zy²=1，因 y>0，z 不可能为平方，且 P=z。反之对任意正非平方 z，取正解 u²−zv²=1。把 u+v√z 平方，常数项 u²+zv²=1+2zv² 恰模 z 余1。故取 t=2v²，x=t+1，y=2uv 即得 R=0。两支都不取0。另附纸页84–85的正整数范围解。取 P=z²(x²−zy²−1)²+z。非平方正整数 z 有正 Pell 解，故能取值 z。若 T=∣z(x²−zy²−1)∣ 非零，则 T≥z，故 T²<P<(T+1)²。若 T=0，则 x²−zy²=1，z 不可能为平方，否则两个正平方相差1。",
+  "boundary": "正整数输入不限制多项式输出的符号。教材式仅覆盖正非平方数；补充式中 y>0 排除平凡 Pell 解。",
+  "next_prompt": "为什么要把任意一个 Pell 解平方一次？为什么 t 取 x−1 而不取 x？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "Pell方程",
+    "平方间隙",
+    "多项式构造",
+    "符号控制"
+  ],
+  "review": {
+    "printed_pages": [
+      84,
+      85
+    ],
+    "printed_claim": "题面写整数，书中构造的值始终为正。",
+    "correction": "分开列出正整数范围的教材解和覆盖所有非平方整数的补充解。",
+    "status": "ai_checked_not_independent"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "titu.q5.024",
+  "source_position": "titu.q5.024",
+  "statement_paraphrase": "求整数 k 使有无穷多个正整数 n 满足 n+k 不整除 C(2n,n)。",
+  "cue": "主动把除数做成2的高次幂。",
+  "first_hint": "若 n+k=2^h，n 的二进制中会有多少个1？",
+  "proof": "k=1 时 C(2n,n)/(n+1)=C(2n,n)−C(2n,n−1) 为整数。其余 k 取大 h，n=2^h−k。由 Kummer，2进赋值为 n+n 的进位数，恰为 n 的二进制数码和。k≥2 时低 h 位不全是1且无更高位，故小于 h。k≤0 时数码和为1加上 −k 的数码和，最终也小于 h。故恰有 k≠1。",
+  "boundary": "不能把熟悉 Kummer 与主动选出 n+k 为2幂混为同一步。",
+  "next_prompt": "为何恰好 k=1 时低位全是1？",
+  "annotation_origin": "ai_review_after_teacher_discussion",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "Kummer",
+    "库默尔定理",
+    "进位",
+    "二进制",
+    "组合数"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.098",
+  "source_position": "titu.e1.098",
+  "statement_paraphrase": "求 n≥2，使1至 n 有一个排列，所有非空前缀和构成模 n 的完全剩余系。",
+  "cue": "步长 n 模 n 不动，必须安排它的位置。",
+  "first_hint": "若 n 放在第二个或更后，会出现什么重复？",
+  "proof": "n 只能放首位，故首和余0，末和 n(n+1)/2 不可余0，故 n 偶。反之排列取 n,1,n−2,3,n−4,5,…,2,n−1，亦即奇位取 n−i+1，偶位取 i−1。第 2k+1 个和余 −k，第 2k 个和余 k，合起来恰遍历全部余数。",
+  "boundary": "空前缀不计，否则首和已重复。",
+  "next_prompt": "为什么步长交替正负能覆盖两端？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

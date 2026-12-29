@@ -1,0 +1,19 @@
+{
+  "id": "titu.q2.038",
+  "source_position": "titu.q2.038",
+  "statement_paraphrase": "递增正整数等差列 a₁,…,a_n 的首项与公差 d 互素。证 ∏a_i∣(n−1)!lcm(a₁,…,a_n)。",
+  "cue": "从连续整数移到等差列并消去公差幂。",
+  "first_hint": "把例2.105中的连续分母缩放成公差 d，会多出什么幂？",
+  "proof": "由部分分式恒等式，在 (n−1)!/∏_{i=1}^n(X+i) 的展开中代 X=a₁/d−1，再除 d，得 d^(n−1)(n−1)!/∏a_i=Σ_{i=1}^n(−1)^(i−1)C(n−1,i−1)/a_i。右边乘 L=lcm(a_i) 为整数，故 ∏a_i∣d^(n−1)(n−1)!L。因每项与 d 互素，消去 d 的幂即可。",
+  "boundary": "若不互素，2,4 两项已有 8 不整除 4。",
+  "next_prompt": "为什么缩放后的多余因子能全部消去？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "部分分式",
+    "等差数列",
+    "互素消去"
+  ]
+}

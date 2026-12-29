@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.014",
+  "source_position": "titu.e1.014",
+  "statement_paraphrase": "证明对 n≥1，1981ⁿ 的十进制数码和不小于19。",
+  "cue": "模9只能筛到1、10、19等候选。",
+  "first_hint": "为什么要先从原数减掉1，再看模11？",
+  "proof": "令 N=1981ⁿ。因1980被9与11整除，N 在两模下都余1。个位为1且 N>1，数码和大于1。若和为10，N−1 无借位，数码和为9。其奇偶位数字和之差是11的倍数且绝对值不超过9，只能为零，这与总和为奇数矛盾。故至少19，n=1可达。",
+  "boundary": "只用模9排不掉10。",
+  "next_prompt": "若末位为0，减一后哪一句不再成立？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

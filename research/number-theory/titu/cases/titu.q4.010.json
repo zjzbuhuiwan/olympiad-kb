@@ -1,0 +1,19 @@
+{
+  "id": "titu.q4.010",
+  "source_position": "titu.q4.010",
+  "statement_paraphrase": "求正整数对 (m,n) 满足 2ⁿ+(n−φ(n)−1)!=nᵐ+1。",
+  "cue": "把阶乘是否消失反译成 n 的大小限制。",
+  "first_hint": "当最小素因子 p 已落在阶乘里，余下同余会怎样？",
+  "proof": "阶乘有定义需 n>1。令 p 为最小素因子，n−φ(n)≥n/p。若 p≤n−φ(n)−1，得 p∣2ⁿ−1，不可能，因 p=2 时显然，否则阶整除 gcd(n,p−1)=1。故 n≤p²，只能为 p 或 p²。前者 2ᵖ=pᵐ，得 (2,2)。后者 2^(p²)+(p−1)!=p^(2m)+1，p≥5 时两边模4不同。p=3 得 9ᵐ=513 不合，p=2 得 (2,4)。两解均成立。",
+  "boundary": "阶乘的下标差1影响边界 n=p²。",
+  "next_prompt": "怎样从 p 未落入阶乘反推 n 的形状？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "最小素因子",
+    "欧拉函数",
+    "阶乘"
+  ]
+}

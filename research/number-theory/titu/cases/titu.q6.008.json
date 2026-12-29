@@ -1,0 +1,18 @@
+{
+  "id": "titu.q6.008",
+  "source_position": "titu.q6.008",
+  "statement_paraphrase": "正整数 p,q 互素，求从 k=0 到 pq−1 的 (−1)^(⌊k/p⌋+⌊k/q⌋) 之和。",
+  "cue": "先利用反射，再把交错和分离。",
+  "first_hint": "先看反射 k↦pq−1−k 会不会翻转符号。",
+  "proof": "pq 偶时 p+q 奇，两个取整之和在反射后变为 p+q−2 减原值，故相消得0。pq 奇时两个商的和模2等于两余数之和。余数对恰遍历矩形，和分成两个长度为奇数的交错和之积，得1。",
+  "boundary": "奇偶决定商的奇偶能否用余数表达。",
+  "next_prompt": "奇偶两个分支各在哪里用到互素性？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "反射",
+    "余数分离"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.q5.020",
+  "source_position": "titu.q5.020",
+  "statement_paraphrase": "0≤k<n，证 n C(n−1,k) 整除 lcm(n,n−1,…,n−k)。",
+  "cue": "保留区间长度和最大层两个参数。",
+  "first_hint": "长度 k+1 的区间每层至多多出几项？",
+  "proof": "令 u 为区间内最大的 p 进赋值。积 n…(n−k) 在第 j≤u 层至多计入 1+⌊k/p^j⌋ 次，故总赋值至多 u+v_p(k!)。除以 k! 后恰得所求上界。",
+  "boundary": "层数在 u 处截止，不能无穷叠加1。",
+  "next_prompt": "一般区间中谁承担多出来的那一层？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "分层计数",
+    "最小公倍数"
+  ]
+}

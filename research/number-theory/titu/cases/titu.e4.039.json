@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.039",
+  "source_position": "titu.e4.039",
+  "statement_paraphrase": "正整数 a,b,c 使 (a²+b²+c²)/(ab+bc+ca) 是整数。证它不是3的倍数。",
+  "cue": "从平方的赋值奇偶强迫两处同时出现同一个素因子。",
+  "first_hint": "若商是 3n，配成和的平方后，新因子模3余几？",
+  "proof": "约掉三数公因子。若商为 3n，则 (a+b+c)²=(3n+2)(ab+bc+ca)。在 3n+2 中必有某素数 p≡2 (mod 3) 出现奇数次，否则积余1。于是 p∣a+b+c，且由次数奇偶 p∣ab+bc+ca，消去 c 得 p∣a²+ab+b²，强迫 p 同时整除 a,b,c，矛盾。",
+  "boundary": "只找到 p 而未保证奇数次，不能推出它也整除第二个因子。",
+  "next_prompt": "如果这个 p 是2，二次型的结论还成立吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "本原化",
+    "奇偶赋值",
+    "二次型"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.033",
+  "source_position": "titu.e4.033",
+  "statement_paraphrase": "对整数 a,b，证 b²+2 不整除 2a²−1。",
+  "cue": "线性组合既消常数又配成平方和。",
+  "first_hint": "怎样把两个常数消掉，留下两平方和？",
+  "proof": "若整除，则 b 奇，b²+2 含 4k+3 型素因子 p。故 p∣(b²+2)+2(2a²−1)=b²+(2a)²，推出 p∣b，与 p∣2 矛盾。",
+  "boundary": "限制来自两个式子的组合，单看 b²+2 不能排除这些素数。",
+  "next_prompt": "乘2同时解决了哪两个问题？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "平方和",
+    "消元",
+    "素因子"
+  ]
+}

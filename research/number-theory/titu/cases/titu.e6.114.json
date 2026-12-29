@@ -1,0 +1,19 @@
+{
+  "id": "titu.e6.114",
+  "source_position": "titu.e6.114",
+  "statement_paraphrase": "对 n>1 求 x^(n−1)≡1 模 n 的根数。",
+  "cue": "二幂处分开使用奇偶互斥。",
+  "first_hint": "指数 n−1 与 n 的所有素因子互素。",
+  "proof": "答案为 ∏_{p∣n}gcd(p−1,n−1)。奇素幂 p^a 下由例6.112 和原根存在性，根数为 gcd(φ(p^a),n−1)=gcd(p−1,n−1)。若2∣n，奇次幂等于1迫使阶为1，因为二幂模数下阶为2的幂。根数相乘。",
+  "boundary": "二幂模数不能一概使用原根。",
+  "next_prompt": "为什么所有素因子的指数都从答案中消失？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "中国剩余定理",
+    "原根",
+    "局部计数"
+  ]
+}

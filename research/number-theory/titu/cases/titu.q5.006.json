@@ -1,0 +1,19 @@
+{
+  "id": "titu.q5.006",
+  "source_position": "titu.q5.006",
+  "statement_paraphrase": "求 f 从有理数到非负实数，恰在0处取0，完全积性且 f(x+y)≤max(f(x),f(y))。",
+  "cue": "用函数不等式排除第二个非平凡素数。",
+  "first_hint": "有可能两个互素整数的函数值都小于1吗？",
+  "proof": "f(1)=f(−1)=1，逐次加1得整数上 f≤1。若非零整数上恒1，则非零有理数上恒1。否则存在素数 p 使 f(p)=c<1。若与 p 互素的整数 u 也有 f(u)<1，用贝祖等式把1写成 p 与 u 的整数线性组合即矛盾。故非零有理数上 f(x)=c^v_p(x)，其中0<c<1。两类均另设 f(0)=0，由赋值性质验证。",
+  "boundary": "分母会使赋值为负，不能把整数上的上界推广到全体有理数。",
+  "next_prompt": "为何只有一个素数可能被压低？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "函数方程",
+    "贝祖等式",
+    "赋值"
+  ]
+}

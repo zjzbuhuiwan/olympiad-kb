@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.011",
+  "source_position": "titu.q3.011",
+  "statement_paraphrase": "正整数 n 的所有内部组合数均能被 n 整除，问是否必为素数。",
+  "cue": "从合数本身取一个素因子作组合数的下标。",
+  "first_hint": "若 p 是 n 的真素因子，约去 C(n,p) 中的 n 后分母还有什么？",
+  "proof": "须限定 n>1。合数 n 取素因子 p<n，则 C(n,p)/n=(n−1)…(n−p+1)/p!，分子无 p 因子，分母有 p 因子，不可能为整数。若 n 为素数，用 kC(n,k)=nC(n−1,k−1) 即知性质成立。",
+  "boundary": "原文只写正整数，n=1 时内项为空，构成例外。",
+  "next_prompt": "为什么不能一律选 k=2？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "组合数",
+    "素因子",
+    "反证"
+  ]
+}

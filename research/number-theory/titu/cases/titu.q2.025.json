@@ -1,0 +1,19 @@
+{
+  "id": "titu.q2.025",
+  "source_position": "titu.q2.025",
+  "statement_paraphrase": "求使 m+1/(np)、n+1/(pm)、p+1/(mn) 均为整数的正有理三元组 (m,n,p)。",
+  "cue": "先为三个变量的乘积单独造方程。",
+  "first_hint": "设 t=mnp，把三个整数相乘，能得到关于 t 的什么方程？",
+  "proof": "令乘积为正整数 K，则 (t+1)³=Kt²。展开得首一整系数方程，常数项为1，故正有理根只能为1。于是三个条件等价于 2m,2n,2p 为正整数且积为8。无序分解为 (1,1,8),(1,2,4),(2,2,2)。各坐标除以2并任意排列即全部解，反之成立。",
+  "boundary": "首一只给整数性，还须用常数项把 t 压到1。",
+  "next_prompt": "为何乘积比直接相加更能消去三个变量？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "有理根定理",
+    "对称性",
+    "乘积代换"
+  ]
+}

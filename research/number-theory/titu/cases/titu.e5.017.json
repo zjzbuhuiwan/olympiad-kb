@@ -1,0 +1,19 @@
+{
+  "id": "titu.e5.017",
+  "source_position": "titu.e5.017",
+  "statement_paraphrase": "九个不同整数 d_i 固定，证对充分大 x，∏(x+d_i) 有大于20的素因子。",
+  "cue": "每个大数必须由某个足够大的素数幂支撑。",
+  "first_hint": "20以内有几个素数？如何使每个数选出的素数幂超过所有固定差？",
+  "proof": "取 D=最大的两两距离，令所有 x+d_i>D⁸。若只含20以内的八个素数，则每项至少有一个素数幂因子大于 D。按底数分抽屉，两项必同底，较小的那个幂整除两项之差，与非零差的绝对值至多 D 矛盾。",
+  "boundary": "只说两项有同一素因子不够，须让共同的幂超过差。",
+  "next_prompt": "用前 r 个素数代替20以内的素数，需要多少个平移项才可照搬？",
+  "annotation_origin": "ai_review_after_teacher_discussion",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "抽屉原理",
+    "素数幂",
+    "整除与大小"
+  ]
+}

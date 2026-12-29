@@ -1,0 +1,19 @@
+{
+  "id": "titu.e2.102",
+  "source_position": "titu.e2.102",
+  "statement_paraphrase": "两两不同的正整数 x,y,z 满足 lcm(x,y)−lcm(x,z)=y−z，证 x 同时整除 y,z。",
+  "cue": "先取模使两项拥有同一公因数。",
+  "first_hint": "左右两边模 x 看，两个分母还不同吗？",
+  "proof": "由左侧知 x∣y−z，故 gcd(x,y)=gcd(x,z)=d。代回得 (x/d)(y−z)=y−z。因 y≠z，得 x=d，结论成立。",
+  "boundary": "真正需要的相异条件是 y≠z。",
+  "next_prompt": "若先展开两个最小公倍数，怎样察觉分母相同？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "同余",
+    "最小公倍数",
+    "最大公因数"
+  ]
+}

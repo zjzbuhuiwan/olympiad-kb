@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.090",
+  "source_position": "titu.e3.090",
+  "statement_paraphrase": "n≥2 的正因子依次为 d_1<…<d_k。证 S=∑_{i<k}d_i d_{i+1}<n²，求 S∣n² 时的 n。",
+  "cue": "用最小素因子从反向卡住商。",
+  "first_hint": "除以 n²，再把因子反序，分母如何放缩？",
+  "proof": "由互补性 S/n²=∑1/(d_i d_{i+1})≤∑_{i<k}1/[i(i+1)]=1−1/k。若商 n²/S 为整数，它是 n² 的大于1的因子，至少为 d_2。但 S≥n d_{k−1} 使商≤d_2，故 S 只有最后一项，即 n 为素数。反之素数时 S=n。",
+  "boundary": "下界来自商是 n² 的因子，仅为整数还需指出这一点。",
+  "next_prompt": "哪一次放缩的等号才决定答案？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "因子配对",
+    "裂项求和",
+    "最小素因子"
+  ]
+}

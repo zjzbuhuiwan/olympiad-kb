@@ -1,0 +1,27 @@
+{
+  "id": "titu.q4.028",
+  "source_position": "titu.q4.028",
+  "statement_paraphrase": "系数取0至 p−1、次数小于素数 p 的多项式在模 p 上为置换，求最大次数。",
+  "cue": "把双射转成已知输出和。",
+  "first_hint": "把全部输出加起来。",
+  "proof": "奇素数时总和为0，又等于 p−1 次项系数的相反数，故至多 p−2。X^(p−2) 在非零类上取逆且固定0。p=2 时 X 达到1次。",
+  "boundary": "p=2 时输出和不为零。",
+  "next_prompt": "为何系数的取值范围不能随便删？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "幂和",
+    "逆元"
+  ],
+  "review": {
+    "printed_pages": [
+      414,
+      415
+    ],
+    "printed_claim": "最大次数写作 p−2，证明中用到全部剩余类之和为零。",
+    "correction": "补 p=2 时的置换 X，最大次数为1。",
+    "status": "ai_checked_not_independent"
+  }
+}

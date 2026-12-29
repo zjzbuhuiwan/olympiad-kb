@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.015",
+  "source_position": "titu.e1.015",
+  "statement_paraphrase": "令 Fₙ=2^(2ⁿ)+1。对 n≥1 证 Fₙ 整除 2^Fₙ−2。",
+  "cue": "指数本身也含有费马数的结构。",
+  "first_hint": "先平方 2^(2ⁿ)≡−1，得到哪一个可用周期？",
+  "proof": "模 Fₙ 有 2^(2^(n+1))≡1。由 2ⁿ≥n+1，得 2^(n+1) 整除 2^(2ⁿ)=Fₙ−1。故 2^(Fₙ−1)≡1，再乘2即得。",
+  "boundary": "这里无需 Fₙ 是素数，也未证明所用周期最小。",
+  "next_prompt": "若换成奇数底数，指数的整除性还自动成立吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

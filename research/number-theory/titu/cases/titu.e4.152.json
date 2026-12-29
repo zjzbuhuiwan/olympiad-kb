@@ -1,0 +1,26 @@
+{
+  "id": "titu.e4.152",
+  "source_position": "titu.e4.152",
+  "statement_paraphrase": "对素数 p 令 k=⌊2p/3⌋，考察 ∑_{j=1}^k C(p,j) 是否总被 p² 整除。",
+  "cue": "偶项修正恰好填满尾段。",
+  "first_hint": "除去一个 p，再把偶数项翻号。",
+  "proof": "p=2,3 时和为2,6，均不成立。p>3 时除 p 后模 p 得 ∑(−1)^(j−1)/j=H_k−H_{⌊k/2⌋}，H 为调和和。以 1/(p−j) 替换 −1/j，因 k+⌊k/2⌋=p−1，恰补成 H_{p−1}≡0。",
+  "boundary": "补区间等式在 p=3 失效，p=2 的调和和不消失。",
+  "next_prompt": "为什么三分之二能补齐？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "交错和",
+    "倒数配对"
+  ],
+  "review": {
+    "printed_pages": [
+      227
+    ],
+    "printed_claim": "题面为任意素数，证明只考察模6余1或5的情形。",
+    "correction": "须限制 p>3。p=2 时和为2，p=3 时和为6，均不被 p² 整除。",
+    "status": "ai_checked_not_independent"
+  }
+}

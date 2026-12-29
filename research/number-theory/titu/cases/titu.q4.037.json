@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.037",
+  "source_position": "titu.q4.037",
+  "statement_paraphrase": "若 p=4n+1 为素数，证 nⁿ≡1 (mod p)。",
+  "cue": "由线性关系转到半指数。",
+  "first_hint": "4n≡−1，剩下哪一个幂？",
+  "proof": "4ⁿ=2^((p−1)/2)≡(−1)^((p²−1)/8)=(−1)^n。代入 (4n)ⁿ 即得。",
+  "boundary": "指数 n 的奇偶由 p 模8决定。",
+  "next_prompt": "换成8n+1 会怎样？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉准则",
+    "平方剩余"
+  ]
+}

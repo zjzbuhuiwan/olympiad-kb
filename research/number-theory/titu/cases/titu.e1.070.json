@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.070",
+  "source_position": "titu.e1.070",
+  "statement_paraphrase": "证 343 | 2^147−1。",
+  "cue": "模数是7³，找接近1的小次幂。",
+  "first_hint": "先让底数变成1+7，指数里还剩几个7？",
+  "proof": "2^147=(1+7)^49。一次项49·7，二次项 C(49,2)·7² 也含7³，更高项自动含7³。去掉常数即得。",
+  "boundary": "二次项不自动消失，需检查系数。",
+  "next_prompt": "若只剩指数7，能保住几层？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

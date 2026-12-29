@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.052",
+  "source_position": "titu.q3.052",
+  "statement_paraphrase": "n>1 时求 ∑_{d∣n}(−1)^(n/d)φ(d)。",
+  "cue": "只修正含全部二次幂的因子。",
+  "first_hint": "负号恰落在哪些含完整二幂的 d 上？",
+  "proof": "n 奇时全负，故为−n。若 n=2^k m，k≥1，m 奇，负项的因子 d=2^k e，e∣m。结果为 n−2φ(2^k)∑_{e∣m}φ(e)=n−2^k m=0。",
+  "boundary": "符号由商而非 d 决定。",
+  "next_prompt": "为何不能只按 d 奇偶分组？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉函数",
+    "二进赋值",
+    "奇偶分层"
+  ]
+}

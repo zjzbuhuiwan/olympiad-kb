@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.046",
+  "source_position": "titu.q3.046",
+  "statement_paraphrase": "证明偶数 n 是完全数 σ(n)=2n 当且仅当 n=2^(p−1)(2^p−1)，其中 2^p−1 为素数。",
+  "cue": "由因子和逼迫奇部只有两个因子。",
+  "first_hint": "先提出全部二次幂，再比较奇部与它的因子和。",
+  "proof": "写 n=2^k m，k≥1，m 奇。设 M=2^(k+1)−1，则 Mσ(m)=(M+1)m，故 m=Mt，σ(m)=m+t。若 t>1，1,t,m 三个不同因子的和已超出，故 t=1，σ(m)=m+1，m=M 是素数。取 p=k+1。反之由互素积性直接有 σ(n)=(2^p−1)2^p=2n。",
+  "boundary": "只讨论偶完全数。",
+  "next_prompt": "若 p 合数，2^p−1 为何不能是素数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "完全数",
+    "因子和",
+    "互素分解"
+  ]
+}

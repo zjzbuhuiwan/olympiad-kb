@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.009",
+  "source_position": "titu.q3.009",
+  "statement_paraphrase": "证 n≥1 时 (5^(5n)−1)/(5ⁿ−1) 为合数。",
+  "cue": "先按底数是否为平方拆分，再用平方差。",
+  "first_hint": "奇数 n 时，令 X=5ⁿ，5X 是什么？",
+  "proof": "偶数 n 令 x=5^(n/2)，原商为 (x⁵−1)/(x−1) 与 (x⁵+1)/(x+1) 之积，二者均大于1。奇数 n 令 X=5ⁿ，原商等于 (X²+3X+1)²−5X(X+1)²。因 √(5X)≤X，较小的整数因子至少为2X+1。",
+  "boundary": "奇数分支需检查 5X 为平方，并排除分解出1。",
+  "next_prompt": "与例3.7相比，补成平方的项变成了哪一项？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "因式分解",
+    "奇偶分类",
+    "平方差"
+  ]
+}

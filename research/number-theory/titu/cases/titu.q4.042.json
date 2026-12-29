@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.042",
+  "source_position": "titu.q4.042",
+  "statement_paraphrase": "n 为正整数，a 是 36n⁴−8n²+1 的正约数且5∤a，证 a 模20余1或9。",
+  "cue": "设计共享分母的两种配方。",
+  "first_hint": "给同一式子找两种平方表示。",
+  "proof": "原式=(6n²−1)²+(2n)²=(6n²+1)²−5(2n)²。任一 p∣a 为奇素因子且不除2n，故−1 与5均为平方，p 模4余1且模5余±1，乘积亦然。",
+  "boundary": "约数按正约数理解。",
+  "next_prompt": "两次配方各锁定哪个模数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "双重配方",
+    "二次互反律"
+  ]
+}

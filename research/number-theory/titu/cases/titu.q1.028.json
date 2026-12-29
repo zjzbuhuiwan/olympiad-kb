@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.028",
+  "source_position": "titu.q1.028",
+  "statement_paraphrase": "设整数 a、b、c 满足 (a+b+c)∣(a²+b²+c²)。证明有无穷多个正整数 n 使 (a+b+c)∣(a^n+b^n+c^n)。",
+  "cue": "从以 a、b、c 为根的三次多项式得到幂和递推，利用奇偶性处理因子 2。",
+  "first_hint": "设 S=a+b+c、T=ab+bc+ca，已知 S∣2T，当 S 为偶数时能从幂和中找到一个因子 2 吗？",
+  "proof": "记 P_m=a^m+b^m+c^m（m≥1），S=P₁，T=ab+bc+ca，U=abc。先按通常的非零除数约定取 S≠0。由 S²=P₂+2T 和 S∣P₂ 得 S∣2T。展开 (x−a)(x−b)(x−c)=x³−Sx²+Tx−U。分别取 x=a、b、c，把等式两边乘 x^m 后相加，左侧均为 0，故 P_{m+3}=SP_{m+2}−TP_{m+1}+UP_m。若 S 为奇数，则 S∣2T 推出 S∣T。若 S 为偶数，因任意整数 x 及正整数 j 满足 x^j≡x (mod 2)，故 P_{m+1}≡S≡0 (mod 2)，从而 TP_{m+1}=(2T)(P_{m+1}/2) 也被 S 整除。于是两种情形下都有 P_{m+3}≡UP_m (mod |S|)。由 S∣P₁ 及 S∣P₂ 归纳得到 S∣P_{3r+1} 且 S∣P_{3r+2}，对每个整数 r≥0 成立，已给出无穷多个指数。",
+  "boundary": "不能无条件从 S∣2T 约去 2。若采用允许 0∣0 的整除定义，S=0 时由题设 P₂=0，故 a=b=c=0，结论对一切正整数 n 成立。",
+  "next_prompt": "当 S≠0 时，能否用同一个递推式求出 P_{3r} 模 |S| 的余数表达式？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

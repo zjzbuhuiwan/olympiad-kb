@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.141",
+  "source_position": "titu.e4.141",
+  "statement_paraphrase": "对正整数 n 和素数 p，证 C(n,p)≡⌊n/p⌋ (mod p)。",
+  "cue": "选单个非零位读取数字。",
+  "first_hint": "下标 p 在哪一位为1？",
+  "proof": "p 进制下标仅第二位为1，卢卡斯分解只留下 n 的第二位，即所求余数，n<p 也成立。",
+  "boundary": "取的是商的个位。",
+  "next_prompt": "下标换成 p² 读哪一位？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "Lucas定理",
+    "数位"
+  ]
+}

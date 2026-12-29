@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.117",
+  "source_position": "titu.e3.117",
+  "statement_paraphrase": "f(n) 数把 n>1 写成若干个大于1的整数乘积的无序分拆，含单项。证任一素因子 p 都有 f(n)≤n/p。",
+  "cue": "寻找能被 φ 吸收的归纳界。",
+  "first_hint": "从分拆中剥掉一个含最大素因子 P 的因子。",
+  "proof": "约定 f(1)=1。对 n 强归纳，P 为最大素因子，选最小的含 P 的块删去，剩余积 k∣n/P，由 k 与剩余分拆可复原。故 f(n)≤∑_{k∣n/P} f(k)。k>1 时归纳给 f(k)≤k/P(k)≤φ(k)，后一式因 ∏_{p∣k}(1−1/p)≥∏_{i=2}^{P(k)}(1−1/i)=1/P(k)。故和≤∑φ(k)=n/P≤n/p。",
+  "boundary": "空分拆对应 k=1，删块规则固定以免歧义。",
+  "next_prompt": "为何不能对每个 k 都直接用 k 作界？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "强归纳",
+    "乘法分拆",
+    "欧拉函数"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.031",
+  "source_position": "titu.e3.031",
+  "statement_paraphrase": "在开区间 (1,(2n−1)²) 中有 n 个两两互素的整数，证至少一个是素数。",
+  "cue": "把每个合数的最小素因子当作不重复的标签。",
+  "first_hint": "第 n 个素数至少是多少？",
+  "proof": "n=1 时前提不成立。n≥2 若全合成，各自最小素因子不同，最大者至少2n−1（除2外皆奇）。对应合数不小于它的平方，矛盾。",
+  "boundary": "右端点不宜随意纳入，例如 n=2 时4和9。",
+  "next_prompt": "若不要求两两互素，哪一步断掉？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "最小素因子",
+    "抽屉原理",
+    "互素"
+  ]
+}

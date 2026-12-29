@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.041",
+  "source_position": "titu.e4.041",
+  "statement_paraphrase": "判断 712!+1 是否为素数。",
+  "cue": "反向找一个只需补少量尾项的素数。",
+  "first_hint": "向上补几项，能让补出的阶乘模某素数恰为1？",
+  "proof": "719 不被不超过26的素数 2,3,5,7,11,13,17,19,23 整除，故为素数。模719，713 至718的积为 6!=720≡1，故 712!≡718!≡−1。原数大于719，合成。",
+  "boundary": "补奇数项会改变符号，不能只看补出的阶乘大小。",
+  "next_prompt": "719 和 6! 的关系为什么重要？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "威尔逊定理",
+    "补阶乘"
+  ]
+}

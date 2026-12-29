@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.028",
+  "source_position": "titu.e1.028",
+  "statement_paraphrase": "严格递增的正整数列从 n=2002 起有 aₙ | Sₙ₋₁，S 为前缀和。证最终恒有 aₙ=Sₙ₋₁。",
+  "cue": "和式变化可控，把整除商连续写两次。",
+  "first_hint": "下一项商比本项商加1小，这对整数意味着什么？",
+  "proof": "置 xₙ=Sₙ₋₁/aₙ。由 xₙ₊₁aₙ₊₁=(xₙ+1)aₙ 得 xₙ₊₁<xₙ+1，故正整数商不增，最终恒为 k。尾段满足 k(aₙ₊₁−aₙ)=aₙ，故每项可除以 k，整段同除后仍满足此式。反复可知固定尾项被任意 k 的正整数次幂整除，故 k=1。",
+  "boundary": "商稳定只完成一半。",
+  "next_prompt": "若递增放宽为不减，哪一步用不了？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

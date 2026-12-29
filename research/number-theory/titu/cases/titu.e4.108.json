@@ -1,0 +1,27 @@
+{
+  "id": "titu.e4.108",
+  "source_position": "titu.e4.108",
+  "statement_paraphrase": "求 f 从正整数到整数使任意 (m−n)(f(m)−f(n)) 为完全平方数。",
+  "cue": "用等值点生成闭包，再由公因数归一化排除。",
+  "first_hint": "相邻增量是平方。若一对相邻输出模 p 相等会怎样？",
+  "proof": "常数显然。若相邻输出相同，任一异值点到两点的距离之积为平方，违反正相邻整数互素且不可能同为平方。故增量全正。除去增量公因数（平方），平移后条件保留。若某增量大于1，取其素因子 p。距离 p 迫使输出模 p 周期。相邻两点所在等值类 S 含两个不同类，p=2 已满。奇 p 取最小正非平方 t，则 t−1 是平方。任取不同 u,v∈S，w=u+t(v−u) 也在 S，否则两组平方条件相乘迫使 t(t−1) 是平方。于是 S 经平移含0并对 t,1−t 数乘封闭，有限故也对逆乘封闭，故对加法封闭，遍历全域。所有增量含 p 矛盾。还原得 f(n)=a²n+b，a,b 为整数，代回成立。",
+  "boundary": "零增量及 p=2 均须单列。",
+  "next_prompt": "如何把加权平均变成加法？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "归一化",
+    "等值类",
+    "闭包"
+  ],
+  "review": {
+    "printed_pages": [
+      209
+    ],
+    "printed_claim": "讨论相邻差含素因子时选取非平方剩余。",
+    "correction": "先排除零增量，再单列 p=2，此时两个相邻类已经占满全部剩余类。",
+    "status": "ai_checked_not_independent"
+  }
+}

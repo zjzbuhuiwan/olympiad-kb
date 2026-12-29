@@ -1,0 +1,19 @@
+{
+  "id": "titu.e6.072",
+  "source_position": "titu.e6.072",
+  "statement_paraphrase": "m,k≥0，若 p=2^(2^m)+1 为素数，求 2 模 p^(k+1) 的阶。",
+  "cue": "用因子恰为整个数锁定初始精度。",
+  "first_hint": "与例6.61 相比，现在整个费马数就是 p。",
+  "proof": "因 2^(2^m)≡−1，模 p 阶为 2^(m+1)。首个幂差等于 (p−1)²−1=p(p−2)，恰含一个 p。提升 k 层得 2^(m+1)p^k。",
+  "boundary": "m=0,1 直接按相同的幂差验证，不依赖例6.61 的 n>1。",
+  "next_prompt": "若只说 p 为素因子，哪一步失效？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "费马数",
+    "阶",
+    "升幂"
+  ]
+}

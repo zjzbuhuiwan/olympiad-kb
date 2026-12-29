@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.012",
+  "source_position": "titu.e6.012",
+  "statement_paraphrase": "求模 n 的 x²≡−1 的解数。",
+  "cue": "相乘时区分零解数和一解。",
+  "first_hint": "先排除4与模4余3的素数。",
+  "proof": "若 4∣n 或有素因子 p≡3 模4，则无解。否则每个奇素因子下有两个根且导数 2x 非零模 p，分别唯一提升。因子2若存在仅有一根，故共 2^s 解，s 为不同奇素因子数。",
+  "boundary": "模2有解不能推到模4。",
+  "next_prompt": "为什么每个奇素数的指数不影响解数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "单根提升",
+    "局部计数"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.019",
+  "source_position": "titu.e6.019",
+  "statement_paraphrase": "证对 n>1，Σ_{1≤k≤n,gcd(k,n)=1}gcd(n,k−1)=φ(n)τ(n)，τ 为约数个数。",
+  "cue": "把公因数拆成所有约数的权重再换序。",
+  "first_hint": "将最大公因数改写为约数权重的和。",
+  "proof": "用 g=Σ_{e∣g}φ(e) 展开。固定 e∣n，需数 k≡1 模 e 的单位。每个 p^a∥n，若 p^b∥e 且 b>0，有 p^(a−b) 种，否则有 φ(p^a) 种。乘得 φ(n)/φ(e)。每个 e 加权后贡献相同的 φ(n)。",
+  "boundary": "条件 k≡1 模 e 不保证与整个 n 互素。",
+  "next_prompt": "为什么各约数的贡献恰好相等？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "换序",
+    "积性"
+  ]
+}

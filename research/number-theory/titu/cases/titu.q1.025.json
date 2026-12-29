@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.025",
+  "source_position": "titu.q1.025",
+  "statement_paraphrase": "设 n 为正整数，k>1 为整数，a₁，…，a_n 为整数。若对每个 i=1，…，k−1 都有 Σ_{j=1}^n j^i a_j=0，证明 k!∣Σ_{j=1}^n j^k a_j。",
+  "cue": "用连续 k 个整数的积代替 k 次幂，由已知条件消去低次项。",
+  "first_hint": "哪个首一 k 次多项式在正整数处总是 k! 的倍数，并且常数项为 0？",
+  "proof": "令 F(x)=x(x−1)⋯(x−k+1)。它是首一 k 次整系数多项式且 F(0)=0，故 x^k−F(x)=Σ_{i=1}^{k−1} c_i x^i，其中 c_i 为整数。依次代入 x=j，乘以 a_j 后求和，得 Σ_{j=1}^n a_j[j^k−F(j)]=Σ_{i=1}^{k−1}c_i Σ_{j=1}^n j^i a_j=0。若 j≥k 则 F(j)=k!C(j,k)，若 1≤j<k 则乘积含零因子，F(j)=0。因此 Σ_{j=1}^n j^k a_j=k!Σ_{j=k}^n C(j,k)a_j，右侧为 k! 的倍数，n<k 时右端按空和为 0。",
+  "boundary": "原书第344页线性组合中的系数下标有误，低次幂应一一对应 c₁ 至 c_{k−1}。题设没有给出 Σa_j=0，故不能引入常数项。",
+  "next_prompt": "把已知条件中每个和为 0 弱化为每个和都是 k! 的倍数，结论还成立吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

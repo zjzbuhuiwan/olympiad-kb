@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.137",
+  "source_position": "titu.e3.137",
+  "statement_paraphrase": "是否存在无限正整数集使任意两个不同元素之和无平方因子？",
+  "cue": "把固定起点保留为每轮的见证。",
+  "first_hint": "新元素和每个旧元素之和是一组线性式，哪个旧点可当见证？",
+  "proof": "存在。从仅有1开始。设已构造有限集含1，对每个旧元 a 考虑 x+a。取 x=1，a≠1 时由归纳条件可行，a=1 时和为2亦可行。例3.136给无穷多个可用 x，取大于所有旧元者加入。反复延拓得无限集。",
+  "boundary": "需要单验 1+1，因为归纳只保证不同元素之和。",
+  "next_prompt": "为何不能随意挑一个已有元素作见证？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "无平方因子",
+    "归纳构造",
+    "筛法"
+  ]
+}

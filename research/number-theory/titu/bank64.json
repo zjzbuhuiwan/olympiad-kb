@@ -1,0 +1,1833 @@
+[
+  {
+    "position": "titu.e2.015",
+    "source_id": "aops:20260823205341837889_10617",
+    "bank": "aops",
+    "source": "International Contests | Tournament Of Towns | 2003 Tournament Of Towns",
+    "question_sha256": "0be73c22d2e8d2d9b1f0149ad484e14a73008dc23705018808566d708d456cdf",
+    "relation": "same",
+    "reason": "100项递增等差数列，问能否两两互素。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e2.048",
+    "source_id": "aops:20260823205341807609_8634",
+    "bank": "aops",
+    "source": "2007 IMO Shortlist | International Contests | IMO Shortlist",
+    "question_sha256": "bc66ba24a142821789bf09285ea93b28ef595255adbf2dd266336eb28b4bb243",
+    "relation": "same",
+    "reason": "每个模数可另选底数，结论为固定整数的 n 次幂。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e2.048",
+    "source_id": "加试:1436",
+    "bank": "数之谜",
+    "source": "IMOSL数论2007第2题",
+    "question_sha256": "d8557fe2d231d3da4abf4f29d35e8d18d9bd718431535d43624cd966c9d390c0",
+    "relation": "same",
+    "reason": "每个模数可另选底数，结论为固定整数的 n 次幂。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 2.9
+  },
+  {
+    "position": "titu.e2.067",
+    "source_id": "加试:2600",
+    "bank": "数之谜",
+    "source": "美国数学奥林匹克2009第6题",
+    "question_sha256": "b589bd4c899538b675b4829472e12a6e1b59a5d005ab1090951705a2f81cbe9a",
+    "relation": "same",
+    "reason": "两个非常数有理数列的差积为整数，结论的除法已要求 r 非零。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 4.4
+  },
+  {
+    "position": "titu.e2.083",
+    "source_id": "aops:20260823205341747764_1862",
+    "bank": "aops",
+    "source": "2011 Romania Team Selection Test | 2011 Contests | AoPS Yearly Contest Collections",
+    "question_sha256": "d8f259cb04cd001adff0e568ef1563c0cb1442abbb064c9062ebd51f2894182e",
+    "relation": "same",
+    "reason": "无穷多 n 的平方加一有差为 n 的两正因数。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e2.090",
+    "source_id": "aops:20260823205341753395_2495",
+    "bank": "aops",
+    "source": "2013 USA Team Selection Test | 2013 Contests | AoPS Yearly Contest Collections",
+    "question_sha256": "161d38bfbf55353d310f92b55480cf058cf0fbc40cc398bfa3dcc73fddf8ae13",
+    "relation": "scope_warning",
+    "reason": "书中 n 为整数，库中为正整数。负数的覆盖要求不可直接删去。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e2.090",
+    "source_id": "加试:2781",
+    "bank": "数之谜",
+    "source": "美国TST2013第6题",
+    "question_sha256": "a4ce853c545a07cc6c460884a750b80714a8ce8b84fc84c8dbc39198929a8a35",
+    "relation": "scope_warning",
+    "reason": "书中 n 为整数，库中为正整数。负数的覆盖要求不可直接删去。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e2.091",
+    "source_id": "aops:20260823205341901536_17907",
+    "bank": "aops",
+    "source": "2005 Taiwan TST Round 1 | TST Round 1 | National and Regional Contests",
+    "question_sha256": "efcd64627487278fb55ce2a3e2373b1c9a1414eb84b22e5c73fb34583dfd212d",
+    "relation": "same",
+    "reason": "无穷多正整数起点，连续三项均为两平方和。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e2.091",
+    "source_id": "aops:20260823205341904628_18243",
+    "bank": "aops",
+    "source": "Thailand TST Selection Test | 2015 Thailand TSTST | National and Regional Contests",
+    "question_sha256": "fce31c4095d622c290fb230933143c42e98b73ed907af9d617e61ad86c409189",
+    "relation": "equivalent",
+    "reason": "库问整数起点。平方和保证非负，去掉零不影响无穷性。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e2.094",
+    "source_id": "aops:20260823205341864961_13779",
+    "bank": "aops",
+    "source": "2003 Germany Team Selection Test | Germany Team Selection Test | National and Regional Contests",
+    "question_sha256": "44685f6a74440c5cac8c5d632cd0e85bcab869efad9d89065b6c71293c7d11ef",
+    "relation": "related",
+    "reason": "倒数和上界由 3/2 放宽至 2。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.e2.099",
+    "source_id": "aops:20260823205341855344_12642",
+    "bank": "aops",
+    "source": "Canada National Olympiad | 1979 Canada National Olympiad | National and Regional Contests",
+    "question_sha256": "90634744a594b35afec4ce6f71cf925caac4a72038d5794260d02e595dfa3f89",
+    "relation": "related",
+    "reason": "仅为四段相邻公倍数倒数和的特例。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.e2.103",
+    "source_id": "aops:20260823205341886912_16230",
+    "bank": "aops",
+    "source": "2007 Junior Balkan Team Selection Tests - Romania | JBMO TST - Romania | National and Regional Contests",
+    "question_sha256": "a44ebc29b7f70b26a548fbf8c14fd105705f023a26e42ca4acb7f8c3bd7e3301",
+    "relation": "same",
+    "reason": "三个两两最小公倍数之和的值域。两处赛事各保留原编号。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e2.103",
+    "source_id": "aops:20260823205341842941_11213",
+    "bank": "aops",
+    "source": "2015 Argentina National Olympiad Level 2 | Argentina National Olympiad - Level 2 | National and Regional Contests",
+    "question_sha256": "d6eee64d2c3e6ef35192f773a61d7df55a256356ce7763c5ad1a26f1c6949267",
+    "relation": "same",
+    "reason": "三个两两最小公倍数之和的值域。两处赛事各保留原编号。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e2.104",
+    "source_id": "aops:20260823205341761019_3380",
+    "bank": "aops",
+    "source": "2016 South African National Olympiad | 2016 Contests | AoPS Yearly Contest Collections",
+    "question_sha256": "389c396d13702169fad5c2b67a82c0e308e77497316e999d55e105c50abe44c0",
+    "relation": "related",
+    "reason": "以 k 为上标差，库还允许组合下标超过上标。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.e2.106",
+    "source_id": "aops:20260823205341888575_16422",
+    "bank": "aops",
+    "source": "Romania EGMO Team Selection Test | 2025 Romania EGMO TST | National and Regional Contests",
+    "question_sha256": "40881e5518484173d0416e03c7d71ba781c8e935b6cbdcfa8ce0cf4620e88195",
+    "relation": "equivalent",
+    "reason": "去掉第零项 1 不改变最小公倍数，等式移项即可。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q2.002",
+    "source_id": "aops:20260823205341891738_16786",
+    "bank": "aops",
+    "source": "Romania Team Selection Test | 1990 Romania Team Selection Test | National and Regional Contests",
+    "question_sha256": "7a2df4553d49f9ea3953acea73ff39484f710de005ca58d87151c9af557b489d",
+    "relation": "scope_warning",
+    "reason": "取整恒等式相同，库未写 x、y 非负，解的取值域需复核。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q2.012",
+    "source_id": "aops:20260823205341745989_1641",
+    "bank": "aops",
+    "source": "2011 Brazil National Olympiad | 2011 Contests | AoPS Yearly Contest Collections",
+    "question_sha256": "c3f2fb9d80962f94a3005df5b1f7eb24e6585db04d32628fab9f06c653b3f75f",
+    "relation": "same",
+    "reason": "2011 个递增正整数，任两数之差为最大公因数。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q2.017",
+    "source_id": "aops:20260823205341748672_1975",
+    "bank": "aops",
+    "source": "2012 Contests | AoPS Yearly Contest Collections | 2012 China Team Selection Test",
+    "question_sha256": "54899dfa68c55103b83295d16e08ac3c24d5844ad8c84f555aff34e0b07ee240",
+    "relation": "same",
+    "reason": "严格递减、整体互素、首项等于循环相邻最大公因数之和，证有限性。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q2.017",
+    "source_id": "加试:3138",
+    "bank": "数之谜",
+    "source": "中国TST2012第10题",
+    "question_sha256": "99312c304006b1234272ac68aec26db94fb673dd07d0bb24f55cbc60f0638026",
+    "relation": "same",
+    "reason": "严格递减、整体互素、首项等于循环相邻最大公因数之和，证有限性。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 3.9
+  },
+  {
+    "position": "titu.q2.021",
+    "source_id": "aops:20260823205341758253_3063",
+    "bank": "aops",
+    "source": "2015 Romania Team Selection Test | 2015 Contests | AoPS Yearly Contest Collections",
+    "question_sha256": "6f1b1ff925b8c9f907020c0c1e7829f7126a6d8c6d9dbbdf1b7c59836daaeaae",
+    "relation": "equivalent",
+    "reason": "库按两直角边从小到大取代表，书按交换后视为同组。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q2.021",
+    "source_id": "aops:20260823205341847851_11776",
+    "bank": "aops",
+    "source": "2000 Bosnia and Herzegovina Team Selection Test | Bosnia Herzegovina Team Selection Test | National and Regional Contests",
+    "question_sha256": "e7cbd8b9cb179aaafcd545b352e4487c87e6ef19c2644a186891fea2e5d1b5a3",
+    "relation": "related",
+    "reason": "库直接给出构造 2 的指定次幂。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.q2.023",
+    "source_id": "aops:20260823205341796631_7420",
+    "bank": "aops",
+    "source": "International Contests | 1971 IMO Longlists | IMO Longlists",
+    "question_sha256": "3e7a325078e28e84585a69b107b73861e018246820a048e72ce738e87a46cbfd",
+    "relation": "equivalent",
+    "reason": "相邻立方差的平方根为相邻平方和。库写成和的平方，零端点平凡。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q2.023",
+    "source_id": "aops:20260823205341818821_9951",
+    "bank": "aops",
+    "source": "International Contests | 2008 Nordic | Nordic",
+    "question_sha256": "d3baacac7d756bffb5b069815b0e0abf0b0f12f55dd38aea946bb249a35ac587",
+    "relation": "related",
+    "reason": "库只要求两平方和，无相邻限制。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.q2.023",
+    "source_id": "aops:20260823205341787595_6407",
+    "bank": "aops",
+    "source": "Hungary-Israel Binational | International Contests | 1996 Hungary-Israel Binational",
+    "question_sha256": "c29e09d7c20b1d025dc3521fd6fa2b9db50f81766230bb091f57d92ba005be8d",
+    "relation": "related",
+    "reason": "库只要求两平方和，无相邻限制。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.q2.024",
+    "source_id": "aops:20260823205341913711_19295",
+    "bank": "aops",
+    "source": "2007 Vietnam National Olympiad | Vietnam National Olympiad | National and Regional Contests",
+    "question_sha256": "afd4bfb1a6d0c744d86e314e1f98e5cc40e221fd5aa60fdaa93b2280d5e9194f",
+    "relation": "same",
+    "reason": "两个分母及结论中的 y 的44次幂一致。保留原字样。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q2.025",
+    "source_id": "aops:20260823205341775620_5045",
+    "bank": "aops",
+    "source": "2006 Balkan MO | International Contests | Balkan MO",
+    "question_sha256": "551d49713d0024ffae9557707abb0787c8b2ab934d4c49d23f750f507392a42c",
+    "relation": "same",
+    "reason": "正有理三元组，三个循环式同时为整数。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q2.031",
+    "source_id": "aops:20260823205341752393_2378",
+    "bank": "aops",
+    "source": "2013 Contests | 2013 Korea National Olympiad | AoPS Yearly Contest Collections",
+    "question_sha256": "01949e6c6e0fc07ae127cbf8550a444fed4600c5a7c3bb58986a4e8855f9f412",
+    "relation": "same",
+    "reason": "函数定义域按正整数，最小公倍数与函数值最大公因数相乘。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q2.032",
+    "source_id": "aops:20260823205341815693_9570",
+    "bank": "aops",
+    "source": "Kvant 2024 | International Contests | Kvant Problems",
+    "question_sha256": "0148797336dd426580087f09d38e8f54ccd39fa0e9d16573a74e8dd370ac59ac",
+    "relation": "equivalent",
+    "reason": "首尾最小公倍数相等即整段恒定，反向取首尾，短段可由长段截取。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q2.032",
+    "source_id": "aops:20260823205341892048_16821",
+    "bank": "aops",
+    "source": "Romania Team Selection Test | 1995 Romania Team Selection Test | National and Regional Contests",
+    "question_sha256": "022b5c0a77dee354155199b377f8b7911fcd2dcb75dd02e70da131c264c81c4b",
+    "relation": "contains",
+    "reason": "库中第一问是任意长常值段，第二问另求严格递增段。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q2.036",
+    "source_id": "aops:20260823205341851409_12180",
+    "bank": "aops",
+    "source": "1998 Brazil Team Selection Test | Brazil Team Selection Test | National and Regional Contests",
+    "question_sha256": "fc0216b30f5f4fc7d62c3a513d465cfc1fdf2a8afd9ca7f10419dad22182da1e",
+    "relation": "scope_warning",
+    "reason": "库允许首项为1，书中严格大于1，不据此合并评分。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q2.036",
+    "source_id": "aops:20260823205341860486_13254",
+    "bank": "aops",
+    "source": "China Team Selection Test | 2007 China Team Selection Test | National and Regional Contests",
+    "question_sha256": "6aa4f2f1fee480ce16152abf7cca8ea457fd4cace6946bbc0db168a5cc523aa1",
+    "relation": "related",
+    "reason": "库上界为 1.9 倍根号 n 加5，目标不同。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.q2.036",
+    "source_id": "加试:3045",
+    "bank": "数之谜",
+    "source": "中国TST2007第24题",
+    "question_sha256": "02c0208295d95675e0082d89fffc0a27ba341adb2a1be50740abca67d9928f43",
+    "relation": "related",
+    "reason": "库上界为 1.9 倍根号 n 加5，目标不同。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.q2.037",
+    "source_id": "aops:20260823205341893758_17020",
+    "bank": "aops",
+    "source": "Romania Team Selection Test | 2015 Romania Team Selection Tests | National and Regional Contests",
+    "question_sha256": "a0f757d9262c9445d2ff08536b5c7b2cd8f4fae9f3e37d1341ae57b4971314fb",
+    "relation": "related",
+    "reason": "上界有严格性差异，第二问库中只要求最终超过任意常数。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.e3.024",
+    "source_id": "aops:20260823205341807195_8587",
+    "bank": "aops",
+    "source": "International Contests | 2005 IMO Shortlist | IMO Shortlist",
+    "question_sha256": "7888921afb39f790bf15333cd6206960cfb870d4e7caec55554646ebc9bcb738",
+    "relation": "same",
+    "reason": "六数和同时整除两个表达式，证为合数。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e3.024",
+    "source_id": "加试:1423",
+    "bank": "数之谜",
+    "source": "IMOSL数论2005第3题",
+    "question_sha256": "324425b07baac5ee010a3647ad12ec0cb07e8a5c4281c0825fcfb56e52506ac7",
+    "relation": "same",
+    "reason": "六数和同时整除两个表达式，证为合数。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 2.8
+  },
+  {
+    "position": "titu.e3.026",
+    "source_id": "aops:20260823205341806442_8503",
+    "bank": "aops",
+    "source": "2001 IMO Shortlist | International Contests | IMO Shortlist",
+    "question_sha256": "37fe3864d3ef2d5b538b945e252a36d3d609a590dab1ed08039efe0029fb9f0c",
+    "relation": "same",
+    "reason": "25000 以内的 100 个数，两两和互异。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e3.028",
+    "source_id": "加试:1479",
+    "bank": "数之谜",
+    "source": "IMOSL数论2013第3题",
+    "question_sha256": "2827d7f212d75e35d70e2d69e21e7a2049cd7a777b99fddf4d76a89776fb52ef",
+    "relation": "same",
+    "reason": "相邻两个四次式的最大质因数相同，证无穷性。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 3.3
+  },
+  {
+    "position": "titu.e3.032",
+    "source_id": "加试:3564",
+    "bank": "数之谜",
+    "source": "俄罗斯数学奥林匹克2014第21题",
+    "question_sha256": "78a69a0eab7e790091bc8182739d7f771145e4391e5df5dca0a4aabfdecaef8a",
+    "relation": "equivalent",
+    "reason": "库多 n=1，直接代入满足。其余正因子量词一致。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 1.7
+  },
+  {
+    "position": "titu.e3.064",
+    "source_id": "加试:1463",
+    "bank": "数之谜",
+    "source": "IMOSL数论2011第3题",
+    "question_sha256": "439062f07c30bb8f4f1deabda680c9646157d82a706f6b7a0e7012527fd3c98a",
+    "relation": "same",
+    "reason": "正奇指数，整数自映射的差整除幂差，按不同自变量理解。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 3.5
+  },
+  {
+    "position": "titu.e3.065",
+    "source_id": "aops:20260823205341745659_1600",
+    "bank": "aops",
+    "source": "2010 USA Team Selection Test | 2010 Contests | AoPS Yearly Contest Collections",
+    "question_sha256": "86200773134ba647644ea558aeb165b1c184ec17c994ec858b4141b80f66aea2",
+    "relation": "same",
+    "reason": "值列总公因数为1，平移差列总公因数为步长，无穷多步长。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e3.065",
+    "source_id": "加试:2759",
+    "bank": "数之谜",
+    "source": "美国TST2010第1题",
+    "question_sha256": "9cfe52d91b06d63148057fe27e70512dca0fb02dc78b409ab583c70b1b18780f",
+    "relation": "same",
+    "reason": "值列总公因数为1，平移差列总公因数为步长，无穷多步长。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 4.0
+  },
+  {
+    "position": "titu.e3.090",
+    "source_id": "aops:20260823205341794285_7157",
+    "bank": "aops",
+    "source": "IMO | International Contests | 2002 IMO",
+    "question_sha256": "ab54aff3907da91d62ad2027e9035c496773bd20ebe33b409f6f1ce7d266ec37",
+    "relation": "same",
+    "reason": "相邻因数乘积和，上界和整除分类两问齐全。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e3.091",
+    "source_id": "aops:20260823205341751482_2269",
+    "bank": "aops",
+    "source": "2013 China Team Selection Test | 2013 Contests | AoPS Yearly Contest Collections",
+    "question_sha256": "0577ca3fa10893642b5cfc86e239138fca13e49fe84a4203177d5d1c00d19c62",
+    "relation": "same",
+    "reason": "线性因子积在正整数点的素因子重数和恒偶，推出次数偶。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e3.091",
+    "source_id": "加试:3156",
+    "bank": "数之谜",
+    "source": "中国TST2013第10题",
+    "question_sha256": "534a4ded115e8d9cbcd0a5dda1be4aa832b8c61dfb53d255e7513ccd14d23616",
+    "relation": "same",
+    "reason": "线性因子积在正整数点的素因子重数和恒偶，推出次数偶。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 4.7
+  },
+  {
+    "position": "titu.e3.092",
+    "source_id": "加试:2018",
+    "bank": "数之谜",
+    "source": "罗马尼亚大师杯2011第4题",
+    "question_sha256": "55b90b7f9b7489fa87b5e17dc1f6811cc0ae06c06d07a880fdf2a2dc2bb2892c",
+    "relation": "same",
+    "reason": "相邻两项的刘维尔函数同为正一和同为负一两问。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 3.0
+  },
+  {
+    "position": "titu.e3.094",
+    "source_id": "加试:1449",
+    "bank": "数之谜",
+    "source": "IMOSL数论2009第2题",
+    "question_sha256": "b2a805351864d66e505a3092df64e2d279031684509eb0bacc33d6a68d878a0c",
+    "relation": "same",
+    "reason": "平衡数，前50项和全体正整数两问。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 3.3
+  },
+  {
+    "position": "titu.e3.094",
+    "source_id": "aops:20260823205341743568_1345",
+    "bank": "aops",
+    "source": "2010 India IMO Training Camp | 2010 Contests | AoPS Yearly Contest Collections",
+    "question_sha256": "f1ad293caa658b00f43f5e55940b403aae1a4ad56e27e390ad697cf55bee5d34",
+    "relation": "related",
+    "reason": "库改为减号及2010项，涉及零值问题。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.e3.100",
+    "source_id": "aops:20260823205341756802_2895",
+    "bank": "aops",
+    "source": "2015 China Team Selection Test | 2015 Contests | AoPS Yearly Contest Collections",
+    "question_sha256": "4a5bc143c1a10eef5efe29493b2c8fe1c8e0ce10667b949e5f79455e2d4426dc",
+    "relation": "equivalent",
+    "reason": "比较范围多 m=1，其差为0。正整数 n>1 时差为正。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e3.100",
+    "source_id": "加试:3194",
+    "bank": "数之谜",
+    "source": "中国TST2015第18题",
+    "question_sha256": "bcf93a4d5e989849eb559966160b604a3d6b0d7f58a3908e31591405b0a34c87",
+    "relation": "equivalent",
+    "reason": "比较范围多 m=1，其差为0。正整数 n>1 时差为正。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 4.1
+  },
+  {
+    "position": "titu.e3.117",
+    "source_id": "aops:20260823205341754047_2571",
+    "bank": "aops",
+    "source": "2014 Contests | 2014 China Team Selection Test | AoPS Yearly Contest Collections",
+    "question_sha256": "989987936fe50d2c62955b00dd2ae05d734524e4387fbb6e0626123244e1c97d",
+    "relation": "same",
+    "reason": "无序乘法分拆数，对任意素因子给界。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e3.117",
+    "source_id": "加试:3182",
+    "bank": "数之谜",
+    "source": "中国TST2014第18题",
+    "question_sha256": "10e061111572fd323bc9d9ce6222d22b92c122d8501b84bfd916a65697dfe6f1",
+    "relation": "equivalent",
+    "reason": "取最大质因子时右端最小，该一条即蕴含所有，其逆直接。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 4.6
+  },
+  {
+    "position": "titu.e3.120",
+    "source_id": "aops:20260823205341758766_3121",
+    "bank": "aops",
+    "source": "2015 Contests | AoPS Yearly Contest Collections | 2015 USA TSTST",
+    "question_sha256": "4a9283577ada0427b9d674b32c2d1b9aadf299f19c049f19fb90b4ac63d86e11",
+    "relation": "same",
+    "reason": "欧拉函数的某一值至少有2015个正整数原像。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e3.120",
+    "source_id": "加试:2875",
+    "bank": "数之谜",
+    "source": "美国TSTST2015第5题",
+    "question_sha256": "1ba87c98aee08e8d3e428bcb5c2eda438d73d61f60942b470ecce4d95efaccbd",
+    "relation": "same",
+    "reason": "欧拉函数的某一值至少有2015个正整数原像。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 3.9
+  },
+  {
+    "position": "titu.e4.009",
+    "source_id": "aops:20260823205341860211_13220",
+    "bank": "aops",
+    "source": "China Team Selection Test | 2006 China Team Selection Test | National and Regional Contests",
+    "question_sha256": "af478db4af7f74ae2119369fa66df651636928adb907c27d0c0029d1242845bc",
+    "relation": "equivalent",
+    "reason": "库取正 a，书取整数。加 n 的倍数保持同余，故可直接扩展。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e4.009",
+    "source_id": "加试:3024",
+    "bank": "数之谜",
+    "source": "中国TST2006第2题",
+    "question_sha256": "dee8e5c4be75a540d89d87d9a64f5fb29df6d72255703b0df333992135cb8e12",
+    "relation": "equivalent",
+    "reason": "库取正 a，书取整数。加 n 的倍数保持同余，故可直接扩展。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 2.2
+  },
+  {
+    "position": "titu.e4.021",
+    "source_id": "aops:20260823205341807133_8580",
+    "bank": "aops",
+    "source": "International Contests | 2005 IMO Shortlist | IMO Shortlist",
+    "question_sha256": "582e7b7de24655d61acbaa76dd877c86f299c63199784714a20006dc381f411e",
+    "relation": "same",
+    "reason": "对每个正整数指数，前一幂加指数整除后一幂加指数，证底数相同。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e4.021",
+    "source_id": "aops:20260823205341765186_3867",
+    "bank": "aops",
+    "source": "2018 Nepal National Olympiad | 2018 Contests | AoPS Yearly Contest Collections",
+    "question_sha256": "843c92a0fe87d673033b5638c39a2f67ab3deadcc9b38d782834ab1664d3b946",
+    "relation": "same",
+    "reason": "对每个正整数指数，前一幂加指数整除后一幂加指数，证底数相同。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e4.021",
+    "source_id": "加试:1426",
+    "bank": "数之谜",
+    "source": "IMOSL数论2005第6题",
+    "question_sha256": "4c28247175756dc8296dbf316bfcc0db114b4ced421382db3da8e07111d0d6b3",
+    "relation": "same",
+    "reason": "对每个正整数指数，前一幂加指数整除后一幂加指数，证底数相同。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 2.8
+  },
+  {
+    "position": "titu.e4.023",
+    "source_id": "加试:2024",
+    "bank": "数之谜",
+    "source": "罗马尼亚大师杯2012第4题",
+    "question_sha256": "350b401c7733cd247856f45614c7aaec2b9f90f0e791da62daa67688aeb6e70e",
+    "relation": "same",
+    "reason": "双层指数加一的整除与单层指数加一的不整除，无穷多解。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 4.2
+  },
+  {
+    "position": "titu.e4.025",
+    "source_id": "加试:3539",
+    "bank": "数之谜",
+    "source": "俄罗斯数学奥林匹克2013第19题",
+    "question_sha256": "4e9c55c39dfe057a2d05d42b9a0cc9d6d284d82e045422d37230ec3c47e3e39c",
+    "relation": "same",
+    "reason": "前 k 个奇素数之积减一，求哪些 k 能得高次幂。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 3.6
+  },
+  {
+    "position": "titu.e4.025",
+    "source_id": "加试:3532",
+    "bank": "数之谜",
+    "source": "俄罗斯数学奥林匹克2013第11题",
+    "question_sha256": "c0c5f0bcaf89fada5f3b1e922f2af6045a9d03af3084191b920ef8415bf174af",
+    "relation": "related",
+    "reason": "库从2开始，书从3开始，不能借用这一题的分数。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.e4.026",
+    "source_id": "aops:20260823205341860673_13277",
+    "bank": "aops",
+    "source": "China Team Selection Test | 2008 China Team Selection Test | National and Regional Contests",
+    "question_sha256": "d6af10dd1f651933909e6edb426fff48a01c7140b3bec85cd9ebeaf24e68cd7f",
+    "relation": "same",
+    "reason": "欧拉函数次幂和被 n 整除，不同质因子倒数和加倒积为整数。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e4.026",
+    "source_id": "加试:3070",
+    "bank": "数之谜",
+    "source": "中国TST2008第2题",
+    "question_sha256": "e70d88f4c142802af4cbc062314f7e5726a981c7ebecd47c0728600fa18cdcee",
+    "relation": "same",
+    "reason": "欧拉函数次幂和被 n 整除，不同质因子倒数和加倒积为整数。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 2.7
+  },
+  {
+    "position": "titu.e4.037",
+    "source_id": "加试:1470",
+    "bank": "数之谜",
+    "source": "IMOSL数论2012第2题",
+    "question_sha256": "8969c85fdf5cbf89bee69c58e91a13c9721fed77a0ae850f4638c35390c8f216",
+    "relation": "scope_warning",
+    "reason": "库另加 x≤y≤z。x 与另外两元地位不同，不能直接排序。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e4.042",
+    "source_id": "加试:2616",
+    "bank": "数之谜",
+    "source": "美国数学奥林匹克2012第4题",
+    "question_sha256": "6a4eddf65210ab71a68ec5cc6356f988e6e728cd3c62b0d9b304200eaeba66b2",
+    "relation": "same",
+    "reason": "差整除且保持阶乘，求所有正整数自映射。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 3.3
+  },
+  {
+    "position": "titu.e4.051",
+    "source_id": "aops:20260823205341743319_1315",
+    "bank": "aops",
+    "source": "2010 Contests | 2010 China Team Selection Test | AoPS Yearly Contest Collections",
+    "question_sha256": "f7b818eef1cdae3787cf0ee808de1ac703c8349112f9dde20d4c6fb589fa5aab",
+    "relation": "same",
+    "reason": "无界不减序列，充分大且后继合数时控制阶乘加一的全部素因子。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e4.051",
+    "source_id": "加试:3105",
+    "bank": "数之谜",
+    "source": "中国TST2010第17题",
+    "question_sha256": "104885bb0aec7fbe225d5070c17311c2641034da0a419c15676bef6b0dd702db",
+    "relation": "same",
+    "reason": "无界不减序列，充分大且后继合数时控制阶乘加一的全部素因子。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 3.6
+  },
+  {
+    "position": "titu.e4.054",
+    "source_id": "aops:20260823205341807098_8576",
+    "bank": "aops",
+    "source": "International Contests | 2005 IMO Shortlist | IMO Shortlist",
+    "question_sha256": "c557ac0ed96d902be073d8a728e922fac7a77373240781b6febae779259e38df",
+    "relation": "related",
+    "reason": "库要求次数至少二且只求一次，书允许一次且要求无穷多次。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.e4.054",
+    "source_id": "加试:1427",
+    "bank": "数之谜",
+    "source": "IMOSL数论2005第7题",
+    "question_sha256": "bc28156c29bb4958aa4e5b464effeeaca4678954295bea1b081374bb7446c21e",
+    "relation": "related",
+    "reason": "库要求次数至少二且只求一次，书允许一次且要求无穷多次。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.e4.061",
+    "source_id": "aops:20260823205341746475_1701",
+    "bank": "aops",
+    "source": "2011 Contests | 2011 India IMO Training Camp | AoPS Yearly Contest Collections",
+    "question_sha256": "5cf2b685289e718081152ad53a4dc4dcabc9c76376d2fa30a6a081acce9f4eba",
+    "relation": "equivalent",
+    "reason": "改写为七次幂加七非平方，覆盖所有整数。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e4.061",
+    "source_id": "加试:2750",
+    "bank": "数之谜",
+    "source": "美国TST2008第4题",
+    "question_sha256": "ed4495752fc99faf53ac240e5962483fb36307ffce382233cdadf69f9923b448",
+    "relation": "equivalent",
+    "reason": "库取正底数。底数不超过负二时右侧为负，负一及零给6及7，均非平方。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 4.0
+  },
+  {
+    "position": "titu.e4.074",
+    "source_id": "aops:20260823205341742657_1234",
+    "bank": "aops",
+    "source": "2009 USA Team Selection Test | 2009 Contests | AoPS Yearly Contest Collections",
+    "question_sha256": "02541029bb58eb229936178a8583fc83a4660733dbfdede4b709d2bf23e6aa08",
+    "relation": "scope_warning",
+    "reason": "书含素数5，库要求严格大于5，端点不可略。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e4.075",
+    "source_id": "aops:20260823205341740304_961",
+    "bank": "aops",
+    "source": "2009 China Team Selection Test | 2009 Contests | AoPS Yearly Contest Collections",
+    "question_sha256": "18d327037ea7f65af357edf160777ae5b2a6c7c4ba0e11e45c47797c65b930b9",
+    "relation": "equivalent",
+    "reason": "库只问奇素数。素数2只对应正整数1，放大常数即可。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e4.075",
+    "source_id": "加试:3086",
+    "bank": "数之谜",
+    "source": "中国TST2009第21题",
+    "question_sha256": "69c4c2cd57b5f4b32fe91a8daff407db4e2798a7340257b7a020c03618eb7e8b",
+    "relation": "equivalent",
+    "reason": "库只问奇素数。素数2只对应正整数1，放大常数即可。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 4.3
+  },
+  {
+    "position": "titu.e4.116",
+    "source_id": "aops:20260823205341761459_3432",
+    "bank": "aops",
+    "source": "2016 USA TSTST | 2016 Contests | AoPS Yearly Contest Collections",
+    "question_sha256": "3c9154efad24997b0a10149a6c8c3007b0a7c773a87940b2d4569693574c5487",
+    "relation": "same",
+    "reason": "非常数整系数多项式，所有 n≥3 的值域至多为 0.499n。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e4.116",
+    "source_id": "加试:2879",
+    "bank": "数之谜",
+    "source": "美国TSTST2016第3题",
+    "question_sha256": "00ef33519257e84c9da7086b77a0901b792be149d24eadcf0f09bce861aa9939",
+    "relation": "same",
+    "reason": "非常数整系数多项式，所有 n≥3 的值域至多为 0.499n。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 5.1
+  },
+  {
+    "position": "titu.e4.128",
+    "source_id": "加试:2026",
+    "bank": "数之谜",
+    "source": "罗马尼亚大师杯2013第1题",
+    "question_sha256": "939028ad47f29e15131e5f43cec9be83f7d11910b65b97f8b2617dfba40f86e9",
+    "relation": "same",
+    "reason": "倍增加一递推，连续梅森型素数的最大项数。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 3.7
+  },
+  {
+    "position": "titu.e4.156",
+    "source_id": "加试:1467",
+    "bank": "数之谜",
+    "source": "IMOSL数论2011第7题",
+    "question_sha256": "ac861407ec3334238de08b8ada5f2b96e1c05454f094db0196884edd9c0c8547",
+    "relation": "scope_warning",
+    "reason": "书写奇整数，库为奇质数。不能把合数范围默默删去。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e5.015",
+    "source_id": "加试:1450",
+    "bank": "数之谜",
+    "source": "IMOSL数论2009第3题",
+    "question_sha256": "b67440c3891b2d8524a85dea97c12072b70c54e2a75b33121ec0a0f9e6ff3fc2",
+    "relation": "same",
+    "reason": "保差整除非常值函数，值域出现无穷多种质因子。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 3.1
+  },
+  {
+    "position": "titu.e5.017",
+    "source_id": "加试:1462",
+    "bank": "数之谜",
+    "source": "IMOSL数论2011第2题",
+    "question_sha256": "cd6c2031a3867a8400debd1a34e64163222d2a2e3c639b9d827f8c494a489737",
+    "relation": "same",
+    "reason": "九个不同整数平移之积，充分大时有超过20的质因子。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 3.1
+  },
+  {
+    "position": "titu.e5.021",
+    "source_id": "加试:1014",
+    "bank": "数之谜",
+    "source": "IMO2010第3题",
+    "question_sha256": "5a863f9155022dd22a5009dc31fc2ceb9b0af1c18936eea0986e43efe1538efa",
+    "relation": "same",
+    "reason": "把正整数数列写成正整数自映射，交叉和乘积为平方的条件一致。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 4.6
+  },
+  {
+    "position": "titu.e5.033",
+    "source_id": "aops:20260823205341740378_969",
+    "bank": "aops",
+    "source": "2009 China Team Selection Test | 2009 Contests | AoPS Yearly Contest Collections",
+    "question_sha256": "9166a7d2ab52adae74cdc282fa852ae476a809a61b77112a6f0de1ea19463cc1",
+    "relation": "same",
+    "reason": "奇底幂整除和指数下界一致。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e5.042",
+    "source_id": "加试:3522",
+    "bank": "数之谜",
+    "source": "俄罗斯数学奥林匹克2012第24题",
+    "question_sha256": "d1f3b7f74cb11462af4f5dffedabedf82293cb59315b616d50c6f51a5085430c",
+    "relation": "same",
+    "reason": "阶乘和存在大于10的2012次幂的素因子。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 4.4
+  },
+  {
+    "position": "titu.e5.056",
+    "source_id": "aops:20260823205341807678_8642",
+    "bank": "aops",
+    "source": "2008 IMO Shortlist | International Contests | IMO Shortlist",
+    "question_sha256": "078196547f5fd09c98838bb3860b7e126825e963c702ab052bde425d52fb030c",
+    "relation": "same",
+    "reason": "第 2^n−1 行前半行组合数模 2^n 遍历奇数。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e5.056",
+    "source_id": "加试:1445",
+    "bank": "数之谜",
+    "source": "IMOSL数论2008第4题",
+    "question_sha256": "22d19fae8254deb2409111431b035deda2b2f08f8a3b944710611af5e8162fd4",
+    "relation": "same",
+    "reason": "第 2^n−1 行前半行组合数模 2^n 遍历奇数。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 4.1
+  },
+  {
+    "position": "titu.e5.076",
+    "source_id": "加试:2615",
+    "bank": "数之谜",
+    "source": "美国数学奥林匹克2012第3题",
+    "question_sha256": "6a3e4054358208d98b152e24cc7478352f73fdbcb08494e333909d291941ce0a",
+    "relation": "same",
+    "reason": "下标依次为 k 的倍数，系数依次递增，要求每项非零。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 5.0
+  },
+  {
+    "position": "titu.e6.007",
+    "source_id": "aops:20260823205341807732_8648",
+    "bank": "aops",
+    "source": "International Contests | 2014 IMO Shortlist | IMO Shortlist",
+    "question_sha256": "9d850cfd3f0e46752e6706a427c63ffcc5875d109a8c6f893ab6a1b4361a9117",
+    "relation": "same",
+    "reason": "两两互素且首项为大素数，切分线段长度平方和的整除性。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e6.007",
+    "source_id": "加试:1489",
+    "bank": "数之谜",
+    "source": "IMOSL数论2014第6题",
+    "question_sha256": "4c0dfa58301fe24e8d81251d9f223fd21e5175ffb8f80902f6621f9eb5a8eee7",
+    "relation": "same",
+    "reason": "两两互素且首项为大素数，切分线段长度平方和的整除性。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 5.1
+  },
+  {
+    "position": "titu.e6.008",
+    "source_id": "aops:20260823205341751075_2221",
+    "bank": "aops",
+    "source": "2012 Contests | AoPS Yearly Contest Collections | 2012 USA TSTST",
+    "question_sha256": "56a61b95fe60c1e7396564035e022c080be1053c2be2a867d7567f3ccf33006b",
+    "relation": "equivalent",
+    "reason": "库另含 n=1，取 m=n=1 即知 f(1)=1，结论自动满足。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e6.008",
+    "source_id": "加试:2856",
+    "bank": "数之谜",
+    "source": "美国TSTST2012第3题",
+    "question_sha256": "c8b2bfd1e812bca02f89f9c0ab12e623aaaadfccabe1e6399ff599caf9098a33",
+    "relation": "equivalent",
+    "reason": "库另含 n=1，取 m=n=1 即知 f(1)=1，结论自动满足。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 5.0
+  },
+  {
+    "position": "titu.e6.051",
+    "source_id": "aops:20260823205341860331_13235",
+    "bank": "aops",
+    "source": "China Team Selection Test | 2006 China Team Selection Test | National and Regional Contests",
+    "question_sha256": "207078a5916f457b56085d308c9e3c37d482dfc67fab78624a718a8b57fbd932",
+    "relation": "same",
+    "reason": "二的幂减固定数，不同素因子数可任意大。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e6.051",
+    "source_id": "加试:3018",
+    "bank": "数之谜",
+    "source": "中国TST2006第17题",
+    "question_sha256": "f645c8568f09823b37da974b08eb4bc6c846bd918c041eccf49c4617b85d3dde",
+    "relation": "same",
+    "reason": "二的幂减固定数，不同素因子数可任意大。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 3.1
+  },
+  {
+    "position": "titu.e6.053",
+    "source_id": "加试:1474",
+    "bank": "数之谜",
+    "source": "IMOSL数论2012第6题",
+    "question_sha256": "7611e445171eb6a39616ced9ea5c1fdc6aae390e5acdca605b6a3c539acccb6a",
+    "relation": "same",
+    "reason": "对全部正整数 n 的指数整除，推出 x=1。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 4.7
+  },
+  {
+    "position": "titu.e6.055",
+    "source_id": "aops:20260823205341911721_19066",
+    "bank": "aops",
+    "source": "USA Team Selection Test | 2007 USA Team Selection Test | National and Regional Contests",
+    "question_sha256": "fa33bac78763e71edff2192428d92f08b0375c1f6ff7771b8bc1d933b6ddaa78",
+    "relation": "same",
+    "reason": "是否有一对正整数使每个正指数都不整除。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e6.055",
+    "source_id": "加试:2744",
+    "bank": "数之谜",
+    "source": "美国TST2007第4题",
+    "question_sha256": "e2f2d1e3d066e1fadebed3cee06dee912411e8bda717baabc71be3e2551bf799",
+    "relation": "same",
+    "reason": "是否有一对正整数使每个正指数都不整除。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 3.7
+  },
+  {
+    "position": "titu.e6.072",
+    "source_id": "加试:129",
+    "bank": "数之谜",
+    "source": "西部2010第1题",
+    "question_sha256": "8b745e6d90fb6cb15a42beaa8e701984e375a81728a23e1a57068d9732238aee",
+    "relation": "contains",
+    "reason": "库第二问等价于求阶，第一问已给出一个指数作引导。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e6.075",
+    "source_id": "加试:2623",
+    "bank": "数之谜",
+    "source": "美国数学奥林匹克2013第5题",
+    "question_sha256": "19647ab917b43b07c7440704ba682012db234ffdbece1ef8181d2123251178bc",
+    "relation": "same",
+    "reason": "同乘正整数后，每个非零数字在两积中出现次数对应相等。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 5.0
+  },
+  {
+    "position": "titu.e6.081",
+    "source_id": "aops:20260823205341807266_8595",
+    "bank": "aops",
+    "source": "International Contests | IMO Shortlist | 2006 IMO Shortlist",
+    "question_sha256": "675f095157f54abd51c762738bed0b1e772326392c499d2f590e4b9902169645",
+    "relation": "same",
+    "reason": "七次几何和的分式与五次幂减一，整数解范围相同。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e6.083",
+    "source_id": "aops:20260823205341807159_8583",
+    "bank": "aops",
+    "source": "International Contests | 2005 IMO Shortlist | IMO Shortlist",
+    "question_sha256": "eafb72e8d5a8af425f93cc7cd26b4c96d24978b834d03601cf9204263dd03a32",
+    "relation": "same",
+    "reason": "在模阶乘的完整代表系中恰有一个幂同余解。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e6.087",
+    "source_id": "加试:3455",
+    "bank": "数之谜",
+    "source": "俄罗斯数学奥林匹克2009第16题",
+    "question_sha256": "ab75ffce3ec9341983403615a42f7ddde2fbb8b7a32bf49a723297c55e341de6",
+    "relation": "same",
+    "reason": "两个底数均在2至100，问存在某个指数使和为合数。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 4.7
+  },
+  {
+    "position": "titu.e6.089",
+    "source_id": "aops:20260823205341860195_13218",
+    "bank": "aops",
+    "source": "2005 China Team Selection Test | China Team Selection Test | National and Regional Contests",
+    "question_sha256": "da9d74b7cd70e4122d26b2eb6203f45f1b6be38bf91464df0271a1138d72123c",
+    "relation": "same",
+    "reason": "n≥3 的费马数存在超过指定界的质因子。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.e6.089",
+    "source_id": "加试:2997",
+    "bank": "数之谜",
+    "source": "中国TST2005第18题",
+    "question_sha256": "740d3fe258a04b9d5b81429538ccf3b308709c809f53d03bc614a0de3bd9d057",
+    "relation": "same",
+    "reason": "n≥3 的费马数存在超过指定界的质因子。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 4.3
+  },
+  {
+    "position": "titu.e6.092",
+    "source_id": "aops:20260823205341859933_13186",
+    "bank": "aops",
+    "source": "China Team Selection Test | 2004 China Team Selection Test | National and Regional Contests",
+    "question_sha256": "b11e87b52e0662f586a9ae1ac48a2b5cfd4ec3b40e597e0f41687124cb89183f",
+    "relation": "related",
+    "reason": "书给出 m>1 的范围并要求证明，库要求自行分类。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.e6.092",
+    "source_id": "加试:2967",
+    "bank": "数之谜",
+    "source": "中国TST2004第12题",
+    "question_sha256": "330a906f4960c5c1c0f48f3e14ea679ef765c397817a2dc1974d41582746780f",
+    "relation": "related",
+    "reason": "书给出 m>1 的范围并要求证明，库要求自行分类。",
+    "tags": [],
+    "exam_excluded": false
+  },
+  {
+    "position": "titu.e6.118",
+    "source_id": "aops:20260823205341745676_1602",
+    "bank": "aops",
+    "source": "2010 USA Team Selection Test | 2010 Contests | AoPS Yearly Contest Collections",
+    "question_sha256": "86c91321b4145169c464f1928183052eff60214c2f475d2f0d50a997e75e22fd",
+    "relation": "same",
+    "reason": "6k+1 为素数且组合数同余于1的存在性。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q3.023",
+    "source_id": "aops:20260823205341858431_13008",
+    "bank": "aops",
+    "source": "China National Olympiad | 2007 China National Olympiad | National and Regional Contests",
+    "question_sha256": "03d6c38ee39a74d775f10e1982877df68c0b398558c3667c78951cbd3b84b588",
+    "relation": "equivalent",
+    "reason": "库分素数与合数两问，分别为原充要条件的正面与否定。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q3.023",
+    "source_id": "加试:867",
+    "bank": "数之谜",
+    "source": "CMO2007第2题",
+    "question_sha256": "b9a4d939eb9b0aa395c68da51baaa3bf5dd2a0fcfb9196a5cfa3c63f4cd39780",
+    "relation": "equivalent",
+    "reason": "库分素数与合数两问，分别为原充要条件的正面与否定。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 3.8
+  },
+  {
+    "position": "titu.q3.028",
+    "source_id": "加试:3486",
+    "bank": "数之谜",
+    "source": "俄罗斯数学奥林匹克2010第7题",
+    "question_sha256": "053ff5023943efaa39d177b272b907c86649eb02a038c8a237be4ac633cf24a2",
+    "relation": "same",
+    "reason": "不能表示为两个平方减一之比的正整数是否无穷多。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 3.2
+  },
+  {
+    "position": "titu.q3.031",
+    "source_id": "aops:20260823205341807231_8591",
+    "bank": "aops",
+    "source": "International Contests | IMO Shortlist | 2006 IMO Shortlist",
+    "question_sha256": "35621f362c149b91337f7b0ce6366293429300795f951c2d80b822adb08904e9",
+    "relation": "same",
+    "reason": "下标整体平移，取整平均数无穷多次上升和下降两问。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q3.031",
+    "source_id": "加试:1430",
+    "bank": "数之谜",
+    "source": "IMOSL数论2006第3题",
+    "question_sha256": "2db8ad196c8e710f8b5d07c646458a86291f0b96cb4e106c25a292806be7c6ad",
+    "relation": "same",
+    "reason": "下标整体平移，取整平均数无穷多次上升和下降两问。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 2.9
+  },
+  {
+    "position": "titu.q3.049",
+    "source_id": "aops:20260823205341806930_8558",
+    "bank": "aops",
+    "source": "International Contests | IMO Shortlist | 2004 IMO Shortlist",
+    "question_sha256": "cac0b2cec8597fdbffb3cc6179ab76304d4878031cf14456433f127fe5e53cf7",
+    "relation": "same",
+    "reason": "约数个数方程无正整数解的参数有无穷多个。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q3.049",
+    "source_id": "加试:1414",
+    "bank": "数之谜",
+    "source": "IMOSL数论2004第1题",
+    "question_sha256": "8bea59d11a6ef68450cc277e38dba66125ad67079d0d3744a919fd28fa1a3d2a",
+    "relation": "same",
+    "reason": "约数个数方程无正整数解的参数有无穷多个。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 3.2
+  },
+  {
+    "position": "titu.q4.009",
+    "source_id": "加试:1473",
+    "bank": "数之谜",
+    "source": "IMOSL数论2012第5题",
+    "question_sha256": "a38835ed21bb5fac9271a5f51be63873c1655fb061dc4dd11375c24eea06506a",
+    "relation": "same",
+    "reason": "根基函数在零和一的约定、非负系数与整除目标相同。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 4.2
+  },
+  {
+    "position": "titu.q4.013",
+    "source_id": "aops:20260823205341743214_1302",
+    "bank": "aops",
+    "source": "2010 Contests | 2010 China Team Selection Test | AoPS Yearly Contest Collections",
+    "question_sha256": "a38d4703aeaa3f816291c8f027b796a0321b4020c9e85f84d2d573b72e2243cd",
+    "relation": "same",
+    "reason": "同余为负一的素数条件及非负指数均一致。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q4.013",
+    "source_id": "加试:3114",
+    "bank": "数之谜",
+    "source": "中国TST2010第3题",
+    "question_sha256": "fc18f128ae5bd5b9b1aed57e4233e6ba60265d95b2fa4af700d6434f8d1ecce5",
+    "relation": "scope_warning",
+    "reason": "数之谜要求指数为正，书与 AoPS 均允许零。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q4.035",
+    "source_id": "aops:20260823205341759211_3173",
+    "bank": "aops",
+    "source": "2016 China National Olympiad | 2016 Contests | AoPS Yearly Contest Collections",
+    "question_sha256": "fcc2fde0893c327cea74f4ae4578db38bae87dec4f65e5a774ee448e9c8afd40",
+    "relation": "same",
+    "reason": "模奇素数的低次多项式插值与循环平方差条件。书标中国2016，数之谜标CMO2015。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q4.035",
+    "source_id": "加试:916",
+    "bank": "数之谜",
+    "source": "CMO2015第3题",
+    "question_sha256": "b1fc44f46955570d47b1bad5c693f3be1f13f58657e7ba6df49b26de49ec3fc4",
+    "relation": "same",
+    "reason": "模奇素数的低次多项式插值与循环平方差条件。书标中国2016，数之谜标CMO2015。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 5.0
+  },
+  {
+    "position": "titu.q4.060",
+    "source_id": "加试:1471",
+    "bank": "数之谜",
+    "source": "IMOSL数论2012第3题",
+    "question_sha256": "b8bd19ae8fdf1d189d7c5d3ce0734cdd720498a742075cc8b81b6bc21b8a651f",
+    "relation": "scope_warning",
+    "reason": "书与库把组合数上下标对调，直接按库题面会改变条件。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q5.012",
+    "source_id": "aops:20260823205341759281_3181",
+    "bank": "aops",
+    "source": "2016 China Team Selection Test | 2016 Contests | AoPS Yearly Contest Collections",
+    "question_sha256": "6060bbb71ccb31b1df86d8b2365c7f484087d6ad70ad9d816ed22e5ffa7a12fd",
+    "relation": "same",
+    "reason": "从第二项起每项均有一个新素因子。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q5.012",
+    "source_id": "加试:3216",
+    "bank": "数之谜",
+    "source": "中国TST2016第4题",
+    "question_sha256": "fd7e14add1e478929b8062b1be0ebbe3aa9a6d06d2eb2276b5f05bf6b839e6b4",
+    "relation": "same",
+    "reason": "从第二项起每项均有一个新素因子。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 3.6
+  },
+  {
+    "position": "titu.q5.015",
+    "source_id": "aops:20260823205341759376_3192",
+    "bank": "aops",
+    "source": "2016 China Team Selection Test | 2016 Contests | AoPS Yearly Contest Collections",
+    "question_sha256": "dc92fcecbf9cc53dc0b914ecd1be94f8d4427479f8208b5fd023660035800b55",
+    "relation": "same",
+    "reason": "有理点染色，每条有理端点线段出现全部颜色。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q5.015",
+    "source_id": "加试:3208",
+    "bank": "数之谜",
+    "source": "中国TST2016第14题",
+    "question_sha256": "56442c863b1ca6ad51d2472e0cdab64a4978d7fe23596572417579aa8ccb29e9",
+    "relation": "same",
+    "reason": "有理点染色，每条有理端点线段出现全部颜色。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 4.1
+  },
+  {
+    "position": "titu.q5.016",
+    "source_id": "aops:20260823205341743254_1307",
+    "bank": "aops",
+    "source": "2010 Contests | 2010 China Team Selection Test | AoPS Yearly Contest Collections",
+    "question_sha256": "e2d7f86277964c900181959a029fcec976b60b5984445ed53d9be4b9bb6185bb",
+    "relation": "same",
+    "reason": "k>1，2 的 k+1 次幂个不同正整数，两两和之积的不同素因子数。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q5.016",
+    "source_id": "加试:3120",
+    "bank": "数之谜",
+    "source": "中国TST2010第9题",
+    "question_sha256": "97a1f56fefdb34a4120e29f998e5e0af6dab94093a60b705aa69f16001ba9387",
+    "relation": "scope_warning",
+    "reason": "库另含 k=1，按范围差异单列。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q5.018",
+    "source_id": "aops:20260823205341799593_7754",
+    "bank": "aops",
+    "source": "International Contests | 1984 IMO Longlists | IMO Longlists",
+    "question_sha256": "90e6147531a53b90b326d3aa940d82d449933ab6e75ef8c4e88f8d3400cfea14",
+    "relation": "same",
+    "reason": "中心二项式系数整除前 2n 个正整数的最小公倍数。本轮题单外另行核对。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q5.024",
+    "source_id": "aops:20260823205341756651_2879",
+    "bank": "aops",
+    "source": "2015 China National Olympiad | 2015 Contests | AoPS Yearly Contest Collections",
+    "question_sha256": "2960365d6bfb8634da4f30190648b123399050fadc6610f5bb32b82a60327af0",
+    "relation": "same",
+    "reason": "中心二项式系数，求无穷多次不整除的整数偏移量。书标中国2015，数之谜标CMO2014。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q5.024",
+    "source_id": "加试:911",
+    "bank": "数之谜",
+    "source": "CMO2014第4题",
+    "question_sha256": "4311077a6e00925b92c6428e216096302cfd5eaddaaf4e106b5e945567813ad8",
+    "relation": "same",
+    "reason": "中心二项式系数，求无穷多次不整除的整数偏移量。书标中国2015，数之谜标CMO2014。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 3.2
+  },
+  {
+    "position": "titu.q5.027",
+    "source_id": "aops:20260823205341759342_3188",
+    "bank": "aops",
+    "source": "2016 China Team Selection Test | 2016 Contests | AoPS Yearly Contest Collections",
+    "question_sha256": "b901b7e0d039e631f30eafeb66408ee8c431c4f5c30b7c4898a3be85844c402c",
+    "relation": "same",
+    "reason": "以二进指数加权奇数部分，任意正奇数整除前缀乘积。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q5.027",
+    "source_id": "加试:3204",
+    "bank": "数之谜",
+    "source": "中国TST2016第10题",
+    "question_sha256": "bcc3dc28fcd239e09cf9c0c581e791e43ffd2b7ad515078eed4b952bbd1ab556",
+    "relation": "same",
+    "reason": "以二进指数加权奇数部分，任意正奇数整除前缀乘积。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 3.4
+  },
+  {
+    "position": "titu.q5.028",
+    "source_id": "aops:20260823205341807741_8649",
+    "bank": "aops",
+    "source": "International Contests | 2014 IMO Shortlist | IMO Shortlist",
+    "question_sha256": "ef33e3a88c77fb102245c91051163961c020e945e13b5a6688a336feaa4e1b1e",
+    "relation": "same",
+    "reason": "任意正整数对，三个到最近整数的距离之和等于1。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q5.028",
+    "source_id": "加试:1491",
+    "bank": "数之谜",
+    "source": "IMOSL数论2014第8题",
+    "question_sha256": "41861ea1513c7fcd245486b5f749d7ddcb99e05dd91cf2f452abcab04809ef24",
+    "relation": "same",
+    "reason": "任意正整数对，三个到最近整数的距离之和等于1。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 5.4
+  },
+  {
+    "position": "titu.q5.037",
+    "source_id": "aops:20260823205341756747_2889",
+    "bank": "aops",
+    "source": "2015 China Team Selection Test | 2015 Contests | AoPS Yearly Contest Collections",
+    "question_sha256": "38f52caed67ee74a29c8ec099d6db54c1e186206cad1a145de605a85652b029b",
+    "relation": "same",
+    "reason": "无穷多个整数的平方加一无平方因子。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q5.038",
+    "source_id": "加试:2630",
+    "bank": "数之谜",
+    "source": "美国数学奥林匹克2014第6题",
+    "question_sha256": "14086d07914dd5b92fe33d478b365665f2f682682af206689b57a86eeeaa51e3",
+    "relation": "same",
+    "reason": "两段所有跨段数对均不互素，较小起点的下界相同。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 4.8
+  },
+  {
+    "position": "titu.q6.012",
+    "source_id": "aops:20260823205341745668_1601",
+    "bank": "aops",
+    "source": "2010 USA Team Selection Test | 2010 Contests | AoPS Yearly Contest Collections",
+    "question_sha256": "b084885de0af51ebb26fa8b61627c8e1070fa84d8b467ca1453f9b1297109dc7",
+    "relation": "same",
+    "reason": "取整递推，无穷多下标模 2 的2010次幂同余。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q6.012",
+    "source_id": "加试:2763",
+    "bank": "数之谜",
+    "source": "美国TST2010第5题",
+    "question_sha256": "8360b241ae1a28c2649cb64300a16c15c3fdccdc5281376074b3671ef96f970a",
+    "relation": "same",
+    "reason": "取整递推，无穷多下标模 2 的2010次幂同余。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 4.9
+  },
+  {
+    "position": "titu.q6.013",
+    "source_id": "加试:3185",
+    "bank": "数之谜",
+    "source": "中国TST2014第3题",
+    "question_sha256": "221280c4b286090f1bca49173b3e0674e41e0a11d6dd44b9a44bf5d3d0e800bc",
+    "relation": "same",
+    "reason": "公因数上界及函数值范围相同，结论为最终恒等。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 5.2
+  },
+  {
+    "position": "titu.q6.013",
+    "source_id": "aops:20260823205341753910_2555",
+    "bank": "aops",
+    "source": "2014 Contests | 2014 China Team Selection Test | AoPS Yearly Contest Collections",
+    "question_sha256": "9c35a0bc3fdaf4e1c9a111d62396a097dc99a73af8350434401772b45e3ad66c",
+    "relation": "equivalent",
+    "reason": "存在阈值后恒等，严格与非严格不等号可通过改阈值互换。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q6.020",
+    "source_id": "aops:20260823205341860081_13204",
+    "bank": "aops",
+    "source": "2005 China Team Selection Test | China Team Selection Test | National and Regional Contests",
+    "question_sha256": "ae880991883865eb4ca71a3600a242e5c190d1aae16b8a920ae9bd9d1a7cc216",
+    "relation": "scope_warning",
+    "reason": "求和从0开始，但库的变量列表从1开始，且 r 的下界有差别。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true
+  },
+  {
+    "position": "titu.q6.020",
+    "source_id": "加试:3005",
+    "bank": "数之谜",
+    "source": "中国TST2005第3题",
+    "question_sha256": "622f47876baa4788b00b3d72e7206e4db298f4f404f1a8a2fd110ce6f69d065c",
+    "relation": "equivalent",
+    "reason": "补零可使 n≥2。若 r=1 则 m 为2或3，由 x^m≡x 模 m 即得。",
+    "tags": [
+      "Titu"
+    ],
+    "exam_excluded": true,
+    "raw_score": 3.0
+  }
+]

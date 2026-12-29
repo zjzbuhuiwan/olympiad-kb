@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.077",
+  "source_position": "titu.e6.077",
+  "statement_paraphrase": "不同整数 a,b 和素数 p。分类 a^p−b^p 的素因子，并在 a,b 互素时分类差商的素因子。",
+  "cue": "在差商处另查退化的比值1。",
+  "first_hint": "先排除不能取比值的素数，再看比值的阶。",
+  "proof": "若 q 整除幂差且整除一底数，则整除两者。否则 a/b 模 q 的阶为1或 p，故 q∣a−b 或 q≡1 模 p。若底数互素且 q 整除差商，在 q∣a−b 时差商模 q 为 pb^(p−1)，只能 q=p。其余均为1模 p。",
+  "boundary": "差商要用多项式展开，不能在模 q 下除以零。",
+  "next_prompt": "若 p,q 均为奇素数，余数能加强到什么？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "阶",
+    "差商"
+  ]
+}

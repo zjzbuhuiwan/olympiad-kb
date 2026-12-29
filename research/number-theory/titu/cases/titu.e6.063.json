@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.063",
+  "source_position": "titu.e6.063",
+  "statement_paraphrase": "素数 p,q 满足 p²∣2^q−1，证 p²∣2^(p−1)−1。",
+  "cue": "用素数指数排除中间阶。",
+  "first_hint": "先在模 p 下确定阶。",
+  "proof": "2 模 p 的阶整除 q 且不是1，故为 q。于是 q∣p−1，原整除式的指数可放大到 p−1。",
+  "boundary": "不必先讨论模 p² 的阶。",
+  "next_prompt": "q 的素性在哪一步需要？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "阶",
+    "费马小定理"
+  ]
+}

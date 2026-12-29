@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.043",
+  "source_position": "titu.q4.043",
+  "statement_paraphrase": "正整数能否满足 8xy=x+y+z²？",
+  "cue": "用配积制造禁用的单个因子。",
+  "first_hint": "把左边配成两个模8余7的因子。",
+  "proof": "不能。因 (8x−1)(8y−1)=8z²+1，每个素因子 p∣8x−1 有 (4z)²≡−2，故只能模8余1或3，乘积不能余7。",
+  "boundary": "看总乘积模8无法直接排除。",
+  "next_prompt": "为什么只盯一个因子？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "因式分解",
+    "平方剩余"
+  ]
+}

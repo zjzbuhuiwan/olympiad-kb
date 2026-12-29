@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.063",
+  "source_position": "titu.e4.063",
+  "statement_paraphrase": "求正整数到整数的函数 f，若 a∣b 则 f(a)≥f(b)，且 f(ab)+f(a²+b²)=f(a)+f(b)。",
+  "cue": "利用整除单调抹掉重数，再用容斥验证自由权值。",
+  "first_hint": "先减去 f(1)，哪些素数上的值一定为零？",
+  "proof": "记 g=f−f(1)≤0。令 b=1 得 g(a²+1)=0，所以 g(2) 及所有模4余1的素数处为零。两零值对应的乘积也取零，由方程两项非正即知。互素 a,b 的平方和不含模4余3的素因子，故 g(ab)=g(a)+g(b)。令 b=a^k，因 g(a^(k+1))≤g(a^k)，g(a²+a^(2k))≤g(a)，和相等故逐项相等。于是 f(n)=C+∑_{p∣n,p≡3 (mod 4)}w_p，C 任意整数，w_p 任意非正整数。反之这类 p 整除 ab 对应并集，整除平方和对应交集，容斥给出等式，权值符号保证单调。",
+  "boundary": "单调方向决定权值非正，重数不计。",
+  "next_prompt": "等式迫使哪两个不等式同时取等？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "函数方程",
+    "平方和",
+    "容斥"
+  ]
+}

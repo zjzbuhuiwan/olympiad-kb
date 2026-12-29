@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.020",
+  "source_position": "titu.q4.020",
+  "statement_paraphrase": "奇素数 p 的两组缩系 aᵢ 和 bᵢ 按任意顺序配对。证乘积 aᵢbᵢ 不构成缩系。",
+  "cue": "用总积否定任意配对方式。",
+  "first_hint": "无须定位重复项，先问整组元素之积。",
+  "proof": "每组乘积模 p 皆为 −1。对应相乘后总积余1，与缩系必须余 −1 矛盾。",
+  "boundary": "p=2 时两个符号相同，结论不成立。",
+  "next_prompt": "若是三组缩系相乘，这个障碍还在吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "威尔逊定理",
+    "乘积不变量"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.e5.021",
+  "source_position": "titu.e5.021",
+  "statement_paraphrase": "求正整数列 a_n，使任意正整数 m,n 都有 (a_n+m)(a_m+n) 为平方数。",
+  "cue": "设计同一个下标同时触发两次平方条件。",
+  "first_hint": "能否让 s+a_n 与 s+a_m 的某素数赋值同时为奇？",
+  "proof": "若 p∣a_n−a_m，选正整数 s。差恰含一个 p 时令 s+a_n=p³u，差含至少两个 p 或为零时令 s+a_n=pu，u 足够大且与 p 互素。两项赋值均奇。平方条件迫使 p 同时整除 a_s+n 与 a_s+m，故 p∣n−m。若 a_n=a_m 则所有 p 都整除 n−m，故单射。相邻差没有素因子，只能±1，单射排除折返，正性排除一直递减。故 a_n=n+c，c≥0，代回成立。",
+  "boundary": "差恰含一个 p 时，简单选一层可能发生抵消。",
+  "next_prompt": "为什么特意跳到第三层？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "赋值奇偶",
+    "构造下标",
+    "单射"
+  ]
+}

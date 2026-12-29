@@ -1,0 +1,19 @@
+{
+  "id": "titu.e6.118",
+  "source_position": "titu.e6.118",
+  "statement_paraphrase": "是否有 k≥1 使 p=6k+1 为素数且 C(3k,k)≡1 模 p？",
+  "cue": "对同一和再用平方特征限制代表元范围。",
+  "first_hint": "想只保留下标为 k 的倍数的组合数，应该在哪些点求和？",
+  "proof": "没有。取阶 k 的 z，设 S=∑_{i=0}^{k−1}(1+z^i)^(3k)。展开并按等比和消项，得 S≡k(2+2C(3k,k))。若题设成立则 S≡4k。另一方面 3k=(p−1)/2，每项同余于0或±1，故 S 有代表落在 [−k,k]，而 4k 和 4k−p 均不在此区间。",
+  "boundary": "求和可能有底数0，须把0也列入。",
+  "next_prompt": "如何把例6.31 的周期消项搬到组合数中？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "单位根筛",
+    "二项式定理",
+    "欧拉判别"
+  ]
+}

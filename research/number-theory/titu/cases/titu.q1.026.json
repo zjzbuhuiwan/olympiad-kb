@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.026",
+  "source_position": "titu.q1.026",
+  "statement_paraphrase": "证明对每个整数 k≥3，都有 k 个两两不同的正整数，使它们的总和被其中每个数整除。",
+  "cue": "先把 1 分成互异单位分数之和，再取公分母。",
+  "first_hint": "若总和为 M，每个加数都整除 M，那么用 M 除各加数所得的整数的倒数和是多少？",
+  "proof": "先构造两两不同的正整数 d₁，…，d_k 使 Σ_{i=1}^k 1/d_i=1。k=3 时有 1/2+1/3+1/6=1。已有 k 个分母时，令 d_k=D 为最大的分母。用 1/D=1/(D+1)+1/[D(D+1)] 代换最后一项。由于 D>1，所以 D<D+1<D(D+1)，新分母都大于此前所有分母，且彼此不同。保留 d₁，…，d_{k−1}，再添 D+1、D(D+1)，就得到 k+1 个合格分母。归纳完成后取 M=d₁⋯d_k，令 b_i=M/d_i，则 b_i 是两两不同的正整数，Σb_i=MΣ(1/d_i)=M，又 M=b_i d_i，故每个 b_i 都整除总和。",
+  "boundary": "原书第345页列表中的省略号只包括保留到第 k−1 项的旧分母。必须删去旧分母 d_k 再加入两个新分母。",
+  "next_prompt": "能否用这些分母的最小公倍数代替乘积 M，并说明所得各数的最大公因数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

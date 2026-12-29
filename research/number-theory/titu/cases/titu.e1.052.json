@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.052",
+  "source_position": "titu.e1.052",
+  "statement_paraphrase": "Rⱼ 为 j 位全1数，Aₙ=∏_{j=1}^n Rⱼ。证正整数 m,n 有 AₘAₙ | Aₘ₊ₙ。",
+  "cue": "阶乘型比值里每个全1数都可还原为幂减一。",
+  "first_hint": "改写 Rⱼ 后，分子分母一共各有多少个9？",
+  "proof": "Rⱼ=(10^j−1)/9，分子分母的9相消。再消去前 n 项，余下正是例1.51的 G(n+m,m)，q=10，故为整数。",
+  "boundary": "全1数自身没有普通阶乘的递推。",
+  "next_prompt": "换成其他进制的全1数还成立吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.020",
+  "source_position": "titu.e1.020",
+  "statement_paraphrase": "a,b 为整数，n 为正整数。若无穷多个整数 k 满足 k−b | kⁿ−a，证 a=bⁿ。",
+  "cue": "除数在变，先让余项固定。",
+  "first_hint": "把 a 换成哪个量就有现成的幂差？",
+  "proof": "扣去 kⁿ−bⁿ 得 k−b | bⁿ−a。舍去 k=b 后，左边绝对值无界，右边只能是0。",
+  "boundary": "若 k 只有有限多个还需大小信息。",
+  "next_prompt": "若右边改为 f(k)−a，最后固定的量是什么？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

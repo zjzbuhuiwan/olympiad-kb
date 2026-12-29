@@ -1,0 +1,27 @@
+{
+  "id": "titu.q4.025",
+  "source_position": "titu.q4.025",
+  "statement_paraphrase": "正整数 a>1,n≥1。若 1+a+⋯+aⁿ 整除 1+∑_{i=1}ⁿ a^(i!)，证 n 只能为1或2。",
+  "cue": "用循环进位证明原系数全为1，把整除还原为排列。",
+  "first_hint": "指数按 n+1 约化后，若某一位出现至少 a 次，能否进位并保持整除？",
+  "proof": "记 S=1+a+⋯+aⁿ。模 S 有 a^(n+1)≡1，故将 n+1 个指数 0,1!,…,n! 归入0至 n 各位。任一位系数≥a 时减 a 并给下一位加1，末位向第0位进位。总系数严格减少且保持正数，必终止。所得数是 S 的正倍数且≤(a−1)S，故为 rS，1≤r<a。由进制唯一性各位均为 r，总系数≥n+1，故从未进位且原各位均为1。于是阶乘模 n+1 必互异且非零。n+1 为合数且非4时 n!≡0。为4时 2!≡3!。为大于3的素数时 (n−1)!≡1!。均矛盾。n=1,2 直接成立。",
+  "boundary": "初始系数可能超过基数。模4时也需处理两个余数重合。",
+  "next_prompt": "为什么总系数给出了从未进位的证明？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "循环进位",
+    "阶乘余数",
+    "唯一表示"
+  ],
+  "review": {
+    "printed_pages": [
+      413
+    ],
+    "printed_claim": "末段分 n>3 且 n+1 合成，以及 n+1 为大于3的素数两种情形。",
+    "correction": "补查 n=3，此时 2! 与 3! 模4同余，违反刚推出的互异条件。",
+    "status": "ai_checked_not_independent"
+  }
+}

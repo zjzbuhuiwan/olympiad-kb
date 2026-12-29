@@ -1,0 +1,19 @@
+{
+  "id": "titu.q2.010",
+  "source_position": "titu.q2.010",
+  "statement_paraphrase": "证明存在无穷多个正整数 n，使 n²+1 没有形如 k²+1（k 为正整数）的真因子。",
+  "cue": "在形状受限的因子中取极小元。",
+  "first_hint": "从两两互素的平方加一型数中各选一个最小的同型因子。",
+  "proof": "取 j≥1，费马数 F_j 本身是平方加一。选它最小的平方加一型因子 d_j>1，则 d_j 再无同型真因子。不同 F_j 互素，故 d_j 两两不同，给出无穷多个所求 n。",
+  "boundary": "不要求存在无穷多个费马素数。",
+  "next_prompt": "为何选最小素因子未必可行？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "费马数",
+    "极小元",
+    "两两互素"
+  ]
+}

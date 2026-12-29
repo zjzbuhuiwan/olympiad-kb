@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.021",
+  "source_position": "titu.e4.021",
+  "statement_paraphrase": "正整数 a,b 对每个正整数 n 满足 aⁿ+n∣bⁿ+n。证 a=b。",
+  "cue": "先指定除式的素因子，再迫使两底数同余。",
+  "first_hint": "选一个素数 p，想让左边模 p 化成 a+n。",
+  "proof": "对任意素数 p 取 n=1+(p−1)(a+1)，则 n≡−a (mod p)，指数模 p−1 等于1的类。费马给 aⁿ≡a，bⁿ≡b，包括零底数。于是 p∣aⁿ+n，从而 p∣bⁿ+n，即 p∣b−a。遍历素数得证。",
+  "boundary": "同一个 n 同时出现在指数和加项，不能独立赋值。",
+  "next_prompt": "若只取 n=p 会固定住哪一边？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "指数选择",
+    "费马小定理",
+    "无穷多素因子"
+  ]
+}

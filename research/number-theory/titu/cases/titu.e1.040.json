@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.040",
+  "source_position": "titu.e1.040",
+  "statement_paraphrase": "正整数 a,b,c 满足 ab | c(c²−c+1)，c²+1 | a+b。证无序对 a,b 为 c,c²−c+1。",
+  "cue": "目标给出和与积，未知的是两个商。",
+  "first_hint": "设 a≥b，令乘积商为 m、和商为 n，如何夹住 b？",
+  "proof": "记 mab=c(c²−c+1)，a+b=n(c²+1)。由 mab<c(c²+1)≤2ac/n 得 b<2c/(mn)。模 c²+1 得 mb²+1=r(c²+1)，r 为正整数。故 rc²≤mb²，rmn²<4，遂 n=1。若 m>1，必 r=1，于是 mb²=c²，而 m=2 或3 不可能为有理数的平方。故 m=n=1，由和积确定无序对。",
+  "boundary": "夹估须保留严格小于4。",
+  "next_prompt": "不排序时哪一个量的上界丢了？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

@@ -1,0 +1,27 @@
+{
+  "id": "titu.e5.020",
+  "source_position": "titu.e5.020",
+  "statement_paraphrase": "求所有正整数等差数列，存在整数 N>1 使每个 k≥1 的前 k 项积整除从第 N+1 项起的 k 项积。",
+  "cue": "制造一个高赋值起点以固定邻项的赋值。",
+  "first_hint": "约掉重叠区间，固定长度就变成了 N。",
+  "proof": "常数列成立。递增时除去首项和公差的公因数，写 a_i=u+(i−1)d，u,d≥1 且互素。若 (u,d)≠(1,1)，前 N 项积 A>N!，故某 p 有 h=v_p(A)>v_p(N!)，且 p∤d。取 k>N 使 p^h∣a_k，则 v_p(a_{k+j})=v_p(j)（1≤j≤N）。后 N 项积赋值仅为 v_p(N!)，却应被 A 整除，矛盾。余下 a_i=ci，整除比为 C(N+k,k)。",
+  "boundary": "只要求正项不保证公差正，也不保证首项不小于公差。",
+  "next_prompt": "如何让指定的 N 项模拟 1 至 N？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "平移",
+    "赋值",
+    "归一化"
+  ],
+  "review": {
+    "printed_pages": [
+      255
+    ],
+    "printed_claim": "证明以 a_n=a+nd 讨论截距为零或正的情形。",
+    "correction": "按题面补常数列。递增时直接用首项 u 与公差 d，覆盖 u<d。",
+    "status": "ai_checked_not_independent"
+  }
+}

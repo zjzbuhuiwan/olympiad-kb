@@ -1,0 +1,18 @@
+{
+  "id": "titu.e3.038",
+  "source_position": "titu.e3.038",
+  "statement_paraphrase": "证无限正整数等差数列中有无穷多项的素因子集合完全相同。",
+  "cue": "保留初始模类，同时把新因子固定住。",
+  "first_hint": "哪个大于1的乘数模公差余1？",
+  "proof": "首项 a，公差 d>0。取 a(1+d)^k，k≥1。它们均与 a 模 d 同余且大于 a，故在列内，素因子集合均为 a(1+d) 的素因子集合。若 d=0 则按项计显然成立。",
+  "boundary": "若要求数值不同，常数列须排除。",
+  "next_prompt": "为何从 k=1 开始？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "等差数列",
+    "素因子集合"
+  ]
+}

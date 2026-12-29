@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.010",
+  "source_position": "titu.e3.010",
+  "statement_paraphrase": "正整数列满足 a_{i+2}=a_i a_{i+1}+1。证 n≥9 时 a_n−22 是合数。",
+  "cue": "让数列的一项充当模数，递推会消去初值。",
+  "first_hint": "把某项看成0，随后六个余数是什么？",
+  "proof": "令 k=n−6≥3。模 a_k，后六项依次为1、1、2、3、7、22，故 a_k 整除目标。a₃≥2，之后严格递增，a₈≥22，故 a_n≥(a_k+1)·22+1，目标大于 a_k。",
+  "boundary": "前移六步得到的模数必须大于1。",
+  "next_prompt": "换成减7要回看几项？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "递推",
+    "自选模数",
+    "整除与大小"
+  ]
+}

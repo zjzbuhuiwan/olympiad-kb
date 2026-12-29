@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.047",
+  "source_position": "titu.q1.047",
+  "statement_paraphrase": "设 n≥3 为整数，记 rₖ 为 2ⁿ 除以 k 的最小非负余数（1≤k≤n）。证明存在与 n 无关的常数 c>0，使 Σ_{k=1}^n rₖ>cn log n。这里取自然对数，原题未写明的小值限制已补上。",
+  "cue": "按除数中因子 2 的个数分组，略去纯 2 的幂。每组余数和都有与 n 成正比的下界，组数与 log n 同阶。",
+  "first_hint": "若 k=2ⁱu 且 u 是大于 1 的奇数，为什么 2ⁿ 除以 k 的余数至少是 2ⁱ？",
+  "proof": "记 R=Σ_{k=1}^n rₖ，选整数 N≥0 使 3·2ᴺ≤n<3·2^(N+1)。对 i=0,…,N，把 k=2ⁱ(2j+1)≤n、j≥1 的除数归入第 i 组。各组互不重叠。因 i≤n，2ⁱ 同时整除 2ⁿ 与 k，故 2ⁱ ∣ rₖ。而 k 有大于 1 的奇因子，不能整除 2ⁿ，故 rₖ≥2ⁱ。置 t=n/2ⁱ≥3，本组项数为 xᵢ=⌊(t−1)/2⌋。若 3≤t<5，则 xᵢ=1≥t/5。若 t≥5，则 xᵢ≥(t−3)/2≥t/5。因此每组贡献至少 2ⁱxᵢ≥n/5，故 R≥(N+1)n/5。由 n<3·2^(N+1)<2^(N+3) 及 N+3≤3(N+1)，有 log₂ n<3(N+1)。所以 R>(n/15)log₂ n≥(n/15)log n，可取 c=1/15。",
+  "boundary": "原题若包括 n=1、2，余数和均为 0，严格不等式不成立。原书末行给出的下界在较小的 n 时可能非正，这里逐组估计以统一覆盖 n≥3。",
+  "next_prompt": "若将被除数改成 pⁿ，其中 p 是固定素数，如何按除数中因子 p 的个数分组，得到类似的下界？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

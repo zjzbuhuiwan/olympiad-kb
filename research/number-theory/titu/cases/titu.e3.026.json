@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.026",
+  "source_position": "titu.e3.026",
+  "statement_paraphrase": "能否在1至25000取100个相异整数，使不同的无序二元组有不同的和？",
+  "cue": "把下标和与平方和分别放进高低两段。",
+  "first_hint": "怎样给余数留足空间使相加不进位？",
+  "proof": "取 p=101，令 r_i 为 i² 模 p 的最小非负余数，a_i=2pi+r_i，1≤i≤100。数列严格递增且末项小于2p²。两和相等时由低段不足2p 得下标和相同、平方和模 p 相同。p 为奇素数，故积也同余；对应两个首一二次式相同，根对模 p 相同，下标范围保证相同。",
+  "boundary": "底数 p 本身未必能阻止低位进位。",
+  "next_prompt": "若容许一个数加自身，构造是否仍成立？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "对称式",
+    "Sidon集合",
+    "进位"
+  ]
+}

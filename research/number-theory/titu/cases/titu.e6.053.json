@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.053",
+  "source_position": "titu.e6.053",
+  "statement_paraphrase": "正整数 x,y 对每个 n≥1 满足 2ⁿy+1∣x^(2ⁿ)−1。证 x=1。",
+  "cue": "把无穷多局部限制集中到同一固定整数。",
+  "first_hint": "哪些平方差分解出来的因子排斥 3 模4 的素数？",
+  "proof": "例6.52 给出无穷多 q≡3 模4。各取相应 n，则 q 整除 (x²−1)∏_{j=1}^{n−1}(x^(2^j)+1)。后面的因子都是平方加1，不含 q。故固定的 x²−1 有无穷多素因子，只能为0。",
+  "boundary": "不能把 x+1 一并排除。",
+  "next_prompt": "若只有一个这样的 q 能得出什么？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "平方剩余",
+    "新素因子"
+  ]
+}

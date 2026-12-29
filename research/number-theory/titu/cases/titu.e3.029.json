@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.029",
+  "source_position": "titu.e3.029",
+  "statement_paraphrase": "记 q(n) 为 n²+1 的最大素因子。证有无穷多组三个不同正整数具有相同 q 值。",
+  "cue": "把相邻窗口各自的最大值编码到一个新下标。",
+  "first_hint": "展开 (n²+1)((n+1)²+1)，用平方加一重写。",
+  "proof": "有 q(n²+n+1)=max(q(n),q(n+1))。若尾部无弱局部峰，正整数列终有一对不下降，继而只能严格递增，与此等式矛盾。每个峰 n≥2 都给出三元组 n,n²−n+1,n²+n+1，严格递增且 q 值相同。",
+  "boundary": "从无穷多个峰推出无穷多组三元组，并未声称每组取得不同素数。",
+  "next_prompt": "例3.28中的单窗口编码怎样同时用在峰的左右？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "局部峰",
+    "最大素因子",
+    "因式分解"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "titu.q4.035",
+  "source_position": "titu.q4.035",
+  "statement_paraphrase": "奇素数 p，循环下标的 p 个整数 aᵢ。证可模 p 插值到次数≤(p−1)/2 当且仅当所有 1≤d≤(p−1)/2 均有 ∑(aᵢ₊d−aᵢ)²≡0。",
+  "cue": "让位移的某项恰好碰到 p−1 次。",
+  "first_hint": "平方和为零时，研究随位移变化的相关和。",
+  "proof": "正向差分降一次，平方次数小于 p−1，全域和为零。反向取次数≤p−1 的插值式 P。展开并用正负位移对称，Q(T)=∑P(i)P(i+T) 在全域取 Q(0)，故恒定。若 P 次数 r 超半，首项 α，令 k=2r−(p−1)>0。取 T^k 系数，关于 i 的最高次数恰 p−1，求和后只余 −α²C(r,k)≠0，矛盾。",
+  "boundary": "模 p 的平方和为零不能逐项判零。",
+  "next_prompt": "为什么瞄准第 k 项而非最高项？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "插值",
+    "有限差分",
+    "幂和"
+  ],
+  "alternative": {
+    "title": "反向证明可用逐阶差分",
+    "proof": "记 m=(p−1)/2，A_s=(a_{i+s})ᵢ。用标准双线性内积，平移不改自内积。题设与反向平移给出所有 A_s·A_t=A_0·A_0，因为2可逆。于是对任意 ∑c_s=0，向量 ∑c_s A_s 的自内积等于 (∑c_s)²(A_0·A_0)=0。取模 p 上次数≤p−1 的插值多项式 P。若次数 r>m，取 k=r−m≥1。Δ^k P 的取值向量由总和为零的差分权合成，故其平方和为零。另一方面每一步次数恰降一（原次数介于1与 p−1），故 Δ^k P 恰为 m 次，首项系数 b 非零。其平方次数 p−1，全域和为 −b²≠0，矛盾。",
+    "algebra_ids": [
+      "07",
+      "ID"
+    ],
+    "annotation_origin": "ai_transfer_derivation",
+    "math_review": "ai_checked_not_independent"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.102",
+  "source_position": "titu.e1.102",
+  "statement_paraphrase": "对 n≥3 构造 n 个互异正整数，使删去任一个后其余的积除以它都余1。",
+  "cue": "设旧积 P，补 P−1 能满足新模数，却把旧余数翻号。",
+  "first_hint": "若每次补 P+1，哪一种统一的负余数能一直保持？",
+  "proof": "从2开始，每次补 P+1，保持删一积对相应模数恒等于−1（初始空积1≡−1 模2，旧模数见新数余1，新模数见旧积余−1）。做到 n−1 项后改补 P−1，旧余数翻成1，新模数也得1。前两项2,3，故末项也严格大于已有各项。",
+  "boundary": "只在最后一次翻号，且所有模数须大于1。",
+  "next_prompt": "把失败的一步放到最后，前面必须维持哪一个条件？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

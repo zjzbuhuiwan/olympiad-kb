@@ -1,0 +1,19 @@
+{
+  "id": "titu.q4.004",
+  "source_position": "titu.q4.004",
+  "statement_paraphrase": "整系数多项式 f 对每对正整数 m,n 都存在整数 a 使 n∣f(aᵐ)。证 f(0)f(1)=0。",
+  "cue": "压缩未知底数的像集，再用乘积统一分支。",
+  "first_hint": "底数由别人选，你能先选哪两个参数？",
+  "proof": "任取素数 p，取 n=p,m=p−1，必有 aᵐ 模 p 为0或1，使 f(aᵐ)≡0。故每个素数均整除固定整数 f(0)f(1)，只能为零。",
+  "boundary": "不同 p 给出的 a 可能不同。",
+  "next_prompt": "如果强制 a 与 n 互素，结论怎样加强？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "费马小定理",
+    "量词",
+    "多项式同余"
+  ]
+}

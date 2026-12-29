@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.097",
+  "source_position": "titu.e6.097",
+  "statement_paraphrase": "证 2 是模29原根，并解 1+x+…+x⁶≡0 模29。",
+  "cue": "让七次单位根变成等间隔的幂。",
+  "first_hint": "先把七次单位根中的1单列。",
+  "proof": "2⁴≠1，2⁷≡12，2¹⁴≡−1 模29，故阶为28。x=1 不合，其余等价于 x⁷≡1。写为 2^j，条件即4∣j，解为 2^(4t)，1≤t≤6。",
+  "boundary": "乘上 x−1 会引入额外根。",
+  "next_prompt": "为什么只检验 4 与 14 两个指数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "原根",
+    "等比数列"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.q6.026",
+  "source_position": "titu.q6.026",
+  "statement_paraphrase": "奇素数 p，d∣p−1。求模 p 的全部 d 阶元素之积。",
+  "cue": "在固定阶集合中找自逆元素。",
+  "first_hint": "取逆后阶是否改变？",
+  "proof": "逆元与原元阶相同，可成对约去。自逆者只有±1，分别阶1、2。因此 d=2 时积为−1，其余均为1 模 p。",
+  "boundary": "不要把阶整除 d 与阶恰为 d 混淆。",
+  "next_prompt": "改为所有满足 x^d=1 的元素时答案如何变化？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "逆元配对",
+    "阶"
+  ]
+}

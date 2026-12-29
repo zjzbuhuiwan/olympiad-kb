@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.064",
+  "source_position": "titu.e6.064",
+  "statement_paraphrase": "若 n≥1 且 A=2ⁿ+1 整除 2^A−2，证 n 为2的非负整数次幂。",
+  "cue": "比较由条件和形状产生的两个周期。",
+  "first_hint": "先从 A 的特殊形状读出 2 的准确周期。",
+  "proof": "模 A 有 2ⁿ≡−1，故阶 d∣2n。若 d<2n 就有 d≤n，因 0<2^d−1<A 不可能。又由条件 d∣A−1=2ⁿ，故 2n 是2的幂。",
+  "boundary": "直接使用欧拉定理不能断言 φ(A)∣A−1。",
+  "next_prompt": "若删去大小比较，能否排除奇因子？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "阶",
+    "大小比较"
+  ]
+}

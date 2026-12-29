@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.040",
+  "source_position": "titu.e5.040",
+  "statement_paraphrase": "求正整数对满足 a!+b!=aᵇ+bᵃ。",
+  "cue": "用实数大小先分开两项的赋值。",
+  "first_hint": "不妨 a≤b，先迫使 b 足够大。",
+  "proof": "a=1 时 b!=b，得 (1,1),(1,2) 及对称解。若 a≥2，bᵃ>a!，故 aᵇ<b!≤((b+1)/2)^b，推出 b≥2a。取 p∣a，由原式 p∣b，右侧赋值至少 a。因 a 到 b 之间又有 2a，左侧赋值为 v_p(a!)<a，矛盾。",
+  "boundary": "先有严格大小才能对和取最小层。",
+  "next_prompt": "均值估计如何保证两阶乘不同层？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "均值不等式",
+    "赋值"
+  ]
+}

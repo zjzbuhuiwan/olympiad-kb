@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.012",
+  "source_position": "titu.e1.012",
+  "statement_paraphrase": "由 641=5·2⁷+1 证明 641 整除 2³²+1。",
+  "cue": "题设给出含5的关系，目标却只含2。",
+  "first_hint": "641 减去哪个小的二幂正好是5的幂？",
+  "proof": "641=5⁴+2⁴。模641，5·2⁷≡−1，取四次方得1≡5⁴·2²⁸≡−2³²。",
+  "boundary": "四次方来自第二种表示，不能只解释指数凑成32。",
+  "next_prompt": "给定两个关系时，先问要消去哪一个底数。",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

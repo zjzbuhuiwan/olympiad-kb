@@ -1,0 +1,19 @@
+{
+  "id": "titu.e2.104",
+  "source_position": "titu.e2.104",
+  "statement_paraphrase": "正整数 a>b≥n，令 L=lcm(1,…,n)。证 L(C(a,n)−C(b,n))/(a−b) 是整数。",
+  "cue": "按增量展开差分并逐项消分母。",
+  "first_hint": "将 a 写成 b+k，组合数差能否让所有项都含来自 k 的选择？",
+  "proof": "令 k=a−b。把从两组共 a 个元素中取 n 个的方案按第一组 k 个中取 i 个分类，差为 Σ_{i=1}^{min(k,n)}C(k,i)C(b,n−i)。因 LC(k,i)/k=(L/i)C(k−1,i−1) 为整数，逐项得证。",
+  "boundary": "不必要求 k∣L，要消去 k 用的是组合数吸收下标的恒等式。",
+  "next_prompt": "若直接对 C(X,n) 的系数清分母，可能多乘多少？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "范德蒙德恒等式",
+    "组合数",
+    "清分母"
+  ]
+}

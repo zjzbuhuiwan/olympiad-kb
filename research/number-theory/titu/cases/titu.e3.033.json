@@ -1,0 +1,18 @@
+{
+  "id": "titu.e3.033",
+  "source_position": "titu.e3.033",
+  "statement_paraphrase": "记 p(x) 为最小素因子，m,n>1。若 m²+n=p(m)+p(n)²，证 m=n；若 m+n=p(m)²−p(n)²，求所有 m。",
+  "cue": "让最小素因子的平方越过原数。",
+  "first_hint": "把同一个变量及其最小素因子移到同侧。",
+  "proof": "第一问 p(n)²−n=m²−p(m)>0，故 n 素。于是 n(n−1)=m²−p(m) 介于 m(m−1) 与 m² 之间，右端严格小于 m(m+1)，故 n=m。第二问 p(m)²−m=n+p(n)²>0，故 m 素，m=2 不行。任意奇素数 m 取偶数 n=m²−m−4≥2 即可。",
+  "boundary": "最小素因子平方等于原数的情形不能判素。",
+  "next_prompt": "第二问为何优先让 n 偶而不是也让它为素数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "最小素因子",
+    "夹逼"
+  ]
+}

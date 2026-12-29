@@ -1,0 +1,19 @@
+{
+  "id": "titu.e6.107",
+  "source_position": "titu.e6.107",
+  "statement_paraphrase": "给出模 n 的若干单位，证存在单位的阶等于各阶的最小公倍数，并据此证每个奇素数模下有原根。",
+  "cue": "先抽出互素阶再乘，借根数上界逼满周期。",
+  "first_hint": "每个最高素幂只从一位贡献者中抽出。",
+  "proof": "设最小公倍数 M。对每个 p^k∥M，从阶 d 含该层的元素取 d/p^k 次幂，所得阶为 p^k。各所得元素相乘，阶整除 M。若 t 次幂为1，再取 M/p^k 次幂消去其他部分，得 p^k∣t，故阶为 M。M=1 取1。模奇素数时用全部单位，则 X^M−1 至少有 p−1 根且 M∣p−1，故 M=p−1。",
+  "boundary": "直接乘原元素可能发生抵消。",
+  "next_prompt": "多项式根数上界在哪种模数下有效？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "阶",
+    "最小公倍数",
+    "多项式根数"
+  ]
+}

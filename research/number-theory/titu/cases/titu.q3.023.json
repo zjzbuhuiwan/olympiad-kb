@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.023",
+  "source_position": "titu.q3.023",
+  "statement_paraphrase": "n>1。证 p=2n−1 为素数等价于每组 n 个不同正整数中都有一对使和除以最大公因数至少为 p。",
+  "cue": "正向按相反余数配对，逆向让较大的数共享因子2。",
+  "first_hint": "合数 p=xy 时，能否把小数都取入、超过 x 的只留偶数？",
+  "proof": "先约去全体公因子。若 p 素且某项是 p 的倍数，与非倍数配对即得。否则 n 个非零余数落在 n−1 个正负类，两项和或非零差被 p 整除，公因数不含 p，故合用。若 p=xy，x,y>1 奇，取 1 到 x，以及 x+1 到 p−x 的偶数，共 n 个。两个小数的和至多2x<p。两个大数约去2后和小于 p。混合对之和至多 p，等号只在 x,p−x，此时公因数为 x。",
+  "boundary": "混合对的等号需要单独检查。",
+  "next_prompt": "正向若得到的是差被 p 整除，如何转为和的下界？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "抽屉原理",
+    "正负配对",
+    "逆向构造"
+  ]
+}

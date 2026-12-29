@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.022",
+  "source_position": "titu.q1.022",
+  "statement_paraphrase": "求所有整数 a，使得每个正整数 n 都满足 n²∣((n+a)^n−a)。",
+  "cue": "模 n² 去掉二项式展开中的含 n 项，再让 n 随 a 取值。",
+  "first_hint": "展开 (a+n)^n 时，一次项中的二项式系数能再提供一个因子 n 吗？",
+  "proof": "n=1 时条件自动满足。对 n≥2，按 n 的幂展开 (a+n)^n，常数项是 a^n，一次项为 C(n,1)na^(n−1)=n²a^(n−1)，其余项均含 n²。因此原条件等价于对一切 n≥2 均有 n²∣(a^n−a)。a=0、1 时 a^n−a 恒为 0，均符合。a=−1 时取 n=2 得 4∤2。若 |a|=k>1，取 n=k，则 k²∣(a^k−a)。又 k∣a 且 k≥2，所以 k²∣a^k。相减得到 k²∣a，与 0<|a|=k<k² 矛盾。因此解恰为 0、1。",
+  "boundary": "负数 a 要取 n=|a|，且推出 k²∣a^k 用到了 k≥2，不能遗漏 a=−1。",
+  "next_prompt": "若只要求所有偶正整数 n 都满足原式，可否取 n=2|a| 排除其余解？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

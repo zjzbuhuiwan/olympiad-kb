@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.071",
+  "source_position": "titu.e5.071",
+  "statement_paraphrase": "证明 n>1 时 n! 不是平方。",
+  "cue": "用区间内大素数固定指数为一。",
+  "first_hint": "找一个仅出现一次的素因子。",
+  "proof": "n=2,3 直接看2。n≥4 时由 Bertrand 定理在 ⌈n/2⌉ 与 2⌈n/2⌉ 之间取素数 p，则 n/2<p≤n。阶乘中仅 p 一项含它，且只含一层。",
+  "boundary": "要求严格大于 n/2。",
+  "next_prompt": "同一证明能否排除所有完全高次幂？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "Bertrand假设",
+    "赋值奇偶"
+  ]
+}

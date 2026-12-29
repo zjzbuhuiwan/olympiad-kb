@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.160",
+  "source_position": "titu.e4.160",
+  "statement_paraphrase": "p>5 为素数，p×p 棋盘任选 p 个不同格且不全在同一行。证选法数被 p⁵ 整除。",
+  "cue": "按精度只留连乘的一次项。",
+  "first_hint": "总数减 p 后先提取一个 p。",
+  "proof": "计数 C(p²,p)−p=p(∏_{k=1}^{p−1}(1−p²/k)−1)。括号模 p⁴ 只余 −p²H_{p−1}，由 Wolstenholme 定理被 p⁴ 整除。",
+  "boundary": "不全同行允许部分同行。",
+  "next_prompt": "若格子数改成 p，交叉项还能忽略吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "连乘展开",
+    "调和和"
+  ]
+}

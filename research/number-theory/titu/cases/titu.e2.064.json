@@ -1,0 +1,19 @@
+{
+  "id": "titu.e2.064",
+  "source_position": "titu.e2.064",
+  "statement_paraphrase": "正整数 a,b,c 满足 a²+b²+c²=(a−b)²+(b−c)²+(c−a)²。证 ab,bc,ca,ab+bc+ca 都是平方数。",
+  "cue": "分别用局部配方和整体配方抽出四个目标。",
+  "first_hint": "把 a 独立出来，试写成 (a−b−c)²。",
+  "proof": "展开得 a²+b²+c²=2(ab+bc+ca)，从而 (a−b−c)²=4bc，故括号为偶数，bc 是平方。同理另两项也是平方。另有 (a+b+c)²=4(ab+bc+ca)，同理得最后结论。",
+  "boundary": "三项分别为平方不能直接说明和为平方。",
+  "next_prompt": "最后一个平方能否不依赖前三个？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "配方",
+    "判别式",
+    "对称性"
+  ]
+}

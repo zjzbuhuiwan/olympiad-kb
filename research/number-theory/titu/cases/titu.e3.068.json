@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.068",
+  "source_position": "titu.e3.068",
+  "statement_paraphrase": "记 P 为最大素因子，证明无穷多个 n 有 P(n)<P(n+1)<P(n+2)。",
+  "cue": "第一次越界同时控制整个左邻。",
+  "first_hint": "以奇素数 p 的反复平方作中项，左邻能否由之前的右邻组成？",
+  "proof": "固定奇素数 p。数 p^(2^j)+1（j≥0）两两最大公因数为2，且 j≥1 时模4余2，故其奇素因子无穷多。取首个使最大素因子超过 p 的 j=k，因 p+1 为偶数，k≥1。令 M=p^(2^k)，M−1=(p−1)∏_{j<k}(p^(2^j)+1)，每因子的素因子均小于 p（也不含 p）。故 n=M−1 成立。变动 p 得不同中项。",
+  "boundary": "要取第一次越界，任取大下标无法控制左邻。",
+  "next_prompt": "换成连续立方会失去哪条分解？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "最大素因子",
+    "平方差",
+    "最小选择"
+  ]
+}

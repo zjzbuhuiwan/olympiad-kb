@@ -1,0 +1,18 @@
+{
+  "id": "titu.q5.018",
+  "source_position": "titu.q5.018",
+  "statement_paraphrase": "对每个正整数 n，证 C(2n,n) 整除 L(2n)=lcm(1,…,2n)。",
+  "cue": "把数值上界转为整除。",
+  "first_hint": "最大素幂在列表中吗？",
+  "proof": "对每个 p 取 e=v_p(C(2n,n))，取整差逐层至多1且 p^j>2n 时为零，故 p^e≤2n，必整除 L(2n)。合并互素素幂即得。",
+  "boundary": "不能把逐素上界误读为组合数≤2n。",
+  "next_prompt": "中间下标是必要条件吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "素幂界",
+    "最小公倍数"
+  ]
+}

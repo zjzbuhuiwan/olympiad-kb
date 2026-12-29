@@ -1,0 +1,18 @@
+{
+  "id": "titu.q3.026",
+  "source_position": "titu.q3.026",
+  "statement_paraphrase": "若每个素因子都至少出现两次，称该正整数为高幂数。证存在无穷多对相邻高幂数。",
+  "cue": "让一对可行值递归生成更大的一对。",
+  "first_hint": "怎样让两个已知高幂数的乘积加一成为平方？",
+  "proof": "从8,9出发。若 n,n+1 均为高幂数，则 4n(n+1) 仍为高幂数，后一数恰为 (2n+1)²。新起点严格变大，故可无限迭代。",
+  "boundary": "乘积为高幂数不要求因子两两互素。",
+  "next_prompt": "系数4从何而来？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "递推构造",
+    "平方差"
+  ]
+}

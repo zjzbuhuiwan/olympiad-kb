@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.145",
+  "source_position": "titu.e4.145",
+  "statement_paraphrase": "求 n>1 使任意 0≤i,j≤n 的 C(n,i)+C(n,j) 与 i+j 同奇偶。",
+  "cue": "把交替性向下一行转移。",
+  "first_hint": "先取 j=0，再把相邻项相加。",
+  "proof": "等价于 C(n,i)≡1+i (mod 2)，即第 n 行从奇开始交替。这又等价于下一行全奇，因为内部各项为相邻两项之和。故 n+2 是2的幂，即 n=2^k−2，k≥2。",
+  "boundary": "反向须从首项为1启动。",
+  "next_prompt": "为什么上一行和下一行的条件不同？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "帕斯卡恒等式",
+    "Lucas定理"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.q2.009",
+  "source_position": "titu.q2.009",
+  "statement_paraphrase": "正整数列对所有不同正整数 m,n 满足 gcd(a_m,a_n)=gcd(m,n)，证 a_n=n。",
+  "cue": "用项值充当第二次代入的下标。",
+  "first_hint": "虽然不能令 m=n，可以令 m=2n。",
+  "proof": "由 gcd(a_n,a_{2n})=n 知 n∣a_n。若 a_n≠n，合法取 m=a_n。又 m∣a_m，故 gcd(a_m,a_n)=a_n，而 gcd(m,n)=n，矛盾。",
+  "boundary": "第二次代入前须分出下标相等情形。",
+  "next_prompt": "为什么第一步需要对所有下标成立？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "下标代换",
+    "整除"
+  ]
+}

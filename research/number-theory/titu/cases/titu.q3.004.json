@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.004",
+  "source_position": "titu.q3.004",
+  "statement_paraphrase": "求使 2ⁿ+3 和 2ⁿ+5 均为素数的正整数 n。",
+  "cue": "将一个幂列的两项共同纳入同余筛。",
+  "first_hint": "先模7，把 n 缩到3的倍数。",
+  "proof": "直接验 n=1,2,3，仅1,3成立。若 n>3，模7排除 n≡1,2（模3），模3排除偶数。余下 n≡3,9（模12）。前者 2ⁿ+5 被13整除，后者 2ⁿ+3 被5整除，均非素。",
+  "boundary": "小 n 时数可能等于筛去它的素因子。",
+  "next_prompt": "为什么 n=3 不能被模13排除？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "覆盖同余",
+    "分类",
+    "指数周期"
+  ]
+}

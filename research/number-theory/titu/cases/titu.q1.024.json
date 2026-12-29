@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.024",
+  "source_position": "titu.q1.024",
+  "statement_paraphrase": "固定整数 k≥2，求所有正整数 n，使得 2^k∣(1^n+2^n+⋯+(2^k−1)^n)。",
+  "cue": "对称配对并保留中间项。偶次幂的情形对 k 归纳。",
+  "first_hint": "将 j 与 2^k−j 配对后，哪一项会单独留下来？",
+  "proof": "设 S_k=Σ_{j=1}^{2^k−1}j^n。若 n 为奇数，则每对 j、2^k−j 的 n 次幂之和模 2^k 为 0，所以 S_k≡(2^(k−1))^n=2^((k−1)n) (mod 2^k)。这在 (k−1)n≥k 时且仅在此时被 2^k 整除。由于 k≥2，奇数 n 中恰有 n≥3 满足。若 n 为正偶数，证明 S_k≡2^(k−1) (mod 2^k)。k=2 时 S₂=1+2^n+3^n≡2 (mod 4)。从 k 到 k+1，将 j 与 2^(k+1)−j 配对，二者的 n 次幂模 2^(k+1) 相等，故 S_{k+1}≡2S_k+2^(kn) (mod 2^(k+1))。因 n≥2，有 kn≥k+1，中间项消失。用归纳假设得 S_{k+1}≡2^k (mod 2^(k+1))。所以正偶数均不满足，答案为所有不小于 3 的奇数。",
+  "boundary": "不能将中间项 2^(k−1) 与自身算作一对，尤其 n=1 时它决定了余数。",
+  "next_prompt": "正偶数 n 时，能否直接读出 S_k 中因子 2 的确切个数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

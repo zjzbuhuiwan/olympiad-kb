@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.006",
+  "source_position": "titu.q3.006",
+  "statement_paraphrase": "证 k>2 时 2^(2^k−1)−2^k−1 为合数。",
+  "cue": "乘2后，找同时整除幂减一和幂加一的数。",
+  "first_hint": "把 k+1 分成奇数与2的幂之积。",
+  "proof": "记目标为 N，k+1=2^s u，u 奇。因 k+1≤2^(k−1)，s≤k−1。奇数 D=2^(2^s)+1 同时整除 2^(k+1)+1 和 2^(2^k)−1，故整除其差 2N，亦整除 N。若 s≥1，D≡1、N≡3（模4），不会相等；若 s=0，D=3<N。",
+  "boundary": "k=3 时 s=k−1，不能要求严格小于。",
+  "next_prompt": "检查为何从 2N 可以去掉2。",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "因式分解",
+    "自选模数",
+    "奇次幂"
+  ]
+}

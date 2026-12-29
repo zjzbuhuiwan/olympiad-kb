@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.040",
+  "source_position": "titu.q3.040",
+  "statement_paraphrase": "设 g(n)=∑_{d∣n}f(d)，证 ∑_{k≤n}g(k)=∑_{k≤n}f(k)⌊n/k⌋，并求 τ 和 σ 的前缀和。",
+  "cue": "把特殊权重推广成任意函数。",
+  "first_hint": "固定 d，前 n 项中 f(d) 出现几次？",
+  "proof": "按 d∣k 将和换序，每个 d 恰出现 ⌊n/d⌋ 次。取 f(d)=1 得 ∑_{k≤n}τ(k)=∑_{d≤n}⌊n/d⌋。取 f(d)=d 得 ∑_{k≤n}σ(k)=∑_{d≤n}d⌊n/d⌋。",
+  "boundary": "前缀和与因子和是两种求和。",
+  "next_prompt": "取 f=φ 后为什么右端可求闭式？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "换序求和",
+    "取整",
+    "因子计数"
+  ]
+}

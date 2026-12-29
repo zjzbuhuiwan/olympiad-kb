@@ -1,0 +1,28 @@
+{
+  "id": "titu.q6.041",
+  "source_position": "titu.q6.041",
+  "statement_paraphrase": "素数 p,q 满足 q=2p+1，证 q 存在数码和为1、2或3的正倍数。",
+  "cue": "利用阶把平方表示转成十进制稀疏和。",
+  "first_hint": "先分类10的阶，剩下奇周期时观察平方类。",
+  "proof": "q=5 用10，以下 p 奇。若10的阶 d 偶，10^(d/2)+1 即可。d=1 不可能，故余下 d=p，此时10的幂恰好覆盖所有非零平方类。含0的平方类集与其取负再减1的集合必交，故有 u²+v²+1≡0。q≡3 模4 排除零坐标，用两个10的正次幂代替平方项即得，重合也不进位。",
+  "boundary": "先单列 q=5，否则10不是单位。",
+  "next_prompt": "为什么平方类抽屉能替代直接搜三个指数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "阶",
+    "平方剩余",
+    "抽屉原理"
+  ],
+  "review": {
+    "printed_pages": [
+      477,
+      478
+    ],
+    "printed_claim": "直接对10取模 q 的阶并用 p 为奇数。",
+    "correction": "先补 p=2、q=5，此时直接取10。",
+    "status": "ai_checked_not_independent"
+  }
+}

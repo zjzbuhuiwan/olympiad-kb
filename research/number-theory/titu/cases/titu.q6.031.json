@@ -1,0 +1,18 @@
+{
+  "id": "titu.q6.031",
+  "source_position": "titu.q6.031",
+  "statement_paraphrase": "奇素数 p 的原根 a 满足 a^((p−1)/2)≡−1 模 p，证明之。",
+  "cue": "在两个平方根中排除正号。",
+  "first_hint": "先平方再排除正号。",
+  "proof": "记 u=a^((p−1)/2)，则 u²≡1。模素数只能取±1，取1与原根的阶为 p−1 矛盾。",
+  "boundary": "合数模下平方为1可能有多于两根。",
+  "next_prompt": "原根假设只用在哪一步？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "原根",
+    "平方差"
+  ]
+}

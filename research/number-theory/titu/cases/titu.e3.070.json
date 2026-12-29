@@ -1,0 +1,18 @@
+{
+  "id": "titu.e3.070",
+  "source_position": "titu.e3.070",
+  "statement_paraphrase": "求把互素整数对送到互素整数对的整系数多项式。",
+  "cue": "让平移前后的输入互素。",
+  "first_hint": "提出全部 X 因子后，剩余部分的常数项能排除哪些素数？",
+  "proof": "零多项式不行。写 f=X^d g，g(0)≠0。若 g 非常数，舒尔定理给出 p∤g(0) 且 p∣g(n)。于是 p∤n，n 与 n+p 互素，但两个函数值都被 p 整除。故 g 为常数，代入1,2知 g=±1。所有 ±X^d（d≥0）都成立。",
+  "boundary": "要排除整除 g(0) 的素数才能保证输入互素。",
+  "next_prompt": "怎样利用一个根生成两个不同输入？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "舒尔定理",
+    "多项式同余"
+  ]
+}

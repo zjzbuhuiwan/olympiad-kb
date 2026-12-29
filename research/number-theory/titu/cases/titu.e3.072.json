@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.072",
+  "source_position": "titu.e3.072",
+  "statement_paraphrase": "分别证无穷多正整数 n 使 n⁴+1 的最大素因子大于2n，或 n²+1 的最大素因子大于 2n+√(2n)。",
+  "cue": "再反射并用偏差重新代入。",
+  "first_hint": "取模大素数的最小正根 n，另一个根 p−n 给出什么？",
+  "proof": "各自由舒尔定理取任意大的奇素因子 p 和相应最小正根 n，反射给出 2n<p，已证前者。后者令 h=p−2n>0，则 p∣h²+4。若 h≤√(2n)，则 p≤h²+4≤2n+4，故 h≤4，反推 p≤20，故对 p>20 成立。固定 n 的非零值只有有限个素因子，因此两种情形各有无穷多个 n。",
+  "boundary": "两问独立，不声称同一批 n 同时满足。",
+  "next_prompt": "为什么把根与半模之差放大两倍？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "舒尔定理",
+    "对称根",
+    "最小选择"
+  ]
+}

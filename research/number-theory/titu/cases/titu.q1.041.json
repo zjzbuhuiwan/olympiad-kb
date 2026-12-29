@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.041",
+  "source_position": "titu.q1.041",
+  "statement_paraphrase": "设 m 是正整数。平面上一个凸多边形包含至少 m²+1 个整点。证明它所含的整点中至少有 m+1 个在同一直线上。",
+  "cue": "把整点按两个坐标模 m 的余数分类，同类两点之间的 m 等分点全是整点。",
+  "first_hint": "如果想把两整点之间的线段等分成 m 份，并让每个分点都是整点，两端点的坐标差要满足什么条件？",
+  "proof": "将每个整点 (x,y) 分到余数对 (x mod m,y mod m) 所在的一类，共有 m² 种可能。由抽屉原理，至少有两个不同的点 P、Q 属于同一类。于是向量 v=(Q−P)/m 的两个坐标都是整数，且 v≠0。对 j=0,1,…,m，点 P+jv=(1−j/m)P+(j/m)Q 都是整点，互不相同，且都在线段 PQ 上。凸性保证整条线段在多边形内，故这 m+1 个点满足要求。",
+  "boundary": "计数时包括两个端点。只找到两个同类整点还不够，凸性保证中间分点也属于多边形。",
+  "next_prompt": "在三维凸体中，要用同一方法保证有 m+1 个共线整点，至少应给出多少个整点？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

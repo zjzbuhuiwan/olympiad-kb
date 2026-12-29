@@ -1,0 +1,18 @@
+{
+  "id": "titu.q5.007",
+  "source_position": "titu.q5.007",
+  "statement_paraphrase": "求 n>1 使 nⁿ∣(n−1)^(n^(n+1))+(n+1)^(n^(n−1))。",
+  "cue": "用相反的常数拆成两个高赋值量。",
+  "first_hint": "分别把两项拉回−1与1。",
+  "proof": "若 n 偶，模 n 得2，故只能 n=2，但此时和为10，4不整除。若 n 奇，对每个 p∣n，第一项加1的赋值为 (n+2)v_p(n)，第二项减1的赋值为 nv_p(n)，由奇素数升幂即得。故恰为所有大于1的奇数。",
+  "boundary": "看清两层指数，n=2 时第二个指数为2。",
+  "next_prompt": "为何能分开给两项加减1？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "升幂",
+    "配常数"
+  ]
+}

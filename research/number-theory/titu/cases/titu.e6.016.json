@@ -1,0 +1,19 @@
+{
+  "id": "titu.e6.016",
+  "source_position": "titu.e6.016",
+  "statement_paraphrase": "证 (X²+3)(X²−13)(X²+39) 模每个 n>1 都有零点。",
+  "cue": "先让每个局部自由选择能归零的因子。",
+  "first_hint": "要求三个因子中哪一个在所有地方取零吗？",
+  "proof": "对 p∤2·3·13，−3、13、−39 的平方特征第三个为前两个的积，必有一个为正，根可提升。p=3 取 13 的平方根从1起升，p=13 取 −3 的平方根从6起升。−39≡1 模8，故在每个二幂下有平方根（从模8起视需要给奇根加 2^(k−1) 以改动下一位）。拼合局部根即可。",
+  "boundary": "逐模有根不保证有整数根。",
+  "next_prompt": "为什么各素幂可以选不同因子？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "局部整体",
+    "平方剩余",
+    "单根提升"
+  ]
+}

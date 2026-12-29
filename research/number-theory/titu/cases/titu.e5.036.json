@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.036",
+  "source_position": "titu.e5.036",
+  "statement_paraphrase": "两列正整数 M,N，若对每个 d>1，M 中 d 的倍数不少于 N 中的，证 N 的积整除 M 的积。",
+  "cue": "把连续区间推广到有重数的列表。",
+  "first_hint": "哪些 d 就足够？",
+  "proof": "固定 p，把每项的指数拆成 p,p²,… 各层的指示量，交换有限求和得积的赋值等于各层倍数个数之和。逐层相加再逐素比较即可。",
+  "boundary": "只比第一层漏掉同一项内的重复因子。",
+  "next_prompt": "M={2}、N={4} 能通过哪些检查？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "勒让德公式",
+    "分层计数"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.q4.008",
+  "source_position": "titu.q4.008",
+  "statement_paraphrase": "求奇素数 p，使 (2^(p−1)−1)/p 为正整数的 k 次幂，k>1，允许底数为1。",
+  "cue": "隔离额外的 p 后只研究另一侧。",
+  "first_hint": "令 A=2^((p−1)/2)，A−1 和 A+1 中哪一个必为完全幂？",
+  "proof": "令 A=2^((p−1)/2)，则 (A−1)(A+1)=p·x^k。两因子互素，故不含 p 的因子为 u^k，u 奇。若 k 偶，写成 v²。A=v²−1 时 (v−1)(v+1) 是2幂，相邻偶数只能为2和4，得 A=8。A=v²+1 模4余2，只能为2。若 k 奇且 u>1，A=u^k±1 除以同号的 u±1 后为奇数，且该商大于1，不可能。u=1 时 A=2。故 p=3,7，商分别为1和9。",
+  "boundary": "因子中含 p 的那个本身不必是完全幂。",
+  "next_prompt": "为何 u=1 需要先单列？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "互素拆幂",
+    "奇偶分类",
+    "因式分解"
+  ]
+}

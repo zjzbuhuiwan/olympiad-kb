@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.136",
+  "source_position": "titu.e3.136",
+  "statement_paraphrase": "正整数 a_i,b_i 共 d 对。若有一次各 a_i n+b_i 都是无平方因子正整数，证有无穷多个正整数 n 同时满足。",
+  "cue": "冻结小素数再处理大素数的计数误差。",
+  "first_hint": "怎样把小素数的平方障碍永久固定？",
+  "proof": "设已知点 n_0，选整数 C 大于 2d 及所有 a_i。令 M=∏_{p≤C}p²，取 n=n_0+Mt，1≤t≤T。小素数情形不变。对 p>C，每式被 p² 整除只禁一个模 p² 的类，至多 T/p²+1 次，且只需考虑 p≤K√T，其中 K 固定（各值≤K²T）。总坏点≤d(T/C+K√T)，用 ∑_{j>C}1/j²≤1/C。故好点无界，去掉非正 n 仍然无穷。",
+  "boundary": "必须先固定 C 和 M 再增大 T，不能对无限多个素数累加1。",
+  "next_prompt": "若某个小素数平方禁掉了所有类会怎样？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "无平方因子",
+    "筛法",
+    "等差数列"
+  ]
+}

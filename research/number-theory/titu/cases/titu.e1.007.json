@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.007",
+  "source_position": "titu.e1.007",
+  "statement_paraphrase": "证明对自然数 n，133 整除 11^(n+2)+12^(2n+1)。",
+  "cue": "幂底不同，指数的步长分别为一和二。",
+  "first_hint": "两项里每当 n 加一，各自多乘了什么？",
+  "proof": "模 133 有 12²≡11。因此原式同余于 11ⁿ(121+12)=133·11ⁿ。",
+  "boundary": "可以直接提出 11ⁿ，无需除以它。",
+  "next_prompt": "换成一般的 x、y 时，同时检查 y²≡x 和 x²+y≡0。",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

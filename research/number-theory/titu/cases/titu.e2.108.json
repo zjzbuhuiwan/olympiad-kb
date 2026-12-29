@@ -1,0 +1,19 @@
+{
+  "id": "titu.e2.108",
+  "source_position": "titu.e2.108",
+  "statement_paraphrase": "正整数 a₁,…,a_n 两两不同，b_i=∏_{j≠i}(a_i−a_j)。证 (n−1)! 整除 lcm(∣b₁∣,…,∣b_n∣)。",
+  "cue": "把连续分母换成任意节点的插值分母。",
+  "first_hint": "插值基函数的最高次项分母是什么？哪个整值多项式的首项系数恰为 1/(n−1)!？",
+  "proof": "取 f(X)=C(X,n−1)，n=1 时为常数1。拉格朗日插值 f=Σf(a_i)∏_{j≠i}(X−a_j)/b_i，比较 X^(n−1) 系数得 1/(n−1)!=Σf(a_i)/b_i。因各 f(a_i) 是整数，乘最小公倍数即可。",
+  "boundary": "不要求多项式系数都是整数，只要求这些点的函数值是整数。",
+  "next_prompt": "把点改成任意不同整数，负整数处的组合数仍为整数吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "拉格朗日插值",
+    "整数值多项式",
+    "清分母"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.156",
+  "source_position": "titu.e4.156",
+  "statement_paraphrase": "奇素数 p，记 S_a=∑_{k=1}^{p−1}a^k/k。若 S₃+S₄−3S₂=m/n 为整数之比，证 p∣m。",
+  "cue": "给相邻底数配权以留下平方。",
+  "first_hint": "把三个和写成同一个底数差公式。",
+  "proof": "二项式给 S_a≡((a−1)ᵖ−aᵖ+1)/p (mod p)。代入三项，3ᵖ抵消，余 −(2ᵖ−2)²/p，费马保证被 p 整除。原和分母可取与 p 互素，交叉相乘即得。",
+  "boundary": "无需假定 m/n 已约分。",
+  "next_prompt": "系数3如何令剩项配方？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "二项式展开",
+    "消项"
+  ]
+}

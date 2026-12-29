@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.046",
+  "source_position": "titu.e5.046",
+  "statement_paraphrase": "重证 (n+1)lcm_{0≤i≤n} C(n,i)=lcm(1,…,n+1)。",
+  "cue": "固定素数之后，最小公倍数只取最大指数。",
+  "first_hint": "设 N=n+1，p^k≤N<p^(k+1)。哪个下标能确保出现 p^k？",
+  "proof": "左侧是 j C(N,j) 对 1≤j≤N 的最小公倍数。对 p≤N，取 j=p^k 给下界 k。设 t=v_p(j)，勒让德公式里 C(N,j) 的第 r 层贡献为 ⌊N/p^r⌋−⌊j/p^r⌋−⌊(N−j)/p^r⌋，每层至多一，r≤t 或 r>k 时为零，故总指数至多 t+k−t=k。p>N 两侧均无此因子。",
+  "boundary": "可为不同 p 选择不同 j，不能假定某个 j 同时实现全部最大值。",
+  "next_prompt": "用所得恒等式从二项式行平均数推出指数下界。",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "勒让德公式",
+    "最小公倍数"
+  ]
+}

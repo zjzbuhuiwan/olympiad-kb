@@ -1,0 +1,19 @@
+{
+  "id": "titu.q4.022",
+  "source_position": "titu.q4.022",
+  "statement_paraphrase": "整数 n>1，证存在正整数 k 和符号 ε=±1，使 2k+1∣n+εk!。",
+  "cue": "先由目标数选模，再按模数反定下标。",
+  "first_hint": "把符号消去以后，能让两边的平方都模一个素数余 −1 吗？",
+  "proof": "因 n²+1>2 且不被4整除，取其奇素因子 p。必 p≡1 (mod 4)。取 k=(p−1)/2，互补阶乘式给 (k!)²≡−1≡n² (mod p)，于是 k!≡±n，选择相应符号即得。",
+  "boundary": "从平方相等推出相差符号用了素数模。",
+  "next_prompt": "哪一步用到 n>1？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "半阶乘",
+    "平方剩余",
+    "构造"
+  ]
+}

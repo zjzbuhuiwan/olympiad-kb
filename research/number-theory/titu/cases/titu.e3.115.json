@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.115",
+  "source_position": "titu.e3.115",
+  "statement_paraphrase": "证 ∑_{d≤n}φ(d)⌊n/d⌋=n(n+1)/2。",
+  "cue": "从倍数计数切换到逐项因子和。",
+  "first_hint": "⌊n/d⌋ 数了哪些倍数？",
+  "proof": "以 k=1,…,n 分组，左侧为 ∑_k∑_{d∣k}φ(d)。按 gcd(j,k)=k/d 将 1≤j≤k 分类，各组大小 φ(d)，故内和为 k。累加即得。",
+  "boundary": "φ(1)=1，不能漏掉 j=k。",
+  "next_prompt": "把 φ 换成常数1得到什么？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "换序求和",
+    "欧拉函数",
+    "高斯恒等式"
+  ]
+}

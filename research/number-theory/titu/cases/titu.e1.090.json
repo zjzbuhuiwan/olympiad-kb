@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.090",
+  "source_position": "titu.e1.090",
+  "statement_paraphrase": "卡片各写1至 n 的整数，总和为 k·n!。证能分成 k 组，各组和为 n!。",
+  "cue": "要降到 n−1，就把卡片重新打包后除以 n。",
+  "first_hint": "从 n 张小于 n 的卡中拿到 n 的倍数和后，商仍是小卡吗？",
+  "proof": "n=1 显然。每有至少 n 张小卡，按例1.89 从其中 n 张取非空子集，和为 rn，1≤r≤n−1，合为标 r 的新卡并放到一边。剩余小卡若非空，总和仍被 n 整除，且小于 n²，同样打包。每张 n 单独变1。新卡总和 k(n−1)!，按归纳分组再还原即可。",
+  "boundary": "须证明余卡总和可整除，并保存每包的原卡。",
+  "next_prompt": "若只知存在整除子集却不控制其大小，归纳会卡在哪？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

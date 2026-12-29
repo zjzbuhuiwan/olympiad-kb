@@ -1,0 +1,19 @@
+{
+  "id": "titu.q4.017",
+  "source_position": "titu.q4.017",
+  "statement_paraphrase": "p 为素数，取 p−1 个连续整数。求乘积模 p 的可能余数。若 p≡3 (mod 4)，证不能分成乘积相等的两组。",
+  "cue": "分开恰含一个零类与没有零类的两种障碍。",
+  "first_hint": "先看区间有没有跨过 p 的倍数。",
+  "proof": "若含 p 的倍数则余0，且仅一个这样的数，两边乘积不可能同被 p 整除。否则恰覆盖所有非零类，乘积余 −1。两种余数由从0或1起取到。若两组乘积相同，总积为平方，但 −1 模此类 p 不是平方，矛盾。",
+  "boundary": "零类出现时，总积为平方本身不能给出矛盾。",
+  "next_prompt": "含0的区间为什么仍可排除？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "威尔逊定理",
+    "完全剩余系",
+    "平方剩余"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "titu.e4.081",
+  "source_position": "titu.e4.081",
+  "statement_paraphrase": "素数 p，整系数 f 满足 f(0)=0，f(1)=1，任意整数点的值模 p 为0或1。证次数至少 p−1。",
+  "cue": "把二值函数的求和读成计数。",
+  "first_hint": "把全部函数值加起来，会得到哪个计数？",
+  "proof": "若次数小于 p−1，逐项对全体剩余类求和，常数项累加 p 次，其余幂和也为零类。但取1的次数介于1与 p−1，矛盾。",
+  "boundary": "同时取到两值是关键。",
+  "next_prompt": "哪个单项式达到下界？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "幂和",
+    "指示函数"
+  ],
+  "alternative": {
+    "title": "连续节点的首项权",
+    "proof": "设差分 ΔP(X)=P(X+1)−P(X)。若次数小于 p−1，Δ^(p−1)P(0)=0。展开时 P(j) 的权为 (−1)^(p−1−j)C(p−1,j)，模 p 均为1，故全域和为零。但它是1至 p−1间的整数，矛盾。",
+    "algebra_ids": [
+      "ID"
+    ],
+    "annotation_origin": "ai_transfer_derivation",
+    "math_review": "ai_checked_not_independent"
+  }
+}

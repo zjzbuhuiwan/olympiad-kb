@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.080",
+  "source_position": "titu.e4.080",
+  "statement_paraphrase": "求 n>1 时所有 aⁿ−a（2≤a≤n）的最大公因数。",
+  "cue": "用根数把有限样本扩展到全体剩余类。",
+  "first_hint": "若公共素因子大于 n，加上0和1会有多少个根？",
+  "proof": "若公共素因子 p>n，Xⁿ−X 有 n+1 个不同根，矛盾。故 p≤n，代 a=p 排除 p²。此时已覆盖所有剩余类，恰需 p−1∣n−1。反之这些素数均整除各项，答案为其乘积。",
+  "boundary": "限制在前 n 个底数，须先证明足以覆盖各类。",
+  "next_prompt": "为何0与1免费提供两个根？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "数根",
+    "最大公因数"
+  ]
+}

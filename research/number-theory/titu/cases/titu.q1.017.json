@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.017",
+  "source_position": "titu.q1.017",
+  "statement_paraphrase": "设数列 a₀=9，a_{n+1}=a_n³(3a_n+4)，其中 n 为非负整数。证明对每个 n≥0，都有 10^(2^n)∣(a_n+1)。",
+  "cue": "把下一项加 1 后分解出上一项加 1 的平方。",
+  "first_hint": "指数从 2^n 变成 2^(n+1)，能否让整个因子 a_n+1 在下一步出现两次？",
+  "proof": "展开可核对 (x+1)²(3x²−2x+1)=3x⁴+4x³+1，因此 a_{n+1}+1=(a_n+1)²(3a_n²−2a_n+1)。起初 a₀+1=10=10^(2⁰)。若 10^(2^n)∣(a_n+1)，则它的平方 10^(2·2^n)=10^(2^(n+1)) 整除 (a_n+1)²，进而整除 a_{n+1}+1。归纳即得结论。",
+  "boundary": "所需的是指数翻倍，只有一次因子 a_n+1 无法由归纳假设直接推出下一步。",
+  "next_prompt": "能否用 3a_n²−2a_n+1 模 5 的余数判断 a_n+1 的十进制末尾恰有多少个零？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

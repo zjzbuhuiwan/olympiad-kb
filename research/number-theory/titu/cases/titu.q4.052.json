@@ -1,0 +1,27 @@
+{
+  "id": "titu.q4.052",
+  "source_position": "titu.q4.052",
+  "statement_paraphrase": "奇素数 p，χ 为勒让德符号，S(t)=∑χ(x³+tx)。求对应 y²=x³+tx 的点数。p 模4余1时研究平方缩放、二阶矩、A=S(−1) 模8，并由 p=a²+b²、a 奇且 a≡−(p+1)/2 (mod 4) 确定 t=−1 的点数。",
+  "cue": "先由二阶矩定绝对值再由模8定符号。",
+  "first_hint": "把平方展开，先对参数 t 求和。",
+  "proof": "点数 p+S(t)。p 模4余3时正负配对给 S=0。下设余1。换 x=bu 得 S(tb²)=χ(b)S(t)，b 非零。展开 ∑ₜS(t)²，内和 ∑ₜχ((t+x²)(t+y²))=p·[x²=y²]−1。乘 χ(xy) 求和，常项消失，余2p(p−1)。S(0)=0，取非平方 u 记 B=S(u)，由缩放 A²+B²=4p。再算 ∑ₓ∏_{j=−1}¹(1+χ(x+j))，展开为 p−3+A，模8只余 x=0,±1 的4+4(1+χ(2))，故 A≡−p−1。于是 A,B 均偶，A/2 奇，由素数两平方表示唯一性及模4符号得 A=2a，点数 p+2a。",
+  "boundary": "模8的例外点不可略去。",
+  "next_prompt": "二阶矩为何能把所有参数缩成两个数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "字符和",
+    "二阶矩",
+    "两平方和"
+  ],
+  "review": {
+    "printed_pages": [
+      430
+    ],
+    "printed_claim": "末段比较 p−3+A 与4时模数排成 p。",
+    "correction": "前一步按8计数，故这里同样取模8。",
+    "status": "ai_checked_not_independent"
+  }
+}

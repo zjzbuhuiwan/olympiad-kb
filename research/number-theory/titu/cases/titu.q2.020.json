@@ -1,0 +1,19 @@
+{
+  "id": "titu.q2.020",
+  "source_position": "titu.q2.020",
+  "statement_paraphrase": "求正整数解 1/x²+1/y²=1/z²。",
+  "cue": "再由第三个变量的整性确定可用尺度。",
+  "first_hint": "把 xy/z 当作斜边，先证明它是整数。",
+  "proof": "由 x²+y²=(xy/z)² 知斜边是整数。取 m>n>0 互素且奇偶相反，记 A=m²−n²,B=2mn,C=m²+n²。交换 x,y 后可写 x=dA,y=dB,xy/z=dC。因 gcd(C,AB)=1，z=dAB/C 为整数当且仅当 C∣d。故全部解为 (kAC,kBC,kAB) 及交换前两项，k 为正整数，代入即验。",
+  "boundary": "原方程的整性要求使缩放倍数 d 受到进一步约束。",
+  "next_prompt": "为什么不能随便取一个勾股数组就结束？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "勾股参数化",
+    "清分母",
+    "互素消去"
+  ]
+}

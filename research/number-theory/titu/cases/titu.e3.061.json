@@ -1,0 +1,18 @@
+{
+  "id": "titu.e3.061",
+  "source_position": "titu.e3.061",
+  "statement_paraphrase": "两两不同的正整数 a_n≤c n^k，其中 c,k 为正整数。证全列的素因子有无穷多个。",
+  "cue": "改用指数向量的容量作矛盾。",
+  "first_hint": "只用 s 个素数，到第 2^N 项有多少种指数向量？",
+  "proof": "若仅有 s 个素因子，取 N 足够大使 c<2^N。前 2^N 项均小于 2^((k+1)N)，各素因子指数小于 (k+1)N，至多有 ((k+1)N)^s 种组合。固定次数多项式最终小于 2^N，与互异矛盾。",
+  "boundary": "无增长限制时可取二的各次幂。",
+  "next_prompt": "每个数最多出现十次会怎样？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "计数",
+    "指数向量"
+  ]
+}

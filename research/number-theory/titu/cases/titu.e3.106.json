@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.106",
+  "source_position": "titu.e3.106",
+  "statement_paraphrase": "正整数函数满足 f(n²f(m))=m f(n)²，求 f(1998) 最小值。",
+  "cue": "由迭代方程推出归一化乘法对合。",
+  "first_hint": "令 a=f(1)。将 f(m)²f(n)² 重新写成单个函数值。",
+  "proof": "有 f(f(m))=a²m，f(an²)=f(n)²。于是 f(m)²f(n)²=f(m² f(f(an²)))=f(a(amn)²)=f(amn)²。故 f(amn)=f(m)f(n)，特取 n=1 有 f(am)=af(m)，从而 af(mn)=f(m)f(n)。反复得 a^(k−1)∣f(n)^k，逐素数比较任意大 k 的指数知 a∣f(n)。于是 g=f/a 完全积性，且由 f(f(m))=a²m 得 g(g(m))=m。故 g 置换素数（分解后再施 g 即知）。1998=2·3³·37，要让不同素数之积最小，应把最小的2给三次方，故 f(1998)≥2³·3·5=120。取 a=1，交换2与3、5与37，固定其余素数，完全积性延拓即满足原式并取等。",
+  "boundary": "归一化前需证整除。",
+  "next_prompt": "三次方应分配给哪个素数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "完全积性",
+    "对合",
+    "素数置换"
+  ]
+}

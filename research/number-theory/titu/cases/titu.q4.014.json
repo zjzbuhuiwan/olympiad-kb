@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.014",
+  "source_position": "titu.q4.014",
+  "statement_paraphrase": "给定素数 p，证存在正整数 n 使 p 是 n!+1 的最小素因子。",
+  "cue": "让同一选择自动排除所有更小素因子。",
+  "first_hint": "希望所有比 p 小的素数都已经出现在阶乘里。",
+  "proof": "取 n=p−1，威尔逊保证 p∣n!+1。每个更小的素数都整除 n!，故不能整除 n!+1。",
+  "boundary": "p=2 时 n=1 仍有效。",
+  "next_prompt": "这道题比只要求 p 整除多了哪一步？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "威尔逊定理",
+    "最小素因子"
+  ]
+}

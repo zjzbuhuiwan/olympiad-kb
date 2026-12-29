@@ -1,0 +1,19 @@
+{
+  "id": "titu.q2.033",
+  "source_position": "titu.q2.033",
+  "statement_paraphrase": "对正整数 a₁,…,a_n，证明 lcm(a₁,…,a_n)≥∏a_i/∏_{i<j}gcd(a_i,a_j)。",
+  "cue": "跟踪每加入一项的重复因子。",
+  "first_hint": "向已有最小公倍数 L 加入新项 a，会损失哪个因子？",
+  "proof": "起点 n=1 取等。加入 a 时新值为 La/gcd(L,a)。因 L 整除已有项的乘积，gcd(L,a) 整除 gcd(∏a_i,a)，后者由实战2.1反复应用整除 ∏gcd(a_i,a)。逐次合并即得，实际上清分母后还有整除关系。",
+  "boundary": "两两重叠可能重复扣除，所以一般没有等号。",
+  "next_prompt": "若每个素数最多出现在两项中，能取等吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "归纳",
+    "最大公因数",
+    "最小公倍数"
+  ]
+}

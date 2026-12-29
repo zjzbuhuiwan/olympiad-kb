@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.040",
+  "source_position": "titu.e6.040",
+  "statement_paraphrase": "哪些正整数 n 能整除无穷多个十进制全 1 数？",
+  "cue": "按分母放大模数。",
+  "first_hint": "除以9以前应当用多大的模数？",
+  "proof": "末位为1，必须 gcd(n,10)=1。反之 k 取 φ(9n) 的任意正倍数便有 9n∣10^k−1，全 1 数 (10^k−1)/9 即合要求。",
+  "boundary": "模 n 消去 9 会漏掉 3 的幂。",
+  "next_prompt": "改写成任意进制时 9 换成什么？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉定理",
+    "十进制"
+  ]
+}

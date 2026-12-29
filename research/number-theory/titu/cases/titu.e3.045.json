@@ -1,0 +1,18 @@
+{
+  "id": "titu.e3.045",
+  "source_position": "titu.e3.045",
+  "statement_paraphrase": "从1,2开始，每次选未用过且与前项不互素的最小正整数。证所有正整数都会出现。",
+  "cue": "先抓住无穷多个偶数，再让它们带出每个素数的倍数。",
+  "first_hint": "若最终全奇，取靠后的上升步，最小素因子能给出哪个更早的候选？",
+  "proof": "每步可取足够大倍数，且因无重复有 a_n→∞。若末段全奇，在超过此前所有偶数后取上升步 a_k<a_{k+1}。令 p 为 a_k 的最小素因子，则差至少 p；但 a_k+p 是未用偶数且合格，迫使下一项为它，矛盾。若 p 整除无穷多项，则每个正倍数 M 都出现，否则在这些项后总有下一项≤M，矛盾。先用于2，得到所有偶数，再用 2p 的倍数把结论传给每个 p。",
+  "boundary": "只证明有任意大的偶数还不够，贪心最小性负责补齐。",
+  "next_prompt": "如何从一个素数的全部倍数过渡到另一个素数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "贪心",
+    "最小素因子"
+  ]
+}

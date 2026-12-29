@@ -1,0 +1,18 @@
+{
+  "id": "titu.e2.012",
+  "source_position": "titu.e2.012",
+  "statement_paraphrase": "证明不同下标的费马数 F_j=2^(2^j)+1（j≥0）两两互素。",
+  "cue": "借指数倍数让余数固定为2。",
+  "first_hint": "模较小项时，一个 −1 再平方会怎样？",
+  "proof": "m>n 时 2^(2^m)≡(−1)^(2^(m−n))≡1 (mod F_n)。故公因数整除2，而 F_n 奇，得证。",
+  "boundary": "不能把余数2直接当作最大公因数。",
+  "next_prompt": "底数换成奇数，公因数变成多少？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "费马数",
+    "两两互素"
+  ]
+}

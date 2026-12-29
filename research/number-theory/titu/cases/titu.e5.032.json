@@ -1,0 +1,26 @@
+{
+  "id": "titu.e5.032",
+  "source_position": "titu.e5.032",
+  "statement_paraphrase": "求素数 p 与正整数 n，使 n^(p−1)∣(p−1)ⁿ+1。",
+  "cue": "用最小素因子确定升幂的起点。",
+  "first_hint": "先分出 n=1，再取 n 的最小素因子。",
+  "proof": "n=1 时任意素数均可。p=2 时还可 n=2。设 p 奇且 n>1，模4排除偶 n。令 q 为 n 的最小素因子，p−1 模 q 的阶整除 gcd(2n,q−1)=2，且其 n 次幂为−1，故 p−1≡−1，q=p。升幂给 (p−1)v_p(n)≤1+v_p(n)，故 p=3，n=3a 且3∤a。若 a>1，令 r 为其最小素因子，8 模 r 的阶整除 gcd(2a,r−1)=2，且 8^a≡−1，故 r∣9，矛盾。另得 (3,3)，确实成立。",
+  "boundary": "最小素因子只在 n>1 时可选。",
+  "next_prompt": "为什么先判阶为2就能省去一支？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "最小素因子",
+    "升幂"
+  ],
+  "review": {
+    "printed_pages": [
+      259
+    ],
+    "printed_claim": "取 n 的最小素因子。",
+    "correction": "先补 n=1 时任意素数。",
+    "status": "ai_checked_not_independent"
+  }
+}

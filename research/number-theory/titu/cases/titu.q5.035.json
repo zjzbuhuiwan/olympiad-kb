@@ -1,0 +1,18 @@
+{
+  "id": "titu.q5.035",
+  "source_position": "titu.q5.035",
+  "statement_paraphrase": "方程 x!=y!(y+1)! 有无穷多组正整数解吗？",
+  "cue": "利用右端平方因子把全部大素数压到同一个值。",
+  "first_hint": "取 x/2 与 x 之间的素数，右端写成 (y!)²(y+1)。",
+  "proof": "没有。设 x 足够大，令 n=⌊x/2⌋。对 n<p≤x 的每个素数，左边赋值为1，故 p>y 且 p∣y+1，只能 p=y+1。于是 n 与 2n 之间至多一个素数，乘积≤2n。但定理5.69 给出的下界 4^(n/3)/(2n)^√(n/2) 最终超过 2n，取对数即见。故 x 有界，每个 x 对应的 y 也有界。",
+  "boundary": "Bertrand 只保证一个素数，无法单独排除唯一候选 y+1。",
+  "next_prompt": "若已找到一个大素数，为什么还需要第二个？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "赋值奇偶",
+    "素数分布"
+  ]
+}

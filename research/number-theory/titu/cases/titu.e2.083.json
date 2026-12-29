@@ -1,0 +1,27 @@
+{
+  "id": "titu.e2.083",
+  "source_position": "titu.e2.083",
+  "statement_paraphrase": "证明有无穷多个正整数 n，使 n²+1 有两个相差 n 的正因子。",
+  "cue": "加强成互补因子，配方后同步放大两坐标。",
+  "first_hint": "若直接让两个因子互补，设小者是 d，方程如何配方？",
+  "proof": "只需 d(d+n)=n²+1，即 (2d+n)²−5n²=4。取 x²−5y²=1 的正解，令 n=2y,d=x−y>0，就有 2d+n=2x。Pell 正解无穷且 y 不同，得证。",
+  "boundary": "互补因子是主动加强的充分条件。若小者为 d，配方应取加号。",
+  "next_prompt": "若用较大因子 D 记式，2D−n 该怎样出现？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "Pell方程",
+    "配方",
+    "构造"
+  ],
+  "review": {
+    "printed_pages": [
+      81
+    ],
+    "printed_claim": "先设因子为 d,d+n，后按 (2d−n)²−5n²=4 计算。",
+    "correction": "小因子 d=x−y 时用加号，大因子 D=x+y 时用减号，均令 n=2y。",
+    "status": "ai_checked_not_independent"
+  }
+}

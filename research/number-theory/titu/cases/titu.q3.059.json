@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.059",
+  "source_position": "titu.q3.059",
+  "statement_paraphrase": "记 S_n=∑_{k≤n}φ(k)，n>1。证 2S_n=1+∑_{d≤n}μ(d)⌊n/d⌋²，且 ∣S_n−3n²/π²∣<2n+n ln n。",
+  "cue": "同一格点集一边精确计数一边近似。",
+  "first_hint": "方格内互素有序对沿对角线如何对称？",
+  "proof": "在 [1,n]² 计互素整点，两半对称且对角线仅 (1,1) 合格，共 2S_n−1。展开 [gcd=1]=∑_{d∣gcd}μ(d) 即得第一式。用定理3.131的 ∑μ(d)/d²=6/π²。换成无限和时尾项绝对误差≤n²∑_{d>n}1/d²≤n。每项取整平方误差小于 2n/d，故所求误差小于 (1+n)/2+nH_n<2n+n ln n。",
+  "boundary": "尾项和取整误差是两种来源，另有对角线的1。",
+  "next_prompt": "若只求主项，误差除以 n² 后如何变化？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "莫比乌斯反演",
+    "互素点计数",
+    "误差估计"
+  ]
+}

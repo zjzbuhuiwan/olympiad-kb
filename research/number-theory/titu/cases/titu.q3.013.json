@@ -1,0 +1,18 @@
+{
+  "id": "titu.q3.013",
+  "source_position": "titu.q3.013",
+  "statement_paraphrase": "每个正整数 N 都是两个不同素因子个数相同的正整数之差，重数不计。",
+  "cue": "两个乘数相差1，各自只引入一个新素因子。",
+  "first_hint": "N 奇时，取最小的不整除 N 的奇素数 p。p−1 里哪些素因子是新的？",
+  "proof": "偶数取 2N 和 N。奇数取最小不整除 N 的奇素数 p，则 p−1 的所有奇素因子已整除 N，且2未整除 N。故 pN 与 (p−1)N 分别恰多出 p 和2，差为 N。",
+  "boundary": "奇数分支必须限定奇素数，否则最小漏掉的素数就是2。",
+  "next_prompt": "当 N=1 时构造给出哪一对？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "素因子集合",
+    "最小缺失素数"
+  ]
+}

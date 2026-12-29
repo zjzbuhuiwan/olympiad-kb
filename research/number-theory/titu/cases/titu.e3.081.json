@@ -1,0 +1,18 @@
+{
+  "id": "titu.e3.081",
+  "source_position": "titu.e3.081",
+  "statement_paraphrase": "第 n 个素数满足 n≥5 时 p_n>2n，n≥12 时 p_n>3n。",
+  "cue": "用端点合数补齐一步。",
+  "first_hint": "后一问每次可能少走一步，等号为何不行？",
+  "proof": "p_5=11，p_12=37。奇素数相邻至少差2，故第一式归纳成立。第二式若 p_n≥3n+1，则 p_{n+1}≥3(n+1)，等号是合数，故严格大于，归纳成立。",
+  "boundary": "不能直接假设素数间距至少3。",
+  "next_prompt": "改为4n 时需要再排除哪一项？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "归纳",
+    "素数间距"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.146",
+  "source_position": "titu.e4.146",
+  "statement_paraphrase": "素数 p，n>1。判定何时 p 不整除 C(2n,n)。",
+  "cue": "首次进位就是失败证据。",
+  "first_hint": "盯住从低到高第一次进位。",
+  "proof": "若所有数位≤⌊(p−1)/2⌋，翻倍无进位，逐位非零。否则首次进位处原数字 b 翻成 2b−p<b，故该位组合数为零。",
+  "boundary": "后续位可能收到进位，不能随便挑一位。",
+  "next_prompt": "二进制时会发生什么？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "Lucas定理",
+    "进位"
+  ]
+}

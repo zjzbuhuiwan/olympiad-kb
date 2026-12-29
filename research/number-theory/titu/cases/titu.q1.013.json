@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.013",
+  "source_position": "titu.q1.013",
+  "statement_paraphrase": "设 f 为整系数多项式，对每个正整数 n 都有 f(n)>n。令 x₁=1，x_{i+1}=f(x_i)（i≥1）。若每个正整数都能整除序列中的某一项，证明 f(X)=X+1。",
+  "cue": "相邻差构成整除链，由每个差都能整除某项推出它不会大于对应的前项。",
+  "first_hint": "任取 d_i=x_{i+1}−x_i，若它能整除某个更晚的项，能沿相邻差把整除关系往前推到哪一项？",
+  "proof": "序列严格递增且各项为正整数，因而无界。令 d_i=x_{i+1}−x_i>0。整系数多项式满足 u−v∣f(u)−f(v)（u≠v），所以 d_i∣d_{i+1}，进而 d_i∣d_j 对 j≥i 成立。固定 i，按题意存在 m 使 d_i∣x_m。若 m≤i，则 d_i≤x_m≤x_i。若 m>i，则 d_i∣d_i+⋯+d_{m−1}=x_m−x_i，结合 d_i∣x_m 得 d_i∣x_i，同样有 d_i≤x_i。因此 f(x_i)=x_i+d_i≤2x_i。由 f(n)>n，f 不是常数且首项系数为正。若次数至少为 2，则 f(x)/x 随 x 趋于正无穷而趋于正无穷，与上述无界序列上的估计矛盾。故 f(X)=aX+b，其中 a,b 为整数，由 f(n)>n 及 f(x_i)≤2x_i 分别得 a≥1 和 a≤2。又 1<f(1)≤2，故 a+b=2。若 a=2，则 b=0，序列为 x_i=2^(i−1)，没有 3 的倍数，不合要求。故 a=1，b=1，所得 f(X)=X+1 确使 x_i=i。",
+  "boundary": "当 m<i 时，不能把整除链反向使用，此时只需用数值大小。由 f(1) 的精确值可以直接确定两种一次式。",
+  "next_prompt": "若把 x₁=1 改为任意给定的正整数 s，哪些一次多项式 f(X)=X+b 能满足各项条件？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

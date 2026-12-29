@@ -1,0 +1,630 @@
+{
+  "schema": "titu-algebra-1",
+  "annotation_origin": "ai_cross_domain_analysis",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "use_for_calibration": false,
+  "items": [
+    {
+      "target": "titu.e4.081",
+      "algebra_id": "ID",
+      "kind": "直接",
+      "retained": "对连续 p 个函数值作 p−1 阶差分。",
+      "change": "模 p 后交错组合数权全部等于1，所以次数小于 p−1 时总和为零。",
+      "boundary": "升到 p 阶系数 p! 为零类，且节点开始重合。",
+      "diagnostic_question": "不用幂和公式，为什么数出取1的位置就够了？",
+      "success_criterion": "能写出差分权，并用取1次数在1与 p−1之间排除零类。"
+    },
+    {
+      "target": "titu.e4.081",
+      "algebra_id": "CI",
+      "kind": "受阻",
+      "retained": "通过插值把首项写成函数值的线性组合。",
+      "change": "全域节点的首项权均为−1，可以继续提取系数。",
+      "boundary": "若接着套实数配权柯西取最小值，等权情形分母 ∑γᵢ²=p 已为零类。",
+      "diagnostic_question": "插值成功以后，下一步优化还成立吗？",
+      "success_criterion": "用 Xᵖ−X 的导数算出权重，并指出零分母。"
+    },
+    {
+      "target": "titu.e4.082",
+      "algebra_id": "PI",
+      "kind": "受阻",
+      "retained": "得到候选多项式后，回到允许的输入域检查条件。",
+      "change": "须加查约化后仍有非常数项，或给出能保证这一点的条件。",
+      "boundary": "常值函数与整数上非常数可以同时出现，模3的24X+1就是例子。",
+      "diagnostic_question": "例4.81的哪两个点在这里丢失了？",
+      "success_criterion": "能区分取值全同、约化为常数、原式为常数三件事。"
+    },
+    {
+      "target": "titu.e4.085",
+      "algebra_id": "03",
+      "kind": "改造",
+      "retained": "把目标幂和放进一个能逐点求值的多项式。",
+      "change": "选 ∏(X−i)，中间系数与对应幂和各带一个 p。",
+      "boundary": "只知道乘积多项式模 p 的形状仍不足以直接在模 p² 下代换。",
+      "diagnostic_question": "怎样让两份模 p 信息合成模 p²？",
+      "success_criterion": "能指出相乘的两项各自为何被 p 整除。"
+    },
+    {
+      "target": "titu.q4.029",
+      "algebra_id": "03",
+      "kind": "改造",
+      "retained": "先确定要计数的集合，再构造测试多项式。",
+      "change": "以 1−(X−c)^(p−1) 精确识别一个剩余类，所有低次矩都可用。",
+      "boundary": "求得的是原像数的余数。没有上下界不能恢复计数。",
+      "diagnostic_question": "为什么恰好 p 个输入时余1就能定数？",
+      "success_criterion": "给出0到 p 之间唯一可能的计数，并说明增加一个输入的风险。"
+    },
+    {
+      "target": "titu.q4.032",
+      "algebra_id": "03",
+      "kind": "改造",
+      "retained": "让辅助多项式在不想计入的位置取零。",
+      "change": "补区间尾部的根后，检查四次方仍低于 p−1 次。",
+      "boundary": "仅补零而忘记控制次数，无法保证全域和为零。",
+      "diagnostic_question": "给定 p−1−n 个空位，四次方要付出多少次数？",
+      "success_criterion": "能从 4(p−1−n)<p−1 反推出题中区间足够。"
+    },
+    {
+      "target": "titu.q4.034",
+      "algebra_id": "ID",
+      "kind": "直接",
+      "retained": "对整数变量的幂作离散求和，用组合数基底记录差分。",
+      "change": "先在有理数上积分，再清分母，将素数条件施加到整数系数式。",
+      "boundary": "直接在模 p 下除以 p 会丢掉首项信息。",
+      "diagnostic_question": "哪一项决定有理根分母不能含 p？",
+      "success_criterion": "写出 p!F 的首项为 (p−1)! 并解释整性。"
+    },
+    {
+      "target": "titu.q4.035",
+      "algebra_id": "07",
+      "kind": "直接",
+      "retained": "先指定必须消掉的次数，再挑出恰能留下的一项。",
+      "change": "在相关和中提取位移的第 2r−(p−1) 次项，迫使另一个变量恰达 p−1 次。",
+      "boundary": "若盯最高次，求和后可能什么也不剩。",
+      "diagnostic_question": "位移少一次幂，原变量最多多几次？",
+      "success_criterion": "能由指数预算推出 k 并证明二项系数非零。"
+    },
+    {
+      "target": "titu.q4.035",
+      "algebra_id": "CD",
+      "kind": "受阻",
+      "retained": "先将输入序列做差，再考察差的平方和。",
+      "change": "正向只借降次，反向须把位移作为新变量，不可用实数的平方范数。",
+      "boundary": "模5取 aᵢ=i 时，步长1的五个差都非零，平方和仍为零。",
+      "diagnostic_question": "能否由平方和零恢复每个差为零？",
+      "success_criterion": "给出反例，再把平方和改写为相关和的常值条件。"
+    },
+    {
+      "target": "titu.q4.036",
+      "algebra_id": "07",
+      "kind": "改造",
+      "retained": "选一组权，让不随输入变化的部分先消失。",
+      "change": "用 r 作权再换元，使上半区余数和旁出现四个倒数。",
+      "boundary": "若权和虽为零但上半区加权常数也为零，就提不出约束。",
+      "diagnostic_question": "为什么权为 r 能换出倒数？",
+      "success_criterion": "换元 u=ra 后能保留 1/a 并验证上半区和非零。"
+    },
+    {
+      "target": "titu.e4.108",
+      "algebra_id": "09",
+      "kind": "改造",
+      "retained": "假设两输入同值，追踪由此强迫的新同值。",
+      "change": "改在模 p 的等值类中用平方符号传递，再证明该类对加法封闭。",
+      "boundary": "若只得到两个输入同值，还不能推出全域常值。",
+      "diagnostic_question": "如何用两个非零权的逆元制造任意两点之和？",
+      "success_criterion": "先平移到含0，再说明两种数乘在有限集合上都是双射。"
+    },
+    {
+      "target": "titu.e4.116",
+      "algebra_id": "09",
+      "kind": "改造",
+      "retained": "写出不同输入同值的条件并分解。",
+      "change": "此题希望主动制造重合，需从一个碰撞推到随 p 增长的碰撞数。",
+      "boundary": "一个三重原像只能节省两个值，不能保证固定比例。",
+      "diagnostic_question": "g(X)=X³−X 的哪个二次式记录所有非对角碰撞？",
+      "success_criterion": "能从有序碰撞数写出 ∑rᵢ(rᵢ−1)，并用 rᵢ≤3 控制值域。"
+    },
+    {
+      "target": "titu.q4.049",
+      "algebra_id": "PD",
+      "kind": "直接",
+      "retained": "用1处重数与低阶矩消失的等价关系。",
+      "change": "权改成勒让德符号，先在整数上判导数，再选模2或模8作非零证据。",
+      "boundary": "符号由模 p 给出，不代表重数也应在模 p 上判。",
+      "diagnostic_question": "二阶导数何时只剩二次矩？",
+      "success_criterion": "指出常数矩和一次矩同时消失时可去掉低次项。"
+    },
+    {
+      "target": "titu.q4.050",
+      "algebra_id": "07",
+      "kind": "直接",
+      "retained": "展开前先列出所有可能贡献的次数。",
+      "change": "模 p 的幂和只保留正的 p−1 倍数次，2l 至6l 中仅4l。",
+      "boundary": "避开常数项，并区分余数与解数。",
+      "diagnostic_question": "能否只算一个组合数？",
+      "success_criterion": "能用支持区间找出唯一项及其符号。"
+    },
+    {
+      "target": "titu.e4.164",
+      "algebra_id": "ID",
+      "kind": "改造",
+      "retained": "取 p−1 阶有限差分，把它写成带权平移。",
+      "change": "按余数分桶，低一层已含 p^(q−1)，再把权数模 p 统一为1。",
+      "boundary": "模 p 的权重相等不能无条件替换为模 p^q 相等。",
+      "diagnostic_question": "为何一次降 p−1 行恰能多证明一层整除？",
+      "success_criterion": "能把误差写成权重差乘旧余数类和，并说明所有旧类总和为零。"
+    },
+    {
+      "target": "titu.e4.168",
+      "algebra_id": "TI",
+      "kind": "受阻",
+      "retained": "用一阶导数读取两个邻近输入的坡度信息。",
+      "change": "重根处一阶信息不足，必须追踪下一层的常数误差或高次项。",
+      "boundary": "导数为零既不保证存在也不保证唯一。模 p 的0对于 X² 和 X²−p 升到模 p² 时分别有 p 个和0个后继。",
+      "diagnostic_question": "怎样造出导数完全相同而提升结果相反的两式？",
+      "success_criterion": "区分已知根与下一层候选，检验常数项的整除性。"
+    },
+    {
+      "target": "titu.e4.173",
+      "algebra_id": "TP",
+      "kind": "改造",
+      "retained": "找到零点及其重复程度再设计因式分解。",
+      "change": "重数在这里乘上赋值，使六层要求缩到三层。",
+      "boundary": "偶重根在实区间上的保号作用不能解释素因子的数量。",
+      "diagnostic_question": "平方因子把要提升的层数改成多少？",
+      "success_criterion": "先剥离7和三个单位，再给出3层的理由。"
+    },
+    {
+      "target": "titu.e4.174",
+      "algebra_id": "TI",
+      "kind": "改造",
+      "retained": "从相邻两点差值读一次项。",
+      "change": "以 p 或 p² 作步长，用模数丢掉高阶项，导数必须是单位。",
+      "boundary": "没有极限过程。模 p 置换 Xᵖ 的导数处处为零类。",
+      "diagnostic_question": "为何试 x 和 x+p 就能预测下一层的单射性？",
+      "success_criterion": "能指出两次展开各用什么步长以及分别在哪个模数下成立。"
+    },
+    {
+      "target": "titu.q4.064",
+      "algebra_id": "06",
+      "kind": "直接",
+      "retained": "把待求总和转成相邻项之差，再逐项消去。",
+      "change": "先在整数上建递推，模3后系数4变1，端点再判进位。",
+      "boundary": "直接用卡特兰分式会在 k+1 为3的倍数时失效。",
+      "diagnostic_question": "先处理递推还是先模3除分母？",
+      "success_criterion": "能写出无分母的相邻关系并追踪首项。"
+    },
+    {
+      "target": "titu.q4.066",
+      "algebra_id": "07",
+      "kind": "改造",
+      "retained": "把参数依次数展开，分别消去含参系数。",
+      "change": "一次项只自带 p，还要两层整除。二次项自带 p²，只差一层。",
+      "boundary": "把两个系数统一按模 p 处理会漏一次项。",
+      "diagnostic_question": "若只能多证一层，应加强哪个幂和？",
+      "success_criterion": "说出 S₃ 要模 p²，S₄ 只需模 p 的理由。"
+    },
+    {
+      "target": "titu.e5.011",
+      "algebra_id": "07",
+      "kind": "改造",
+      "retained": "相反输入相减消掉偶次项。",
+      "change": "用 2^(n−1)F_n 的奇次展开，提出 n 后逐项比较 5^j 和 2j+1 的赋值。",
+      "boundary": "显含5不保证比首项 n 多一层。",
+      "diagnostic_question": "当 25∣n 时为什么仍只看首项？",
+      "success_criterion": "指出 j>v₅(2j+1)，说明其余项全高于 v₅(n)。"
+    },
+    {
+      "target": "titu.e5.015",
+      "algebra_id": "09",
+      "kind": "改造",
+      "retained": "寻找与指定输入同值的整族输入。",
+      "change": "用步长 Pf(a) 先迫使商模 P 为1，再排除所有可能的素因子。",
+      "boundary": "同余不能直接替代相等。",
+      "diagnostic_question": "什么迫使同余的商等于1？",
+      "success_criterion": "说明商的每个候选素因子都已被模数排除。"
+    },
+    {
+      "target": "titu.e5.020",
+      "algebra_id": "01",
+      "kind": "改造",
+      "retained": "用阈值逐层拆开整除要求。",
+      "change": "通过制造一个高层起点，让后 N 项逐层复制 1 至 N。",
+      "boundary": "若 p 整除公差，指定起点未必存在。",
+      "diagnostic_question": "为什么先要把首项公差互素化？",
+      "success_criterion": "解释 p∣A 后为何可对公差求逆。"
+    },
+    {
+      "target": "titu.e5.021",
+      "algebra_id": "09",
+      "kind": "改造",
+      "retained": "由两个输出相同反推输入相同。",
+      "change": "选择同一个 s 使两次平方条件都触发奇数层。",
+      "boundary": "差只含一个 p 时强行同层可能抵消。",
+      "diagnostic_question": "怎样让两个式子都恰含奇数个 p？",
+      "success_criterion": "能区分差的一层与多层情形并解释为什么用三层。"
+    },
+    {
+      "target": "titu.e5.023",
+      "algebra_id": "PD",
+      "kind": "受阻",
+      "retained": "在1处平移，读几何和的第一个系数。",
+      "change": "几何和常数项是 n，模 p 为零只供一层信息。需逐次取 p 次幂或用升幂下界。",
+      "boundary": "不能把模 p 重数直接乘输入赋值。",
+      "diagnostic_question": "a=1+p，n=p² 时，为什么只判模 p 不够？",
+      "success_criterion": "从两次升幂得到至少两层，而非从模 p 重数猜指数。"
+    },
+    {
+      "target": "titu.e5.028",
+      "algebra_id": "TI",
+      "kind": "改造",
+      "retained": "把差商看作相邻输入合并后的斜率。",
+      "change": "差商在1处等于 p，检验其余各项至少含 p²。",
+      "boundary": "奇素数条件排除了末项与常数同层。",
+      "diagnostic_question": "将 p 换成2，a=3，差商含几个2？",
+      "success_criterion": "能给出4并指出同层发生在何处。"
+    },
+    {
+      "target": "titu.e5.034",
+      "algebra_id": "TP",
+      "kind": "受阻",
+      "retained": "平方因子会提供偶数阶。",
+      "change": "反向判断平方还须检查剥掉 5 的幂后留下的单位。",
+      "boundary": "总赋值为偶只能通过一项必要条件。",
+      "diagnostic_question": "两个因子都恰含 k+1 层，怎样继续？",
+      "success_criterion": "得到单位积模5为 3·16u²，指出这是非平方。"
+    },
+    {
+      "target": "titu.e5.036",
+      "algebra_id": "01",
+      "kind": "直接",
+      "retained": "用阈值指示量给总和分层。",
+      "change": "固定 p，层 j 的指示量改成 p^j 是否整除。",
+      "boundary": "只数 p 的倍数会漏掉高层。",
+      "diagnostic_question": "如何把一列数的积转为各层的个数和？",
+      "success_criterion": "写出 Σ_i v_p(m_i)=Σ_j 计数(p^j∣m_i)。"
+    },
+    {
+      "target": "titu.e5.037",
+      "algebra_id": "01",
+      "kind": "直接",
+      "retained": "把同一个区域按行、列各数一次。",
+      "change": "区域为 ip^j≤n，列高就是最小公倍数的赋值。",
+      "boundary": "j 从1起，横纵边界都要保留等号。",
+      "diagnostic_question": "固定 i 和固定 j 分别得到谁？",
+      "success_criterion": "分别得到最高层和整除个数。"
+    },
+    {
+      "target": "titu.e5.042",
+      "algebra_id": "06",
+      "kind": "改造",
+      "retained": "比较两个截点之间的增量。",
+      "change": "用下一阶乘独占最低层，让同一个 p 不可能再例外。",
+      "boundary": "若截断不当，就无法保证唯一最低项。",
+      "diagnostic_question": "为什么选择 mP−2？",
+      "success_criterion": "指出 (mP−1)! 恰好低两层，此后项不再干扰。"
+    },
+    {
+      "target": "titu.e5.056",
+      "algebra_id": "06",
+      "kind": "直接",
+      "retained": "选择变号后的量，使相邻差有封闭表达。",
+      "change": "帕斯卡关系给出第 2ⁿ 行，望远镜相加。",
+      "boundary": "变号前后需分开检查不同奇偶的下标。",
+      "diagnostic_question": "相邻项原本是和，怎样改成差？",
+      "success_criterion": "写出 B_j−B_{j−1} 并检查异奇偶情形。"
+    },
+    {
+      "target": "titu.q5.012",
+      "algebra_id": "PD",
+      "kind": "直接",
+      "retained": "平移后检查低次项是否全为零。",
+      "change": "在0处消去常数恰余 X^d，代入 a_j 直接得 dr 层。",
+      "boundary": "从下一步开始才有 dr 层，后续只保证至少 dr。",
+      "diagnostic_question": "为什么 a_{2j} 仍只有 r 层？",
+      "success_criterion": "由 a_{2j}≡a_j 模 p^(dr) 及 dr>r 说明。"
+    },
+    {
+      "target": "titu.q5.012",
+      "algebra_id": "08",
+      "kind": "受阻",
+      "retained": "比较同一迭代轨道中两个起点的偏差。",
+      "change": "仅在零点出发的第一步能保证误差层数乘 d，后面用整系数保同余。",
+      "boundary": "不能每步重复乘 d。",
+      "diagnostic_question": "非零点展开会多出什么？",
+      "success_criterion": "写出 d x^(d−1)T，说明一次项可能为单位倍。"
+    },
+    {
+      "target": "titu.q5.023",
+      "algebra_id": "06",
+      "kind": "改造",
+      "retained": "让实际量与目标下界之差逐步递推。",
+      "change": "把 v_p(n!) 的不规则增长换成 n−p+1，再对每个 p 同步归纳。",
+      "boundary": "必须先有 (p−1)∣a_n 才能更换底数。",
+      "diagnostic_question": "为什么不能只说每步增加一层？",
+      "success_criterion": "能指出阶乘跳跃，且能用前一轮全体素数的结论。"
+    },
+    {
+      "target": "titu.q5.026",
+      "algebra_id": "07",
+      "kind": "改造",
+      "retained": "选符号消去常数项。",
+      "change": "归一化为奇数倒数积，用对称和求一次项比二次项低多少。",
+      "boundary": "代数次数最低不能保证赋值最低。",
+      "diagnostic_question": "知道常数消失后，怎样找额外的 2h 层？",
+      "success_criterion": "配对 i 与 2n−i，能解释一次系数的 2h 层和二次误差。"
+    },
+    {
+      "target": "titu.q5.026",
+      "algebra_id": "TI",
+      "kind": "改造",
+      "retained": "从两个接触点同时抽取线性因子。",
+      "change": "偶 n 时 0 和 2n 是不同的根，令 Z=X(X−2n)，再估计配对后系数。",
+      "boundary": "两根模2重合，整数上仍须分别量两个距离。",
+      "diagnostic_question": "若 X 与 2n 有相同赋值，原来的线性估计哪里可能失效？",
+      "success_criterion": "知道要单独计算 v₂(X−2n)，给出同层抵消的例子。"
+    },
+    {
+      "target": "titu.q5.032",
+      "algebra_id": "TD",
+      "kind": "直接",
+      "retained": "将严格凸写成相邻差递增。",
+      "change": "素数间距最终均为偶数，每步增加至少2，两次求和得到二次下界。",
+      "boundary": "实数严格凸缺少统一的最小增量。",
+      "diagnostic_question": "哪个条件让斜率严格递增变得足够强？",
+      "success_criterion": "说明整数性带来固定增量，和 n ln n 上界冲突。"
+    },
+    {
+      "target": "titu.q5.034",
+      "algebra_id": "01",
+      "kind": "改造",
+      "retained": "把高度拆成刚刚跨过的阈值。",
+      "change": "每次最小公倍数增大必首次跨过某个素数幂。",
+      "boundary": "记录素数会丢掉同一素数的多次增长。",
+      "diagnostic_question": "4 到8 有新素数吗？",
+      "success_criterion": "能指出 p^e 才是不会重复的见证。"
+    },
+    {
+      "target": "titu.q5.037",
+      "algebra_id": "TI",
+      "kind": "改造",
+      "retained": "用一阶项区分相邻输入。",
+      "change": "奇素数下对 x²+1 的根考察 x+pt，解关于 t 的一次同余。",
+      "boundary": "p=2 没有可逆斜率，须单列。",
+      "diagnostic_question": "模 p 至多两根如何推至模 p²？",
+      "success_criterion": "写出 (x²+1)/p+2xt≡0 并证 t 唯一。"
+    },
+    {
+      "target": "titu.q5.038",
+      "algebra_id": "01",
+      "kind": "改造",
+      "retained": "每种阈值分别记数，再估计总量。",
+      "change": "一格只标一个素数，按行列倍数的个数相乘给容量上界。",
+      "boundary": "不能把不同素数覆盖的格子默认互斥。",
+      "diagnostic_question": "怎样利用剩余格子让一个数有许多不同因子？",
+      "success_criterion": "解释行平均与列差小于大素数。"
+    },
+    {
+      "target": "titu.q5.040",
+      "algebra_id": "02",
+      "kind": "直接",
+      "retained": "把递减权拆成所有前缀的非负组合。",
+      "change": "令权为 1/ln t，使用各素数位置的加权前缀。",
+      "boundary": "权的末端值不为零，必须保留边界项。",
+      "diagnostic_question": "为什么每个前缀的有界误差不会累积成无界误差？",
+      "success_criterion": "核算 ∫₂^∞dt/[t(ln t)²] 有限。"
+    },
+    {
+      "target": "titu.e6.005",
+      "algebra_id": "06",
+      "kind": "改造",
+      "retained": "把相邻两个目标的差写成已有量。",
+      "change": "两个后缀和之差正是旧段和，旧段条件为新增余数提供相容性。",
+      "boundary": "模数有公因数，不能把后缀约束看成独立。",
+      "diagnostic_question": "添一项时怎样检查所有长度？",
+      "success_criterion": "能用旧段长度之差的平方控制两个模数的公因数。"
+    },
+    {
+      "target": "titu.e6.007",
+      "algebra_id": "01",
+      "kind": "直接",
+      "retained": "把平方和改成按长度逐层计数。",
+      "change": "段长 l 贡献 l(l+1)/2 个整数端点子区间，再固定长度看合法左端点。",
+      "boundary": "允许端点被标记，不允许内部被标记。",
+      "diagnostic_question": "若只数最长的空段，会遗失什么？",
+      "success_criterion": "给出两种计数次序并写出每层的乘积。"
+    },
+    {
+      "target": "titu.e6.013",
+      "algebra_id": "TI",
+      "kind": "改造",
+      "retained": "一阶变化决定一个输入方向能否修正误差。",
+      "change": "模奇素数取得二元解后，固定一个坐标，只在非零导数方向提升。",
+      "boundary": "若动的是零坐标，一次项消失。",
+      "diagnostic_question": "是否必须所有素数都动同一个变量？",
+      "success_criterion": "能逐素选非零坐标并解释导数可逆。"
+    },
+    {
+      "target": "titu.e6.019",
+      "algebra_id": "01",
+      "kind": "改造",
+      "retained": "把两数的公共部分拆成每层的贡献。",
+      "change": "用欧拉函数对约数加权，固定一层后数满足同余条件的单位。",
+      "boundary": "把所有同余代表计入会多算非单位。",
+      "diagnostic_question": "每个约数为何贡献相同？",
+      "success_criterion": "写出 φ(n)/φ(e) 以及抵消的权 φ(e)。"
+    },
+    {
+      "target": "titu.e6.030",
+      "algebra_id": "06",
+      "kind": "改造",
+      "retained": "制造一个恒零候选并让它满足递推。",
+      "change": "单位根乘积展开成至多 2^k 个不同频率，特征多项式给递推。",
+      "boundary": "向负下标延伸要求常数项非零。",
+      "diagnostic_question": "连续零项为何能往回推？",
+      "success_criterion": "能把非零频率底数和常数项可逆联系起来。"
+    },
+    {
+      "target": "titu.e6.031",
+      "algebra_id": "07",
+      "kind": "直接",
+      "retained": "挑权使不需要的项全部消去。",
+      "change": "在一个整周期上求和，非平凡频率自动相消。",
+      "boundary": "不能逐项断言不同子集一定给不同频率。",
+      "diagnostic_question": "谁能消去空集项？",
+      "success_criterion": "能从保留下来的频率推出倒数和为整数。"
+    },
+    {
+      "target": "titu.e6.045",
+      "algebra_id": "CI",
+      "kind": "改造",
+      "retained": "先造出各处取值为0或1的插值基。",
+      "change": "把不同节点换成不同模数，用欧拉幂生成局部选择系数。",
+      "boundary": "若模数不互素，独立选择系数可能不存在。",
+      "diagnostic_question": "怎样让一个系数只在指定位置非零？",
+      "success_criterion": "能说明为什么其他模数的乘积在该处可逆。"
+    },
+    {
+      "target": "titu.e6.048",
+      "algebra_id": "06",
+      "kind": "直接",
+      "retained": "相邻层相减，把剩余项交给归纳假设。",
+      "change": "用 n 与 n/p 对应的约数和相减，完整的 p 层得以保留。",
+      "boundary": "用 n/p^k 会多留下若干层。",
+      "diagnostic_question": "为什么只删一层？",
+      "success_criterion": "能准确分出 d∣n/p 与 v_p(d)=v_p(n) 两组。"
+    },
+    {
+      "target": "titu.e6.049",
+      "algebra_id": "03",
+      "kind": "改造",
+      "retained": "由已知幂和选取有效的幂次。",
+      "change": "把单项式取成单位类的指示函数，幂和就变成小整数计数。",
+      "boundary": "只看模 p 时计数可能恰被 p 整除。",
+      "diagnostic_question": "为何要把模数提高到超过项数？",
+      "success_criterion": "能写出计数的严格上下界并处理非单位。"
+    },
+    {
+      "target": "titu.e6.054",
+      "algebra_id": "03",
+      "kind": "受阻",
+      "retained": "仍尝试把高幂压成0或1。",
+      "change": "目标变为精确控制赋值，先由单位项数决定模数，再取共同指数。",
+      "boundary": "只知道旧素数整除并不能限制幂和增长。",
+      "diagnostic_question": "若单位恰有 p 项，模 p 的信息够吗？",
+      "success_criterion": "指出需模 p² 使赋值恰为1。"
+    },
+    {
+      "target": "titu.e6.084",
+      "algebra_id": "09",
+      "kind": "改造",
+      "retained": "比较两个相同输出，逐步恢复输入。",
+      "change": "先投影到阶 d，归纳排除不同的指数类，再回到模 n。",
+      "boundary": "随意换成 φ(n) 不保证可以投影。",
+      "diagnostic_question": "小模数必须满足哪两条整除？",
+      "success_criterion": "写出 d∣n 和 n∣a^d−1。"
+    },
+    {
+      "target": "titu.e6.091",
+      "algebra_id": "TI",
+      "kind": "改造",
+      "retained": "在1处留下一阶项。",
+      "change": "先把精度提高到 H²，再展开 (1+HB)^a 并除去 H。",
+      "boundary": "先模4H 化简只剩模4的指数信息。",
+      "diagnostic_question": "为什么不在题设模数下直接展开？",
+      "success_criterion": "说出除法前后所需精度和5的阶。"
+    },
+    {
+      "target": "titu.e6.098",
+      "algebra_id": "09",
+      "kind": "直接",
+      "retained": "从相同输出恢复两个输入组成的无序对。",
+      "change": "把两条同余转换成根和与根积，借原根保证下标唯一。",
+      "boundary": "若底数阶小，同一个根可能对应多个下标。",
+      "diagnostic_question": "指数和怎样转成另一条韦达关系？",
+      "success_criterion": "能先恢复根的无序对，再利用阶恢复原下标。"
+    },
+    {
+      "target": "titu.e6.115",
+      "algebra_id": "PD",
+      "kind": "改造",
+      "retained": "让一次变化消去，留下平方因子。",
+      "change": "等距下标的二阶差分产生 (g^d−1)²。",
+      "boundary": "合数模下平方为零不保证底数为零。",
+      "diagnostic_question": "重根为何会迫使下标相撞？",
+      "success_criterion": "能说明素数模和准确周期各负责一步。"
+    },
+    {
+      "target": "titu.e6.118",
+      "algebra_id": "07",
+      "kind": "直接",
+      "retained": "选取消项所需的一组系数。",
+      "change": "在全体 k 次单位根上求和，恰留下下标为 k 倍数的四项。",
+      "boundary": "底数可能为0，欧拉判别还要留出0类。",
+      "diagnostic_question": "如何从取样点数倒推保留的项？",
+      "success_criterion": "指出四个下标，并给出另一种求和的范围。"
+    },
+    {
+      "target": "titu.q6.012",
+      "algebra_id": "06",
+      "kind": "直接",
+      "retained": "比较相邻截点形成新递推。",
+      "change": "取整商发生跳变当且仅当分母整除下标。",
+      "boundary": "新增末项不可漏掉。",
+      "diagnostic_question": "为何做差后只剩真约数？",
+      "success_criterion": "单独核对最小下标并解释 x₁。"
+    },
+    {
+      "target": "titu.q6.020",
+      "algebra_id": "03",
+      "kind": "改造",
+      "retained": "已知若干幂和时，选择能使用这些信息的次数。",
+      "change": "逐个 p^a∥m 取 m/p，同时让指数差适配单位的周期。",
+      "boundary": "底数含 p 时要核对较小指数已经足以归零。",
+      "diagnostic_question": "哪个不等式负责使用已知条件，哪个负责非单位？",
+      "success_criterion": "分别给出 m/p≤r 与 m/p≥a。"
+    },
+    {
+      "target": "titu.q6.021",
+      "algebra_id": "TI",
+      "kind": "直接",
+      "retained": "展开乘积，只保留常数项与线性项。",
+      "change": "模 n² 下高阶项消失，除 n 后仍保留一层信息。",
+      "boundary": "起初只看模 n 会损失整个商。",
+      "diagnostic_question": "先做乘法还是先约 n？",
+      "success_criterion": "能在除法前给出模 n² 的乘积关系。"
+    },
+    {
+      "target": "titu.q6.022",
+      "algebra_id": "03",
+      "kind": "直接",
+      "retained": "由题面给出的幂和构建消去多项式。",
+      "change": "以各底数为根的首一多项式给出递推，进而可以任取高次幂和。",
+      "boundary": "不能把无权幂和换成任意带符号的权后照搬正计数。",
+      "diagnostic_question": "为什么前 n 项能决定后面所有项的整除？",
+      "success_criterion": "明确写出首一递推以及起始指标。"
+    },
+    {
+      "target": "titu.q6.036",
+      "algebra_id": "09",
+      "kind": "受阻",
+      "retained": "先比较相同输出下的指数。",
+      "change": "单位类可由周期判定碰撞，非单位需另外处理。",
+      "boundary": "平方因子会让非零类与零相撞。",
+      "diagnostic_question": "模4取三次幂，单位上的单射够吗？",
+      "success_criterion": "能给出0和2这一对，并推广到0和 m/p。"
+    },
+    {
+      "target": "titu.q6.045",
+      "algebra_id": "06",
+      "kind": "改造",
+      "retained": "把函数差改写成平移后的同一个函数。",
+      "change": "先利用无零值得到排列，再按输出值的次序恢复递推。",
+      "boundary": "若平移量可随起点变化，归纳关系无法统一。",
+      "diagnostic_question": "为什么选择值为 i 的位置而非第 i 项？",
+      "success_criterion": "推出 j(b_i) 与 b_{i−1} 同余，再归纳出倍数关系。"
+    }
+  ]
+}

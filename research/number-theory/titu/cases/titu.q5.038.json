@@ -1,0 +1,19 @@
+{
+  "id": "titu.q5.038",
+  "source_position": "titu.q5.038",
+  "statement_paraphrase": "若 a,b,n 为正整数，所有 0≤i,j≤n 都有 gcd(a+i,b+j)>1，证存在绝对常数 c>0 使 min(a,b)>cⁿn^(n/2)。",
+  "cue": "将剩余格按行列平均并把互异大因子相乘。",
+  "first_hint": "每格标一个公共素因子。小素数能占满一半格子吗？",
+  "proof": "令 N=n+1，M=⌊n²/1000⌋。p≤M 至多占 (1+N/p)² 格。总数≤M+2N(1+ln M)+0.49N²，因例3.79 给出倒数平方和界。充分大时此数小于 N²/2。某行有超过 N/2 个大于 M 的素数，因 M>n，这些素数不能重复，否则整除非零列差。故 a+n>(n²/1000)^(n/2)，按列同理。充分大时减去 n 后仍超过 n^(n/2)，小 n 用 min(a,b)≥1 统一缩小 c。",
+  "boundary": "固定行和固定列可以分别选取，不要求在同一格实现两次平均。",
+  "next_prompt": "同一个素数为何能占多格，却不能在选定行内重复？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "网格计数",
+    "抽屉原理",
+    "素因子"
+  ]
+}

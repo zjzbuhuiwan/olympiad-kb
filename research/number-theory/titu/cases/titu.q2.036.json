@@ -1,0 +1,19 @@
+{
+  "id": "titu.q2.036",
+  "source_position": "titu.q2.036",
+  "statement_paraphrase": "正整数 n,k 及整数 1<a₁<…<a_k≤n，若任意一对的最小公倍数均≤n，证明 k≤2⌊√n⌋。",
+  "cue": "在任意位置截断，选中间项放大乘积。",
+  "first_hint": "把每对相邻项的倒数差与 1/n 比较，再从末尾向前累加。",
+  "proof": "由推论2.98，1/a_i−1/a_{i+1}≥1/lcm(a_i,a_{i+1})≥1/n。配合 1/a_k≥1/n，得 a_j≤n/(k−j+1)。又 a_j≥j，故 j(k−j+1)≤n。若 k=2t，取 j=t 得 t²≤n；若 k=2t+1，取 j=t+1 得 (t+1)²≤n，均得结论。",
+  "boundary": "只需相邻项的公倍数上界。",
+  "next_prompt": "只从首项开始累加会丢掉哪部分信息？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "裂项求和",
+    "倒数间距",
+    "中间项"
+  ]
+}

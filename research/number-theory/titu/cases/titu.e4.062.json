@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.062",
+  "source_position": "titu.e4.062",
+  "statement_paraphrase": "求最小非负整数 n 使有非常数 f 从整数映到非负实数，满足 f(xy)=f(x)f(y) 且 2f(x²+y²)−f(x)−f(y)∈{0,…,n}，并求此时所有非常数解。",
+  "cue": "先把函数离散为零一值，再用平方和乘法限制零点。",
+  "first_hint": "取 y=0，先把 f 的取值限制在有限集合。",
+  "proof": "非常数迫使 f(0)=0,f(1)=f(−1)=1。对 n≤1，令 t=f(x)，有 2t²−t∈{0,1}，故 t=0,1/2,1。因 t² 也为函数值，排除1/2。n=0 时 f(1) 已矛盾。n=1 时 f(x²+y²)=0 当且仅当两值都是0。所有非零整数取1是一个解。否则至少有一素数 p 取0。若两个不同素数 p,q 都取0，则 f(p²+q²)=0。由 (p²+q²)(a²+b²)=(ap+bq)²+(aq−bp)² 得任意 a,b 都有 f(ap+bq)=0，违背裴蜀定理及 f(1)=1。故仅 p 的倍数取0。p=2 或 p≡1 (mod 4) 可写成两个均不被 p 整除的数的平方和，矛盾。其余 p≡3 (mod 4) 均由平方和性质成立，最小 n=1。",
+  "boundary": "别漏掉仅在0取0的解。",
+  "next_prompt": "为什么两个零素数会让所有整数都取零？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "乘性函数",
+    "平方和",
+    "零点"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "titu.q3.003",
+  "source_position": "titu.q3.003",
+  "statement_paraphrase": "求正整数 n 使 nⁿ+1 与 (2n)^(2n)+1 至少一个为合数。",
+  "cue": "对指数和改写后的指数用两次同一必要条件。",
+  "first_hint": "若 n=2^k，改用2作底后两个指数分别是什么？",
+  "proof": "答案 n>2。n=1,2 时涉及2、5、257，均为素数（257试除至13）。若 n>2 且两式皆素，由题3.1先有 n=2^k。再知 k·2^k 和 (k+1)·2^(k+1) 都是2的幂，故相邻的 k,k+1 只能为1,2，矛盾。",
+  "boundary": "底数1须先检查。",
+  "next_prompt": "限制 n 后为何仍要把底改写成2？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "必要条件",
+    "变底",
+    "幂加一",
+    "分类"
+  ]
+}

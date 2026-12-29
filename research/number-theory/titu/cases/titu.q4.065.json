@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.065",
+  "source_position": "titu.q4.065",
+  "statement_paraphrase": "素数 p>5，S_j=∑_{k=1}^{p−1}k^(−j)。证 (1+pS₁)²≡1−p²S₂ (mod p⁵)。",
+  "cue": "按总目标倒推每项精度。",
+  "first_hint": "先估计平方项的赋值，再决定展开长度。",
+  "proof": "S₁≡0 (mod p²)，故 p²S₁² 可略。配对展开 2S₁≡−pS₂−p²S₃−p³S₄ (mod p⁴)。因 S₃ 被 p² 整除且 S₄ 被 p 整除，乘 p 后即得。",
+  "boundary": "S₃ 只知模 p 为零还不够。",
+  "next_prompt": "哪一项需要额外一层？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "局部展开",
+    "配对"
+  ]
+}

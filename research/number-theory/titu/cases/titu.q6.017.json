@@ -1,0 +1,19 @@
+{
+  "id": "titu.q6.017",
+  "source_position": "titu.q6.017",
+  "statement_paraphrase": "哪些 n>1 存在整系数多项式模 n 的值域恰为 {0,1}？",
+  "cue": "利用混合输出反推模数只能含一种素因子。",
+  "first_hint": "能否把一个输出0的输入与另一个输出1的输入拼起来？",
+  "proof": "恰为素数幂。n=p^k 时取 X^φ(n)，单位映到1，p 的倍数因 φ(n)≥k 映到0。否则 n=uv，u,v>1 互素。选两输入分别取值0、1，按模 u、v 拼接，输出模 u 为0、模 v 为1，矛盾。",
+  "boundary": "两值均需取到，否则常数多项式即可。",
+  "next_prompt": "与例6.49 的计数开关有什么关系？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉定理",
+    "中国剩余定理",
+    "值域"
+  ]
+}

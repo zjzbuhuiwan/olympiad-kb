@@ -1,0 +1,19 @@
+{
+  "id": "titu.e6.091",
+  "source_position": "titu.e6.091",
+  "statement_paraphrase": "n≥1，B=(5^(2ⁿ)−1)/2^(n+2)，C=(3^(2ⁿ)−1)/2^(n+2)。证 3^B≡(−5)^C 模 2^(n+4)。",
+  "cue": "先提高精度再除去公共幂次。",
+  "first_hint": "把3变成−3，使它与5同为模4余1。",
+  "proof": "令 H=2^(n+2)，升幂知 B,C 均奇。由例6.60，取正 a 使 −3≡5^a 模 H²。取 2ⁿ 次幂，得 1+HC≡(1+HB)^a≡1+aHB 模 H²，故 C≡aB 模 H。模4H 下5的阶为 H，故 (−3)^B≡5^C，利用奇性即得。",
+  "boundary": "若一开始只保留模4H 的信息，除以 H 后精度不足。",
+  "next_prompt": "为何主动选模 H² 能缩短证明？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "二进赋值",
+    "二项式展开",
+    "阶"
+  ]
+}

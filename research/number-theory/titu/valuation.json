@@ -1,0 +1,146 @@
+{
+  "annotation_origin": "ai_cross_domain_analysis",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "use_for_calibration": false,
+  "schema": "titu-valuation-1",
+  "steps": [
+    {
+      "id": "shift",
+      "parents": [],
+      "targets": [
+        "titu.q4.049"
+      ],
+      "algebra_ids": [
+        "PD"
+      ],
+      "title": "把重数读成低次项消失",
+      "question": "怎样避开模 p 下不能除以阶乘的问题？",
+      "mechanism": "在整数上写 F(a+T)=Σc_i T^i，c_i=Σ_{j≥i} b_j C(j,i)a^(j−i)。根的重数是第一个非零下标。",
+      "boundary": "若先约化，X^p 的各阶普通导数模 p 都为零，不能照搬除以 i! 的操作。"
+    },
+    {
+      "id": "factor",
+      "parents": [
+        "shift"
+      ],
+      "targets": [
+        "titu.e4.173"
+      ],
+      "algebra_ids": [
+        "TP"
+      ],
+      "title": "把因子次数换成赋值下界",
+      "question": "一次接触怎样省去一半所需精度？",
+      "mechanism": "F(a+T)=T^r U(T)，h=v_p(t)≥1，则 v_p(F(a+t))=rh+v_p(U(t))。U(0) 为单位时恰为 rh。",
+      "boundary": "在例4.173 先扣掉因子7，然后才把六层任务除以二。余因子若非单位，只能先报下界。"
+    },
+    {
+      "id": "simple",
+      "parents": [
+        "shift"
+      ],
+      "targets": [
+        "titu.e4.174",
+        "titu.q5.037"
+      ],
+      "algebra_ids": [
+        "TI"
+      ],
+      "title": "单根让每个根只提升一次",
+      "question": "怎样由模 p 根数控制平方因子的密度？",
+      "mechanism": "令 x'=x+p^k u。模 p^(k+1) 有 F(x')≡F(x)+p^k uF′(x)。若 F′(x) 为单位，则恰有一个 u 模 p。",
+      "boundary": "若斜率为零模 p，下一层可能有 p 个提升也可能全无。比较 X² 与 X²+p 在0处。"
+    },
+    {
+      "id": "weight",
+      "parents": [
+        "shift"
+      ],
+      "targets": [
+        "titu.e5.011",
+        "titu.q5.023"
+      ],
+      "algebra_ids": [
+        "07",
+        "06"
+      ],
+      "title": "比较每个系数加上代入贡献",
+      "question": "首项本身已含很高的 p 次幂，怎样证明仍由它决定？",
+      "mechanism": "比较 w_i=v_p(c_i)+ih。唯一最小值即精确赋值。例5.11 抽出 n，用 j>v₅(2j+1) 控制其余项。",
+      "boundary": "最低项并列要先把它们除以公共素幂，再在模 p 下相加。消去后需重新展开或分解。"
+    },
+    {
+      "id": "lift",
+      "parents": [
+        "weight"
+      ],
+      "targets": [
+        "titu.e4.168",
+        "titu.e5.023",
+        "titu.e5.028"
+      ],
+      "algebra_ids": [
+        "PD",
+        "TI"
+      ],
+      "title": "模 p 重根怎样生成升幂公式",
+      "question": "模 p 看似 p 重，为什么只增加一层？",
+      "mechanism": "奇 p 时 (1+T)^p−1 的一次项权 h+1，中间项至少 1+2h，末项 ph>h+1。互素指数部分的差商为单位，逐次升幂便得 h+v_p(m)。",
+      "boundary": "p=2,h=1 两项同层。先计算 T(T+2)，再对后续平方逐次增一。"
+    },
+    {
+      "id": "orbit",
+      "parents": [
+        "factor",
+        "weight"
+      ],
+      "targets": [
+        "titu.q5.012"
+      ],
+      "algebra_ids": [
+        "PD",
+        "08"
+      ],
+      "title": "在迭代中只用一次重根",
+      "question": "首次含 p 的项有 r 层，为何再次返回仍只有 r 层？",
+      "mechanism": "F(X)−F(0)=X^d。两个起点 a_j 和0 走一步后差含 dr 层，后续至少维持此精度。返回时加到原来恰有 r 层的 a_j 上。",
+      "boundary": "不能假设后续每步仍乘 d。把 X^d+c 换成 X+1，旧素数指数可以增长。"
+    },
+    {
+      "id": "pair",
+      "parents": [
+        "factor",
+        "weight"
+      ],
+      "targets": [
+        "titu.q5.026"
+      ],
+      "algebra_ids": [
+        "TI",
+        "07"
+      ],
+      "title": "两根在模2下重合时分别计量",
+      "question": "为什么要在展开前试 X=2n？",
+      "mechanism": "偶 n 时配 i 与 2n−i，改用 Z=X(X−2n)。系数的额外 h−1 层加上两个距离的赋值给出精确答案。完整推导见题卡 alternative。",
+      "boundary": "同层时 v₂(X−2n) 可能任意高。X=0,2n 为精确零点，分开处理。"
+    },
+    {
+      "id": "unit",
+      "parents": [
+        "lift"
+      ],
+      "targets": [
+        "titu.e5.034"
+      ],
+      "algebra_ids": [
+        "TP"
+      ],
+      "title": "确定赋值后保留首个非零余数",
+      "question": "若已知乘积有偶数层，能判断平方吗？",
+      "mechanism": "例5.34 将两个因子分别除净 5 的幂，单位乘积模5是 3·16u²，因此排除平方。",
+      "boundary": "赋值判断过关只给必要条件。精确层数与单位类回答两个不同的问题。"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.e6.076",
+  "source_position": "titu.e6.076",
+  "statement_paraphrase": "证有无穷多素数 p 使 1/p 的最小循环节为 3k 位，并求这些循环节中相隔 k 的三位数码之和的最大值。",
+  "cue": "把块和整除转成逐列上界。",
+  "first_hint": "把循环节切为三个等宽块，看三块之和被什么整除。",
+  "proof": "对素数 q>3 取 B=10^(2q)+10^q+1。B 模9余3且模4余1，故除3外必有不同于37的素因子 p，否则 B=3·37^j 模4余3。其阶整除3q，不能整除 q（否则 p=3），也不能整除3（10³−1 只有3、37），故为3q，随 q 各异。任取题设 p，令 T=10^k，则 p∣T²+T+1，故三块之和被 T−1 整除且小于 3(T−1)。三块同时循环移位后仍如此。把所问三位移到首位，则其和乘 10^(k−1) 至多 2(T−1)，故和至多19。1/7 的循环节142857 给出4+8+7=19。",
+  "boundary": "极端和 3(T−1) 要求所有数码为9。",
+  "next_prompt": "为什么允许把任意一列移到首列？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "阶",
+    "循环节",
+    "分块"
+  ]
+}

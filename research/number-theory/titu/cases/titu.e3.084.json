@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.084",
+  "source_position": "titu.e3.084",
+  "statement_paraphrase": "记 p_i 为第 i 个素数，P_i 为前 i 个素数之积。Bonse 不等式。n≥4 时 P_n>p_{n+1}²，n≥5 时甚至 P_{n−1}>p_{n+1}²。",
+  "cue": "把乘积分成两段以产生平方。",
+  "first_hint": "将前面素数分成两组，半长乘积能压过哪个素数？",
+  "proof": "n=4 时210>121，n=5 时210>169。6≤n≤11 时 P_{n−1}≥2310>41²≥p_{n+1}²。n≥12 取 k=⌊n/2⌋≥6，P_{n−1}>P_{k−1}²。例3.83给出 P_{k−1}>p_{p_{k−1}+k−3}。由例3.81，p_{k−1}≥2k−1≥k+5，所以下标≥2k+2≥n+1，得证。",
+  "boundary": "n=5 要单验，P_4 不能以 P_5 为下界。",
+  "next_prompt": "为什么要在 k−1 处而非 n 处应用前一题？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "Bonse不等式",
+    "分组",
+    "素数计数"
+  ]
+}

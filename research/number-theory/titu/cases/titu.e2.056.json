@@ -1,0 +1,19 @@
+{
+  "id": "titu.e2.056",
+  "source_position": "titu.e2.056",
+  "statement_paraphrase": "求整数解 (2x²−1)²=2y²−1。",
+  "cue": "随奇偶选择分解差平方或分解二倍乘积。",
+  "first_hint": "展开并除以2，能否让两条直角边恰差1？",
+  "proof": "化为 x⁴+(x²−1)²=y²。∣x∣≤1 时 y=±1。否则为本原勾股数组，参数 a>b 互素且奇偶相反。若 x 奇，x²=a²−b²，x²−1=2ab。由 (a−b)(a+b)=x²，互素的 a−b,a+b 分别为 u²,v²，0<u<v。代入得 2u²v²−2=v⁴−u⁴，即 (v²−u²)²=2(u⁴−1)。令 2w=v²−u²，则 u⁴−2w²=1，与例2.53矛盾。若 x 偶，x²=2ab，x²−1=a²−b²，模4知 a 偶。于是 a=2m²,b=n²，得 (n²+2m²)²=8m⁴+1。例2.54给 m=n=1。代回得 (0,±1),(±1,±1),(±2,±5)。",
+  "boundary": "与例2.55相比，相邻边由加一改成减一，奇数分支不能按原法删去。",
+  "next_prompt": "哪一支会生成例2.53，哪一支生成例2.54？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "勾股参数化",
+    "奇偶分类",
+    "四次方程"
+  ]
+}

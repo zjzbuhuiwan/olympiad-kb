@@ -1,0 +1,18 @@
+{
+  "id": "titu.e2.009",
+  "source_position": "titu.e2.009",
+  "statement_paraphrase": "计算 gcd(2050,123)、gcd(987654321,123456789) 和 gcd(2016,2352,1680)。",
+  "cue": "先选择接近的倍数或公共单位。",
+  "first_hint": "第二对靠近几倍，第三组有哪些共同单位？",
+  "proof": "第一对依次取余为82、41、0，得41。第二对相减八倍得9，且后数各位和45，故得9。第三组为336乘6、7、5，故得336。",
+  "boundary": "多元情形只要求约去后整体互素。",
+  "next_prompt": "若只做一次相减，什么条件能立刻停？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "辗转相除",
+    "提公因数"
+  ]
+}

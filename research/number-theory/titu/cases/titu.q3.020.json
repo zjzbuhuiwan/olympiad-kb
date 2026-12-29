@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.020",
+  "source_position": "titu.q3.020",
+  "statement_paraphrase": "整数 x>2,y>1 且 x^y+1=a²，证 x 至少有三个不同素因子。",
+  "cue": "在相差2的两个因子之间分配奇素数幂。",
+  "first_hint": "若 x 只有一个奇素因子，把 a−1 与 a+1 各除以2后能得到什么？",
+  "proof": "取 a>0。若 y 偶，原式夹在相邻平方之间，故 y≥3 为奇数。若 a 偶，a±1 互素，乘积为 y 次幂，故两者皆为 y 次幂而相差2，不可能。故 a 奇，x 偶。若 x 是2的幂，则 a±1 都是2的幂，只能2,4，推出 x=2，矛盾。若 x=2^s q^t 且 q 为奇素数，两相邻数 (a±1)/2 互素，其积是 2^(sy−2) q^(ty)。两者均大于1（a=3 已排除），故一为纯2幂，另一为 B^y，B=q^t。于是 B^y±1 是2幂，但除以 B±1 后商为大于1的奇数，矛盾。",
+  "boundary": "x=2,y=3 确有例外。",
+  "next_prompt": "为什么在分配素因子前要先排除偶指数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "奇次幂",
+    "互素",
+    "素因子集合"
+  ]
+}

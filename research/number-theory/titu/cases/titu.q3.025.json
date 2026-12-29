@@ -1,0 +1,18 @@
+{
+  "id": "titu.q3.025",
+  "source_position": "titu.q3.025",
+  "statement_paraphrase": "能否取2000个正整数，两两互不整除，但各数的平方均被其余每个数整除？",
+  "cue": "把全体指数限制在翻倍后能覆盖的范围。",
+  "first_hint": "把所有素因子的指数限制成1和2，平方后还会缺吗？",
+  "proof": "能。取2000个不同素数 p_i，积为 P，令 x_i=P²/p_i。i≠j 时 x_i/x_j=p_j/p_i 非整数，而 P²∣x_i² 且 x_j∣P²。",
+  "boundary": "直接取 P/p_i 会丢失素因子，平方也补不回。",
+  "next_prompt": "若只有十个素数，能构造多大的同层反链？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "指数向量",
+    "整除反链"
+  ]
+}

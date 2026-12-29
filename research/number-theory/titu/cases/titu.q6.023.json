@@ -1,0 +1,18 @@
+{
+  "id": "titu.q6.023",
+  "source_position": "titu.q6.023",
+  "statement_paraphrase": "给定正整数 a,c 和整数 b，证存在正整数 x 使 a^x+x≡b 模 c。",
+  "cue": "以周期倍数调节线性项。",
+  "first_hint": "先在模 φ(c) 下求解，再让线性项补差额。",
+  "proof": "按 c 证明有无穷多解，c=1 显然。取充分大的模 φ(c) 解 u，写 a^u+u−b=dφ(c)。令 x=u+(kc−d)φ(c)，k 任意充分大。逐个 p^h∥c，若 p∣a 则两幂均为0，否则 φ(p^h)∣φ(c)，故 a^x≡a^u 模 c。代回得到所求。",
+  "boundary": "不能直接把模 φ(c) 的解当成原解。",
+  "next_prompt": "为何无穷多解比存在一个更好归纳？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉定理",
+    "强归纳"
+  ]
+}

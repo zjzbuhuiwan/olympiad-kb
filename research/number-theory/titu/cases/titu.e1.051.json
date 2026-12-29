@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.051",
+  "source_position": "titu.e1.051",
+  "statement_paraphrase": "q>1 为整数。0≤k≤n 时令 G(n,k)=∏_{j=1}^k [(q^(n−k+j)−1)/(q^j−1)]，越上界取0。证 n,k≥1 时 G(n,k)=q^kG(n−1,k)+G(n−1,k−1)，并证非负下标下皆整数。",
+  "cue": "普通杨辉递推中每个整数由上层生成。",
+  "first_hint": "两项提去共同的积后，需要 qⁿ−1 的什么分拆？",
+  "proof": "k=0 或 k=n 时原值1，k>n 为0。1≤k<n 时除以 G(n−1,k−1)，待证为 (qⁿ−1)/(q^k−1)=q^k(q^(n−k)−1)/(q^k−1)+1，显然。k=n 及越界直接验，按 n 归纳得整性。",
+  "boundary": "端点不能拿零值去约。",
+  "next_prompt": "q=10 时哪些熟悉的十进制数会出现？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.098",
+  "source_position": "titu.e3.098",
+  "statement_paraphrase": "若正整数 a,b 的正因子乘积相同，证 a=b。",
+  "cue": "从指数比例恢复整除关系。",
+  "first_hint": "两边平方后，指数向量有何比例？",
+  "proof": "由例3.88得 a^τ(a)=b^τ(b)，含1情形直接成立。若 a>b，则 τ(a)<τ(b)，比较每个素数的指数得 v_p(a)≥v_p(b)，故 b∣a，进而 τ(a)≥τ(b)，矛盾。反向同理。",
+  "boundary": "τ 不随自然数大小单调，却随整除关系单调。",
+  "next_prompt": "哪一步把大小关系变成整除关系？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "因子配对",
+    "指数向量",
+    "整除偏序"
+  ]
+}

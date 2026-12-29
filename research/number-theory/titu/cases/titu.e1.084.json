@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.084",
+  "source_position": "titu.e1.084",
+  "statement_paraphrase": "a₁=2，aₙ₊₁=2^(aₙ)。求前254项和除以255的余数。",
+  "cue": "255 是一个二幂减一。",
+  "first_hint": "要让下一项余1，上一项只需是几的倍数？",
+  "proof": "2⁸≡1 (mod 255)，前三项为2,4,16，从第三项起都是8的倍数，因此从第四项起恒余1。总和≡2+4+16+251≡18。",
+  "boundary": "指数满足条件与项开始稳定相差一位。",
+  "next_prompt": "把255换成 2^m−1，何时能沿用该充分条件？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

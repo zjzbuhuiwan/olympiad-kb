@@ -1,0 +1,18 @@
+{
+  "id": "titu.e3.079",
+  "source_position": "titu.e3.079",
+  "statement_paraphrase": "以 p_i 记第 i 个素数，证前 n 个素数的倒数平方和小于49/100。",
+  "cue": "将奇数下界改成可裂项的乘积。",
+  "first_hint": "哪些小项必须单独保留？",
+  "proof": "k≥4 时 p_k≥2k−1，故 1/p_k²<(1/(k−1)−1/k)/4。尾和小于1/12，总和小于 1/4+1/9+1/25+1/12=109/225<49/100。n≤3 时直接用前三项界。",
+  "boundary": "从第二项就放缩会损失精度。",
+  "next_prompt": "若目标只需小于1/2，怎样少拆几项？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "裂项求和",
+    "素数下界"
+  ]
+}

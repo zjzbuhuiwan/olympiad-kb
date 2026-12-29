@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.127",
+  "source_position": "titu.e4.127",
+  "statement_paraphrase": "素数 p≡7 (mod 8)，n≥1。求 k 从1到 p−1 时 {k^(2ⁿ)/p−1/2} 的和，花括号取小数部分。",
+  "cue": "用重数不变消去两个小数部分和。",
+  "first_hint": "把减半变成自变量翻倍。",
+  "proof": "恒有 {t−1/2}=1/2+{2t}−{t}。非零平方群阶为奇数，平方映射在其上单射（−1 非平方），故 k^(2ⁿ) 遍历非零平方各两次。乘2保持此多重集，故答案 (p−1)/2。",
+  "boundary": "只比较值集不足以比较和。",
+  "next_prompt": "第几次平方开始不再改变重数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "多重集",
+    "平方剩余"
+  ]
+}

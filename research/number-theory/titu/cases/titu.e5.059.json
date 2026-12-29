@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.059",
+  "source_position": "titu.e5.059",
+  "statement_paraphrase": "n>2，证明 L(n)=lcm(1,…,n)<9ⁿ。",
+  "cue": "用统一极值替代充分大估计。",
+  "first_hint": "估计 √n 以下各素数贡献的总损失。",
+  "proof": "由最高幂分解，p>√n 只贡献一次，故 L(n)<4ⁿn^√n。对 x>1，(ln x)/√x 在 e² 取最大值 2/e<3/4<ln(9/4)，末式由 ln(3/2)>2/5 得到（对 1/t 用中点下界）。取对数即得。",
+  "boundary": "平方根分界处要把等号分给小素数。",
+  "next_prompt": "能否把底数9稍微缩小？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "分层计数",
+    "极值"
+  ]
+}

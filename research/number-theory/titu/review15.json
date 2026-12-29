@@ -1,0 +1,204 @@
+{
+  "protocol": "按原题单编号。存档取自数之谜 questions.solution，仅表示归档文字；教师复盘、AI 复导与一张截图分别记录。选样含偏差条件，不估计人群频率。",
+  "items": {
+    "titu.e1.037": {
+      "no": 1,
+      "source_id": "加试:998",
+      "archive_status": "solution_field",
+      "archive_summary": "把原整除式乘上 $b^2$，得到 $4ab-1\\mid(a-b)^2$。固定商，选第二坐标最小的正整数解。换掉二次方程的一根，由根的和与积推出矛盾。",
+      "topic": "先对称化，再韦达跳跃",
+      "comparison": "与你判断的必修套路一致。更值得问的是，做题者靠记忆还是自行找到了乘 $b^2$ 这一步。"
+    },
+    "titu.q1.044": {
+      "no": 2,
+      "source_id": "加试:984",
+      "archive_status": "solution_field",
+      "archive_summary": "若前 $n$ 项中有两项之差的绝对值 $m\\ge n$，它们在前 $m$ 项里模 $m$ 同余。由此每个前缀都由连续整数组成，正负项条件再保证覆盖全部整数。",
+      "topic": "把两项之差选作模数",
+      "comparison": "短证明中最有区分度的一步是把模数放大到差值。你认为原分偏低，存档不能验证发现这一步的用时。"
+    },
+    "titu.e3.028": {
+      "no": 3,
+      "source_id": "加试:1479",
+      "archive_status": "unavailable",
+      "archive_summary": null,
+      "topic": "缺解析",
+      "comparison": "需查讨论中怎样控制公共因子以外的最大素因子。此前讨论的因式分解不能计作用户解答。"
+    },
+    "titu.e3.064": {
+      "no": 4,
+      "source_id": "加试:1463",
+      "archive_status": "solution_field",
+      "archive_summary": "平移使 $f(0)=0$，由 $f(p)\\mid p^n$ 得 $f(p)=\\pm p^d$。用抽屉原理固定符号和指数。写 $n=qd+r$，化为 $f(x)-p^d\\mid f(x)^qp^r-x^n$，利用 $r<d$ 比较增长。",
+      "topic": "在无穷多个素数上固定指数",
+      "comparison": "这和第 09 题用了不同的抽屉。此处先得到无穷多点上的统一表达式，才能反推任意点。取固定非零 $x$ 即可排除 $r>0$。"
+    },
+    "titu.e3.092": {
+      "no": 5,
+      "source_id": "加试:2018",
+      "archive_status": "reconstructed",
+      "archive_summary": "存档自述原图中解析折叠，正文根据评论提示与数论知识补出。正号用 $x^2-6y^2=1$，负号用 $3x^2-2y^2=1$。",
+      "topic": "据提示补写的 Pell 构造",
+      "comparison": "无法核实评论究竟给出了哪一步，更不能把两条方程计作两位作者的解法。"
+    },
+    "titu.e3.094": {
+      "no": 6,
+      "source_id": "加试:1449",
+      "archive_status": "solution_field",
+      "archive_summary": "第一问比较长度 50 的正负号序列。第二问令 $d=b-a>0$，取 $n=td-a$，使 $P(n)=d^2t(t+1)$，推出相邻两项最终同号。大素数和它的平方给出矛盾。",
+      "topic": "把 50 项打包，再将间隔化成 1",
+      "comparison": "第一问和你的独立思路吻合。第二问的代入把任意周期直接压成相邻项相等，和取周期的倍数再翻倍同源。"
+    },
+    "titu.e4.042": {
+      "no": 7,
+      "source_id": "加试:2616",
+      "archive_status": "solution_field",
+      "archive_summary": "第一法比较相邻阶乘并归纳。第二法从 $3$ 起反复取阶乘，把一处已知函数值传播到无穷多点。第三法用 Wilson 定理在 $p-2$ 处控制函数值。",
+      "topic": "三个不同入口",
+      "comparison": "三种写法均见于一个字段。你的归纳路线和先前讨论的 Wilson 路线都在其中。第二法的细节见下节。"
+    },
+    "titu.e5.015": {
+      "no": 8,
+      "source_id": "加试:1450",
+      "archive_status": "unavailable",
+      "archive_summary": null,
+      "topic": "缺解析",
+      "comparison": "你提出的 Schur 定理证明迁移很有启发性，但暂时没有证据说明讨论区采用了这条路。"
+    },
+    "titu.e5.017": {
+      "no": 9,
+      "source_id": "加试:1462",
+      "archive_status": "solution_field",
+      "archive_summary": "第一法平移后取 $D=\\max d_i$，用 $x\\ge D^8$ 保证每项有大于 $D$ 的素数幂因子。第二法逐次抽取子列，让每项在某个固定素数处的指数趋于无穷。最后都让 9 项共用 8 个素数，迫使大素数幂整除固定的非零差。",
+      "topic": "两种写法，共用同一个抽屉",
+      "comparison": "可以记作两种证明写法、一个核心策略。这里没有作者数量信息。"
+    },
+    "titu.e6.051": {
+      "no": 10,
+      "source_id": "加试:3018",
+      "archive_status": "solution_field",
+      "archive_summary": "提出 2 的幂后取正奇数 $A=2^k-m>1$。把指数加上 $\\varphi(A^2)$，新数除以 $A$ 的商大于 1 且模 $A$ 余 1，必带来新素因子。",
+      "topic": "用平方模数保住旧素因子的次数",
+      "comparison": "印证你的调整方向。关键在于从模 $A$ 升为模 $A^2$，避免只增加旧素因子的次数。"
+    },
+    "titu.q3.028": {
+      "no": 11,
+      "source_id": "加试:3486",
+      "archive_status": "solution_field",
+      "archive_summary": "假设能表示 $p^2$，先由 $p^2\\mid (x-1)(x+1)$ 得 $x=kp^2\\pm1$。代回得到 $y^2=k^2p^2\\pm2k+1$，用相邻平方数夹住。",
+      "topic": "取奇素数平方，夹在相邻平方之间",
+      "comparison": "存档没有调用 Pell。不能据此判断解题者是否先用 Pell 排除了非平方数。你提出的方向与最终落笔需要分开记。"
+    },
+    "titu.q3.049": {
+      "no": 12,
+      "source_id": "加试:1414",
+      "archive_status": "unavailable",
+      "archive_summary": null,
+      "topic": "缺解析",
+      "comparison": "你想到高次幂，Titu 书中给出 $a=p^{p-1}$。两者都不能填进用户解答统计。"
+    },
+    "titu.q5.024": {
+      "no": 13,
+      "source_id": "加试:911",
+      "archive_status": "solution_field",
+      "archive_summary": "当 $k=1$ 时用 Catalan 数或相邻组合数作差。当 $k\\le0$ 时让 $n+k=p$，用 Lucas 定理。当 $k>1$ 时取 $p\\mid k$，令 $n+k=p^\\alpha$，利用最低位为零和 Kummer 定理。附注还提出统一取 $n=2^\\alpha-k$。",
+      "topic": "按参数分段选模数",
+      "comparison": "与你的 Kummer 判断吻合。主文分支和末尾的一条简注需要分开，不能把每段都当作一份独立回答。"
+    },
+    "titu.q5.027": {
+      "no": 14,
+      "source_id": "加试:3204",
+      "archive_status": "solution_field",
+      "archive_summary": "主文把 $\\sum_{m\\le n}v_2(m)v_p(m)$ 改写为同时被 $2^\\ell p^k$ 整除的计数，再按层用几何级数严格估小。附注改用阶乘的 2 进赋值与二进制数码和。",
+      "topic": "先按奇素数幂分层，再处理二重求和",
+      "comparison": "两条路线的共同工作是组织求和。主文只需每层节省至少 1，附注才把差额精确算出来。"
+    },
+    "titu.q6.020": {
+      "no": 15,
+      "source_id": "加试:3005",
+      "archive_status": "solution_field",
+      "archive_summary": "对每个 $p^\\alpha\\parallel m$，单位用 Euler 定理，非单位用 $m/p\\ge\\alpha$，得到 $x^m\\equiv x^{m/p}\\pmod{p^\\alpha}$。因为 $m/p\\le r$，可直接使用已知幂和。",
+      "topic": "按素数幂降指数",
+      "comparison": "与你查看讨论区后报告的方向一致。存档内只见 Euler 路线，无法独立计算使用比例，也无法据此排除 Newton 路线。"
+    }
+  },
+  "discussion": {
+    "origin": "任课教师提供的单张手机截图，2026-12-28 收录。图中题面与加试:3005一致。只存去身份化摘要。",
+    "position": "titu.q6.020",
+    "source_id": "加试:3005",
+    "sort": "时间倒序",
+    "displayed_count": 28,
+    "complete": false,
+    "identity_verified": false,
+    "use_for_calibration": false,
+    "attachment_proofs_verified": false,
+    "posts": [
+      {
+        "id": "C01",
+        "kind": "other",
+        "summary": "提到 Titu 打卡，只有教材接触线索",
+        "partial": false
+      },
+      {
+        "id": "C02",
+        "kind": "other",
+        "summary": "两张缩略图，正文不足以分辨路线",
+        "partial": false
+      },
+      {
+        "id": "C03",
+        "kind": "other",
+        "summary": "自称有另一做法，无法辨明是否 Newton",
+        "partial": false
+      },
+      {
+        "id": "C04",
+        "kind": "euler_named",
+        "summary": "明确提到局部到整体、欧拉降次",
+        "partial": false
+      },
+      {
+        "id": "C05",
+        "kind": "other",
+        "summary": "注意到模 m 的题面提示",
+        "partial": false
+      },
+      {
+        "id": "C06",
+        "kind": "euler_named",
+        "summary": "提到欧拉降幂，附图",
+        "partial": false
+      },
+      {
+        "id": "C07",
+        "kind": "euler_proposed",
+        "summary": "问能否不拆素数幂而直接用欧拉定理",
+        "partial": false
+      },
+      {
+        "id": "C08",
+        "kind": "euler_named",
+        "summary": "提到欧拉降次，附图",
+        "partial": false
+      },
+      {
+        "id": "C09",
+        "kind": "euler_proposed",
+        "summary": "提出广义欧拉的可能性",
+        "partial": false
+      },
+      {
+        "id": "C10",
+        "kind": "other",
+        "summary": "自述未想到 m/p，做了大量运算，配图截断",
+        "partial": true
+      }
+    ],
+    "replies": [
+      {
+        "parent": "C07",
+        "summary": "指出底数与模数可能不互素。"
+      }
+    ]
+  }
+}

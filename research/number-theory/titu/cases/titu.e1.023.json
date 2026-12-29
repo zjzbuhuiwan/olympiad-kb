@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.023",
+  "source_position": "titu.e1.023",
+  "statement_paraphrase": "f 为非常数正整数系数多项式。对正整数 n，证 f(n) | f(f(n)+1) 当且仅当 n=1。",
+  "cue": "复合式内层与1同余。",
+  "first_hint": "模 f(n) 后，右侧能否变成一个更小的正数？",
+  "proof": "由多项式保持同余，所求等价于 f(n) | f(1)。n=1 成立，n>1 时 0<f(1)<f(n) 不可能。",
+  "boundary": "不能省略严格增长及正性。",
+  "next_prompt": "若内层改为 f(n)+2，先能排除哪些 n？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

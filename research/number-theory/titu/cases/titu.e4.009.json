@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.009",
+  "source_position": "titu.e4.009",
+  "statement_paraphrase": "求正整数 n 与整数 a，使 n∣(a+1)ⁿ−aⁿ。",
+  "cue": "先证明两底数可逆，再对商取阶。",
+  "first_hint": "能不能把两个底数变成一个？",
+  "proof": "n=1 时任意 a 均可。否则令 p 为 n 的最小素因子。若 p 整除某一底数，也整除另一个，不可能。故 (a+1)/a 模 p 的阶整除 gcd(n,p−1)=1，即 p∣1，矛盾。",
+  "boundary": "除之前须检验 a 是单位。",
+  "next_prompt": "将相邻改为相差 d，最后一步留下什么必要条件？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "最小素因子",
+    "模逆元",
+    "阶"
+  ]
+}

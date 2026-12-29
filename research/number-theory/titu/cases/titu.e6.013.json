@@ -1,0 +1,19 @@
+{
+  "id": "titu.e6.013",
+  "source_position": "titu.e6.013",
+  "statement_paraphrase": "求 n>1 使存在整数 a,b 满足 a²+b²+1≡0 模 n。",
+  "cue": "把多变量提升化成一个可逆方向。",
+  "first_hint": "若要提升二元解，先固定哪个坐标？",
+  "proof": "恰为 4∤n，必要性看模4。模2取 (1,0)。对奇素数 p，平方类与负平方减一的类各 (p+1)/2 个，必相交。解的两坐标不同时为零，固定一个，选择非零坐标作变量，导数为单位，可提升到任意层。按两坐标分别拼合。",
+  "boundary": "不同素数下可选择不同的活动坐标。",
+  "next_prompt": "如果固定了唯一的非零坐标会怎样？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "局部整体",
+    "抽屉原理",
+    "单根提升"
+  ]
+}

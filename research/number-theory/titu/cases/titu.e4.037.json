@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.037",
+  "source_position": "titu.e4.037",
+  "statement_paraphrase": "求正整数三元组 (x,y,z) 使 x³(y³+z³)=2012(xyz+2)。",
+  "cue": "把一次和除出整商，再由二次型夹住两数之差。",
+  "first_hint": "记 2012=4p。能否把 p 从立方和移到一次和？",
+  "proof": "写 2012=4p，p=503 为素数（试除至19均不整除），且模3余2。若 p∣x，右边只含一个 p，矛盾。因模 p 立方为置换，y³≡(−z)³ 给出 p∣y+z。又 x³∣4(xyz+2)，故 x∣8，若4∣x 右侧仅含三个2，故 x=1或2。记 D=y²−yz+z²。x=1 时 y+z 偶，令 t=(y+z)/(2p)，则 tD=2(yz+2)。t=1 给出 (y+z)²−5yz=4，因 2p≡1 (mod 5) 不可。t≥2 得 (y−z)²≤2，故 y=z，代回 y³=2p(y²+2)，p∣y 后两边 p 的次数矛盾。x=2 时 ((y+z)/p)D=yz+1，故 (y−z)²≤1。若 y=z 则 y²+1∣2y³ 迫使 y=1，代回不合。相差1时 D=yz+1，故 y+z=p。得 (2,251,252) 及交换末两项，均成立。",
+  "boundary": "从 p∣y³+z³ 到 p∣y+z 依赖立方置换。",
+  "next_prompt": "得到 y+z 的倍数后，为什么应把商保留成正整数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "立方置换",
+    "整除与大小",
+    "分类"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.022",
+  "source_position": "titu.q3.022",
+  "statement_paraphrase": "证有无穷多个正整数不能写成两个素因子均小于1394的正整数之和。",
+  "cue": "从有限个素数转成有界的指数向量。",
+  "first_hint": "把范围截到 2^t，指数有多少种可能？",
+  "proof": "设小于1394的素数有 r 个。不超过 2^t 的合格加数至多有 (t+1)^r 个（含1），故可表示的正整数至多 (t+1)^(2r) 个。与 2^t 相比比例趋零，未表示的数目无界。",
+  "boundary": "正加数才保证和不超过上界时每个加数也有界。",
+  "next_prompt": "若允许固定个数的加数，结论改变吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "计数",
+    "指数向量",
+    "光滑数"
+  ]
+}

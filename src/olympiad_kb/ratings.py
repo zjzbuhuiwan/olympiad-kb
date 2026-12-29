@@ -2,7 +2,7 @@
 import argparse, collections, json, sys, sqlite3, re
 from contextlib import closing
 from pathlib import Path
-from . import paths
+from . import paths, titu_bank
 
 def read(db=None):
     """Read ratings from a merged/raw SQLite, build/ratings.jsonl, or the source DB."""
@@ -26,11 +26,11 @@ def key(s):
     return re.sub(r'P(\d+)$',r'第\1题',s)
 
 def rate_context(r):
-    """Attach guidance only to scored league records. Keep the rating untouched."""
+    """Attach exam flags and league guidance. Keep the rating untouched."""
     if r.get('raw_score') is not None and (r.get('source') or '').startswith(
             ('高联','全国高中数学联赛','全国高中数学联合竞赛')):
         r['rating_note']='高联原始分可能偏高。仅作辅助参考，跨赛事比较优先参照其他赛事相近题，不自动扣分。'
-    return r
+    return titu_bank.annotate(r)
 
 def lookup(labels,db=None):
     idx=collections.defaultdict(list)

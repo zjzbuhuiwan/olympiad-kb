@@ -1,0 +1,18 @@
+{
+  "id": "titu.e3.040",
+  "source_position": "titu.e3.040",
+  "statement_paraphrase": "素数 p 下，1≤r<p 个非零剩余类（允许重复）的子集和至少占 r+1 个剩余类，含空和。",
+  "cue": "每加一个数就把可达集与其平移并起来。",
+  "first_hint": "若非空集合在一次非零平移后未增大，会被迫包含什么？",
+  "proof": "初始集合为{0}。加入 x 后 S 变为 S∪(S+x)。若未增长则 S+x=S，反复平移给出所有模 p 余数，因 x 非零且 p 为素数。故未满前每次至少增一，达到全体后也足够。",
+  "boundary": "合数模下非零元素未必生成整个加法群。",
+  "next_prompt": "若模数为合数，要求每个增量是单位是否足够？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "子集和",
+    "平移"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.062",
+  "source_position": "titu.q3.062",
+  "statement_paraphrase": "非空有限正整数集 A，证对非空子集 S 求和 ∑(−2)^(∣S∣−1)gcd(S)>0。",
+  "cue": "用特殊权重让偶数重数全部消失。",
+  "first_hint": "固定 d，含 d 的倍数有 m 个，所有非空子集的系数和是多少？",
+  "proof": "写 gcd(S)=∑_{d∣所有元素}φ(d)。记 m_d 为 A 内 d 的倍数个数。换序后 φ(d) 的系数为 ∑_{j=1}^{m_d} C(m_d,j)(−2)^(j−1)=(1−(−1)^m_d)/2，只能为0或1。取 d=max A 时恰为1，故严格正。",
+  "boundary": "原题若允许空集则和为0，需非空。S 包含全体 A 的情形。",
+  "next_prompt": "若 A 是可重复的多重集，严格正还成立吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉函数",
+    "子集展开",
+    "奇偶筛"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.q5.004",
+  "source_position": "titu.q5.004",
+  "statement_paraphrase": "n≥3，正整数 a_i 总最大公因数为1，最小公倍数整除总和 S。证各项之积整除 S^(n−2)。",
+  "cue": "强制最低层至少出现两次。",
+  "first_hint": "若某素数只剩一项不含它，总和会怎样？",
+  "proof": "取 p 整除乘积，设最大赋值 h>0。最小赋值为0且至少出现两次，否则 S 不被 p 整除，与 v_p(S)≥h 矛盾。因此各项赋值和至多 (n−2)h，逐素合并。",
+  "boundary": "若 p 不整除乘积，不需论证最低项重数。",
+  "next_prompt": "指数 n−2 从哪里来？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "极端赋值",
+    "消去"
+  ]
+}

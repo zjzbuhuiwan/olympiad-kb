@@ -1,0 +1,19 @@
+{
+  "id": "titu.e2.055",
+  "source_position": "titu.e2.055",
+  "statement_paraphrase": "求整数解 x⁴+(x²+1)²=y²。",
+  "cue": "用相邻两边的差1消掉一层参数。",
+  "first_hint": "把 x² 看成一条直角边，哪条边必偶？",
+  "proof": "x=0 得 y=±1。否则 x 奇时左边模8余5，不可能。设 ∣x∣=2a>0。两直角边互素，故 x²=2mn，x²+1=m²−n²，m>n 互素且奇偶相反。模4知 m 奇 n 偶，mn=2a² 得 m=v²,n=2u²,a=uv。代入得 (v²−2u²)²=8u⁴+1。由例2.54，u=1，v²=2±3，均不可能。故仅 (0,±1)。",
+  "boundary": "先用模4确定偶参数在哪边，避免多出错误分支。",
+  "next_prompt": "把 v² 当未知量，配方后为什么正好是例2.54？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "勾股参数化",
+    "互素拆幂",
+    "配方"
+  ]
+}

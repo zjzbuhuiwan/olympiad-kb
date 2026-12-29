@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.120",
+  "source_position": "titu.e3.120",
+  "statement_paraphrase": "证明存在正整数 m 使 φ(n)=m 至少有2015个正整数解。",
+  "cue": "替换一个因子抵消欧拉乘积的变化。",
+  "first_hint": "把素数积中的一个 p 替换成 p−1，素因子集如何改变？",
+  "proof": "取前2015个素数之积 N。对每个 p∣N，令 x_p=N(p−1)/p。因 p−1 的所有素因子都小于 p，x_p 的素因子正好是 N 的素因子去掉 p。故 φ(x_p)=x_p∏_{q∣N,q≠p}(1−1/q)=φ(N)。这些 x_p 互异，取 m=φ(N)。",
+  "boundary": "随意挑2015个素数可能引入新因子。",
+  "next_prompt": "若同时去掉两个素数，哪种情况会失败？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉函数",
+    "逆像构造",
+    "素数乘积"
+  ]
+}

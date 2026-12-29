@@ -2,7 +2,7 @@
 from pathlib import Path
 from typing import Any
 from .ratings import rate_context
-from . import paths
+from . import paths, titu_bank
 from contextlib import closing
 import sqlite3, json, re, sys, os, math, collections, heapq
 
@@ -56,10 +56,21 @@ def annotate(r):
 
 def search_problems(question:str='',solution:str='',contest:str='',year:int|None=None,
                     number:int|None=None,source:str='',bank:str='',difficulty:int|None=None,
-                    limit:int=5,offset:int=0)->dict[str,Any]:
-    """搜竞赛题。question 限题面，solution 限解析。空格表同时命中，| 表任选。contest 精确筛选 IMO、IMOSL、IMOLL、CMO、中国TST、高联二试等，source 模糊查出处。默认隐藏解答。"""
+                    limit:int=5,offset:int=0,tag:str="",for_exam:bool=False)->dict[str,Any]:
+    """搜竞赛题。question 限题面，solution 限解析。空格表同时命中，| 表任选。contest 精确筛选 IMO、IMOSL、IMOLL、CMO、中国TST、高联二试等，source 模糊查出处。默认隐藏解答。--tag Titu 查教材重合，--for-exam 排除禁用记录。"""
     if offset<0:raise ValueError('offset 不能为负')
     where,args=filt(contest,year,bank,number,difficulty,source)
+    if tag and tag.casefold() != 'titu':
+        raise ValueError('当前仅支持 --tag Titu')
+    if tag or for_exam:
+        ids = sorted(titu_bank.excluded_ids())
+        if not ids:
+            raise ValueError('Titu 禁用索引为空，请检查安装')
+        if tag and for_exam:
+            return dict(records=0,results=[],notice=titu_bank.REASON)
+        op = 'not in' if for_exam else 'in'
+        where += ' and source_id '+op+' ('+','.join('?' for _ in ids)+')'
+        args.extend(ids)
     for expr,field in [(question,'question'),(solution,'solution')]:
         q,a=clause(expr,field);where+=' and '+q;args.extend(a)
     with closing(db()) as c:
@@ -125,17 +136,18 @@ def grams(s):
     s=re.sub(r'[^\u4e00-\u9fff0-9a-z]+',' ',re.sub(r'\\(?:left|right|mathrm|text|displaystyle|quad)\b',' ',s.lower()))
     return {w[i:i+2] for w in s.split() for i in range(len(w)-1)}
 
-def similar_problems(text:str='',source_id:str='',contest:str='',limit:int=5)->dict[str,Any]:
-    """按题面连续双字及词频找近似表述，传 text 或 source_id。只用于召回候选，不能据此断言同题或同解。"""
+def similar_problems(text:str='',source_id:str='',contest:str='',limit:int=5,for_exam:bool=False)->dict[str,Any]:
+    """按题面连续双字及词频找近似表述，传 text 或 source_id。只用于召回候选，不能据此断言同题或同解。--for-exam 排除禁用记录。"""
     if bool(text)==bool(source_id):raise ValueError('请提供 text 或 source_id 其中之一')
     if source_id:text=get_problem(source_id).get('question','')
     g=grams(text[:3000])
     if not g:raise ValueError('未找到题目或缺少连续的中文词或公式片段')
     where,args=filt(contest)
+    excluded=titu_bank.excluded_ids() if for_exam else set()
     df=collections.Counter();hits=[];n=0
     with closing(db()) as c:
         for sid,q in c.execute('select source_id,question from p where '+where,args):
-            if sid==source_id:continue
+            if sid==source_id or sid in excluded:continue
             n+=1
             gs=grams(q[:3000]);shared=g & gs
             if shared:df.update(shared);hits.append((sid,len(gs),shared))

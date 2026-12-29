@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.037",
+  "source_position": "titu.e5.037",
+  "statement_paraphrase": "证 n!=∏_{i=1}^n lcm(1,…,⌊n/i⌋)。",
+  "cue": "把各列高度之和改按行数。",
+  "first_hint": "在 ip^j≤n 内先固定谁？",
+  "proof": "对固定 p，左端赋值为 Σ_{j≥1}⌊n/p^j⌋，数满足 ip^j≤n 的正整数对 (i,j)。固定 i 则 j 的个数恰是右端第 i 个最小公倍数的赋值。逐素相等。",
+  "boundary": "j 从1开始。",
+  "next_prompt": "把每个 i 对应的 j 画成一列会怎样？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "双计数",
+    "勒让德公式"
+  ]
+}

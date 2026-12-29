@@ -1,0 +1,27 @@
+{
+  "id": "titu.e3.053",
+  "source_position": "titu.e3.053",
+  "statement_paraphrase": "求项数 n 大于公差 d 的有限递增素数等差列。",
+  "cue": "对素数积减一再找因子。",
+  "first_hint": "小于 n 的素数乘积 P 能否小于 n？",
+  "proof": "n=2 时 d=1 得 2,3。n≥3 时由例3.52，P≤d<n。若 P>2，P−1 有素因子且不在乘积内，故该素因子≥n，矛盾。于是 P=2，n=3，d=2，三项之一被3整除，故只能是 3,5,7。两列均成立。",
+  "boundary": "纸页118的唯一解需约定至少三项，按字面还应计两项情形。",
+  "next_prompt": "若 n=d 为什么原推理不够？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "等差数列",
+    "欧几里得构造"
+  ],
+  "review": {
+    "printed_pages": [
+      118
+    ],
+    "printed_claim": "只列三项数列。",
+    "counterexample": "两项递增数列 2,3 的项数2也大于公差1。",
+    "correction": "若不限至少三项，则补计两项情形。",
+    "status": "ai_checked_not_independent"
+  }
+}

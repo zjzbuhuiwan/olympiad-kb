@@ -1,0 +1,261 @@
+{
+  "annotation_origin": "ai_teaching_inference",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "use_for_calibration": false,
+  "items": [
+    {
+      "source": "titu.e2.055",
+      "target": "titu.e2.056",
+      "topic": "勾股参数化",
+      "changed": "第二条直角边由 x²+1 换成 x²−1。",
+      "inherited": "先化为两条相邻直角边，检验互素。",
+      "possible_error": "沿用前题结论删去 x 为奇数的情形。",
+      "diagnostic_question": "若 x 是奇数，x²−1 的平方模8余几？",
+      "success_criterion": "能说明模8已不能排除奇数，并把 x² 写成两个互素奇数之积。",
+      "follow_up": "写出 a−b 与 a+b 各为平方，转到例2.53。"
+    },
+    {
+      "source": "titu.e2.056",
+      "target": "titu.e2.057",
+      "topic": "反向识别方程",
+      "changed": "前题的变量藏到了等比和的一次因子里。",
+      "inherited": "把公共因数剥掉后利用互素拆平方。",
+      "possible_error": "看到 1+x 与 1+x² 就直接判为两个平方。",
+      "diagnostic_question": "x 为奇数时，两块的公因数是多少？",
+      "success_criterion": "写出 1+x=2a² 与 1+x²=2b²，且能主动消去 x。",
+      "follow_up": "只写 x=2a²−1，请学生识别前一道方程。"
+    },
+    {
+      "source": "titu.e2.066",
+      "target": "titu.e2.067",
+      "topic": "同一尺度",
+      "changed": "三个分数换成两列有理数的全部差积。",
+      "inherited": "用和与积的整性推出两个有理数分别为整数。",
+      "possible_error": "证明每个 s_i t_i 是整数后就假设两列已有公分母。",
+      "diagnostic_question": "平移首项到0，再展开差积。它告诉我们哪两个交叉项的和是整数？",
+      "success_criterion": "证明 s_i t_j 全为整数后能固定一个非零 s_i，把全部 t_j 的分母统一。",
+      "follow_up": "把 Nt_j 看成一组整数，追问如何从中取出最大的共同尺度。"
+    },
+    {
+      "source": "titu.e2.066",
+      "target": "titu.q2.024",
+      "topic": "分母重配",
+      "changed": "已知整数的只有一个和，另一个对称式需要自己发现。",
+      "inherited": "先从目标整除反推需要某一项为整数。",
+      "possible_error": "直接从两分数之和为整数推出各自为整数。",
+      "diagnostic_question": "若把两项相乘，能否把分母换回与分子同字母的一边？",
+      "success_criterion": "说明两分数的积是整数，并给出它们共同满足的首一二次方程。",
+      "follow_up": "请学生将 u+v 和 uv 写成两个系数，暂时遮去指数44。"
+    },
+    {
+      "source": "titu.e2.077",
+      "target": "titu.e2.087",
+      "topic": "是否列全",
+      "changed": "从排除所有候选变成研究相邻两解。",
+      "inherited": "先把两个平方条件消去一个变量。",
+      "possible_error": "找到一个递推生成无穷多组解后，直接把连续生成的两组当成全部解中相邻的两组。",
+      "diagnostic_question": "你能从任意原题解唯一还原到 Pell 的一个正解吗？",
+      "success_criterion": "验证两个方向的整数性、正性与单调性，能解释为何没有漏掉中间项。",
+      "follow_up": "先检查奇偶，再写出 u=(3x−y)/2 与 v=(y−x)/2。"
+    },
+    {
+      "source": "titu.e2.082",
+      "target": "titu.e2.089",
+      "topic": "下标覆盖",
+      "changed": "被要求为3的幂的坐标换了，递推初值和系数也变了。",
+      "inherited": "先将指数按奇偶拆开，再找对应的解列。",
+      "possible_error": "发现某一项能被17整除就断言以后没有3幂。",
+      "diagnostic_question": "所有可能被9整除的下标，是否也必然落在被17整除的下标中？",
+      "success_criterion": "能从两项递推恢复变号周期，并说明同一组候选下标为何全被排除。",
+      "follow_up": "从 V₄=153 向左右反射，并补写 V₋₁=V₀。"
+    },
+    {
+      "source": "titu.e2.078",
+      "target": "titu.e2.090",
+      "topic": "输出范围",
+      "changed": "从判断方程有没有解变成设计一个多项式，值域还包括所有负整数。",
+      "inherited": "非平方正参数与 Pell 非平凡正解之间的等价。",
+      "possible_error": "验证了每个正非平方数都有原像，却未说明负数、零和多余输出。",
+      "diagnostic_question": "将目标分成正非平方、负整数、零和正平方四类。每类分别要证存在还是排除？",
+      "success_criterion": "能用整数残差 R 区分 R=0 与 R≠0，并给出独立覆盖负数的取值。",
+      "follow_up": "先试 z(1−2R²)，再问怎样让 R=0 等价于第一坐标模 z 余1的 Pell 解。"
+    },
+    {
+      "source": "titu.e2.096",
+      "target": "titu.q2.034",
+      "topic": "抽屉占满",
+      "changed": "每个数选一个上半区间中的倍数，还要找到两个有小公倍数的原数。",
+      "inherited": "借助连续区间找到每一项的倍数。",
+      "possible_error": "发现抽屉和对象一样多，便放弃抽屉原理。",
+      "diagnostic_question": "没有碰撞时，哪些指定位置一定被占到？",
+      "success_criterion": "能在上半区间同时安排 2h 与 3h 并核对端点。",
+      "follow_up": "从 2h>n 取最小 h，再验 3h≤2n。"
+    },
+    {
+      "source": "titu.e2.108",
+      "target": "titu.q2.035",
+      "topic": "插值后的误差",
+      "changed": "从取首项系数证明整除，改为证明整个无限数列等于一个多项式。",
+      "inherited": "先让待定多项式通过 d+1 个点。",
+      "possible_error": "拿到了插值式就直接认定其余项也吻合。",
+      "diagnostic_question": "清分母后的第 n 项误差，被哪 d+1 个相邻整数同时整除？",
+      "success_criterion": "能用两两公因数有界说明最小公倍数增长至少为 n 的 d+1 次量级，并把尾部结论推回前段。",
+      "follow_up": "若误差最终为零，固定一个旧下标 i，再取任意大的 n，看 n−i 整除什么。"
+    },
+    {
+      "source": "titu.e2.105",
+      "target": "titu.q2.038",
+      "topic": "缩放后的多余因子",
+      "changed": "连续整数改为公差 d 的等差列。",
+      "inherited": "用部分分式把乘积倒数拆成单项倒数之和。",
+      "possible_error": "把 d 当成1，漏掉分母缩放后剩余的 d 的幂。",
+      "diagnostic_question": "左侧有几个线性因子，右侧每个加数有几个？",
+      "success_criterion": "正确得到 d^(n−1)，并能指出首项与公差互素在哪一步使用。",
+      "follow_up": "先把所有分母除以 d，写成 X+i，再逐边恢复公差。"
+    },
+    {
+      "source": "titu.q2.038",
+      "target": "titu.q2.039",
+      "topic": "截取长度",
+      "changed": "等差的是倒数，目标从整除变成首项的数量下界。",
+      "inherited": "乘总公倍数把倒数化成整数列，约掉公共尺度。",
+      "possible_error": "把整列一次用完，粗估后只得到 a₀≥1。",
+      "diagnostic_question": "如果只取前 k+1 项，能写出哪个依赖 k 的下界？",
+      "success_criterion": "得到 a₀≥C(n,k) 并主动选择中心位置，说明为何全取反而弱。",
+      "follow_up": "暂时不固定 k，先写 b₁…b_k/k!，逐项用 b_i≥n+1−i。"
+    },
+    {
+      "source": "titu.e4.008",
+      "target": "titu.e4.009",
+      "topic": "两个底数怎样变成一个",
+      "changed": "一边的1变成另一个 n 次幂。",
+      "inherited": "取最小素因子 p，令指数与 p−1 互素。",
+      "possible_error": "未证明 a 可逆就相除。",
+      "diagnostic_question": "若 p∣a，另一边会是多少？",
+      "success_criterion": "主动排除零底数，并写出比值的阶为1。",
+      "follow_up": "只要求先判断相邻两数能否同时是 p 的倍数。"
+    },
+    {
+      "source": "titu.e4.013",
+      "target": "titu.e4.015",
+      "topic": "周期含有不可逆部分",
+      "changed": "下标从直接作指数变为出现在内层幂里。",
+      "inherited": "先选一项的因子，等待以后再次出现。",
+      "possible_error": "直接要求 2ʲ 模偶数 p−1 余1。",
+      "diagnostic_question": "比较 2^(n+j) 与 2ⁿ，差里自带多少个2？",
+      "success_criterion": "保留因子 2ⁿ，说明外层周期的2部分已被覆盖，再只对奇部求周期。",
+      "follow_up": "令 p−1=2ʳs，分别给 2ʳ 与 s 找去处。"
+    },
+    {
+      "source": "titu.e4.013",
+      "target": "titu.q4.012",
+      "topic": "避开全部已知因子",
+      "changed": "改为证明有限张素数名单不够用。",
+      "inherited": "选公倍数使许多底数的指数同时归位。",
+      "possible_error": "只说明大素数都不整除，没排除所有项都是小素数的乘积。",
+      "diagnostic_question": "若新项只剩2、3、5作因子，你能限制它的大小吗？",
+      "success_criterion": "算出模4、3、5的余数并说明为何一定有大于5的素因子。",
+      "follow_up": "先用首项迫使名单中有5，再看所选下标为何被4整除。"
+    },
+    {
+      "source": "titu.e4.016",
+      "target": "titu.e4.017",
+      "topic": "从一个根到无穷多个根",
+      "changed": "多项式的输入换成指数式。",
+      "inherited": "素数模下消掉指数中的一个 p。",
+      "possible_error": "只取 n=p，得到 f(2)=0 就结束。",
+      "diagnostic_question": "要保留一个可变的根，下标里能多放什么？",
+      "success_criterion": "先固定 m，再让 p 变化，解释为什么 f(2ᵐ) 是同一个整数。",
+      "follow_up": "先试让 f(4) 被所有素数整除。"
+    },
+    {
+      "source": "titu.e4.017",
+      "target": "titu.q4.004",
+      "topic": "把任意底数压成两个候选",
+      "changed": "从固定底数、可选下标变成底数随参数而变。",
+      "inherited": "寻找被任意素数整除的固定整数。",
+      "possible_error": "认为所有 p 都能选到同一个 a，或直接排除 a≡0。",
+      "diagnostic_question": "即使每次 a 都变，a^(p−1) 最多落在哪几个类？",
+      "success_criterion": "明确有0和1，再用 f(0)f(1) 同时容纳两个分支。",
+      "follow_up": "若每次只知道两个数之一被 p 整除，试写一个总被 p 整除的式子。"
+    },
+    {
+      "source": "titu.e4.021",
+      "target": "titu.q4.006",
+      "topic": "双重同余的起点",
+      "changed": "题面不再提供目标因子，要求两输入碰到同一个多项式根。",
+      "inherited": "分开指定 n 模 p 与 n 模 p−1。",
+      "possible_error": "先随便选 p，却无法说明 f 模 p 有根。",
+      "diagnostic_question": "能否从 f(2ᴺ) 这个现成值里挑一个 p？",
+      "success_criterion": "先选 N 和 p，再写下两个目标同余，并交代 p=2。",
+      "follow_up": "先让 n=2ᴺ+kp，再问 k 应当落在哪个剩余类。"
+    },
+    {
+      "source": "titu.e4.035",
+      "target": "titu.q4.003",
+      "topic": "从置换到乘积",
+      "changed": "从要求循环返回改成计算一组二次式的积。",
+      "inherited": "立方对非零类作置换。",
+      "possible_error": "在 k=1 处也除以 k−1。",
+      "diagnostic_question": "从置换里拿走1，还剩一个置换吗？",
+      "success_criterion": "先取出因子3，再说明分子分母只是重排，均非零。",
+      "follow_up": "只分解 k³−1，不急于连乘。"
+    },
+    {
+      "source": "titu.e4.046",
+      "target": "titu.e4.048",
+      "topic": "同一个例外要反向检查",
+      "changed": "阶乘固定次序改为允许重排因子。",
+      "inherited": "比较末两个乘积排除除4外的合数。",
+      "possible_error": "沿用 2!≡3! 就排掉所有模4排列。",
+      "diagnostic_question": "在模4下能否先用完两个奇数再乘2？",
+      "success_criterion": "给出4的排列，并能由相邻前缀之商构造素数情形、检查互异。",
+      "follow_up": "先写出想要的前缀余数，再反推因子。"
+    },
+    {
+      "source": "titu.e4.046",
+      "target": "titu.q4.025",
+      "topic": "从整除还原排列",
+      "changed": "阶乘下标藏进了指数，表面上只给一个整除关系。",
+      "inherited": "一旦能证明阶乘余数恰为非零类，就能分类。",
+      "possible_error": "把指数计数直接当作合法的进制数位。",
+      "diagnostic_question": "如果同一位有 a 份，进一位会怎样改变总份数？最高位呢？",
+      "success_criterion": "说明末位可循环进位，利用正倍数的各位相同，推出一次进位也没有发生。",
+      "follow_up": "同时记录每次变换保留的余数和严格减少的总系数。"
+    },
+    {
+      "source": "titu.e4.042",
+      "target": "titu.q4.019",
+      "topic": "从稀疏下标传给全列",
+      "changed": "从函数保阶乘变为两个阶乘和之间的整除。",
+      "inherited": "先在无穷多个点固定函数，再用无界模数。",
+      "possible_error": "只用对角线得到下界，缺少上界。",
+      "diagnostic_question": "固定一项为1，另一项取 p−1，能允许 a_{p−1}≥p 吗？",
+      "success_criterion": "用 p>a₁ 先夹出 a_{p−1}=p−1，再让任意固定项与它比较。",
+      "follow_up": "把威尔逊给出的整除写到右边，先看 a₁! 能否被 p 整除。"
+    },
+    {
+      "source": "titu.q4.014",
+      "target": "titu.q4.023",
+      "topic": "禁掉直接的下标",
+      "changed": "要求 n 不整除 p−1，排除了 n=p−1。",
+      "inherited": "用阶乘余负一指定一个因子。",
+      "possible_error": "直接取互补端 k=1，没检查 n 的整除限制。",
+      "diagnostic_question": "若 n=p−1−k 且 n∣p−1，则 n 还必须整除谁？",
+      "success_criterion": "把坏情况变成 n∣k，选 k=2q 限制偶因子并逐个排除。",
+      "follow_up": "对 k!−1 选一个模4余3的素因子，检查 n=2 和 n=2q。"
+    },
+    {
+      "source": "titu.e4.062",
+      "target": "titu.e4.063",
+      "topic": "从零点到权重",
+      "changed": "零一乘性函数的条件改为整除单调和加法等式。",
+      "inherited": "模4余3的素因子在平方和里对应交集。",
+      "possible_error": "把每个素因子的重数一起加进答案。",
+      "diagnostic_question": "取 b=a^k，两项分别有上界，为什么每项都必须取等？",
+      "success_criterion": "推出素数幂的值不依赖次数，并用并集与交集验证一般式。",
+      "follow_up": "先减去 f(1)，比较 g(a^(k+1)) 与 g(a^k)。"
+    }
+  ]
+}

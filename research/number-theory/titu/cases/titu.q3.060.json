@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.060",
+  "source_position": "titu.q3.060",
+  "statement_paraphrase": "n>1，a_i 为 [1,n] 内的全部与 n 互素的整数。证明 ∑a_i^m=∑_{d∣n}μ(d)d^m∑_{j≤n/d}j^m（m≥1），并求平方和。",
+  "cue": "把计数改成带幂次的权重。",
+  "first_hint": "在全部整数的幂和里插入哪个互素指示量？",
+  "proof": "将 [gcd(t,n)=1] 替为 ∑_{d∣gcd(t,n)}μ(d) 后令 t=dj，换序即得。取 m=2 展开平方和，得到 n³/3∑μ(d)/d+n²/2∑μ(d)+n/6∑dμ(d)，均对 d∣n。三和依次为 φ(n)/n、0、∏_{p∣n}(1−p)，故为 n²φ(n)/3+n∏(1−p)/6。",
+  "boundary": "n>1 才能消去中间项。",
+  "next_prompt": "取 m=1 能否用互补配对另证？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "莫比乌斯反演",
+    "幂和",
+    "欧拉乘积"
+  ]
+}

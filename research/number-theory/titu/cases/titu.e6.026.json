@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.026",
+  "source_position": "titu.e6.026",
+  "statement_paraphrase": "构造正整数 k，使 k·2ⁿ+1 对每个正整数 n 都是合数。",
+  "cue": "把无穷指数按二进层数截为有限类。",
+  "first_hint": "看 n+1 恰含几层2。",
+  "proof": "记 F_j=2^(2^j)+1，F₅=641·6700417。取 k>F₅ 在 F₀ 至 F₄ 和641 下余2，在6700417下余−2，由费马数互素及两因子互素可行。若 j=v₂(n+1)≤5，则 2^(n+1)≡−1 模 F_j，得到因子 F_j（j=5 用641）。若 j>5，则64∣n+1，2^(n+1)≡1 模 F₅，得到因子6700417。均为真因子。",
+  "boundary": "取得因子后还要防止它等于原数。",
+  "next_prompt": "为什么把第五个指标的费马数拆开？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "覆盖同余",
+    "费马数"
+  ]
+}

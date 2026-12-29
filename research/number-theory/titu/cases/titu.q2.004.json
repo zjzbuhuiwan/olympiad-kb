@@ -1,0 +1,18 @@
+{
+  "id": "titu.q2.004",
+  "source_position": "titu.q2.004",
+  "statement_paraphrase": "m,n>1 为整数。两分数 i/m,j/n 均在 (0,1) 内，允许未约分，求距离的最小值。",
+  "cue": "验证第二个分子也落在开区间。",
+  "first_hint": "通分后，能否让分子差等于0或1？",
+  "proof": "若 d=gcd(m,n)>1，取两数同为1/d。否则 in−jm 非零，距离至少 1/(mn)。取 1≤i<m 使 in≡1 (mod m)，则 j=(in−1)/m 是正整数且小于 n，达到下界。",
+  "boundary": "须把裴蜀系数调入开区间。",
+  "next_prompt": "要求两分数都已约分会影响哪一支？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "裴蜀定理",
+    "剩余类"
+  ]
+}

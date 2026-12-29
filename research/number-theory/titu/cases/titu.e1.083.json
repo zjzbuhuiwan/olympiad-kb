@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.083",
+  "source_position": "titu.e1.083",
+  "statement_paraphrase": "证明任意整数的立方模9只可能为0或 ±1。",
+  "cue": "只需分模3的三类。",
+  "first_hint": "把底数增加3，立方模9会变吗？",
+  "proof": "写 n=3q+r，r=0,±1。展开得 n³≡r³=r (mod 9)，三类都可取到。",
+  "boundary": "平方的线性项不一定被9整除。",
+  "next_prompt": "若要两个立方同时出现，可怎样联用这个余数集合？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

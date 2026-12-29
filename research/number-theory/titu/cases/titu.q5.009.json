@@ -1,0 +1,26 @@
+{
+  "id": "titu.q5.009",
+  "source_position": "titu.q5.009",
+  "statement_paraphrase": "求正整数 m,n 使 mⁿ∣nᵐ−1。",
+  "cue": "把2的例外抽走后再选最小素因子。",
+  "first_hint": "先处理 m=1 或 n=1。",
+  "proof": "任一为1均可。其余取 m 最小素因子 p。n 模 p 的阶整除 gcd(m,p−1)=1。若 p 奇，升幂得 (n−1)v_p(m)≤v_p(n−1)，不可能。故 p=2,n 奇，且 (n−1)v₂(m)≤v₂(n²−1)−1，故 2ⁿ≤n²−1。奇数 n≥5 时反向严格不等式由5起每加2左边乘4、右边不足4倍可知。故 n=3,v₂(m)=1。若 m/2>1，取其最小素因子 q，则9模 q 的阶整除 gcd(m/2,q−1)=1，故 q∣8，矛盾。余 (2,3) 成立。",
+  "boundary": "整除零是允许的。",
+  "next_prompt": "为什么第二次判阶要把底数换成9？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "最小素因子",
+    "升幂"
+  ],
+  "review": {
+    "printed_pages": [
+      441
+    ],
+    "printed_claim": "直接进入素因子讨论。",
+    "correction": "正整数范围补 m=1 或 n=1。",
+    "status": "ai_checked_not_independent"
+  }
+}

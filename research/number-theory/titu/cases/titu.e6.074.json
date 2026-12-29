@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.074",
+  "source_position": "titu.e6.074",
+  "statement_paraphrase": "有理数 A 为最小周期 n 的纯循环小数，求 A² 最小周期的最大值。",
+  "cue": "提升到平方模数并同时证明上界可达。",
+  "first_hint": "设既约分母 b，平方后怎样从模 b 提升到模 b²？",
+  "proof": "b∣10ⁿ−1，故 10^(nb)≡1 模 b²，周期至多 nb≤n(10ⁿ−1)。取 b=10ⁿ−1，A=1/b，原周期由大小恰为 n。平方后周期为 nt，展开 (1+b)^t≡1+tb 模 b²，须 b∣t，达到上界。",
+  "boundary": "分母务必先约分。",
+  "next_prompt": "为何选最大的候选分母恰能取等？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "循环节",
+    "二项式展开"
+  ]
+}

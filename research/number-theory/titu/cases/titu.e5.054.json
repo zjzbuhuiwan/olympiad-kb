@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.054",
+  "source_position": "titu.e5.054",
+  "statement_paraphrase": "证正整数 n 是2的幂当且仅当 4 不整除 C(2n,n)。",
+  "cue": "左移不变使三个数码和化成一个。",
+  "first_hint": "比较 n 与 2n 的二进制数码和。",
+  "proof": "v₂(C(2n,n))=2S₂(n)−S₂(2n)=S₂(n)，所以小于2等价于 n 仅有一个非零位。",
+  "boundary": "1 也是2的幂。",
+  "next_prompt": "能直接由 n+n 的进位解释吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "数码和",
+    "Kummer定理"
+  ]
+}

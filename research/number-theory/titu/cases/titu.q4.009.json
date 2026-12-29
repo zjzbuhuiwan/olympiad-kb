@@ -1,0 +1,19 @@
+{
+  "id": "titu.q4.009",
+  "source_position": "titu.q4.009",
+  "statement_paraphrase": "设 rad(0)=rad(1)=1，其他正整数取不同素因子之积。求非负整系数多项式 f，使每个 n≥0 有 rad(f(n))∣rad(f(n^rad(n)))。",
+  "cue": "迭代补齐被根基丢掉的重数，再用舒尔定理排除余因子。",
+  "first_hint": "若 p∣f(n) 且 p 不整除 n，能否先平移 n，使反复升幂最终得到1？",
+  "proof": "零多项式成立。否则 f(1)>0。若 p>f(1) 为素数且 p∣f(n)，假设 p 不整除 n。选正数 m≡n (mod p) 且 p−1∣m。反复代入条件，因正次幂不改变根基，p 始终整除 f(m^(rad(m)^j))。当 j 足够大，p−1∣rad(m)^j，故 p∣f(1)，矛盾。写 f=X^d g，g(0)≠0。若 g 非常数，舒尔定理给出无穷多个大素数 p 整除某正整数点的 g 值，于是 p 整除该点下标，也整除 g(0)，矛盾。故解为 cX^d，c,d 为非负整数，含零与常数，直接验证含 n=0 的条件。",
+  "boundary": "p−1∣m 不保证 p−1∣rad(m)，需要迭代。",
+  "next_prompt": "升幂次数由 p−1 的哪些数据决定？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "舒尔定理",
+    "迭代",
+    "多项式同余"
+  ]
+}

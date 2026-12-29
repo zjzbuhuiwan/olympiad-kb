@@ -1,0 +1,28 @@
+{
+  "id": "titu.q6.042",
+  "source_position": "titu.q6.042",
+  "statement_paraphrase": "求最小正整数 b，存在正整数 k 使 b^k 的末2012位全为1。",
+  "cue": "从必要条件还原局部像，再拼指数。",
+  "first_hint": "先模16与5压缩底数，再证明最小候选可以实现。",
+  "proof": "令 N=2012，R=(10^N−1)/9。R 模16余7、模5余1，故 b 奇且 k 奇。由奇数平方模8余1得 b≡7 模8，进而 b²≡1 模16，故 b≡7 模16。模5下 b 的阶为奇数故 b≡1。于是 b≡71 模80。取 b=71。因 v₂(71²−1)=4，模 2^N 的阶为 2^(N−3)，奇次幂恰有 2^(N−4) 个，正好覆盖所有模16余7的类。因 v₅(71−1)=1，模 5^N 的阶为 5^(N−1)，恰覆盖模5余1的类。两周期互素，拼出同一正指数。",
+  "boundary": "只找到最小候选不足以断定可行。",
+  "next_prompt": "能否只数奇次幂而不实际求出 k？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "阶",
+    "局部计数",
+    "中国剩余定理"
+  ],
+  "review": {
+    "printed_pages": [
+      478,
+      479
+    ],
+    "printed_claim": "将71的两类局部阶公式写为从 N≥2 成立。",
+    "correction": "二幂部分的 2^(N−3) 公式在小 N 不通用。按本题只需 N≥4，改用升幂直接证明。",
+    "status": "ai_checked_not_independent"
+  }
+}

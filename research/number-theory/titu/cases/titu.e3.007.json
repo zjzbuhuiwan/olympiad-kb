@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.007",
+  "source_position": "titu.e3.007",
+  "statement_paraphrase": "证 n≥1 时 (7^(7^(n+1))+1)/(7^(7^n)+1) 是合数。",
+  "cue": "先看七次幂商，再利用底数的平方部分。",
+  "first_hint": "令 x=7^(7^n)，7x 是什么数？",
+  "proof": "记 x=7y²，y>1。展开得 (x⁷+1)/(x+1)=(x+1)⁶−7x(x²+x+1)²，故是 A=(x+1)³ 与 B=7y(x²+x+1) 的平方差。因 x>7y 且 A>x(x²+x+1)，A−B>1。",
+  "boundary": "分成整数因子后还要排除小因子为1。",
+  "next_prompt": "为什么 n=0 时这一步失效？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "因式分解",
+    "平方差",
+    "七次幂"
+  ]
+}

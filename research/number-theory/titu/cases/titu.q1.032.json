@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.032",
+  "source_position": "titu.q1.032",
+  "statement_paraphrase": "设 A 为正整数的集合，满足（a）若 a∈A，则 a 的每个正因子都属于 A。（b）若 a、b∈A 且 1<a<b，则 1+ab∈A。证明若 A 至少有三个元素，则它含有所有正整数。",
+  "cue": "先用两次构造得到 4 的倍数，再对奇数和偶数分别归纳，偶数借助相邻奇数的乘积。",
+  "first_hint": "若已知 2∈A，怎样用任意 t∈A、t>2 造出两个不同的奇数，再造出一个偶数？",
+  "proof": "由（a）知 1∈A。若 2∉A，则 A 的元素全为奇数。取 A 中两个不同且大于 1 的元素 a<b，由（b）得到偶数 1+ab∈A，与（a）矛盾。因此 2∈A。取 t∈A 且 t>2，这样的 t 由元素个数保证。依次用（b）得到 u=1+2t、v=1+2u=3+4t 和 F(t)=1+uv 均在 A 中，其中 2<u<v。因 u、v 都为奇数，b=F(t) 是大于 2 的偶数。再对 b 用同一构造，得 F(b)=1+(1+2b)(3+4b)∈A。由于 b 是偶数，F(b)≡1+1·3≡0 (mod 4)，故 4∈A。接着 1+2·4=9∈A 给出 3∈A，1+2·3=7∈A 和 1+2·7=15∈A 给出 5∈A，1+5·7=36∈A 给出 6∈A。现对 n≥7 作强归纳，假设小于 n 的正整数均在 A 中。若 n=2k+1，则 2<k<n，所以 n=1+2k∈A。若 n=2k，则 k≥4，已有 2、k、2k−1∈A。先由 2 和 k 得到 2k+1∈A，再由 2k−1 和 2k+1 得到 1+(2k−1)(2k+1)=4k²∈A。因 2k∣4k²，故 n∈A，归纳完成。",
+  "boundary": "（b）不能使用两个相等的元素，也不能用 1。偶数归纳步骤中的 2k+1 比 n 大，必须先由 2 和 k 构造。",
+  "next_prompt": "若 A 恰有两个元素，哪些集合同时满足（a）和（b）？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

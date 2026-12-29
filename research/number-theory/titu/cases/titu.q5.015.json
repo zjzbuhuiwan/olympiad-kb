@@ -1,0 +1,18 @@
+{
+  "id": "titu.q5.015",
+  "source_position": "titu.q5.015",
+  "statement_paraphrase": "任给正整数 n，能否将平面有理点染成 n 色，使端点为有理点的每条非退化线段都含全部颜色？",
+  "cue": "用二进分点让颜色逐层移动。",
+  "first_hint": "在线段上取参数 2^(−k)。",
+  "proof": "可以。非原点用 min(v₂(x),v₂(y)) 模 n 染色，v₂(0)=∞，原点任染。对端点 P≠Q，取 Q+2^(−k)(P−Q)。设非零方向向量两坐标赋值最小为 h。k 足够大后 h−k 小于 Q 的任一有限坐标赋值，在取最小的方向上不会抵消，其余坐标不低于它。故颜色依次为 h−k 模 n，遍历全部。",
+  "boundary": "方向某一坐标为0时不能要求它也严格下降。",
+  "next_prompt": "如何让点在实距离上靠近而赋值下降？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "赋值染色",
+    "仿射参数"
+  ]
+}

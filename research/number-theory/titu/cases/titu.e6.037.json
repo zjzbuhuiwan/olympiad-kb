@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.037",
+  "source_position": "titu.e6.037",
+  "statement_paraphrase": "对整数 a≥2、n≥1，证明 n∣φ(aⁿ−1)。",
+  "cue": "用最小性把一个可行指数变成整除关系。",
+  "first_hint": "哪个模数能让 a 的前 n 次幂首次回到 1？",
+  "proof": "设 M=aⁿ−1。由互素得 a^φ(M)≡1 模 M。把 φ(M) 除以 n 得余数 r，因 aⁿ≡1，故 M∣aʳ−1。后者在 [0,M) 内，只能 r=0。",
+  "boundary": "a=2,n=1 时模数为1也成立。",
+  "next_prompt": "为什么只知道 aⁿ≡1 不够？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉定理",
+    "指数整除"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.036",
+  "source_position": "titu.q1.036",
+  "statement_paraphrase": "设 n≥2 是整数，x₁<x₂<⋯<xₙ₋₁ 是连续的正整数，且对 1≤k≤n−1 均有 xₖ ∣ k·C(n,k)。证明 x₁ 只能是 1 或 2。",
+  "cue": "把已知的整数作交错求和，补进第 n 项后用多项式恒等式化成一个小分数。",
+  "first_hint": "将 n!/[(x+1)⋯(x+n)] 拆成分母分别为 x+k 的分式时，怎样用 x=−k 确定分子？",
+  "proof": "记 x=x₁−1，则 xₖ=x+k。先证 n!/∏_{j=1}^n(x+j)=Σ_{k=1}^n (−1)^(k−1)k·C(n,k)/(x+k)。同乘 ∏_{j=1}^n(x+j) 后，两边的差为次数至多 n−1 的多项式。代入 x=−r（1≤r≤n），右边仅第 r 项留下，其值为 (−1)^(r−1)r·C(n,r)·(−1)^(r−1)(r−1)!(n−r)!=n!，恰等于左边。因此差有 n 个不同零点，恒为零。由题设，原恒等式右边前 n−1 项之和 A 是整数，即 A=n!/∏_{j=1}^n(x+j)+(−1)ⁿn/(x+n)。若 x≥2，则 |A|≤n!/∏_{j=1}^n(x+j)+n/(x+n)<n!/[2·3⋯(n+1)]+n/(n+1)=1，故 A=0。两项要相消，必有 n!/∏_{j=1}^n(x+j)=n/(x+n)，即 ∏_{j=1}^{n−1}(x+j)=(n−1)!。这与每个 x+j>j 且 n−1≥1 矛盾。故 x=0 或 1，结论成立。",
+  "boundary": "只能在清除分母后的多项式恒等式中代入 −r。第 n 项不受整除假设约束，求整数和时须将它扣除。",
+  "next_prompt": "x₁=1 时条件总成立。若 x₁=2，取 k=1 能立刻得到 n 的什么必要条件？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

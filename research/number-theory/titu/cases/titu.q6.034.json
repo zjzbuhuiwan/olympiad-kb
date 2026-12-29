@@ -1,0 +1,19 @@
+{
+  "id": "titu.q6.034",
+  "source_position": "titu.q6.034",
+  "statement_paraphrase": "定义 λ(n) 为使所有模 n 单位的幂均为1的最小正公共指数。证它整除每个公共指数，互素积上取最小公倍数，求素幂处的值，证明所有可能的阶恰为其正约数。",
+  "cue": "把公共指数和单个元素能实现的阶联系起来。",
+  "first_hint": "先把所有单位的阶取最小公倍数。",
+  "proof": "公共指数恰是各阶的公倍数，故第一问成立。互素模数下两边单位可独立选取，故 λ(mn)=lcm(λ(m),λ(n))。奇素幂、2、4 处有原根，λ=φ。2^h（h≥3）下由例6.60 的 ±5^i 得 λ=2^(h−2)。例6.107 使某单位具有阶 λ，再取其 λ/d 次幂便得阶 d。λ(1)=1。",
+  "boundary": "各局部周期通常不能直接相乘。",
+  "next_prompt": "最大阶为什么恰好能实现？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "最小公倍数",
+    "中国剩余定理",
+    "阶"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.012",
+  "source_position": "titu.q3.012",
+  "statement_paraphrase": "构造 n>0 使 C(n+500,500) 的所有素因子均大于500。",
+  "cue": "除去一个大分母后仍要保留同余。",
+  "first_hint": "若商模 500! 余1，分子应该模什么数？",
+  "proof": "记 B=500!，取 n=B² 的任意正倍数。分子 (n+1)…(n+500)≡B（模 B²），故商模 B 余1。所有不超过500的素数均整除 B，均不整除该商。",
+  "boundary": "同余式除以 B，模数也要同时缩小。",
+  "next_prompt": "把500改成任意正整数，证法如何变？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "提升模数",
+    "阶乘",
+    "组合数"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "titu.e4.170",
+  "source_position": "titu.e4.170",
+  "statement_paraphrase": "p 为素数，p∤a，求 x²≡a (mod pⁿ) 的解数，n≥1。",
+  "cue": "对2用改位和差积计数。",
+  "first_hint": "导数2x在哪个素数下失效？",
+  "proof": "奇 p 时每个初根唯一提升，解数1+χ(a)。p=2 时 n=1 有1解，n=2 在 a≡1 (mod 4) 时2解，否则0。n≥3 须 a≡1 (mod 8)，此时有4解。由模8开始，若模2^k 的根 x 在下一层不合，换 x+2^(k−1) 使平方改变2^k 模2^(k+1)，故有根 x₀。任一根 x 使 (x−x₀)(x+x₀) 被2ⁿ整除，两因子的2进赋值较小者为1，故 x≡±x₀ (mod 2^(n−1))，逆亦然，合计4解。",
+  "boundary": "调位可能更换上一层根，不能说每个根都能提升。",
+  "next_prompt": "模8的根到模16怎样分流？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "亨泽尔提升",
+    "二进赋值"
+  ],
+  "review": {
+    "printed_pages": [
+      237
+    ],
+    "printed_claim": "把两个偶因子的最大公因数写成2。",
+    "correction": "只需公因数含2恰一次，仍可能有奇公因子。",
+    "status": "ai_checked_not_independent"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.q3.027",
+  "source_position": "titu.q3.027",
+  "statement_paraphrase": "p_k 为≤k 的最大素数，q_k 为>k 的最小素数。证 ∑_{k=2}^n1/(p_k q_k)<1/2。",
+  "cue": "用重复项数制造恰好的分子。",
+  "first_hint": "相邻素数之间有多少个相同的分母？",
+  "proof": "补到 q_n−1。每个相邻素数段 [p,q) 贡献 (q−p)/(pq)=1/p−1/q，故补完后为 1/2−1/q_n<1/2。",
+  "boundary": "右端素数不在本段。",
+  "next_prompt": "若 n 本来就是段末，哪里仍然严格？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "分块",
+    "裂项求和"
+  ]
+}

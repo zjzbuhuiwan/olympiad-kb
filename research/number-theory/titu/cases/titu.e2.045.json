@@ -1,0 +1,19 @@
+{
+  "id": "titu.e2.045",
+  "source_position": "titu.e2.045",
+  "statement_paraphrase": "非空正整数集合 S 对加法封闭。证存在正整数 k,N，使 n>N 时 n∈S 当且仅当 k∣n。",
+  "cue": "先用最小公因数从无限集取出有限子集。",
+  "first_hint": "无限个数的公因数能否由有限个元素确定？",
+  "proof": "取 S 中有限非空子集所能得到的最小正 gcd 为 k，利用并入任意 s∈S 后 gcd 不能减小，得 k∣s。例2.43 保证所有充分大的 k 的倍数是该有限子集的正组合，故都在 S。",
+  "boundary": "空集也满足加法封闭却无此结论，需非空。",
+  "next_prompt": "如果 S 含两个互素数，尾部还会缺数吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "加法封闭",
+    "有限化",
+    "最大公因数"
+  ]
+}

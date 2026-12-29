@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.026",
+  "source_position": "titu.e4.026",
+  "statement_paraphrase": "设 n>1 且 n∣∑_{a=2}ⁿ a^φ(n)。设不同素因子为 p₁,…,p_k，证 ∑1/pᵢ+1/(p₁⋯p_k) 是整数。",
+  "cue": "由缺一项的计数反推出无平方因子。",
+  "first_hint": "模一个 p∣n，每一项只可能贡献0或1。少了的首项会怎样？",
+  "proof": "对每个素数 p∣n，因 p−1∣φ(n)，和模 p 为 n−n/p−1，故 n/p≡−1 (mod p)，特别地 p² 不整除 n。于是 n=∏pᵢ。分子 1+∑n/pᵢ 模每个 p 都只剩 1+n/p，故为 n 的倍数。",
+  "boundary": "求和从2起，漏掉减1将反转对平方因子的判断。",
+  "next_prompt": "若从1开始，模 p 的结论变成什么？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉函数",
+    "计数",
+    "无平方因子"
+  ]
+}

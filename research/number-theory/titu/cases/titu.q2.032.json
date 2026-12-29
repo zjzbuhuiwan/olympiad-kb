@@ -1,0 +1,19 @@
+{
+  "id": "titu.q2.032",
+  "source_position": "titu.q2.032",
+  "statement_paraphrase": "令 F(t)=lcm(1,…,t)。给定整数 n≥2，找正整数 x 使 F(x)=F(x+1)=…=F(x+n)。",
+  "cue": "把新加入的数拆成早已覆盖的两块。",
+  "first_hint": "若能使每个新数分成两个不超过 x 的互素因子，就能得到什么？",
+  "proof": "取 M=((n+1)!)²，x=M+1。对 j=1,…,n，令 d=j+1，则 x+j=d(M/d+1)。因 d²∣M，后因子模 d 余1。两因子均不超过 x，且互素，故其积整除 F(x)，所有等式成立。",
+  "boundary": "连续合数不足以保证公倍数不变，素数幂可能带来新指数。",
+  "next_prompt": "为什么把阶乘平方能把每个商的余数同时控制住？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "阶乘构造",
+    "互素分解",
+    "最小公倍数"
+  ]
+}

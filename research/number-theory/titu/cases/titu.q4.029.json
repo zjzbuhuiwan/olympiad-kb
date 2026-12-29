@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.029",
+  "source_position": "titu.q4.029",
+  "statement_paraphrase": "奇素数 p，记 R(f) 为正次数且次数被 p−1 整除的各项系数和模 p。证整系数 f 置换模 p 各类等价于 R(f^j) 前 p−2 项皆0且第 p−1 项为1，j 从1起。",
+  "cue": "把全组矩条件还原成逐值计数。",
+  "first_hint": "要数原像就试 f−c。",
+  "proof": "全域求和有 ∑g(x)=−R(g)，故置换推出所列条件。反向展开 ∑(f(x)−c)^(p−1)，常数贡献0，仅最高幂贡献−1，所以 f=c 的原像数模 p 为1，在0到 p 间只能为1。",
+  "boundary": "常数项不计入 R。",
+  "next_prompt": "为什么一次平移能同时检验所有值？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "幂和",
+    "平移"
+  ]
+}

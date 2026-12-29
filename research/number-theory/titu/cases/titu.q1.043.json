@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.043",
+  "source_position": "titu.q1.043",
+  "statement_paraphrase": "设整数 n,k>1，A 是含 k 个整数的集合。把 A 每个非空子集的元素之和除以 n，假设所有余数都不为 0。证明至少有 k 个不同的余数。进一步证明，若恰有 k 个不同的余数，则 A 中所有元素模 n 同余。",
+  "cue": "任意排列的 k 个前缀和都给出不同余数。取等时交换前两项，只有首个前缀和会改变。",
+  "first_hint": "若两个不同长度的前缀和模 n 相等，它们的差是哪一个非空子集的和？",
+  "proof": "把 A 中元素任意排为 a₁,…,aₖ，令 Sⱼ=a₁+⋯+aⱼ（1≤j≤k）。若 i<j 且 Sᵢ≡Sⱼ (mod n)，则非空子集 {aᵢ₊₁,…,aⱼ} 的和为 n 的倍数，矛盾。故 S₁,…,Sₖ 给出 k 个不同余数。若全体非空子集和恰好给出 k 个不同余数，则任意排序的这 k 个前缀和都必须给出全部余数。交换 a₁、a₂ 后，从第二项起的前缀和完全不变，它们占据 k−1 个不同余数。唯一剩余的余数必须同时是 a₁ 与 a₂ 的余数。因此 a₁≡a₂ (mod n)。任意两个元素均可排在前两位，所以所有元素模 n 同余。",
+  "boundary": "不能由任意两个子集的和同余就断定有非空零和子集。前缀对应的子集彼此嵌套，才能直接作差。",
+  "next_prompt": "若所有元素模 n 都余 r，怎样用 gcd(n,r) 表示不出现余数 0 的充要条件？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

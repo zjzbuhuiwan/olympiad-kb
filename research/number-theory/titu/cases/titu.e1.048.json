@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.048",
+  "source_position": "titu.e1.048",
+  "statement_paraphrase": "整数 a,b,c,d 满足 e=a−b+c−d 为 a²−b²+c²−d² 的奇约数。证所有正整数 n 都有 e | aⁿ−bⁿ+cⁿ−dⁿ。",
+  "cue": "两组数的一次、二次幂和同余，暗示和与积。",
+  "first_hint": "从 (a+c)² 中减掉平方和能否恢复 ac？",
+  "proof": "模 |e| 两组和相同，平方和也相同，故 2ac≡2bd，因 e 奇得 ac≡bd。令 Pₙ=aⁿ+cⁿ，则 Pₙ=(a+c)Pₙ₋₁−acPₙ₋₂。另一组系数同余，前两项同余，故以后全同余。",
+  "boundary": "偶模一般不能约2。",
+  "next_prompt": "不用奇性时能保住哪一个带系数的结论？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

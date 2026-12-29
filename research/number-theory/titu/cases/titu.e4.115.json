@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.115",
+  "source_position": "titu.e4.115",
+  "statement_paraphrase": "素数 p≡3 (mod 4)，x,y 均非零类，问 (x²+y²)² 模 p 有多少种值。",
+  "cue": "用正负分支避开轴。",
+  "first_hint": "欲得到 a² 时可选 a 或−a。",
+  "proof": "−1 非平方，故不能得0。对任意非零 a，在±a 中选非平方者，圆上有 p+1 个点，均不在轴上。因此遍历全部 (p−1)/2 个非零平方。",
+  "boundary": "平方前要选能排除零坐标的符号。",
+  "next_prompt": "为什么非平方反而好用？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "值域",
+    "平方和"
+  ]
+}

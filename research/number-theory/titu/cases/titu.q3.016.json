@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.016",
+  "source_position": "titu.q3.016",
+  "statement_paraphrase": "正整数满足 abc=def，证 S=a(b²+c²)+d(e²+f²) 是合数。",
+  "cue": "把乘积约束引进待分解式。",
+  "first_hint": "乘以 ef 后如何消去 d？",
+  "proof": "有 Sef=a[ef(b²+c²)+bc(e²+f²)]=a(ce+bf)(be+cf)。若 S 素，因 0<a<S，S 必整除后两个因子之一。然而 S≥b²+c²+e²+f²≥2(ce+bf)，交换 e,f 同理，矛盾。",
+  "boundary": "需要证明两种乘积和都小于 S。",
+  "next_prompt": "与例3.22相比，为什么这里要先乘一个正整数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "因式分解",
+    "等积",
+    "整除与大小"
+  ]
+}

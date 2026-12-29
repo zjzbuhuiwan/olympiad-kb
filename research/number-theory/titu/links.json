@@ -1,0 +1,134 @@
+[
+  {
+    "positions": [
+      "titu.e1.007",
+      "titu.q1.002"
+    ],
+    "relation": "teacher_transfer",
+    "topic": "共同模数",
+    "teaching_move": "从指数步长找可替换的底数，转到看两个输入各贡献了哪个模因子。",
+    "limit": "不能将输入同余的结论倒过来用。",
+    "keep_together": false
+  },
+  {
+    "positions": [
+      "titu.e1.033",
+      "titu.q5.003"
+    ],
+    "relation": "generalization",
+    "topic": "唯一最大赋值",
+    "teaching_move": "先从起点为一的区间识别唯一项，再去掉固定起点并允许换号。",
+    "limit": "删掉连续条件后，要重查唯一性。",
+    "keep_together": true
+  },
+  {
+    "positions": [
+      "titu.e2.016",
+      "titu.q6.005"
+    ],
+    "relation": "changed_assumptions",
+    "topic": "平移保差",
+    "teaching_move": "先保持已有的互素关系，再设计平移量主动消除冲突。",
+    "limit": "任意三个数可以修复，任意四个数不保证。",
+    "keep_together": true
+  },
+  {
+    "positions": [
+      "titu.e2.031",
+      "titu.e5.060"
+    ],
+    "relation": "same",
+    "topic": "IMC2012阶乘整除",
+    "teaching_move": "比较归一化后的衰减与限制素因子重数两条路线。",
+    "limit": "固定 k 的条件两次都要用。",
+    "keep_together": true
+  },
+  {
+    "positions": [
+      "titu.e2.106",
+      "titu.e5.046"
+    ],
+    "relation": "same",
+    "topic": "组合数行的最小公倍数",
+    "teaching_move": "从双向整除到逐素取最大值，说明为什么要另找下标。",
+    "limit": "一个方向的整除不能替代等式。",
+    "keep_together": true
+  },
+  {
+    "positions": [
+      "titu.e2.107",
+      "titu.e5.047"
+    ],
+    "relation": "extension",
+    "topic": "最小公倍数下界",
+    "teaching_move": "第二次把旧下界接到素数计数。",
+    "limit": "仅前半命题重复。",
+    "keep_together": true
+  },
+  {
+    "positions": [
+      "titu.e3.041",
+      "titu.e4.090"
+    ],
+    "relation": "specialization",
+    "topic": "EGZ素数情形",
+    "teaching_move": "用有限域中非零即入选的编码重证，再回到前章完成合数拼接。",
+    "limit": "一般模数不能直接照搬非零平移或非零指示。",
+    "keep_together": true
+  },
+  {
+    "positions": [
+      "titu.e4.044",
+      "titu.e4.085"
+    ],
+    "relation": "same",
+    "topic": "Lerch同余",
+    "teaching_move": "比较乘积展开和消根后求和如何各自保留一阶信息。",
+    "limit": "推论 4.77 只消去了指定的中间幂和。",
+    "keep_together": true
+  },
+  {
+    "positions": [
+      "titu.q3.034",
+      "titu.q5.030"
+    ],
+    "relation": "parameter_variant",
+    "topic": "相邻平方间的素数",
+    "teaching_move": "先用倒数和发散，再用素数计数下界。",
+    "limit": "题设常数分别为2016与2000。",
+    "keep_together": true
+  },
+  {
+    "positions": [
+      "titu.e2.106",
+      "titu.e2.107"
+    ],
+    "relation": "dependency",
+    "topic": "由恒等式到估计",
+    "teaching_move": "将 n 换成 n−1，发现行系数平均值。",
+    "limit": "检验 n=2 的起始范围。",
+    "keep_together": false
+  },
+  {
+    "positions": [
+      "titu.e5.046",
+      "titu.e5.047"
+    ],
+    "relation": "dependency",
+    "topic": "由局部到计数",
+    "teaching_move": "先对每个素数取最大赋值，再用一个统一上界压住各素数幂。",
+    "limit": "不能忽略重数。",
+    "keep_together": false
+  },
+  {
+    "positions": [
+      "titu.e2.031",
+      "titu.e5.047"
+    ],
+    "relation": "teacher_transfer",
+    "topic": "比较增长速度",
+    "teaching_move": "分别找阶乘的归一化和指数规模的下界。",
+    "limit": "两题的目标和不等号方向不同。",
+    "keep_together": false
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.034",
+  "source_position": "titu.e3.034",
+  "statement_paraphrase": "求奇数 n>1，使任意互素的正因子 a,b 满足 a+b−1 整除 n。",
+  "cue": "把最小素因子完整剥离，分别用它的一次和二次。",
+  "first_hint": "写 n=p^k m 且 p 不整除 m。p−1 和 p²−1 含有 m 的素因子吗？",
+  "proof": "p 为最小素因子。因 m 的素因子都大于 p，且 p+1 为大于2的偶数，m 与 p²−1 互素。取 a=p,b=m 得 p+m−1=p^s，1≤s≤k。若 k=1 即 m=1。否则再取 p²,m 得 p²+m−1=p^t。相减 p^t−p^s=p(p−1) 迫使 s=1，故 m=1。反之奇素数幂的互素因子中必有1。",
+  "boundary": "奇性用来控制 p+1 的素因子。",
+  "next_prompt": "若 p=2，哪一个新素数可能出现？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "最小素因子",
+    "互素",
+    "奇素数幂"
+  ]
+}

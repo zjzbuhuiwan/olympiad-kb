@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.037",
+  "source_position": "titu.q3.037",
+  "statement_paraphrase": "证 ∑_{d∣n}σ(d)=n∑_{d∣n}τ(d)/d 以及 n∑_{d∣n}σ(d)/d=∑_{d∣n}dτ(d)。",
+  "cue": "用三元组明确不同表达式的权重。",
+  "first_hint": "把 d∣n 和 e∣d 改写成三因子积。",
+  "proof": "遍历有序正整数三元组 xyz=n。第一式左边取 d=xy，对其中因子 x 求和，得 ∑x，右边取 d=yz，对 τ(yz) 展开也为 ∑x。第二式左边取 d=xy，展开后为 ∑zx，右边取 d=zx 并拆 τ 得同一和。",
+  "boundary": "三元组有序，重复的因子分配仍按位置计。",
+  "next_prompt": "若把 σ 改为因子平方和，权重如何变？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "卷积",
+    "三因子分解",
+    "换序求和"
+  ]
+}

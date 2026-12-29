@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.007",
+  "source_position": "titu.q3.007",
+  "statement_paraphrase": "正整数 N≡1（模4）有两种不同的无序非负平方和表示，证 N 合成。",
+  "cue": "模假设的素数，两组向量的斜率只能相同或相反。",
+  "first_hint": "若 N 是素数，能让两组平方和的交叉积相等吗？",
+  "proof": "写 N=a²+b²=c²+d²，均按大数在前。N>1。若为素数，无坐标为零。由 N 整除 (ad−bc)(ad+bc)，必整除其中一因子。因 ad+bc≤N，等号仅在 (a,b)=(d,c) 时成立，已排除。于是 ad=bc，同长度迫使两组相同，矛盾。",
+  "boundary": "仅符号或交换顺序不同不算两种；此证不需模4条件。",
+  "next_prompt": "如何证明 ad+bc<N 而非仅≤N？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "平方和",
+    "整除与大小",
+    "柯西不等式"
+  ]
+}

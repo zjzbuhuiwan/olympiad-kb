@@ -1,0 +1,19 @@
+{
+  "id": "titu.e2.077",
+  "source_position": "titu.e2.077",
+  "statement_paraphrase": "是否有整数 a,b>1，使 ab+1 与 ab³+1 都是完全平方数？",
+  "cue": "把一个平方值冻结为参数，再用原变量的整除性截断。",
+  "first_hint": "先固定 c²=ab+1，另一式里还有哪部分可以当作平方？",
+  "proof": "不存在。设 x²=ab³+1，则 x²−(c²−1)b²=1。因 c≥3，c²−1 非平方，最小正解为 (c,1)。由定理2.76，按幂产生的第二坐标依次为1,2c,4c²−1,…，严格递增。但 b∣c²−1，故只能是2c，又 c 不整除 c²−1，矛盾。",
+  "boundary": "只找到一个 Pell 解不能排除中间还有别的解，须说明最小性及完备性。",
+  "next_prompt": "原题中未用完的哪个整除条件能截断无穷序列？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "Pell方程",
+    "递推",
+    "整除"
+  ]
+}

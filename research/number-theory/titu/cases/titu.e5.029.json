@@ -1,0 +1,19 @@
+{
+  "id": "titu.e5.029",
+  "source_position": "titu.e5.029",
+  "statement_paraphrase": "求 a,n>1 使 aⁿ+1 的每个素因子都整除 a+1。",
+  "cue": "加号使几何和交错，保留一个例外。",
+  "first_hint": "先排偶指数，再看奇素指数的交错商。",
+  "proof": "若 n 偶，则各素因子只可能为2，故 a 奇且 aⁿ+1 模8余2，矛盾。取奇素数 p∣n。商 (aᵖ+1)/(a+1)>1 在其每个素因子 q 下同余 p，故只含 p，升幂得恰等于 p。于是 a(a^(p−1)−p)=p−1。又 p∣a+1，故 a=p−1，代入得 (p−1)^(p−1)=p+1，仅 p=3 可行（p≥5 时平方已过大）。于是 a=2，n 是3幂。若9∣n，2⁹+1 含19。故仅 (2,3)，验证成立。",
+  "boundary": "加号的因式分解要求商指数为奇数。",
+  "next_prompt": "为何必须继续检查9？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "升幂",
+    "奇偶",
+    "因式分解"
+  ]
+}

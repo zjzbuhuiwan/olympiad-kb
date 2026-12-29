@@ -1,0 +1,19 @@
+{
+  "id": "titu.q4.002",
+  "source_position": "titu.q4.002",
+  "statement_paraphrase": "p≡−1 (mod 6) 为素数且 p 同时整除整数 a,b,c 的和与四次幂和。证 p 整除三数。",
+  "cue": "由一次和消元，把四次约束降到二次。",
+  "first_hint": "消去 c 后的四次式能否开平方？",
+  "proof": "模 p 代入 c=−a−b，得 2(a²+ab+b²)²≡0。p 为奇数，故 a²+ab+b²≡0。乘 a−b 得 a³≡b³。因 p≡2 (mod 3)，立方可消，故 a≡b，进而 3a²≡0，三数均为零类。",
+  "boundary": "只用立方相等还没有推出两者为零。",
+  "next_prompt": "为什么需要最后代回二次型？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "二次型",
+    "立方置换",
+    "消元"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.131",
+  "source_position": "titu.e4.131",
+  "statement_paraphrase": "证模8的每个奇剩余类中有无穷多个素数。",
+  "cue": "把允许的剩余类压到两个。",
+  "first_hint": "先限制候选素因子的类别，再用总乘积挑出所需的一类。",
+  "proof": "令 M 为任意大界内所有奇素数之积，T=2M。T⁴+1 的素因子均使 T 的阶为8，故余1。M²+2,M²+4,2T²−1 分别余3,5,7，其奇素因子分别使−2,−1,2 为平方，只能余1或相应目标，故各含目标素因子。皆避开旧素数。",
+  "boundary": "最后一个构造要用偶数 T。",
+  "next_prompt": "模8余5的乘积为何保证有余5的因子？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧几里得构造",
+    "平方剩余"
+  ]
+}

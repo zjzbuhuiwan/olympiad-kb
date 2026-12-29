@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.019",
+  "source_position": "titu.q3.019",
+  "statement_paraphrase": "求素数 p 使 p²−p−1 是整数的立方。",
+  "cue": "先拆立方和，再对剩余乘数做判别式夹逼。",
+  "first_hint": "设立方根为 n。由 n<p−1，p 必落在哪一个因子上？",
+  "proof": "p=2 可行。p≥3 时 n³=p²−p−1<(p−1)³，故由 p(p−1)=(n+1)(n²−n+1) 得 n²−n+1=kp，p=1+k(n+1)。代回有 n²−(1+k²)n+1−k−k²=0，判别式为 (k²+3)²+4(k−3)。k=1,2 时为8,45，非平方；k≥4 时严格在 (k²+3)² 与 (k²+4)² 之间。k=3 得 n=11,p=37，验成立。",
+  "boundary": "需单验 p=2，判别式为平方后还须回代。",
+  "next_prompt": "为何直接比较 n 和 p 能排除 n+1 这一支？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "判别式",
+    "夹逼",
+    "立方和"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.q3.010",
+  "source_position": "titu.q3.010",
+  "statement_paraphrase": "n>1 时，证连续正整数 x+1 至 x+n 的积不能等于正整数 y 的 n 次幂。",
+  "cue": "几何平均数若为整数，便落在这串数的内部。",
+  "first_hint": "若 y 是其中一项，旁边那一项也必须整除 yⁿ 吗？",
+  "proof": "若相等，则 x+1<y<x+n。整数 y+1 也是一个因数，须整除 yⁿ，但它大于1且与 y 互素，矛盾。",
+  "boundary": "这只排除指数恰为项数的幂。",
+  "next_prompt": "指数变成 n 的正整数倍时如何处理？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "夹逼",
+    "互素"
+  ]
+}

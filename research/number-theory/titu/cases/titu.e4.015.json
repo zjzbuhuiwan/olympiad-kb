@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.015",
+  "source_position": "titu.e4.015",
+  "statement_paraphrase": "整数 k>1，证 2^(2ⁿ)+k 在正整数下标中有无穷多项合成。",
+  "cue": "把外层周期拆成已吸收的2幂与可循环的奇部。",
+  "first_hint": "固定某项的素因子后，外层周期是偶数，内层怎样越过它的2部分？",
+  "proof": "k 偶则显然。k 奇，任取 n>v₂(k−1)=r。若该项已合成即得一个下标。否则记它为 p，则 p−1=2ʳs，s 奇。选 j>0 使 2ʲ≡1 (mod s)，可由可逆剩余类有限得到。于是 p−1∣2ⁿ(2ʲ−1)，第 n+j 项仍被 p 整除且更大。因 n 可任意大，得证。",
+  "boundary": "不能要求 2ʲ≡1 (mod p−1)。",
+  "next_prompt": "为何选大 n 就能预先控制 v₂(p−1)？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "两层降幂",
+    "周期",
+    "二进赋值"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.e2.030",
+  "source_position": "titu.e2.030",
+  "statement_paraphrase": "对正整数 n 和正奇数 k，证明 1+…+n 整除 1^k+…+n^k。",
+  "cue": "为两个相邻模数分别安排反向求和。",
+  "first_hint": "把幂和 S 加倍，分别用两种中心配对。",
+  "proof": "模 n 将1到 n−1 的 i 与 n−i 相配，另留两份 n^k，得 n∣2S。模 n+1 将1到 n 的 i 与 n+1−i 相配，得 n+1∣2S。因相邻数互素，n(n+1)∣2S。",
+  "boundary": "关键是奇次，不要求指数为素数。",
+  "next_prompt": "同一项与自身配对时为什么无须特判？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "配对",
+    "互素合并",
+    "幂和"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.042",
+  "source_position": "titu.q1.042",
+  "statement_paraphrase": "设 n>1 为奇数，c₁,…,cₙ 为整数。对 1,…,n 的每个排列 a=(a₁,…,aₙ)，记 S(a)=Σ_{i=1}^n cᵢaᵢ。证明存在两个不同排列 a、b，使 n! ∣ S(a)−S(b)。",
+  "cue": "假设所有余数不同，就得到完全剩余系。用两种方法计算所有排列的加权和之和。",
+  "first_hint": "若 n! 个排列恰好给出模 n! 的全部余数，所有 S(a) 相加后应当余多少？",
+  "proof": "记 M=n!，因 n>1，M 为偶数。反设全部 S(a) 模 M 两两不同。排列恰有 M 个，因而余数恰为 0,1,…,M−1 各一次，故 ΣₐS(a)≡M(M−1)/2≡M/2 (mod M)，最后一步用到 M−1 为奇数。另一方面，固定位置 i，每个数 j=1,…,n 在此处各出现 (n−1)! 次，故 Σₐaᵢ=(n−1)!·n(n+1)/2=M·[(n+1)/2]。因 n 为奇数，(n+1)/2 是整数，所以 ΣₐS(a)=Σ_{i=1}^n cᵢΣₐaᵢ 是 M 的倍数。这与余数为 M/2 矛盾。",
+  "boundary": "模 M 时不能直接消去因子 2。此处有两个不同的奇偶条件，M 为偶数使全体余数之和非零，n 为奇数使各位置总和被 M 整除。",
+  "next_prompt": "若 n 为偶数而 Σcᵢ 为偶数，这个证明还能推出相同结论吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

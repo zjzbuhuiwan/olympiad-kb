@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.051",
+  "source_position": "titu.e4.051",
+  "statement_paraphrase": "证存在趋于无穷的非减正整数序列 a_n，使充分大的 n 若 n+1 合成，则 n!+1 的每个素因子均大于 n+a_n。",
+  "cue": "由短阶乘必须足够大，反推素因子间距。",
+  "first_hint": "令 p∣n!+1，把间距写成阶乘下标 d=p−1−n。",
+  "proof": "取 a_n 为满足 a_n!≥n 的最小正整数，它非减且无界。任取素数 p∣n!+1，令 d=p−1−n。n>2 时 p>n，因 n+1 合成，d≥1。互补式给 d!≡(−1)ⁿ (mod p)。若 d=1 则 n=p−2 奇，矛盾。故 d!>1，必 d!≥p−1≥n，于是 d≥a_n，p>n+a_n。",
+  "boundary": "若 n+1 为素数，d=0 的情形确实会发生。",
+  "next_prompt": "为什么 d=1 须先排除才可用大小估计？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "互补阶乘",
+    "阶乘间距",
+    "反向估计"
+  ]
+}

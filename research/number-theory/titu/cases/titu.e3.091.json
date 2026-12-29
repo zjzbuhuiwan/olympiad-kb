@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.091",
+  "source_position": "titu.e3.091",
+  "statement_paraphrase": "a_i 为正整数，f(x)=∏_{i=1}^n(x+a_i)。若所有正整数 k 都使 Ω(f(k)) 为偶数，证 n 偶。Ω 按重数计素因子。",
+  "cue": "造对称因子表只留下对角贡献。",
+  "first_hint": "如何让乘积展开后非对角因子两两相同？",
+  "proof": "取 f(1)∏_i f(a_i+2)。展开后非对角因子成为 ∏_{i<j}(a_i+a_j+2)²，对角为 2^n∏(a_i+1)，再乘 f(1) 得 2^n 乘一个平方。Ω 对乘法可加，左边为偶，右边与 n 同奇偶，故 n 偶。",
+  "boundary": "Ω 偶不等于数为平方。",
+  "next_prompt": "额外乘 f(1) 起什么作用？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "对称化",
+    "完全可加函数",
+    "奇偶性"
+  ]
+}

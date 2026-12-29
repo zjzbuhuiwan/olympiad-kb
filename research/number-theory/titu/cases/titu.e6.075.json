@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.075",
+  "source_position": "titu.e6.075",
+  "statement_paraphrase": "给定正整数 m,n，证存在正整数 c 使 cm 与 cn 十进制中各非零数码出现次数相同。",
+  "cue": "把乘法变为循环移位。",
+  "first_hint": "构造 z 使 10^k m≡n 模 z，且 z 比两数都大。",
+  "proof": "取 k 充分大。从 10^k m−n 中除尽2、5得 z。k 充分大时这两种赋值与 n 相同，故 z 可任意大。令 h 为10模 z 的阶，c=(10^h−1)/z。cm、cn 均小于 10^h−1，按 h 位补零后，前者循环移位 k 位即后者。删去前导零不改变非零数码的重数。",
+  "boundary": "若把0也计入，取 m=1,n=10 即失败。删去前导零会改变0的出现次数。",
+  "next_prompt": "补零为什么合法？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "循环节",
+    "循环移位"
+  ]
+}

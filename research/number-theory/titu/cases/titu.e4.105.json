@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.105",
+  "source_position": "titu.e4.105",
+  "statement_paraphrase": "素数 p>3，证0至 p−1 中平方剩余总和被 p 整除，若 p≡1 (mod 4) 求其精确值。",
+  "cue": "由负一的符号从模和恢复实和。",
+  "first_hint": "用半区间的平方表示一次。",
+  "proof": "模 p 总和为 ∑_{i=1}^{(p−1)/2}i²=p(p²−1)/24，因 p>3 故为零类。p≡1 (mod 4) 时非零平方与其负数配对，得 p(p−1)/4。",
+  "boundary": "模和与整数和要分清。",
+  "next_prompt": "配对在哪一类素数失效？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "平方和",
+    "配对"
+  ]
+}

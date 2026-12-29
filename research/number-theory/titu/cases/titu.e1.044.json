@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.044",
+  "source_position": "titu.e1.044",
+  "statement_paraphrase": "若 n 是3的非负整数次幂，证 n | 2ⁿ+1。",
+  "cue": "自变量乘3，被除式里的幂变成立方。",
+  "first_hint": "令 X=2ⁿ。X³+1 除去 X+1 后还差哪一个因子？",
+  "proof": "n=1 显然。若 n | X+1，因 n 奇有 X≡−1 (mod 3)，故 3 | X²−X+1。相乘得 3n | X³+1，归纳完成。",
+  "boundary": "因子可能不互素，这里直接相乘。",
+  "next_prompt": "能否判断新因子含几个3？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

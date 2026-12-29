@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.007",
+  "source_position": "titu.q1.007",
+  "statement_paraphrase": "是否存在无穷多个正整数五元组 (a,b,c,d,e)，满足 1<a<b<c<d<e，且 a∣b²−1，b∣c²−1，c∣d²−1，d∣e²−1，e∣a²−1？",
+  "cue": "让后四项连续，先满足中间三个条件，再利用首尾两个平方差。",
+  "first_hint": "若令 c=b+1、d=b+2、e=b+3，怎样选 b 才能使 b≡−1（模 a）且 e 是 a+1 的小倍数？",
+  "proof": "存在。对任意奇数 a≥3，取 (a,b,c,d,e)=(a,2a−1,2a,2a+1,2a+2)，显然严格递增且首项大于 1。因 b≡−1（模 a），有 a∣b²−1。对 x=b,c,d 均有 (x+1)²−1=x(x+2)，故中间三条整除关系成立。又 a²−1=(a+1)(a−1)=e·((a−1)/2)，其中 (a−1)/2 是整数，最后一条也成立。奇数 a≥3 有无穷多个，所得五元组首项各异。",
+  "boundary": "原解末句中的奇数 a 应保留 a>1 的限制。若 a 为偶数，最后一步缺少因子 2。",
+  "next_prompt": "若把五元组改为四元组，仍令后面三项连续，可以怎样选首项和第二项？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

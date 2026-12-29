@@ -1,0 +1,19 @@
+{
+  "id": "titu.q2.027",
+  "source_position": "titu.q2.027",
+  "statement_paraphrase": "求使 2^(2n+1)+2^n+1 是整数的 k 次幂（某个 k>1）的正整数 n。",
+  "cue": "用二进同余把长度约 t/2 的区间压成单点。",
+  "first_hint": "令 t=2^n。若它是平方，平方根要接近 √2 t；从两个相邻偶数的乘积中能提取多大的2幂？",
+  "proof": "设 t=2^n，2t²+t+1=a^k，a>1 为奇数。若 k 为奇数且≥3，则 (a−1)(1+…+a^(k−1))=t(2t+1)，后因子奇，故 t∣a−1。但后因子至少 1+a+a²>2t+1，矛盾。若 k 偶，设平方根为 b。t=2,4 分别给11,37，均非平方。t≥8 时 t+1<b<3t/2+1。由 t∣(b−1)(b+1)，一因子恰含一个2，另一因子被 t/2 整除，故区间内只有 b=3t/2−1 可行。代回得 t²/4=4t，即 t=16，n=4，确有 b=23。",
+  "boundary": "区间端点必须严格，且小模数须另验。",
+  "next_prompt": "若只知道 b 的近似大小，为什么仍有许多候选？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "二进赋值",
+    "夹逼",
+    "幂差"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.008",
+  "source_position": "titu.q1.008",
+  "statement_paraphrase": "设 A 为至少含三个元素的正整数有限集。证明存在两个不同元素，其和不能整除 A 中除它们以外的所有元素之和。",
+  "cue": "将其余元素之和换成总和，固定最大元素，用不同的整数商计数。",
+  "first_hint": "若固定最大元素与其他每个元素配对，总和除以这些两数之和能得到多少个不同的整数商？",
+  "proof": "写 A={a₁,…,a_k}，其中 0<a₁<⋯<a_k，k≥3，记 S=∑_{i=1}^k a_i。反设每对元素之和均整除其余元素之和，则加回该对元素可知每对元素之和都整除 S。特别地，对 1≤i<k，x_i=S/(a_k+a_i) 均为整数，且随 i 严格递减。每次还剩至少一个正数，故 x_i>1。又 S<ka_k，分母大于 a_k，故 x_i<k。这样 k−1 个不同整数都属于 {2,3,…,k−1}，而该集合只有 k−2 个元素，矛盾。因此所求的一对甚至可以包含最大元素。",
+  "boundary": "至少三个元素保证商大于 1。集合中各数互异保证所得商互异。",
+  "next_prompt": "若规定这一对必须包含最小元素，结论还一定成立吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

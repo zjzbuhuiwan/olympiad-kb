@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.050",
+  "source_position": "titu.q3.050",
+  "statement_paraphrase": "求所有可写成 τ(n²)/τ(n) 的正整数 k。",
+  "cue": "反向设计指数形成连锁约分。",
+  "first_hint": "把 (2r+1)/(r+1) 与指数翻倍后的因子相乘会怎样？",
+  "proof": "约分前分子是奇数，故 k 必奇。1 取 n=1。对奇数 k>1 写 k+1=2^s t，t 奇，令 r=(2^s−1)t−1>0。用 s 个新素数取指数 r,2r,…,2^(s−1)r，贡献连乘 ∏_{j=0}^{s−1}(2^(j+1)r+1)/(2^j r+1)=(2^s r+1)/(r+1)=k/t。因 t<k，归纳实现 t，用互异素数拼接即可。答案为所有正奇数。",
+  "boundary": "中间的比值无须为整数。",
+  "next_prompt": "为什么要剥掉 k+1 的全部二因子？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "因子个数",
+    "强归纳",
+    "裂项乘积"
+  ]
+}

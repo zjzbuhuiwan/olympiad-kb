@@ -1,0 +1,19 @@
+{
+  "id": "titu.q2.008",
+  "source_position": "titu.q2.008",
+  "statement_paraphrase": "互素正整数 m 偶、n 奇。证 Σ_{k=1}^{n−1}(−1)^⌊mk/n⌋{mk/n}=(n−1)/(2n)，花括号为小数部分。",
+  "cue": "先让权重只依赖余数。",
+  "first_hint": "写 mk=nq+r，把权重中的 q 换成 r。",
+  "proof": "因 m 偶 n 奇，q 与 r 同奇偶。非零余数各出现一次，故原和为 (−1+2−3+…+(n−1))/n=(n−1)/(2n)。n=1 时为空和。",
+  "boundary": "只把余数排序却不处理符号，不能直接求和。",
+  "next_prompt": "若 m 也为奇数，奇偶关系会多出哪一项？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "完全剩余系",
+    "奇偶性",
+    "取整和"
+  ]
+}

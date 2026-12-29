@@ -1,0 +1,18 @@
+{
+  "id": "titu.q5.011",
+  "source_position": "titu.q5.011",
+  "statement_paraphrase": "固定正整数 a，证 n!=aᵇ−aᶜ 只有有限多个正整数三元组解。",
+  "cue": "由阶乘的线性下界反推指数必须指数增长。",
+  "first_hint": "固定一个不整除 a 的小奇素数。",
+  "proof": "a=1 无解。否则 b>c。取奇素数 p∤a，记 h=b−c。则 ⌊n/p⌋≤v_p(n!)=v_p(a^h−1)≤v_p(a^(p−1)−1)+v_p(h)，故 h 至少是常数倍的 p^(n/p)。但 n!≥a^h−1，故 h≤log_a(nⁿ+1)，矛盾于 n 足够大。固定 n 时 aᶜ≤n! 且 h 有界。",
+  "boundary": "素数须固定，才能把初始赋值当作常数。",
+  "next_prompt": "为什么不取 a 自己的素因子？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "升幂",
+    "增长比较"
+  ]
+}

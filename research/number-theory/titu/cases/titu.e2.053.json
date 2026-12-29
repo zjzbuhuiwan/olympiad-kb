@@ -1,0 +1,18 @@
+{
+  "id": "titu.e2.053",
+  "source_position": "titu.e2.053",
+  "statement_paraphrase": "求整数解 x⁴−2y²=1。",
+  "cue": "用常数项决定补入的四次项。",
+  "first_hint": "能否把右侧补成含 y² 的平方？",
+  "proof": "加 y⁴ 后整理为 x⁴+y⁴=(y²+1)²。由定理2.51，xy=0。原式排除 x=0，故 (x,y)=(±1,0)。",
+  "boundary": "引用的是两四次幂之和不能成为非零平方的加强命题。",
+  "next_prompt": "若把2换成别的系数，怎样判断能否如此配方？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "四次方程",
+    "配方"
+  ]
+}

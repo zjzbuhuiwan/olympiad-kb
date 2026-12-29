@@ -1,0 +1,18 @@
+{
+  "id": "titu.e2.062",
+  "source_position": "titu.e2.062",
+  "statement_paraphrase": "正整数 n 和整数 d>1 满足 n 的 d 次方根为有理数。证明该根为整数。",
+  "cue": "把根式改写成首一方程。",
+  "first_hint": "以这个根为零点写一个首一整系数多项式。",
+  "proof": "该根是 X^d−n 的有理根，最简分母整除首项系数1，故为整数。",
+  "boundary": "分母必须先约到最简。",
+  "next_prompt": "若方程是 4X²−1=0，会在哪一步改变？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "有理根定理",
+    "首一多项式"
+  ]
+}

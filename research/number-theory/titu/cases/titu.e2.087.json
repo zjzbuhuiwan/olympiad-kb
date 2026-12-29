@@ -1,0 +1,27 @@
+{
+  "id": "titu.e2.087",
+  "source_position": "titu.e2.087",
+  "statement_paraphrase": "证明使 1+a 和 1+3a 均为平方的正整数 a 有无穷多个。将全部解递增排列为 a_n，证 1+a_n a_{n+1} 为平方。",
+  "cue": "证明参数枚举无遗漏，再用中间下标消去相邻项。",
+  "first_hint": "令 x²=1+a,y²=1+3a；怎样把 y²−3x²=−2 变成范数1？",
+  "proof": "模4知 x,y 均奇。取正根，则 x<y<3x，令 u=(3x−y)/2,v=(y−x)/2，得 u²−3v²=1。反之 x=u+v,y=u+3v。故按 u_j+v_j√3=(2+√3)^j，j≥1，恰有 a_j=(u_j+v_j)²−1 严增。乘幂得 3a_j=u_{2j+1}−2。令 h=2j+2，则 u_{h±1}=2u_h±3v_h，所以 9(1+a_j a_{j+1})=9+(2u_h−2)²−9v_h²=(u_h−4)²。又 u_h≡2^h≡1 (mod 3)，平方根可取 (u_h−4)/3。",
+  "boundary": "相邻两项必须来自完整解列。纸页83末行化简有误，分子应为 u_{2j+2}−4。",
+  "next_prompt": "只求无穷多解时，哪些逆向验证可以省去？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "Pell方程",
+    "共轭",
+    "递推"
+  ],
+  "review": {
+    "printed_pages": [
+      83
+    ],
+    "printed_claim": "末行将 (A^(2j+2)+B^(2j+2)−8)/6 化成 (u_{2j+1}−2)/3。",
+    "correction": "按 u_r=(A^r+B^r)/2 应为 (u_{2j+2}−4)/3。j=1 时 a₁=8,a₂=120，平方根为31。",
+    "status": "ai_checked_not_independent"
+  }
+}

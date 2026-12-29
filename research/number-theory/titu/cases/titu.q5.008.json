@@ -1,0 +1,18 @@
+{
+  "id": "titu.q5.008",
+  "source_position": "titu.q5.008",
+  "statement_paraphrase": "不同正有理数 a,b 有无穷多个正整数 n 使 aⁿ−bⁿ 为整数，证 a,b 都是整数。",
+  "cue": "同时控制分母所有可能的素因子。",
+  "first_hint": "分母要求线性增长的重数，分子能否跟上？",
+  "proof": "写 a=A/C,b=B/C，三者总公因数为1。若 p∣C，则所给 n 有 pⁿ∣Aⁿ−Bⁿ，且 p 不整除 AB。奇 p 将指数扩大到 (p−1)n 得 n≤v_p(A^(p−1)−B^(p−1))+v_p(n)。p=2 扩至2n 得 n≤v₂(A²−B²)+v₂(n)。右端至多常数加 log₂ n，矛盾。",
+  "boundary": "a=b 时幂差恒零，固定常数不存在。",
+  "next_prompt": "为什么扩大指数反而便于给上界？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "升幂",
+    "增长比较"
+  ]
+}

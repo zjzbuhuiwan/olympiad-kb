@@ -1,0 +1,19 @@
+{
+  "id": "titu.q5.016",
+  "source_position": "titu.q5.016",
+  "statement_paraphrase": "k>1，n=2^(k+1)，有 n 个互异正整数。证所有两两和的乘积至少有 k+1 个不同素因子。",
+  "cue": "把所有奇部控制住后只用模4排除三元组。",
+  "first_hint": "把奇素数逐个处理，最后单独研究2。",
+  "proof": "乘积必偶。若奇素因子只有 r≤k−1 个，对每个依次用题5.5保留至少一半，最后至少4个数，任意两数和的奇部都整除两数。若两数2进赋值不同，则和也整除两数，不可能。故各数除去共同的2幂后为奇数。任意一对若和恰含一个2，则此和整除较小数的两倍，不可能。故两两和都被4整除，但三个奇数中必有两个模4同余，矛盾。",
+  "boundary": "题5.5 不适用于2，所以最后单独处理。",
+  "next_prompt": "为何筛选到三个数就够？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "反复筛选",
+    "单位部分",
+    "抽屉原理"
+  ]
+}

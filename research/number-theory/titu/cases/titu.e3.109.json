@@ -1,0 +1,18 @@
+{
+  "id": "titu.e3.109",
+  "source_position": "titu.e3.109",
+  "statement_paraphrase": "证 ∑_{k≤n,(k,m)=1}1/k ≥ (φ(m)/m)H_n，m,n 正整数。",
+  "cue": "放宽分母上限后拆为几何级数。",
+  "first_hint": "把每个分母的 m 内素因子全部剥离。",
+  "proof": "将左边乘以 m/φ(m)=∏_{p∣m}∑_{j≥0}p^(−j)。每个 k≤n 唯一写成与 m 互素部分 r 和仅含 m 中素因子的部分之积，r≤n，故展开包含 1/k，余项非负，得证。",
+  "boundary": "不要求展开的全部分母都≤n。",
+  "next_prompt": "m=1 时是否取等？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉乘积",
+    "唯一分解"
+  ]
+}

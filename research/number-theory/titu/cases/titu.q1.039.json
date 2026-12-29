@@ -1,0 +1,14 @@
+{
+  "id": "titu.q1.039",
+  "source_position": "titu.q1.039",
+  "statement_paraphrase": "设 P 为次数大于 1 的整系数多项式。证明存在一个无穷等差数列，其每一项都不属于整数值集合 {P(t)∣t∈ℤ}。",
+  "cue": "用相邻两次取值之差作模数，让两个不同的输入剩余类产生相同的输出剩余类。",
+  "first_hint": "怎样选模数 d>1，使 P(x) 与 P(x+1) 自动模 d 同余？",
+  "proof": "设 P 的次数为 s≥2，首项系数为 a。则 P(X+1)−P(X) 的首项为 saX^(s−1)，所以取充分大的正整数 x 可使 d=|P(x+1)−P(x)|>1。连续 d 个整数 x,x+1,…,x+d−1 代表模 d 的全部剩余类，但前两个输入的函数值同余。因此这 d 个函数值至多占 d−1 个剩余类，必有一个余数 r 没有出现。任意整数 t 总与上述某个输入 y 模 d 同余，整系数保证 P(t)≡P(y) (mod d)。故所有整数输入都不能给出余数 r。取数列 r+d,r+2d,r+3d,… 即可。",
+  "boundary": "要用完整的一组输入剩余类，才能排除其他整数输入。差值要取绝对值，且须大于 1。",
+  "next_prompt": "一次整系数多项式 P(X)=aX+b 在什么条件下也有这样的等差数列？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

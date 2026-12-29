@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.056",
+  "source_position": "titu.q3.056",
+  "statement_paraphrase": "证 ∑_{k=1}^n φ(k)/(2^k−1)<2。",
+  "cue": "利用截断的遗漏项得到严格界。",
+  "first_hint": "按 2 的负幂展开后，2^(−m) 的系数是多少？",
+  "proof": "展开为 ∑_{m≥1}2^(−m)∑_{k∣m,k≤n}φ(k)，各项非负。内和≤m，m>n 时至少漏掉 k=m，严格小于。故总和小于 ∑m/2^m=2，末式由级数与其一半相减。",
+  "boundary": "不能把有限上限直接丢掉再声称严格。",
+  "next_prompt": "无限和为何恰为2？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "几何级数",
+    "换序求和",
+    "欧拉函数"
+  ]
+}

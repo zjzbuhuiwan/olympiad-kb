@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.089",
+  "source_position": "titu.e1.089",
+  "statement_paraphrase": "从任意 n 个整数中选出非空若干个，使和被正整数 n 整除。",
+  "cue": "把要选的和写成两个对象的差。",
+  "first_hint": "把空前缀也算进去，有几个前缀和？",
+  "proof": "令 S₀=0，Sᵢ 为前 i 项和，n+1 个前缀和模 n 有同余的一对 Sᵢ,Sⱼ，i<j。第 i+1 至 j 项即所求。",
+  "boundary": "两个位置不同才保证非空，和可为零。",
+  "next_prompt": "若数值都在1至 n−1，所得和除以 n 后多大？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

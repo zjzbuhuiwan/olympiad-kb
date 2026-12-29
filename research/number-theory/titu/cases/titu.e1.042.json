@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.042",
+  "source_position": "titu.e1.042",
+  "statement_paraphrase": "正整数 a₁,…,aₙ 的积 P 整除 a>1。证明 ∏(a+aᵢ−1) 不整除 a^(n+1)+a−1。",
+  "cue": "假设存在商，试让每个因子退回 aᵢ。",
+  "first_hint": "模 a−1 后，怎样把新商和 a/P 对照？",
+  "proof": "设商 k，若某 aᵢ=1 则模 a 矛盾。故均≥2。令 m=a/P，模 a−1 得 kP≡1≡mP，乘 m 得 k≡m。由 a(a+1)^n>a^(n+1)+a−1 得 k<a，且 m<a，故 k=m。因 m | a 又整除分子，故 m=k=1。但各因子 a+aᵢ−1<aaᵢ，积小于 a^n P=a^(n+1)，矛盾。",
+  "boundary": "同余推出相等要先控制代表范围。",
+  "next_prompt": "何处必须先排除 aᵢ=1？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

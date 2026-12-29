@@ -1,0 +1,19 @@
+{
+  "id": "titu.e6.098",
+  "source_position": "titu.e6.098",
+  "statement_paraphrase": "n_a=101a−100·2^a，0≤a,b,c,d≤99，若 n_a+n_b≡n_c+n_d 模10100，证两无序对相同。",
+  "cue": "把指数和变成根积并用阶消除歧义。",
+  "first_hint": "模100给出指数和，模101给出幂的和。",
+  "proof": "拆得 a+b≡c+d 模100 和 2^a+2^b≡2^c+2^d 模101。前式给同余的积，故模101下两对幂是同一首一二次式的根，计重相同。2^20≡14²≡−6，2^50≡−1（101≡5 模8），故2的阶为100。利用下标范围还原无序对。",
+  "boundary": "只用费马小定理不保证不同指数对应不同值。",
+  "next_prompt": "若底数的阶为50会出现什么碰撞？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "中国剩余定理",
+    "韦达定理",
+    "原根"
+  ]
+}

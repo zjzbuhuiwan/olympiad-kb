@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.046",
+  "source_position": "titu.q4.046",
+  "statement_paraphrase": "证有无穷多素数不整除任意 2^(n²+1)−3ⁿ，n≥1。",
+  "cue": "用相反的指数奇偶统一排除。",
+  "first_hint": "令2和3同时非平方。",
+  "proof": "模24余5的素数使2,3均为非平方。n²+1 与 n 奇偶相反，两边符号必不同。由狄利克雷算术级数定理，因5与24互素，这类素数无穷多。",
+  "boundary": "此证明调用算术级数素数定理的无穷性部分。",
+  "next_prompt": "只让2非平方够吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "奇偶",
+    "二次互反律"
+  ]
+}

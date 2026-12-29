@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.103",
+  "source_position": "titu.e1.103",
+  "statement_paraphrase": "54位正整数 A 仅含0,1。证除以 D=33·34·…·39 的余数 r 大于10⁵。",
+  "cue": "把54位按6位折叠，再审查恰好等于界的情况。",
+  "first_hint": "D 含 10⁶−1 这个因子。折叠后的最高位有几次机会贡献？",
+  "proof": "M=10⁶−1=27·37·7·11·13，由33,36,35,37,39 可知 M | D。模 M 折为九个六位块之和 S，10⁵≤S≤M，且 r≡S。若 S=M 则全1，5 | D 而 5 不整除 A，故 r≥M。若 S=10⁵ 则 A=10^53。假使 r=10⁵，则 81 | D 推出 10^48≡1 (mod 81)，但 (1+9)^48≡1+48·9≢1。余下情形 r≥S>10⁵。",
+  "boundary": "不能用17排除等号，10⁸≡−1 (mod 17)，所以 10^48≡1。",
+  "next_prompt": "把首位单独取出时，上界等号又对应什么数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.q2.006",
+  "source_position": "titu.q2.006",
+  "statement_paraphrase": "未知正整数 X≤100，每次任选正整数 M,N<100，获知 gcd(X+M,N)。证七问内可确定 X。",
+  "cue": "逐位提升后换模数区分剩余候选。",
+  "first_hint": "已知 X 模 2^i 的余数，怎样检测下一位？",
+  "proof": "从模1开始，已知余数 r，取 M=2^(i+1)−r，N=2^(i+1)，i=0,…,5。回答等于 N 当且仅当新余数为 r，否则为 r+2^i。六问后至多两候选，相差64。若有两个，取 N=3，M∈{1,2,3} 使较小者加 M 被3整除，便可区分。",
+  "boundary": "不能直接问模128，题设限制两个参数均小于100。",
+  "next_prompt": "末问换成模2为何失败？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "二进制",
+    "同余",
+    "自适应询问"
+  ]
+}

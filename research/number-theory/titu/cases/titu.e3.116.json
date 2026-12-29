@@ -1,0 +1,19 @@
+{
+  "id": "titu.e3.116",
+  "source_position": "titu.e3.116",
+  "statement_paraphrase": "n>1，S 为使 {n/k}≥1/2 的正整数 k，证 ∑_{k∈S}φ(k)=n²。",
+  "cue": "构造恰为0或1的差。",
+  "first_hint": "怎样用两次取整检测小数部分是否过半？",
+  "proof": "指示量恰为 ⌊2n/k⌋−2⌊n/k⌋，且 k>2n 时为0。乘 φ(k) 求和，由例3.115得 2n(2n+1)/2−n(n+1)=n²。",
+  "boundary": "等于一半时也计入。",
+  "next_prompt": "改为三倍取整，得到的是几种权重？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "取整差",
+    "欧拉函数",
+    "指示函数"
+  ]
+}

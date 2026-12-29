@@ -1,0 +1,18 @@
+{
+  "id": "titu.q5.040",
+  "source_position": "titu.q5.040",
+  "statement_paraphrase": "证明 Σ_{p≤n}1/p−ln ln n 在 n≥2 时有界。",
+  "cue": "把递减权拆成端点与正增量再换序。",
+  "first_hint": "把 1/p 写成 (ln p)/p 乘 1/ln p。",
+  "proof": "令 A(t)=Σ_{p≤t}(ln p)/p。由题5.39 取整可知 A(t)=ln t+O(1) 对实数 t≥2 一致成立。将 1/ln p 写成 1/ln n+∫ₚⁿ dt/[t(ln t)²] 并交换有限和与积分，得原和=A(n)/ln n+∫₂ⁿ A(t)dt/[t(ln t)²]。主项给 1+ln ln n−ln ln2，误差由 1/ln n 和收敛积分 ∫₂^∞ dt/[t(ln t)²] 控制。",
+  "boundary": "分部求和不能漏掉右端点项。",
+  "next_prompt": "进一步看误差积分的尾部，能得到收敛吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "分部求和",
+    "单调权重"
+  ]
+}

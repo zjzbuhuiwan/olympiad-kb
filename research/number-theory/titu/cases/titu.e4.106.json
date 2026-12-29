@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.106",
+  "source_position": "titu.e4.106",
+  "statement_paraphrase": "p≡3 (mod 4) 为素数，m 为严格介于 p/2 和 p 的平方剩余个数。证 ((p−1)/2)!≡(−1)^m (mod p)。",
+  "cue": "用上半区计数决定符号。",
+  "first_hint": "半阶乘只差一个符号。",
+  "proof": "由互补阶乘知 h=((p−1)/2)! 满足 h²≡1。因−1 为非平方，h 的勒让德符号与 h 同余。下半区非平方恰与上半区平方互为负，故乘积符号为 (−1)^m。",
+  "boundary": "不能把符号等同于任意单位的值。",
+  "next_prompt": "若−1 是平方能辨别正负吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "互补阶乘",
+    "勒让德符号"
+  ]
+}

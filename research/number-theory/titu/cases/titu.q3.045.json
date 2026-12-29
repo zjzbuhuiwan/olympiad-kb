@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.045",
+  "source_position": "titu.q3.045",
+  "statement_paraphrase": "是否有无穷多 n>1 满足 n∣2^σ(n)−1？",
+  "cue": "令因子和提供所需的指数倍数。",
+  "first_hint": "怎样一边增加 n 的素因子，一边给 σ(n) 再补一个2？",
+  "proof": "有。对 i=0,…,r 各取费马数 F_i 的一个素因子 q_i。它们是不同的奇素数，n=∏q_i 满足 σ(n)=∏(q_i+1) 被 2^(r+1) 整除。又 2^(2^(r+1))−1=∏F_i 被 n 整除，故 2^σ(n)−1 也被 n 整除。令 r 增长即可。",
+  "boundary": "不要求费马数本身为素数。",
+  "next_prompt": "为何每个费马数只取一个素因子？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "费马数",
+    "指数整除",
+    "因子和"
+  ]
+}

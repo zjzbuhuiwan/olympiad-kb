@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.073",
+  "source_position": "titu.e1.073",
+  "statement_paraphrase": "构造整系数多项式 f，使 n≥1 时 27 | 4ⁿ+f(n)。",
+  "cue": "二项式截断自然给出整值式，但可能含分母。",
+  "first_hint": "把4写作1+3。二次项有分母2，如何模27换成整数系数？",
+  "proof": "4ⁿ≡1+3n+9n(n−1)/2。因 9n(n−1)/2 与 −9n(n−1) 相差 27·n(n−1)/2，取 f(X)=9X(X−1)−1−3X 即可。",
+  "boundary": "不能直接把含半整数系数的式子交卷。",
+  "next_prompt": "若换模9，还需保留二次项吗？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

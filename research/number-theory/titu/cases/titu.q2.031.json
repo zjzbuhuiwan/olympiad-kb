@@ -1,0 +1,19 @@
+{
+  "id": "titu.q2.031",
+  "source_position": "titu.q2.031",
+  "statement_paraphrase": "求所有正整数自映射 f，使 f(mn)=lcm(m,n)gcd(f(m),f(n)) 对所有正整数 m,n 成立。",
+  "cue": "选取能吸收 f(1) 的一族输入固定比例。",
+  "first_hint": "令 a=f(1)，先查 f(n) 的倍数性质，再试输入 an。",
+  "proof": "令 m=1 得 f(n)=n gcd(a,f(n))，故 n∣f(n)。于是 a∣f(an)，从而 f(an)=a²n。特别 f(a)=a²。原式取 (m,a) 得 a²m=lcm(m,a)gcd(f(m),a²)，故 gcd(f(m),a²)=a gcd(m,a)，推出 a∣f(m)。代回首式得 f(m)=am。反之任意正整数 a 均成立。",
+  "boundary": "第一步只得 n∣f(n)，比例是否恒定要靠第二次代入。",
+  "next_prompt": "为什么选择 a 作输入可以强迫公因数里出现 a？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "函数方程",
+    "代入",
+    "最小公倍数"
+  ]
+}

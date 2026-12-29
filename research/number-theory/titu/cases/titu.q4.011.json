@@ -1,0 +1,19 @@
+{
+  "id": "titu.q4.011",
+  "source_position": "titu.q4.011",
+  "statement_paraphrase": "求非负整数 x,y 使 (2^2015+1)^x+2^2015=2ʸ+1。",
+  "cue": "由已知指数类反选能排除目标余数的模数。",
+  "first_hint": "先模 (2^2015)²，再找 p−1 能利用该信息的小素数。",
+  "proof": "令 A=2^2015。x=0,1 给出 (0,2015),(1,2016)。x≥2 时 2ʸ>A²，模 A² 得 A∣x+1。故 x≡−1 (mod 16)。模17 有 A≡9，于是 2ʸ≡10^(−1)+8≡3，但 2⁴≡−1，2的幂只能为 ±1,±2,±4,±8，矛盾。",
+  "boundary": "选第二个素数时既要能用已知指数类，又要使2的幂不覆盖所有单位。",
+  "next_prompt": "为什么17能同时满足两项需要？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "二项式展开",
+    "两次取模",
+    "阶"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.136",
+  "source_position": "titu.e4.136",
+  "statement_paraphrase": "m,n>1 且 φ(5ᵐ−1)=5ⁿ−1，证 gcd(m,n)>1。",
+  "cue": "再用 φ 的乘积式排除一类。",
+  "first_hint": "假设互素，两边有关的两个幂差公因数只有4。",
+  "proof": "若互素，欧几里得算法得两幂差的公因数最大为4。写 5ᵐ−1=2^a∏pᵢ，奇素因子无重复，否则也整除右边。必有奇素因子，否则两幂差都是2幂且均大于4。故 φ 值含2至少 a 次，迫使 a=2，m 奇。每个 pᵢ 使5为平方，故模5余±1，又 pᵢ−1∣5ⁿ−1，故均余−1。若共 k 个，模5得 −1≡4(−1)^k 与 −1≡2(−2)^k，前者要 k 偶，后者要 k≡3 (mod 4)，矛盾。",
+  "boundary": "先排除纯2幂才能比较赋值。",
+  "next_prompt": "两个乘积谁限制 k 的奇偶？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉函数",
+    "二次互反律"
+  ]
+}

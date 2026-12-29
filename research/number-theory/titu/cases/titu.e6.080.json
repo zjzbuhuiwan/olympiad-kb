@@ -1,0 +1,18 @@
+{
+  "id": "titu.e6.080",
+  "source_position": "titu.e6.080",
+  "statement_paraphrase": "求素数对 (p,q) 使 pq∣(2^p+1)(2^q+1)。",
+  "cue": "用双向不等式排除交叉整除。",
+  "first_hint": "先处理某个素数整除自己对应的因子。",
+  "proof": "仅 (3,3)。2 不行。若 p∣2^p+1 则 p=3，继而 q∣9(2^q+1)，故 q=3，反之成立。对称情形同。其余只能交叉整除，p,q 均异于3，模 p 下 −2 的阶为 q，故 q∣p−1，同理 p∣q−1，矛盾。",
+  "boundary": "两素数相等时还需检查平方整除。",
+  "next_prompt": "为什么选择 −2 而非2？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "阶",
+    "对称性"
+  ]
+}

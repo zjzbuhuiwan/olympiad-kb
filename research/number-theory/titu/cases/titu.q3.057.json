@@ -1,0 +1,19 @@
+{
+  "id": "titu.q3.057",
+  "source_position": "titu.q3.057",
+  "statement_paraphrase": "证明无穷多 n>1 对每个 1≤k<n 都有 φ(n)≥φ(k)+φ(n−k)。反向不等式也有无穷多个这样的 n 吗？",
+  "cue": "把局部最小比值传给所有拆分。",
+  "first_hint": "最大比值可看素数。怎样让 φ(n)/n 同时不大于全部较小参数的比值？",
+  "proof": "第一问取任意奇素数 n，k,n−k 至少一个大于1，故 φ 之和≤n−1=φ(n)。第二问也有，取前 r 个素数积 n。任何 t<n 的不同素因子少于 r 个，第 i 个至少为 p_i，故 φ(t)/t≥∏_{i≤r}(1−1/p_i)=φ(n)/n。分别代入 k,n−k 加权相加即可。",
+  "boundary": "k=1 时 φ(k)=k，不能把两项都减1。",
+  "next_prompt": "第二问为何控制比值而不直接比较函数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "欧拉函数",
+    "素数乘积",
+    "极值"
+  ]
+}

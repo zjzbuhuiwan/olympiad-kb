@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.011",
+  "source_position": "titu.e4.011",
+  "statement_paraphrase": "斐波那契数 F₁=F₂=1，F_{n+2}=F_{n+1}+F_n。证奇素数 p 满足 F_p≡5^((p−1)/2) (mod p)。",
+  "cue": "先用共轭相减保留奇次项。",
+  "first_hint": "先把通项中的根号消去，再取模。",
+  "proof": "由两特征根 (1±√5)/2 作幂相减除以 √5 得通项，可由递推及初值核对。展开有 2^(p−1)F_p=∑_{j=0}^{(p−1)/2} C(p,2j+1)5^j。除末项外系数均被 p 整除，左侧系数模 p 为1。",
+  "boundary": "直接在模 p 下除 √5 会遗漏 p=5，且根未必存在。",
+  "next_prompt": "为什么留下的是末项而不是首项？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "二项式展开",
+    "斐波那契",
+    "费马小定理"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.164",
+  "source_position": "titu.e4.164",
+  "statement_paraphrase": "素数 p，n≥1，整数 j。证 ∑_{0≤m≤n, m≡j (mod p)}(−1)^m C(n,m) 被 p^⌊(n−1)/(p−1)⌋ 整除。",
+  "cue": "把一整层差分权变成全类求和。",
+  "first_hint": "一次降 p−1 行，所有余数类会怎样混合？",
+  "proof": "按指数 q 归纳，q=0 显然。令 N=n−(p−1)≥1，记第 N 行各类交错和为 S_r，均含 p^(q−1)。卷积得目标为 ∑_{i=0}^{p−1}(−1)^i C(p−1,i)S_{j−i}。权数模 p 全为1，故模 p^q 可换成1。各类总和 (1−1)^N=0。",
+  "boundary": "先取得公共因子，才允许把权数降精度。",
+  "next_prompt": "为何一轮恰好增加一个 p？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "有限差分",
+    "卷积",
+    "归纳"
+  ]
+}

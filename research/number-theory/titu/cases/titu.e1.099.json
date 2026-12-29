@@ -1,0 +1,14 @@
+{
+  "id": "titu.e1.099",
+  "source_position": "titu.e1.099",
+  "statement_paraphrase": "0<m<n 为整数。证 m/n 可写成有限个单位分数之和，分母严格递增且前一个整除后一个。",
+  "cue": "取出一项后，后面必须整体带着首分母。",
+  "first_hint": "写 n=mq+r，若 r>0，提取 1/(q+1) 后括号里的分子是多少？",
+  "proof": "按 m 归纳。r=0 时取 1/q（含 m=1）。否则 m/n=[1+(m−r)/n]/(q+1)。因 0<m−r<m，应用归纳，再把所有后续分母乘 q+1。括号内尾和小于1，其首分母大于1，故接缝严格递增且整除。",
+  "boundary": "只追求分子变小会漏掉分母之间的约束。",
+  "next_prompt": "写成括号形式比普通相减多保住了什么？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null
+}

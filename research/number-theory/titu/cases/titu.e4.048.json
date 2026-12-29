@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.048",
+  "source_position": "titu.e4.048",
+  "statement_paraphrase": "求 n>1，使1至 n 有排列 a₁,…,a_n，其全部非空前缀积模 n 组成完全剩余系。",
+  "cue": "从想要的前缀余数反推每一项，再验排列。",
+  "first_hint": "若希望第 i 个前缀积等于 i，第 i 项应怎样取？",
+  "proof": "n 必在末位，否则两个前缀都为0。因此 (n−1)! 非零，n 为素数或4。4 取 (1,3,2,4)，余数依次为1,3,2,0。素数时取 a₁=1,a_n=n，中间取 i/(i−1) 的正最小剩余。它们为 1+1/(i−1)，互异且不是0或1。望远镜相消得到前缀余数依次为1至 n。",
+  "boundary": "指定前缀积后还要证明各项互异。",
+  "next_prompt": "为什么4不宜按自然顺序安排前缀余数？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "逆元构造",
+    "排列",
+    "合数阶乘"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.030",
+  "source_position": "titu.q4.030",
+  "statement_paraphrase": "求 n>2 使 n∣∑_{i=2}^{n−1}iⁿ。",
+  "cue": "补首项改变每块所需余数。",
+  "first_hint": "先补上1。",
+  "proof": "对 p∣n 令 k=n/p。补后分 k 块须得1，故 p−1∣n 且 k≡−1 (mod p)。后者排除重因子，条件也充分。由题4.27只剩6,42,1806，各自对每个 p 都满足 k≡−1。",
+  "boundary": "从2开始改变了同余目标。",
+  "next_prompt": "哪条条件可以直接复用？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "幂和",
+    "分块"
+  ]
+}

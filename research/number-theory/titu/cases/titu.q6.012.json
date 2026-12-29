@@ -1,0 +1,19 @@
+{
+  "id": "titu.q6.012",
+  "source_position": "titu.q6.012",
+  "statement_paraphrase": "a₁=1，a_n=1+Σ_{k=2}^n a_{⌊n/k⌋}。证无穷多 n 满足 a_n≡n 模 2^2010。",
+  "cue": "使函数值局部不动而自变量遍历余数。",
+  "first_hint": "相邻两式相减后哪些 k 仍有贡献？",
+  "proof": "令 x₁=1，x_n=a_n−a_{n−1}。仅 k∣n 留下，故 x_n=Σ_{d∣n,d<n}x_d。若 p^s∥n，s≥1，则 2^(s−1)∣x_n。强归纳，s=1 显然，s≥2 时把 d∣n/p 的贡献合成 2x_{n/p}，余下 d 含完整 p^s，可用归纳。设 M=2^2010，给 i=1,…,M−1 各配不同素数 p_i，取 z+i≡0 模 p_i^2011。则 a_z 到 a_{z+M−1} 模 M 恒定，其中正有一个下标与该常数同余。z 可任意大。",
+  "boundary": "差分的新增末项由 x₁ 负责。",
+  "next_prompt": "为什么制造一整段平坦区比指定某个 a_n 更容易？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "有限差分",
+    "约数递推",
+    "中国剩余定理"
+  ]
+}

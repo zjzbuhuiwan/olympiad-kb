@@ -1,0 +1,18 @@
+{
+  "id": "titu.q5.014",
+  "source_position": "titu.q5.014",
+  "statement_paraphrase": "固定正整数 a，证所有 2^(2^n)+a（n≥1）的素因子合起来有无穷多个。",
+  "cue": "由短下标差把重复转成固定大小的整数。",
+  "first_hint": "若只有 r 个素数，取连续 r+1 个足够大的项。",
+  "proof": "任给 k，若只有固定 r 个素数，足够大时每项必含某个 p^k。由抽屉得到相距 d≤r 的两项同含 p^k，故从前项的幂关系得 (−a)^(2^d)≡−a (mod p^k)。于是 2^k≤a^(2^d)+a≤a^(2^r)+a，与 k 任意大矛盾。",
+  "boundary": "必须给出与 k 无关的距离上界。",
+  "next_prompt": "为什么不能随便取两个含同素因子的项？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "抽屉原理",
+    "迭代"
+  ]
+}

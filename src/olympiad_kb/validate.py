@@ -51,10 +51,13 @@ def collect_counts():
     _disc = store.read_json(paths.RESEARCH / "lecture-imports" / "discovery" / "manifest.json")["counts"]
     from . import collection_stage
     staged = collection_stage.stats()
+    from . import titu
+    staged_nt = titu.counts()
     from .study import profiles
     study_rows = [p for p,_ in profiles()]
     return {
         **{"staged_collection_" + k: v for k,v in staged.items()},
+        **staged_nt,
         "knowledge_nodes": len(k),
         "pedagogy_problems": len(p),
         "pedagogy_solutions": len(s),
@@ -347,6 +350,11 @@ def run(mode: str = "dev"):
         direction.verify()
     except (KeyError, ValueError, OSError, TypeError, IndexError, AttributeError) as exc:
         errors.append("direction: " + str(exc))
+    from . import titu
+    try:
+        titu.verify()
+    except (KeyError, ValueError, OSError, TypeError, IndexError, AttributeError) as exc:
+        errors.append("titu: " + str(exc))
     _cv = collection_stage.verify()
     if not _cv["ok"]:
         errors.extend("staged collection: " + e for e in _cv["errors"][:20])

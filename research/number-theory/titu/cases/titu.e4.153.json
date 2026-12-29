@@ -1,0 +1,18 @@
+{
+  "id": "titu.e4.153",
+  "source_position": "titu.e4.153",
+  "statement_paraphrase": "奇素数 p，证 ∑_{i=1}^{p−1}2^i/i 与 H_{(p−1)/2} 均模 p 同余于 (2−2ᵖ)/p，H 为调和和。",
+  "cue": "改变底数使两个二项式取值相合。",
+  "first_hint": "给 C(p,i)/p 配哪个底数？",
+  "proof": "前和模 p 为 −∑_{i=1}^{p−1}C(p,i)(−2)^i/p，展开即得。全域倒数和为0，故半区和等于偶数倒数和两倍，同余于 ∑(−1)^i/i，即 −∑_{i=1}^{p−1}C(p,i)/p，亦得。",
+  "boundary": "除 p 应先在整数中完成。",
+  "next_prompt": "两种权重为何输出相同？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "二项式展开",
+    "交错和"
+  ]
+}

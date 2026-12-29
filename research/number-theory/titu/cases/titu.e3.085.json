@@ -1,0 +1,18 @@
+{
+  "id": "titu.e3.085",
+  "source_position": "titu.e3.085",
+  "statement_paraphrase": "记 p_i 为第 i 个素数，P_i 为前 i 个素数之积。求最大 n>3，使 1<t<n 中与 n 互素的整数全是素数。若仅检查奇数 t 呢？",
+  "cue": "让所有禁用的小平方强制底数整除 n。",
+  "first_hint": "若 p²<n 且它在检查范围内，n 必须含什么因子？",
+  "proof": "记 p_m²<n≤p_{m+1}²。第一问 n>25 时前 m 个素数全整除 n。若 m≥4，由例3.84有 n≥P_m>p_{m+1}²，矛盾。故 n≤49，且30∣n，只能是30。第二问 n>49 时 3,5,…,p_m 均整除 n。若 m≥5，这些素数之积大于 P_{m−1}>p_{m+1}²，矛盾。故 n≤121 且105∣n，只能是105。分别与30互素的最小合数为49，与105互素的最小奇合数为121，均可行。",
+  "boundary": "区间为开区间，第二问不要求2整除 n。",
+  "next_prompt": "为何只检查素数平方就够？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "Bonse不等式",
+    "素数平方"
+  ]
+}

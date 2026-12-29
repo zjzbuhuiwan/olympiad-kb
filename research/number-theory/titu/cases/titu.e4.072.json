@@ -1,0 +1,19 @@
+{
+  "id": "titu.e4.072",
+  "source_position": "titu.e4.072",
+  "statement_paraphrase": "求 m,n≥2 使 m∣aⁿ−1 对所有 1≤a≤n 成立。",
+  "cue": "比较次高项认出模数，再检查平方提升。",
+  "first_hint": "任取 p∣m，这 n 个底数能否包含 p？",
+  "proof": "p 为素因子则 p>n。模 p 下 Xⁿ−1 与 ∏_{i=1}ⁿ(X−i) 首一且同有 n 根，故相等。比较次高项得 p∣n(n+1)/2，故 p=n+1。又 (p−1)^(p−1)≡1−p(p−1)≢1 (mod p²)。故仅 (p,p−1)，p 为奇素数，费马保证成立。",
+  "boundary": "先求素因子还要限制重数。",
+  "next_prompt": "哪一个底数能排除 p²？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "数根",
+    "系数比较",
+    "同余提升"
+  ]
+}

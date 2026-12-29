@@ -1,0 +1,18 @@
+{
+  "id": "titu.q5.030",
+  "source_position": "titu.q5.030",
+  "statement_paraphrase": "证明有两个相邻平方数之间至少有 2000 个素数。",
+  "cue": "本章已有素数计数的整体下界。",
+  "first_hint": "若每段至多 1999 个，直到 X 一共会有多少段？",
+  "proof": "若每段至多 1999 个，则 π(X)≤1999⌈√X⌉。定理 5.63 给出充分大时 π(X)≥cX/log X，其中 c>0。因 √X/log X 无界而矛盾。",
+  "boundary": "这里比较素数个数，无需再用倒数和。和题 3.34 的阈值不同。",
+  "next_prompt": "让学生指出哪一步允许把 2000 改成未知固定阈值。",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "素数计数",
+    "抽屉原理"
+  ]
+}

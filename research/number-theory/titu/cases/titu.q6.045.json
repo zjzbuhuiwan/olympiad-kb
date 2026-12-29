@@ -1,0 +1,19 @@
+{
+  "id": "titu.q6.045",
+  "source_position": "titu.q6.045",
+  "statement_paraphrase": "n>1，求 f:ℤ→{1,…,n}，对每个 1≤k<n 存在整数 j(k) 使所有 m 满足 f(m+j(k))≡f(m+k)−f(m) 模 n+1。",
+  "cue": "把每个差分改写为固定平移，推出等比递推。",
+  "first_hint": "任意连续 n 项先构成排列。平移使 f(0)=1，看值 i 所在的位置。",
+  "proof": "记 P=n+1。因差不为0，每 n 项形成排列，故周期为 n。平移归一后取 f(b_i)=i，b₁=0。对 i≥2 代 k=b_i（选1至 n−1 的代表）及 m=0，得 j(k)≡b_{i−1} 模 n。归纳有 f(m+b_i)≡i f(m)。若 P 合成 uv，令 i=u 并取 f(m)=v 将产生0，故 P 为素数。取 b_i=1，得 f(m+1)≡i f(m)，排列性迫使 i 为原根。还原平移，全部解为 f(m)≡a g^m 的标准正代表，1≤a≤n，g 为模 P 原根。反之 g^k−1 非零，取 g^j≡g^k−1 即满足。",
+  "boundary": "平移归一只能在证明遍历后使用。",
+  "next_prompt": "为什么同一个 j(k) 对所有 m 有效至关重要？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "周期",
+    "原根",
+    "有限差分"
+  ]
+}

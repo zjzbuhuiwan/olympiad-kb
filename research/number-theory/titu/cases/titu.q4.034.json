@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.034",
+  "source_position": "titu.q4.034",
+  "statement_paraphrase": "固定素数 p，证仅有限个素数 q 整除从1到 ⌊q/p⌋ 的 p−1 次幂和。",
+  "cue": "用离散求和控制首项的分母。",
+  "first_hint": "固定 q=pn+r 中的余数 r。",
+  "proof": "若某 0<r<p 对应无穷多 q，令 F(n)=∑_{k=1}ⁿk^(p−1)。将 k^(p−1) 依次消首项写成整数倍的 C(k−1,j) 之和，最高系数 (p−1)!。求和得 F(X)=∑cⱼC(X,j+1)。故 p!F 为整系数，首项为 (p−1)!。模 q 代 n≡−r/p，清分母推出 F(−r/p)=0，与有理根分母须整除首项矛盾。q=p 单列。",
+  "boundary": "必须控制清分母后首项是否含 p。",
+  "next_prompt": "为什么用组合数基底？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "有限差分",
+    "有理根"
+  ]
+}

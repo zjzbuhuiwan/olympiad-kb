@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.028",
+  "source_position": "titu.e5.028",
+  "statement_paraphrase": "求 a,n>1 使 aⁿ−1 的每个素因子都整除 a−1。",
+  "cue": "限制为单一素因子后再与大小比较。",
+  "first_hint": "先只取指数的一个奇素因子。",
+  "proof": "若奇素数 p∣n，令 S=(aᵖ−1)/(a−1)。每个素因子 q∣S 都整除 a−1，故 S≡p (mod q)，只能 q=p。奇素数升幂给 v_p(S)=1，与 S>p 矛盾。于是 n 是2幂，a+1 的素因子只能是2。若4∣n，同理 a²+1 也应是2幂，但 a 奇且 a²+1 模4余2又大于2。故 n=2，a=2^t−1，t≥2，均成立。",
+  "boundary": "同素因子并不自动给出商的大小。",
+  "next_prompt": "从素因子唯一到指数为1差哪步？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "升幂",
+    "素因子集"
+  ]
+}

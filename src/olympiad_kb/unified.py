@@ -50,6 +50,8 @@ def search(query: str, limit: int = 10) -> dict:
     out = {"query": query, "limit": limit,
            "notice": "字面检索的召回结果；不是数学分类、正确性认证或穷尽性声明。"}
 
+    from . import titu
+    out["titu_positions"] = titu.search(query, limit)
     from . import collection_stage
     out["staged_collection_candidates"] = collection_stage.search(query, limit)
 
@@ -156,6 +158,9 @@ def search(query: str, limit: int = 10) -> dict:
                                               "raw_score": merged[s].get("raw_score"),
                                               "difficulty": merged[s].get("difficulty"),
                                               "matched_by": merged[s]["matched_by"],
+                                              **{k: merged[s][k] for k in
+                                                 ("tags", "exam_excluded", "exam_reason", "exam_review", "titu_links")
+                                                 if k in merged[s]},
                                               "preview": merged[s].get("preview")}
                                              for s in order[:limit]]}
         except Exception as exc:  # pragma: no cover - defensive

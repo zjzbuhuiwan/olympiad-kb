@@ -1,0 +1,18 @@
+{
+  "id": "titu.q4.064",
+  "source_position": "titu.q4.064",
+  "statement_paraphrase": "C_k 为卡特兰数。证 ∑_{k=1}ⁿ C_k≡1 (mod 3) 等价于 n+1 三进制含数字2。",
+  "cue": "用相邻差把整段求和压成端点。",
+  "first_hint": "把卡特兰数改写为两个相邻中央项的差。",
+  "proof": "记 B_k=C(2k,k)，比值得 B_{k+1}−4B_k=−2C_k。故模3求和为 B_{n+1}−2≡B_{n+1}+1。中央项被3整除当且仅当 n+1 翻倍发生进位，即含数字2。",
+  "boundary": "不能直接模3除 k+1。",
+  "next_prompt": "整数恒等式怎样绕过不可逆分母？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "望远镜求和",
+    "进位"
+  ]
+}

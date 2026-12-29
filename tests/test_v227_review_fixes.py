@@ -247,7 +247,7 @@ class ReviewDocsTests(unittest.TestCase):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         self.assertTrue(readme.startswith(f"# Olympiad-KB v{short}"))
         self.assertIn(f"当前主线版本：**{ver}**", readme)
-        self.assertIn("## v2.60.0 数据规模", readme)
+        self.assertIn("## v2.73.0 数据规模", readme)
         self.assertIn("270（lecture24 161 + lecture25 109）", readme)
         self.assertIn("**287**（lecture24 169 + lecture25 118）", readme)
         self.assertIn("**282** 份 / **748** 条四维操作 / **502** 标签 / **31** 份跨题方法", readme)

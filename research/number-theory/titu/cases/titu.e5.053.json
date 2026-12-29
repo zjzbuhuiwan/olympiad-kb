@@ -1,0 +1,18 @@
+{
+  "id": "titu.e5.053",
+  "source_position": "titu.e5.053",
+  "statement_paraphrase": "求 1≤k≤2ⁿ 时 v₂(C(2ⁿ,k))。",
+  "cue": "通过降一行消掉所有进位。",
+  "first_hint": "把行号减一，使二进制全是1。",
+  "proof": "k C(2ⁿ,k)=2ⁿ C(2ⁿ−1,k−1)。右边的组合数由全1行无借位知为奇数，故所求 n−v₂(k)。",
+  "boundary": "k=2ⁿ 也适用，k=0 另计。",
+  "next_prompt": "换成 pⁿ 时哪一步不变？",
+  "annotation_origin": "ai_rederivation_from_scan",
+  "math_review": "ai_checked_not_independent",
+  "teaching_review": "hypothesis",
+  "student_evidence": null,
+  "methods": [
+    "Kummer定理",
+    "吸收恒等式"
+  ]
+}
